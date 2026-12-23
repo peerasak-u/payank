@@ -1,0 +1,85 @@
+import { candidates, analyzeSyllable, THAI_SPELLING, ATTACHED_MARK, LEADING, type Candidate, type SyllableAnalysis } from "./phonology.js";
+export { analyzeSyllable, FRAMES } from "./phonology.js";
+export type { SyllableAnalysis, VowelFrame } from "./phonology.js";
+export type Kind="syllable"|"unknown"|"other";
+export interface SyllableSpan {
+  readonly text:string;
+  /** UTF-16 offsets; input is never normalized or rewritten. */
+  readonly start:number;
+  readonly end:number;
+  readonly kind:Kind;
+  readonly analysis:SyllableAnalysis|null;
+}
+export interface SegmentOptions {
+  /** Greedy is an ablation baseline, not the recommended default. */
+  readonly strategy?:"global"|"greedy";
+}
+const UNKNOWN_COST=-24;
+const SPAN_COST=5;
+function unknownEnd(s:string,i:number) {
+  let end=i+1;
+  if (LEADING.test(s[i]??"") && end<s.length && /[ก-ฮ]/u.test(s[end]!)) end++;
+  while (end<s.length && ATTACHED_MARK.test(s[end]!)) end++;
+  return end;
+}
+function span(text:string,start:number,end:number,c:Candidate|null):SyllableSpan{
+  if(!c)return {text:text.slice(start,end),start,end,kind:"unknown",analysis:null};
+  const {score:_score,end:_end,...analysis}=c;
+  return {text:text.slice(start,end),start,end,kind:"syllable",analysis};
+}
+function thaiRun(text:string,base:number,strategy:"global"|"greedy"):SyllableSpan[]{
+  const n=text.length;
+  const scores=new Float64Array(n+1).fill(-Infinity);scores[n]=0;
+  const choice=new Array<Candidate|null>(n).fill(null);
+  const next=new Int32Array(n);
+  // Dynamic program chooses the highest scoring *whole path*; tie break by
+  // shorter span for deterministic results. Candidate length is bounded.
+  for(let i=n-1;i>=0;i--){
+    const fallback=unknownEnd(text,i);
+    scores[i]=UNKNOWN_COST+scores[fallback]!;
+    next[i]=fallback;
+    for(const c of candidates(text,i)){
+      const value=c.score-SPAN_COST+(strategy==="global"?scores[c.end]!:0);
+      const best=choice[i];
+      const prev=strategy==="global"?scores[i]!:best?best.score-SPAN_COST:-Infinity;
+      if(value>prev || (value===prev&&c.end<next[i]!)){
+        scores[i]=value;choice[i]=c;next[i]=c.end;
+      }
+    }
+  }
+  const out:SyllableSpan[]=[];
+  for(let i=0;i<n;){
+    const end=next[i]!;const item=span(text,i,end,choice[i]??null);
+    out.push({...item,start:item.start+base,end:item.end+base});
+    i=end;
+  }
+  return out;
+}
+/**
+ * Lossless Thai orthographic syllable spans. Non-Thai text (including
+ * punctuation, ASCII, emoji and Thai digits) remains untouched in contiguous
+ * other spans. Unrecognized spellings stay visible as unknown.
+ */
+export function segment(text:string,options:SegmentOptions={}):SyllableSpan[]{
+  const out:SyllableSpan[]=[];
+  let start=0;
+  while(start<text.length){
+    const thai=THAI_SPELLING.test(text[start]!);
+    let end=start+1;
+    while(end<text.length&&THAI_SPELLING.test(text[end]!)===thai) end++;
+    if(thai)out.push(...thaiRun(text.slice(start,end),start,options.strategy??"global"));
+    else out.push({text:text.slice(start,end),start,end,kind:"other",analysis:null});
+    start=end;
+  }
+  return out;
+}
+export function tokenize(text:string,options:SegmentOptions={}):string[]{
+  return segment(text,options).map(x=>x.text);
+}
+
+/** UTF-16 end offsets of Thai syllable spans, suitable for char-level tagging.
+ * Unknowns and non-Thai spans are deliberately not claimed as syllables.
+ */
+export function syllableBoundaries(text:string,options:SegmentOptions={}):number[]{
+  return segment(text,options).filter(s=>s.kind==="syllable").map(s=>s.end);
+}
