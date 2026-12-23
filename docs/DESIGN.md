@@ -1,0 +1,66 @@
+# Design decision: orthographic syllables, not words
+
+The original `js/wordy.js` (commit c7257c3, 2015-06-09) contains vowel,
+initial-consonant and final-consonant tables plus regex-based analysis, tone
+mark and poetry helpers. It analyzes one candidate spelling and recreates
+regular expressions in nested loops. It does not expose a sentence
+syllabifier. The new TypeScript library migrates the linguistic idea into a
+pure API; it does not replace or claim compatibility with every old verse
+helper or DOM action.
+
+## Contract
+
+1. `segment(input)` returns ordered contiguous spans covering every UTF-16
+   code unit exactly once, with text equal to input.slice(start, end).
+2. Thai runs are separated from other text. Other runs (including whitespace,
+   Thai digits, punctuation and emoji) are preserved as-is.
+3. A syllable is a written, structurally plausible span, not necessarily an
+   entire lexical word. A non-matching run is emitted as `unknown`; no input
+   is silently discarded. Marks remain attached to the preceding base when
+   possible. No normalization, correction or pronunciation is attempted.
+4. `analyzeSyllable(text)` returns the best full-spelling grammar analysis or
+   null. `tone` is the written tone mark, **not** phonetic tone; coda and onset
+   are written forms, not sounds. The numeric score is internal.
+5. `syllableBoundaries` reports endpoints only of recognized syllable spans;
+   indexes can be used as auxiliary features in another char-level model.
+
+## Grammar
+
+The table in `src/phonology.ts` represents each vowel frame by a leading
+vowel, onset, tail pattern and final-consonant policy (optional/required/none).
+Recognized initial clusters include common ร/ล/ว combinations, ห นำ,
+อย and common written irregular clusters. Vowels can surround the onset
+(เ-ีย, เ-ือ), be above/below it, be written with า/อ/ว or be implied.
+Coda families and common written double-final forms are modeled explicitly;
+silent consonants marked ์ remain part of the span. We never strip them
+from the returned text. These are spelling rules, not all Thai pronunciation
+rules. Loanwords, unmarked short vowels, consonant clusters that could belong
+to adjacent syllables, and proper names may remain ambiguous.
+
+Compile all bounded frames once. At each offset, enumerate legal spans.
+Score explicit or compound vowels higher than implied vowels; reward a legal
+coda. Use a backward dynamic program to maximize total structural evidence
+minus a per-span cost. Deterministic ties favor a shorter span. A greedy mode
+using identical candidate frames is a benchmark ablation. Since maximum
+candidate length and grammar size are fixed, the number of positions and
+memory are linear in input length. No lookup of words or syllables.
+
+## Limitations / future work
+
+Examples such as สกลนคร can be difficult because multiple plausible
+coda/onset assignments exist. A dictionary-free grammar alone cannot infer
+meaning or pronunciation. Never use its segmentation as a destructive
+preprocessing step in Jaana. Keep the raw character stream and test adding
+boundary flags, span lengths and shape categories; measure note and address
+accuracy, size and p95 with and without the feature. If context is necessary,
+a tiny learned boundary scorer is a later experiment, not part of this
+migration.
+
+Independent related work:
+- [Thai orthography notes](https://r12a.github.io/scripts/thai/th.html)
+- [Syllable-based Neural Thai Word Segmentation (COLING 2020)](https://aclanthology.org/2020.coling-main.407/)
+- [PyThaiNLP tokenization and TCC](https://pythainlp.org/docs/5.4.0/api/tokenize.html)
+
+Thai character clusters, syllables and words are different units. The
+implementation is independent; the references describe the problem and
+possible downstream uses, not a source of copied rules or code.

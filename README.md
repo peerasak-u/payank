@@ -1,0 +1,50 @@
+# Payank · พยางค์
+
+A dictionary-free Thai **orthographic syllable** segmenter and spelling
+analyzer. The original 2015 browser demo analyzed individual spellings for
+vowels, consonants and Thai verse; this branch preserves it unchanged and
+adds a typed, standalone implementation derived from the same vowel-centered
+idea.
+
+Not a word tokenizer or pronunciation engine. Identical written text can
+have multiple valid readings (e.g. ตา|กลม and ตาก|ลม). Spelling alone cannot
+always distinguish them. Payank generates plausible syllables from spelling
+rules, then chooses a globally scored segmentation. It does not pretend
+that the score is semantic confidence.
+
+## Use (development)
+
+```sh
+npm ci
+npm test
+npm run bench
+```
+
+```ts
+import { tokenize, segment, analyzeSyllable, syllableBoundaries } from "./dist/index.js";
+
+tokenize("ประชาชน");          // ["ประ", "ชา", "ชน"]
+tokenize("ฝากไว้หน้าบ้าน");    // ["ฝาก", "ไว้", "หน้า", "บ้าน"]
+segment("📦 ส่ง 12/34");       // lossless spans with UTF-16 offsets
+analyzeSyllable("เก็บ");       // onset ก, vowel เอะ-ปิด, coda บ; spelling data
+syllableBoundaries("ฝากไว้");   // [3, 6] — useful for character-level models
+```
+
+- No runtime dependency, dictionary, model, remote request or DOM.
+- The compiled ES modules work in Node and can be imported by a browser or
+  bundled into an edge runtime. Development needs TypeScript only.
+- Unknown Thai spellings and other text stay visible; joining tokens
+  reproduces the input exactly. Input is never normalized or modified.
+- The library is not published to npm by this migration. The historic
+  `index.html` and `js/wordy.js` still work as before; the old verse/global
+  APIs have deliberately not been silently replaced.
+
+## Method and intended scope
+
+- [Specification and design decisions](docs/DESIGN.md)
+- [Measured benchmark and reproduction](docs/BENCHMARK.md)
+
+Start with common Thai writing and real delivery messages; don't enlarge the
+rules just to handle invented adversarial spelling. Evaluate downstream
+features against Jaana separately: a good syllable benchmark does not prove
+the address or note parser will improve.
