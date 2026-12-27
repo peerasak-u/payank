@@ -70,13 +70,17 @@ export interface Candidate extends SyllableAnalysis {
   readonly end: number;
   readonly score: number;
 }
-interface Compiled { frame: VowelFrame; regex: RegExp; pair: boolean; closed: boolean; silent: boolean }
+interface Compiled { frame: VowelFrame; regex: RegExp; pair: boolean; score: number; toneCodaPenalty: number }
 const compiled: Compiled[] = [];
 for (const frame of FRAMES) {
   for (const pair of [false,true]) {
     for (const closed of frame.coda==="optional" ? [false,true] : [frame.coda==="required"]) {
       for (const silent of [false,true]) {
-        compiled.push({frame,pair,closed,silent,regex:new RegExp(
+        // Score only grammar-frame properties, once when compiling.
+        const implicit=frame.id.startsWith("สระแฝง");
+        const score=frame.score+(closed?(implicit?-1:2):0)+(pair?(implicit?2:1):0)+(silent?1:0);
+        const toneCodaPenalty=closed&&!implicit?1:0;
+        compiled.push({frame,pair,score,toneCodaPenalty,regex:new RegExp(
           frame.leading + "(?<onset>[ก-ฮ]"+(pair?"[ก-ฮ]":"")+")" + frame.afterOnset +
           (closed?"(?<coda>"+FINAL+")":"") + (silent?"(?<silent>"+SILENT+")":""),"uy")});
       }
@@ -103,10 +107,7 @@ export function candidates(text: string, start: number): Candidate[] {
     if (text[end]==="ำ") continue;
     const g=m.groups!;
     const tone=m[0].match(/[่้๊๋]/u)?.[0]??null;
-    // A recognized two-consonant onset is stronger evidence than an
-    // arbitrary implicit-vowel split, but not a forced boundary.
-    const score=c.frame.score + (c.closed?2:0) + (c.pair?1:0) + (c.silent?1:0);
-    result.push({end,score,onset:g.onset!,vowel:c.frame.id,coda:g.coda??null,tone,silent:g.silent??"",rule:c.frame.id});
+    result.push({end,score:c.score-(tone?c.toneCodaPenalty:0),onset:g.onset!,vowel:c.frame.id,coda:g.coda??null,tone,silent:g.silent??"",rule:c.frame.id});
   }
   return result;
 }

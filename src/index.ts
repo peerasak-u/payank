@@ -13,11 +13,11 @@ export interface SyllableSpan {
 export interface SegmentOptions {
   /** Greedy is an ablation baseline, not the recommended default. */
   readonly strategy?:"global"|"greedy";
-  /** Cost per recognized syllable in global scoring (0–24, default 5). Higher favors fewer spans; greedy is unaffected. */
+  /** Cost per recognized syllable in global scoring (0–24, default 6.5). Higher favors fewer spans; greedy is unaffected. */
   readonly spanPenalty?:number;
 }
 const UNKNOWN_COST=-24;
-const SPAN_COST=5;
+const SPAN_COST=6.5;
 function unknownEnd(s:string,i:number) {
   let end=i+1;
   if (LEADING.test(s[i]??"") && end<s.length && /[ก-ฮ]/u.test(s[end]!)) end++;

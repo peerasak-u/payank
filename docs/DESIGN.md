@@ -67,9 +67,19 @@ possible downstream uses, not a source of copied rules or code.
 
 For the December 27 tuning round, recognized two-consonant onset candidates
 receive one additional point of structural evidence. This is a soft preference
-only; the global path search and shorter-span tie-break remain. Default
-span penalty remains 5, now configurable through `SegmentOptions.spanPenalty`.
+only; the global path search and shorter-span tie-break remain. At that point the default
+span penalty was 5, configurable through `SegmentOptions.spanPenalty`.
 Higher values favor fewer recognized spans in the global objective; they do
 not resolve pronunciation, and extreme values may change unknown spans.
 The local greedy ablation compares candidates starting at one offset, so the
 same constant penalty cancels in that comparison.
+
+The next structural search (December 27, round 3) lowered the reward for
+attaching codas, especially implicit-vowel codas, increased the reward for
+licensed implicit-vowel paired onsets, and set the default span penalty to
+6.5. Grammar-frame scores are precomputed when frames are compiled; the
+dynamic program, candidate lattice and UTF-16 span contract remain unchanged.
+Written-tone closed candidates with explicit vowels incur one point of
+penalty: this balances structurally possible but often misleading coda
+attachments with the competing next onset. This is not a hard prohibition
+on closed syllables with tone marks; no word lookup is introduced.

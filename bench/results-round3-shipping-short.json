@@ -1,0 +1,1098 @@
+{
+  "dataset": "shipping-chat-270",
+  "sha256": "079796a855086d26938ef8ba2124baec1344b703947c035c518dae632f2e19e1",
+  "node": "v24.24.0",
+  "variants": {
+    "baseline": {
+      "all": {
+        "records": 270,
+        "exact": 235,
+        "recognizedExact": 234,
+        "tp": 1889,
+        "fp": 44,
+        "fn": 38,
+        "unknown": 1,
+        "lossless": 270,
+        "exactRate": 0.8703703703703703,
+        "precision": 0.9772374547335747,
+        "recall": 0.9802802283341983,
+        "f1": 0.9787564766839378
+      },
+      "categories": {
+        "contact": {
+          "records": 30,
+          "exact": 27,
+          "recognizedExact": 27,
+          "tp": 227,
+          "fp": 5,
+          "fn": 5,
+          "unknown": 0,
+          "lossless": 30,
+          "exactRate": 0.9,
+          "precision": 0.978448275862069,
+          "recall": 0.978448275862069,
+          "f1": 0.978448275862069
+        },
+        "leave_parcel": {
+          "records": 30,
+          "exact": 28,
+          "recognizedExact": 28,
+          "tp": 217,
+          "fp": 2,
+          "fn": 2,
+          "unknown": 0,
+          "lossless": 30,
+          "exactRate": 0.9333333333333333,
+          "precision": 0.9908675799086758,
+          "recall": 0.9908675799086758,
+          "f1": 0.9908675799086758
+        },
+        "delivery_time": {
+          "records": 30,
+          "exact": 27,
+          "recognizedExact": 27,
+          "tp": 216,
+          "fp": 5,
+          "fn": 4,
+          "unknown": 0,
+          "lossless": 30,
+          "exactRate": 0.9,
+          "precision": 0.9773755656108597,
+          "recall": 0.9818181818181818,
+          "f1": 0.9795918367346939
+        },
+        "landmark": {
+          "records": 30,
+          "exact": 25,
+          "recognizedExact": 25,
+          "tp": 215,
+          "fp": 5,
+          "fn": 5,
+          "unknown": 0,
+          "lossless": 30,
+          "exactRate": 0.8333333333333334,
+          "precision": 0.9772727272727273,
+          "recall": 0.9772727272727273,
+          "f1": 0.9772727272727273
+        },
+        "address_format": {
+          "records": 30,
+          "exact": 23,
+          "recognizedExact": 23,
+          "tp": 162,
+          "fp": 8,
+          "fn": 7,
+          "unknown": 0,
+          "lossless": 30,
+          "exactRate": 0.7666666666666667,
+          "precision": 0.9529411764705882,
+          "recall": 0.9585798816568047,
+          "f1": 0.9557522123893805
+        },
+        "carrier_handling": {
+          "records": 30,
+          "exact": 24,
+          "recognizedExact": 24,
+          "tp": 206,
+          "fp": 8,
+          "fn": 7,
+          "unknown": 0,
+          "lossless": 30,
+          "exactRate": 0.8,
+          "precision": 0.9626168224299065,
+          "recall": 0.9671361502347418,
+          "f1": 0.9648711943793911
+        },
+        "payment": {
+          "records": 30,
+          "exact": 26,
+          "recognizedExact": 25,
+          "tp": 200,
+          "fp": 5,
+          "fn": 5,
+          "unknown": 1,
+          "lossless": 30,
+          "exactRate": 0.8666666666666667,
+          "precision": 0.975609756097561,
+          "recall": 0.975609756097561,
+          "f1": 0.975609756097561
+        },
+        "change_multi": {
+          "records": 30,
+          "exact": 29,
+          "recognizedExact": 29,
+          "tp": 235,
+          "fp": 1,
+          "fn": 1,
+          "unknown": 0,
+          "lossless": 30,
+          "exactRate": 0.9666666666666667,
+          "precision": 0.9957627118644068,
+          "recall": 0.9957627118644068,
+          "f1": 0.9957627118644068
+        },
+        "buyer_chat": {
+          "records": 30,
+          "exact": 26,
+          "recognizedExact": 26,
+          "tp": 211,
+          "fp": 5,
+          "fn": 2,
+          "unknown": 0,
+          "lossless": 30,
+          "exactRate": 0.8666666666666667,
+          "precision": 0.9768518518518519,
+          "recall": 0.9906103286384976,
+          "f1": 0.9836829836829837
+        }
+      },
+      "timing": {
+        "samples": 2700,
+        "medianMs": 0.07233700000006138,
+        "p95Ms": 0.16825900000003458
+      },
+      "failures": [
+        {
+          "id": "contact-08",
+          "category": "contact",
+          "text": "ถ้าไม่รับสายฝากข้อความไว้ได้",
+          "expected": "ถ้า|ไม่|รับ|สาย|ฝาก|ข้อ|ความ|ไว้|ได้",
+          "actual": "ถ้า|ไม่|รับ|สาย|ฝาก|ข้อค|วาม|ไว้|ได้",
+          "extra": [
+            19
+          ],
+          "missing": [
+            18
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "contact-26",
+          "category": "contact",
+          "text": "หากติดต่อไม่ได้ส่งข้อความแทนค่ะ",
+          "expected": "หาก|ติด|ต่อ|ไม่|ได้|ส่ง|ข้อ|ความ|แทน|ค่ะ",
+          "actual": "หาก|ติด|ต่อ|ไม่|ได้|ส่ง|ข้อค|วาม|แทน|ค่ะ",
+          "extra": [
+            22
+          ],
+          "missing": [
+            21
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "contact-29",
+          "category": "contact",
+          "text": "ช่วยบอกพนักงานว่าอย่ากดกริ่งแรง",
+          "expected": "ช่วย|บอก|พ|นัก|งาน|ว่า|อย่า|กด|กริ่ง|แรง",
+          "actual": "ช่วย|บอ|กพ|นัก|งาน|ว่า|อย่าก|ดก|ริ่ง|แรง",
+          "extra": [
+            6,
+            22,
+            24
+          ],
+          "missing": [
+            7,
+            21,
+            23
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "leave_parcel-01",
+          "category": "leave_parcel",
+          "text": "ฝากกล่องไว้ตรงเก้าอี้หน้าประตู",
+          "expected": "ฝาก|กล่อง|ไว้|ตรง|เก้า|อี้|หน้า|ประ|ตู",
+          "actual": "ฝาก|กล่อง|ไว้|ตรง|เก้า|อี้|หน้าป|ระ|ตู",
+          "extra": [
+            26
+          ],
+          "missing": [
+            25
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "leave_parcel-16",
+          "category": "leave_parcel",
+          "text": "มีกล่องรับของอยู่ข้างรั้ว",
+          "expected": "มี|กล่อง|รับ|ของ|อยู่|ข้าง|รั้ว",
+          "actual": "มีก|ล่อง|รับ|ของ|อยู่|ข้าง|รั้ว",
+          "extra": [
+            3
+          ],
+          "missing": [
+            2
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "delivery_time-04",
+          "category": "delivery_time",
+          "text": "หลังเที่ยงถึงบ่ายสามมีคนอยู่",
+          "expected": "หลัง|เที่ยง|ถึง|บ่าย|สาม|มี|คน|อยู่",
+          "actual": "หลัง|เที่ยง|ถึง|บ่าย|สาม|มีค|นอ|ยู่",
+          "extra": [
+            23,
+            25
+          ],
+          "missing": [
+            22,
+            24
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "delivery_time-14",
+          "category": "delivery_time",
+          "text": "ส่งเย็นวันพุธได้หรือเปล่า",
+          "expected": "ส่ง|เย็น|วัน|พุธ|ได้|หรือ|เปล่า",
+          "actual": "ส่ง|เย็น|วัน|พุธ|ได้|หรือ|เป|ล่า",
+          "extra": [
+            22
+          ],
+          "missing": [],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "delivery_time-17",
+          "category": "delivery_time",
+          "text": "วันหยุดยาวบ้านไม่มีคนอยู่",
+          "expected": "วัน|หยุด|ยาว|บ้าน|ไม่|มี|คน|อยู่",
+          "actual": "วัน|หยุด|ยาว|บ้าน|ไม่|มีค|นอ|ยู่",
+          "extra": [
+            20,
+            22
+          ],
+          "missing": [
+            19,
+            21
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "landmark-04",
+          "category": "landmark",
+          "text": "มีประตูเหล็กสีเทาอยู่หน้าบ้าน",
+          "expected": "มี|ประ|ตู|เหล็ก|สี|เทา|อยู่|หน้า|บ้าน",
+          "actual": "มีป|ระ|ตู|เหล็ก|สี|เทา|อยู่|หน้า|บ้าน",
+          "extra": [
+            3
+          ],
+          "missing": [
+            2
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "landmark-06",
+          "category": "landmark",
+          "text": "ทางเข้าตรงข้ามโรงพยาบาล",
+          "expected": "ทาง|เข้า|ตรง|ข้าม|โรง|พ|ยา|บาล",
+          "actual": "ทาง|เข้า|ตรง|ข้าม|โร|งพ|ยา|บาล",
+          "extra": [
+            16
+          ],
+          "missing": [
+            17
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "landmark-09",
+          "category": "landmark",
+          "text": "รั้วสีฟ้าอยู่ฝั่งขวาของถนน",
+          "expected": "รั้ว|สี|ฟ้า|อยู่|ฝั่ง|ขวา|ของ|ถ|นน",
+          "actual": "รั้ว|สี|ฟ้า|อยู่|ฝั่ง|ขวา|ขอ|งถ|นน",
+          "extra": [
+            22
+          ],
+          "missing": [
+            23
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "landmark-11",
+          "category": "landmark",
+          "text": "ร้านอยู่ติดริมถนนไม่ต้องเข้าซอย",
+          "expected": "ร้าน|อยู่|ติด|ริม|ถ|นน|ไม่|ต้อง|เข้า|ซอย",
+          "actual": "ร้าน|อยู่|ติด|ริ|มถ|นน|ไม่|ต้อง|เข้า|ซอย",
+          "extra": [
+            13
+          ],
+          "missing": [
+            14
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "landmark-19",
+          "category": "landmark",
+          "text": "สังเกตรั้วไม้หลังบ้านสีน้ำตาล",
+          "expected": "สัง|เกต|รั้ว|ไม้|หลัง|บ้าน|สี|น้ำ|ตาล",
+          "actual": "สัง|เก|ตรั้ว|ไม้|หลัง|บ้าน|สี|น้ำ|ตาล",
+          "extra": [
+            5
+          ],
+          "missing": [
+            6
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "address_format-08",
+          "category": "address_format",
+          "text": "ตึกแถวห้องที่ 6 ริมถนนใหญ่",
+          "expected": "ตึก|แถว|ห้อง|ที่ 6 |ริม|ถ|นน|ใหญ่",
+          "actual": "ตึก|แถว|ห้อง|ที่| 6 |ริ|มถ|นน|ใหญ่",
+          "extra": [
+            18
+          ],
+          "missing": [
+            19
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "address_format-12",
+          "category": "address_format",
+          "text": "บ้านใหม่อยู่คนละฝั่งกับบ้านเก่า",
+          "expected": "บ้าน|ใหม่|อยู่|คน|ละ|ฝั่ง|กับ|บ้าน|เก่า",
+          "actual": "บ้าน|ให|ม่อ|ยู่|คน|ละ|ฝั่ง|กับ|บ้าน|เก่า",
+          "extra": [
+            6,
+            9
+          ],
+          "missing": [
+            8
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "address_format-14",
+          "category": "address_format",
+          "text": "ที่อยู่ตามป้ายหน้ากล่องเลยครับ",
+          "expected": "ที่|อยู่|ตาม|ป้าย|หน้า|กล่อง|เลย|ครับ",
+          "actual": "ที่|อยู่|ตาม|ป้าย|หน้าก|ล่อง|เลย|ครับ",
+          "extra": [
+            19
+          ],
+          "missing": [
+            18
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "address_format-20",
+          "category": "address_format",
+          "text": "อะพาร์ตเมนต์ชั้นสี่ห้องกลาง",
+          "expected": "อะ|พาร์ต|เมนต์|ชั้น|สี่|ห้อง|กลาง",
+          "actual": "อะ|พาร์|ต|เมนต์|ชั้น|สี่|ห้อง|กลาง",
+          "extra": [
+            6
+          ],
+          "missing": [],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "address_format-22",
+          "category": "address_format",
+          "text": "ที่อยู่เต็มส่งให้ในข้อความก่อนหน้า",
+          "expected": "ที่|อยู่|เต็ม|ส่ง|ให้|ใน|ข้อ|ความ|ก่อน|หน้า",
+          "actual": "ที่|อยู่|เต็ม|ส่ง|ให้|ใน|ข้อค|วาม|ก่อน|หน้า",
+          "extra": [
+            23
+          ],
+          "missing": [
+            22
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "address_format-24",
+          "category": "address_format",
+          "text": "บ้านอยู่บนถนนเลียบคลอง",
+          "expected": "บ้าน|อยู่|บน|ถ|นน|เลียบ|คลอง",
+          "actual": "บ้าน|อยู่บ|นถ|นน|เลียบ|คลอง",
+          "extra": [
+            9
+          ],
+          "missing": [
+            8,
+            10
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "address_format-30",
+          "category": "address_format",
+          "text": "ชื่อหน้ากล่องใช้ชื่อเล่นแทนชื่อจริง",
+          "expected": "ชื่อ|หน้า|กล่อง|ใช้|ชื่อ|เล่น|แทน|ชื่อ|จริง",
+          "actual": "ชื่อ|หน้าก|ล่อง|ใช้|ชื่อ|เล่น|แทน|ชื่อ|จริง",
+          "extra": [
+            9
+          ],
+          "missing": [
+            8
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "carrier_handling-08",
+          "category": "carrier_handling",
+          "text": "อย่าคว่ำกล่องมีของเหลวอยู่ข้างใน",
+          "expected": "อย่า|คว่ำ|กล่อง|มี|ของ|เหลว|อยู่|ข้าง|ใน",
+          "actual": "อย่าค|ว่ำ|กล่อง|มี|ของ|เหล|วอ|ยู่|ข้าง|ใน",
+          "extra": [
+            5,
+            21,
+            23
+          ],
+          "missing": [
+            4,
+            22
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "carrier_handling-09",
+          "category": "carrier_handling",
+          "text": "ขอแปะป้ายระวังแตกหน้ากล่อง",
+          "expected": "ขอ|แปะ|ป้าย|ระ|วัง|แตก|หน้า|กล่อง",
+          "actual": "ขอ|แปะ|ป้าย|ระ|วัง|แตก|หน้าก|ล่อง",
+          "extra": [
+            22
+          ],
+          "missing": [
+            21
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "carrier_handling-10",
+          "category": "carrier_handling",
+          "text": "ของต้องแช่เย็นตลอดทาง",
+          "expected": "ของ|ต้อง|แช่|เย็น|ต|ลอด|ทาง",
+          "actual": "ของ|ต้อง|แช่|เย็น|ตล|อด|ทาง",
+          "extra": [
+            16
+          ],
+          "missing": [
+            15
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "carrier_handling-17",
+          "category": "carrier_handling",
+          "text": "ชิ้นนี้กลัวงออย่าพับนะ",
+          "expected": "ชิ้น|นี้|กลัว|งอ|อย่า|พับ|นะ",
+          "actual": "ชิ้น|นี้ก|ลัว|งอ|อย่า|พับ|นะ",
+          "extra": [
+            8
+          ],
+          "missing": [
+            7
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "carrier_handling-20",
+          "category": "carrier_handling",
+          "text": "ถ้ากล่องบุบขอดูรูปก่อนเปิด",
+          "expected": "ถ้า|กล่อง|บุบ|ขอ|ดู|รูป|ก่อน|เปิด",
+          "actual": "ถ้าก|ล่อง|บุบ|ขอ|ดู|รูป|ก่อน|เปิด",
+          "extra": [
+            4
+          ],
+          "missing": [
+            3
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "carrier_handling-23",
+          "category": "carrier_handling",
+          "text": "ช่วยเขียนชื่อหน้ากล่องให้ชัด",
+          "expected": "ช่วย|เขียน|ชื่อ|หน้า|กล่อง|ให้|ชัด",
+          "actual": "ช่วย|เขียน|ชื่อ|หน้าก|ล่อง|ให้|ชัด",
+          "extra": [
+            18
+          ],
+          "missing": [
+            17
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "payment-06",
+          "category": "payment",
+          "text": "ยอดหน้ากล่องผิดจากที่ตกลงไว้",
+          "expected": "ยอด|หน้า|กล่อง|ผิด|จาก|ที่|ตก|ลง|ไว้",
+          "actual": "ยอด|หน้าก|ล่อง|ผิด|จาก|ที่ต|กลง|ไว้",
+          "extra": [
+            8,
+            22
+          ],
+          "missing": [
+            7,
+            21,
+            23
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "payment-17",
+          "category": "payment",
+          "text": "ค่าส่งคิดตามน้ำหนักหรือเปล่า",
+          "expected": "ค่า|ส่ง|คิด|ตาม|น้ำ|หนัก|หรือ|เปล่า",
+          "actual": "ค่า|ส่ง|คิด|ตาม|น้ำ|หนัก|หรือ|เป|ล่า",
+          "extra": [
+            25
+          ],
+          "missing": [],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "payment-19",
+          "category": "payment",
+          "text": "มีค่าบริการเพิ่มไหม",
+          "expected": "มี|ค่า|บ|ริ|การ|เพิ่ม|ไหม",
+          "actual": "มี|ค่าบ|ริ|การ|เพิ่ม|ไหม",
+          "extra": [],
+          "missing": [
+            5
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "payment-20",
+          "category": "payment",
+          "text": "ส่งฟรีหรือต้องจ่ายอีกที",
+          "expected": "ส่ง|ฟรี|หรือ|ต้อง|จ่าย|อีก|ที",
+          "actual": "ส่|งฟ|รี|หรือ|ต้อง|จ่าย|อีก|ที",
+          "extra": [
+            2,
+            4
+          ],
+          "missing": [
+            3
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "change_multi-15",
+          "category": "change_multi",
+          "text": "สองชิ้นนี้ขอแยกชื่อหน้ากล่อง",
+          "expected": "สอง|ชิ้น|นี้|ขอ|แยก|ชื่อ|หน้า|กล่อง",
+          "actual": "สอง|ชิ้น|นี้|ขอ|แยก|ชื่อ|หน้าก|ล่อง",
+          "extra": [
+            24
+          ],
+          "missing": [
+            23
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "buyer_chat-01",
+          "category": "buyer_chat",
+          "text": "ของจะมาถึงวันไหนเหรอ",
+          "expected": "ของ|จะ|มา|ถึง|วัน|ไหน|เหรอ",
+          "actual": "ของ|จะ|มา|ถึง|วัน|ไหน|เห|รอ",
+          "extra": [
+            18
+          ],
+          "missing": [],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "buyer_chat-08",
+          "category": "buyer_chat",
+          "text": "ขอดูรูปสินค้าจริงก่อน",
+          "expected": "ขอ|ดู|รูป|สิน|ค้า|จริง|ก่อน",
+          "actual": "ขอ|ดู|รูป|สิน|ค้าจ|ริง|ก่อน",
+          "extra": [
+            14
+          ],
+          "missing": [
+            13
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "buyer_chat-09",
+          "category": "buyer_chat",
+          "text": "สีนี้ยังมีของเหลือหรือเปล่า",
+          "expected": "สี|นี้|ยัง|มี|ของ|เหลือ|หรือ|เปล่า",
+          "actual": "สี|นี้|ยัง|มี|ของ|เหลือ|หรือ|เป|ล่า",
+          "extra": [
+            24
+          ],
+          "missing": [],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "buyer_chat-27",
+          "category": "buyer_chat",
+          "text": "ส่งผิดบ้านหรือเปล่าครับ",
+          "expected": "ส่ง|ผิด|บ้าน|หรือ|เปล่า|ครับ",
+          "actual": "ส่ง|ผิด|บ้าน|หรือ|เป|ล่าค|รับ",
+          "extra": [
+            16,
+            20
+          ],
+          "missing": [
+            19
+          ],
+          "unknown": 0,
+          "lossless": true
+        }
+      ],
+      "unknownRows": [
+        {
+          "id": "payment-29",
+          "text": "คนรับจะจ่ายเฉพาะค่าส่ง",
+          "unknown": [
+            {
+              "text": "พาะ",
+              "start": 13,
+              "end": 16,
+              "kind": "unknown",
+              "analysis": null
+            }
+          ]
+        }
+      ]
+    },
+    "current": {
+      "all": {
+        "records": 270,
+        "exact": 255,
+        "recognizedExact": 254,
+        "tp": 1909,
+        "fp": 17,
+        "fn": 18,
+        "unknown": 1,
+        "lossless": 270,
+        "exactRate": 0.9444444444444444,
+        "precision": 0.9911734164070612,
+        "recall": 0.9906590555267255,
+        "f1": 0.9909161692187906
+      },
+      "categories": {
+        "contact": {
+          "records": 30,
+          "exact": 29,
+          "recognizedExact": 29,
+          "tp": 231,
+          "fp": 1,
+          "fn": 1,
+          "unknown": 0,
+          "lossless": 30,
+          "exactRate": 0.9666666666666667,
+          "precision": 0.9956896551724138,
+          "recall": 0.9956896551724138,
+          "f1": 0.9956896551724138
+        },
+        "leave_parcel": {
+          "records": 30,
+          "exact": 29,
+          "recognizedExact": 29,
+          "tp": 218,
+          "fp": 1,
+          "fn": 1,
+          "unknown": 0,
+          "lossless": 30,
+          "exactRate": 0.9666666666666667,
+          "precision": 0.9954337899543378,
+          "recall": 0.9954337899543378,
+          "f1": 0.9954337899543378
+        },
+        "delivery_time": {
+          "records": 30,
+          "exact": 28,
+          "recognizedExact": 28,
+          "tp": 216,
+          "fp": 4,
+          "fn": 4,
+          "unknown": 0,
+          "lossless": 30,
+          "exactRate": 0.9333333333333333,
+          "precision": 0.9818181818181818,
+          "recall": 0.9818181818181818,
+          "f1": 0.9818181818181818
+        },
+        "landmark": {
+          "records": 30,
+          "exact": 25,
+          "recognizedExact": 25,
+          "tp": 215,
+          "fp": 5,
+          "fn": 5,
+          "unknown": 0,
+          "lossless": 30,
+          "exactRate": 0.8333333333333334,
+          "precision": 0.9772727272727273,
+          "recall": 0.9772727272727273,
+          "f1": 0.9772727272727273
+        },
+        "address_format": {
+          "records": 30,
+          "exact": 27,
+          "recognizedExact": 27,
+          "tp": 166,
+          "fp": 3,
+          "fn": 3,
+          "unknown": 0,
+          "lossless": 30,
+          "exactRate": 0.9,
+          "precision": 0.9822485207100592,
+          "recall": 0.9822485207100592,
+          "f1": 0.9822485207100592
+        },
+        "carrier_handling": {
+          "records": 30,
+          "exact": 30,
+          "recognizedExact": 30,
+          "tp": 213,
+          "fp": 0,
+          "fn": 0,
+          "unknown": 0,
+          "lossless": 30,
+          "exactRate": 1,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "payment": {
+          "records": 30,
+          "exact": 27,
+          "recognizedExact": 26,
+          "tp": 201,
+          "fp": 3,
+          "fn": 4,
+          "unknown": 1,
+          "lossless": 30,
+          "exactRate": 0.9,
+          "precision": 0.9852941176470589,
+          "recall": 0.9804878048780488,
+          "f1": 0.9828850855745721
+        },
+        "change_multi": {
+          "records": 30,
+          "exact": 30,
+          "recognizedExact": 30,
+          "tp": 236,
+          "fp": 0,
+          "fn": 0,
+          "unknown": 0,
+          "lossless": 30,
+          "exactRate": 1,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "buyer_chat": {
+          "records": 30,
+          "exact": 30,
+          "recognizedExact": 30,
+          "tp": 213,
+          "fp": 0,
+          "fn": 0,
+          "unknown": 0,
+          "lossless": 30,
+          "exactRate": 1,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "timing": {
+        "samples": 2700,
+        "medianMs": 0.0719569999999976,
+        "p95Ms": 0.16815900000005968
+      },
+      "failures": [
+        {
+          "id": "contact-29",
+          "category": "contact",
+          "text": "ช่วยบอกพนักงานว่าอย่ากดกริ่งแรง",
+          "expected": "ช่วย|บอก|พ|นัก|งาน|ว่า|อย่า|กด|กริ่ง|แรง",
+          "actual": "ช่วย|บอ|กพ|นัก|งาน|ว่า|อย่า|กด|กริ่ง|แรง",
+          "extra": [
+            6
+          ],
+          "missing": [
+            7
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "leave_parcel-16",
+          "category": "leave_parcel",
+          "text": "มีกล่องรับของอยู่ข้างรั้ว",
+          "expected": "มี|กล่อง|รับ|ของ|อยู่|ข้าง|รั้ว",
+          "actual": "มีก|ล่อง|รับ|ของ|อยู่|ข้าง|รั้ว",
+          "extra": [
+            3
+          ],
+          "missing": [
+            2
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "delivery_time-04",
+          "category": "delivery_time",
+          "text": "หลังเที่ยงถึงบ่ายสามมีคนอยู่",
+          "expected": "หลัง|เที่ยง|ถึง|บ่าย|สาม|มี|คน|อยู่",
+          "actual": "หลัง|เที่ยง|ถึง|บ่าย|สาม|มีค|นอ|ยู่",
+          "extra": [
+            23,
+            25
+          ],
+          "missing": [
+            22,
+            24
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "delivery_time-17",
+          "category": "delivery_time",
+          "text": "วันหยุดยาวบ้านไม่มีคนอยู่",
+          "expected": "วัน|หยุด|ยาว|บ้าน|ไม่|มี|คน|อยู่",
+          "actual": "วัน|หยุด|ยาว|บ้าน|ไม่|มีค|นอ|ยู่",
+          "extra": [
+            20,
+            22
+          ],
+          "missing": [
+            19,
+            21
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "landmark-04",
+          "category": "landmark",
+          "text": "มีประตูเหล็กสีเทาอยู่หน้าบ้าน",
+          "expected": "มี|ประ|ตู|เหล็ก|สี|เทา|อยู่|หน้า|บ้าน",
+          "actual": "มีป|ระ|ตู|เหล็ก|สี|เทา|อยู่|หน้า|บ้าน",
+          "extra": [
+            3
+          ],
+          "missing": [
+            2
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "landmark-06",
+          "category": "landmark",
+          "text": "ทางเข้าตรงข้ามโรงพยาบาล",
+          "expected": "ทาง|เข้า|ตรง|ข้าม|โรง|พ|ยา|บาล",
+          "actual": "ทาง|เข้า|ตรง|ข้าม|โร|งพ|ยา|บาล",
+          "extra": [
+            16
+          ],
+          "missing": [
+            17
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "landmark-09",
+          "category": "landmark",
+          "text": "รั้วสีฟ้าอยู่ฝั่งขวาของถนน",
+          "expected": "รั้ว|สี|ฟ้า|อยู่|ฝั่ง|ขวา|ของ|ถ|นน",
+          "actual": "รั้ว|สี|ฟ้า|อยู่|ฝั่ง|ขวา|ขอ|งถ|นน",
+          "extra": [
+            22
+          ],
+          "missing": [
+            23
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "landmark-11",
+          "category": "landmark",
+          "text": "ร้านอยู่ติดริมถนนไม่ต้องเข้าซอย",
+          "expected": "ร้าน|อยู่|ติด|ริม|ถ|นน|ไม่|ต้อง|เข้า|ซอย",
+          "actual": "ร้าน|อยู่|ติด|ริ|มถ|นน|ไม่|ต้อง|เข้า|ซอย",
+          "extra": [
+            13
+          ],
+          "missing": [
+            14
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "landmark-19",
+          "category": "landmark",
+          "text": "สังเกตรั้วไม้หลังบ้านสีน้ำตาล",
+          "expected": "สัง|เกต|รั้ว|ไม้|หลัง|บ้าน|สี|น้ำ|ตาล",
+          "actual": "สัง|เก|ตรั้ว|ไม้|หลัง|บ้าน|สี|น้ำ|ตาล",
+          "extra": [
+            5
+          ],
+          "missing": [
+            6
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "address_format-08",
+          "category": "address_format",
+          "text": "ตึกแถวห้องที่ 6 ริมถนนใหญ่",
+          "expected": "ตึก|แถว|ห้อง|ที่ 6 |ริม|ถ|นน|ใหญ่",
+          "actual": "ตึก|แถว|ห้อง|ที่| 6 |ริ|มถ|นน|ใหญ่",
+          "extra": [
+            18
+          ],
+          "missing": [
+            19
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "address_format-20",
+          "category": "address_format",
+          "text": "อะพาร์ตเมนต์ชั้นสี่ห้องกลาง",
+          "expected": "อะ|พาร์ต|เมนต์|ชั้น|สี่|ห้อง|กลาง",
+          "actual": "อะ|พาร์|ต|เมนต์|ชั้น|สี่|ห้อง|กลาง",
+          "extra": [
+            6
+          ],
+          "missing": [],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "address_format-24",
+          "category": "address_format",
+          "text": "บ้านอยู่บนถนนเลียบคลอง",
+          "expected": "บ้าน|อยู่|บน|ถ|นน|เลียบ|คลอง",
+          "actual": "บ้าน|อยู่บ|นถ|นน|เลียบ|คลอง",
+          "extra": [
+            9
+          ],
+          "missing": [
+            8,
+            10
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "payment-06",
+          "category": "payment",
+          "text": "ยอดหน้ากล่องผิดจากที่ตกลงไว้",
+          "expected": "ยอด|หน้า|กล่อง|ผิด|จาก|ที่|ตก|ลง|ไว้",
+          "actual": "ยอด|หน้า|กล่อง|ผิด|จาก|ที่ต|กลง|ไว้",
+          "extra": [
+            22
+          ],
+          "missing": [
+            21,
+            23
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "payment-19",
+          "category": "payment",
+          "text": "มีค่าบริการเพิ่มไหม",
+          "expected": "มี|ค่า|บ|ริ|การ|เพิ่ม|ไหม",
+          "actual": "มี|ค่าบ|ริ|การ|เพิ่ม|ไหม",
+          "extra": [],
+          "missing": [
+            5
+          ],
+          "unknown": 0,
+          "lossless": true
+        },
+        {
+          "id": "payment-20",
+          "category": "payment",
+          "text": "ส่งฟรีหรือต้องจ่ายอีกที",
+          "expected": "ส่ง|ฟรี|หรือ|ต้อง|จ่าย|อีก|ที",
+          "actual": "ส่|งฟ|รี|หรือ|ต้อง|จ่าย|อีก|ที",
+          "extra": [
+            2,
+            4
+          ],
+          "missing": [
+            3
+          ],
+          "unknown": 0,
+          "lossless": true
+        }
+      ],
+      "unknownRows": [
+        {
+          "id": "payment-29",
+          "text": "คนรับจะจ่ายเฉพาะค่าส่ง",
+          "unknown": [
+            {
+              "text": "พาะ",
+              "start": 13,
+              "end": 16,
+              "kind": "unknown",
+              "analysis": null
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

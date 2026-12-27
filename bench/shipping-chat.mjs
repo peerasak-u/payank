@@ -4,8 +4,8 @@ import { createHash } from "node:crypto";
 import { pathToFileURL } from "node:url";
 import { resolve } from "node:path";
 import * as current from "../dist/index.js";
-const args=process.argv.slice(2), full=args.includes("--full");
-const dataset=full?"shipping-full-30":"shipping-chat-270";
+const args=process.argv.slice(2), full=args.includes("--full"), round3=args.includes("--round3"),sealed=args.includes("--sealed");
+const dataset=sealed?"round3-sealed-60":round3?"round3-holdout-100":full?"shipping-full-30":"shipping-chat-270";
 const input = fs.readFileSync(new URL("./"+dataset+".json",import.meta.url));
 const data = JSON.parse(input);
 const Thai = /[ก-ฮะ-ฺเ-ไๅ็-๎]/u;
@@ -28,7 +28,7 @@ function finish(s){
  const precision=s.tp/(s.tp+s.fp||1),recall=s.tp/(s.tp+s.fn||1);
  return {...s,exactRate:s.exact/s.records,precision,recall,f1:2*precision*recall/(precision+recall||1)};
 }
-const expectedCount=full?30:270;
+const expectedCount=sealed?60:round3?100:full?30:270;
 if(data.length!==expectedCount||new Set(data.map(r=>r.id)).size!==expectedCount||new Set(data.map(r=>r.text)).size!==expectedCount)throw Error("Unexpected unique row count");
 for(const row of data){
  if(row.syllables.join("")!==row.text)throw Error("Invalid reference "+row.id);

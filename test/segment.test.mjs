@@ -76,8 +76,8 @@ test("recognized onset clusters compete with spurious boundaries",()=>{
 });
 test("global span penalty is tunable; default preserves lossless offsets",()=>{
  const text="บ้านอยู่ตรงข้ามร้านขายยา";
- assert.deepEqual(tokenize(text),tokenize(text,{spanPenalty:5}));
- assert.ok(tokenize(text,{spanPenalty:2}).length>tokenize(text,{spanPenalty:5}).length);
+ assert.deepEqual(tokenize(text),tokenize(text,{spanPenalty:6.5}));
+ assert.ok(tokenize(text,{spanPenalty:2}).length>tokenize(text,{spanPenalty:6.5}).length);
  for(const spanPenalty of [0,2,5,7,24]){
   const raw="📦 "+text+" 12/34";
   const spans=segment(raw,{spanPenalty});
@@ -92,4 +92,9 @@ test("global span penalty is tunable; default preserves lossless offsets",()=>{
 test("new realistic chat development corpus",()=>{
  const rows=JSON.parse(fs.readFileSync(new URL("../bench/tuning-chat.json",import.meta.url)));
  for(const row of rows)assert.deepEqual(tokenize(row.text),row.syllables,row.text);
+});
+
+// General scoring improvements, not word-list exceptions.
+test("balance coda attachment and following onsets",()=>{
+ for(const [input,gold] of [["หน้ากล่อง",["หน้า","กล่อง"]],["ข้อความ",["ข้อ","ความ"]],["หรือเปล่า",["หรือ","เปล่า"]]])assert.deepEqual(tokenize(input),gold);
 });

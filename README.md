@@ -51,7 +51,7 @@ the address or note parser will improve.
 
 ### Optional span-length preference
 
-`tokenize(text, { spanPenalty: 5 })` is the default global scoring.
+`tokenize(text, { spanPenalty: 6.5 })` is the default global scoring.
 A smaller penalty favors extra plausible syllable boundaries; a larger one
 favors fewer. This is a score tradeoff, not a maximum word length, and not a
 monotonic guarantee for individual spans. Valid range 0–24; the local
@@ -63,3 +63,8 @@ A further [300-message shipping-chat benchmark](docs/SHIPPING-BENCHMARK-2026-12-
 evaluates realistic synthetic notes and multi-line shipping messages,
 including per-category results and all boundary errors, without tuning
 the scorer on these data.
+
+The [third structural calibration round](docs/TUNING-ROUND3-2026-12-27.md)
+now selects a 6.5 default penalty and tiny grammar-score adjustments
+using development-only search with regression constraints. Two further
+synthetic evaluation sets and the external proxy are measured separately.
