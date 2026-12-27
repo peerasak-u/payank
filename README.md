@@ -73,3 +73,9 @@ The [silent trailing vowel experiment](docs/SILENT-VOWEL-2026-12-27.md)
 adds a competing grammar candidate for spellings such as ภูมิ and ญาติ,
 without a dictionary. The conservative scorer preserves ordinary two-syllable
 contrasts, but does not resolve every loanword or compound pronunciation.
+
+A [fresh 400-record evaluation](docs/EXPANDED-HOLDOUT-2026-12-27.md)
+measures the frozen scorer on 200 newly authored delivery/e-commerce
+messages and 200 deterministically sampled independent news passages.
+The results expose remaining coda/onset boundary errors; no scoring
+changes were made on this holdout.
