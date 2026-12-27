@@ -50,7 +50,7 @@ export const FRAMES: readonly VowelFrame[] = [
 /** Familiar onset clusters, including ห นำ and conventional written clusters.
  * Oblique multi-syllabic clusters (e.g. สน, ขน) are not collapsed here.
  */
-const INITIAL_PAIR = /^(?:[กขคตปพ]ร|[กขคปพ]ล|[กขค]ว|ห[งญนมยรลว]|อย|ทร|[จซศส]ร)$/u;
+export const INITIAL_PAIR = /^(?:[กขคตปพ]ร|[กขคปพ]ล|[กขค]ว|ห[งญนมยรลว]|อย|ทร|[จซศส]ร)$/u;
 const CONSONANT = /[ก-ฮ]/u;
 const FINAL = "(?:ตร|ทร|ชร|รถ|หม|[กขคฆงจชซฎฏฐฑฒณดตถทธนบปผฝพฟภมยรลวศษสฬญ])";
 const SILENT = "[ก-ฮ]{1,2}[ิุ]?์";

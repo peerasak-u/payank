@@ -1,4 +1,4 @@
-import { candidates, analyzeSyllable, THAI_SPELLING, ATTACHED_MARK, LEADING, type Candidate, type SyllableAnalysis } from "./phonology.js";
+import { candidates, analyzeSyllable, THAI_SPELLING, ATTACHED_MARK, LEADING, INITIAL_PAIR, type Candidate, type SyllableAnalysis } from "./phonology.js";
 export { analyzeSyllable, FRAMES } from "./phonology.js";
 export type { SyllableAnalysis, VowelFrame } from "./phonology.js";
 export type Kind="syllable"|"unknown"|"other";
@@ -29,6 +29,22 @@ function span(text:string,start:number,end:number,c:Candidate|null):SyllableSpan
   const {score:_score,end:_end,...analysis}=c;
   return {text:text.slice(start,end),start,end,kind:"syllable",analysis};
 }
+/** Local boundary priors applied only by global decoding; no added grammar edges. */
+function boundaryScore(text:string,c:Candidate):number {
+  const implicit=c.rule.startsWith("สระแฝง");
+  let score=!implicit&&c.onset.length===2?.5:0;
+  if(c.rule==="สระแฝง-ปิด"){
+    if(/^[งญณฬ]$/u.test(c.onset))score-=1;
+    if(!c.silent&&/^[ขฆฎฏฐฑฒณถธผฝฟภศษฬญ]$/u.test(c.coda??""))score-=1;
+  }
+  if(!c.coda||c.coda.length!==1||c.silent)return score;
+  const a=text[c.end]??"",b=text[c.end+1]??"";
+  // Do not steal the first consonant of a cluster with a written vowel.
+  if(INITIAL_PAIR.test(c.coda+a)&&/[ะัิีึืุู็]/u.test(b))score-=1;
+  // Keep an ordinary coda before the unpaired consonants of the next unit.
+  if(!implicit&&/^[กดบงนมยวรล]$/u.test(c.coda)&&/[ก-ฮ]/u.test(a)&&/[ก-ฮ]/u.test(b)&&!INITIAL_PAIR.test(a+b))score+=.5;
+  return score;
+}
 function thaiRun(text:string,base:number,strategy:"global"|"greedy",spanPenalty:number):SyllableSpan[]{
   const n=text.length;
   const scores=new Float64Array(n+1).fill(-Infinity);scores[n]=0;
@@ -41,7 +57,7 @@ function thaiRun(text:string,base:number,strategy:"global"|"greedy",spanPenalty:
     scores[i]=UNKNOWN_COST+scores[fallback]!;
     next[i]=fallback;
     for(const c of candidates(text,i)){
-      const value=c.score-spanPenalty+(strategy==="global"?scores[c.end]!:0);
+      const value=c.score-spanPenalty+(strategy==="global"?boundaryScore(text,c)+scores[c.end]!:0);
       const best=choice[i];
       const prev=strategy==="global"?scores[i]!:best?best.score-spanPenalty:-Infinity;
       if(value>prev || (value===prev&&c.end<next[i]!)){

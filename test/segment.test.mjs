@@ -118,3 +118,21 @@ test("silent trailing vowels compete as structural candidates, not dictionary en
   assert.equal(a.coda,"ม");assert.equal(a.silent,"ิ");
   assert.equal(analyzeSyllable("ธาตุ").silent,"ุ");
 });
+
+test("global scoring protects marked onsets and ordinary codas across boundaries",()=>{
+  const pairs=[
+    ["มีประตูกระจก",["มี","ประ","ตู","กระ","จก"]],
+    ["ตีกลับ",["ตี","กลับ"]],
+    ["มีกลิ่น",["มี","กลิ่น"]],
+    ["ถุงขนม",["ถุง","ข","นม"]],
+    ["ข้างห้องสมุด",["ข้าง","ห้อง","ส","มุด"]],
+    ["จากถนน",["จาก","ถ","นน"]],
+    ["ถ้าไม่อยู่ฝากร้าน",["ถ้า","ไม่","อยู่","ฝาก","ร้าน"]],
+    ["มีคน",["มี","คน"]],
+    ["อุณหภูมิลดฮวบ",["อุณ","ห","ภูมิ","ลด","ฮวบ"]]
+  ];
+  for(const [text,expected] of pairs){
+    assert.deepEqual(tokenize(text),expected,text);
+    assert.equal(segment(text).map(s=>s.text).join(""),text);
+  }
+});

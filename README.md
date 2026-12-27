@@ -79,3 +79,8 @@ measures the frozen scorer on 200 newly authored delivery/e-commerce
 messages and 200 deterministically sampled independent news passages.
 The results expose remaining coda/onset boundary errors; no scoring
 changes were made on this holdout.
+
+[Round 6 boundary tuning](docs/BOUNDARY-TUNING-2026-12-27.md) adds five
+small local structural score adjustments to the global decoder. The fresh
+shipping holdout improves 63 → 77/100 exact, with a small general-news
+trade-off. The grammar and runtime dependency count are unchanged.
