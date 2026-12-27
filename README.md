@@ -58,3 +58,8 @@ monotonic guarantee for individual spans. Valid range 0–24; the local
 `strategy: "greedy"` ablation is unaffected by this preference.
 
 See [the tuning evaluation](docs/TUNING-2026-12-27.md) for measured gains and residual errors.
+
+A further [300-message shipping-chat benchmark](docs/SHIPPING-BENCHMARK-2026-12-27.md)
+evaluates realistic synthetic notes and multi-line shipping messages,
+including per-category results and all boundary errors, without tuning
+the scorer on these data.
