@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Dictionary-free Thai orthographic syllable segmentation",
+  "description": "Tiny grammar-first Thai orthographic syllable segmentation",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",

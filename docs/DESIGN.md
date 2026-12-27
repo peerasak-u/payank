@@ -43,7 +43,7 @@ coda. Use a backward dynamic program to maximize total structural evidence
 minus a per-span cost. Deterministic ties favor a shorter span. A greedy mode
 using identical candidate frames is a benchmark ablation. Since maximum
 candidate length and grammar size are fixed, the number of positions and
-memory are linear in input length. No lookup of words or syllables.
+memory are linear in input length. Rule-only decoding performs no lookup.
 
 ## Limitations / future work
 
@@ -53,8 +53,8 @@ meaning or pronunciation. Never use its segmentation as a destructive
 preprocessing step in Jaana. Keep the raw character stream and test adding
 boundary flags, span lengths and shape categories; measure note and address
 accuracy, size and p95 with and without the feature. If context is necessary,
-a tiny learned boundary scorer is a later experiment, not part of this
-migration.
+a tiny learned boundary scorer can help select existing candidates. The
+round 7 prior is documented below.
 
 Independent related work:
 - [Thai orthography notes](https://r12a.github.io/scripts/thai/th.html)
@@ -83,3 +83,15 @@ Written-tone closed candidates with explicit vowels incur one point of
 penalty: this balances structurally possible but often misleading coda
 attachments with the competing next onset. This is not a hard prohibition
 on closed syllables with tone marks; no word lookup is introduced.
+
+## Optional learned spelling prior (round 7)
+
+The default global score now adds a signed, learned half-point weight for
+64 exact candidate spellings. Unknown spellings contribute zero; the table
+never creates a candidate or overrides the dynamic program. Its entries
+are syllable spellings, not words, and include both positive and negative
+weights. `lexicon: false` gives identical round 6 decoding; greedy and
+single-spelling analysis never use the prior. The data is bundled even when
+the option is disabled. Training is offline and no inference model is
+loaded. See [the experiment](LEXICON-2026-12-27.md) for reproduction and
+remaining errors.

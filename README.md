@@ -1,6 +1,6 @@
 # Payank · พยางค์
 
-A dictionary-free Thai **orthographic syllable** segmenter and spelling
+A tiny, grammar-first Thai **orthographic syllable** segmenter and spelling
 analyzer. The original 2015 browser demo analyzed individual spellings for
 vowels, consonants and Thai verse; this branch preserves it unchanged and
 adds a typed, standalone implementation derived from the same vowel-centered
@@ -30,7 +30,9 @@ analyzeSyllable("เก็บ");       // onset ก, vowel เอะ-ปิด, 
 syllableBoundaries("ฝากไว้");   // [3, 6] — useful for character-level models
 ```
 
-- No runtime dependency, dictionary, model, remote request or DOM.
+- No runtime dependency, full word dictionary, remote request or DOM.
+- Optional tiny learned spelling prior (64 entries, enabled by default).
+  `tokenize(text, { lexicon: false })` restores the rule-only decoder.
 - The compiled ES modules work in Node and can be imported by a browser or
   bundled into an edge runtime. Development needs TypeScript only.
 - Unknown Thai spellings and other text stay visible; joining tokens
@@ -84,3 +86,9 @@ changes were made on this holdout.
 small local structural score adjustments to the global decoder. The fresh
 shipping holdout improves 63 → 77/100 exact, with a small general-news
 trade-off. The grammar and runtime dependency count are unchanged.
+
+[Round 7 lexical calibration](docs/LEXICON-2026-12-27.md) keeps grammar
+as the candidate generator and adds a 64-entry soft spelling prior. It
+compares eight sizes on development data, protects 71 core cases, and
+reports two fresh shipping sets and independent news subsets. No word
+dictionary or language model is required.

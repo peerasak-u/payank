@@ -136,3 +136,19 @@ test("global scoring protects marked onsets and ordinary codas across boundaries
     assert.equal(segment(text).map(s=>s.text).join(""),text);
   }
 });
+
+test("tiny spelling priors resolve common ambiguous boundaries without forcing grammar",()=>{
+  for(const [text,gold] of [
+    ["รอรถ",["รอ","รถ"]],["ถ้ารถ",["ถ้า","รถ"]],["เหตุ",["เหตุ"]],
+    ["ดูนก",["ดู","นก"]],["มีประตูกระจก",["มี","ประ","ตู","กระ","จก"]]
+  ])assert.deepEqual(tokenize(text),gold,text);
+  assert.deepEqual(tokenize("รอรถ",{lexicon:false}),["รอรถ"]);
+  assert.deepEqual(tokenize("ถ้ารถ",{lexicon:false}),["ถ้ารถ"]);
+  assert.deepEqual(tokenize("เหตุ",{lexicon:false}),["เห","ตุ"]);
+  for(const text of ["รอรถ","📦 รอรถ 12/34","อุณหภูมิ","มีประตูกระจก","่่เ"]){
+    assert.deepEqual(segment(text,{strategy:"greedy"}),segment(text,{strategy:"greedy",lexicon:false}));
+    const spans=segment(text,{lexicon:true});
+    assert.ok(spans.every(s=>s.kind!=="syllable"||analyzeSyllable(s.text)!==null));
+    assert.equal(spans.map(s=>s.text).join(""),text);
+  }
+});
