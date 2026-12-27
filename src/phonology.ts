@@ -102,8 +102,24 @@ export function candidates(text: string, start: number): Candidate[] {
     if (!m) continue;
     const end=c.regex.lastIndex;
     // A tone/vowel/cancellation mark must stay with its base. Do not consume
-    // the onset of an explicitly marked following syllable as a coda.
-    if (ATTACHED_MARK.test(text[end]??"")) continue;
+    // the onset of an explicitly marked following syllable as a coda,
+    // except as a competing silent-vowel spelling candidate.
+    if (ATTACHED_MARK.test(text[end]??"")) {
+      const g=m.groups!;
+      const mark=text[end];
+      if (!c.frame.id.startsWith("สระแฝง") && g.coda && !g.silent && !/[่้๊๋]/u.test(m[0]) && (mark==="ิ" || mark==="ุ") &&
+          !ATTACHED_MARK.test(text[end+1]??"")) {
+        // Compete with the normal split. Required codas and rarer Indic
+        // spellings provide structural evidence, not pronunciation proof.
+        const learned=/[ญฎฏฐฑฒณธภศษฬ]/u;
+        const next=end+1;
+        const bonus=(c.frame.coda==="required"?-5:/[ตทถ]/u.test(g.coda)?-6:-8)
+          +(learned.test(g.onset!)?8:0)
+          -(learned.test(text[next]??"")||INITIAL_PAIR.test(text.slice(next,next+2))?4:0);
+        result.push({end:end+1,score:c.score+bonus,onset:g.onset!,vowel:c.frame.id,coda:g.coda,tone:null,silent:mark,rule:c.frame.id});
+      }
+      continue;
+    }
     if (text[end]==="ำ") continue;
     const g=m.groups!;
     const tone=m[0].match(/[่้๊๋]/u)?.[0]??null;

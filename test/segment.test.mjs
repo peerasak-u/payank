@@ -98,3 +98,23 @@ test("new realistic chat development corpus",()=>{
 test("balance coda attachment and following onsets",()=>{
  for(const [input,gold] of [["หน้ากล่อง",["หน้า","กล่อง"]],["ข้อความ",["ข้อ","ความ"]],["หรือเปล่า",["หรือ","เปล่า"]]])assert.deepEqual(tokenize(input),gold);
 });
+
+test("silent trailing vowels compete as structural candidates, not dictionary entries",()=>{
+  const cases=[
+    ["อุณหภูมิ",["อุณ","ห","ภูมิ"]],
+    ["ลุ้นอุณหภูมิลดฮวบ",["ลุ้น","อุณ","ห","ภูมิ","ลด","ฮวบ"]],
+    ["ภูมิใจ",["ภูมิ","ใจ"]],
+    ["ภูมิศาสตร์",["ภู","มิ","ศาสตร์"]],
+    ["ญาติ",["ญาติ"]],
+    ["ธาตุ",["ธาตุ"]],
+    ["อนุมัติ",["อ","นุ","มัติ"]],
+    ["หมาดุ",["หมา","ดุ"]],
+    ["มาดิ",["มา","ดิ"]],
+    ["ดูสิ",["ดู","สิ"]],
+    ["สาธุ",["สา","ธุ"]],
+  ];
+  for(const [text,tokens] of cases)assert.deepEqual(tokenize(text),tokens,text);
+  const a=analyzeSyllable("ภูมิ");
+  assert.equal(a.coda,"ม");assert.equal(a.silent,"ิ");
+  assert.equal(analyzeSyllable("ธาตุ").silent,"ุ");
+});

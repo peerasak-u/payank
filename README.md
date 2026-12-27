@@ -68,3 +68,8 @@ The [third structural calibration round](docs/TUNING-ROUND3-2026-12-27.md)
 now selects a 6.5 default penalty and tiny grammar-score adjustments
 using development-only search with regression constraints. Two further
 synthetic evaluation sets and the external proxy are measured separately.
+
+The [silent trailing vowel experiment](docs/SILENT-VOWEL-2026-12-27.md)
+adds a competing grammar candidate for spellings such as ภูมิ and ญาติ,
+without a dictionary. The conservative scorer preserves ordinary two-syllable
+contrasts, but does not resolve every loanword or compound pronunciation.
