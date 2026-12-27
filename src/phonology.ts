@@ -103,7 +103,9 @@ export function candidates(text: string, start: number): Candidate[] {
     if (text[end]==="ำ") continue;
     const g=m.groups!;
     const tone=m[0].match(/[่้๊๋]/u)?.[0]??null;
-    const score=c.frame.score + (c.closed?2:0) + (c.pair?0:0) + (c.silent?1:0);
+    // A recognized two-consonant onset is stronger evidence than an
+    // arbitrary implicit-vowel split, but not a forced boundary.
+    const score=c.frame.score + (c.closed?2:0) + (c.pair?1:0) + (c.silent?1:0);
     result.push({end,score,onset:g.onset!,vowel:c.frame.id,coda:g.coda??null,tone,silent:g.silent??"",rule:c.frame.id});
   }
   return result;

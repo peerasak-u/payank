@@ -64,3 +64,12 @@ Independent related work:
 Thai character clusters, syllables and words are different units. The
 implementation is independent; the references describe the problem and
 possible downstream uses, not a source of copied rules or code.
+
+For the December 27 tuning round, recognized two-consonant onset candidates
+receive one additional point of structural evidence. This is a soft preference
+only; the global path search and shorter-span tie-break remain. Default
+span penalty remains 5, now configurable through `SegmentOptions.spanPenalty`.
+Higher values favor fewer recognized spans in the global objective; they do
+not resolve pronunciation, and extreme values may change unknown spans.
+The local greedy ablation compares candidates starting at one offset, so the
+same constant penalty cancels in that comparison.

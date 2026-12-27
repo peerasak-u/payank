@@ -13,6 +13,8 @@ export interface SyllableSpan {
 export interface SegmentOptions {
   /** Greedy is an ablation baseline, not the recommended default. */
   readonly strategy?:"global"|"greedy";
+  /** Cost per recognized syllable in global scoring (0–24, default 5). Higher favors fewer spans; greedy is unaffected. */
+  readonly spanPenalty?:number;
 }
 const UNKNOWN_COST=-24;
 const SPAN_COST=5;
@@ -27,7 +29,7 @@ function span(text:string,start:number,end:number,c:Candidate|null):SyllableSpan
   const {score:_score,end:_end,...analysis}=c;
   return {text:text.slice(start,end),start,end,kind:"syllable",analysis};
 }
-function thaiRun(text:string,base:number,strategy:"global"|"greedy"):SyllableSpan[]{
+function thaiRun(text:string,base:number,strategy:"global"|"greedy",spanPenalty:number):SyllableSpan[]{
   const n=text.length;
   const scores=new Float64Array(n+1).fill(-Infinity);scores[n]=0;
   const choice=new Array<Candidate|null>(n).fill(null);
@@ -39,9 +41,9 @@ function thaiRun(text:string,base:number,strategy:"global"|"greedy"):SyllableSpa
     scores[i]=UNKNOWN_COST+scores[fallback]!;
     next[i]=fallback;
     for(const c of candidates(text,i)){
-      const value=c.score-SPAN_COST+(strategy==="global"?scores[c.end]!:0);
+      const value=c.score-spanPenalty+(strategy==="global"?scores[c.end]!:0);
       const best=choice[i];
-      const prev=strategy==="global"?scores[i]!:best?best.score-SPAN_COST:-Infinity;
+      const prev=strategy==="global"?scores[i]!:best?best.score-spanPenalty:-Infinity;
       if(value>prev || (value===prev&&c.end<next[i]!)){
         scores[i]=value;choice[i]=c;next[i]=c.end;
       }
@@ -61,13 +63,15 @@ function thaiRun(text:string,base:number,strategy:"global"|"greedy"):SyllableSpa
  * other spans. Unrecognized spellings stay visible as unknown.
  */
 export function segment(text:string,options:SegmentOptions={}):SyllableSpan[]{
+  const spanPenalty=options.spanPenalty??SPAN_COST;
+  if(!Number.isFinite(spanPenalty)||spanPenalty<0||spanPenalty>24)throw new RangeError("spanPenalty must be between 0 and 24");
   const out:SyllableSpan[]=[];
   let start=0;
   while(start<text.length){
     const thai=THAI_SPELLING.test(text[start]!);
     let end=start+1;
     while(end<text.length&&THAI_SPELLING.test(text[end]!)===thai) end++;
-    if(thai)out.push(...thaiRun(text.slice(start,end),start,options.strategy??"global"));
+    if(thai)out.push(...thaiRun(text.slice(start,end),start,options.strategy??"global",spanPenalty));
     else out.push({text:text.slice(start,end),start,end,kind:"other",analysis:null});
     start=end;
   }

@@ -68,3 +68,28 @@ test("authored regression corpus: at least 95% exact; no forced pass on every am
   if(prediction===row.syllables||(row.alternatives??[]).includes(prediction))hit++}
  assert.ok(hit/cases.length>=.95,`${hit}/${cases.length}`);
 });
+
+test("recognized onset clusters compete with spurious boundaries",()=>{
+ assert.deepEqual(tokenize("ของมาถึงวันไหนครับ"),["ของ","มา","ถึง","วัน","ไหน","ครับ"]);
+ assert.deepEqual(tokenize("บ้านอยู่ตรงข้ามร้านขายยา"),["บ้าน","อยู่","ตรง","ข้าม","ร้าน","ขาย","ยา"]);
+ assert.deepEqual(tokenize("วันไหนมาส่งโทรก่อนนะ"),["วัน","ไหน","มา","ส่ง","โทร","ก่อน","นะ"]);
+});
+test("global span penalty is tunable; default preserves lossless offsets",()=>{
+ const text="บ้านอยู่ตรงข้ามร้านขายยา";
+ assert.deepEqual(tokenize(text),tokenize(text,{spanPenalty:5}));
+ assert.ok(tokenize(text,{spanPenalty:2}).length>tokenize(text,{spanPenalty:5}).length);
+ for(const spanPenalty of [0,2,5,7,24]){
+  const raw="📦 "+text+" 12/34";
+  const spans=segment(raw,{spanPenalty});
+  assert.equal(spans.map(s=>s.text).join(""),raw);
+  let at=0;
+  for(const s of spans){assert.equal(s.start,at);assert.equal(raw.slice(s.start,s.end),s.text);at=s.end;}
+  assert.equal(at,raw.length);
+ }
+ assert.deepEqual(tokenize(text,{strategy:"greedy",spanPenalty:0}),tokenize(text,{strategy:"greedy",spanPenalty:24}));
+ for(const spanPenalty of [-1,25,Infinity,NaN])assert.throws(()=>segment(text,{spanPenalty}),RangeError);
+});
+test("new realistic chat development corpus",()=>{
+ const rows=JSON.parse(fs.readFileSync(new URL("../bench/tuning-chat.json",import.meta.url)));
+ for(const row of rows)assert.deepEqual(tokenize(row.text),row.syllables,row.text);
+});

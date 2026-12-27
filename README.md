@@ -48,3 +48,13 @@ Start with common Thai writing and real delivery messages; don't enlarge the
 rules just to handle invented adversarial spelling. Evaluate downstream
 features against Jaana separately: a good syllable benchmark does not prove
 the address or note parser will improve.
+
+### Optional span-length preference
+
+`tokenize(text, { spanPenalty: 5 })` is the default global scoring.
+A smaller penalty favors extra plausible syllable boundaries; a larger one
+favors fewer. This is a score tradeoff, not a maximum word length, and not a
+monotonic guarantee for individual spans. Valid range 0–24; the local
+`strategy: "greedy"` ablation is unaffected by this preference.
+
+See [the tuning evaluation](docs/TUNING-2026-12-27.md) for measured gains and residual errors.
