@@ -33,11 +33,15 @@ syllableBoundaries("ฝากไว้");   // [3, 6] — useful for character-l
 - No runtime dependency, full word dictionary, remote request or DOM.
 - Optional tiny learned spelling prior (64 entries, enabled by default).
   `tokenize(text, { lexicon: false })` restores the rule-only decoder.
+- 96 learned adjacent-spelling priors; `{ context: false }` restores the
+  unigram-only decoder while keeping the spelling prior.
 - The compiled ES modules work in Node and can be imported by a browser or
   bundled into an edge runtime. Development needs TypeScript only.
 - Unknown Thai spellings and other text stay visible; joining tokens
   reproduces the input exactly. Input is never normalized or modified.
-- The library is not published to npm by this migration. The historic
+- The library is not published to npm by this migration.
+  Install from GitHub with npm install github:peerasak-u/payank#main,
+  or build from a local checkout; the prepare script compiles TypeScript. The historic
   `index.html` and `js/wordy.js` still work as before; the old verse/global
   APIs have deliberately not been silently replaced.
 
@@ -92,3 +96,10 @@ as the candidate generator and adds a 64-entry soft spelling prior. It
 compares eight sizes on development data, protects 71 core cases, and
 reports two fresh shipping sets and independent news subsets. No word
 dictionary or language model is required.
+
+[Round 8 contextual calibration](docs/CONTEXT-2026-12-27.md) preserves the
+first-order spelling priors and learns 96 adjacent-spelling weights. This
+fixes the ambiguous สามารถ example without breaking รอรถ. Three ablations
+are available: default, `context: false` (unigram-only), and `lexicon: false`
+(grammar only). The package is intended as an auxiliary feature for Jaana,
+not a full word segmentation or pronunciation engine.

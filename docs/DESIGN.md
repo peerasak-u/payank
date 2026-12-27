@@ -95,3 +95,18 @@ single-spelling analysis never use the prior. The data is bundled even when
 the option is disabled. Training is offline and no inference model is
 loaded. See [the experiment](LEXICON-2026-12-27.md) for reproduction and
 remaining errors.
+
+## Adjacent-spelling context (round 8)
+
+A sparse signed bigram table adds evidence to two **adjacent, recognized**
+syllable spellings. Because the next best suffix can depend on which
+spelling precedes it, the decoder retains a state for each grammar edge
+rather than only one suffix at each offset. Equal scores prefer shorter
+spans; analyses for duplicate endpoints have identical spelling priors.
+Unknown spans and non-Thai boundaries never contribute a pair score.
+Candidate and adjacency sizes remain bounded by the grammar.
+
+There are no forced spans, dictionary-only edges or learned word boundaries.
+The model is just small offline-generated weight tables. Disabling context
+restores round 7 exactly; disabling lexicon also disables context, restoring
+the grammar-only round 6 decoder. See [the round 8 report](CONTEXT-2026-12-27.md).

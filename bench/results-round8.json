@@ -1,0 +1,1033 @@
+{
+  "fixtures": {
+    "baseline": {
+      "n": 102,
+      "exact": 101,
+      "f1": 0.9975550122249389,
+      "tp": 204,
+      "fp": 0,
+      "fn": 1,
+      "lossless": 102,
+      "unknown": 0
+    },
+    "current": {
+      "n": 102,
+      "exact": 102,
+      "f1": 1,
+      "tp": 205,
+      "fp": 0,
+      "fn": 0,
+      "lossless": 102,
+      "unknown": 0
+    },
+    "unigramOnly": {
+      "n": 102,
+      "exact": 101,
+      "f1": 0.9975550122249389,
+      "tp": 204,
+      "fp": 0,
+      "fn": 1,
+      "lossless": 102,
+      "unknown": 0
+    },
+    "fixed": 1,
+    "regressed": 0,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ส|กล|น|คร",
+        "baseline": "ส|กลน|คร",
+        "current": "ส|กล|น|คร"
+      },
+      {
+        "oldExact": true,
+        "newExact": true,
+        "reference": "ตา|กลม",
+        "baseline": "ตาก|ลม",
+        "current": "ตา|กลม"
+      }
+    ]
+  },
+  "tuning-chat": {
+    "baseline": {
+      "n": 34,
+      "exact": 34,
+      "f1": 1,
+      "tp": 193,
+      "fp": 0,
+      "fn": 0,
+      "lossless": 34,
+      "unknown": 0
+    },
+    "current": {
+      "n": 34,
+      "exact": 34,
+      "f1": 1,
+      "tp": 193,
+      "fp": 0,
+      "fn": 0,
+      "lossless": 34,
+      "unknown": 0
+    },
+    "unigramOnly": {
+      "n": 34,
+      "exact": 34,
+      "f1": 1,
+      "tp": 193,
+      "fp": 0,
+      "fn": 0,
+      "lossless": 34,
+      "unknown": 0
+    },
+    "fixed": 0,
+    "regressed": 0,
+    "ablationIdentical": true,
+    "changes": []
+  },
+  "heldout-chat": {
+    "baseline": {
+      "n": 40,
+      "exact": 40,
+      "f1": 1,
+      "tp": 208,
+      "fp": 0,
+      "fn": 0,
+      "lossless": 40,
+      "unknown": 0
+    },
+    "current": {
+      "n": 40,
+      "exact": 40,
+      "f1": 1,
+      "tp": 208,
+      "fp": 0,
+      "fn": 0,
+      "lossless": 40,
+      "unknown": 0
+    },
+    "unigramOnly": {
+      "n": 40,
+      "exact": 40,
+      "f1": 1,
+      "tp": 208,
+      "fp": 0,
+      "fn": 0,
+      "lossless": 40,
+      "unknown": 0
+    },
+    "fixed": 0,
+    "regressed": 0,
+    "ablationIdentical": true,
+    "changes": []
+  },
+  "shipping-chat-270": {
+    "baseline": {
+      "n": 270,
+      "exact": 265,
+      "f1": 0.9976653696498055,
+      "tp": 1923,
+      "fp": 5,
+      "fn": 4,
+      "lossless": 270,
+      "unknown": 1
+    },
+    "current": {
+      "n": 270,
+      "exact": 267,
+      "f1": 0.9989626556016598,
+      "tp": 1926,
+      "fp": 3,
+      "fn": 1,
+      "lossless": 270,
+      "unknown": 1
+    },
+    "unigramOnly": {
+      "n": 270,
+      "exact": 265,
+      "f1": 0.9976653696498055,
+      "tp": 1923,
+      "fp": 5,
+      "fn": 4,
+      "lossless": 270,
+      "unknown": 1
+    },
+    "fixed": 2,
+    "regressed": 0,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "id": "payment-06",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ยอด|หน้า|กล่อง|ผิด|จาก|ที่|ตก|ลง|ไว้",
+        "baseline": "ยอด|หน้า|กล่อง|ผิด|จาก|ที่ต|กลง|ไว้",
+        "current": "ยอด|หน้า|กล่อง|ผิด|จาก|ที่|ตก|ลง|ไว้"
+      },
+      {
+        "id": "change_multi-21",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ฝาก|ระ|บุ|ชื่อ|คน|รับ|แยก|ตาม|กล่อง",
+        "baseline": "ฝา|กระ|บุ|ชื่อ|คน|รับ|แยก|ตาม|กล่อง",
+        "current": "ฝาก|ระ|บุ|ชื่อ|คน|รับ|แยก|ตาม|กล่อง"
+      }
+    ]
+  },
+  "shipping-full-30": {
+    "baseline": {
+      "n": 30,
+      "exact": 28,
+      "f1": 0.997275204359673,
+      "tp": 549,
+      "fp": 2,
+      "fn": 1,
+      "lossless": 30,
+      "unknown": 0
+    },
+    "current": {
+      "n": 30,
+      "exact": 29,
+      "f1": 0.9990917347865577,
+      "tp": 550,
+      "fp": 1,
+      "fn": 0,
+      "lossless": 30,
+      "unknown": 0
+    },
+    "unigramOnly": {
+      "n": 30,
+      "exact": 28,
+      "f1": 0.997275204359673,
+      "tp": 549,
+      "fp": 2,
+      "fn": 1,
+      "lossless": 30,
+      "unknown": 0
+    },
+    "fixed": 1,
+    "regressed": 0,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "id": "full-chat-23",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ส่ง|สอง|ออ|เดอร์|พร้อม|กัน\nคน|แรก|รับ|ที่|ห้อง 101 |คน|ที่|สอง|รับ|ที่|ห้อง 102\nขอ|แยก|ชื่อ|และ|บิล|หน้า|กล่อง",
+        "baseline": "ส่ง|สอง|ออ|เดอร์|พร้อม|กัน|\n|คน|แร|กรับ|ที่|ห้อง| 101 |คน|ที่|สอง|รับ|ที่|ห้อง| 102\n|ขอ|แยก|ชื่อ|และ|บิล|หน้า|กล่อง",
+        "current": "ส่ง|สอง|ออ|เดอร์|พร้อม|กัน|\n|คน|แรก|รับ|ที่|ห้อง| 101 |คน|ที่|สอง|รับ|ที่|ห้อง| 102\n|ขอ|แยก|ชื่อ|และ|บิล|หน้า|กล่อง"
+      }
+    ]
+  },
+  "round3-holdout-100": {
+    "baseline": {
+      "n": 100,
+      "exact": 93,
+      "f1": 0.9960079840319361,
+      "tp": 998,
+      "fp": 7,
+      "fn": 1,
+      "lossless": 100,
+      "unknown": 1
+    },
+    "current": {
+      "n": 100,
+      "exact": 94,
+      "f1": 0.9970059880239521,
+      "tp": 999,
+      "fp": 6,
+      "fn": 0,
+      "lossless": 100,
+      "unknown": 1
+    },
+    "unigramOnly": {
+      "n": 100,
+      "exact": 93,
+      "f1": 0.9960079840319361,
+      "tp": 998,
+      "fp": 7,
+      "fn": 1,
+      "lossless": 100,
+      "unknown": 1
+    },
+    "fixed": 1,
+    "regressed": 0,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "id": "round3-037",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ถ้า|มา|จาก|วง|เวียน|ให้|เลี้ยว|ตรง|สี่|แยก",
+        "baseline": "ถ้า|มา|จา|กวง|เวียน|ให้|เลี้ยว|ตรง|สี่|แยก",
+        "current": "ถ้า|มา|จาก|วง|เวียน|ให้|เลี้ยว|ตรง|สี่|แยก"
+      }
+    ]
+  },
+  "round3-sealed-60": {
+    "baseline": {
+      "n": 60,
+      "exact": 59,
+      "f1": 0.9991220368744512,
+      "tp": 569,
+      "fp": 1,
+      "fn": 0,
+      "lossless": 60,
+      "unknown": 0
+    },
+    "current": {
+      "n": 60,
+      "exact": 59,
+      "f1": 0.9991220368744512,
+      "tp": 569,
+      "fp": 1,
+      "fn": 0,
+      "lossless": 60,
+      "unknown": 0
+    },
+    "unigramOnly": {
+      "n": 60,
+      "exact": 59,
+      "f1": 0.9991220368744512,
+      "tp": 569,
+      "fp": 1,
+      "fn": 0,
+      "lossless": 60,
+      "unknown": 0
+    },
+    "fixed": 0,
+    "regressed": 0,
+    "ablationIdentical": true,
+    "changes": []
+  },
+  "round5-shipping-200": {
+    "baseline": {
+      "n": 200,
+      "exact": 181,
+      "f1": 0.9936823104693141,
+      "tp": 2202,
+      "fp": 13,
+      "fn": 15,
+      "lossless": 200,
+      "unknown": 3
+    },
+    "current": {
+      "n": 200,
+      "exact": 191,
+      "f1": 0.9975219644063978,
+      "tp": 2214,
+      "fp": 8,
+      "fn": 3,
+      "lossless": 200,
+      "unknown": 3
+    },
+    "unigramOnly": {
+      "n": 200,
+      "exact": 181,
+      "f1": 0.9936823104693141,
+      "tp": 2202,
+      "fp": 13,
+      "fn": 15,
+      "lossless": 200,
+      "unknown": 3
+    },
+    "fixed": 10,
+    "regressed": 0,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "id": "receiving-03",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "แม่|ค้า|จะ|อยู่|ที่|แผง|ขาย|ปลา|ต|ลอด|เช้า",
+        "baseline": "แม่|ค้า|จะ|อยู่|ที่|แผง|ขาย|ปลาต|ลอด|เช้า",
+        "current": "แม่|ค้า|จะ|อยู่|ที่|แผง|ขาย|ปลา|ต|ลอด|เช้า"
+      },
+      {
+        "id": "changes-19",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ขอ|แก้|ร|หัส|ไปร|ษ|ณีย์|ก่อน|จะ|พิมพ์|ใบ|ปะ|หน้า",
+        "baseline": "ขอ|แก้ร|หัส|ไปร|ษ|ณีย์|ก่อน|จะ|พิมพ์|ใบ|ปะ|หน้า",
+        "current": "ขอ|แก้|ร|หัส|ไปร|ษ|ณีย์|ก่อน|จะ|พิมพ์|ใบ|ปะ|หน้า"
+      },
+      {
+        "id": "packing-12",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ภาย|ใน|เป็น|เซ|รา|มิก|ก|รุ|ณา|ยก|ด้วย|ความ|ระ|วัง",
+        "baseline": "ภาย|ใน|เป็น|เซรา|มิก|กรุ|ณา|ยก|ด้วย|ความ|ระ|วัง",
+        "current": "ภาย|ใน|เป็น|เซ|รา|มิก|ก|รุ|ณา|ยก|ด้วย|ความ|ระ|วัง"
+      },
+      {
+        "id": "packing-20",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ก|รุ|ณา|อย่า|ใช้|เชือก|รัด|ถุง|ต้น|ไม้|จน|กิ่ง|หัก",
+        "baseline": "กรุ|ณา|อย่า|ใช้|เชือ|กรัด|ถุง|ต้น|ไม้|จน|กิ่ง|หัก",
+        "current": "ก|รุ|ณา|อย่า|ใช้|เชือก|รัด|ถุง|ต้น|ไม้|จน|กิ่ง|หัก"
+      },
+      {
+        "id": "return_exchange-14",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ขอ|ข|ยาย|เว|ลา|คืน|สิน|ค้า|เพราะ|ติด|เดิน|ทาง",
+        "baseline": "ขอข|ยาย|เว|ลา|คืน|สิน|ค้า|เพราะ|ติด|เดิน|ทาง",
+        "current": "ขอ|ข|ยาย|เว|ลา|คืน|สิน|ค้า|เพราะ|ติด|เดิน|ทาง"
+      },
+      {
+        "id": "return_exchange-15",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ขอ|ให้|ช่าง|ตรวจ|สอบ|อุ|ป|กรณ์|ก่อน|ส่ง|กลับ",
+        "baseline": "ขอ|ให้|ช่าง|ตรวจ|สอบ|อุ|ปกรณ์|ก่อน|ส่ง|กลับ",
+        "current": "ขอ|ให้|ช่าง|ตรวจ|สอบ|อุ|ป|กรณ์|ก่อน|ส่ง|กลับ"
+      },
+      {
+        "id": "long_messages-02",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "เมื่อ|เช้า|แจ้ง|ผิด|ไป|หน่อย|ครับ|ของ|ผม|ไม่|ใช่|ถุง|สี|แดง\n|ให้|ดู|ร|หัส|ตรง|มุม|กล่อง|ที่|ลง|ท้าย|ด้วย|เลข|ห้า",
+        "baseline": "เมื่อ|เช้า|แจ้ง|ผิด|ไป|หน่อย|ครับ|ของ|ผม|ไม่|ใช่|ถุง|สี|แดง|\n|ให้|ดูร|หัส|ตรง|มุม|กล่อง|ที่|ลง|ท้าย|ด้วย|เลข|ห้า",
+        "current": "เมื่อ|เช้า|แจ้ง|ผิด|ไป|หน่อย|ครับ|ของ|ผม|ไม่|ใช่|ถุง|สี|แดง|\n|ให้|ดู|ร|หัส|ตรง|มุม|กล่อง|ที่|ลง|ท้าย|ด้วย|เลข|ห้า"
+      },
+      {
+        "id": "buyer_conversation-04",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "อยาก|ได้|แบบ|ไม่|หวาน|มาก|ร้าน|เลือก|ให้|ได้|หรือ|เปล่า",
+        "baseline": "อยาก|ได้|แบบ|ไม่|หวาน|มา|กร้าน|เลือก|ให้|ได้|หรือ|เปล่า",
+        "current": "อยาก|ได้|แบบ|ไม่|หวาน|มาก|ร้าน|เลือก|ให้|ได้|หรือ|เปล่า"
+      },
+      {
+        "id": "buyer_conversation-07",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "พี่|ใช้|เว|ลา|ผ|ลิต|ประ|มาณ|กี่|วัน|หลัง|สั่ง",
+        "baseline": "พี่|ใช้|เว|ลาผ|ลิต|ประ|มาณ|กี่|วัน|หลัง|สั่ง",
+        "current": "พี่|ใช้|เว|ลา|ผ|ลิต|ประ|มาณ|กี่|วัน|หลัง|สั่ง"
+      },
+      {
+        "id": "buyer_conversation-08",
+        "oldExact": false,
+        "newExact": false,
+        "reference": "สี|จริง|ตรง|กับ|ใน|ภาพ|ไหม|ถ่าย|ใน|แสง|ธรรม|ชาติ|ได้|มั้ย",
+        "baseline": "สี|จริง|ตรง|กับ|ใน|ภาพ|ไหม|ถ่าย|ใน|แสง|ธร|รม|ชา|ติ|ได้|มั้ย",
+        "current": "สี|จริง|ตรง|กับ|ใน|ภาพ|ไหม|ถ่าย|ใน|แสง|ธร|รม|ชาติ|ได้|มั้ย"
+      },
+      {
+        "id": "buyer_conversation-16",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ผม|อยาก|สั่ง|ให้|ส่ง|ถึง|ก่อน|วัน|เกิด|วัน|อัง|คาร",
+        "baseline": "ผ|มอ|ยาก|สั่ง|ให้|ส่ง|ถึง|ก่อน|วัน|เกิด|วัน|อัง|คาร",
+        "current": "ผม|อยาก|สั่ง|ให้|ส่ง|ถึง|ก่อน|วัน|เกิด|วัน|อัง|คาร"
+      }
+    ]
+  },
+  "round6-sealed-100": {
+    "baseline": {
+      "n": 100,
+      "exact": 89,
+      "f1": 0.9905838041431262,
+      "tp": 1052,
+      "fp": 14,
+      "fn": 6,
+      "lossless": 100,
+      "unknown": 3
+    },
+    "current": {
+      "n": 100,
+      "exact": 93,
+      "f1": 0.995291902071563,
+      "tp": 1057,
+      "fp": 9,
+      "fn": 1,
+      "lossless": 100,
+      "unknown": 3
+    },
+    "unigramOnly": {
+      "n": 100,
+      "exact": 89,
+      "f1": 0.9905838041431262,
+      "tp": 1052,
+      "fp": 14,
+      "fn": 6,
+      "lossless": 100,
+      "unknown": 3
+    },
+    "fixed": 4,
+    "regressed": 0,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "id": "consonant_competition-09",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ขอ|ให้|อย่า|ผูก|เชือก|ติด|ฝา|กล่อง",
+        "baseline": "ขอ|ให้|อย่า|ผูก|เชือก|ติด|ฝาก|ล่อง",
+        "current": "ขอ|ให้|อย่า|ผูก|เชือก|ติด|ฝา|กล่อง"
+      },
+      {
+        "id": "implicit_pairs-18",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ของ|ข้าง|ใน|เป็น|กล้อง|ถ่าย|รูป|ระ|วัง|แตก",
+        "baseline": "ของ|ข้าง|ใน|เป็น|กล้อง|ถ่าย|รู|ประ|วัง|แตก",
+        "current": "ของ|ข้าง|ใน|เป็น|กล้อง|ถ่าย|รูป|ระ|วัง|แตก"
+      },
+      {
+        "id": "new_operations-17",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ของ|ยัง|ติด|ศุล|กา|กร|อยู่|หรือ|ออก|มา|แล้ว",
+        "baseline": "ของ|ยัง|ติด|ศุล|กาก|รอ|ยู่|หรือ|ออก|มา|แล้ว",
+        "current": "ของ|ยัง|ติด|ศุล|กา|กร|อยู่|หรือ|ออก|มา|แล้ว"
+      },
+      {
+        "id": "multi-02",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "วัน|นี้|รถ|ของ|ร้าน|เสีย|กลาง|ทาง\n|ถ้า|รอ|ไม่|ไหว|ขอ|ให้|คน|รับ|มา|เอา|ที่|คลัง|เอง",
+        "baseline": "วัน|นี้|รถ|ของ|ร้าน|เสียก|ลาง|ทาง|\n|ถ้า|รอ|ไม่|ไหว|ขอ|ให้|คน|รับ|มา|เอา|ที่|คลัง|เอง",
+        "current": "วัน|นี้|รถ|ของ|ร้าน|เสีย|กลาง|ทาง|\n|ถ้า|รอ|ไม่|ไหว|ขอ|ให้|คน|รับ|มา|เอา|ที่|คลัง|เอง"
+      }
+    ]
+  },
+  "round7-shipping-100": {
+    "baseline": {
+      "n": 100,
+      "exact": 95,
+      "f1": 0.9949820788530466,
+      "tp": 694,
+      "fp": 4,
+      "fn": 3,
+      "lossless": 100,
+      "unknown": 0
+    },
+    "current": {
+      "n": 100,
+      "exact": 97,
+      "f1": 0.9978494623655914,
+      "tp": 696,
+      "fp": 2,
+      "fn": 1,
+      "lossless": 100,
+      "unknown": 0
+    },
+    "unigramOnly": {
+      "n": 100,
+      "exact": 95,
+      "f1": 0.9949820788530466,
+      "tp": 694,
+      "fp": 4,
+      "fn": 3,
+      "lossless": 100,
+      "unknown": 0
+    },
+    "fixed": 2,
+    "regressed": 0,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "id": "r7-ship-048",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "เลี้ยว|ขวา|ตรง|ป้าย|ประ|ชา|คม",
+        "baseline": "เลี้ยว|ขวา|ตรง|ป้าย|ประ|ชาค|ม",
+        "current": "เลี้ยว|ขวา|ตรง|ป้าย|ประ|ชา|คม"
+      },
+      {
+        "id": "r7-ship-080",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ฝาก|ระ|บุ|วัน|หมด|อา|ยุ|ไว้|ด้วย",
+        "baseline": "ฝา|กระ|บุ|วัน|หมด|อา|ยุ|ไว้|ด้วย",
+        "current": "ฝาก|ระ|บุ|วัน|หมด|อา|ยุ|ไว้|ด้วย"
+      }
+    ]
+  },
+  "round7-reserve-80": {
+    "baseline": {
+      "n": 80,
+      "exact": 72,
+      "f1": 0.9888475836431226,
+      "tp": 665,
+      "fp": 10,
+      "fn": 5,
+      "lossless": 80,
+      "unknown": 2
+    },
+    "current": {
+      "n": 80,
+      "exact": 74,
+      "f1": 0.9918215613382899,
+      "tp": 667,
+      "fp": 8,
+      "fn": 3,
+      "lossless": 80,
+      "unknown": 2
+    },
+    "unigramOnly": {
+      "n": 80,
+      "exact": 72,
+      "f1": 0.9888475836431226,
+      "tp": 665,
+      "fp": 10,
+      "fn": 5,
+      "lossless": 80,
+      "unknown": 2
+    },
+    "fixed": 2,
+    "regressed": 0,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "id": "r7-reserve-020",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ของ|เป็น|ผง|ซัก|ฟอก|ระ|วัง|ถุง|ขาด",
+        "baseline": "ของ|เป็น|ผง|ซัก|ฟอ|กระ|วัง|ถุง|ขาด",
+        "current": "ของ|เป็น|ผง|ซัก|ฟอก|ระ|วัง|ถุง|ขาด"
+      },
+      {
+        "id": "r7-reserve-042",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "บ้าน|ผม|อยู่|ก่อน|ถึง|วง|เวียน|น้ำ|พุ",
+        "baseline": "บ้าน|ผม|อยู่|ก่อน|ถึ|งวง|เวียน|น้ำ|พุ",
+        "current": "บ้าน|ผม|อยู่|ก่อน|ถึง|วง|เวียน|น้ำ|พุ"
+      }
+    ]
+  },
+  "round8-shipping-100": {
+    "baseline": {
+      "n": 100,
+      "exact": 89,
+      "f1": 0.9914917753828701,
+      "tp": 874,
+      "fp": 10,
+      "fn": 5,
+      "lossless": 100,
+      "unknown": 0
+    },
+    "current": {
+      "n": 100,
+      "exact": 90,
+      "f1": 0.9920634920634921,
+      "tp": 875,
+      "fp": 10,
+      "fn": 4,
+      "lossless": 100,
+      "unknown": 0
+    },
+    "unigramOnly": {
+      "n": 100,
+      "exact": 89,
+      "f1": 0.9914917753828701,
+      "tp": 874,
+      "fp": 10,
+      "fn": 5,
+      "lossless": 100,
+      "unknown": 0
+    },
+    "fixed": 1,
+    "regressed": 0,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "id": "r8-final-069",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ก|รุ|ณา|อย่า|เปลี่ยน|ที่|อยู่|ใน|ใบ|กำ|กับ",
+        "baseline": "กรุ|ณา|อย่า|เปลี่ยน|ที่|อยู่|ใน|ใบ|กำ|กับ",
+        "current": "ก|รุ|ณา|อย่า|เปลี่ยน|ที่|อยู่|ใน|ใบ|กำ|กับ"
+      }
+    ]
+  },
+  "newsDev": {
+    "baseline": {
+      "n": 300,
+      "exact": 195,
+      "f1": 0.9706621961441744,
+      "tp": 2895,
+      "fp": 137,
+      "fn": 38,
+      "lossless": 300,
+      "unknown": 3
+    },
+    "current": {
+      "n": 300,
+      "exact": 203,
+      "f1": 0.973816717019134,
+      "tp": 2901,
+      "fp": 124,
+      "fn": 32,
+      "lossless": 300,
+      "unknown": 3
+    },
+    "unigramOnly": {
+      "n": 300,
+      "exact": 195,
+      "f1": 0.9706621961441744,
+      "tp": 2895,
+      "fp": 137,
+      "fn": 38,
+      "lossless": 300,
+      "unknown": 3
+    },
+    "fixed": 9,
+    "regressed": 1,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "id": "nutcha-line-77-run-8",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-958-run-5",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-259-run-2",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-886-run-0",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-1248-run-1",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-76-run-2",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-1039-run-6",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-252-run-3",
+        "oldExact": true,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-706-run-3",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-213-run-4",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-1038-run-7",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-874-run-1",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-78-run-10",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-75-run-0",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-121-run-7",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-951-run-4",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-958-run-0",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-890-run-3",
+        "oldExact": false,
+        "newExact": true
+      }
+    ]
+  },
+  "newsTest": {
+    "baseline": {
+      "n": 300,
+      "exact": 210,
+      "f1": 0.9730096757766084,
+      "tp": 2866,
+      "fp": 121,
+      "fn": 38,
+      "lossless": 300,
+      "unknown": 1
+    },
+    "current": {
+      "n": 300,
+      "exact": 220,
+      "f1": 0.9763966717609102,
+      "tp": 2875,
+      "fp": 110,
+      "fn": 29,
+      "lossless": 300,
+      "unknown": 1
+    },
+    "unigramOnly": {
+      "n": 300,
+      "exact": 210,
+      "f1": 0.9730096757766084,
+      "tp": 2866,
+      "fp": 121,
+      "fn": 38,
+      "lossless": 300,
+      "unknown": 1
+    },
+    "fixed": 10,
+    "regressed": 0,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "id": "nutcha-line-861-run-4",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-631-run-2",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-987-run-4",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-582-run-6",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-1568-run-1",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-636-run-0",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-388-run-13",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-662-run-2",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-562-run-7",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-634-run-3",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-847-run-9",
+        "oldExact": false,
+        "newExact": true
+      }
+    ]
+  },
+  "newsReserve": {
+    "baseline": {
+      "n": 200,
+      "exact": 130,
+      "f1": 0.9698616600790514,
+      "tp": 1963,
+      "fp": 99,
+      "fn": 23,
+      "lossless": 200,
+      "unknown": 7
+    },
+    "current": {
+      "n": 200,
+      "exact": 134,
+      "f1": 0.9725451397477121,
+      "tp": 1966,
+      "fp": 91,
+      "fn": 20,
+      "lossless": 200,
+      "unknown": 7
+    },
+    "unigramOnly": {
+      "n": 200,
+      "exact": 130,
+      "f1": 0.9698616600790514,
+      "tp": 1963,
+      "fp": 99,
+      "fn": 23,
+      "lossless": 200,
+      "unknown": 7
+    },
+    "fixed": 4,
+    "regressed": 0,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "id": "nutcha-line-1802-run-2",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-590-run-6",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-590-run-9",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-892-run-6",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-505-run-2",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-1822-run-3",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-590-run-1",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-1269-run-1",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-504-run-9",
+        "oldExact": false,
+        "newExact": false
+      }
+    ]
+  },
+  "newsFresh": {
+    "baseline": {
+      "n": 200,
+      "exact": 132,
+      "f1": 0.9712751677852349,
+      "tp": 1809,
+      "fp": 87,
+      "fn": 20,
+      "lossless": 200,
+      "unknown": 4
+    },
+    "current": {
+      "n": 200,
+      "exact": 134,
+      "f1": 0.9731615673644659,
+      "tp": 1813,
+      "fp": 84,
+      "fn": 16,
+      "lossless": 200,
+      "unknown": 4
+    },
+    "unigramOnly": {
+      "n": 200,
+      "exact": 132,
+      "f1": 0.9712751677852349,
+      "tp": 1809,
+      "fp": 87,
+      "fn": 20,
+      "lossless": 200,
+      "unknown": 4
+    },
+    "fixed": 3,
+    "regressed": 1,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "id": "nutcha-line-588-run-4",
+        "oldExact": true,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-681-run-2",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-477-run-7",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-666-run-3",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-1348-run-3",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-1269-run-3",
+        "oldExact": false,
+        "newExact": true
+      }
+    ]
+  },
+  "size": {
+    "baseline": 4399,
+    "current": 5720
+  },
+  "timing": {
+    "baseline": {
+      "samples": 200,
+      "medianMs": 1.4327690000000075,
+      "p95Ms": 2.6885910000000877
+    },
+    "current": {
+      "samples": 200,
+      "medianMs": 1.407571000000189,
+      "p95Ms": 3.460207000000082
+    }
+  }
+}

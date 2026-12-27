@@ -152,3 +152,24 @@ test("tiny spelling priors resolve common ambiguous boundaries without forcing g
     assert.equal(spans.map(s=>s.text).join(""),text);
   }
 });
+
+test("adjacent-spelling context fixes สามารถ without sacrificing independent รถ",()=>{
+  for(const [text,gold] of [
+    ["สามารถวางไว้ที่หน้าประตูได้เลยจ้า",["สา","มารถ","วาง","ไว้","ที่","หน้า","ประ","ตู","ได้","เลย","จ้า"]],
+    ["ไม่สามารถรับของ",["ไม่","สา","มารถ","รับ","ของ"]],
+    ["รถสามารถเข้าได้",["รถ","สา","มารถ","เข้า","ได้"]],
+    ["รอรถส่งของ",["รอ","รถ","ส่ง","ของ"]],
+    ["ถ้ารถ",["ถ้า","รถ"]],
+    ["มีรถมารับ",["มี","รถ","มา","รับ"]],
+    ["ประชาคม",["ประ","ชา","คม"]]
+  ])assert.deepEqual(tokenize(text),gold,text);
+  assert.deepEqual(tokenize("สามารถ",{context:false}),["สา","มา","รถ"]);
+  assert.deepEqual(tokenize("สามารถ",{lexicon:false}),["สา","มารถ"]);
+  assert.deepEqual(tokenize("รอรถ",{lexicon:false}),["รอรถ"]);
+  for(const text of ["สามารถ","📦 สามารถวางไว้ 12/34","สา มารถ","รอรถ","่่เ","ประชาชน"]){
+    assert.deepEqual(segment(text,{lexicon:false,context:true}),segment(text,{lexicon:false,context:false}));
+    assert.deepEqual(segment(text,{strategy:"greedy",context:true}),segment(text,{strategy:"greedy",context:false}));
+    const s=segment(text);assert.equal(s.map(x=>x.text).join(""),text);
+    assert.ok(s.every(x=>x.kind!=="syllable"||analyzeSyllable(x.text)!==null));
+  }
+});
