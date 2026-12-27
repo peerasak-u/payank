@@ -1,0 +1,370 @@
+{
+  "count": 1296,
+  "eligible": 690,
+  "tested": 100,
+  "baseDev": 25,
+  "baseError": 81,
+  "baseExact": 596,
+  "best": [
+    {
+      "w": {
+        "required": -5,
+        "rare": -8,
+        "ordinary": -8,
+        "dental": -6,
+        "mi": 0,
+        "terminal": 0,
+        "medial": 0,
+        "learnedOnset": 8,
+        "nextRare": -8
+      },
+      "correct": 38,
+      "reg": 0,
+      "regress": 0,
+      "error": 79,
+      "fixed": 2
+    },
+    {
+      "w": {
+        "required": -5,
+        "rare": -8,
+        "ordinary": -8,
+        "dental": -6,
+        "mi": 0,
+        "terminal": 0,
+        "medial": 0,
+        "learnedOnset": 8,
+        "nextRare": -6
+      },
+      "correct": 38,
+      "reg": 0,
+      "regress": 0,
+      "error": 79,
+      "fixed": 2
+    },
+    {
+      "w": {
+        "required": -5,
+        "rare": -8,
+        "ordinary": -8,
+        "dental": -6,
+        "mi": 0,
+        "terminal": 0,
+        "medial": 0,
+        "learnedOnset": 8,
+        "nextRare": -4
+      },
+      "correct": 38,
+      "reg": 0,
+      "regress": 0,
+      "error": 79,
+      "fixed": 2
+    },
+    {
+      "w": {
+        "required": -5,
+        "rare": -8,
+        "ordinary": -8,
+        "dental": -6,
+        "mi": 0,
+        "terminal": 2,
+        "medial": 0,
+        "learnedOnset": 8,
+        "nextRare": -8
+      },
+      "correct": 38,
+      "reg": 0,
+      "regress": 0,
+      "error": 79,
+      "fixed": 2
+    },
+    {
+      "w": {
+        "required": -5,
+        "rare": -8,
+        "ordinary": -8,
+        "dental": -6,
+        "mi": 0,
+        "terminal": 2,
+        "medial": 0,
+        "learnedOnset": 8,
+        "nextRare": -6
+      },
+      "correct": 38,
+      "reg": 0,
+      "regress": 0,
+      "error": 79,
+      "fixed": 2
+    },
+    {
+      "w": {
+        "required": -5,
+        "rare": -8,
+        "ordinary": -8,
+        "dental": -6,
+        "mi": 0,
+        "terminal": 2,
+        "medial": 0,
+        "learnedOnset": 8,
+        "nextRare": -4
+      },
+      "correct": 38,
+      "reg": 0,
+      "regress": 0,
+      "error": 79,
+      "fixed": 2
+    },
+    {
+      "w": {
+        "required": -5,
+        "rare": -8,
+        "ordinary": -8,
+        "dental": -4,
+        "mi": 0,
+        "terminal": 0,
+        "medial": 0,
+        "learnedOnset": 8,
+        "nextRare": -8
+      },
+      "correct": 38,
+      "reg": 0,
+      "regress": 0,
+      "error": 79,
+      "fixed": 2
+    },
+    {
+      "w": {
+        "required": -5,
+        "rare": -8,
+        "ordinary": -8,
+        "dental": -4,
+        "mi": 0,
+        "terminal": 0,
+        "medial": 0,
+        "learnedOnset": 8,
+        "nextRare": -6
+      },
+      "correct": 38,
+      "reg": 0,
+      "regress": 0,
+      "error": 79,
+      "fixed": 2
+    },
+    {
+      "w": {
+        "required": -5,
+        "rare": -8,
+        "ordinary": -8,
+        "dental": -4,
+        "mi": 0,
+        "terminal": 0,
+        "medial": 0,
+        "learnedOnset": 8,
+        "nextRare": -4
+      },
+      "correct": 38,
+      "reg": 0,
+      "regress": 0,
+      "error": 79,
+      "fixed": 2
+    },
+    {
+      "w": {
+        "required": -5,
+        "rare": -8,
+        "ordinary": -8,
+        "dental": -4,
+        "mi": 0,
+        "terminal": 2,
+        "medial": 0,
+        "learnedOnset": 8,
+        "nextRare": -8
+      },
+      "correct": 38,
+      "reg": 0,
+      "regress": 0,
+      "error": 79,
+      "fixed": 2
+    },
+    {
+      "w": {
+        "required": -5,
+        "rare": -8,
+        "ordinary": -8,
+        "dental": -4,
+        "mi": 0,
+        "terminal": 2,
+        "medial": 0,
+        "learnedOnset": 8,
+        "nextRare": -6
+      },
+      "correct": 38,
+      "reg": 0,
+      "regress": 0,
+      "error": 79,
+      "fixed": 2
+    },
+    {
+      "w": {
+        "required": -5,
+        "rare": -8,
+        "ordinary": -8,
+        "dental": -4,
+        "mi": 0,
+        "terminal": 2,
+        "medial": 0,
+        "learnedOnset": 8,
+        "nextRare": -4
+      },
+      "correct": 38,
+      "reg": 0,
+      "regress": 0,
+      "error": 79,
+      "fixed": 2
+    },
+    {
+      "w": {
+        "required": -5,
+        "rare": -8,
+        "ordinary": -8,
+        "dental": -3,
+        "mi": 0,
+        "terminal": 0,
+        "medial": 0,
+        "learnedOnset": 8,
+        "nextRare": -8
+      },
+      "correct": 38,
+      "reg": 0,
+      "regress": 0,
+      "error": 79,
+      "fixed": 2
+    },
+    {
+      "w": {
+        "required": -5,
+        "rare": -8,
+        "ordinary": -8,
+        "dental": -3,
+        "mi": 0,
+        "terminal": 0,
+        "medial": 0,
+        "learnedOnset": 8,
+        "nextRare": -6
+      },
+      "correct": 38,
+      "reg": 0,
+      "regress": 0,
+      "error": 79,
+      "fixed": 2
+    },
+    {
+      "w": {
+        "required": -5,
+        "rare": -8,
+        "ordinary": -8,
+        "dental": -3,
+        "mi": 0,
+        "terminal": 0,
+        "medial": 0,
+        "learnedOnset": 8,
+        "nextRare": -4
+      },
+      "correct": 38,
+      "reg": 0,
+      "regress": 0,
+      "error": 79,
+      "fixed": 2
+    },
+    {
+      "w": {
+        "required": -5,
+        "rare": -8,
+        "ordinary": -6,
+        "dental": -6,
+        "mi": 0,
+        "terminal": 0,
+        "medial": 0,
+        "learnedOnset": 6,
+        "nextRare": -8
+      },
+      "correct": 38,
+      "reg": 0,
+      "regress": 0,
+      "error": 79,
+      "fixed": 2
+    },
+    {
+      "w": {
+        "required": -5,
+        "rare": -8,
+        "ordinary": -6,
+        "dental": -6,
+        "mi": 0,
+        "terminal": 0,
+        "medial": 0,
+        "learnedOnset": 6,
+        "nextRare": -6
+      },
+      "correct": 38,
+      "reg": 0,
+      "regress": 0,
+      "error": 79,
+      "fixed": 2
+    },
+    {
+      "w": {
+        "required": -5,
+        "rare": -8,
+        "ordinary": -6,
+        "dental": -6,
+        "mi": 0,
+        "terminal": 0,
+        "medial": 0,
+        "learnedOnset": 6,
+        "nextRare": -4
+      },
+      "correct": 38,
+      "reg": 0,
+      "regress": 0,
+      "error": 79,
+      "fixed": 2
+    },
+    {
+      "w": {
+        "required": -5,
+        "rare": -8,
+        "ordinary": -6,
+        "dental": -6,
+        "mi": 0,
+        "terminal": 0,
+        "medial": 0,
+        "learnedOnset": 8,
+        "nextRare": -8
+      },
+      "correct": 38,
+      "reg": 0,
+      "regress": 0,
+      "error": 79,
+      "fixed": 2
+    },
+    {
+      "w": {
+        "required": -5,
+        "rare": -8,
+        "ordinary": -6,
+        "dental": -6,
+        "mi": 0,
+        "terminal": 0,
+        "medial": 0,
+        "learnedOnset": 8,
+        "nextRare": -6
+      },
+      "correct": 38,
+      "reg": 0,
+      "regress": 0,
+      "error": 79,
+      "fixed": 2
+    }
+  ]
+}

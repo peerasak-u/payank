@@ -1,0 +1,419 @@
+[
+  {
+    "kind": "delivery",
+    "syllables": "ฝาก|ไว้|หน้า|บ้าน"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "โทร|ก่อน|ส่ง"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "ไม่|ต้อง|โทร|ก่อน|ส่ง"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "ทาง|เข้า|อยู่|ด้าน|หลัง"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "อยู่|ตรง|ข้าม|ร้าน|ค้า"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "เบอร์|โทร|สำ|รอง"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "แม่|อยู่|บ้าน|ช่วง|เย็น"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "ส่ง|ของ|ตอน|เช้า"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "เก็บ|เงิน|ปลาย|ทาง"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "ไม่|ต้อง|เก็บ|เงิน"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "บ้าน|รั้ว|สี|เขียว"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "ให้|น้อง|รับ|แทน"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "มา|ถึง|กด|กริ่ง"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "เอา|ไว้|ใต้|โต๊ะ"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "ส่ง|ช่วง|บ่าย"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "ถ้า|ไม่|อยู่|ฝาก|ร้าน"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "วัน|เสาร์|ไม่|อยู่"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "บ้าน|หลัง|ที่|สอง"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "เลี้ยว|ซ้าย|ตรง|ปาก|ซอย"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "รอ|รับ|หน้า|โรง|เรียน"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "ส่ง|ให้|พี่|ที่|ร้าน"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "แก้|เบอร์|เป็น"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "ที่|อยู่|ใหม่"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "ใช้|ที่|อยู่|เดิม"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "ของ|ถึง|แล้ว|โทร|หา"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "คน|รับ|ชื่อ|แดง"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "ฝาก|ป้อม|ยาม"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "วาง|ข้าง|ประ|ตู"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "ไม่|อยู่|วัน|จันทร์"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "หมา|ดุ|มาก"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "เข้า|ซอย|ขวา"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "อีก|กล่อง|ส่ง|บ้าน|แม่"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "ส่ง|ตาม|ที่|แจ้ง|ไว้"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "ที่|อยู่|จัด|ส่ง"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "คน|ส่ง|ของ|โทร|หา|ได้"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "ฝน|ตก|ให้|เก็บ|ของ|ใน|บ้าน"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "ขอ|ส่ง|ช่วง|เย็น|นะ|คะ"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "ถึง|หน้า|บ้าน|แล้ว|รอ|แป๊บ"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "ชื่อ|ผู้|รับ|กับ|คน|สั่ง"
+  },
+  {
+    "kind": "delivery",
+    "syllables": "ซอง|นี้|ของ|น้อง"
+  },
+  {
+    "kind": "place",
+    "syllables": "ขอน|แก่น"
+  },
+  {
+    "kind": "place",
+    "syllables": "เชียง|ใหม่"
+  },
+  {
+    "kind": "place",
+    "syllables": "อุ|ดร|ธา|นี"
+  },
+  {
+    "kind": "place",
+    "syllables": "ลาด|พร้าว"
+  },
+  {
+    "kind": "place",
+    "syllables": "บาง|นา"
+  },
+  {
+    "kind": "place",
+    "syllables": "หนอง|บัว"
+  },
+  {
+    "kind": "place",
+    "syllables": "ปาก|เกร็ด"
+  },
+  {
+    "kind": "place",
+    "syllables": "ป|ทุม|ธา|นี"
+  },
+  {
+    "kind": "place",
+    "syllables": "ท่า|แร่"
+  },
+  {
+    "kind": "place",
+    "syllables": "เมือง|ทอง"
+  },
+  {
+    "kind": "place",
+    "syllables": "เชียง|ยืน"
+  },
+  {
+    "kind": "place",
+    "syllables": "กำ|แพง|เพชร"
+  },
+  {
+    "kind": "place",
+    "syllables": "คลอง|หลวง"
+  },
+  {
+    "kind": "place",
+    "syllables": "ส|มุทร|ปรา|การ"
+  },
+  {
+    "kind": "place",
+    "syllables": "ส|กล|น|คร"
+  },
+  {
+    "kind": "general",
+    "syllables": "กัด|ฟัน"
+  },
+  {
+    "kind": "general",
+    "syllables": "ประ|ชา|ชน"
+  },
+  {
+    "kind": "general",
+    "syllables": "ความ|สุข"
+  },
+  {
+    "kind": "general",
+    "syllables": "โรง|เรียน"
+  },
+  {
+    "kind": "general",
+    "syllables": "เมื่อ|ไหร่"
+  },
+  {
+    "kind": "general",
+    "syllables": "ขอบ|คุณ"
+  },
+  {
+    "kind": "general",
+    "syllables": "อำ|เภอ|เมือง"
+  },
+  {
+    "kind": "general",
+    "syllables": "จ่า|หน้า"
+  },
+  {
+    "kind": "general",
+    "syllables": "ข|นม"
+  },
+  {
+    "kind": "general",
+    "syllables": "ครับ|ผม"
+  },
+  {
+    "kind": "general",
+    "syllables": "เบียร์"
+  },
+  {
+    "kind": "general",
+    "syllables": "เสื้อ"
+  },
+  {
+    "kind": "general",
+    "syllables": "พิมพ์"
+  },
+  {
+    "kind": "general",
+    "syllables": "ศุกร์"
+  },
+  {
+    "kind": "general",
+    "syllables": "รา|คา"
+  },
+  {
+    "kind": "general",
+    "syllables": "ประ|เทศ|ไทย"
+  },
+  {
+    "kind": "general",
+    "syllables": "ทด|สอบ"
+  },
+  {
+    "kind": "general",
+    "syllables": "กล้วย"
+  },
+  {
+    "kind": "general",
+    "syllables": "เกี่ยว"
+  },
+  {
+    "kind": "general",
+    "syllables": "เปิด|ประ|ตู"
+  },
+  {
+    "kind": "general",
+    "syllables": "ส|วัส|ดี"
+  },
+  {
+    "kind": "general",
+    "syllables": "นัก|เรียน"
+  },
+  {
+    "kind": "general",
+    "syllables": "เกลือ"
+  },
+  {
+    "kind": "general",
+    "syllables": "จาน|ข้าว"
+  },
+  {
+    "kind": "general",
+    "syllables": "ปลวก"
+  },
+  {
+    "kind": "general",
+    "syllables": "สะ|พาน"
+  },
+  {
+    "kind": "general",
+    "syllables": "พ|ยางค์"
+  },
+  {
+    "kind": "general",
+    "syllables": "ขวด|แก้ว"
+  },
+  {
+    "kind": "general",
+    "syllables": "ขับ|รถ"
+  },
+  {
+    "kind": "general",
+    "syllables": "เด็ก|เล็ก"
+  },
+  {
+    "kind": "general",
+    "syllables": "ทำ|งาน"
+  },
+  {
+    "kind": "general",
+    "syllables": "นอน|หลับ"
+  },
+  {
+    "kind": "general",
+    "syllables": "ปลา|ทอด"
+  },
+  {
+    "kind": "general",
+    "syllables": "จุด|หมาย"
+  },
+  {
+    "kind": "ambiguous",
+    "syllables": "ตา|กลม",
+    "alternatives": [
+      "ตาก|ลม"
+    ]
+  },
+  {
+    "kind": "ambiguous",
+    "syllables": "กอ|ดอก|ไม้",
+    "alternatives": [
+      "กอด|อก|ไม้"
+    ]
+  },
+  {
+    "kind": "ambiguous",
+    "syllables": "เพ|ลา",
+    "alternatives": [
+      "เพลา"
+    ]
+  },
+  {
+    "kind": "ambiguous",
+    "syllables": "ปัก|เป้า"
+  },
+  {
+    "kind": "ambiguous",
+    "syllables": "ผล|ไม้"
+  },
+  {
+    "kind": "ambiguous",
+    "syllables": "ธ|นา|คาร"
+  },
+  {
+    "kind": "ambiguous",
+    "syllables": "ส|มุด"
+  },
+  {
+    "kind": "ambiguous",
+    "syllables": "ประ|โยชน์"
+  },
+  {
+    "kind": "ambiguous",
+    "syllables": "เกษ|ตร"
+  },
+  {
+    "kind": "ambiguous",
+    "syllables": "จัง|หวัด"
+  },
+  {
+    "kind": "ambiguous",
+    "syllables": "รัก|ษา"
+  },
+  {
+    "kind": "ambiguous",
+    "syllables": "ศึก|ษา"
+  },
+  {
+    "kind": "ambiguous",
+    "syllables": "พัฒ|นา"
+  }
+]

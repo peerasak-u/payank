@@ -1,0 +1,159 @@
+{
+  "runtime": "v24.24.0",
+  "stress": {
+    "200": {
+      "samples": 20,
+      "medianMs": 0.7685190000000119,
+      "p95Ms": 1.0710460000000097,
+      "charsPerSecond": 277898
+    },
+    "500": {
+      "samples": 20,
+      "medianMs": 1.136925000000005,
+      "p95Ms": 1.5990910000000014,
+      "charsPerSecond": 426190
+    },
+    "2000": {
+      "samples": 20,
+      "medianMs": 4.717044000000016,
+      "p95Ms": 6.969069999999988,
+      "charsPerSecond": 406811
+    }
+  },
+  "authored": {
+    "global": {
+      "records": 102,
+      "skipped": 0,
+      "invalid": 0,
+      "unknown": 0,
+      "exact": 101,
+      "precision": 0.9950980392156863,
+      "recall": 0.9902439024390244,
+      "f1": 0.9926650366748165,
+      "perKind": {
+        "delivery": {
+          "n": 40,
+          "exact": 40
+        },
+        "place": {
+          "n": 15,
+          "exact": 14
+        },
+        "general": {
+          "n": 34,
+          "exact": 34
+        },
+        "ambiguous": {
+          "n": 13,
+          "exact": 13
+        }
+      },
+      "tp": 203,
+      "fp": 1,
+      "fn": 2
+    },
+    "greedy": {
+      "records": 102,
+      "skipped": 0,
+      "invalid": 0,
+      "unknown": 0,
+      "exact": 90,
+      "precision": 0.9420289855072463,
+      "recall": 0.9558823529411765,
+      "f1": 0.9489051094890512,
+      "perKind": {
+        "delivery": {
+          "n": 40,
+          "exact": 35
+        },
+        "place": {
+          "n": 15,
+          "exact": 12
+        },
+        "general": {
+          "n": 34,
+          "exact": 30
+        },
+        "ambiguous": {
+          "n": 13,
+          "exact": 13
+        }
+      },
+      "tp": 195,
+      "fp": 12,
+      "fn": 9
+    }
+  },
+  "timing": {
+    "global": {
+      "samples": 2040,
+      "medianMs": 0.02581899999995585,
+      "p95Ms": 0.054883000000018,
+      "charsPerSecond": 327708
+    },
+    "greedy": {
+      "samples": 2040,
+      "medianMs": 0.025448999999980515,
+      "p95Ms": 0.056965999999988526,
+      "charsPerSecond": 322275
+    }
+  },
+  "external": {
+    "global": {
+      "records": 131,
+      "skipped": 0,
+      "invalid": 0,
+      "unknown": 3,
+      "exact": 97,
+      "precision": 0.8998144712430427,
+      "recall": 0.9661354581673307,
+      "f1": 0.9317963496637849,
+      "perKind": {
+        "external-social": {
+          "n": 131,
+          "exact": 97
+        }
+      },
+      "tp": 485,
+      "fp": 54,
+      "fn": 17
+    },
+    "greedy": {
+      "records": 131,
+      "skipped": 0,
+      "invalid": 0,
+      "unknown": 3,
+      "exact": 81,
+      "precision": 0.8628158844765343,
+      "recall": 0.952191235059761,
+      "f1": 0.9053030303030303,
+      "perKind": {
+        "external-social": {
+          "n": 131,
+          "exact": 81
+        }
+      },
+      "tp": 478,
+      "fp": 76,
+      "fn": 24
+    },
+    "timing": {
+      "samples": 2620,
+      "medianMs": 0.030375999999989745,
+      "p95Ms": 0.129004000000009,
+      "charsPerSecond": 353562
+    }
+  },
+  "recognition": {
+    "uniqueSpellings": 207,
+    "legacyAccepted": 203,
+    "legacyThrows": 0,
+    "modernAccepted": 207,
+    "legacyMeanMs": 2.031545188405797,
+    "modernMeanMs": 0.005961502415458739
+  },
+  "runtimeSize": {
+    "rawBytes": 9324,
+    "gzipBytes": 2960
+  }
+}

@@ -1,0 +1,1353 @@
+{
+  "fixtures": {
+    "baseline": {
+      "n": 102,
+      "exact": 100,
+      "f1": 0.9926289926289926,
+      "tp": 202,
+      "fp": 1,
+      "fn": 2,
+      "lossless": 102,
+      "unknown": 0
+    },
+    "current": {
+      "n": 102,
+      "exact": 101,
+      "f1": 0.9975550122249389,
+      "tp": 204,
+      "fp": 0,
+      "fn": 1,
+      "lossless": 102,
+      "unknown": 0
+    },
+    "rulesOnly": {
+      "n": 102,
+      "exact": 100,
+      "f1": 0.9926289926289926,
+      "tp": 202,
+      "fp": 1,
+      "fn": 2,
+      "lossless": 102,
+      "unknown": 0
+    },
+    "fixed": 1,
+    "regressed": 0,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "oldExact": false,
+        "newExact": true,
+        "reference": "อุ|ดร|ธา|นี",
+        "baseline": "อุด|ร|ธา|นี",
+        "current": "อุ|ดร|ธา|นี"
+      },
+      {
+        "oldExact": true,
+        "newExact": true,
+        "reference": "เพ|ลา",
+        "baseline": "เพลา",
+        "current": "เพ|ลา"
+      }
+    ]
+  },
+  "tuning-chat": {
+    "baseline": {
+      "n": 34,
+      "exact": 34,
+      "f1": 1,
+      "tp": 193,
+      "fp": 0,
+      "fn": 0,
+      "lossless": 34,
+      "unknown": 0
+    },
+    "current": {
+      "n": 34,
+      "exact": 34,
+      "f1": 1,
+      "tp": 193,
+      "fp": 0,
+      "fn": 0,
+      "lossless": 34,
+      "unknown": 0
+    },
+    "rulesOnly": {
+      "n": 34,
+      "exact": 34,
+      "f1": 1,
+      "tp": 193,
+      "fp": 0,
+      "fn": 0,
+      "lossless": 34,
+      "unknown": 0
+    },
+    "fixed": 0,
+    "regressed": 0,
+    "ablationIdentical": true,
+    "changes": []
+  },
+  "heldout-chat": {
+    "baseline": {
+      "n": 40,
+      "exact": 39,
+      "f1": 0.9951923076923077,
+      "tp": 207,
+      "fp": 1,
+      "fn": 1,
+      "lossless": 40,
+      "unknown": 0
+    },
+    "current": {
+      "n": 40,
+      "exact": 40,
+      "f1": 1,
+      "tp": 208,
+      "fp": 0,
+      "fn": 0,
+      "lossless": 40,
+      "unknown": 0
+    },
+    "rulesOnly": {
+      "n": 40,
+      "exact": 39,
+      "f1": 0.9951923076923077,
+      "tp": 207,
+      "fp": 1,
+      "fn": 1,
+      "lossless": 40,
+      "unknown": 0
+    },
+    "fixed": 1,
+    "regressed": 0,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "oldExact": false,
+        "newExact": true,
+        "reference": "บ้าน|ตรง|ข้าม|ต|ลาด|สด",
+        "baseline": "บ้าน|ตรง|ข้า|มต|ลาด|สด",
+        "current": "บ้าน|ตรง|ข้าม|ต|ลาด|สด"
+      }
+    ]
+  },
+  "shipping-chat-270": {
+    "baseline": {
+      "n": 270,
+      "exact": 259,
+      "f1": 0.9935115494419933,
+      "tp": 1914,
+      "fp": 12,
+      "fn": 13,
+      "lossless": 270,
+      "unknown": 1
+    },
+    "current": {
+      "n": 270,
+      "exact": 265,
+      "f1": 0.9976653696498055,
+      "tp": 1923,
+      "fp": 5,
+      "fn": 4,
+      "lossless": 270,
+      "unknown": 1
+    },
+    "rulesOnly": {
+      "n": 270,
+      "exact": 259,
+      "f1": 0.9935115494419933,
+      "tp": 1914,
+      "fp": 12,
+      "fn": 13,
+      "lossless": 270,
+      "unknown": 1
+    },
+    "fixed": 6,
+    "regressed": 0,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "id": "leave_parcel-16",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "มี|กล่อง|รับ|ของ|อยู่|ข้าง|รั้ว",
+        "baseline": "มีก|ล่อง|รับ|ของ|อยู่|ข้าง|รั้ว",
+        "current": "มี|กล่อง|รับ|ของ|อยู่|ข้าง|รั้ว"
+      },
+      {
+        "id": "delivery_time-04",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "หลัง|เที่ยง|ถึง|บ่าย|สาม|มี|คน|อยู่",
+        "baseline": "หลัง|เที่ยง|ถึง|บ่าย|สาม|มีค|นอ|ยู่",
+        "current": "หลัง|เที่ยง|ถึง|บ่าย|สาม|มี|คน|อยู่"
+      },
+      {
+        "id": "delivery_time-17",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "วัน|หยุด|ยาว|บ้าน|ไม่|มี|คน|อยู่",
+        "baseline": "วัน|หยุด|ยาว|บ้าน|ไม่|มีค|นอ|ยู่",
+        "current": "วัน|หยุด|ยาว|บ้าน|ไม่|มี|คน|อยู่"
+      },
+      {
+        "id": "address_format-24",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "บ้าน|อยู่|บน|ถ|นน|เลียบ|คลอง",
+        "baseline": "บ้าน|อยู่บ|นถ|นน|เลียบ|คลอง",
+        "current": "บ้าน|อยู่|บน|ถ|นน|เลียบ|คลอง"
+      },
+      {
+        "id": "carrier_handling-16",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ของ|หนัก|ช่วย|ให้|คน|ส่ง|ยก|ระ|วัง",
+        "baseline": "ของ|หนัก|ช่วย|ให้|คน|ส่ง|ย|กระ|วัง",
+        "current": "ของ|หนัก|ช่วย|ให้|คน|ส่ง|ยก|ระ|วัง"
+      },
+      {
+        "id": "payment-19",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "มี|ค่า|บ|ริ|การ|เพิ่ม|ไหม",
+        "baseline": "มี|ค่าบ|ริ|การ|เพิ่ม|ไหม",
+        "current": "มี|ค่า|บ|ริ|การ|เพิ่ม|ไหม"
+      }
+    ]
+  },
+  "shipping-full-30": {
+    "baseline": {
+      "n": 30,
+      "exact": 27,
+      "f1": 0.9963636363636363,
+      "tp": 548,
+      "fp": 2,
+      "fn": 2,
+      "lossless": 30,
+      "unknown": 0
+    },
+    "current": {
+      "n": 30,
+      "exact": 28,
+      "f1": 0.997275204359673,
+      "tp": 549,
+      "fp": 2,
+      "fn": 1,
+      "lossless": 30,
+      "unknown": 0
+    },
+    "rulesOnly": {
+      "n": 30,
+      "exact": 27,
+      "f1": 0.9963636363636363,
+      "tp": 548,
+      "fp": 2,
+      "fn": 2,
+      "lossless": 30,
+      "unknown": 0
+    },
+    "fixed": 1,
+    "regressed": 0,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "id": "full-chat-15",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "คุณ|ป้า|รับ|แทน |เบอร์ 09x-xxx-xxxx\nบ้าน|หลัง|คา|ฟ้า|ข้าง|วัด |ถ้า|รถ|เข้า|ไม่|ได้|ให้|โทร|ถาม|ซอย|แรก",
+        "baseline": "คุณ|ป้า|รับ|แทน| |เบอร์| 09x-xxx-xxxx\n|บ้าน|หลัง|คา|ฟ้า|ข้าง|วัด| |ถ้ารถ|เข้า|ไม่|ได้|ให้|โทร|ถาม|ซอย|แรก",
+        "current": "คุณ|ป้า|รับ|แทน| |เบอร์| 09x-xxx-xxxx\n|บ้าน|หลัง|คา|ฟ้า|ข้าง|วัด| |ถ้า|รถ|เข้า|ไม่|ได้|ให้|โทร|ถาม|ซอย|แรก"
+      }
+    ]
+  },
+  "round3-holdout-100": {
+    "baseline": {
+      "n": 100,
+      "exact": 90,
+      "f1": 0.9935097353969047,
+      "tp": 995,
+      "fp": 9,
+      "fn": 4,
+      "lossless": 100,
+      "unknown": 1
+    },
+    "current": {
+      "n": 100,
+      "exact": 93,
+      "f1": 0.9960079840319361,
+      "tp": 998,
+      "fp": 7,
+      "fn": 1,
+      "lossless": 100,
+      "unknown": 1
+    },
+    "rulesOnly": {
+      "n": 100,
+      "exact": 90,
+      "f1": 0.9935097353969047,
+      "tp": 995,
+      "fp": 9,
+      "fn": 4,
+      "lossless": 100,
+      "unknown": 1
+    },
+    "fixed": 3,
+    "regressed": 0,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "id": "round3-082",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ร้าน|จัด|ส่ง|ทุก|วัน|หรือ|เฉ|พาะ|วัน|ทำ|งาน",
+        "baseline": "ร้าน|จัด|ส่ง|ทุ|กวัน|หรือ|เฉ|พาะ|วัน|ทำ|งาน",
+        "current": "ร้าน|จัด|ส่ง|ทุก|วัน|หรือ|เฉ|พาะ|วัน|ทำ|งาน"
+      },
+      {
+        "id": "round3-098",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "คน|รับ|คุณ|ป้า|นิด |เบอร์ 08x-xxx-xxxx\nบ้าน|หลัง|แรก|ฝั่ง|ขวา|ของ|ถ|นน\nโทร|ก่อน|เข้า|ซอย|เพราะ|มี|รถ|จอด|ขวาง|ทาง",
+        "baseline": "คน|รับ|คุณ|ป้า|นิด| |เบอร์| 08x-xxx-xxxx\n|บ้าน|หลัง|แรก|ฝั่ง|ขวา|ของ|ถ|นน|\n|โทร|ก่อน|เข้า|ซอย|เพราะ|มีรถ|จอด|ขวาง|ทาง",
+        "current": "คน|รับ|คุณ|ป้า|นิด| |เบอร์| 08x-xxx-xxxx\n|บ้าน|หลัง|แรก|ฝั่ง|ขวา|ของ|ถ|นน|\n|โทร|ก่อน|เข้า|ซอย|เพราะ|มี|รถ|จอด|ขวาง|ทาง"
+      },
+      {
+        "id": "round3-099",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ของ|ชิ้น|ใหญ่|มาก|ค่ะ |ขอ|ปลาย|ทาง|เป็น|บ้าน|เลข|ที่ 21/7\nถ้า|เป็น|รถ|ใหญ่|จอด|ไว้|ปาก|ซอย|แล้ว|โทร|หา",
+        "baseline": "ของ|ชิ้น|ใหญ่|มาก|ค่ะ| |ขอป|ลาย|ทาง|เป็น|บ้าน|เลข|ที่| 21/7\n|ถ้า|เป็น|รถ|ใหญ่|จอด|ไว้|ปาก|ซอย|แล้ว|โทร|หา",
+        "current": "ของ|ชิ้น|ใหญ่|มาก|ค่ะ| |ขอ|ปลาย|ทาง|เป็น|บ้าน|เลข|ที่| 21/7\n|ถ้า|เป็น|รถ|ใหญ่|จอด|ไว้|ปาก|ซอย|แล้ว|โทร|หา"
+      }
+    ]
+  },
+  "round3-sealed-60": {
+    "baseline": {
+      "n": 60,
+      "exact": 56,
+      "f1": 0.9938434476693052,
+      "tp": 565,
+      "fp": 3,
+      "fn": 4,
+      "lossless": 60,
+      "unknown": 0
+    },
+    "current": {
+      "n": 60,
+      "exact": 59,
+      "f1": 0.9991220368744512,
+      "tp": 569,
+      "fp": 1,
+      "fn": 0,
+      "lossless": 60,
+      "unknown": 0
+    },
+    "rulesOnly": {
+      "n": 60,
+      "exact": 56,
+      "f1": 0.9938434476693052,
+      "tp": 565,
+      "fp": 3,
+      "fn": 4,
+      "lossless": 60,
+      "unknown": 0
+    },
+    "fixed": 3,
+    "regressed": 0,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "id": "sealed-12",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ถ้า|ไม่|มี|คน|อยู่|ให้|วาง|ไว้|ใต้|บัน|ได",
+        "baseline": "ถ้า|ไม่|มีค|นอ|ยู่|ให้|วาง|ไว้|ใต้|บัน|ได",
+        "current": "ถ้า|ไม่|มี|คน|อยู่|ให้|วาง|ไว้|ใต้|บัน|ได"
+      },
+      {
+        "id": "sealed-31",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "กล่อง|มี|ของ|เหลว|รบ|กวน|อย่า|ข|ย่า|แรง",
+        "baseline": "กล่อง|มี|ของ|เหลว|รบ|กวน|อย่าข|ย่า|แรง",
+        "current": "กล่อง|มี|ของ|เหลว|รบ|กวน|อย่า|ข|ย่า|แรง"
+      },
+      {
+        "id": "sealed-36",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ถ้า|รถ|รอบ|แรก|เต็ม|รอ|รอบ|ถัด|ไป",
+        "baseline": "ถ้ารถ|รอบ|แรก|เต็ม|รอ|รอบ|ถัด|ไป",
+        "current": "ถ้า|รถ|รอบ|แรก|เต็ม|รอ|รอบ|ถัด|ไป"
+      }
+    ]
+  },
+  "round5-shipping-200": {
+    "baseline": {
+      "n": 200,
+      "exact": 167,
+      "f1": 0.9882459312839059,
+      "tp": 2186,
+      "fp": 21,
+      "fn": 31,
+      "lossless": 200,
+      "unknown": 3
+    },
+    "current": {
+      "n": 200,
+      "exact": 181,
+      "f1": 0.9936823104693141,
+      "tp": 2202,
+      "fp": 13,
+      "fn": 15,
+      "lossless": 200,
+      "unknown": 3
+    },
+    "rulesOnly": {
+      "n": 200,
+      "exact": 167,
+      "f1": 0.9882459312839059,
+      "tp": 2186,
+      "fp": 21,
+      "fn": 31,
+      "lossless": 200,
+      "unknown": 3
+    },
+    "fixed": 16,
+    "regressed": 2,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "id": "receiving-07",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "วัน|นี้|ผม|อยู่|เวร|ที่|ห้อง|พัก|พ|ยา|บาล",
+        "baseline": "วัน|นี้ผ|มอ|ยู่|เวร|ที่|ห้อง|พัก|พ|ยา|บาล",
+        "current": "วัน|นี้|ผม|อยู่|เวร|ที่|ห้อง|พัก|พ|ยา|บาล"
+      },
+      {
+        "id": "navigation-03",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ทาง|ลัด|ข้าง|คลอง|ปิด|ซ่อม|อยู่|ให้|อ้อม|ต|ลาด",
+        "baseline": "ทาง|ลัด|ข้าง|คลอง|ปิด|ซ่อม|อยู่|ให้|อ้อ|มต|ลาด",
+        "current": "ทาง|ลัด|ข้าง|คลอง|ปิด|ซ่อม|อยู่|ให้|อ้อม|ต|ลาด"
+      },
+      {
+        "id": "navigation-07",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ซอย|นี้|รถ|ใหญ่|เข้า|ไม่|ได้|ต้อง|จอด|ริม|ทาง",
+        "baseline": "ซอย|นี้รถ|ใหญ่|เข้า|ไม่|ได้|ต้อง|จอด|ริม|ทาง",
+        "current": "ซอย|นี้|รถ|ใหญ่|เข้า|ไม่|ได้|ต้อง|จอด|ริม|ทาง"
+      },
+      {
+        "id": "changes-11",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ขอ|เพิ่ม|ชื่อ|บ|ริ|ษัท|หน้า|ซอง|ด้วย|ค่ะ",
+        "baseline": "ขอ|เพิ่ม|ชื่|อบ|ริ|ษัท|หน้า|ซอง|ด้วย|ค่ะ",
+        "current": "ขอ|เพิ่ม|ชื่อ|บ|ริ|ษัท|หน้า|ซอง|ด้วย|ค่ะ"
+      },
+      {
+        "id": "changes-17",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ลบ|หมาย|เหตุ|เรื่อง|ฝาก|ร้าน|ออก|ได้|เลย",
+        "baseline": "ลบ|หมาย|เห|ตุ|เรื่อง|ฝาก|ร้าน|ออก|ได้|เลย",
+        "current": "ลบ|หมาย|เหตุ|เรื่อง|ฝาก|ร้าน|ออก|ได้|เลย"
+      },
+      {
+        "id": "packing-12",
+        "oldExact": false,
+        "newExact": false,
+        "reference": "ภาย|ใน|เป็น|เซ|รา|มิก|ก|รุ|ณา|ยก|ด้วย|ความ|ระ|วัง",
+        "baseline": "ภาย|ใน|เป็น|เซรา|มิก|กรุ|ณาย|ก|ด้วย|ความ|ระ|วัง",
+        "current": "ภาย|ใน|เป็น|เซรา|มิก|กรุ|ณา|ยก|ด้วย|ความ|ระ|วัง"
+      },
+      {
+        "id": "packing-19",
+        "oldExact": false,
+        "newExact": false,
+        "reference": "ถ้า|มี|ของ|ชำ|รุด|ให้|แจ้ง|ก่อน|บรร|จุ",
+        "baseline": "ถ้า|มี|ของ|ชำ|รุด|ให้|แจ้ง|ก่อ|นบ|รร|จุ",
+        "current": "ถ้า|มี|ของ|ชำ|รุด|ให้|แจ้ง|ก่อน|บ|รร|จุ"
+      },
+      {
+        "id": "payment_admin-09",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ของ|เคลม|ไม่|มี|ค่า|บ|ริ|การ|เพิ่ม",
+        "baseline": "ของ|เคลม|ไม่|มี|ค่าบ|ริ|การ|เพิ่ม",
+        "current": "ของ|เคลม|ไม่|มี|ค่า|บ|ริ|การ|เพิ่ม"
+      },
+      {
+        "id": "payment_admin-17",
+        "oldExact": false,
+        "newExact": false,
+        "reference": "บ|ริ|ษัท|รับ|วาง|บิล|ทุก|วัน|พุธ|เว้น|วัน|หยุด",
+        "baseline": "บ|ริ|ษั|ทรับ|วาง|บิล|ทุ|กวัน|พุธ|เว้น|วัน|หยุด",
+        "current": "บ|ริ|ษั|ทรับ|วาง|บิล|ทุก|วัน|พุธ|เว้น|วัน|หยุด"
+      },
+      {
+        "id": "payment_admin-20",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "เบิก|จ่าย|ได้|หลัง|จาก|ฝ่าย|บัญ|ชี|ลง|นาม",
+        "baseline": "เบิก|จ่าย|ได้|หลัง|จาก|ฝ่าย|บัญ|ชีล|ง|นาม",
+        "current": "เบิก|จ่าย|ได้|หลัง|จาก|ฝ่าย|บัญ|ชี|ลง|นาม"
+      },
+      {
+        "id": "scheduling-17",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "รอ|รถ|ขน|ส่ง|รอบ|จาก|ต่าง|อำ|เภอ|อยู่",
+        "baseline": "รอรถ|ขน|ส่ง|รอบ|จาก|ต่าง|อำ|เภอ|อยู่",
+        "current": "รอ|รถ|ขน|ส่ง|รอบ|จาก|ต่าง|อำ|เภอ|อยู่"
+      },
+      {
+        "id": "incidents-20",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ขอ|สอบ|ถาม|สา|เหตุ|ที่|พัส|ดุ|ยัง|ไม่|ถึง|ปลาย|ทาง",
+        "baseline": "ขอ|สอบ|ถาม|สา|เห|ตุ|ที่|พัส|ดุ|ยัง|ไม่|ถึง|ปลาย|ทาง",
+        "current": "ขอ|สอบ|ถาม|สา|เหตุ|ที่|พัส|ดุ|ยัง|ไม่|ถึง|ปลาย|ทาง"
+      },
+      {
+        "id": "return_exchange-06",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ชิ้น|เก่า|ผม|แพ็ก|รอ|รถ|มา|รับ|คืน|แล้ว",
+        "baseline": "ชิ้น|เก่า|ผม|แพ็ก|รอรถ|มา|รับ|คืน|แล้ว",
+        "current": "ชิ้น|เก่า|ผม|แพ็ก|รอ|รถ|มา|รับ|คืน|แล้ว"
+      },
+      {
+        "id": "return_exchange-15",
+        "oldExact": false,
+        "newExact": false,
+        "reference": "ขอ|ให้|ช่าง|ตรวจ|สอบ|อุ|ป|กรณ์|ก่อน|ส่ง|กลับ",
+        "baseline": "ขอ|ให้|ช่าง|ตรวจ|สอบ|อุป|กรณ์|ก่อน|ส่ง|กลับ",
+        "current": "ขอ|ให้|ช่าง|ตรวจ|สอบ|อุ|ปกรณ์|ก่อน|ส่ง|กลับ"
+      },
+      {
+        "id": "long_messages-03",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ที่|อยู่|จัด|ส่ง|ขอ|ใช้|บ้าน|เลข|ที่| 12/xx |หมู่|หก| ตำ|บล|ริม|น้ำ\n|ซอย|แรก|เข้า|ได้|ทั้ง|สอง|ทาง|แต่|หลัง|บ่าย|สี่|รถ|ติด",
+        "baseline": "ที่|อยู่|จัด|ส่ง|ขอ|ใช้|บ้าน|เลข|ที่| 12/xx |หมู่|หก| |ตำ|บล|ริม|น้ำ|\n|ซอย|แรก|เข้า|ได้|ทั้ง|สอง|ทาง|แต่|หลัง|บ่าย|สี่รถ|ติด",
+        "current": "ที่|อยู่|จัด|ส่ง|ขอ|ใช้|บ้าน|เลข|ที่| 12/xx |หมู่|หก| |ตำ|บล|ริม|น้ำ|\n|ซอย|แรก|เข้า|ได้|ทั้ง|สอง|ทาง|แต่|หลัง|บ่าย|สี่|รถ|ติด"
+      },
+      {
+        "id": "long_messages-09",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "บ้าน|นี้|อยู่|ใกล้|สะ|พาน|ข้าม|คลอง\n|รถ|เก๋ง|เข้า|ได้|แต่|รถ|กระ|บะ|ต่อ|กรง|เข้า|ไม่|สะ|ดวก",
+        "baseline": "บ้าน|นี้|อยู่|ใกล้|สะ|พาน|ข้าม|คลอง|\n|รถ|เก๋ง|เข้า|ได้|แต่รถ|กระ|บะ|ต่อ|กรง|เข้า|ไม่|สะ|ดวก",
+        "current": "บ้าน|นี้|อยู่|ใกล้|สะ|พาน|ข้าม|คลอง|\n|รถ|เก๋ง|เข้า|ได้|แต่|รถ|กระ|บะ|ต่อ|กรง|เข้า|ไม่|สะ|ดวก"
+      },
+      {
+        "id": "long_messages-17",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "อา|หาร|แช่|แข็ง|ส่ง|มา|ไม่|ได้|ถ้า|รถ|เก็บ|ค้าง|คืน\n|รบ|กวน|เช็ก|เว|ลา|เดิน|ทาง|กับ|คน|ขับ|ก่อน",
+        "baseline": "อา|หาร|แช่|แข็ง|ส่ง|มา|ไม่|ได้|ถ้ารถ|เก็บ|ค้าง|คืน|\n|รบ|กวน|เช็ก|เว|ลา|เดิน|ทาง|กับ|คน|ขับ|ก่อน",
+        "current": "อา|หาร|แช่|แข็ง|ส่ง|มา|ไม่|ได้|ถ้า|รถ|เก็บ|ค้าง|คืน|\n|รบ|กวน|เช็ก|เว|ลา|เดิน|ทาง|กับ|คน|ขับ|ก่อน"
+      },
+      {
+        "id": "long_messages-20",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "มี|สอง|ราย|การ|ที่|ต้อง|คืน|เพราะ|ของ|ไม่|ตรง|สี\n|ขอ|ให้|ส่ง|ตัว|ใหม่|มา|พร้อม|รถ|ที่|มา|รับ|ของ|คืน",
+        "baseline": "มี|สอง|ราย|การ|ที่|ต้อง|คืน|เพราะ|ของ|ไม่|ตรง|สี|\n|ขอ|ให้|ส่ง|ตัว|ใหม่|มาพ|ร้อม|รถ|ที่|มา|รับ|ของ|คืน",
+        "current": "มี|สอง|ราย|การ|ที่|ต้อง|คืน|เพราะ|ของ|ไม่|ตรง|สี|\n|ขอ|ให้|ส่ง|ตัว|ใหม่|มา|พร้อม|รถ|ที่|มา|รับ|ของ|คืน"
+      },
+      {
+        "id": "buyer_conversation-04",
+        "oldExact": true,
+        "newExact": false,
+        "reference": "อยาก|ได้|แบบ|ไม่|หวาน|มาก|ร้าน|เลือก|ให้|ได้|หรือ|เปล่า",
+        "baseline": "อยาก|ได้|แบบ|ไม่|หวาน|มาก|ร้าน|เลือก|ให้|ได้|หรือ|เปล่า",
+        "current": "อยาก|ได้|แบบ|ไม่|หวาน|มา|กร้าน|เลือก|ให้|ได้|หรือ|เปล่า"
+      },
+      {
+        "id": "buyer_conversation-12",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ร้าน|เป็น|ผู้|ผ|ลิต|เอง|หรือ|รับ|จาก|โรง|งาน",
+        "baseline": "ร้าน|เป็น|ผู้ผ|ลิต|เอง|หรือ|รับ|จาก|โรง|งาน",
+        "current": "ร้าน|เป็น|ผู้|ผ|ลิต|เอง|หรือ|รับ|จาก|โรง|งาน"
+      },
+      {
+        "id": "buyer_conversation-16",
+        "oldExact": true,
+        "newExact": false,
+        "reference": "ผม|อยาก|สั่ง|ให้|ส่ง|ถึง|ก่อน|วัน|เกิด|วัน|อัง|คาร",
+        "baseline": "ผม|อยาก|สั่ง|ให้|ส่ง|ถึง|ก่อน|วัน|เกิด|วัน|อัง|คาร",
+        "current": "ผ|มอ|ยาก|สั่ง|ให้|ส่ง|ถึง|ก่อน|วัน|เกิด|วัน|อัง|คาร"
+      },
+      {
+        "id": "buyer_conversation-20",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "รา|คา|นี้|รวม|ค่า|ส|กรีน|ชื่อ|บน|แก้ว|แล้ว|หรือ|ยัง",
+        "baseline": "รา|คา|นี้|รวม|ค่าส|กรีน|ชื่อ|บน|แก้ว|แล้ว|หรือ|ยัง",
+        "current": "รา|คา|นี้|รวม|ค่า|ส|กรีน|ชื่อ|บน|แก้ว|แล้ว|หรือ|ยัง"
+      }
+    ]
+  },
+  "round6-sealed-100": {
+    "baseline": {
+      "n": 100,
+      "exact": 77,
+      "f1": 0.9792452830188679,
+      "tp": 1038,
+      "fp": 24,
+      "fn": 20,
+      "lossless": 100,
+      "unknown": 3
+    },
+    "current": {
+      "n": 100,
+      "exact": 89,
+      "f1": 0.9905838041431262,
+      "tp": 1052,
+      "fp": 14,
+      "fn": 6,
+      "lossless": 100,
+      "unknown": 3
+    },
+    "rulesOnly": {
+      "n": 100,
+      "exact": 77,
+      "f1": 0.9792452830188679,
+      "tp": 1038,
+      "fp": 24,
+      "fn": 20,
+      "lossless": 100,
+      "unknown": 3
+    },
+    "fixed": 12,
+    "regressed": 0,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "id": "consonant_competition-02",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ช่วย|ดู|กล่อง|ที่|วาง|ตรง|หน้า|ร้าน",
+        "baseline": "ช่วย|ดูก|ล่อง|ที่|วาง|ตรง|หน้า|ร้าน",
+        "current": "ช่วย|ดู|กล่อง|ที่|วาง|ตรง|หน้า|ร้าน"
+      },
+      {
+        "id": "consonant_competition-11",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ผม|มี|นก|อยู่|ใน|กรง|หลัง|บ้าน",
+        "baseline": "ผม|มีน|กอ|ยู่|ใน|กรง|หลัง|บ้าน",
+        "current": "ผม|มี|นก|อยู่|ใน|กรง|หลัง|บ้าน"
+      },
+      {
+        "id": "consonant_competition-12",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "รอ|รถ|ตู้|อยู่|ที่|จุด|รับ|ส่ง",
+        "baseline": "รอรถ|ตู้|อยู่|ที่|จุด|รับ|ส่ง",
+        "current": "รอ|รถ|ตู้|อยู่|ที่|จุด|รับ|ส่ง"
+      },
+      {
+        "id": "consonant_competition-13",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ดู|นก|ที่|เกาะ|รั้ว|จะ|เห็น|บ้าน|เรา",
+        "baseline": "ดูน|ก|ที่|เกาะ|รั้ว|จะ|เห็น|บ้าน|เรา",
+        "current": "ดู|นก|ที่|เกาะ|รั้ว|จะ|เห็น|บ้าน|เรา"
+      },
+      {
+        "id": "implicit_pairs-04",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "น้อง|อยู่|บน|รถ|เมล์|กำ|ลัง|กลับ|บ้าน",
+        "baseline": "น้อง|อยู่บ|นรถ|เมล์|กำ|ลัง|กลับ|บ้าน",
+        "current": "น้อง|อยู่|บน|รถ|เมล์|กำ|ลัง|กลับ|บ้าน"
+      },
+      {
+        "id": "implicit_pairs-08",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ใน|แอป|ขึ้น|ส|ถา|นะ|รอ|นำ|จ่าย",
+        "baseline": "ใน|แอป|ขึ้|นส|ถา|นะ|รอ|นำ|จ่าย",
+        "current": "ใน|แอป|ขึ้น|ส|ถา|นะ|รอ|นำ|จ่าย"
+      },
+      {
+        "id": "implicit_pairs-09",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ถ้า|คน|ขับ|ผ่าน|ต|ลาด|แล้ว|ขอ|ให้|โทร|มา",
+        "baseline": "ถ้า|คน|ขับ|ผ่า|นต|ลาด|แล้ว|ขอ|ให้|โทร|มา",
+        "current": "ถ้า|คน|ขับ|ผ่าน|ต|ลาด|แล้ว|ขอ|ให้|โทร|มา"
+      },
+      {
+        "id": "implicit_pairs-15",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ชื่อ|บ|ริ|ษัท|บน|กล่อง|ยัง|ไม่|ถูก|ต้อง",
+        "baseline": "ชื่|อบ|ริ|ษัท|บน|กล่อง|ยัง|ไม่|ถูก|ต้อง",
+        "current": "ชื่อ|บ|ริ|ษัท|บน|กล่อง|ยัง|ไม่|ถูก|ต้อง"
+      },
+      {
+        "id": "mixed_chat-19",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "พี่|ไม่|ทราบ|ร|หัส|สา|ขา|ค่ะ| |ดู|ที่|ชื่อ|ต|ลาด|ได้|มั้ย",
+        "baseline": "พี่|ไม่|ทราบ|ร|หัส|สา|ขา|ค่ะ| |ดู|ที่|ชื่|อต|ลาด|ได้|มั้ย",
+        "current": "พี่|ไม่|ทราบ|ร|หัส|สา|ขา|ค่ะ| |ดู|ที่|ชื่อ|ต|ลาด|ได้|มั้ย"
+      },
+      {
+        "id": "multi-02",
+        "oldExact": false,
+        "newExact": false,
+        "reference": "วัน|นี้|รถ|ของ|ร้าน|เสีย|กลาง|ทาง\n|ถ้า|รอ|ไม่|ไหว|ขอ|ให้|คน|รับ|มา|เอา|ที่|คลัง|เอง",
+        "baseline": "วัน|นี้รถ|ของ|ร้าน|เสียก|ลาง|ทาง|\n|ถ้า|รอ|ไม่|ไหว|ขอ|ให้|คน|รับ|มา|เอา|ที่|คลัง|เอง",
+        "current": "วัน|นี้|รถ|ของ|ร้าน|เสียก|ลาง|ทาง|\n|ถ้า|รอ|ไม่|ไหว|ขอ|ให้|คน|รับ|มา|เอา|ที่|คลัง|เอง"
+      },
+      {
+        "id": "multi-15",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ร้าน|ปิด|ทำ|ความ|สะ|อาด|ตอน|บ่าย\n|ถ้า|รถ|มา|แล้ว|ขอ|ให้|รอ|สัก|ห้า|นา|ที",
+        "baseline": "ร้าน|ปิด|ทำ|ความ|สะ|อาด|ตอน|บ่าย|\n|ถ้ารถ|มา|แล้ว|ขอ|ให้|รอ|สัก|ห้า|นา|ที",
+        "current": "ร้าน|ปิด|ทำ|ความ|สะ|อาด|ตอน|บ่าย|\n|ถ้า|รถ|มา|แล้ว|ขอ|ให้|รอ|สัก|ห้า|นา|ที"
+      },
+      {
+        "id": "multi-19",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ของ|ไป|ส่ง|ที่|จุด|แลก|บัตร|ก่อน|ถึง|ลิฟต์\n|ถ้า|รถ|เข้า|ไม่|ได้|ให้|จอด|ริม|ถ|นน|หลัก",
+        "baseline": "ของ|ไป|ส่ง|ที่|จุด|แลก|บัตร|ก่อน|ถึง|ลิฟต์|\n|ถ้ารถ|เข้า|ไม่|ได้|ให้|จอด|ริม|ถ|นน|หลัก",
+        "current": "ของ|ไป|ส่ง|ที่|จุด|แลก|บัตร|ก่อน|ถึง|ลิฟต์|\n|ถ้า|รถ|เข้า|ไม่|ได้|ให้|จอด|ริม|ถ|นน|หลัก"
+      },
+      {
+        "id": "multi-20",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ช่วย|เขียน|หมาย|เหตุ|ว่า|ห้าม|ทับ|กล่อง|บน|ใบ|ส่ง|ของ\n|ข้าง|ใน|เป็น|ของ|สะ|สม|ที่|หา|มา|นาน",
+        "baseline": "ช่วย|เขียน|หมาย|เห|ตุ|ว่า|ห้าม|ทับ|กล่อง|บน|ใบ|ส่ง|ของ|\n|ข้าง|ใน|เป็น|ของ|สะ|สม|ที่|หา|มา|นาน",
+        "current": "ช่วย|เขียน|หมาย|เหตุ|ว่า|ห้าม|ทับ|กล่อง|บน|ใบ|ส่ง|ของ|\n|ข้าง|ใน|เป็น|ของ|สะ|สม|ที่|หา|มา|นาน"
+      }
+    ]
+  },
+  "round7-shipping-100": {
+    "baseline": {
+      "n": 100,
+      "exact": 90,
+      "f1": 0.9899425287356322,
+      "tp": 689,
+      "fp": 6,
+      "fn": 8,
+      "lossless": 100,
+      "unknown": 0
+    },
+    "current": {
+      "n": 100,
+      "exact": 95,
+      "f1": 0.9949820788530466,
+      "tp": 694,
+      "fp": 4,
+      "fn": 3,
+      "lossless": 100,
+      "unknown": 0
+    },
+    "rulesOnly": {
+      "n": 100,
+      "exact": 90,
+      "f1": 0.9899425287356322,
+      "tp": 689,
+      "fp": 6,
+      "fn": 8,
+      "lossless": 100,
+      "unknown": 0
+    },
+    "fixed": 6,
+    "regressed": 1,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "id": "r7-ship-001",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ถ้า|รถ|เข้า|มา|แล้ว|ให้|จอด|ชิด|กำ|แพง",
+        "baseline": "ถ้ารถ|เข้า|มา|แล้ว|ให้|จอด|ชิด|กำ|แพง",
+        "current": "ถ้า|รถ|เข้า|มา|แล้ว|ให้|จอด|ชิด|กำ|แพง"
+      },
+      {
+        "id": "r7-ship-003",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "วัน|นี้|มี|รถ|มา|รับ|ของ|ช่วง|บ่าย",
+        "baseline": "วัน|นี้|มีรถ|มา|รับ|ของ|ช่วง|บ่าย",
+        "current": "วัน|นี้|มี|รถ|มา|รับ|ของ|ช่วง|บ่าย"
+      },
+      {
+        "id": "r7-ship-004",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "รอ|รถ|ส่ง|ของ|อยู่|ริม|ฟุต|บาท",
+        "baseline": "รอรถ|ส่ง|ของ|อยู่|ริม|ฟุต|บาท",
+        "current": "รอ|รถ|ส่ง|ของ|อยู่|ริม|ฟุต|บาท"
+      },
+      {
+        "id": "r7-ship-041",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "บ้าน|อยู่|ถัด|จาก|ศา|ลา|กลาง|หมู่|บ้าน",
+        "baseline": "บ้าน|อยู่|ถัด|จาก|ศา|ลาก|ลาง|หมู่|บ้าน",
+        "current": "บ้าน|อยู่|ถัด|จาก|ศา|ลา|กลาง|หมู่|บ้าน"
+      },
+      {
+        "id": "r7-ship-048",
+        "oldExact": true,
+        "newExact": false,
+        "reference": "เลี้ยว|ขวา|ตรง|ป้าย|ประ|ชา|คม",
+        "baseline": "เลี้ยว|ขวา|ตรง|ป้าย|ประ|ชา|คม",
+        "current": "เลี้ยว|ขวา|ตรง|ป้าย|ประ|ชาค|ม"
+      },
+      {
+        "id": "r7-ship-056",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ประ|ตู|อยู่|ฝั่ง|ตรง|ข้าม|ส|นาม|กี|ฬา",
+        "baseline": "ประ|ตู|อยู่|ฝั่ง|ตรง|ข้า|มส|นาม|กี|ฬา",
+        "current": "ประ|ตู|อยู่|ฝั่ง|ตรง|ข้าม|ส|นาม|กี|ฬา"
+      },
+      {
+        "id": "r7-ship-078",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ขอ|กล่อง|ข|นาด|พอ|ดี|กับ|ขวด",
+        "baseline": "ขอก|ล่อง|ข|นาด|พอ|ดี|กับ|ขวด",
+        "current": "ขอ|กล่อง|ข|นาด|พอ|ดี|กับ|ขวด"
+      }
+    ]
+  },
+  "round7-reserve-80": {
+    "baseline": {
+      "n": 80,
+      "exact": 69,
+      "f1": 0.9866071428571429,
+      "tp": 663,
+      "fp": 11,
+      "fn": 7,
+      "lossless": 80,
+      "unknown": 2
+    },
+    "current": {
+      "n": 80,
+      "exact": 72,
+      "f1": 0.9888475836431226,
+      "tp": 665,
+      "fp": 10,
+      "fn": 5,
+      "lossless": 80,
+      "unknown": 2
+    },
+    "rulesOnly": {
+      "n": 80,
+      "exact": 69,
+      "f1": 0.9866071428571429,
+      "tp": 663,
+      "fp": 11,
+      "fn": 7,
+      "lossless": 80,
+      "unknown": 2
+    },
+    "fixed": 3,
+    "regressed": 0,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "id": "r7-reserve-001",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ไม่|ต้อง|ห่อ|ของ|ขวัญ|นะ|ขอ|กล่อง|เรียบ|ๆ",
+        "baseline": "ไม่|ต้อง|ห่อ|ของ|ขวัญ|นะ|ขอก|ล่อง|เรียบ|ๆ",
+        "current": "ไม่|ต้อง|ห่อ|ของ|ขวัญ|นะ|ขอ|กล่อง|เรียบ|ๆ"
+      },
+      {
+        "id": "r7-reserve-017",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ช่วย|ดู|ข|นาด|กล่อง|ให้|พอ|ใส่|ของ|สอง|ชุด",
+        "baseline": "ช่วย|ดูข|นาด|กล่อง|ให้|พอ|ใส่|ของ|สอง|ชุด",
+        "current": "ช่วย|ดู|ข|นาด|กล่อง|ให้|พอ|ใส่|ของ|สอง|ชุด"
+      },
+      {
+        "id": "r7-reserve-047",
+        "oldExact": false,
+        "newExact": false,
+        "reference": "ผ่าน|ร้าน|สะ|ดวก|ซื้อ|แล้ว|ยู|เทิร์น|กลับ",
+        "baseline": "ผ่าน|ร้าน|สะ|ดวก|ซื้อ|แล้ว|ยู|เทิ|ร์|น|กลับ",
+        "current": "ผ่าน|ร้าน|สะ|ดวก|ซื้อ|แล้ว|ยู|เทิ|ร์|นก|ลับ"
+      },
+      {
+        "id": "r7-reserve-055",
+        "oldExact": false,
+        "newExact": true,
+        "reference": "ป้าย|ชื่อ|ร้าน|เป็น|รูป|ปลา|บน|พื้น|สี|ขาว",
+        "baseline": "ป้าย|ชื่อ|ร้าน|เป็น|รูป|ปลาบ|น|พื้น|สี|ขาว",
+        "current": "ป้าย|ชื่อ|ร้าน|เป็น|รูป|ปลา|บน|พื้น|สี|ขาว"
+      }
+    ]
+  },
+  "newsDev": {
+    "baseline": {
+      "n": 300,
+      "exact": 197,
+      "f1": 0.970287057243579,
+      "tp": 2890,
+      "fp": 134,
+      "fn": 43,
+      "lossless": 300,
+      "unknown": 3
+    },
+    "current": {
+      "n": 300,
+      "exact": 195,
+      "f1": 0.9706621961441744,
+      "tp": 2895,
+      "fp": 137,
+      "fn": 38,
+      "lossless": 300,
+      "unknown": 3
+    },
+    "rulesOnly": {
+      "n": 300,
+      "exact": 197,
+      "f1": 0.970287057243579,
+      "tp": 2890,
+      "fp": 134,
+      "fn": 43,
+      "lossless": 300,
+      "unknown": 3
+    },
+    "fixed": 5,
+    "regressed": 7,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "id": "nutcha-line-469-run-2",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-251-run-2",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-77-run-8",
+        "oldExact": true,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-1682-run-0",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-122-run-10",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-1248-run-1",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-1328-run-1",
+        "oldExact": true,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-1109-run-1",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-1689-run-5",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-1394-run-4",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-1214-run-1",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-706-run-3",
+        "oldExact": true,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-213-run-4",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-874-run-1",
+        "oldExact": true,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-78-run-10",
+        "oldExact": true,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-393-run-3",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-121-run-7",
+        "oldExact": true,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-257-run-1",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-1431-run-0",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-396-run-20",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-1683-run-6",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-1639-run-1",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-951-run-4",
+        "oldExact": true,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-1685-run-3",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-392-run-7",
+        "oldExact": false,
+        "newExact": false
+      }
+    ]
+  },
+  "newsTest": {
+    "baseline": {
+      "n": 300,
+      "exact": 201,
+      "f1": 0.9697690217391305,
+      "tp": 2855,
+      "fp": 129,
+      "fn": 49,
+      "lossless": 300,
+      "unknown": 1
+    },
+    "current": {
+      "n": 300,
+      "exact": 210,
+      "f1": 0.9730096757766084,
+      "tp": 2866,
+      "fp": 121,
+      "fn": 38,
+      "lossless": 300,
+      "unknown": 1
+    },
+    "rulesOnly": {
+      "n": 300,
+      "exact": 201,
+      "f1": 0.9697690217391305,
+      "tp": 2855,
+      "fp": 129,
+      "fn": 49,
+      "lossless": 300,
+      "unknown": 1
+    },
+    "fixed": 10,
+    "regressed": 1,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "id": "nutcha-line-683-run-1",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-695-run-1",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-335-run-4",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-862-run-6",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-360-run-3",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-1148-run-2",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-865-run-4",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-1790-run-4",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-987-run-4",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-56-run-3",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-1160-run-4",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-356-run-8",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-511-run-1",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-1346-run-1",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-636-run-0",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-589-run-4",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-388-run-0",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-514-run-0",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-1155-run-6",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-562-run-7",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-983-run-7",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-847-run-9",
+        "oldExact": true,
+        "newExact": false
+      }
+    ]
+  },
+  "newsReserve": {
+    "baseline": {
+      "n": 200,
+      "exact": 124,
+      "f1": 0.9651076466221232,
+      "tp": 1950,
+      "fp": 105,
+      "fn": 36,
+      "lossless": 200,
+      "unknown": 7
+    },
+    "current": {
+      "n": 200,
+      "exact": 130,
+      "f1": 0.9698616600790514,
+      "tp": 1963,
+      "fp": 99,
+      "fn": 23,
+      "lossless": 200,
+      "unknown": 7
+    },
+    "rulesOnly": {
+      "n": 200,
+      "exact": 124,
+      "f1": 0.9651076466221232,
+      "tp": 1950,
+      "fp": 105,
+      "fn": 36,
+      "lossless": 200,
+      "unknown": 7
+    },
+    "fixed": 7,
+    "regressed": 1,
+    "ablationIdentical": true,
+    "changes": [
+      {
+        "id": "nutcha-line-12-run-6",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-1177-run-4",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-635-run-7",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-1805-run-4",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-1802-run-2",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-476-run-7",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-1027-run-7",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-569-run-1",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-590-run-6",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-590-run-9",
+        "oldExact": true,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-569-run-9",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-1151-run-6",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-1822-run-3",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-1148-run-5",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-98-run-2",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-590-run-1",
+        "oldExact": false,
+        "newExact": false
+      },
+      {
+        "id": "nutcha-line-511-run-0",
+        "oldExact": false,
+        "newExact": true
+      },
+      {
+        "id": "nutcha-line-1269-run-1",
+        "oldExact": false,
+        "newExact": false
+      }
+    ]
+  },
+  "size": {
+    "baseline": 3844,
+    "current": 4399
+  },
+  "timing": {
+    "baseline": {
+      "samples": 200,
+      "medianMs": 1.5447850000000471,
+      "p95Ms": 2.4868779999999333
+    },
+    "current": {
+      "samples": 200,
+      "medianMs": 1.617682000000059,
+      "p95Ms": 2.5532160000000204
+    }
+  }
+}

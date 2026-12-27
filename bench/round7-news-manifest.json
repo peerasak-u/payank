@@ -1,0 +1,25 @@
+{
+  "source_repo": "https://github.com/PyThaiNLP/Han-solo",
+  "source_revision": "03cfd0155e9a2c90421bc1354976aa0cf313e05f",
+  "source_path": "data_nutcha/data.txt",
+  "source_sha256": "48dba0fae9459d391d333939176caa68fa176c6fcca6d967625b0f1b778b5068",
+  "rule": "10-line blocks, 20% test/15% dev/65% train, cap dev/test 300",
+  "splits": {
+    "train": {
+      "count": 3763,
+      "sha256": "c7511524615f882b71dbf69c4a56f7ddec2aff76395c17e765ad7405c3a3d6b8"
+    },
+    "dev": {
+      "count": 300,
+      "sha256": "5fbaf9793b00bfee2702fdba869f19b317a1b31d4dc1c91e27b7fcb54c71c33e"
+    },
+    "test": {
+      "count": 300,
+      "sha256": "310d2624784b713734b57a91f8e53e2ee03905d58ad4ca8b2c95bcb6ecc61dff"
+    },
+    "reserve": {
+      "count": 200,
+      "sha256": "83553f3d846e4205ff1b4974b368614333e9af8615fe3e2422ebd12e07e57cb4"
+    }
+  }
+}

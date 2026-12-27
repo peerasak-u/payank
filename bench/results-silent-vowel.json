@@ -1,0 +1,394 @@
+{
+  "runtime": "v24.24.0",
+  "dev": {
+    "records": 57,
+    "baseline": 25,
+    "current": 38,
+    "fixed": 13,
+    "regressed": 0,
+    "changed": [
+      {
+        "text": "อุณหภูมิลดฮวบ",
+        "expected": "ภูมิ",
+        "baseline": "ภู|มิ",
+        "current": "ภูมิ"
+      },
+      {
+        "text": "ควบคุมอุณหภูมิ",
+        "expected": "ภูมิ",
+        "baseline": "ภู|มิ",
+        "current": "ภูมิ"
+      },
+      {
+        "text": "ภูมิใจมาก",
+        "expected": "ภูมิ",
+        "baseline": "ภู|มิ",
+        "current": "ภูมิ"
+      },
+      {
+        "text": "ส่งให้ญาตินะ",
+        "expected": "ญาติ",
+        "baseline": "ญา|ติ",
+        "current": "ญาติ"
+      },
+      {
+        "text": "ไปหาญาติ",
+        "expected": "ญาติ",
+        "baseline": "ญา|ติ",
+        "current": "ญาติ"
+      },
+      {
+        "text": "แร่ธาตุ",
+        "expected": "ธาตุ",
+        "baseline": "ธา|ตุ",
+        "current": "ธาตุ"
+      },
+      {
+        "text": "ธาตุเหล็ก",
+        "expected": "ธาตุ",
+        "baseline": "ธา|ตุ",
+        "current": "ธาตุ"
+      },
+      {
+        "text": "อนุมัติแล้ว",
+        "expected": "มัติ",
+        "baseline": "มั|ติ",
+        "current": "มัติ"
+      },
+      {
+        "text": "อนุมัติ",
+        "expected": "มัติ",
+        "baseline": "มั|ติ",
+        "current": "มัติ"
+      },
+      {
+        "text": "สมบัติของบริษัท",
+        "expected": "บัติ",
+        "baseline": "บั|ติ",
+        "current": "บัติ"
+      },
+      {
+        "text": "ปฏิบัติตามนี้",
+        "expected": "บัติ",
+        "baseline": "บั|ติ",
+        "current": "บัติ"
+      },
+      {
+        "text": "ประวัติการส่ง",
+        "expected": "วัติ",
+        "baseline": "วั|ติ",
+        "current": "วัติ"
+      },
+      {
+        "text": "ประวัติย้อนหลัง",
+        "expected": "วัติ",
+        "baseline": "วั|ติ",
+        "current": "วัติ"
+      }
+    ]
+  },
+  "sealed": {
+    "records": 34,
+    "baseline": 14,
+    "current": 24,
+    "fixed": 10,
+    "regressed": 0,
+    "changed": [
+      {
+        "text": "ส่งแบบคุมอุณหภูมิด้วยนะ",
+        "expected": "ภูมิ",
+        "baseline": "ภู|มิ",
+        "current": "ภูมิ"
+      },
+      {
+        "text": "ห้องควบคุมอุณหภูมิ",
+        "expected": "ภูมิ",
+        "baseline": "ภู|มิ",
+        "current": "ภูมิ"
+      },
+      {
+        "text": "ลูกค้าคงภูมิใจ",
+        "expected": "ภูมิ",
+        "baseline": "ภู|มิ",
+        "current": "ภูมิ"
+      },
+      {
+        "text": "ไปบ้านญาติที่อยู่ข้างวัด",
+        "expected": "ญาติ",
+        "baseline": "ญา|ติ",
+        "current": "ญาติ"
+      },
+      {
+        "text": "ส่งของให้ญาติ",
+        "expected": "ญาติ",
+        "baseline": "ญา|ติ",
+        "current": "ญาติ"
+      },
+      {
+        "text": "งานวิทยาศาสตร์เรื่องแร่ธาตุ",
+        "expected": "ธาตุ",
+        "baseline": "ธา|ตุ",
+        "current": "ธาตุ"
+      },
+      {
+        "text": "ขออนุมัติการจัดส่ง",
+        "expected": "มัติ",
+        "baseline": "มั|ติ",
+        "current": "มัติ"
+      },
+      {
+        "text": "คุณสมบัติสินค้า",
+        "expected": "บัติ",
+        "baseline": "บั|ติ",
+        "current": "บัติ"
+      },
+      {
+        "text": "ทำตามข้อปฏิบัติ",
+        "expected": "บัติ",
+        "baseline": "บั|ติ",
+        "current": "บัติ"
+      },
+      {
+        "text": "เช็กประวัติด้วย",
+        "expected": "วัติ",
+        "baseline": "วั|ติ",
+        "current": "วัติ"
+      }
+    ]
+  },
+  "regression": {
+    "fixtures": {
+      "records": 102,
+      "baseline": {
+        "exact": 101,
+        "tp": 203,
+        "fp": 0,
+        "fn": 1,
+        "unknown": 0,
+        "lossless": 102,
+        "f1": 0.9975429975429976
+      },
+      "current": {
+        "exact": 101,
+        "tp": 203,
+        "fp": 0,
+        "fn": 1,
+        "unknown": 0,
+        "lossless": 102,
+        "f1": 0.9975429975429976
+      },
+      "fixed": 0,
+      "regressed": 0,
+      "changed": []
+    },
+    "tuning-chat": {
+      "records": 34,
+      "baseline": {
+        "exact": 34,
+        "tp": 193,
+        "fp": 0,
+        "fn": 0,
+        "unknown": 0,
+        "lossless": 34,
+        "f1": 1
+      },
+      "current": {
+        "exact": 34,
+        "tp": 193,
+        "fp": 0,
+        "fn": 0,
+        "unknown": 0,
+        "lossless": 34,
+        "f1": 1
+      },
+      "fixed": 0,
+      "regressed": 0,
+      "changed": []
+    },
+    "heldout-chat": {
+      "records": 40,
+      "baseline": {
+        "exact": 39,
+        "tp": 207,
+        "fp": 1,
+        "fn": 1,
+        "unknown": 0,
+        "lossless": 40,
+        "f1": 0.9951923076923077
+      },
+      "current": {
+        "exact": 39,
+        "tp": 207,
+        "fp": 1,
+        "fn": 1,
+        "unknown": 0,
+        "lossless": 40,
+        "f1": 0.9951923076923077
+      },
+      "fixed": 0,
+      "regressed": 0,
+      "changed": []
+    },
+    "shipping-chat-270": {
+      "records": 270,
+      "baseline": {
+        "exact": 255,
+        "tp": 1909,
+        "fp": 17,
+        "fn": 18,
+        "unknown": 1,
+        "lossless": 270,
+        "f1": 0.9909161692187906
+      },
+      "current": {
+        "exact": 255,
+        "tp": 1909,
+        "fp": 17,
+        "fn": 18,
+        "unknown": 1,
+        "lossless": 270,
+        "f1": 0.9909161692187906
+      },
+      "fixed": 0,
+      "regressed": 0,
+      "changed": []
+    },
+    "shipping-full-30": {
+      "records": 30,
+      "baseline": {
+        "exact": 26,
+        "tp": 548,
+        "fp": 3,
+        "fn": 2,
+        "unknown": 1,
+        "lossless": 30,
+        "f1": 0.9954586739327884
+      },
+      "current": {
+        "exact": 27,
+        "tp": 548,
+        "fp": 2,
+        "fn": 2,
+        "unknown": 0,
+        "lossless": 30,
+        "f1": 0.9963636363636363
+      },
+      "fixed": 1,
+      "regressed": 0,
+      "changed": [
+        {
+          "text": "ส่งที่ห้องพักผมตามเดิมนะ\nประตูทางเข้าปิดอัตโนมัติ โทรให้ผมลงไปเปิดให้",
+          "gold": "ส่ง|ที่|ห้อง|พัก|ผม|ตาม|เดิม|นะ\nประ|ตู|ทาง|เข้า|ปิด|อัต|โน|มัติ |โทร|ให้|ผม|ลง|ไป|เปิด|ให้",
+          "baseline": "ส่ง|ที่|ห้อง|พัก|ผม|ตาม|เดิม|นะ|\n|ประ|ตู|ทาง|เข้า|ปิด|อัต|โน|มั|ติ| |โทร|ให้|ผม|ลง|ไป|เปิด|ให้",
+          "current": "ส่ง|ที่|ห้อง|พัก|ผม|ตาม|เดิม|นะ|\n|ประ|ตู|ทาง|เข้า|ปิด|อัต|โน|มัติ| |โทร|ให้|ผม|ลง|ไป|เปิด|ให้"
+        }
+      ]
+    },
+    "round3-holdout-100": {
+      "records": 100,
+      "baseline": {
+        "exact": 86,
+        "tp": 988,
+        "fp": 17,
+        "fn": 11,
+        "unknown": 1,
+        "lossless": 100,
+        "f1": 0.9860279441117764
+      },
+      "current": {
+        "exact": 87,
+        "tp": 988,
+        "fp": 16,
+        "fn": 11,
+        "unknown": 1,
+        "lossless": 100,
+        "f1": 0.9865202196704943
+      },
+      "fixed": 1,
+      "regressed": 0,
+      "changed": [
+        {
+          "text": "เนื้อแช่แข็งขอส่งแบบควบคุมอุณหภูมิ",
+          "gold": "เนื้อ|แช่|แข็ง|ขอ|ส่ง|แบบ|ควบ|คุม|อุณ|ห|ภูมิ",
+          "baseline": "เนื้อ|แช่|แข็ง|ขอ|ส่ง|แบบ|ควบ|คุม|อุณ|ห|ภู|มิ",
+          "current": "เนื้อ|แช่|แข็ง|ขอ|ส่ง|แบบ|ควบ|คุม|อุณ|ห|ภูมิ"
+        }
+      ]
+    },
+    "round3-sealed-60": {
+      "records": 60,
+      "baseline": {
+        "exact": 56,
+        "tp": 564,
+        "fp": 4,
+        "fn": 5,
+        "unknown": 0,
+        "lossless": 60,
+        "f1": 0.9920844327176781
+      },
+      "current": {
+        "exact": 56,
+        "tp": 564,
+        "fp": 4,
+        "fn": 5,
+        "unknown": 0,
+        "lossless": 60,
+        "f1": 0.9920844327176781
+      },
+      "fixed": 0,
+      "regressed": 0,
+      "changed": []
+    }
+  },
+  "external": {
+    "records": 131,
+    "baseline": {
+      "exact": 105,
+      "tp": 493,
+      "fp": 34,
+      "fn": 9,
+      "unknown": 3,
+      "lossless": 131,
+      "f1": 0.9582118561710399
+    },
+    "current": {
+      "exact": 106,
+      "tp": 493,
+      "fp": 33,
+      "fn": 9,
+      "unknown": 2,
+      "lossless": 131,
+      "f1": 0.9591439688715954
+    },
+    "fixed": 1,
+    "regressed": 0,
+    "changed": [
+      {
+        "text": "ประวัติศาสตร์",
+        "gold": "ประ|วัติ|ศาสตร์",
+        "baseline": "ประ|วั|ติ|ศาสตร์",
+        "current": "ประ|วัติ|ศาสตร์"
+      }
+    ]
+  },
+  "sizeGzip": {
+    "baseline": 3152,
+    "current": 3458
+  },
+  "timing": {
+    "baseline": {
+      "samples": 200,
+      "medianMs": 1.3136930000000007,
+      "p95Ms": 2.290136000000075
+    },
+    "current": {
+      "samples": 200,
+      "medianMs": 1.3060820000000604,
+      "p95Ms": 1.876263999999992
+    }
+  },
+  "hashes": {
+    "silent-vowel-dev": "589360ef7476a453a1520d36d551bf3defe0a8f4ca239ef34fc3419897b8632c",
+    "silent-vowel-sealed": "86ba25ad0e8182c5583a56353ea56babc3786f2ed4843554ed506b5da56d07b9"
+  }
+}

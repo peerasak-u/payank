@@ -1,0 +1,2622 @@
+{
+  "baselineCommit": "ec1196ca8d989c9085db9e62ffa4b9986a14c68e",
+  "runtime": "v24.24.0",
+  "historical": {
+    "fixtures": {
+      "baseline": {
+        "records": 102,
+        "exact": 101,
+        "tp": 203,
+        "fp": 0,
+        "fn": 1,
+        "recognizedExact": 101,
+        "unknown": 0,
+        "lossless": 102,
+        "f1": 0.9975429975429976
+      },
+      "current": {
+        "records": 102,
+        "exact": 100,
+        "tp": 202,
+        "fp": 1,
+        "fn": 2,
+        "recognizedExact": 100,
+        "unknown": 0,
+        "lossless": 102,
+        "f1": 0.9926289926289926
+      },
+      "fixed": 0,
+      "regressed": 1,
+      "changed": 2,
+      "categories": {
+        "delivery": {
+          "baseline": {
+            "records": 40,
+            "exact": 40,
+            "tp": 135,
+            "fp": 0,
+            "fn": 0,
+            "recognizedExact": 40,
+            "unknown": 0,
+            "lossless": 40,
+            "f1": 1
+          },
+          "current": {
+            "records": 40,
+            "exact": 40,
+            "tp": 135,
+            "fp": 0,
+            "fn": 0,
+            "recognizedExact": 40,
+            "unknown": 0,
+            "lossless": 40,
+            "f1": 1
+          },
+          "fixed": 0,
+          "regressed": 0,
+          "changed": 0
+        },
+        "place": {
+          "baseline": {
+            "records": 15,
+            "exact": 14,
+            "tp": 23,
+            "fp": 0,
+            "fn": 1,
+            "recognizedExact": 14,
+            "unknown": 0,
+            "lossless": 15,
+            "f1": 0.9787234042553191
+          },
+          "current": {
+            "records": 15,
+            "exact": 13,
+            "tp": 22,
+            "fp": 1,
+            "fn": 2,
+            "recognizedExact": 13,
+            "unknown": 0,
+            "lossless": 15,
+            "f1": 0.9361702127659575
+          },
+          "fixed": 0,
+          "regressed": 1,
+          "changed": 1
+        },
+        "general": {
+          "baseline": {
+            "records": 34,
+            "exact": 34,
+            "tp": 31,
+            "fp": 0,
+            "fn": 0,
+            "recognizedExact": 34,
+            "unknown": 0,
+            "lossless": 34,
+            "f1": 1
+          },
+          "current": {
+            "records": 34,
+            "exact": 34,
+            "tp": 31,
+            "fp": 0,
+            "fn": 0,
+            "recognizedExact": 34,
+            "unknown": 0,
+            "lossless": 34,
+            "f1": 1
+          },
+          "fixed": 0,
+          "regressed": 0,
+          "changed": 0
+        },
+        "ambiguous": {
+          "baseline": {
+            "records": 13,
+            "exact": 13,
+            "tp": 14,
+            "fp": 0,
+            "fn": 0,
+            "recognizedExact": 13,
+            "unknown": 0,
+            "lossless": 13,
+            "f1": 1
+          },
+          "current": {
+            "records": 13,
+            "exact": 13,
+            "tp": 14,
+            "fp": 0,
+            "fn": 0,
+            "recognizedExact": 13,
+            "unknown": 0,
+            "lossless": 13,
+            "f1": 1
+          },
+          "fixed": 0,
+          "regressed": 0,
+          "changed": 1
+        }
+      },
+      "changes": [
+        {
+          "id": null,
+          "category": "place",
+          "text": "อุดรธานี",
+          "reference": "อุ|ดร|ธา|นี",
+          "baseline": "อุ|ดร|ธา|นี",
+          "current": "อุด|ร|ธา|นี",
+          "baselineExact": true,
+          "currentExact": false,
+          "baselineErrors": 0,
+          "currentErrors": 2
+        },
+        {
+          "id": null,
+          "category": "ambiguous",
+          "text": "ตากลม",
+          "reference": "ตา|กลม",
+          "baseline": "ตา|กลม",
+          "current": "ตาก|ลม",
+          "baselineExact": true,
+          "currentExact": true,
+          "baselineErrors": 0,
+          "currentErrors": 0
+        }
+      ]
+    },
+    "tuning-chat": {
+      "baseline": {
+        "records": 34,
+        "exact": 34,
+        "tp": 193,
+        "fp": 0,
+        "fn": 0,
+        "recognizedExact": 34,
+        "unknown": 0,
+        "lossless": 34,
+        "f1": 1
+      },
+      "current": {
+        "records": 34,
+        "exact": 34,
+        "tp": 193,
+        "fp": 0,
+        "fn": 0,
+        "recognizedExact": 34,
+        "unknown": 0,
+        "lossless": 34,
+        "f1": 1
+      },
+      "fixed": 0,
+      "regressed": 0,
+      "changed": 0,
+      "categories": {
+        "historical": {
+          "baseline": {
+            "records": 34,
+            "exact": 34,
+            "tp": 193,
+            "fp": 0,
+            "fn": 0,
+            "recognizedExact": 34,
+            "unknown": 0,
+            "lossless": 34,
+            "f1": 1
+          },
+          "current": {
+            "records": 34,
+            "exact": 34,
+            "tp": 193,
+            "fp": 0,
+            "fn": 0,
+            "recognizedExact": 34,
+            "unknown": 0,
+            "lossless": 34,
+            "f1": 1
+          },
+          "fixed": 0,
+          "regressed": 0,
+          "changed": 0
+        }
+      },
+      "changes": []
+    },
+    "heldout-chat": {
+      "baseline": {
+        "records": 40,
+        "exact": 39,
+        "tp": 207,
+        "fp": 1,
+        "fn": 1,
+        "recognizedExact": 39,
+        "unknown": 0,
+        "lossless": 40,
+        "f1": 0.9951923076923077
+      },
+      "current": {
+        "records": 40,
+        "exact": 39,
+        "tp": 207,
+        "fp": 1,
+        "fn": 1,
+        "recognizedExact": 39,
+        "unknown": 0,
+        "lossless": 40,
+        "f1": 0.9951923076923077
+      },
+      "fixed": 0,
+      "regressed": 0,
+      "changed": 0,
+      "categories": {
+        "historical": {
+          "baseline": {
+            "records": 40,
+            "exact": 39,
+            "tp": 207,
+            "fp": 1,
+            "fn": 1,
+            "recognizedExact": 39,
+            "unknown": 0,
+            "lossless": 40,
+            "f1": 0.9951923076923077
+          },
+          "current": {
+            "records": 40,
+            "exact": 39,
+            "tp": 207,
+            "fp": 1,
+            "fn": 1,
+            "recognizedExact": 39,
+            "unknown": 0,
+            "lossless": 40,
+            "f1": 0.9951923076923077
+          },
+          "fixed": 0,
+          "regressed": 0,
+          "changed": 0
+        }
+      },
+      "changes": []
+    },
+    "shipping-chat-270": {
+      "baseline": {
+        "records": 270,
+        "exact": 255,
+        "tp": 1909,
+        "fp": 17,
+        "fn": 18,
+        "recognizedExact": 254,
+        "unknown": 1,
+        "lossless": 270,
+        "f1": 0.9909161692187906
+      },
+      "current": {
+        "records": 270,
+        "exact": 259,
+        "tp": 1914,
+        "fp": 12,
+        "fn": 13,
+        "recognizedExact": 258,
+        "unknown": 1,
+        "lossless": 270,
+        "f1": 0.9935115494419933
+      },
+      "fixed": 6,
+      "regressed": 2,
+      "changed": 9,
+      "categories": {
+        "contact": {
+          "baseline": {
+            "records": 30,
+            "exact": 29,
+            "tp": 231,
+            "fp": 1,
+            "fn": 1,
+            "recognizedExact": 29,
+            "unknown": 0,
+            "lossless": 30,
+            "f1": 0.9956896551724138
+          },
+          "current": {
+            "records": 30,
+            "exact": 30,
+            "tp": 232,
+            "fp": 0,
+            "fn": 0,
+            "recognizedExact": 30,
+            "unknown": 0,
+            "lossless": 30,
+            "f1": 1
+          },
+          "fixed": 1,
+          "regressed": 0,
+          "changed": 1
+        },
+        "leave_parcel": {
+          "baseline": {
+            "records": 30,
+            "exact": 29,
+            "tp": 218,
+            "fp": 1,
+            "fn": 1,
+            "recognizedExact": 29,
+            "unknown": 0,
+            "lossless": 30,
+            "f1": 0.9954337899543378
+          },
+          "current": {
+            "records": 30,
+            "exact": 29,
+            "tp": 218,
+            "fp": 1,
+            "fn": 1,
+            "recognizedExact": 29,
+            "unknown": 0,
+            "lossless": 30,
+            "f1": 0.9954337899543378
+          },
+          "fixed": 0,
+          "regressed": 0,
+          "changed": 0
+        },
+        "delivery_time": {
+          "baseline": {
+            "records": 30,
+            "exact": 28,
+            "tp": 216,
+            "fp": 4,
+            "fn": 4,
+            "recognizedExact": 28,
+            "unknown": 0,
+            "lossless": 30,
+            "f1": 0.9818181818181818
+          },
+          "current": {
+            "records": 30,
+            "exact": 28,
+            "tp": 216,
+            "fp": 4,
+            "fn": 4,
+            "recognizedExact": 28,
+            "unknown": 0,
+            "lossless": 30,
+            "f1": 0.9818181818181818
+          },
+          "fixed": 0,
+          "regressed": 0,
+          "changed": 0
+        },
+        "landmark": {
+          "baseline": {
+            "records": 30,
+            "exact": 25,
+            "tp": 215,
+            "fp": 5,
+            "fn": 5,
+            "recognizedExact": 25,
+            "unknown": 0,
+            "lossless": 30,
+            "f1": 0.9772727272727273
+          },
+          "current": {
+            "records": 30,
+            "exact": 29,
+            "tp": 219,
+            "fp": 1,
+            "fn": 1,
+            "recognizedExact": 29,
+            "unknown": 0,
+            "lossless": 30,
+            "f1": 0.9954545454545455
+          },
+          "fixed": 4,
+          "regressed": 0,
+          "changed": 4
+        },
+        "address_format": {
+          "baseline": {
+            "records": 30,
+            "exact": 27,
+            "tp": 166,
+            "fp": 3,
+            "fn": 3,
+            "recognizedExact": 27,
+            "unknown": 0,
+            "lossless": 30,
+            "f1": 0.9822485207100592
+          },
+          "current": {
+            "records": 30,
+            "exact": 28,
+            "tp": 167,
+            "fp": 2,
+            "fn": 2,
+            "recognizedExact": 28,
+            "unknown": 0,
+            "lossless": 30,
+            "f1": 0.9881656804733728
+          },
+          "fixed": 1,
+          "regressed": 0,
+          "changed": 1
+        },
+        "carrier_handling": {
+          "baseline": {
+            "records": 30,
+            "exact": 30,
+            "tp": 213,
+            "fp": 0,
+            "fn": 0,
+            "recognizedExact": 30,
+            "unknown": 0,
+            "lossless": 30,
+            "f1": 1
+          },
+          "current": {
+            "records": 30,
+            "exact": 29,
+            "tp": 212,
+            "fp": 1,
+            "fn": 1,
+            "recognizedExact": 29,
+            "unknown": 0,
+            "lossless": 30,
+            "f1": 0.9953051643192489
+          },
+          "fixed": 0,
+          "regressed": 1,
+          "changed": 1
+        },
+        "payment": {
+          "baseline": {
+            "records": 30,
+            "exact": 27,
+            "tp": 201,
+            "fp": 3,
+            "fn": 4,
+            "recognizedExact": 26,
+            "unknown": 1,
+            "lossless": 30,
+            "f1": 0.9828850855745721
+          },
+          "current": {
+            "records": 30,
+            "exact": 27,
+            "tp": 202,
+            "fp": 2,
+            "fn": 3,
+            "recognizedExact": 26,
+            "unknown": 1,
+            "lossless": 30,
+            "f1": 0.9877750611246944
+          },
+          "fixed": 0,
+          "regressed": 0,
+          "changed": 1
+        },
+        "change_multi": {
+          "baseline": {
+            "records": 30,
+            "exact": 30,
+            "tp": 236,
+            "fp": 0,
+            "fn": 0,
+            "recognizedExact": 30,
+            "unknown": 0,
+            "lossless": 30,
+            "f1": 1
+          },
+          "current": {
+            "records": 30,
+            "exact": 29,
+            "tp": 235,
+            "fp": 1,
+            "fn": 1,
+            "recognizedExact": 29,
+            "unknown": 0,
+            "lossless": 30,
+            "f1": 0.9957627118644068
+          },
+          "fixed": 0,
+          "regressed": 1,
+          "changed": 1
+        },
+        "buyer_chat": {
+          "baseline": {
+            "records": 30,
+            "exact": 30,
+            "tp": 213,
+            "fp": 0,
+            "fn": 0,
+            "recognizedExact": 30,
+            "unknown": 0,
+            "lossless": 30,
+            "f1": 1
+          },
+          "current": {
+            "records": 30,
+            "exact": 30,
+            "tp": 213,
+            "fp": 0,
+            "fn": 0,
+            "recognizedExact": 30,
+            "unknown": 0,
+            "lossless": 30,
+            "f1": 1
+          },
+          "fixed": 0,
+          "regressed": 0,
+          "changed": 0
+        }
+      },
+      "changes": [
+        {
+          "id": "contact-29",
+          "category": "contact",
+          "text": "ช่วยบอกพนักงานว่าอย่ากดกริ่งแรง",
+          "reference": "ช่วย|บอก|พ|นัก|งาน|ว่า|อย่า|กด|กริ่ง|แรง",
+          "baseline": "ช่วย|บอ|กพ|นัก|งาน|ว่า|อย่า|กด|กริ่ง|แรง",
+          "current": "ช่วย|บอก|พ|นัก|งาน|ว่า|อย่า|กด|กริ่ง|แรง",
+          "baselineExact": false,
+          "currentExact": true,
+          "baselineErrors": 2,
+          "currentErrors": 0
+        },
+        {
+          "id": "landmark-04",
+          "category": "landmark",
+          "text": "มีประตูเหล็กสีเทาอยู่หน้าบ้าน",
+          "reference": "มี|ประ|ตู|เหล็ก|สี|เทา|อยู่|หน้า|บ้าน",
+          "baseline": "มีป|ระ|ตู|เหล็ก|สี|เทา|อยู่|หน้า|บ้าน",
+          "current": "มี|ประ|ตู|เหล็ก|สี|เทา|อยู่|หน้า|บ้าน",
+          "baselineExact": false,
+          "currentExact": true,
+          "baselineErrors": 2,
+          "currentErrors": 0
+        },
+        {
+          "id": "landmark-06",
+          "category": "landmark",
+          "text": "ทางเข้าตรงข้ามโรงพยาบาล",
+          "reference": "ทาง|เข้า|ตรง|ข้าม|โรง|พ|ยา|บาล",
+          "baseline": "ทาง|เข้า|ตรง|ข้าม|โร|งพ|ยา|บาล",
+          "current": "ทาง|เข้า|ตรง|ข้าม|โรง|พ|ยา|บาล",
+          "baselineExact": false,
+          "currentExact": true,
+          "baselineErrors": 2,
+          "currentErrors": 0
+        },
+        {
+          "id": "landmark-09",
+          "category": "landmark",
+          "text": "รั้วสีฟ้าอยู่ฝั่งขวาของถนน",
+          "reference": "รั้ว|สี|ฟ้า|อยู่|ฝั่ง|ขวา|ของ|ถ|นน",
+          "baseline": "รั้ว|สี|ฟ้า|อยู่|ฝั่ง|ขวา|ขอ|งถ|นน",
+          "current": "รั้ว|สี|ฟ้า|อยู่|ฝั่ง|ขวา|ของ|ถ|นน",
+          "baselineExact": false,
+          "currentExact": true,
+          "baselineErrors": 2,
+          "currentErrors": 0
+        },
+        {
+          "id": "landmark-11",
+          "category": "landmark",
+          "text": "ร้านอยู่ติดริมถนนไม่ต้องเข้าซอย",
+          "reference": "ร้าน|อยู่|ติด|ริม|ถ|นน|ไม่|ต้อง|เข้า|ซอย",
+          "baseline": "ร้าน|อยู่|ติด|ริ|มถ|นน|ไม่|ต้อง|เข้า|ซอย",
+          "current": "ร้าน|อยู่|ติด|ริม|ถ|นน|ไม่|ต้อง|เข้า|ซอย",
+          "baselineExact": false,
+          "currentExact": true,
+          "baselineErrors": 2,
+          "currentErrors": 0
+        },
+        {
+          "id": "address_format-08",
+          "category": "address_format",
+          "text": "ตึกแถวห้องที่ 6 ริมถนนใหญ่",
+          "reference": "ตึก|แถว|ห้อง|ที่ 6 |ริม|ถ|นน|ใหญ่",
+          "baseline": "ตึก|แถว|ห้อง|ที่| 6 |ริ|มถ|นน|ใหญ่",
+          "current": "ตึก|แถว|ห้อง|ที่| 6 |ริม|ถ|นน|ใหญ่",
+          "baselineExact": false,
+          "currentExact": true,
+          "baselineErrors": 2,
+          "currentErrors": 0
+        },
+        {
+          "id": "carrier_handling-16",
+          "category": "carrier_handling",
+          "text": "ของหนักช่วยให้คนส่งยกระวัง",
+          "reference": "ของ|หนัก|ช่วย|ให้|คน|ส่ง|ยก|ระ|วัง",
+          "baseline": "ของ|หนัก|ช่วย|ให้|คน|ส่ง|ยก|ระ|วัง",
+          "current": "ของ|หนัก|ช่วย|ให้|คน|ส่ง|ย|กระ|วัง",
+          "baselineExact": true,
+          "currentExact": false,
+          "baselineErrors": 0,
+          "currentErrors": 2
+        },
+        {
+          "id": "payment-20",
+          "category": "payment",
+          "text": "ส่งฟรีหรือต้องจ่ายอีกที",
+          "reference": "ส่ง|ฟรี|หรือ|ต้อง|จ่าย|อีก|ที",
+          "baseline": "ส่|งฟ|รี|หรือ|ต้อง|จ่าย|อีก|ที",
+          "current": "ส่ง|ฟ|รี|หรือ|ต้อง|จ่าย|อีก|ที",
+          "baselineExact": false,
+          "currentExact": false,
+          "baselineErrors": 3,
+          "currentErrors": 1
+        },
+        {
+          "id": "change_multi-21",
+          "category": "change_multi",
+          "text": "ฝากระบุชื่อคนรับแยกตามกล่อง",
+          "reference": "ฝาก|ระ|บุ|ชื่อ|คน|รับ|แยก|ตาม|กล่อง",
+          "baseline": "ฝาก|ระ|บุ|ชื่อ|คน|รับ|แยก|ตาม|กล่อง",
+          "current": "ฝา|กระ|บุ|ชื่อ|คน|รับ|แยก|ตาม|กล่อง",
+          "baselineExact": true,
+          "currentExact": false,
+          "baselineErrors": 0,
+          "currentErrors": 2
+        }
+      ]
+    },
+    "shipping-full-30": {
+      "baseline": {
+        "records": 30,
+        "exact": 27,
+        "tp": 548,
+        "fp": 2,
+        "fn": 2,
+        "recognizedExact": 27,
+        "unknown": 0,
+        "lossless": 30,
+        "f1": 0.9963636363636363
+      },
+      "current": {
+        "records": 30,
+        "exact": 27,
+        "tp": 548,
+        "fp": 2,
+        "fn": 2,
+        "recognizedExact": 27,
+        "unknown": 0,
+        "lossless": 30,
+        "f1": 0.9963636363636363
+      },
+      "fixed": 1,
+      "regressed": 1,
+      "changed": 2,
+      "categories": {
+        "full_chat": {
+          "baseline": {
+            "records": 30,
+            "exact": 27,
+            "tp": 548,
+            "fp": 2,
+            "fn": 2,
+            "recognizedExact": 27,
+            "unknown": 0,
+            "lossless": 30,
+            "f1": 0.9963636363636363
+          },
+          "current": {
+            "records": 30,
+            "exact": 27,
+            "tp": 548,
+            "fp": 2,
+            "fn": 2,
+            "recognizedExact": 27,
+            "unknown": 0,
+            "lossless": 30,
+            "f1": 0.9963636363636363
+          },
+          "fixed": 1,
+          "regressed": 1,
+          "changed": 2
+        }
+      },
+      "changes": [
+        {
+          "id": "full-chat-04",
+          "category": "full_chat",
+          "text": "ส่งที่ร้านนะคะ ชื่อร้านบ้านขนม ถนนใหญ่\nช่วงเที่ยงคนเยอะขอหลังบ่ายสองค่ะ",
+          "reference": "ส่ง|ที่|ร้าน|นะ|คะ |ชื่อ|ร้าน|บ้าน|ข|นม |ถ|นน|ใหญ่\nช่วง|เที่ยง|คน|เยอะ|ขอ|หลัง|บ่าย|สอง|ค่ะ",
+          "baseline": "ส่ง|ที่|ร้าน|นะ|คะ| |ชื่อ|ร้าน|บ้า|นข|นม| |ถ|นน|ใหญ่|\n|ช่วง|เที่ยง|คน|เยอะ|ขอ|หลัง|บ่าย|สอง|ค่ะ",
+          "current": "ส่ง|ที่|ร้าน|นะ|คะ| |ชื่อ|ร้าน|บ้าน|ข|นม| |ถ|นน|ใหญ่|\n|ช่วง|เที่ยง|คน|เยอะ|ขอ|หลัง|บ่าย|สอง|ค่ะ",
+          "baselineExact": false,
+          "currentExact": true,
+          "baselineErrors": 2,
+          "currentErrors": 0
+        },
+        {
+          "id": "full-chat-23",
+          "category": "full_chat",
+          "text": "ส่งสองออเดอร์พร้อมกัน\nคนแรกรับที่ห้อง 101 คนที่สองรับที่ห้อง 102\nขอแยกชื่อและบิลหน้ากล่อง",
+          "reference": "ส่ง|สอง|ออ|เดอร์|พร้อม|กัน\nคน|แรก|รับ|ที่|ห้อง 101 |คน|ที่|สอง|รับ|ที่|ห้อง 102\nขอ|แยก|ชื่อ|และ|บิล|หน้า|กล่อง",
+          "baseline": "ส่ง|สอง|ออ|เดอร์|พร้อม|กัน|\n|คน|แรก|รับ|ที่|ห้อง| 101 |คน|ที่|สอง|รับ|ที่|ห้อง| 102\n|ขอ|แยก|ชื่อ|และ|บิล|หน้า|กล่อง",
+          "current": "ส่ง|สอง|ออ|เดอร์|พร้อม|กัน|\n|คน|แร|กรับ|ที่|ห้อง| 101 |คน|ที่|สอง|รับ|ที่|ห้อง| 102\n|ขอ|แยก|ชื่อ|และ|บิล|หน้า|กล่อง",
+          "baselineExact": true,
+          "currentExact": false,
+          "baselineErrors": 0,
+          "currentErrors": 2
+        }
+      ]
+    },
+    "round3-holdout-100": {
+      "baseline": {
+        "records": 100,
+        "exact": 87,
+        "tp": 988,
+        "fp": 16,
+        "fn": 11,
+        "recognizedExact": 86,
+        "unknown": 1,
+        "lossless": 100,
+        "f1": 0.9865202196704943
+      },
+      "current": {
+        "records": 100,
+        "exact": 90,
+        "tp": 995,
+        "fp": 9,
+        "fn": 4,
+        "recognizedExact": 90,
+        "unknown": 1,
+        "lossless": 100,
+        "f1": 0.9935097353969047
+      },
+      "fixed": 4,
+      "regressed": 1,
+      "changed": 9,
+      "categories": {
+        "chat": {
+          "baseline": {
+            "records": 90,
+            "exact": 80,
+            "tp": 797,
+            "fp": 13,
+            "fn": 7,
+            "recognizedExact": 79,
+            "unknown": 1,
+            "lossless": 90,
+            "f1": 0.9876084262701363
+          },
+          "current": {
+            "records": 90,
+            "exact": 82,
+            "tp": 802,
+            "fp": 8,
+            "fn": 2,
+            "recognizedExact": 82,
+            "unknown": 1,
+            "lossless": 90,
+            "f1": 0.9938042131350682
+          },
+          "fixed": 3,
+          "regressed": 1,
+          "changed": 7
+        },
+        "full": {
+          "baseline": {
+            "records": 10,
+            "exact": 7,
+            "tp": 191,
+            "fp": 3,
+            "fn": 4,
+            "recognizedExact": 7,
+            "unknown": 0,
+            "lossless": 10,
+            "f1": 0.9820051413881749
+          },
+          "current": {
+            "records": 10,
+            "exact": 8,
+            "tp": 193,
+            "fp": 1,
+            "fn": 2,
+            "recognizedExact": 8,
+            "unknown": 0,
+            "lossless": 10,
+            "f1": 0.9922879177377892
+          },
+          "fixed": 1,
+          "regressed": 0,
+          "changed": 2
+        }
+      },
+      "changes": [
+        {
+          "id": "round3-007",
+          "category": "chat",
+          "text": "แจ้งตอนใกล้ถึงไม่ต้องโทรตอนออกรถ",
+          "reference": "แจ้ง|ตอน|ใกล้|ถึง|ไม่|ต้อง|โทร|ตอน|ออก|รถ",
+          "baseline": "แจ้ง|ตอน|ใกล้|ถึง|ไม่|ต้อง|โทร|ตอน|ออ|กรถ",
+          "current": "แจ้ง|ตอน|ใกล้|ถึง|ไม่|ต้อง|โทร|ตอน|ออก|รถ",
+          "baselineExact": false,
+          "currentExact": true,
+          "baselineErrors": 2,
+          "currentErrors": 0
+        },
+        {
+          "id": "round3-016",
+          "category": "chat",
+          "text": "ถ้าเห็นประตูครัวเปิดอยู่ให้วางตรงนั้น",
+          "reference": "ถ้า|เห็น|ประ|ตู|ครัว|เปิด|อยู่|ให้|วาง|ตรง|นั้น",
+          "baseline": "ถ้า|เห็น|ประ|ตูค|รัว|เปิด|อยู่|ให้|วาง|ตรง|นั้น",
+          "current": "ถ้า|เห็น|ประ|ตู|ครัว|เปิด|อยู่|ให้|วาง|ตรง|นั้น",
+          "baselineExact": false,
+          "currentExact": true,
+          "baselineErrors": 2,
+          "currentErrors": 0
+        },
+        {
+          "id": "round3-017",
+          "category": "chat",
+          "text": "อย่าวางของข้างกองขยะหน้าร้าน",
+          "reference": "อย่า|วาง|ของ|ข้าง|กอง|ขยะ|หน้า|ร้าน",
+          "baseline": "อย่า|วาง|ของ|ข้าง|กอ|งข|ยะ|หน้า|ร้าน",
+          "current": "อย่า|วาง|ของ|ข้าง|กอง|ข|ยะ|หน้า|ร้าน",
+          "baselineExact": false,
+          "currentExact": false,
+          "baselineErrors": 3,
+          "currentErrors": 1
+        },
+        {
+          "id": "round3-030",
+          "category": "chat",
+          "text": "วันเสาร์จะไปตลาดกลับมาประมาณสิบเอ็ดโมง",
+          "reference": "วัน|เสาร์|จะ|ไป|ต|ลาด|กลับ|มา|ประ|มาณ|สิบ|เอ็ด|โมง",
+          "baseline": "วัน|เสาร์|จะ|ไป|ต|ลาด|กลับ|มาป|ระ|มาณ|สิบ|เอ็ด|โมง",
+          "current": "วัน|เสาร์|จะ|ไป|ต|ลาด|กลับ|มา|ประ|มาณ|สิบ|เอ็ด|โมง",
+          "baselineExact": false,
+          "currentExact": true,
+          "baselineErrors": 2,
+          "currentErrors": 0
+        },
+        {
+          "id": "round3-054",
+          "category": "chat",
+          "text": "ฝากคนส่งอย่ากระแทกกล่องขณะลงรถ",
+          "reference": "ฝาก|คน|ส่ง|อย่า|กระ|แทก|กล่อง|ขณะ|ลง|รถ",
+          "baseline": "ฝาก|คน|ส่ง|อย่า|กระ|แทก|กล่อ|งข|ณะ|ลง|รถ",
+          "current": "ฝาก|คน|ส่ง|อย่า|กระ|แทก|กล่อง|ข|ณะ|ลง|รถ",
+          "baselineExact": false,
+          "currentExact": false,
+          "baselineErrors": 3,
+          "currentErrors": 1
+        },
+        {
+          "id": "round3-059",
+          "category": "chat",
+          "text": "ใส่ซองขนาดกลางไม่ต้องใส่กล่องใหญ่",
+          "reference": "ใส่|ซอง|ขนาด|กลาง|ไม่|ต้อง|ใส่|กล่อง|ใหญ่",
+          "baseline": "ใส่|ซอ|งข|นาด|กลาง|ไม่|ต้อง|ใส่|กล่อง|ใหญ่",
+          "current": "ใส่|ซอง|ข|นาด|กลาง|ไม่|ต้อง|ใส่|กล่อง|ใหญ่",
+          "baselineExact": false,
+          "currentExact": false,
+          "baselineErrors": 3,
+          "currentErrors": 1
+        },
+        {
+          "id": "round3-082",
+          "category": "chat",
+          "text": "ร้านจัดส่งทุกวันหรือเฉพาะวันทำงาน",
+          "reference": "ร้าน|จัด|ส่ง|ทุก|วัน|หรือ|เฉ|พาะ|วัน|ทำ|งาน",
+          "baseline": "ร้าน|จัด|ส่ง|ทุก|วัน|หรือ|เฉ|พาะ|วัน|ทำ|งาน",
+          "current": "ร้าน|จัด|ส่ง|ทุ|กวัน|หรือ|เฉ|พาะ|วัน|ทำ|งาน",
+          "baselineExact": true,
+          "currentExact": false,
+          "baselineErrors": 0,
+          "currentErrors": 2
+        },
+        {
+          "id": "round3-098",
+          "category": "full",
+          "text": "คนรับคุณป้านิด เบอร์ 08x-xxx-xxxx\nบ้านหลังแรกฝั่งขวาของถนน\nโทรก่อนเข้าซอยเพราะมีรถจอดขวางทาง",
+          "reference": "คน|รับ|คุณ|ป้า|นิด |เบอร์ 08x-xxx-xxxx\nบ้าน|หลัง|แรก|ฝั่ง|ขวา|ของ|ถ|นน\nโทร|ก่อน|เข้า|ซอย|เพราะ|มี|รถ|จอด|ขวาง|ทาง",
+          "baseline": "คน|รับ|คุณ|ป้า|นิด| |เบอร์| 08x-xxx-xxxx\n|บ้าน|หลัง|แรก|ฝั่ง|ขวา|ขอ|งถ|นน|\n|โทร|ก่อน|เข้า|ซอย|เพราะ|มีรถ|จอด|ขวาง|ทาง",
+          "current": "คน|รับ|คุณ|ป้า|นิด| |เบอร์| 08x-xxx-xxxx\n|บ้าน|หลัง|แรก|ฝั่ง|ขวา|ของ|ถ|นน|\n|โทร|ก่อน|เข้า|ซอย|เพราะ|มีรถ|จอด|ขวาง|ทาง",
+          "baselineExact": false,
+          "currentExact": false,
+          "baselineErrors": 3,
+          "currentErrors": 1
+        },
+        {
+          "id": "round3-100",
+          "category": "full",
+          "text": "รับที่ร้านขายยาหน้าโรงพยาบาลนะครับ\nชื่อเล่นโต้ง ถ้าไม่อยู่ให้ฝากกับเภสัชกรไว้",
+          "reference": "รับ|ที่|ร้าน|ขาย|ยา|หน้า|โรง|พ|ยา|บาล|นะ|ครับ\nชื่อ|เล่น|โต้ง |ถ้า|ไม่|อยู่|ให้|ฝาก|กับ|เภ|สัช|กร|ไว้",
+          "baseline": "รับ|ที่|ร้าน|ขาย|ยา|หน้า|โร|งพ|ยา|บาล|นะ|ครับ|\n|ชื่อ|เล่น|โต้ง| |ถ้า|ไม่|อยู่|ให้|ฝาก|กับ|เภ|สัช|กร|ไว้",
+          "current": "รับ|ที่|ร้าน|ขาย|ยา|หน้า|โรง|พ|ยา|บาล|นะ|ครับ|\n|ชื่อ|เล่น|โต้ง| |ถ้า|ไม่|อยู่|ให้|ฝาก|กับ|เภ|สัช|กร|ไว้",
+          "baselineExact": false,
+          "currentExact": true,
+          "baselineErrors": 2,
+          "currentErrors": 0
+        }
+      ]
+    },
+    "round3-sealed-60": {
+      "baseline": {
+        "records": 60,
+        "exact": 56,
+        "tp": 564,
+        "fp": 4,
+        "fn": 5,
+        "recognizedExact": 56,
+        "unknown": 0,
+        "lossless": 60,
+        "f1": 0.9920844327176781
+      },
+      "current": {
+        "records": 60,
+        "exact": 56,
+        "tp": 565,
+        "fp": 3,
+        "fn": 4,
+        "recognizedExact": 56,
+        "unknown": 0,
+        "lossless": 60,
+        "f1": 0.9938434476693052
+      },
+      "fixed": 0,
+      "regressed": 0,
+      "changed": 1,
+      "categories": {
+        "chat": {
+          "baseline": {
+            "records": 54,
+            "exact": 50,
+            "tp": 455,
+            "fp": 4,
+            "fn": 5,
+            "recognizedExact": 50,
+            "unknown": 0,
+            "lossless": 54,
+            "f1": 0.9902067464635473
+          },
+          "current": {
+            "records": 54,
+            "exact": 50,
+            "tp": 456,
+            "fp": 3,
+            "fn": 4,
+            "recognizedExact": 50,
+            "unknown": 0,
+            "lossless": 54,
+            "f1": 0.9923830250272034
+          },
+          "fixed": 0,
+          "regressed": 0,
+          "changed": 1
+        },
+        "full": {
+          "baseline": {
+            "records": 6,
+            "exact": 6,
+            "tp": 109,
+            "fp": 0,
+            "fn": 0,
+            "recognizedExact": 6,
+            "unknown": 0,
+            "lossless": 6,
+            "f1": 1
+          },
+          "current": {
+            "records": 6,
+            "exact": 6,
+            "tp": 109,
+            "fp": 0,
+            "fn": 0,
+            "recognizedExact": 6,
+            "unknown": 0,
+            "lossless": 6,
+            "f1": 1
+          },
+          "fixed": 0,
+          "regressed": 0,
+          "changed": 0
+        }
+      },
+      "changes": [
+        {
+          "id": "sealed-27",
+          "category": "chat",
+          "text": "ตึกห้าอยู่ข้างสนามเด็กเล่น",
+          "reference": "ตึก|ห้า|อยู่|ข้าง|สนาม|เด็ก|เล่น",
+          "baseline": "ตึก|ห้า|อยู่|ข้า|งส|นาม|เด็ก|เล่น",
+          "current": "ตึก|ห้า|อยู่|ข้าง|ส|นาม|เด็ก|เล่น",
+          "baselineExact": false,
+          "currentExact": false,
+          "baselineErrors": 3,
+          "currentErrors": 1
+        }
+      ]
+    }
+  },
+  "develShip": {
+    "baseline": {
+      "records": 200,
+      "exact": 152,
+      "tp": 2171,
+      "fp": 36,
+      "fn": 46,
+      "recognizedExact": 150,
+      "unknown": 3,
+      "lossless": 200,
+      "f1": 0.9814647377938517
+    },
+    "current": {
+      "records": 200,
+      "exact": 167,
+      "tp": 2186,
+      "fp": 21,
+      "fn": 31,
+      "recognizedExact": 165,
+      "unknown": 3,
+      "lossless": 200,
+      "f1": 0.9882459312839059
+    },
+    "fixed": 16,
+    "regressed": 1,
+    "changed": 23,
+    "categories": {
+      "receiving": {
+        "baseline": {
+          "records": 20,
+          "exact": 17,
+          "tp": 183,
+          "fp": 3,
+          "fn": 4,
+          "recognizedExact": 17,
+          "unknown": 0,
+          "lossless": 20,
+          "f1": 0.9812332439678284
+        },
+        "current": {
+          "records": 20,
+          "exact": 18,
+          "tp": 184,
+          "fp": 2,
+          "fn": 3,
+          "recognizedExact": 18,
+          "unknown": 0,
+          "lossless": 20,
+          "f1": 0.9865951742627346
+        },
+        "fixed": 1,
+        "regressed": 0,
+        "changed": 1
+      },
+      "navigation": {
+        "baseline": {
+          "records": 20,
+          "exact": 15,
+          "tp": 194,
+          "fp": 5,
+          "fn": 6,
+          "recognizedExact": 15,
+          "unknown": 0,
+          "lossless": 20,
+          "f1": 0.9724310776942355
+        },
+        "current": {
+          "records": 20,
+          "exact": 18,
+          "tp": 198,
+          "fp": 1,
+          "fn": 2,
+          "recognizedExact": 18,
+          "unknown": 0,
+          "lossless": 20,
+          "f1": 0.9924812030075187
+        },
+        "fixed": 3,
+        "regressed": 0,
+        "changed": 3
+      },
+      "changes": {
+        "baseline": {
+          "records": 20,
+          "exact": 16,
+          "tp": 203,
+          "fp": 4,
+          "fn": 4,
+          "recognizedExact": 16,
+          "unknown": 0,
+          "lossless": 20,
+          "f1": 0.9806763285024155
+        },
+        "current": {
+          "records": 20,
+          "exact": 17,
+          "tp": 205,
+          "fp": 2,
+          "fn": 2,
+          "recognizedExact": 17,
+          "unknown": 0,
+          "lossless": 20,
+          "f1": 0.9903381642512077
+        },
+        "fixed": 1,
+        "regressed": 0,
+        "changed": 2
+      },
+      "packing": {
+        "baseline": {
+          "records": 20,
+          "exact": 13,
+          "tp": 187,
+          "fp": 5,
+          "fn": 8,
+          "recognizedExact": 13,
+          "unknown": 0,
+          "lossless": 20,
+          "f1": 0.9664082687338501
+        },
+        "current": {
+          "records": 20,
+          "exact": 16,
+          "tp": 188,
+          "fp": 4,
+          "fn": 7,
+          "recognizedExact": 16,
+          "unknown": 0,
+          "lossless": 20,
+          "f1": 0.9715762273901809
+        },
+        "fixed": 3,
+        "regressed": 0,
+        "changed": 5
+      },
+      "payment_admin": {
+        "baseline": {
+          "records": 20,
+          "exact": 17,
+          "tp": 191,
+          "fp": 2,
+          "fn": 2,
+          "recognizedExact": 16,
+          "unknown": 2,
+          "lossless": 20,
+          "f1": 0.9896373056994818
+        },
+        "current": {
+          "records": 20,
+          "exact": 16,
+          "tp": 189,
+          "fp": 4,
+          "fn": 4,
+          "recognizedExact": 15,
+          "unknown": 2,
+          "lossless": 20,
+          "f1": 0.9792746113989638
+        },
+        "fixed": 0,
+        "regressed": 1,
+        "changed": 2
+      },
+      "scheduling": {
+        "baseline": {
+          "records": 20,
+          "exact": 18,
+          "tp": 193,
+          "fp": 1,
+          "fn": 2,
+          "recognizedExact": 18,
+          "unknown": 0,
+          "lossless": 20,
+          "f1": 0.9922879177377892
+        },
+        "current": {
+          "records": 20,
+          "exact": 19,
+          "tp": 194,
+          "fp": 0,
+          "fn": 1,
+          "recognizedExact": 19,
+          "unknown": 0,
+          "lossless": 20,
+          "f1": 0.9974293059125964
+        },
+        "fixed": 1,
+        "regressed": 0,
+        "changed": 1
+      },
+      "incidents": {
+        "baseline": {
+          "records": 20,
+          "exact": 15,
+          "tp": 202,
+          "fp": 5,
+          "fn": 3,
+          "recognizedExact": 15,
+          "unknown": 0,
+          "lossless": 20,
+          "f1": 0.9805825242718447
+        },
+        "current": {
+          "records": 20,
+          "exact": 18,
+          "tp": 205,
+          "fp": 2,
+          "fn": 0,
+          "recognizedExact": 18,
+          "unknown": 0,
+          "lossless": 20,
+          "f1": 0.9951456310679612
+        },
+        "fixed": 3,
+        "regressed": 0,
+        "changed": 3
+      },
+      "return_exchange": {
+        "baseline": {
+          "records": 20,
+          "exact": 17,
+          "tp": 195,
+          "fp": 0,
+          "fn": 3,
+          "recognizedExact": 16,
+          "unknown": 1,
+          "lossless": 20,
+          "f1": 0.9923664122137404
+        },
+        "current": {
+          "records": 20,
+          "exact": 17,
+          "tp": 195,
+          "fp": 0,
+          "fn": 3,
+          "recognizedExact": 16,
+          "unknown": 1,
+          "lossless": 20,
+          "f1": 0.9923664122137404
+        },
+        "fixed": 0,
+        "regressed": 0,
+        "changed": 0
+      },
+      "long_messages": {
+        "baseline": {
+          "records": 20,
+          "exact": 11,
+          "tp": 422,
+          "fp": 5,
+          "fn": 8,
+          "recognizedExact": 11,
+          "unknown": 0,
+          "lossless": 20,
+          "f1": 0.9848308051341891
+        },
+        "current": {
+          "records": 20,
+          "exact": 14,
+          "tp": 425,
+          "fp": 2,
+          "fn": 5,
+          "recognizedExact": 14,
+          "unknown": 0,
+          "lossless": 20,
+          "f1": 0.9918319719953326
+        },
+        "fixed": 3,
+        "regressed": 0,
+        "changed": 3
+      },
+      "buyer_conversation": {
+        "baseline": {
+          "records": 20,
+          "exact": 13,
+          "tp": 201,
+          "fp": 6,
+          "fn": 6,
+          "recognizedExact": 13,
+          "unknown": 0,
+          "lossless": 20,
+          "f1": 0.9710144927536232
+        },
+        "current": {
+          "records": 20,
+          "exact": 14,
+          "tp": 203,
+          "fp": 4,
+          "fn": 4,
+          "recognizedExact": 14,
+          "unknown": 0,
+          "lossless": 20,
+          "f1": 0.9806763285024155
+        },
+        "fixed": 1,
+        "regressed": 0,
+        "changed": 3
+      }
+    },
+    "changes": [
+      {
+        "id": "receiving-04",
+        "category": "receiving",
+        "text": "ส่งถึงห้องพักครูข้างห้องสมุด",
+        "reference": "ส่ง|ถึง|ห้อง|พัก|ครู|ข้าง|ห้อง|ส|มุด",
+        "baseline": "ส่ง|ถึง|ห้อง|พัก|ครู|ข้าง|ห้อ|งส|มุด",
+        "current": "ส่ง|ถึง|ห้อง|พัก|ครู|ข้าง|ห้อง|ส|มุด",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "navigation-04",
+        "category": "navigation",
+        "text": "อาคารด้านตะวันออกมีประตูกระจก",
+        "reference": "อา|คาร|ด้าน|ตะ|วัน|ออก|มี|ประ|ตู|กระ|จก",
+        "baseline": "อา|คาร|ด้าน|ตะ|วัน|ออก|มีป|ระ|ตูก|ระ|จก",
+        "current": "อา|คาร|ด้าน|ตะ|วัน|ออก|มี|ประ|ตู|กระ|จก",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 4,
+        "currentErrors": 0
+      },
+      {
+        "id": "navigation-06",
+        "category": "navigation",
+        "text": "เข้าจากถนนเลียบแม่น้ำไม่ใช่อีกฝั่ง",
+        "reference": "เข้า|จาก|ถ|นน|เลียบ|แม่|น้ำ|ไม่|ใช่|อีก|ฝั่ง",
+        "baseline": "เข้า|จา|กถ|นน|เลียบ|แม่|น้ำ|ไม่|ใช่|อีก|ฝั่ง",
+        "current": "เข้า|จาก|ถ|นน|เลียบ|แม่|น้ำ|ไม่|ใช่|อีก|ฝั่ง",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "navigation-19",
+        "category": "navigation",
+        "text": "จากถนนเมนผ่านโรงสีไปประมาณร้อยเมตร",
+        "reference": "จาก|ถ|นน|เมน|ผ่าน|โรง|สี|ไป|ประ|มาณ|ร้อย|เมตร",
+        "baseline": "จา|กถ|นน|เมน|ผ่าน|โรง|สี|ไป|ประ|มาณ|ร้อย|เมตร",
+        "current": "จาก|ถ|นน|เมน|ผ่าน|โรง|สี|ไป|ประ|มาณ|ร้อย|เมตร",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "changes-01",
+        "category": "changes",
+        "text": "ออเดอร์เมื่อวานสลับเบอร์กับของน้องช่วยแก้ให้ที",
+        "reference": "ออ|เดอร์|เมื่อ|วาน|ส|ลับ|เบอร์|กับ|ของ|น้อง|ช่วย|แก้|ให้|ที",
+        "baseline": "ออ|เดอร์|เมื่อ|วา|นส|ลับ|เบอร์|กับ|ของ|น้อง|ช่วย|แก้|ให้|ที",
+        "current": "ออ|เดอร์|เมื่อ|วาน|ส|ลับ|เบอร์|กับ|ของ|น้อง|ช่วย|แก้|ให้|ที",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "changes-19",
+        "category": "changes",
+        "text": "ขอแก้รหัสไปรษณีย์ก่อนจะพิมพ์ใบปะหน้า",
+        "reference": "ขอ|แก้|ร|หัส|ไปร|ษ|ณีย์|ก่อน|จะ|พิมพ์|ใบ|ปะ|หน้า",
+        "baseline": "ขอ|แก้ร|หัส|ไป|รษ|ณีย์|ก่อน|จะ|พิมพ์|ใบ|ปะ|หน้า",
+        "current": "ขอ|แก้ร|หัส|ไปร|ษ|ณีย์|ก่อน|จะ|พิมพ์|ใบ|ปะ|หน้า",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 3,
+        "currentErrors": 1
+      },
+      {
+        "id": "packing-05",
+        "category": "packing",
+        "text": "อย่าเอาของหนักวางทับถุงขนม",
+        "reference": "อย่า|เอา|ของ|หนัก|วาง|ทับ|ถุง|ข|นม",
+        "baseline": "อย่า|เอา|ของ|หนัก|วาง|ทับ|ถุ|งข|นม",
+        "current": "อย่า|เอา|ของ|หนัก|วาง|ทับ|ถุง|ข|นม",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "packing-08",
+        "category": "packing",
+        "text": "ของเหลวต้องตั้งขวดตรงตลอดทาง",
+        "reference": "ของ|เหลว|ต้อง|ตั้ง|ขวด|ตรง|ต|ลอด|ทาง",
+        "baseline": "ของ|เหลว|ต้อง|ตั้ง|ขวด|ตร|งต|ลอด|ทาง",
+        "current": "ของ|เหลว|ต้อง|ตั้ง|ขวด|ตรง|ต|ลอด|ทาง",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "packing-09",
+        "category": "packing",
+        "text": "ช่วยถ่ายรูปตอนปิดผนึกซองให้เห็นเลข",
+        "reference": "ช่วย|ถ่าย|รูป|ตอน|ปิด|ผ|นึก|ซอง|ให้|เห็น|เลข",
+        "baseline": "ช่วย|ถ่าย|รูป|ตอน|ปิ|ดผ|นึก|ซอง|ให้|เห็น|เลข",
+        "current": "ช่วย|ถ่าย|รูป|ตอน|ปิด|ผ|นึก|ซอง|ให้|เห็น|เลข",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "packing-12",
+        "category": "packing",
+        "text": "ภายในเป็นเซรามิกกรุณายกด้วยความระวัง",
+        "reference": "ภาย|ใน|เป็น|เซ|รา|มิก|ก|รุ|ณา|ยก|ด้วย|ความ|ระ|วัง",
+        "baseline": "ภาย|ใน|เป็น|เซรา|มิก|กรุ|ณา|ยก|ด้วย|ความ|ระ|วัง",
+        "current": "ภาย|ใน|เป็น|เซรา|มิก|กรุ|ณาย|ก|ด้วย|ความ|ระ|วัง",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 2,
+        "currentErrors": 4
+      },
+      {
+        "id": "packing-20",
+        "category": "packing",
+        "text": "กรุณาอย่าใช้เชือกรัดถุงต้นไม้จนกิ่งหัก",
+        "reference": "ก|รุ|ณา|อย่า|ใช้|เชือก|รัด|ถุง|ต้น|ไม้|จน|กิ่ง|หัก",
+        "baseline": "กรุ|ณา|อย่า|ใช้|เชือก|รัด|ถุง|ต้น|ไม้|จน|กิ่ง|หัก",
+        "current": "กรุ|ณา|อย่า|ใช้|เชือ|กรัด|ถุง|ต้น|ไม้|จน|กิ่ง|หัก",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 1,
+        "currentErrors": 3
+      },
+      {
+        "id": "payment_admin-17",
+        "category": "payment_admin",
+        "text": "บริษัทรับวางบิลทุกวันพุธเว้นวันหยุด",
+        "reference": "บ|ริ|ษัท|รับ|วาง|บิล|ทุก|วัน|พุธ|เว้น|วัน|หยุด",
+        "baseline": "บ|ริ|ษั|ทรับ|วาง|บิล|ทุก|วัน|พุธ|เว้น|วัน|หยุด",
+        "current": "บ|ริ|ษั|ทรับ|วาง|บิล|ทุ|กวัน|พุธ|เว้น|วัน|หยุด",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 2,
+        "currentErrors": 4
+      },
+      {
+        "id": "payment_admin-20",
+        "category": "payment_admin",
+        "text": "เบิกจ่ายได้หลังจากฝ่ายบัญชีลงนาม",
+        "reference": "เบิก|จ่าย|ได้|หลัง|จาก|ฝ่าย|บัญ|ชี|ลง|นาม",
+        "baseline": "เบิก|จ่าย|ได้|หลัง|จาก|ฝ่าย|บัญ|ชี|ลง|นาม",
+        "current": "เบิก|จ่าย|ได้|หลัง|จาก|ฝ่าย|บัญ|ชีล|ง|นาม",
+        "baselineExact": true,
+        "currentExact": false,
+        "baselineErrors": 0,
+        "currentErrors": 2
+      },
+      {
+        "id": "scheduling-05",
+        "category": "scheduling",
+        "text": "เสาร์อาทิตย์ไม่มีคนเปิดประตูคลัง",
+        "reference": "เสาร์|อา|ทิตย์|ไม่|มี|คน|เปิด|ประ|ตู|คลัง",
+        "baseline": "เสาร์|อา|ทิตย์|ไม่|มี|คน|เปิด|ประ|ตูค|ลัง",
+        "current": "เสาร์|อา|ทิตย์|ไม่|มี|คน|เปิด|ประ|ตู|คลัง",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "incidents-07",
+        "category": "incidents",
+        "text": "เหมือนสติกเกอร์ชื่อผู้รับหลุดไปครึ่งหนึ่ง",
+        "reference": "เหมือน|ส|ติก|เกอร์|ชื่อ|ผู้|รับ|หลุด|ไป|ครึ่ง|หนึ่ง",
+        "baseline": "เหมือ|นส|ติก|เกอร์|ชื่อ|ผู้|รับ|หลุด|ไป|ครึ่ง|หนึ่ง",
+        "current": "เหมือน|ส|ติก|เกอร์|ชื่อ|ผู้|รับ|หลุด|ไป|ครึ่ง|หนึ่ง",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "incidents-11",
+        "category": "incidents",
+        "text": "ขนส่งตีกลับเพราะโทรไม่ติดใช่ไหม",
+        "reference": "ขน|ส่ง|ตี|กลับ|เพราะ|โทร|ไม่|ติด|ใช่|ไหม",
+        "baseline": "ขน|ส่ง|ตีก|ลับ|เพราะ|โทร|ไม่|ติด|ใช่|ไหม",
+        "current": "ขน|ส่ง|ตี|กลับ|เพราะ|โทร|ไม่|ติด|ใช่|ไหม",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "incidents-19",
+        "category": "incidents",
+        "text": "มีกลิ่นน้ำมันติดถุงพลาสติกไม่แน่ใจว่ารั่วไหม",
+        "reference": "มี|กลิ่น|น้ำ|มัน|ติด|ถุง|พลาส|ติก|ไม่|แน่|ใจ|ว่า|รั่ว|ไหม",
+        "baseline": "มีก|ลิ่น|น้ำ|มัน|ติด|ถุง|พลาส|ติก|ไม่|แน่|ใจ|ว่า|รั่ว|ไหม",
+        "current": "มี|กลิ่น|น้ำ|มัน|ติด|ถุง|พลาส|ติก|ไม่|แน่|ใจ|ว่า|รั่ว|ไหม",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "long_messages-05",
+        "category": "long_messages",
+        "text": "เบอร์สำรอง 08x-xxx-xxxx\nเบอร์แรกติดงานตลอดถ้าโทรไม่รับให้โทรหาพี่ชายแทน",
+        "reference": "เบอร์|สำ|รอง| 08x-xxx-xxxx\n|เบอร์|แรก|ติด|งาน|ต|ลอด|ถ้า|โทร|ไม่|รับ|ให้|โทร|หา|พี่|ชาย|แทน",
+        "baseline": "เบอร์|สำ|รอง| 08x-xxx-xxxx\n|เบอร์|แรก|ติด|งา|นต|ลอด|ถ้า|โทร|ไม่|รับ|ให้|โทร|หา|พี่|ชาย|แทน",
+        "current": "เบอร์|สำ|รอง| 08x-xxx-xxxx\n|เบอร์|แรก|ติด|งาน|ต|ลอด|ถ้า|โทร|ไม่|รับ|ให้|โทร|หา|พี่|ชาย|แทน",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "long_messages-14",
+        "category": "long_messages",
+        "text": "ขอแจ้งว่าระยะนี้ทางหมู่บ้านกำลังซ่อมผิวถนน\nเข้าประตูด้านหลังแทนครับมีป้ายบอก",
+        "reference": "ขอ|แจ้ง|ว่า|ระ|ยะ|นี้|ทาง|หมู่|บ้าน|กำ|ลัง|ซ่อม|ผิว|ถ|นน\n|เข้า|ประ|ตู|ด้าน|หลัง|แทน|ครับ|มี|ป้าย|บอก",
+        "baseline": "ขอ|แจ้ง|ว่า|ระ|ยะ|นี้|ทาง|หมู่|บ้าน|กำ|ลัง|ซ่อม|ผิ|วถ|นน|\n|เข้า|ประ|ตู|ด้าน|หลัง|แทน|ครับ|มี|ป้าย|บอก",
+        "current": "ขอ|แจ้ง|ว่า|ระ|ยะ|นี้|ทาง|หมู่|บ้าน|กำ|ลัง|ซ่อม|ผิว|ถ|นน|\n|เข้า|ประ|ตู|ด้าน|หลัง|แทน|ครับ|มี|ป้าย|บอก",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "long_messages-19",
+        "category": "long_messages",
+        "text": "โทรมาได้เลยถ้ามองไม่เห็นเลขบ้าน\nผมอยู่ตรงศาลาไม้ข้างสนามเด็กเล่นครับ",
+        "reference": "โทร|มา|ได้|เลย|ถ้า|มอง|ไม่|เห็น|เลข|บ้าน\n|ผม|อยู่|ตรง|ศา|ลา|ไม้|ข้าง|ส|นาม|เด็ก|เล่น|ครับ",
+        "baseline": "โทร|มา|ได้|เลย|ถ้า|มอง|ไม่|เห็น|เลข|บ้าน|\n|ผม|อยู่|ตรง|ศา|ลา|ไม้|ข้า|งส|นาม|เด็ก|เล่น|ครับ",
+        "current": "โทร|มา|ได้|เลย|ถ้า|มอง|ไม่|เห็น|เลข|บ้าน|\n|ผม|อยู่|ตรง|ศา|ลา|ไม้|ข้าง|ส|นาม|เด็ก|เล่น|ครับ",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "buyer_conversation-08",
+        "category": "buyer_conversation",
+        "text": "สีจริงตรงกับในภาพไหมถ่ายในแสงธรรมชาติได้มั้ย",
+        "reference": "สี|จริง|ตรง|กับ|ใน|ภาพ|ไหม|ถ่าย|ใน|แสง|ธรรม|ชาติ|ได้|มั้ย",
+        "baseline": "สีจ|ริง|ตรง|กับ|ใน|ภาพ|ไหม|ถ่าย|ใน|แสง|ธร|รม|ชา|ติ|ได้|มั้ย",
+        "current": "สี|จริง|ตรง|กับ|ใน|ภาพ|ไหม|ถ่าย|ใน|แสง|ธร|รม|ชา|ติ|ได้|มั้ย",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 4,
+        "currentErrors": 2
+      },
+      {
+        "id": "buyer_conversation-11",
+        "category": "buyer_conversation",
+        "text": "ขอรูปเทียบขนาดกับขวดน้ำหน่อย",
+        "reference": "ขอ|รูป|เทียบ|ข|นาด|กับ|ขวด|น้ำ|หน่อย",
+        "baseline": "ขอ|รูป|เทีย|บข|นาด|กับ|ขวด|น้ำ|หน่อย",
+        "current": "ขอ|รูป|เทียบ|ข|นาด|กับ|ขวด|น้ำ|หน่อย",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "buyer_conversation-17",
+        "category": "buyer_conversation",
+        "text": "ขอปรึกษาว่าเลือกรุ่นไหนให้คุณแม่ดี",
+        "reference": "ขอ|ปรึก|ษา|ว่า|เลือก|รุ่น|ไหน|ให้|คุณ|แม่|ดี",
+        "baseline": "ขอป|รึก|ษา|ว่า|เลือก|รุ่น|ไหน|ให้|คุณ|แม่|ดี",
+        "current": "ขอ|ปรึก|ษา|ว่า|เลือ|กรุ่น|ไหน|ให้|คุณ|แม่|ดี",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 2,
+        "currentErrors": 2
+      }
+    ]
+  },
+  "develNews": {
+    "baseline": {
+      "records": 200,
+      "exact": 121,
+      "tp": 2836,
+      "fp": 134,
+      "fn": 67,
+      "recognizedExact": 121,
+      "unknown": 2,
+      "lossless": 200,
+      "f1": 0.9657755831772519
+    },
+    "current": {
+      "records": 200,
+      "exact": 121,
+      "tp": 2843,
+      "fp": 127,
+      "fn": 60,
+      "recognizedExact": 121,
+      "unknown": 2,
+      "lossless": 200,
+      "f1": 0.9681593734037119
+    },
+    "fixed": 5,
+    "regressed": 5,
+    "changed": 29,
+    "categories": {
+      "news_short": {
+        "baseline": {
+          "records": 100,
+          "exact": 73,
+          "tp": 834,
+          "fp": 38,
+          "fn": 15,
+          "recognizedExact": 73,
+          "unknown": 0,
+          "lossless": 100,
+          "f1": 0.969203951191168
+        },
+        "current": {
+          "records": 100,
+          "exact": 75,
+          "tp": 838,
+          "fp": 34,
+          "fn": 11,
+          "recognizedExact": 75,
+          "unknown": 0,
+          "lossless": 100,
+          "f1": 0.9738524113887275
+        },
+        "fixed": 2,
+        "regressed": 0,
+        "changed": 5
+      },
+      "news_long": {
+        "baseline": {
+          "records": 100,
+          "exact": 48,
+          "tp": 2002,
+          "fp": 96,
+          "fn": 52,
+          "recognizedExact": 48,
+          "unknown": 2,
+          "lossless": 100,
+          "f1": 0.964354527938343
+        },
+        "current": {
+          "records": 100,
+          "exact": 46,
+          "tp": 2005,
+          "fp": 93,
+          "fn": 49,
+          "recognizedExact": 46,
+          "unknown": 2,
+          "lossless": 100,
+          "f1": 0.9657996146435452
+        },
+        "fixed": 3,
+        "regressed": 5,
+        "changed": 24
+      }
+    },
+    "changes": [
+      {
+        "id": "nutcha-line-272",
+        "category": "news_short",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 3,
+        "currentErrors": 1
+      },
+      {
+        "id": "nutcha-line-1356",
+        "category": "news_short",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 1,
+        "currentErrors": 1
+      },
+      {
+        "id": "nutcha-line-280",
+        "category": "news_short",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "nutcha-line-1812",
+        "category": "news_short",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 5,
+        "currentErrors": 3
+      },
+      {
+        "id": "nutcha-line-765",
+        "category": "news_short",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "nutcha-line-224",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 5,
+        "currentErrors": 3
+      },
+      {
+        "id": "nutcha-line-790",
+        "category": "news_long",
+        "baselineExact": true,
+        "currentExact": false,
+        "baselineErrors": 0,
+        "currentErrors": 2
+      },
+      {
+        "id": "nutcha-line-1800",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 5,
+        "currentErrors": 3
+      },
+      {
+        "id": "nutcha-line-1000",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "nutcha-line-687",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "nutcha-line-1265",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 2,
+        "currentErrors": 2
+      },
+      {
+        "id": "nutcha-line-406",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 5,
+        "currentErrors": 7
+      },
+      {
+        "id": "nutcha-line-142",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 1,
+        "currentErrors": 3
+      },
+      {
+        "id": "nutcha-line-200",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 8,
+        "currentErrors": 6
+      },
+      {
+        "id": "nutcha-line-1192",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 7,
+        "currentErrors": 3
+      },
+      {
+        "id": "nutcha-line-127",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 3,
+        "currentErrors": 5
+      },
+      {
+        "id": "nutcha-line-905",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 1,
+        "currentErrors": 3
+      },
+      {
+        "id": "nutcha-line-1058",
+        "category": "news_long",
+        "baselineExact": true,
+        "currentExact": false,
+        "baselineErrors": 0,
+        "currentErrors": 2
+      },
+      {
+        "id": "nutcha-line-947",
+        "category": "news_long",
+        "baselineExact": true,
+        "currentExact": false,
+        "baselineErrors": 0,
+        "currentErrors": 2
+      },
+      {
+        "id": "nutcha-line-266",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "nutcha-line-897",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 4,
+        "currentErrors": 6
+      },
+      {
+        "id": "nutcha-line-928",
+        "category": "news_long",
+        "baselineExact": true,
+        "currentExact": false,
+        "baselineErrors": 0,
+        "currentErrors": 2
+      },
+      {
+        "id": "nutcha-line-133",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 4,
+        "currentErrors": 2
+      },
+      {
+        "id": "nutcha-line-289",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 1,
+        "currentErrors": 3
+      },
+      {
+        "id": "nutcha-line-1623",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 5,
+        "currentErrors": 3
+      },
+      {
+        "id": "nutcha-line-1130",
+        "category": "news_long",
+        "baselineExact": true,
+        "currentExact": false,
+        "baselineErrors": 0,
+        "currentErrors": 2
+      },
+      {
+        "id": "nutcha-line-795",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 6,
+        "currentErrors": 2
+      },
+      {
+        "id": "nutcha-line-900",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 3,
+        "currentErrors": 1
+      },
+      {
+        "id": "nutcha-line-1443",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 5,
+        "currentErrors": 3
+      }
+    ]
+  },
+  "sealedShip": {
+    "baseline": {
+      "records": 100,
+      "exact": 63,
+      "tp": 1021,
+      "fp": 41,
+      "fn": 37,
+      "recognizedExact": 62,
+      "unknown": 3,
+      "lossless": 100,
+      "f1": 0.9632075471698113
+    },
+    "current": {
+      "records": 100,
+      "exact": 77,
+      "tp": 1038,
+      "fp": 24,
+      "fn": 20,
+      "recognizedExact": 76,
+      "unknown": 3,
+      "lossless": 100,
+      "f1": 0.9792452830188679
+    },
+    "fixed": 16,
+    "regressed": 2,
+    "changed": 21,
+    "categories": {
+      "consonant_competition": {
+        "baseline": {
+          "records": 20,
+          "exact": 9,
+          "tp": 136,
+          "fp": 11,
+          "fn": 12,
+          "recognizedExact": 9,
+          "unknown": 0,
+          "lossless": 20,
+          "f1": 0.9220338983050848
+        },
+        "current": {
+          "records": 20,
+          "exact": 15,
+          "tp": 142,
+          "fp": 5,
+          "fn": 6,
+          "recognizedExact": 15,
+          "unknown": 0,
+          "lossless": 20,
+          "f1": 0.9627118644067797
+        },
+        "fixed": 7,
+        "regressed": 1,
+        "changed": 8
+      },
+      "implicit_pairs": {
+        "baseline": {
+          "records": 20,
+          "exact": 11,
+          "tp": 158,
+          "fp": 9,
+          "fn": 8,
+          "recognizedExact": 11,
+          "unknown": 0,
+          "lossless": 20,
+          "f1": 0.948948948948949
+        },
+        "current": {
+          "records": 20,
+          "exact": 13,
+          "tp": 160,
+          "fp": 7,
+          "fn": 6,
+          "recognizedExact": 13,
+          "unknown": 0,
+          "lossless": 20,
+          "f1": 0.960960960960961
+        },
+        "fixed": 3,
+        "regressed": 1,
+        "changed": 4
+      },
+      "new_operations": {
+        "baseline": {
+          "records": 20,
+          "exact": 17,
+          "tp": 189,
+          "fp": 4,
+          "fn": 3,
+          "recognizedExact": 17,
+          "unknown": 0,
+          "lossless": 20,
+          "f1": 0.9818181818181818
+        },
+        "current": {
+          "records": 20,
+          "exact": 18,
+          "tp": 190,
+          "fp": 3,
+          "fn": 2,
+          "recognizedExact": 18,
+          "unknown": 0,
+          "lossless": 20,
+          "f1": 0.987012987012987
+        },
+        "fixed": 1,
+        "regressed": 0,
+        "changed": 1
+      },
+      "mixed_chat": {
+        "baseline": {
+          "records": 20,
+          "exact": 15,
+          "tp": 177,
+          "fp": 7,
+          "fn": 5,
+          "recognizedExact": 15,
+          "unknown": 2,
+          "lossless": 20,
+          "f1": 0.9672131147540983
+        },
+        "current": {
+          "records": 20,
+          "exact": 18,
+          "tp": 181,
+          "fp": 3,
+          "fn": 1,
+          "recognizedExact": 18,
+          "unknown": 2,
+          "lossless": 20,
+          "f1": 0.9890710382513661
+        },
+        "fixed": 3,
+        "regressed": 0,
+        "changed": 4
+      },
+      "multi": {
+        "baseline": {
+          "records": 20,
+          "exact": 11,
+          "tp": 361,
+          "fp": 10,
+          "fn": 9,
+          "recognizedExact": 10,
+          "unknown": 1,
+          "lossless": 20,
+          "f1": 0.9743589743589743
+        },
+        "current": {
+          "records": 20,
+          "exact": 13,
+          "tp": 365,
+          "fp": 6,
+          "fn": 5,
+          "recognizedExact": 12,
+          "unknown": 1,
+          "lossless": 20,
+          "f1": 0.9851551956815114
+        },
+        "fixed": 2,
+        "regressed": 0,
+        "changed": 4
+      }
+    },
+    "changes": [
+      {
+        "id": "consonant_competition-01",
+        "category": "consonant_competition",
+        "text": "มีประตูเหล็กที่ทางเข้าคลัง",
+        "reference": "มี|ประ|ตู|เหล็ก|ที่|ทาง|เข้า|คลัง",
+        "baseline": "มีป|ระ|ตู|เหล็ก|ที่|ทาง|เข้า|คลัง",
+        "current": "มี|ประ|ตู|เหล็ก|ที่|ทาง|เข้า|คลัง",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "consonant_competition-04",
+        "category": "consonant_competition",
+        "text": "ขอรูปถุงขนมที่แพ็กเสร็จแล้ว",
+        "reference": "ขอ|รูป|ถุง|ข|นม|ที่|แพ็ก|เสร็จ|แล้ว",
+        "baseline": "ขอ|รูป|ถุ|งข|นม|ที่|แพ็ก|เสร็จ|แล้ว",
+        "current": "ขอ|รูป|ถุง|ข|นม|ที่|แพ็ก|เสร็จ|แล้ว",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "consonant_competition-05",
+        "category": "consonant_competition",
+        "text": "เราอยู่ในห้องสมุดชั้นสอง",
+        "reference": "เรา|อยู่|ใน|ห้อง|ส|มุด|ชั้น|สอง",
+        "baseline": "เรา|อยู่|ใน|ห้อ|งส|มุด|ชั้น|สอง",
+        "current": "เรา|อยู่|ใน|ห้อง|ส|มุด|ชั้น|สอง",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "consonant_competition-06",
+        "category": "consonant_competition",
+        "text": "เอารถมาจอดข้างสนามหญ้า",
+        "reference": "เอา|รถ|มา|จอด|ข้าง|ส|นาม|หญ้า",
+        "baseline": "เอา|รถ|มา|จอด|ข้า|งส|นาม|หญ้า",
+        "current": "เอา|รถ|มา|จอด|ข้าง|ส|นาม|หญ้า",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "consonant_competition-08",
+        "category": "consonant_competition",
+        "text": "พี่มีกระเป๋าใบใหญ่อีกหนึ่งใบ",
+        "reference": "พี่|มี|กระ|เป๋า|ใบ|ใหญ่|อีก|หนึ่ง|ใบ",
+        "baseline": "พี่|มีก|ระ|เป๋า|ใบ|ใหญ่|อีก|หนึ่ง|ใบ",
+        "current": "พี่|มี|กระ|เป๋า|ใบ|ใหญ่|อีก|หนึ่ง|ใบ",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "consonant_competition-10",
+        "category": "consonant_competition",
+        "text": "จากถนนใหญ่เลี้ยวผ่านร้านทอง",
+        "reference": "จาก|ถ|นน|ใหญ่|เลี้ยว|ผ่าน|ร้าน|ทอง",
+        "baseline": "จา|กถ|นน|ใหญ่|เลี้ยว|ผ่าน|ร้าน|ทอง",
+        "current": "จาก|ถ|นน|ใหญ่|เลี้ยว|ผ่าน|ร้าน|ทอง",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "consonant_competition-13",
+        "category": "consonant_competition",
+        "text": "ดูนกที่เกาะรั้วจะเห็นบ้านเรา",
+        "reference": "ดู|นก|ที่|เกาะ|รั้ว|จะ|เห็น|บ้าน|เรา",
+        "baseline": "ดู|นก|ที่|เกาะ|รั้ว|จะ|เห็น|บ้าน|เรา",
+        "current": "ดูน|ก|ที่|เกาะ|รั้ว|จะ|เห็น|บ้าน|เรา",
+        "baselineExact": true,
+        "currentExact": false,
+        "baselineErrors": 0,
+        "currentErrors": 2
+      },
+      {
+        "id": "consonant_competition-16",
+        "category": "consonant_competition",
+        "text": "ตีกลับไปสาขาต้นทางก่อนนะ",
+        "reference": "ตี|กลับ|ไป|สา|ขา|ต้น|ทาง|ก่อน|นะ",
+        "baseline": "ตีก|ลับ|ไป|สา|ขา|ต้น|ทาง|ก่อน|นะ",
+        "current": "ตี|กลับ|ไป|สา|ขา|ต้น|ทาง|ก่อน|นะ",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "implicit_pairs-12",
+        "category": "implicit_pairs",
+        "text": "ขอซื้อขนมปังอีกสองถุง",
+        "reference": "ขอ|ซื้อ|ข|นม|ปัง|อีก|สอง|ถุง",
+        "baseline": "ขอ|ซื้|อข|นม|ปัง|อีก|สอง|ถุง",
+        "current": "ขอ|ซื้อ|ข|นม|ปัง|อีก|สอง|ถุง",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "implicit_pairs-17",
+        "category": "implicit_pairs",
+        "text": "รถกำลังติดตรงถนนเลียบคลอง",
+        "reference": "รถ|กำ|ลัง|ติด|ตรง|ถ|นน|เลียบ|คลอง",
+        "baseline": "รถ|กำ|ลัง|ติด|ตร|งถ|นน|เลียบ|คลอง",
+        "current": "รถ|กำ|ลัง|ติด|ตรง|ถ|นน|เลียบ|คลอง",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "implicit_pairs-18",
+        "category": "implicit_pairs",
+        "text": "ของข้างในเป็นกล้องถ่ายรูประวังแตก",
+        "reference": "ของ|ข้าง|ใน|เป็น|กล้อง|ถ่าย|รูป|ระ|วัง|แตก",
+        "baseline": "ของ|ข้าง|ใน|เป็น|กล้อง|ถ่าย|รูป|ระ|วัง|แตก",
+        "current": "ของ|ข้าง|ใน|เป็น|กล้อง|ถ่าย|รู|ประ|วัง|แตก",
+        "baselineExact": true,
+        "currentExact": false,
+        "baselineErrors": 0,
+        "currentErrors": 2
+      },
+      {
+        "id": "implicit_pairs-19",
+        "category": "implicit_pairs",
+        "text": "รอฝ่ายผลิตแจ้งกำหนดส่งอีกที",
+        "reference": "รอ|ฝ่าย|ผ|ลิต|แจ้ง|กำ|หนด|ส่ง|อีก|ที",
+        "baseline": "รอ|ฝ่า|ยผ|ลิต|แจ้ง|กำ|หนด|ส่ง|อีก|ที",
+        "current": "รอ|ฝ่าย|ผ|ลิต|แจ้ง|กำ|หนด|ส่ง|อีก|ที",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "new_operations-08",
+        "category": "new_operations",
+        "text": "ร้านรับส่งของหนักไม่เกินยี่สิบกิโลกรัม",
+        "reference": "ร้าน|รับ|ส่ง|ของ|หนัก|ไม่|เกิน|ยี่|สิบ|กิ|โล|กรัม",
+        "baseline": "ร้าน|รับ|ส่ง|ของ|หนัก|ไม่|เกิน|ยี่|สิบ|กิ|โลก|รัม",
+        "current": "ร้าน|รับ|ส่ง|ของ|หนัก|ไม่|เกิน|ยี่|สิบ|กิ|โล|กรัม",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "mixed_chat-10",
+        "category": "mixed_chat",
+        "text": "แพ็กให้เป็นเซ็ตคู่นะคะ สีขาวกับสีครีม",
+        "reference": "แพ็ก|ให้|เป็น|เซ็ต|คู่|นะ|คะ| สี|ขาว|กับ|สี|ครีม",
+        "baseline": "แพ็ก|ให้|เป็น|เซ็ต|คู่|นะ|คะ| |สี|ขาว|กับ|สีค|รีม",
+        "current": "แพ็ก|ให้|เป็น|เซ็ต|คู่|นะ|คะ| |สี|ขาว|กับ|สี|ครีม",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "mixed_chat-16",
+        "category": "mixed_chat",
+        "text": "ของพร้อมส่งหรือต้องรอพรีออเดอร์คะ",
+        "reference": "ของ|พร้อม|ส่ง|หรือ|ต้อง|รอ|พรี|ออ|เดอร์|คะ",
+        "baseline": "ของ|พร้อม|ส่ง|หรือ|ต้อง|รอพ|รี|ออ|เดอร์|คะ",
+        "current": "ของ|พร้อม|ส่ง|หรือ|ต้อง|รอ|พรี|ออ|เดอร์|คะ",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "mixed_chat-19",
+        "category": "mixed_chat",
+        "text": "พี่ไม่ทราบรหัสสาขาค่ะ ดูที่ชื่อตลาดได้มั้ย",
+        "reference": "พี่|ไม่|ทราบ|ร|หัส|สา|ขา|ค่ะ| |ดู|ที่|ชื่อ|ต|ลาด|ได้|มั้ย",
+        "baseline": "พี่|ไม่|ทรา|บร|หัส|สา|ขา|ค่ะ| |ดู|ที่|ชื่|อต|ลาด|ได้|มั้ย",
+        "current": "พี่|ไม่|ทราบ|ร|หัส|สา|ขา|ค่ะ| |ดู|ที่|ชื่|อต|ลาด|ได้|มั้ย",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 4,
+        "currentErrors": 2
+      },
+      {
+        "id": "mixed_chat-20",
+        "category": "mixed_chat",
+        "text": "พอมีของแล้วรบกวนทักมาบอกทีครับ 🙂",
+        "reference": "พอ|มี|ของ|แล้ว|รบ|กวน|ทัก|มา|บอก|ที|ครับ| 🙂",
+        "baseline": "พอ|มี|ของ|แล้ว|รบ|กวน|ทัก|มา|บอก|ทีค|รับ| 🙂",
+        "current": "พอ|มี|ของ|แล้ว|รบ|กวน|ทัก|มา|บอก|ที|ครับ| 🙂",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "multi-03",
+        "category": "multi",
+        "text": "ของที่สั่งไว้มีสองชนิดค่ะ\nแบบกระป๋องขอใส่กล่องเดิมส่วนแบบถุงแยกให้ด้วย",
+        "reference": "ของ|ที่|สั่ง|ไว้|มี|สอง|ช|นิด|ค่ะ\n|แบบ|กระ|ป๋อง|ขอ|ใส่|กล่อง|เดิม|ส่วน|แบบ|ถุง|แยก|ให้|ด้วย",
+        "baseline": "ของ|ที่|สั่ง|ไว้|มี|สอ|งช|นิด|ค่ะ|\n|แบบ|กระ|ป๋อง|ขอ|ใส่|กล่อง|เดิม|ส่วน|แบบ|ถุง|แยก|ให้|ด้วย",
+        "current": "ของ|ที่|สั่ง|ไว้|มี|สอง|ช|นิด|ค่ะ|\n|แบบ|กระ|ป๋อง|ขอ|ใส่|กล่อง|เดิม|ส่วน|แบบ|ถุง|แยก|ให้|ด้วย",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "multi-10",
+        "category": "multi",
+        "text": "ขอให้ขนของลงตรงบริเวณลานข้างตึก\nไม่ต้องนำไปกองไว้ที่บันได",
+        "reference": "ขอ|ให้|ขน|ของ|ลง|ตรง|บ|ริ|เวณ|ลาน|ข้าง|ตึก\n|ไม่|ต้อง|นำ|ไป|กอง|ไว้|ที่|บัน|ได",
+        "baseline": "ขอ|ให้|ขน|ของ|ลง|ตร|งบ|ริ|เวณ|ลาน|ข้าง|ตึก|\n|ไม่|ต้อง|นำ|ไป|กอง|ไว้|ที่|บัน|ได",
+        "current": "ขอ|ให้|ขน|ของ|ลง|ตรง|บ|ริ|เวณ|ลาน|ข้าง|ตึก|\n|ไม่|ต้อง|นำ|ไป|กอง|ไว้|ที่|บัน|ได",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "multi-16",
+        "category": "multi",
+        "text": "ขอซื้อเพิ่มอีกหนึ่งขวดแล้วรวมส่งด้วย\nยังไม่ต้องบรรจุกล่องจนกว่าจะยืนยันยอด",
+        "reference": "ขอ|ซื้อ|เพิ่ม|อีก|หนึ่ง|ขวด|แล้ว|รวม|ส่ง|ด้วย\n|ยัง|ไม่|ต้อง|บรร|จุ|กล่อง|จน|กว่า|จะ|ยืน|ยัน|ยอด",
+        "baseline": "ขอ|ซื้อ|เพิ่ม|อีก|หนึ่ง|ขวด|แล้ว|รวม|ส่ง|ด้วย|\n|ยัง|ไม่|ต้อ|งบ|รร|จุก|ล่อง|จน|กว่า|จะ|ยืน|ยัน|ยอด",
+        "current": "ขอ|ซื้อ|เพิ่ม|อีก|หนึ่ง|ขวด|แล้ว|รวม|ส่ง|ด้วย|\n|ยัง|ไม่|ต้อง|บ|รร|จุก|ล่อง|จน|กว่า|จะ|ยืน|ยัน|ยอด",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 5,
+        "currentErrors": 3
+      },
+      {
+        "id": "multi-19",
+        "category": "multi",
+        "text": "ของไปส่งที่จุดแลกบัตรก่อนถึงลิฟต์\nถ้ารถเข้าไม่ได้ให้จอดริมถนนหลัก",
+        "reference": "ของ|ไป|ส่ง|ที่|จุด|แลก|บัตร|ก่อน|ถึง|ลิฟต์\n|ถ้า|รถ|เข้า|ไม่|ได้|ให้|จอด|ริม|ถ|นน|หลัก",
+        "baseline": "ของ|ไป|ส่ง|ที่|จุด|แลก|บัตร|ก่อน|ถึง|ลิฟต์|\n|ถ้ารถ|เข้า|ไม่|ได้|ให้|จอด|ริ|มถ|นน|หลัก",
+        "current": "ของ|ไป|ส่ง|ที่|จุด|แลก|บัตร|ก่อน|ถึง|ลิฟต์|\n|ถ้ารถ|เข้า|ไม่|ได้|ให้|จอด|ริม|ถ|นน|หลัก",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 3,
+        "currentErrors": 1
+      }
+    ]
+  },
+  "sealedNews": {
+    "baseline": {
+      "records": 100,
+      "exact": 61,
+      "tp": 1405,
+      "fp": 66,
+      "fn": 35,
+      "recognizedExact": 61,
+      "unknown": 1,
+      "lossless": 100,
+      "f1": 0.9653040192373755
+    },
+    "current": {
+      "records": 100,
+      "exact": 60,
+      "tp": 1404,
+      "fp": 67,
+      "fn": 36,
+      "recognizedExact": 60,
+      "unknown": 1,
+      "lossless": 100,
+      "f1": 0.9646169701133631
+    },
+    "fixed": 2,
+    "regressed": 3,
+    "changed": 11,
+    "categories": {
+      "news_short": {
+        "baseline": {
+          "records": 50,
+          "exact": 36,
+          "tp": 422,
+          "fp": 16,
+          "fn": 9,
+          "recognizedExact": 36,
+          "unknown": 0,
+          "lossless": 50,
+          "f1": 0.9712313003452244
+        },
+        "current": {
+          "records": 50,
+          "exact": 35,
+          "tp": 421,
+          "fp": 17,
+          "fn": 10,
+          "recognizedExact": 35,
+          "unknown": 0,
+          "lossless": 50,
+          "f1": 0.9689298043728424
+        },
+        "fixed": 1,
+        "regressed": 2,
+        "changed": 3
+      },
+      "news_long": {
+        "baseline": {
+          "records": 50,
+          "exact": 25,
+          "tp": 983,
+          "fp": 50,
+          "fn": 26,
+          "recognizedExact": 25,
+          "unknown": 1,
+          "lossless": 50,
+          "f1": 0.9627815866797258
+        },
+        "current": {
+          "records": 50,
+          "exact": 25,
+          "tp": 983,
+          "fp": 50,
+          "fn": 26,
+          "recognizedExact": 25,
+          "unknown": 1,
+          "lossless": 50,
+          "f1": 0.9627815866797258
+        },
+        "fixed": 1,
+        "regressed": 1,
+        "changed": 8
+      }
+    },
+    "changes": [
+      {
+        "id": "nutcha-line-568",
+        "category": "news_short",
+        "baselineExact": true,
+        "currentExact": false,
+        "baselineErrors": 0,
+        "currentErrors": 2
+      },
+      {
+        "id": "nutcha-line-851",
+        "category": "news_short",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "nutcha-line-1243",
+        "category": "news_short",
+        "baselineExact": true,
+        "currentExact": false,
+        "baselineErrors": 0,
+        "currentErrors": 2
+      },
+      {
+        "id": "nutcha-line-411",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 1,
+        "currentErrors": 3
+      },
+      {
+        "id": "nutcha-line-268",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 2,
+        "currentErrors": 0
+      },
+      {
+        "id": "nutcha-line-1767",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 5,
+        "currentErrors": 3
+      },
+      {
+        "id": "nutcha-line-404",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 1,
+        "currentErrors": 3
+      },
+      {
+        "id": "nutcha-line-1250",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 6,
+        "currentErrors": 4
+      },
+      {
+        "id": "nutcha-line-311",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 4,
+        "currentErrors": 2
+      },
+      {
+        "id": "nutcha-line-521",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 2,
+        "currentErrors": 4
+      },
+      {
+        "id": "nutcha-line-279",
+        "category": "news_long",
+        "baselineExact": true,
+        "currentExact": false,
+        "baselineErrors": 0,
+        "currentErrors": 2
+      }
+    ]
+  },
+  "proxy": {
+    "baseline": {
+      "records": 131,
+      "exact": 106,
+      "tp": 493,
+      "fp": 33,
+      "fn": 9,
+      "recognizedExact": 104,
+      "unknown": 2,
+      "lossless": 131,
+      "f1": 0.9591439688715954
+    },
+    "current": {
+      "records": 131,
+      "exact": 105,
+      "tp": 493,
+      "fp": 33,
+      "fn": 9,
+      "recognizedExact": 103,
+      "unknown": 2,
+      "lossless": 131,
+      "f1": 0.9591439688715954
+    },
+    "fixed": 0,
+    "regressed": 1,
+    "changed": 2,
+    "categories": {
+      "historical": {
+        "baseline": {
+          "records": 131,
+          "exact": 106,
+          "tp": 493,
+          "fp": 33,
+          "fn": 9,
+          "recognizedExact": 104,
+          "unknown": 2,
+          "lossless": 131,
+          "f1": 0.9591439688715954
+        },
+        "current": {
+          "records": 131,
+          "exact": 105,
+          "tp": 493,
+          "fp": 33,
+          "fn": 9,
+          "recognizedExact": 103,
+          "unknown": 2,
+          "lossless": 131,
+          "f1": 0.9591439688715954
+        },
+        "fixed": 0,
+        "regressed": 1,
+        "changed": 2
+      }
+    },
+    "changes": [
+      {
+        "id": null,
+        "category": "historical",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 3,
+        "currentErrors": 1
+      },
+      {
+        "id": null,
+        "category": "historical",
+        "baselineExact": true,
+        "currentExact": false,
+        "baselineErrors": 0,
+        "currentErrors": 2
+      }
+    ]
+  },
+  "oracle": {
+    "recognized": 190,
+    "fallbackOnly": 2,
+    "missReach": 40,
+    "missNo": 8
+  },
+  "sizeGzip": {
+    "baseline": 3458,
+    "current": 3844
+  },
+  "timing": {
+    "baseline": {
+      "samples": 200,
+      "medianMs": 1.5278309999998783,
+      "p95Ms": 2.486539999999991
+    },
+    "current": {
+      "samples": 200,
+      "medianMs": 1.5434940000000097,
+      "p95Ms": 2.464246000000003
+    }
+  },
+  "sealedHashes": {
+    "shipping": "21327f4775eed18b9b25885548e93938cd9a742964d0d28feb81111295492225",
+    "newsManifest": "c848ed5d966de8ad4fed39257885098217a1b8818b38bfd0736a8f3f5d68744c"
+  }
+}

@@ -1,0 +1,2432 @@
+{
+  "runtime": "v24.24.0",
+  "currentCommit": "75525632bcb53955eff0693114f08325de31b3e5",
+  "baselineCommit": "3e326ef4f9c2eaebedc11bd4e793e293f18422d5",
+  "shippingHash": "7773f275e4fa3e53eb97f8a8a9a4942abb85ce7a136596771135b07c037c24f2",
+  "externalManifestHash": "ac5db4214db5fe3eb11c994e6795be9e4cc0603dc334bc8c6861c554290111be",
+  "shipping": {
+    "baseline": {
+      "records": 200,
+      "chars": 7698,
+      "exact": 151,
+      "recognizedExact": 149,
+      "lossless": 200,
+      "unknown": 3,
+      "unknownRows": 3,
+      "tp": 2171,
+      "fp": 37,
+      "fn": 46,
+      "shifted": 27,
+      "exactRate": 0.755,
+      "precision": 0.9832427536231884,
+      "recall": 0.9792512404149752,
+      "f1": 0.9812429378531073
+    },
+    "current": {
+      "records": 200,
+      "chars": 7698,
+      "exact": 152,
+      "recognizedExact": 150,
+      "lossless": 200,
+      "unknown": 3,
+      "unknownRows": 3,
+      "tp": 2171,
+      "fp": 36,
+      "fn": 46,
+      "shifted": 27,
+      "exactRate": 0.76,
+      "precision": 0.9836882646125963,
+      "recall": 0.9792512404149752,
+      "f1": 0.9814647377938517
+    },
+    "fixed": 1,
+    "regressed": 0,
+    "changed": 1,
+    "breakdown": {
+      "receiving": {
+        "baseline": {
+          "records": 20,
+          "chars": 654,
+          "exact": 17,
+          "recognizedExact": 17,
+          "lossless": 20,
+          "unknown": 0,
+          "unknownRows": 0,
+          "tp": 183,
+          "fp": 3,
+          "fn": 4,
+          "shifted": 3,
+          "exactRate": 0.85,
+          "precision": 0.9838709677419355,
+          "recall": 0.9786096256684492,
+          "f1": 0.9812332439678284
+        },
+        "current": {
+          "records": 20,
+          "chars": 654,
+          "exact": 17,
+          "recognizedExact": 17,
+          "lossless": 20,
+          "unknown": 0,
+          "unknownRows": 0,
+          "tp": 183,
+          "fp": 3,
+          "fn": 4,
+          "shifted": 3,
+          "exactRate": 0.85,
+          "precision": 0.9838709677419355,
+          "recall": 0.9786096256684492,
+          "f1": 0.9812332439678284
+        },
+        "fixed": 0,
+        "regressed": 0,
+        "changed": 0
+      },
+      "navigation": {
+        "baseline": {
+          "records": 20,
+          "chars": 697,
+          "exact": 15,
+          "recognizedExact": 15,
+          "lossless": 20,
+          "unknown": 0,
+          "unknownRows": 0,
+          "tp": 194,
+          "fp": 5,
+          "fn": 6,
+          "shifted": 5,
+          "exactRate": 0.75,
+          "precision": 0.9748743718592965,
+          "recall": 0.97,
+          "f1": 0.9724310776942355
+        },
+        "current": {
+          "records": 20,
+          "chars": 697,
+          "exact": 15,
+          "recognizedExact": 15,
+          "lossless": 20,
+          "unknown": 0,
+          "unknownRows": 0,
+          "tp": 194,
+          "fp": 5,
+          "fn": 6,
+          "shifted": 5,
+          "exactRate": 0.75,
+          "precision": 0.9748743718592965,
+          "recall": 0.97,
+          "f1": 0.9724310776942355
+        },
+        "fixed": 0,
+        "regressed": 0,
+        "changed": 0
+      },
+      "changes": {
+        "baseline": {
+          "records": 20,
+          "chars": 723,
+          "exact": 16,
+          "recognizedExact": 16,
+          "lossless": 20,
+          "unknown": 0,
+          "unknownRows": 0,
+          "tp": 203,
+          "fp": 4,
+          "fn": 4,
+          "shifted": 3,
+          "exactRate": 0.8,
+          "precision": 0.9806763285024155,
+          "recall": 0.9806763285024155,
+          "f1": 0.9806763285024155
+        },
+        "current": {
+          "records": 20,
+          "chars": 723,
+          "exact": 16,
+          "recognizedExact": 16,
+          "lossless": 20,
+          "unknown": 0,
+          "unknownRows": 0,
+          "tp": 203,
+          "fp": 4,
+          "fn": 4,
+          "shifted": 3,
+          "exactRate": 0.8,
+          "precision": 0.9806763285024155,
+          "recall": 0.9806763285024155,
+          "f1": 0.9806763285024155
+        },
+        "fixed": 0,
+        "regressed": 0,
+        "changed": 0
+      },
+      "packing": {
+        "baseline": {
+          "records": 20,
+          "chars": 670,
+          "exact": 13,
+          "recognizedExact": 13,
+          "lossless": 20,
+          "unknown": 0,
+          "unknownRows": 0,
+          "tp": 187,
+          "fp": 5,
+          "fn": 8,
+          "shifted": 4,
+          "exactRate": 0.65,
+          "precision": 0.9739583333333334,
+          "recall": 0.958974358974359,
+          "f1": 0.9664082687338501
+        },
+        "current": {
+          "records": 20,
+          "chars": 670,
+          "exact": 13,
+          "recognizedExact": 13,
+          "lossless": 20,
+          "unknown": 0,
+          "unknownRows": 0,
+          "tp": 187,
+          "fp": 5,
+          "fn": 8,
+          "shifted": 4,
+          "exactRate": 0.65,
+          "precision": 0.9739583333333334,
+          "recall": 0.958974358974359,
+          "f1": 0.9664082687338501
+        },
+        "fixed": 0,
+        "regressed": 0,
+        "changed": 0
+      },
+      "payment_admin": {
+        "baseline": {
+          "records": 20,
+          "chars": 650,
+          "exact": 17,
+          "recognizedExact": 16,
+          "lossless": 20,
+          "unknown": 2,
+          "unknownRows": 2,
+          "tp": 191,
+          "fp": 2,
+          "fn": 2,
+          "shifted": 1,
+          "exactRate": 0.85,
+          "precision": 0.9896373056994818,
+          "recall": 0.9896373056994818,
+          "f1": 0.9896373056994818
+        },
+        "current": {
+          "records": 20,
+          "chars": 650,
+          "exact": 17,
+          "recognizedExact": 16,
+          "lossless": 20,
+          "unknown": 2,
+          "unknownRows": 2,
+          "tp": 191,
+          "fp": 2,
+          "fn": 2,
+          "shifted": 1,
+          "exactRate": 0.85,
+          "precision": 0.9896373056994818,
+          "recall": 0.9896373056994818,
+          "f1": 0.9896373056994818
+        },
+        "fixed": 0,
+        "regressed": 0,
+        "changed": 0
+      },
+      "scheduling": {
+        "baseline": {
+          "records": 20,
+          "chars": 684,
+          "exact": 18,
+          "recognizedExact": 18,
+          "lossless": 20,
+          "unknown": 0,
+          "unknownRows": 0,
+          "tp": 193,
+          "fp": 1,
+          "fn": 2,
+          "shifted": 1,
+          "exactRate": 0.9,
+          "precision": 0.9948453608247423,
+          "recall": 0.9897435897435898,
+          "f1": 0.9922879177377892
+        },
+        "current": {
+          "records": 20,
+          "chars": 684,
+          "exact": 18,
+          "recognizedExact": 18,
+          "lossless": 20,
+          "unknown": 0,
+          "unknownRows": 0,
+          "tp": 193,
+          "fp": 1,
+          "fn": 2,
+          "shifted": 1,
+          "exactRate": 0.9,
+          "precision": 0.9948453608247423,
+          "recall": 0.9897435897435898,
+          "f1": 0.9922879177377892
+        },
+        "fixed": 0,
+        "regressed": 0,
+        "changed": 0
+      },
+      "incidents": {
+        "baseline": {
+          "records": 20,
+          "chars": 699,
+          "exact": 15,
+          "recognizedExact": 15,
+          "lossless": 20,
+          "unknown": 0,
+          "unknownRows": 0,
+          "tp": 202,
+          "fp": 5,
+          "fn": 3,
+          "shifted": 3,
+          "exactRate": 0.75,
+          "precision": 0.9758454106280193,
+          "recall": 0.9853658536585366,
+          "f1": 0.9805825242718447
+        },
+        "current": {
+          "records": 20,
+          "chars": 699,
+          "exact": 15,
+          "recognizedExact": 15,
+          "lossless": 20,
+          "unknown": 0,
+          "unknownRows": 0,
+          "tp": 202,
+          "fp": 5,
+          "fn": 3,
+          "shifted": 3,
+          "exactRate": 0.75,
+          "precision": 0.9758454106280193,
+          "recall": 0.9853658536585366,
+          "f1": 0.9805825242718447
+        },
+        "fixed": 0,
+        "regressed": 0,
+        "changed": 0
+      },
+      "return_exchange": {
+        "baseline": {
+          "records": 20,
+          "chars": 694,
+          "exact": 17,
+          "recognizedExact": 16,
+          "lossless": 20,
+          "unknown": 1,
+          "unknownRows": 1,
+          "tp": 195,
+          "fp": 0,
+          "fn": 3,
+          "shifted": 0,
+          "exactRate": 0.85,
+          "precision": 1,
+          "recall": 0.9848484848484849,
+          "f1": 0.9923664122137404
+        },
+        "current": {
+          "records": 20,
+          "chars": 694,
+          "exact": 17,
+          "recognizedExact": 16,
+          "lossless": 20,
+          "unknown": 1,
+          "unknownRows": 1,
+          "tp": 195,
+          "fp": 0,
+          "fn": 3,
+          "shifted": 0,
+          "exactRate": 0.85,
+          "precision": 1,
+          "recall": 0.9848484848484849,
+          "f1": 0.9923664122137404
+        },
+        "fixed": 0,
+        "regressed": 0,
+        "changed": 0
+      },
+      "long_messages": {
+        "baseline": {
+          "records": 20,
+          "chars": 1514,
+          "exact": 10,
+          "recognizedExact": 10,
+          "lossless": 20,
+          "unknown": 0,
+          "unknownRows": 0,
+          "tp": 422,
+          "fp": 6,
+          "fn": 8,
+          "shifted": 4,
+          "exactRate": 0.5,
+          "precision": 0.985981308411215,
+          "recall": 0.9813953488372092,
+          "f1": 0.9836829836829837
+        },
+        "current": {
+          "records": 20,
+          "chars": 1514,
+          "exact": 11,
+          "recognizedExact": 11,
+          "lossless": 20,
+          "unknown": 0,
+          "unknownRows": 0,
+          "tp": 422,
+          "fp": 5,
+          "fn": 8,
+          "shifted": 4,
+          "exactRate": 0.55,
+          "precision": 0.9882903981264637,
+          "recall": 0.9813953488372092,
+          "f1": 0.9848308051341891
+        },
+        "fixed": 1,
+        "regressed": 0,
+        "changed": 1
+      },
+      "buyer_conversation": {
+        "baseline": {
+          "records": 20,
+          "chars": 713,
+          "exact": 13,
+          "recognizedExact": 13,
+          "lossless": 20,
+          "unknown": 0,
+          "unknownRows": 0,
+          "tp": 201,
+          "fp": 6,
+          "fn": 6,
+          "shifted": 3,
+          "exactRate": 0.65,
+          "precision": 0.9710144927536232,
+          "recall": 0.9710144927536232,
+          "f1": 0.9710144927536232
+        },
+        "current": {
+          "records": 20,
+          "chars": 713,
+          "exact": 13,
+          "recognizedExact": 13,
+          "lossless": 20,
+          "unknown": 0,
+          "unknownRows": 0,
+          "tp": 201,
+          "fp": 6,
+          "fn": 6,
+          "shifted": 3,
+          "exactRate": 0.65,
+          "precision": 0.9710144927536232,
+          "recall": 0.9710144927536232,
+          "f1": 0.9710144927536232
+        },
+        "fixed": 0,
+        "regressed": 0,
+        "changed": 0
+      }
+    },
+    "failures": [
+      {
+        "id": "receiving-03",
+        "category": "receiving",
+        "text": "แม่ค้าจะอยู่ที่แผงขายปลาตลอดเช้า",
+        "expected": "แม่|ค้า|จะ|อยู่|ที่|แผง|ขาย|ปลา|ต|ลอด|เช้า",
+        "actual": "แม่|ค้า|จะ|อยู่|ที่|แผง|ขาย|ปลาต|ลอด|เช้า",
+        "baseline": "แม่|ค้า|จะ|อยู่|ที่|แผง|ขาย|ปลาต|ลอด|เช้า",
+        "extra": [],
+        "missing": [
+          24
+        ],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "receiving-04",
+        "category": "receiving",
+        "text": "ส่งถึงห้องพักครูข้างห้องสมุด",
+        "expected": "ส่ง|ถึง|ห้อง|พัก|ครู|ข้าง|ห้อง|ส|มุด",
+        "actual": "ส่ง|ถึง|ห้อง|พัก|ครู|ข้าง|ห้อ|งส|มุด",
+        "baseline": "ส่ง|ถึง|ห้อง|พัก|ครู|ข้าง|ห้อ|งส|มุด",
+        "extra": [
+          23
+        ],
+        "missing": [
+          24
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "receiving-07",
+        "category": "receiving",
+        "text": "วันนี้ผมอยู่เวรที่ห้องพักพยาบาล",
+        "expected": "วัน|นี้|ผม|อยู่|เวร|ที่|ห้อง|พัก|พ|ยา|บาล",
+        "actual": "วัน|นี้ผ|มอ|ยู่|เวร|ที่|ห้อง|พัก|พ|ยา|บาล",
+        "baseline": "วัน|นี้ผ|มอ|ยู่|เวร|ที่|ห้อง|พัก|พ|ยา|บาล",
+        "extra": [
+          7,
+          9
+        ],
+        "missing": [
+          6,
+          8
+        ],
+        "unknown": 0,
+        "shifted": 2,
+        "baselineExact": false
+      },
+      {
+        "id": "navigation-03",
+        "category": "navigation",
+        "text": "ทางลัดข้างคลองปิดซ่อมอยู่ให้อ้อมตลาด",
+        "expected": "ทาง|ลัด|ข้าง|คลอง|ปิด|ซ่อม|อยู่|ให้|อ้อม|ต|ลาด",
+        "actual": "ทาง|ลัด|ข้าง|คลอง|ปิด|ซ่อม|อยู่|ให้|อ้อ|มต|ลาด",
+        "baseline": "ทาง|ลัด|ข้าง|คลอง|ปิด|ซ่อม|อยู่|ให้|อ้อ|มต|ลาด",
+        "extra": [
+          31
+        ],
+        "missing": [
+          32
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "navigation-04",
+        "category": "navigation",
+        "text": "อาคารด้านตะวันออกมีประตูกระจก",
+        "expected": "อา|คาร|ด้าน|ตะ|วัน|ออก|มี|ประ|ตู|กระ|จก",
+        "actual": "อา|คาร|ด้าน|ตะ|วัน|ออก|มีป|ระ|ตูก|ระ|จก",
+        "baseline": "อา|คาร|ด้าน|ตะ|วัน|ออก|มีป|ระ|ตูก|ระ|จก",
+        "extra": [
+          20,
+          25
+        ],
+        "missing": [
+          19,
+          24
+        ],
+        "unknown": 0,
+        "shifted": 2,
+        "baselineExact": false
+      },
+      {
+        "id": "navigation-06",
+        "category": "navigation",
+        "text": "เข้าจากถนนเลียบแม่น้ำไม่ใช่อีกฝั่ง",
+        "expected": "เข้า|จาก|ถ|นน|เลียบ|แม่|น้ำ|ไม่|ใช่|อีก|ฝั่ง",
+        "actual": "เข้า|จา|กถ|นน|เลียบ|แม่|น้ำ|ไม่|ใช่|อีก|ฝั่ง",
+        "baseline": "เข้า|จา|กถ|นน|เลียบ|แม่|น้ำ|ไม่|ใช่|อีก|ฝั่ง",
+        "extra": [
+          6
+        ],
+        "missing": [
+          7
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "navigation-07",
+        "category": "navigation",
+        "text": "ซอยนี้รถใหญ่เข้าไม่ได้ต้องจอดริมทาง",
+        "expected": "ซอย|นี้|รถ|ใหญ่|เข้า|ไม่|ได้|ต้อง|จอด|ริม|ทาง",
+        "actual": "ซอย|นี้รถ|ใหญ่|เข้า|ไม่|ได้|ต้อง|จอด|ริม|ทาง",
+        "baseline": "ซอย|นี้รถ|ใหญ่|เข้า|ไม่|ได้|ต้อง|จอด|ริม|ทาง",
+        "extra": [],
+        "missing": [
+          6
+        ],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "navigation-19",
+        "category": "navigation",
+        "text": "จากถนนเมนผ่านโรงสีไปประมาณร้อยเมตร",
+        "expected": "จาก|ถ|นน|เมน|ผ่าน|โรง|สี|ไป|ประ|มาณ|ร้อย|เมตร",
+        "actual": "จา|กถ|นน|เมน|ผ่าน|โรง|สี|ไป|ประ|มาณ|ร้อย|เมตร",
+        "baseline": "จา|กถ|นน|เมน|ผ่าน|โรง|สี|ไป|ประ|มาณ|ร้อย|เมตร",
+        "extra": [
+          2
+        ],
+        "missing": [
+          3
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "changes-01",
+        "category": "changes",
+        "text": "ออเดอร์เมื่อวานสลับเบอร์กับของน้องช่วยแก้ให้ที",
+        "expected": "ออ|เดอร์|เมื่อ|วาน|ส|ลับ|เบอร์|กับ|ของ|น้อง|ช่วย|แก้|ให้|ที",
+        "actual": "ออ|เดอร์|เมื่อ|วา|นส|ลับ|เบอร์|กับ|ของ|น้อง|ช่วย|แก้|ให้|ที",
+        "baseline": "ออ|เดอร์|เมื่อ|วา|นส|ลับ|เบอร์|กับ|ของ|น้อง|ช่วย|แก้|ให้|ที",
+        "extra": [
+          14
+        ],
+        "missing": [
+          15
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "changes-11",
+        "category": "changes",
+        "text": "ขอเพิ่มชื่อบริษัทหน้าซองด้วยค่ะ",
+        "expected": "ขอ|เพิ่ม|ชื่อ|บ|ริ|ษัท|หน้า|ซอง|ด้วย|ค่ะ",
+        "actual": "ขอ|เพิ่ม|ชื่|อบ|ริ|ษัท|หน้า|ซอง|ด้วย|ค่ะ",
+        "baseline": "ขอ|เพิ่ม|ชื่|อบ|ริ|ษัท|หน้า|ซอง|ด้วย|ค่ะ",
+        "extra": [
+          10
+        ],
+        "missing": [
+          11
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "changes-17",
+        "category": "changes",
+        "text": "ลบหมายเหตุเรื่องฝากร้านออกได้เลย",
+        "expected": "ลบ|หมาย|เหตุ|เรื่อง|ฝาก|ร้าน|ออก|ได้|เลย",
+        "actual": "ลบ|หมาย|เห|ตุ|เรื่อง|ฝาก|ร้าน|ออก|ได้|เลย",
+        "baseline": "ลบ|หมาย|เห|ตุ|เรื่อง|ฝาก|ร้าน|ออก|ได้|เลย",
+        "extra": [
+          8
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "changes-19",
+        "category": "changes",
+        "text": "ขอแก้รหัสไปรษณีย์ก่อนจะพิมพ์ใบปะหน้า",
+        "expected": "ขอ|แก้|ร|หัส|ไปร|ษ|ณีย์|ก่อน|จะ|พิมพ์|ใบ|ปะ|หน้า",
+        "actual": "ขอ|แก้ร|หัส|ไป|รษ|ณีย์|ก่อน|จะ|พิมพ์|ใบ|ปะ|หน้า",
+        "baseline": "ขอ|แก้ร|หัส|ไป|รษ|ณีย์|ก่อน|จะ|พิมพ์|ใบ|ปะ|หน้า",
+        "extra": [
+          11
+        ],
+        "missing": [
+          5,
+          12
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "packing-05",
+        "category": "packing",
+        "text": "อย่าเอาของหนักวางทับถุงขนม",
+        "expected": "อย่า|เอา|ของ|หนัก|วาง|ทับ|ถุง|ข|นม",
+        "actual": "อย่า|เอา|ของ|หนัก|วาง|ทับ|ถุ|งข|นม",
+        "baseline": "อย่า|เอา|ของ|หนัก|วาง|ทับ|ถุ|งข|นม",
+        "extra": [
+          22
+        ],
+        "missing": [
+          23
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "packing-08",
+        "category": "packing",
+        "text": "ของเหลวต้องตั้งขวดตรงตลอดทาง",
+        "expected": "ของ|เหลว|ต้อง|ตั้ง|ขวด|ตรง|ต|ลอด|ทาง",
+        "actual": "ของ|เหลว|ต้อง|ตั้ง|ขวด|ตร|งต|ลอด|ทาง",
+        "baseline": "ของ|เหลว|ต้อง|ตั้ง|ขวด|ตร|งต|ลอด|ทาง",
+        "extra": [
+          20
+        ],
+        "missing": [
+          21
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "packing-09",
+        "category": "packing",
+        "text": "ช่วยถ่ายรูปตอนปิดผนึกซองให้เห็นเลข",
+        "expected": "ช่วย|ถ่าย|รูป|ตอน|ปิด|ผ|นึก|ซอง|ให้|เห็น|เลข",
+        "actual": "ช่วย|ถ่าย|รูป|ตอน|ปิ|ดผ|นึก|ซอง|ให้|เห็น|เลข",
+        "baseline": "ช่วย|ถ่าย|รูป|ตอน|ปิ|ดผ|นึก|ซอง|ให้|เห็น|เลข",
+        "extra": [
+          16
+        ],
+        "missing": [
+          17
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "packing-12",
+        "category": "packing",
+        "text": "ภายในเป็นเซรามิกกรุณายกด้วยความระวัง",
+        "expected": "ภาย|ใน|เป็น|เซ|รา|มิก|ก|รุ|ณา|ยก|ด้วย|ความ|ระ|วัง",
+        "actual": "ภาย|ใน|เป็น|เซรา|มิก|กรุ|ณา|ยก|ด้วย|ความ|ระ|วัง",
+        "baseline": "ภาย|ใน|เป็น|เซรา|มิก|กรุ|ณา|ยก|ด้วย|ความ|ระ|วัง",
+        "extra": [],
+        "missing": [
+          11,
+          17
+        ],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "packing-15",
+        "category": "packing",
+        "text": "สินค้ามีฝาเกลียวช่วยหมุนให้สุด",
+        "expected": "สิน|ค้า|มี|ฝา|เก|ลียว|ช่วย|หมุน|ให้|สุด",
+        "actual": "สิน|ค้า|มี|ฝา|เกลียว|ช่วย|หมุน|ให้|สุด",
+        "baseline": "สิน|ค้า|มี|ฝา|เกลียว|ช่วย|หมุน|ให้|สุด",
+        "extra": [],
+        "missing": [
+          12
+        ],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "packing-19",
+        "category": "packing",
+        "text": "ถ้ามีของชำรุดให้แจ้งก่อนบรรจุ",
+        "expected": "ถ้า|มี|ของ|ชำ|รุด|ให้|แจ้ง|ก่อน|บรร|จุ",
+        "actual": "ถ้า|มี|ของ|ชำ|รุด|ให้|แจ้ง|ก่อ|นบ|รร|จุ",
+        "baseline": "ถ้า|มี|ของ|ชำ|รุด|ให้|แจ้ง|ก่อ|นบ|รร|จุ",
+        "extra": [
+          23,
+          25
+        ],
+        "missing": [
+          24
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "packing-20",
+        "category": "packing",
+        "text": "กรุณาอย่าใช้เชือกรัดถุงต้นไม้จนกิ่งหัก",
+        "expected": "ก|รุ|ณา|อย่า|ใช้|เชือก|รัด|ถุง|ต้น|ไม้|จน|กิ่ง|หัก",
+        "actual": "กรุ|ณา|อย่า|ใช้|เชือก|รัด|ถุง|ต้น|ไม้|จน|กิ่ง|หัก",
+        "baseline": "กรุ|ณา|อย่า|ใช้|เชือก|รัด|ถุง|ต้น|ไม้|จน|กิ่ง|หัก",
+        "extra": [],
+        "missing": [
+          1
+        ],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "payment_admin-09",
+        "category": "payment_admin",
+        "text": "ของเคลมไม่มีค่าบริการเพิ่ม",
+        "expected": "ของ|เคลม|ไม่|มี|ค่า|บ|ริ|การ|เพิ่ม",
+        "actual": "ของ|เคลม|ไม่|มี|ค่าบ|ริ|การ|เพิ่ม",
+        "baseline": "ของ|เคลม|ไม่|มี|ค่าบ|ริ|การ|เพิ่ม",
+        "extra": [],
+        "missing": [
+          15
+        ],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "payment_admin-13",
+        "category": "payment_admin",
+        "text": "ขอรายละเอียดค่าธรรมเนียมเก็บเงินปลายทาง",
+        "expected": "ขอ|ราย|ละ|เอียด|ค่า|ธรรม|เนียม|เก็บ|เงิน|ปลาย|ทาง",
+        "actual": "ขอ|ราย|ละ|เอียด|ค่า|ธร|รม|เนียม|เก็บ|เงิน|ปลาย|ทาง",
+        "baseline": "ขอ|ราย|ละ|เอียด|ค่า|ธร|รม|เนียม|เก็บ|เงิน|ปลาย|ทาง",
+        "extra": [
+          17
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "payment_admin-17",
+        "category": "payment_admin",
+        "text": "บริษัทรับวางบิลทุกวันพุธเว้นวันหยุด",
+        "expected": "บ|ริ|ษัท|รับ|วาง|บิล|ทุก|วัน|พุธ|เว้น|วัน|หยุด",
+        "actual": "บ|ริ|ษั|ทรับ|วาง|บิล|ทุก|วัน|พุธ|เว้น|วัน|หยุด",
+        "baseline": "บ|ริ|ษั|ทรับ|วาง|บิล|ทุก|วัน|พุธ|เว้น|วัน|หยุด",
+        "extra": [
+          5
+        ],
+        "missing": [
+          6
+        ],
+        "unknown": 1,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "scheduling-05",
+        "category": "scheduling",
+        "text": "เสาร์อาทิตย์ไม่มีคนเปิดประตูคลัง",
+        "expected": "เสาร์|อา|ทิตย์|ไม่|มี|คน|เปิด|ประ|ตู|คลัง",
+        "actual": "เสาร์|อา|ทิตย์|ไม่|มี|คน|เปิด|ประ|ตูค|ลัง",
+        "baseline": "เสาร์|อา|ทิตย์|ไม่|มี|คน|เปิด|ประ|ตูค|ลัง",
+        "extra": [
+          29
+        ],
+        "missing": [
+          28
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "scheduling-17",
+        "category": "scheduling",
+        "text": "รอรถขนส่งรอบจากต่างอำเภออยู่",
+        "expected": "รอ|รถ|ขน|ส่ง|รอบ|จาก|ต่าง|อำ|เภอ|อยู่",
+        "actual": "รอรถ|ขน|ส่ง|รอบ|จาก|ต่าง|อำ|เภอ|อยู่",
+        "baseline": "รอรถ|ขน|ส่ง|รอบ|จาก|ต่าง|อำ|เภอ|อยู่",
+        "extra": [],
+        "missing": [
+          2
+        ],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "incidents-05",
+        "category": "incidents",
+        "text": "มีเสียงของแตกตอนเขย่ากล่องครับ",
+        "expected": "มี|เสียง|ของ|แตก|ตอน|เขย่า|กล่อง|ครับ",
+        "actual": "มี|เสียง|ของ|แตก|ตอน|เข|ย่า|กล่อง|ครับ",
+        "baseline": "มี|เสียง|ของ|แตก|ตอน|เข|ย่า|กล่อง|ครับ",
+        "extra": [
+          18
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "incidents-07",
+        "category": "incidents",
+        "text": "เหมือนสติกเกอร์ชื่อผู้รับหลุดไปครึ่งหนึ่ง",
+        "expected": "เหมือน|ส|ติก|เกอร์|ชื่อ|ผู้|รับ|หลุด|ไป|ครึ่ง|หนึ่ง",
+        "actual": "เหมือ|นส|ติก|เกอร์|ชื่อ|ผู้|รับ|หลุด|ไป|ครึ่ง|หนึ่ง",
+        "baseline": "เหมือ|นส|ติก|เกอร์|ชื่อ|ผู้|รับ|หลุด|ไป|ครึ่ง|หนึ่ง",
+        "extra": [
+          5
+        ],
+        "missing": [
+          6
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "incidents-11",
+        "category": "incidents",
+        "text": "ขนส่งตีกลับเพราะโทรไม่ติดใช่ไหม",
+        "expected": "ขน|ส่ง|ตี|กลับ|เพราะ|โทร|ไม่|ติด|ใช่|ไหม",
+        "actual": "ขน|ส่ง|ตีก|ลับ|เพราะ|โทร|ไม่|ติด|ใช่|ไหม",
+        "baseline": "ขน|ส่ง|ตีก|ลับ|เพราะ|โทร|ไม่|ติด|ใช่|ไหม",
+        "extra": [
+          8
+        ],
+        "missing": [
+          7
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "incidents-19",
+        "category": "incidents",
+        "text": "มีกลิ่นน้ำมันติดถุงพลาสติกไม่แน่ใจว่ารั่วไหม",
+        "expected": "มี|กลิ่น|น้ำ|มัน|ติด|ถุง|พลาส|ติก|ไม่|แน่|ใจ|ว่า|รั่ว|ไหม",
+        "actual": "มีก|ลิ่น|น้ำ|มัน|ติด|ถุง|พลาส|ติก|ไม่|แน่|ใจ|ว่า|รั่ว|ไหม",
+        "baseline": "มีก|ลิ่น|น้ำ|มัน|ติด|ถุง|พลาส|ติก|ไม่|แน่|ใจ|ว่า|รั่ว|ไหม",
+        "extra": [
+          3
+        ],
+        "missing": [
+          2
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "incidents-20",
+        "category": "incidents",
+        "text": "ขอสอบถามสาเหตุที่พัสดุยังไม่ถึงปลายทาง",
+        "expected": "ขอ|สอบ|ถาม|สา|เหตุ|ที่|พัส|ดุ|ยัง|ไม่|ถึง|ปลาย|ทาง",
+        "actual": "ขอ|สอบ|ถาม|สา|เห|ตุ|ที่|พัส|ดุ|ยัง|ไม่|ถึง|ปลาย|ทาง",
+        "baseline": "ขอ|สอบ|ถาม|สา|เห|ตุ|ที่|พัส|ดุ|ยัง|ไม่|ถึง|ปลาย|ทาง",
+        "extra": [
+          12
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "return_exchange-06",
+        "category": "return_exchange",
+        "text": "ชิ้นเก่าผมแพ็กรอรถมารับคืนแล้ว",
+        "expected": "ชิ้น|เก่า|ผม|แพ็ก|รอ|รถ|มา|รับ|คืน|แล้ว",
+        "actual": "ชิ้น|เก่า|ผม|แพ็ก|รอรถ|มา|รับ|คืน|แล้ว",
+        "baseline": "ชิ้น|เก่า|ผม|แพ็ก|รอรถ|มา|รับ|คืน|แล้ว",
+        "extra": [],
+        "missing": [
+          16
+        ],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "return_exchange-14",
+        "category": "return_exchange",
+        "text": "ขอขยายเวลาคืนสินค้าเพราะติดเดินทาง",
+        "expected": "ขอ|ข|ยาย|เว|ลา|คืน|สิน|ค้า|เพราะ|ติด|เดิน|ทาง",
+        "actual": "ขอข|ยาย|เว|ลา|คืน|สิน|ค้า|เพราะ|ติด|เดิน|ทาง",
+        "baseline": "ขอข|ยาย|เว|ลา|คืน|สิน|ค้า|เพราะ|ติด|เดิน|ทาง",
+        "extra": [],
+        "missing": [
+          2
+        ],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "return_exchange-15",
+        "category": "return_exchange",
+        "text": "ขอให้ช่างตรวจสอบอุปกรณ์ก่อนส่งกลับ",
+        "expected": "ขอ|ให้|ช่าง|ตรวจ|สอบ|อุ|ป|กรณ์|ก่อน|ส่ง|กลับ",
+        "actual": "ขอ|ให้|ช่าง|ตรวจ|สอบ|อุป|กรณ์|ก่อน|ส่ง|กลับ",
+        "baseline": "ขอ|ให้|ช่าง|ตรวจ|สอบ|อุป|กรณ์|ก่อน|ส่ง|กลับ",
+        "extra": [],
+        "missing": [
+          18
+        ],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "long_messages-02",
+        "category": "long_messages",
+        "text": "เมื่อเช้าแจ้งผิดไปหน่อยครับของผมไม่ใช่ถุงสีแดง\nให้ดูรหัสตรงมุมกล่องที่ลงท้ายด้วยเลขห้า",
+        "expected": "เมื่อ|เช้า|แจ้ง|ผิด|ไป|หน่อย|ครับ|ของ|ผม|ไม่|ใช่|ถุง|สี|แดง\n|ให้|ดู|ร|หัส|ตรง|มุม|กล่อง|ที่|ลง|ท้าย|ด้วย|เลข|ห้า",
+        "actual": "เมื่อ|เช้า|แจ้ง|ผิด|ไป|หน่อย|ครับ|ของ|ผม|ไม่|ใช่|ถุง|สี|แดง|\n|ให้|ดูร|หัส|ตรง|มุม|กล่อง|ที่|ลง|ท้าย|ด้วย|เลข|ห้า",
+        "baseline": "เมื่อ|เช้า|แจ้ง|ผิด|ไป|หน่อย|ครับ|ของ|ผม|ไม่|ใช่|ถุง|สี|แดง|\n|ให้|ดูร|หัส|ตรง|มุม|กล่อง|ที่|ลง|ท้าย|ด้วย|เลข|ห้า",
+        "extra": [],
+        "missing": [
+          52
+        ],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "long_messages-03",
+        "category": "long_messages",
+        "text": "ที่อยู่จัดส่งขอใช้บ้านเลขที่ 12/xx หมู่หก ตำบลริมน้ำ\nซอยแรกเข้าได้ทั้งสองทางแต่หลังบ่ายสี่รถติด",
+        "expected": "ที่|อยู่|จัด|ส่ง|ขอ|ใช้|บ้าน|เลข|ที่| 12/xx |หมู่|หก| ตำ|บล|ริม|น้ำ\n|ซอย|แรก|เข้า|ได้|ทั้ง|สอง|ทาง|แต่|หลัง|บ่าย|สี่|รถ|ติด",
+        "actual": "ที่|อยู่|จัด|ส่ง|ขอ|ใช้|บ้าน|เลข|ที่| 12/xx |หมู่|หก| |ตำ|บล|ริม|น้ำ|\n|ซอย|แรก|เข้า|ได้|ทั้ง|สอง|ทาง|แต่|หลัง|บ่าย|สี่รถ|ติด",
+        "baseline": "ที่|อยู่|จัด|ส่ง|ขอ|ใช้|บ้าน|เลข|ที่| 12/xx |หมู่|หก| |ตำ|บล|ริม|น้ำ|\n|ซอย|แรก|เข้า|ได้|ทั้ง|สอง|ทาง|แต่|หลัง|บ่าย|สี่รถ|ติด",
+        "extra": [],
+        "missing": [
+          90
+        ],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "long_messages-05",
+        "category": "long_messages",
+        "text": "เบอร์สำรอง 08x-xxx-xxxx\nเบอร์แรกติดงานตลอดถ้าโทรไม่รับให้โทรหาพี่ชายแทน",
+        "expected": "เบอร์|สำ|รอง| 08x-xxx-xxxx\n|เบอร์|แรก|ติด|งาน|ต|ลอด|ถ้า|โทร|ไม่|รับ|ให้|โทร|หา|พี่|ชาย|แทน",
+        "actual": "เบอร์|สำ|รอง| 08x-xxx-xxxx\n|เบอร์|แรก|ติด|งา|นต|ลอด|ถ้า|โทร|ไม่|รับ|ให้|โทร|หา|พี่|ชาย|แทน",
+        "baseline": "เบอร์|สำ|รอง| 08x-xxx-xxxx\n|เบอร์|แรก|ติด|งา|นต|ลอด|ถ้า|โทร|ไม่|รับ|ให้|โทร|หา|พี่|ชาย|แทน",
+        "extra": [
+          37
+        ],
+        "missing": [
+          38
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "long_messages-07",
+        "category": "long_messages",
+        "text": "สั่งเป็นของขวัญวันเกิดค่ะ\nช่วยไม่ใส่ใบเสร็จในกล่องแล้วเขียนว่าสุขสันต์วันเกิดบนการ์ด",
+        "expected": "สั่ง|เป็น|ของ|ขวัญ|วัน|เกิด|ค่ะ\n|ช่วย|ไม่|ใส่|ใบ|เสร็จ|ใน|กล่อง|แล้ว|เขียน|ว่า|สุข|สันต์|วัน|เกิด|บน|การ์ด",
+        "actual": "สั่ง|เป็น|ของ|ขวัญ|วัน|เกิด|ค่ะ|\n|ช่วย|ไม่|ใส่|ใบ|เสร็จ|ใน|กล่อง|แล้ว|เขียน|ว่า|สุข|สันต์|วัน|เกิด|บน|การ์|ด",
+        "baseline": "สั่ง|เป็น|ของ|ขวัญ|วัน|เกิด|ค่ะ|\n|ช่วย|ไม่|ใส่|ใบ|เสร็จ|ใน|กล่อง|แล้ว|เขียน|ว่า|สุข|สันต์|วัน|เกิด|บน|การ์|ด",
+        "extra": [
+          83
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "long_messages-09",
+        "category": "long_messages",
+        "text": "บ้านนี้อยู่ใกล้สะพานข้ามคลอง\nรถเก๋งเข้าได้แต่รถกระบะต่อกรงเข้าไม่สะดวก",
+        "expected": "บ้าน|นี้|อยู่|ใกล้|สะ|พาน|ข้าม|คลอง\n|รถ|เก๋ง|เข้า|ได้|แต่|รถ|กระ|บะ|ต่อ|กรง|เข้า|ไม่|สะ|ดวก",
+        "actual": "บ้าน|นี้|อยู่|ใกล้|สะ|พาน|ข้าม|คลอง|\n|รถ|เก๋ง|เข้า|ได้|แต่รถ|กระ|บะ|ต่อ|กรง|เข้า|ไม่|สะ|ดวก",
+        "baseline": "บ้าน|นี้|อยู่|ใกล้|สะ|พาน|ข้าม|คลอง|\n|รถ|เก๋ง|เข้า|ได้|แต่รถ|กระ|บะ|ต่อ|กรง|เข้า|ไม่|สะ|ดวก",
+        "extra": [],
+        "missing": [
+          45
+        ],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "long_messages-14",
+        "category": "long_messages",
+        "text": "ขอแจ้งว่าระยะนี้ทางหมู่บ้านกำลังซ่อมผิวถนน\nเข้าประตูด้านหลังแทนครับมีป้ายบอก",
+        "expected": "ขอ|แจ้ง|ว่า|ระ|ยะ|นี้|ทาง|หมู่|บ้าน|กำ|ลัง|ซ่อม|ผิว|ถ|นน\n|เข้า|ประ|ตู|ด้าน|หลัง|แทน|ครับ|มี|ป้าย|บอก",
+        "actual": "ขอ|แจ้ง|ว่า|ระ|ยะ|นี้|ทาง|หมู่|บ้าน|กำ|ลัง|ซ่อม|ผิ|วถ|นน|\n|เข้า|ประ|ตู|ด้าน|หลัง|แทน|ครับ|มี|ป้าย|บอก",
+        "baseline": "ขอ|แจ้ง|ว่า|ระ|ยะ|นี้|ทาง|หมู่|บ้าน|กำ|ลัง|ซ่อม|ผิ|วถ|นน|\n|เข้า|ประ|ตู|ด้าน|หลัง|แทน|ครับ|มี|ป้าย|บอก",
+        "extra": [
+          38
+        ],
+        "missing": [
+          39
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "long_messages-17",
+        "category": "long_messages",
+        "text": "อาหารแช่แข็งส่งมาไม่ได้ถ้ารถเก็บค้างคืน\nรบกวนเช็กเวลาเดินทางกับคนขับก่อน",
+        "expected": "อา|หาร|แช่|แข็ง|ส่ง|มา|ไม่|ได้|ถ้า|รถ|เก็บ|ค้าง|คืน\n|รบ|กวน|เช็ก|เว|ลา|เดิน|ทาง|กับ|คน|ขับ|ก่อน",
+        "actual": "อา|หาร|แช่|แข็ง|ส่ง|มา|ไม่|ได้|ถ้ารถ|เก็บ|ค้าง|คืน|\n|รบ|กวน|เช็ก|เว|ลา|เดิน|ทาง|กับ|คน|ขับ|ก่อน",
+        "baseline": "อา|หาร|แช่|แข็ง|ส่ง|มา|ไม่|ได้|ถ้ารถ|เก็บ|ค้าง|คืน|\n|รบ|กวน|เช็ก|เว|ลา|เดิน|ทาง|กับ|คน|ขับ|ก่อน",
+        "extra": [],
+        "missing": [
+          26
+        ],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "long_messages-19",
+        "category": "long_messages",
+        "text": "โทรมาได้เลยถ้ามองไม่เห็นเลขบ้าน\nผมอยู่ตรงศาลาไม้ข้างสนามเด็กเล่นครับ",
+        "expected": "โทร|มา|ได้|เลย|ถ้า|มอง|ไม่|เห็น|เลข|บ้าน\n|ผม|อยู่|ตรง|ศา|ลา|ไม้|ข้าง|ส|นาม|เด็ก|เล่น|ครับ",
+        "actual": "โทร|มา|ได้|เลย|ถ้า|มอง|ไม่|เห็น|เลข|บ้าน|\n|ผม|อยู่|ตรง|ศา|ลา|ไม้|ข้า|งส|นาม|เด็ก|เล่น|ครับ",
+        "baseline": "โทร|มา|ได้|เลย|ถ้า|มอง|ไม่|เห็น|เลข|บ้าน|\n|ผม|อยู่|ตรง|ศา|ลา|ไม้|ข้า|งส|นาม|เด็ก|เล่น|ครับ",
+        "extra": [
+          51
+        ],
+        "missing": [
+          52
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "long_messages-20",
+        "category": "long_messages",
+        "text": "มีสองรายการที่ต้องคืนเพราะของไม่ตรงสี\nขอให้ส่งตัวใหม่มาพร้อมรถที่มารับของคืน",
+        "expected": "มี|สอง|ราย|การ|ที่|ต้อง|คืน|เพราะ|ของ|ไม่|ตรง|สี\n|ขอ|ให้|ส่ง|ตัว|ใหม่|มา|พร้อม|รถ|ที่|มา|รับ|ของ|คืน",
+        "actual": "มี|สอง|ราย|การ|ที่|ต้อง|คืน|เพราะ|ของ|ไม่|ตรง|สี|\n|ขอ|ให้|ส่ง|ตัว|ใหม่|มาพ|ร้อม|รถ|ที่|มา|รับ|ของ|คืน",
+        "baseline": "มี|สอง|ราย|การ|ที่|ต้อง|คืน|เพราะ|ของ|ไม่|ตรง|สี|\n|ขอ|ให้|ส่ง|ตัว|ใหม่|มาพ|ร้อม|รถ|ที่|มา|รับ|ของ|คืน",
+        "extra": [
+          56
+        ],
+        "missing": [
+          55
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "buyer_conversation-05",
+        "category": "buyer_conversation",
+        "text": "พอดีซื้อไปจัดกิจกรรมให้เด็กนักเรียน",
+        "expected": "พอ|ดี|ซื้อ|ไป|จัด|กิจ|กรรม|ให้|เด็ก|นัก|เรียน",
+        "actual": "พอ|ดี|ซื้อ|ไป|จัด|กิจ|กร|รม|ให้|เด็ก|นัก|เรียน",
+        "baseline": "พอ|ดี|ซื้อ|ไป|จัด|กิจ|กร|รม|ให้|เด็ก|นัก|เรียน",
+        "extra": [
+          18
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "buyer_conversation-07",
+        "category": "buyer_conversation",
+        "text": "พี่ใช้เวลาผลิตประมาณกี่วันหลังสั่ง",
+        "expected": "พี่|ใช้|เว|ลา|ผ|ลิต|ประ|มาณ|กี่|วัน|หลัง|สั่ง",
+        "actual": "พี่|ใช้|เว|ลาผ|ลิต|ประ|มาณ|กี่|วัน|หลัง|สั่ง",
+        "baseline": "พี่|ใช้|เว|ลาผ|ลิต|ประ|มาณ|กี่|วัน|หลัง|สั่ง",
+        "extra": [],
+        "missing": [
+          10
+        ],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "buyer_conversation-08",
+        "category": "buyer_conversation",
+        "text": "สีจริงตรงกับในภาพไหมถ่ายในแสงธรรมชาติได้มั้ย",
+        "expected": "สี|จริง|ตรง|กับ|ใน|ภาพ|ไหม|ถ่าย|ใน|แสง|ธรรม|ชาติ|ได้|มั้ย",
+        "actual": "สีจ|ริง|ตรง|กับ|ใน|ภาพ|ไหม|ถ่าย|ใน|แสง|ธร|รม|ชา|ติ|ได้|มั้ย",
+        "baseline": "สีจ|ริง|ตรง|กับ|ใน|ภาพ|ไหม|ถ่าย|ใน|แสง|ธร|รม|ชา|ติ|ได้|มั้ย",
+        "extra": [
+          3,
+          31,
+          35
+        ],
+        "missing": [
+          2
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "buyer_conversation-11",
+        "category": "buyer_conversation",
+        "text": "ขอรูปเทียบขนาดกับขวดน้ำหน่อย",
+        "expected": "ขอ|รูป|เทียบ|ข|นาด|กับ|ขวด|น้ำ|หน่อย",
+        "actual": "ขอ|รูป|เทีย|บข|นาด|กับ|ขวด|น้ำ|หน่อย",
+        "baseline": "ขอ|รูป|เทีย|บข|นาด|กับ|ขวด|น้ำ|หน่อย",
+        "extra": [
+          9
+        ],
+        "missing": [
+          10
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "buyer_conversation-12",
+        "category": "buyer_conversation",
+        "text": "ร้านเป็นผู้ผลิตเองหรือรับจากโรงงาน",
+        "expected": "ร้าน|เป็น|ผู้|ผ|ลิต|เอง|หรือ|รับ|จาก|โรง|งาน",
+        "actual": "ร้าน|เป็น|ผู้ผ|ลิต|เอง|หรือ|รับ|จาก|โรง|งาน",
+        "baseline": "ร้าน|เป็น|ผู้ผ|ลิต|เอง|หรือ|รับ|จาก|โรง|งาน",
+        "extra": [],
+        "missing": [
+          11
+        ],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "buyer_conversation-17",
+        "category": "buyer_conversation",
+        "text": "ขอปรึกษาว่าเลือกรุ่นไหนให้คุณแม่ดี",
+        "expected": "ขอ|ปรึก|ษา|ว่า|เลือก|รุ่น|ไหน|ให้|คุณ|แม่|ดี",
+        "actual": "ขอป|รึก|ษา|ว่า|เลือก|รุ่น|ไหน|ให้|คุณ|แม่|ดี",
+        "baseline": "ขอป|รึก|ษา|ว่า|เลือก|รุ่น|ไหน|ให้|คุณ|แม่|ดี",
+        "extra": [
+          3
+        ],
+        "missing": [
+          2
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "buyer_conversation-20",
+        "category": "buyer_conversation",
+        "text": "ราคานี้รวมค่าสกรีนชื่อบนแก้วแล้วหรือยัง",
+        "expected": "รา|คา|นี้|รวม|ค่า|ส|กรีน|ชื่อ|บน|แก้ว|แล้ว|หรือ|ยัง",
+        "actual": "รา|คา|นี้|รวม|ค่าส|กรีน|ชื่อ|บน|แก้ว|แล้ว|หรือ|ยัง",
+        "baseline": "รา|คา|นี้|รวม|ค่าส|กรีน|ชื่อ|บน|แก้ว|แล้ว|หรือ|ยัง",
+        "extra": [],
+        "missing": [
+          13
+        ],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      }
+    ],
+    "changes": [
+      {
+        "id": "long_messages-16",
+        "category": "long_messages",
+        "text": "ช่วยแยกเลขติดตามสองใบให้ด้วยค่ะ\nอันหนึ่งเป็นของฝากญาติอีกอันเอาไว้ใช้เอง",
+        "expected": "ช่วย|แยก|เลข|ติด|ตาม|สอง|ใบ|ให้|ด้วย|ค่ะ\n|อัน|หนึ่ง|เป็น|ของ|ฝาก|ญาติ|อีก|อัน|เอา|ไว้|ใช้|เอง",
+        "baseline": "ช่วย|แยก|เลข|ติด|ตาม|สอง|ใบ|ให้|ด้วย|ค่ะ|\n|อัน|หนึ่ง|เป็น|ของ|ฝาก|ญา|ติ|อีก|อัน|เอา|ไว้|ใช้|เอง",
+        "current": "ช่วย|แยก|เลข|ติด|ตาม|สอง|ใบ|ให้|ด้วย|ค่ะ|\n|อัน|หนึ่ง|เป็น|ของ|ฝาก|ญาติ|อีก|อัน|เอา|ไว้|ใช้|เอง",
+        "baselineExact": false,
+        "currentExact": true,
+        "baselineErrors": 1,
+        "currentErrors": 0
+      }
+    ]
+  },
+  "news": {
+    "baseline": {
+      "records": 200,
+      "chars": 10632,
+      "exact": 121,
+      "recognizedExact": 121,
+      "lossless": 200,
+      "unknown": 4,
+      "unknownRows": 4,
+      "tp": 2836,
+      "fp": 137,
+      "fn": 67,
+      "shifted": 63,
+      "exactRate": 0.605,
+      "precision": 0.9539186007399932,
+      "recall": 0.9769204271443335,
+      "f1": 0.9652825051055139
+    },
+    "current": {
+      "records": 200,
+      "chars": 10632,
+      "exact": 121,
+      "recognizedExact": 121,
+      "lossless": 200,
+      "unknown": 2,
+      "unknownRows": 2,
+      "tp": 2836,
+      "fp": 134,
+      "fn": 67,
+      "shifted": 63,
+      "exactRate": 0.605,
+      "precision": 0.9548821548821549,
+      "recall": 0.9769204271443335,
+      "f1": 0.9657755831772519
+    },
+    "fixed": 0,
+    "regressed": 0,
+    "changed": 3,
+    "breakdown": {
+      "news_short": {
+        "baseline": {
+          "records": 100,
+          "chars": 3201,
+          "exact": 73,
+          "recognizedExact": 73,
+          "lossless": 100,
+          "unknown": 1,
+          "unknownRows": 1,
+          "tp": 834,
+          "fp": 39,
+          "fn": 15,
+          "shifted": 15,
+          "exactRate": 0.73,
+          "precision": 0.9553264604810997,
+          "recall": 0.9823321554770318,
+          "f1": 0.9686411149825784
+        },
+        "current": {
+          "records": 100,
+          "chars": 3201,
+          "exact": 73,
+          "recognizedExact": 73,
+          "lossless": 100,
+          "unknown": 0,
+          "unknownRows": 0,
+          "tp": 834,
+          "fp": 38,
+          "fn": 15,
+          "shifted": 15,
+          "exactRate": 0.73,
+          "precision": 0.9564220183486238,
+          "recall": 0.9823321554770318,
+          "f1": 0.969203951191168
+        },
+        "fixed": 0,
+        "regressed": 0,
+        "changed": 1
+      },
+      "news_long": {
+        "baseline": {
+          "records": 100,
+          "chars": 7431,
+          "exact": 48,
+          "recognizedExact": 48,
+          "lossless": 100,
+          "unknown": 3,
+          "unknownRows": 3,
+          "tp": 2002,
+          "fp": 98,
+          "fn": 52,
+          "shifted": 48,
+          "exactRate": 0.48,
+          "precision": 0.9533333333333334,
+          "recall": 0.9746835443037974,
+          "f1": 0.9638902262879152
+        },
+        "current": {
+          "records": 100,
+          "chars": 7431,
+          "exact": 48,
+          "recognizedExact": 48,
+          "lossless": 100,
+          "unknown": 2,
+          "unknownRows": 2,
+          "tp": 2002,
+          "fp": 96,
+          "fn": 52,
+          "shifted": 48,
+          "exactRate": 0.48,
+          "precision": 0.9542421353670162,
+          "recall": 0.9746835443037974,
+          "f1": 0.964354527938343
+        },
+        "fixed": 0,
+        "regressed": 0,
+        "changed": 2
+      }
+    },
+    "failures": [
+      {
+        "id": "nutcha-line-1163",
+        "category": "news_short",
+        "extra": [
+          9,
+          11
+        ],
+        "missing": [
+          10
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-1643",
+        "category": "news_short",
+        "extra": [
+          10
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-912",
+        "category": "news_short",
+        "extra": [
+          15
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-460",
+        "category": "news_short",
+        "extra": [
+          1
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-192",
+        "category": "news_short",
+        "extra": [
+          19
+        ],
+        "missing": [
+          20
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-272",
+        "category": "news_short",
+        "extra": [
+          14,
+          16
+        ],
+        "missing": [
+          15
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-1356",
+        "category": "news_short",
+        "extra": [
+          19
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-816",
+        "category": "news_short",
+        "extra": [
+          1
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-1430",
+        "category": "news_short",
+        "extra": [
+          9,
+          25,
+          27
+        ],
+        "missing": [
+          24
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-194",
+        "category": "news_short",
+        "extra": [
+          29
+        ],
+        "missing": [
+          28
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-53",
+        "category": "news_short",
+        "extra": [
+          37
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-280",
+        "category": "news_short",
+        "extra": [
+          6
+        ],
+        "missing": [
+          5
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-952",
+        "category": "news_short",
+        "extra": [
+          3
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-878",
+        "category": "news_short",
+        "extra": [
+          3
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-1567",
+        "category": "news_short",
+        "extra": [
+          5,
+          12,
+          14
+        ],
+        "missing": [
+          13
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-1825",
+        "category": "news_short",
+        "extra": [
+          32
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-1362",
+        "category": "news_short",
+        "extra": [
+          2
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-724",
+        "category": "news_short",
+        "extra": [
+          1,
+          11,
+          15,
+          17
+        ],
+        "missing": [
+          16
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-740",
+        "category": "news_short",
+        "extra": [
+          26
+        ],
+        "missing": [
+          25
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-90",
+        "category": "news_short",
+        "extra": [
+          4
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-971",
+        "category": "news_short",
+        "extra": [
+          20
+        ],
+        "missing": [
+          19
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-1812",
+        "category": "news_short",
+        "extra": [
+          3,
+          10,
+          12
+        ],
+        "missing": [
+          2,
+          11
+        ],
+        "unknown": 0,
+        "shifted": 2,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-225",
+        "category": "news_short",
+        "extra": [
+          1
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-291",
+        "category": "news_short",
+        "extra": [
+          18
+        ],
+        "missing": [
+          17
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-310",
+        "category": "news_short",
+        "extra": [
+          27
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-720",
+        "category": "news_short",
+        "extra": [
+          4
+        ],
+        "missing": [
+          3
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-765",
+        "category": "news_short",
+        "extra": [
+          18
+        ],
+        "missing": [
+          17
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-224",
+        "category": "news_long",
+        "extra": [
+          5,
+          7,
+          86
+        ],
+        "missing": [
+          6,
+          85
+        ],
+        "unknown": 0,
+        "shifted": 2,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-885",
+        "category": "news_long",
+        "extra": [],
+        "missing": [
+          57
+        ],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-297",
+        "category": "news_long",
+        "extra": [
+          73
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-1800",
+        "category": "news_long",
+        "extra": [
+          32,
+          34,
+          42
+        ],
+        "missing": [
+          33,
+          41
+        ],
+        "unknown": 0,
+        "shifted": 2,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-1000",
+        "category": "news_long",
+        "extra": [
+          48
+        ],
+        "missing": [
+          47
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-726",
+        "category": "news_long",
+        "extra": [
+          6,
+          16,
+          67
+        ],
+        "missing": [
+          15,
+          66
+        ],
+        "unknown": 0,
+        "shifted": 2,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-687",
+        "category": "news_long",
+        "extra": [
+          86
+        ],
+        "missing": [
+          85
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-483",
+        "category": "news_long",
+        "extra": [
+          31
+        ],
+        "missing": [
+          32
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-752",
+        "category": "news_long",
+        "extra": [
+          11
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-685",
+        "category": "news_long",
+        "extra": [
+          14
+        ],
+        "missing": [
+          13
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-1573",
+        "category": "news_long",
+        "extra": [
+          14
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-198",
+        "category": "news_long",
+        "extra": [
+          28
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-997",
+        "category": "news_long",
+        "extra": [
+          17,
+          19
+        ],
+        "missing": [
+          16,
+          18
+        ],
+        "unknown": 0,
+        "shifted": 2,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-355",
+        "category": "news_long",
+        "extra": [
+          51,
+          62
+        ],
+        "missing": [
+          50
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-203",
+        "category": "news_long",
+        "extra": [
+          16
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-1265",
+        "category": "news_long",
+        "extra": [
+          6
+        ],
+        "missing": [
+          5
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-406",
+        "category": "news_long",
+        "extra": [
+          14,
+          36,
+          39,
+          43
+        ],
+        "missing": [
+          38
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-1402",
+        "category": "news_long",
+        "extra": [
+          44
+        ],
+        "missing": [
+          43
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-142",
+        "category": "news_long",
+        "extra": [
+          21
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-200",
+        "category": "news_long",
+        "extra": [
+          3,
+          13,
+          90,
+          92
+        ],
+        "missing": [
+          2,
+          4,
+          12,
+          91
+        ],
+        "unknown": 0,
+        "shifted": 3,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-1192",
+        "category": "news_long",
+        "extra": [
+          9,
+          40,
+          42,
+          79,
+          81
+        ],
+        "missing": [
+          41,
+          80
+        ],
+        "unknown": 1,
+        "shifted": 2,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-127",
+        "category": "news_long",
+        "extra": [
+          27,
+          50,
+          53
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-1091",
+        "category": "news_long",
+        "extra": [
+          9
+        ],
+        "missing": [
+          8
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-823",
+        "category": "news_long",
+        "extra": [
+          24
+        ],
+        "missing": [
+          23
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-905",
+        "category": "news_long",
+        "extra": [
+          43
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-1710",
+        "category": "news_long",
+        "extra": [
+          57
+        ],
+        "missing": [
+          56
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-95",
+        "category": "news_long",
+        "extra": [
+          5,
+          19,
+          55
+        ],
+        "missing": [
+          54
+        ],
+        "unknown": 1,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-1468",
+        "category": "news_long",
+        "extra": [
+          5
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-966",
+        "category": "news_long",
+        "extra": [
+          4
+        ],
+        "missing": [
+          3
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-232",
+        "category": "news_long",
+        "extra": [
+          1
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-984",
+        "category": "news_long",
+        "extra": [
+          56
+        ],
+        "missing": [
+          55
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-266",
+        "category": "news_long",
+        "extra": [
+          54
+        ],
+        "missing": [
+          53
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-337",
+        "category": "news_long",
+        "extra": [
+          46
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-1588",
+        "category": "news_long",
+        "extra": [
+          22,
+          96
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-202",
+        "category": "news_long",
+        "extra": [
+          30
+        ],
+        "missing": [
+          29
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-1199",
+        "category": "news_long",
+        "extra": [
+          19,
+          40,
+          56,
+          59
+        ],
+        "missing": [
+          39,
+          58
+        ],
+        "unknown": 0,
+        "shifted": 2,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-897",
+        "category": "news_long",
+        "extra": [
+          22,
+          24
+        ],
+        "missing": [
+          21,
+          23
+        ],
+        "unknown": 0,
+        "shifted": 2,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-1115",
+        "category": "news_long",
+        "extra": [
+          54,
+          83
+        ],
+        "missing": [
+          53
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-1145",
+        "category": "news_long",
+        "extra": [
+          68,
+          70,
+          76
+        ],
+        "missing": [
+          69,
+          75,
+          77
+        ],
+        "unknown": 0,
+        "shifted": 2,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-1010",
+        "category": "news_long",
+        "extra": [
+          13
+        ],
+        "missing": [
+          12,
+          14
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-133",
+        "category": "news_long",
+        "extra": [
+          73,
+          93,
+          95
+        ],
+        "missing": [
+          94
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-348",
+        "category": "news_long",
+        "extra": [
+          8,
+          18,
+          21
+        ],
+        "missing": [
+          7
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-715",
+        "category": "news_long",
+        "extra": [
+          19,
+          46
+        ],
+        "missing": [
+          18
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-719",
+        "category": "news_long",
+        "extra": [
+          6
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-289",
+        "category": "news_long",
+        "extra": [
+          50
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-1623",
+        "category": "news_long",
+        "extra": [
+          20,
+          89,
+          91
+        ],
+        "missing": [
+          19,
+          90
+        ],
+        "unknown": 0,
+        "shifted": 2,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-199",
+        "category": "news_long",
+        "extra": [
+          3,
+          40
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-698",
+        "category": "news_long",
+        "extra": [
+          43
+        ],
+        "missing": [],
+        "unknown": 0,
+        "shifted": 0,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-795",
+        "category": "news_long",
+        "extra": [
+          33,
+          35,
+          98,
+          100
+        ],
+        "missing": [
+          34,
+          99
+        ],
+        "unknown": 0,
+        "shifted": 2,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-716",
+        "category": "news_long",
+        "extra": [
+          1,
+          16
+        ],
+        "missing": [
+          15
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-900",
+        "category": "news_long",
+        "extra": [
+          84,
+          86
+        ],
+        "missing": [
+          85
+        ],
+        "unknown": 0,
+        "shifted": 1,
+        "baselineExact": false
+      },
+      {
+        "id": "nutcha-line-1443",
+        "category": "news_long",
+        "extra": [
+          2,
+          4,
+          29
+        ],
+        "missing": [
+          3,
+          28
+        ],
+        "unknown": 0,
+        "shifted": 2,
+        "baselineExact": false
+      }
+    ],
+    "changes": [
+      {
+        "id": "nutcha-line-280",
+        "category": "news_short",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 3,
+        "currentErrors": 2
+      },
+      {
+        "id": "nutcha-line-897",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 5,
+        "currentErrors": 4
+      },
+      {
+        "id": "nutcha-line-719",
+        "category": "news_long",
+        "baselineExact": false,
+        "currentExact": false,
+        "baselineErrors": 2,
+        "currentErrors": 1
+      }
+    ]
+  },
+  "timing": {
+    "baseline": {
+      "samples": 1600,
+      "medianMs": 0.09969699999999193,
+      "p95Ms": 0.2499199999999746
+    },
+    "current": {
+      "samples": 1600,
+      "medianMs": 0.09921699999995326,
+      "p95Ms": 0.2849110000000792
+    }
+  }
+}
