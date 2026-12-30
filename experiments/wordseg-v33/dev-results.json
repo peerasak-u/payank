@@ -1,0 +1,7 @@
+{
+  "experiment": "explicit left/right bigram features in shared hash table, same V23 data",
+  "devF1": 0.9025415789140195,
+  "matchingV23DevF1": 0.905888152125911,
+  "rawBytes": 919564,
+  "decision": "no independent dev gain, not promoted, no official scoring"
+}
