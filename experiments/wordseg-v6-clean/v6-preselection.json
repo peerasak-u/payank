@@ -1,0 +1,64 @@
+{
+  "timestamp": "2026-12-30T17:48:07.810084+00:00",
+  "evaluation": "Independent clean dev-only family selection, no official candidate result read",
+  "devSha256": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+  "selectionRule": "highest identical clean dev macro objective, smaller raw bytes break ties",
+  "winner": {
+    "variant": "maskweak",
+    "id": "dilated-span",
+    "devF1": 0.8845018360347586,
+    "rawBytes": 649008,
+    "gzipBytes": 531588,
+    "frozenSha256": "000f5a5853f2d3adaf74d50aa451242f219a12e77bdfd97da47dcae626549fc1"
+  },
+  "candidates": [
+    {
+      "variant": "maskweak",
+      "id": "dilated-span",
+      "devF1": 0.8845018360347586,
+      "rawBytes": 649008,
+      "gzipBytes": 531588,
+      "frozenSha256": "000f5a5853f2d3adaf74d50aa451242f219a12e77bdfd97da47dcae626549fc1"
+    },
+    {
+      "variant": "hier",
+      "id": "dilated-syhier-span",
+      "devF1": 0.8818765764544227,
+      "rawBytes": 667066,
+      "gzipBytes": 545355,
+      "frozenSha256": "668eaa7e37d83764888bbb123836d6d70bc92f58302e15c4ddc59a972f45f8df"
+    },
+    {
+      "variant": "widehash",
+      "id": "dilated-span",
+      "devF1": 0.8779754271742521,
+      "rawBytes": 911159,
+      "gzipBytes": 756262,
+      "frozenSha256": "d274a0cfca778dd563199dd8896343a78aca3ce8e0f238c87b888cf8e11d6008"
+    },
+    {
+      "variant": "bigspan",
+      "id": "dilated-span",
+      "devF1": 0.8774359042587088,
+      "rawBytes": 911148,
+      "gzipBytes": 722495,
+      "frozenSha256": "b5b857f15bff33edcb9a928a4ba81f430535538cd93c1bb09ca8d63ffdcd7383"
+    },
+    {
+      "variant": "spanloss",
+      "id": "dilated-span",
+      "devF1": 0.8767052601335327,
+      "rawBytes": 649001,
+      "gzipBytes": 532678,
+      "frozenSha256": "2e53634b2d383e125b409655a5f6ceb93d8fc120f3ef82a9e47933defe085bfa"
+    },
+    {
+      "variant": "baseline",
+      "id": "dilated-span",
+      "devF1": 0.8763209587110334,
+      "rawBytes": 649004,
+      "gzipBytes": 530585,
+      "frozenSha256": "5d784a9fd534753d31594fd74072ef586ff6c58d0a386acf428f4ff0af57a7a9"
+    }
+  ]
+}
