@@ -1,0 +1,41 @@
+{
+  "evaluation": "Clean independently dev-frozen V8 runtime, seven-set exact normalized overlap audit passed. Official benchmark Word F1 pending.",
+  "id": "dilated-span",
+  "devWordF1": 0.8938698633501869,
+  "rawRuntimeBytes": 649007,
+  "compressedArchiveBytes": 535463,
+  "archiveSha256": "078da012d9ffc3048a8948a145ae57d9848af718e7983f176261a4b0c9dab045",
+  "frozenSha256": "7010db3ad24215d62c14d825119a4a050877f04182d5c3eabd372920314b4da2",
+  "zeroExactOverlapSets": [
+    "tud",
+    "pud",
+    "ws160",
+    "vistec",
+    "bestdd",
+    "orchidndd",
+    "khm"
+  ],
+  "sourceLineage": {
+    "cleanV6TrainSha256": "5f5fbfc9431932cedd1e9134eef239c21c5cf7cc4c3c37db8570066df1db789a",
+    "cleanV6DevSha256": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+    "originalV8TrainSha256": "6741c0b73ebb27804b737a3774a85a52b2d05259f1aab28e61dec283d6a31308",
+    "originalV8DiagnosticSha256": "683fa6872cde9addee9a34a8d1cc2f8fa26f1b64a1baacd092f4e1e3c33733d9",
+    "trainSha256": "25cf6d28c3afd835419968d4a97c41c627183a3d0aae22e45394e3f1aee26b9d",
+    "devSha256": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+    "sourceCounts": {
+      "dual-original": 1952,
+      "talpco-weakword": 1228,
+      "contrast-v4": 2071,
+      "syntheticNER": 4904,
+      "tatoeba": 4500,
+      "wiki": 24006,
+      "authored-v3": 7455,
+      "authored-v2": 26437,
+      "authored-lexical-v6": 47378,
+      "authored-multiregister-v8": 19981,
+      "authored-contrast-v8": 120
+    },
+    "chars": 7416651,
+    "note": "Original synthetic multi-register grammar, no external sentence source; clean dev unchanged."
+  }
+}

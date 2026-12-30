@@ -1,0 +1,57 @@
+{
+  "timestamp": "2026-12-30T18:10:55.842153+00:00",
+  "evaluation": "Predeclared V8 reserve; dev-only comparison before any clean official aggregate results were read",
+  "selectionRule": "independent dev macro objective only, smaller size tiebreak; official benchmark never used for selection",
+  "devSha256": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+  "previousStageWinner": {
+    "family": "v5",
+    "variant": "dev-winner",
+    "devF1": 0.888163385243993,
+    "id": "hybrid-dilated-joint-lex",
+    "rawBytes": 931439,
+    "frozenSha256": "594aac7f3738f90976f58219be03ff809570925caf6319cd80689eb56e0a7b22"
+  },
+  "winner": {
+    "family": "v8",
+    "variant": "original-multiregister",
+    "id": "dilated-span",
+    "devF1": 0.8938698633501869,
+    "rawBytes": 649007,
+    "frozenSha256": "7010db3ad24215d62c14d825119a4a050877f04182d5c3eabd372920314b4da2"
+  },
+  "familyWinners": [
+    {
+      "family": "v8",
+      "variant": "original-multiregister",
+      "id": "dilated-span",
+      "devF1": 0.8938698633501869,
+      "rawBytes": 649007,
+      "frozenSha256": "7010db3ad24215d62c14d825119a4a050877f04182d5c3eabd372920314b4da2"
+    },
+    {
+      "family": "v5",
+      "variant": "dev-winner",
+      "devF1": 0.888163385243993,
+      "id": "hybrid-dilated-joint-lex",
+      "rawBytes": 931439,
+      "frozenSha256": "594aac7f3738f90976f58219be03ff809570925caf6319cd80689eb56e0a7b22"
+    },
+    {
+      "family": "v6",
+      "variant": "maskweak",
+      "id": "dilated-span",
+      "devF1": 0.8845018360347586,
+      "rawBytes": 649008,
+      "frozenSha256": "000f5a5853f2d3adaf74d50aa451242f219a12e77bdfd97da47dcae626549fc1"
+    },
+    {
+      "family": "v7",
+      "variant": "contextspan",
+      "id": "context-l0.25-m0-t0.9",
+      "devF1": 0.881284236373296,
+      "rawBytes": 650735,
+      "frozenSha256": "d306ed7deac0c0b8087a8e65da79b3f0fd2cf701979e8b7782b5d46c2fcc5052"
+    }
+  ],
+  "v8Audit": "0 exact normalized train/dev overlaps across seven sets"
+}
