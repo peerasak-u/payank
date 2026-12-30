@@ -6,7 +6,7 @@ cd "$(dirname "$0")"
 export PYTHONPATH="$(realpath ../../../torchsite):${PYTHONPATH:-}"
 export THREADS=2 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 BATCH=512 EPOCHS=4
 if [[ ! -f data/lexical-train.jsonl ]]; then python synthesize.py; fi
-WORK=work; if [[ "${1:-}" == "widehash" ]]; then WORK=work-widehash; fi
+WORK=work; if [[ "${1:-}" == "widehash" ]]; then WORK=work-widehash; elif [[ "${1:-}" == "maskweak" ]]; then WORK=work-maskweak; fi
 if [[ ! -f "$WORK/data/prepared.ok" ]]; then
   python assemble.py "${1:-}"
   cp freeze-v6.mjs predict-v6.mjs benchmark-v6.sh "$WORK/"
