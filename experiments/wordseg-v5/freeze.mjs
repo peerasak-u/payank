@@ -1,7 +1,7 @@
 import fs from 'node:fs';import {execFileSync} from 'node:child_process';import {createHash} from 'node:crypto';import {pack} from './pack.mjs';
 const sha=p=>createHash('sha256').update(fs.readFileSync(p)).digest('hex'),c=JSON.parse(fs.readFileSync('models/calibration.json'));
 const hc=JSON.parse(fs.readFileSync('models/hybrid-calibration.json'));c.variants.push(...hc.variants.map(v=>({...v,kind:'hybrid',lambda:0})));
-if(fs.existsSync('lex/words.bloom')&&!fs.existsSync('models/lex-calibration.json'))execFileSync(process.execPath,['hybrid_lex_dev.mjs'],{stdio:'inherit'});
+if(fs.existsSync('lex/words.bloom')&&(!fs.existsSync('models/lex-calibration.json')||JSON.parse(fs.readFileSync('models/lex-calibration.json')).baseCalibrationSha256!==sha('models/hybrid-calibration.json')))execFileSync(process.execPath,['hybrid_lex_dev.mjs'],{stdio:'inherit'});
 const hasLex=fs.existsSync('models/lex-calibration.json');if(hasLex)c.variants.push(...JSON.parse(fs.readFileSync('models/lex-calibration.json')).variants.map(v=>({...v,kind:'hybrid',lambda:0})));
 c.variants.sort((a,b)=>b.f1-a.f1);
 const sizes=new Map(),skip=[];function feasible(v){if(sizes.has(v.id))return true;try{sizes.set(v.id,pack(v,'payload/'+v.id));return true}catch(e){if(!String(e).includes('over 1 MB raw'))throw e;skip.push(v.id);return false}}

@@ -1,5 +1,5 @@
 // Independent dev-only predeclared optional soft dictionary contrast.
-import fs from 'node:fs';import {runs} from './features.mjs';import {createHybrid} from './hybrid-v3/q4.mjs';import {createLex} from './lex/lookup.mjs';
+import fs from 'node:fs';import {createHash} from 'node:crypto';import {runs} from './features.mjs';import {createHybrid} from './hybrid-v3/q4.mjs';import {createLex} from './lex/lookup.mjs';
 const D='hybrid-v3/',cfg=JSON.parse(fs.readFileSync(D+'config.json')),m=createHybrid(cfg,Object.fromEntries(Object.keys(cfg.arrays).map(k=>[k,fs.readFileSync(D+k+'.q4')]))),lex=createLex(fs.readFileSync('lex/words.bloom')),read=p=>fs.readFileSync(p,'utf8').trim().split('\n').map(JSON.parse);
 const hc=JSON.parse(fs.readFileSync('models/hybrid-calibration.json'));
 const bases=[hc.variants.find(v=>v.id==='q4-v3'),...hc.variants.filter(v=>v.parts.length).slice(0,2)];
@@ -10,4 +10,4 @@ const cs=[];for(const b of bases)for(const lexWeight of [.25,.5,1,2])for(const s
 const counts=cs.map(()=>({}));for(let rnum=0;rnum<rows.length;rnum++){const r=rows[rnum],q=m.logits(r.text),g=new Set(r.gold.slice(1).map((b,i)=>r.gold[i]+':'+b));for(let k=0;k<cs.length;k++){const c=cs[k],z=c.parts.length?zs[c.parts[0]].subarray(r.offset,r.offset+r.n):q.out;const p=m.decodeWith(q,z,c.alpha,c.threshold,0,lex,c.lexWeight);let a=0,tp=0;for(const t of p){let b=a+t.length;if(g.has(a+':'+b))tp++;a=b}const u=counts[k][r.source]??=[0,0,0];u[0]+=tp;u[1]+=p.length;u[2]+=g.size}if(rnum%1000===0)console.log('dev lexical',rnum,rows.length)}
 const result=cs.map((c,j)=>{const sources=Object.fromEntries(Object.entries(counts[j]).map(([k,[tp,p,g]])=>[k,2*tp/(p+g)])),a=Object.entries(sources).filter(([k])=>/^(authored|contrast|dual)/.test(k)).map(x=>x[1]),b=Object.entries(sources).filter(([k])=>!/^(authored|contrast|dual)/.test(k)).map(x=>x[1]);return {...c,f1:.5*a.reduce((p,q)=>p+q,0)/a.length+.5*b.reduce((p,q)=>p+q,0)/b.length,sources}});result.sort((a,b)=>b.f1-a.f1);
 const keep={};for(const c of result)keep[c.id]??=c;
-fs.writeFileSync('models/lex-calibration.json',JSON.stringify({all:result,variants:Object.values(keep),selected:result[0]},null,2));console.log('LEXICAL',JSON.stringify(Object.values(keep)));
+fs.writeFileSync('models/lex-calibration.json',JSON.stringify({baseCalibrationSha256:createHash('sha256').update(fs.readFileSync('models/hybrid-calibration.json')).digest('hex'),all:result,variants:Object.values(keep),selected:result[0]},null,2));console.log('LEXICAL',JSON.stringify(Object.values(keep)));

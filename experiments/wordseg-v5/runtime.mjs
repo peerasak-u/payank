@@ -36,6 +36,7 @@ export function createModel(cfg,bytes){
  if(bytes.byteLength!==cfg.bytes)throw Error('incorrect binary length');
  const w=Object.fromEntries(Object.entries(cfg.tensors).map(([k,v])=>[k,decodeTensor(bytes,v)]));
  const conv3=transposeConv(w['conv3.weight'],32,80,3),conv5=transposeConv(w['conv5.weight'],32,80,5);
+ const blockKernels=cfg.mode.startsWith('dilated')?Array.from({length:5},(_,l)=>transposeConv(w['blocks.'+l+'.weight'],64,64,3)):null;
  function logitsFromFeatures(x,n){
   const e=new Float32Array(n*80);
   for(let j=0;j<n;j++){const at=j*FEATURES,o=j*80;embed(w['char.weight'],x[at],24,e,o);embed(w['ngram.weight'],x[at+1],16,e,o+24);embed(w['ngram.weight'],x[at+2],16,e,o+40);
@@ -45,7 +46,7 @@ export function createModel(cfg,bytes){
   conv(e,n,80,32,3,conv3,w['conv3.bias'],v,64,0);conv(e,n,80,32,5,conv5,w['conv5.bias'],v,64,32);
   let h=v,HOUT=96;
   if(cfg.mode.startsWith("dilated")){
-   HOUT=64;for(let l=0;l<5;l++){const sh=new Float32Array(n*64);conv(h,n,64,64,3,transposeConv(w["blocks."+l+".weight"],64,64,3),w["blocks."+l+".bias"],sh,64,0,2**l);for(let i=0;i<sh.length;i++)sh[i]=Math.fround(h[i]+.5*sh[i]);h=sh;}
+   HOUT=64;for(let l=0;l<5;l++){const sh=new Float32Array(n*64);conv(h,n,64,64,3,blockKernels[l],w["blocks."+l+".bias"],sh,64,0,2**l);for(let i=0;i<sh.length;i++)sh[i]=Math.fround(h[i]+.5*sh[i]);h=sh;}
   }else for(let layer=0;layer<2;layer++){
    const sh=new Float32Array(n*96),D=layer===0?64:96,H=48;
    for(const [rev,shift,post] of [[false,0,''],[true,48,'_reverse']]){
