@@ -1,0 +1,42 @@
+[
+  {
+    "id": "char-32",
+    "artifactBytes": 57088,
+    "concatenatedGzipBytes": 31239,
+    "medianMs": 4.167797000000064,
+    "p95Ms": 8.544575000000009,
+    "len": 500
+  },
+  {
+    "id": "syllable-32",
+    "artifactBytes": 57092,
+    "concatenatedGzipBytes": 32356,
+    "medianMs": 8.279186999999865,
+    "p95Ms": 14.247573000000102,
+    "len": 500
+  },
+  {
+    "id": "grammar-32",
+    "artifactBytes": 57089,
+    "concatenatedGzipBytes": 31217,
+    "medianMs": 9.264695000000302,
+    "p95Ms": 15.304393999999775,
+    "len": 500
+  },
+  {
+    "id": "lex-32",
+    "artifactBytes": 61357,
+    "concatenatedGzipBytes": 30585,
+    "medianMs": 11.777252999999746,
+    "p95Ms": 21.11952399999973,
+    "len": 500
+  },
+  {
+    "id": "lex-64",
+    "artifactBytes": 94123,
+    "concatenatedGzipBytes": 41677,
+    "medianMs": 9.232396999999764,
+    "p95Ms": 15.258244000000559,
+    "len": 500
+  }
+]

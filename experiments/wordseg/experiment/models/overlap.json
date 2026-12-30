@@ -1,0 +1,37 @@
+{
+  "tud": {
+    "rows": 363,
+    "train": 0,
+    "dev": 0
+  },
+  "pud": {
+    "rows": 1000,
+    "train": 0,
+    "dev": 0
+  },
+  "ws160": {
+    "rows": 160,
+    "train": 0,
+    "dev": 0
+  },
+  "vistec": {
+    "rows": 10000,
+    "train": 0,
+    "dev": 0
+  },
+  "bestdd": {
+    "rows": 13072,
+    "train": 0,
+    "dev": 0
+  },
+  "orchidndd": {
+    "rows": 1747,
+    "train": 0,
+    "dev": 0
+  },
+  "khm": {
+    "rows": 13731,
+    "train": 0,
+    "dev": 0
+  }
+}

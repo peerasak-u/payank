@@ -1,0 +1,14 @@
+import fs from 'node:fs';
+import {createHash} from 'node:crypto';
+import {segmentWords} from './runtime.mjs';
+const frozen=JSON.parse(fs.readFileSync(new URL('models/frozen.json',import.meta.url)));
+const argv=process.argv.slice(2);
+const opt=argv.find(x=>x.startsWith('--model='));
+const id=opt?.slice(8)||frozen.best;const text=argv.filter(x=>!x.startsWith('--model=')).join(' ');
+const m=frozen.trials.find(x=>x.id===id);if(!m)throw Error('Unknown model: '+id);
+const b=fs.readFileSync(new URL('models/'+id+'.bin',import.meta.url));
+if(createHash('sha256').update(b).digest('hex')!==m.sha256)throw Error('Model hash mismatch');
+const w=new Int8Array(b.buffer,b.byteOffset,b.length);
+const lex=m.mode==='lex'?new Set(JSON.parse(fs.readFileSync(new URL('models/lex.json',import.meta.url)))):null;
+const spans=segmentWords(text,w,m.mode,m.threshold,lex);
+console.log(JSON.stringify({model:id,tokens:spans.map(x=>x.text),spans,lossless:spans.map(x=>x.text).join('')===text},null,2));
