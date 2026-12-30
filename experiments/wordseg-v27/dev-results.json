@@ -1,0 +1,44 @@
+{
+  "selection": "independent full-text dev only; no official scoring",
+  "reason": "No independent dev gain over V25",
+  "V25Baseline": 0.9142876302168339,
+  "best": 0.9141567681629431,
+  "candidates": [
+    {
+      "parts": [
+        "v23-q4"
+      ],
+      "fullDevF1": 0.9141567681629431,
+      "estimatedRawUpperBytes": 941340
+    },
+    {
+      "parts": [
+        "v23-blocks"
+      ],
+      "fullDevF1": 0.9135194771062128,
+      "estimatedRawUpperBytes": 968154
+    },
+    {
+      "parts": [
+        "v23-stem"
+      ],
+      "fullDevF1": 0.9131555646456485,
+      "estimatedRawUpperBytes": 952939
+    },
+    {
+      "parts": [
+        "v23-both"
+      ],
+      "fullDevF1": 0.9127935696307163,
+      "estimatedRawUpperBytes": 979788
+    },
+    {
+      "parts": [
+        "v23-g32"
+      ],
+      "fullDevF1": 0.9124478505903575,
+      "estimatedRawUpperBytes": 979743
+    }
+  ],
+  "decision": "No promoted runtime; original wide group64 Q4 remains."
+}
