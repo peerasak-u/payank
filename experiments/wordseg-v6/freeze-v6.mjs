@@ -3,6 +3,7 @@ const c=JSON.parse(fs.readFileSync('models/calibration.json')),sha=p=>createHash
 let winner=null,size=null;for(const v of c.variants){try{size=pack(v,'payload/'+v.id);winner=v;break}catch(e){if(!String(e).includes('over 1 MB raw'))throw e}}
 if(!winner)throw Error('no candidate within budget');
 const files=['data/train.jsonl','data/dev.jsonl','data/lineage.json','train.py','prepare.mjs','features.mjs','runtime.mjs','variant.mjs','span.mjs','span_train.mjs','pack.mjs','node-loader.mjs','dev_logits.py','calibrate.mjs','models/calibration.json','models/span.bin','audit.py','score.py','freeze-v6.mjs','predict-v6.mjs','benchmark-v6.sh'];
+if(fs.existsSync('data/bigspan-lineage.json'))files.push('data/bigspan-lineage.json');
 if(fs.existsSync('weak-mask.mjs'))files.push('weak-mask.mjs','lex/metadata.json','lex/words.bloom','lex/lookup.mjs','lex/NOTICE');
 for(const id of winner.parts)for(const file of [id+'.bin',id+'.json',id+'-training.json',id+'-parity.json'])files.push('models/'+file);
 fs.writeFileSync('models/sizes.json',JSON.stringify([size],null,2));files.push('models/sizes.json');

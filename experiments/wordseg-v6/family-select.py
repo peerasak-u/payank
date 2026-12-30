@@ -5,7 +5,7 @@ from pathlib import Path
 import json,hashlib,datetime,argparse
 D=Path(__file__).resolve().parent;v5=D.parent/'wordseg-v5'
 parser=argparse.ArgumentParser();parser.add_argument('--allow-incomplete',action='store_true',help='only for deadline; record unfinished variants');args=parser.parse_args()
-locations={'baseline':D/'work','widehash':D/'work-widehash','maskweak':D/'work-maskweak','hier':D/'work-hier'}
+locations={'baseline':D/'work','widehash':D/'work-widehash','maskweak':D/'work-maskweak','hier':D/'work-hier','bigspan':D/'work-bigspan'}
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 v5path=v5/'models/frozen.json'
 assert v5path.exists(),'V5 must have frozen its independent dev choice first'
