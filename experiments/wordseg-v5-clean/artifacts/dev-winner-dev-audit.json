@@ -1,0 +1,110 @@
+{
+  "evaluation": "Clean dev-frozen runtime, exact normalized 7-set overlap audit passed, official Word F1 pending.",
+  "id": "hybrid-dilated-joint-lex",
+  "devWordF1": 0.888163385243993,
+  "rawRuntimeBytes": 931439,
+  "compressedArchiveBytes": 722454,
+  "archiveSha256": "125db6ba9806987f9e05265df1a843b2dc3a7c089f76a81e0824f2006713610a",
+  "frozenSha256": "594aac7f3738f90976f58219be03ff809570925caf6319cd80689eb56e0a7b22",
+  "zeroExactOverlapSets": [
+    "tud",
+    "pud",
+    "ws160",
+    "vistec",
+    "bestdd",
+    "orchidndd",
+    "khm"
+  ],
+  "sourceLineage": {
+    "originalLineage": {
+      "talpco": {
+        "source": "https://github.com/matbahasa/TALPCo",
+        "revision": "eb4746249830e2c0a8b192a464a74616da3e0453",
+        "license": "CC BY 4.0",
+        "sha256": "2aa4b048eed6d49c97854e1bc4ccc102fbb0c3b2149c1d677623cfb8b7cd82d4",
+        "annotation": "DeepCut initially, checked/corrected by Sunisa Wittayapanyanon and Yuka Sato; minimal meaningful unit guideline. Not used as word gold."
+      },
+      "v4train": "2e01bfdbdcb7f8526c54edd54a42bdbd985dd57b37702eb236a986ca61e162b2",
+      "v4dev": "d53d0979c7bc035dad88d836b43fe30952b664eaf20f55ed86d64837c725a385",
+      "wikiManifest": "d01ad9f2452d3af3dcace705c12b0c16c7dc954eb2d6a3b79236519c051734c6",
+      "records": {
+        "dev": {
+          "records": 3740,
+          "chars": 196040,
+          "sources": {
+            "dual-original": 342,
+            "talpco-weakword": 134,
+            "contrast-v4": 48,
+            "syntheticNER": 180,
+            "tatoeba": 180,
+            "wiki": 175,
+            "authored-v3": 647,
+            "authored-v2": 1035,
+            "wiki-new": 999
+          },
+          "sha256": "f79f582eded5d7d0212b14c96e26c9c6a7c0345e5b337f71c7f0d1cf468fc5a1"
+        },
+        "train": {
+          "records": 122536,
+          "chars": 7754501,
+          "sources": {
+            "dual-original": 1952,
+            "talpco-weakword": 1228,
+            "contrast-v4": 2071,
+            "syntheticNER": 4904,
+            "tatoeba": 4500,
+            "wiki": 24006,
+            "authored-v3": 7455,
+            "authored-v2": 26437,
+            "wiki-new": 49983
+          },
+          "sha256": "3973bc0493c6528054e2f9eec6e8e6dec676a6881c4f22ce6dbb245d314d76f5"
+        }
+      }
+    },
+    "wholeSourceRejection": {
+      "excludedEntireSources": [
+        "wiki-new"
+      ],
+      "reason": "Post-freeze exact NFC/whitespace-normalized overlap audit: one TUD training overlap in independent wiki-new source; no official scores or individual test rows inspected. Entire source excluded from both train and dev.",
+      "splits": {
+        "train": {
+          "originalSha256": "3973bc0493c6528054e2f9eec6e8e6dec676a6881c4f22ce6dbb245d314d76f5",
+          "cleanSha256": "580d7ecf4d697705223e3d2b008e0318e1a246ca118e647e74e22bc8435a8890",
+          "kept": {
+            "dual-original": 1952,
+            "talpco-weakword": 1228,
+            "contrast-v4": 2071,
+            "syntheticNER": 4904,
+            "tatoeba": 4500,
+            "wiki": 24006,
+            "authored-v3": 7455,
+            "authored-v2": 26437
+          },
+          "removed": {
+            "wiki-new": 49983
+          },
+          "characters": 3711077
+        },
+        "dev": {
+          "originalSha256": "f79f582eded5d7d0212b14c96e26c9c6a7c0345e5b337f71c7f0d1cf468fc5a1",
+          "cleanSha256": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+          "kept": {
+            "dual-original": 342,
+            "talpco-weakword": 134,
+            "contrast-v4": 48,
+            "syntheticNER": 180,
+            "tatoeba": 180,
+            "wiki": 175,
+            "authored-v3": 647,
+            "authored-v2": 1035
+          },
+          "removed": {
+            "wiki-new": 999
+          },
+          "characters": 118159
+        }
+      }
+    }
+  }
+}

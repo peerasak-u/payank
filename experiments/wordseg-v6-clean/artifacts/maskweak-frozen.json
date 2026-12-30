@@ -1,0 +1,99 @@
+{
+  "frozenAt": "2026-12-30T17:42:42.090Z",
+  "selection": {
+    "id": "dilated-span",
+    "parts": [
+      "dilated"
+    ],
+    "alpha": 0,
+    "threshold": 0.9,
+    "lambda": 0.25,
+    "f1": 0.8845018360347586,
+    "sources": {
+      "dual-original": 0.9718428595515091,
+      "talpco-weakword": 0.9271889400921659,
+      "contrast-v4": 0.8083916083916084,
+      "syntheticNER": 0.7772119669000637,
+      "tatoeba": 0.9237628176549264,
+      "wiki": 0.8580459770114942,
+      "authored-v3": 0.9245461720599842,
+      "authored-v2": 0.8850243466163172
+    }
+  },
+  "variants": [
+    {
+      "id": "dilated-span",
+      "parts": [
+        "dilated"
+      ],
+      "alpha": 0,
+      "threshold": 0.9,
+      "lambda": 0.25,
+      "f1": 0.8845018360347586,
+      "sources": {
+        "dual-original": 0.9718428595515091,
+        "talpco-weakword": 0.9271889400921659,
+        "contrast-v4": 0.8083916083916084,
+        "syntheticNER": 0.7772119669000637,
+        "tatoeba": 0.9237628176549264,
+        "wiki": 0.8580459770114942,
+        "authored-v3": 0.9245461720599842,
+        "authored-v2": 0.8850243466163172
+      }
+    }
+  ],
+  "size": {
+    "id": "dilated-span",
+    "rawBytes": 649008,
+    "gzipBytes": 531588,
+    "files": [
+      "features.mjs",
+      "runtime.mjs",
+      "variant.mjs",
+      "span.mjs",
+      "node-loader.mjs",
+      "payank/dist/context.js",
+      "payank/dist/index.js",
+      "payank/dist/lexicon.js",
+      "payank/dist/phonology.js",
+      "config.json",
+      "dilated.json",
+      "dilated.bin",
+      "span.bin"
+    ]
+  },
+  "sourceFiles": {
+    "data/train.jsonl": "5f5fbfc9431932cedd1e9134eef239c21c5cf7cc4c3c37db8570066df1db789a",
+    "data/dev.jsonl": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+    "data/lineage.json": "2391465b22bb00f06070cca1799c6ee3b4786474d91f86babee61041b72b2d7f",
+    "train.py": "7065f1eb791c72cb3050ba2f37ff5d1c42717609bd5a17da2ed7f8b4c2cb0f73",
+    "prepare.mjs": "0c9fe955a34e92e7219978d45deee8ae7fad58177455aea6c77c7bdb4f4ab18f",
+    "features.mjs": "2b7121e297ad14ce65acb0de0753e3cbdb1dd983f7e2713034aeb4f9daad69b1",
+    "runtime.mjs": "37174d4e07646c9b5f4f4c5e64225fe84e426591f6be84f78d364ffa29a54100",
+    "variant.mjs": "c59d4c9605f18ef30b42ae5cbfa7bbc399e456ed22d055e04e8e412c30a0881c",
+    "span.mjs": "df7ac7a4bdf5e1534dc007837df009a231a9c62a13ffc04a526c15982669e997",
+    "span_train.mjs": "52947f558bad692d9f1a47ffae102d067d742c0ebf22178fa6373cdc1a9f2f26",
+    "pack.mjs": "7bb064746988cc737ff3d92c2e96e191b754c1f277348cf8f221033f0a87131c",
+    "node-loader.mjs": "e9ade7ea657bd7ac50256773bb7c9538d4aacff3ecfbc4fcfdcbc8bf72afb87a",
+    "dev_logits.py": "682b5705bfed14342a58b18688262fab64edeeeddd41cfd25f74017592da680f",
+    "calibrate.mjs": "bcb6204d6795aaa81f21d1f7f697616d2db0ec5f4899b23a48e273cffbe55b76",
+    "models/calibration.json": "6f7a2712b378460b62c64a66f5e47866a86df4f133caca77fd7b0ca43aabef43",
+    "models/span.bin": "3d2e3e9dcd69070b19625765400c4a1da2573a64beb33cc1acc6354af7e626f8",
+    "audit.py": "673347748de42495fed45d5857d9e605a9fccafd2af4dae72e3fe92575e291d1",
+    "score.py": "9de77aabf513194aa5db2a53d8b6c04e142d6d6fddfeef3c389c8a819d043410",
+    "freeze-v6.mjs": "578f4d637eadb919105ac5de7d0ec2613292426a4e435994b6ebf19732f1dd42",
+    "predict-v6.mjs": "39cb511cefa343188fbb8fa471d40c910dc36a12649452f01007591d62387539",
+    "benchmark-v6.sh": "a6933f8e95ae083b293551633a6db52c992bd5438e8c31505d3b8dca9b07ecec",
+    "weak-mask.mjs": "55bdff32e4e931686ef946da7ea1737023f8e47d75fb17436fc3d4aed302af16",
+    "lex/metadata.json": "219dcea4ebabd72d934aa09bdaddb61eb783fd45301d0b6fe2b50ae6b9d8127e",
+    "lex/words.bloom": "f635188727cbcc2b787a7dd44d5c3ad76719b31444d3cb816a629af6834fa4fa",
+    "lex/lookup.mjs": "3124967d6d84f661a344a9305355505bed90e57ae4afc35072851b6803670c3f",
+    "lex/NOTICE": "cf1d2d386815ece43d068947bbe296f5f0536120facbd0fa84496af4b38231d4",
+    "models/dilated.bin": "630535afa67af179e9585798181421ec8eea3e35dac82ca368045fda04b1cdb3",
+    "models/dilated.json": "57a4de2f5ecf523a02d778aa0c83973239dbf43969d2478e03b09f2dad8a3b3a",
+    "models/dilated-training.json": "b9a8a25b2054b804b4f12f66c07d2011a36522485d736e82f3b8d627a0c7cd4e",
+    "models/dilated-parity.json": "81dcf9432101215b1c4ccb9901e63c8c6c7f20905982e656745d555cfc1e3a65",
+    "models/sizes.json": "99768b799d076912efb04db9134c4e8bc07be03b33094231ef29ed4f3acaad18"
+  },
+  "benchmark": "OpenThai2.0-WordSeg-Benchmark pinned 08fb0d91d870da6ed3acb7bf2a5f676e88697ea0"
+}

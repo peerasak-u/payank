@@ -1,0 +1,303 @@
+{
+  "frozenAt": "2026-12-30T17:51:22.845Z",
+  "selection": {
+    "id": "hybrid-dilated-joint-lex",
+    "parts": [
+      "dilated-joint"
+    ],
+    "alpha": 0.5,
+    "threshold": 0.8999999999999999,
+    "f1": 0.888163385243993,
+    "sources": {
+      "dual-original": 0.9190444591904446,
+      "talpco-weakword": 0.9490124023886082,
+      "contrast-v4": 0.8117326057298773,
+      "syntheticNER": 0.7725,
+      "tatoeba": 0.9614532565352237,
+      "wiki": 0.9140258632940174,
+      "authored-v3": 0.9175307066517786,
+      "authored-v2": 0.8600077881619937
+    },
+    "lexWeight": 1,
+    "kind": "hybrid",
+    "lambda": 0
+  },
+  "variants": [
+    {
+      "id": "hybrid-dilated-joint-lex",
+      "parts": [
+        "dilated-joint"
+      ],
+      "alpha": 0.5,
+      "threshold": 0.8999999999999999,
+      "f1": 0.888163385243993,
+      "sources": {
+        "dual-original": 0.9190444591904446,
+        "talpco-weakword": 0.9490124023886082,
+        "contrast-v4": 0.8117326057298773,
+        "syntheticNER": 0.7725,
+        "tatoeba": 0.9614532565352237,
+        "wiki": 0.9140258632940174,
+        "authored-v3": 0.9175307066517786,
+        "authored-v2": 0.8600077881619937
+      },
+      "lexWeight": 1,
+      "kind": "hybrid",
+      "lambda": 0
+    },
+    {
+      "id": "dilated-joint",
+      "parts": [
+        "dilated-joint"
+      ],
+      "alpha": 0,
+      "threshold": 0.3,
+      "lambda": 0,
+      "f1": 0.8764888908423993,
+      "sources": {
+        "dual-original": 0.9463659147869674,
+        "talpco-weakword": 0.9149722735674677,
+        "contrast-v4": 0.7994505494505495,
+        "syntheticNER": 0.7389937106918238,
+        "tatoeba": 0.9444197421076034,
+        "wiki": 0.8904070594933106,
+        "authored-v3": 0.9172447168898209,
+        "authored-v2": 0.8600571597516508
+      }
+    },
+    {
+      "id": "cascade",
+      "parts": [
+        "cascade"
+      ],
+      "alpha": 0,
+      "threshold": 0.3,
+      "lambda": 0,
+      "f1": 0.8738743316784991,
+      "sources": {
+        "dual-original": 0.9507976490344249,
+        "talpco-weakword": 0.9130434782608695,
+        "contrast-v4": 0.7997256515775034,
+        "syntheticNER": 0.7292057535959975,
+        "tatoeba": 0.9366071428571429,
+        "wiki": 0.8785020011435106,
+        "authored-v3": 0.9257877609334074,
+        "authored-v2": 0.8573252160251374
+      }
+    },
+    {
+      "id": "wide",
+      "parts": [
+        "wide"
+      ],
+      "alpha": 0,
+      "threshold": 0.6,
+      "lambda": 0,
+      "f1": 0.871642943588933,
+      "sources": {
+        "dual-original": 0.9547587131367292,
+        "talpco-weakword": 0.9166282818977429,
+        "contrast-v4": 0.8122866894197952,
+        "syntheticNER": 0.7464114832535885,
+        "tatoeba": 0.9260421335723891,
+        "wiki": 0.8670986321094313,
+        "authored-v3": 0.8856982433624769,
+        "authored-v2": 0.8642193719593101
+      }
+    },
+    {
+      "id": "joint",
+      "parts": [
+        "joint"
+      ],
+      "alpha": 0,
+      "threshold": 0.3,
+      "lambda": 0,
+      "f1": 0.8698225912083551,
+      "sources": {
+        "dual-original": 0.9550335570469799,
+        "talpco-weakword": 0.9122807017543859,
+        "contrast-v4": 0.8021902806297057,
+        "syntheticNER": 0.7217201620442505,
+        "tatoeba": 0.9421193232413179,
+        "wiki": 0.8691428571428571,
+        "authored-v3": 0.9082634730538922,
+        "authored-v2": 0.8478303747534517
+      }
+    },
+    {
+      "id": "dilated",
+      "parts": [
+        "dilated"
+      ],
+      "alpha": 0,
+      "threshold": -0.3,
+      "lambda": 0,
+      "f1": 0.8696743948857855,
+      "sources": {
+        "dual-original": 0.9379883624272651,
+        "talpco-weakword": 0.9252636405318662,
+        "contrast-v4": 0.8002735978112175,
+        "syntheticNER": 0.718836993504485,
+        "tatoeba": 0.9356984478935698,
+        "wiki": 0.8709951800396938,
+        "authored-v3": 0.9220468675274988,
+        "authored-v2": 0.8462920693506872
+      }
+    },
+    {
+      "id": "dilated-span",
+      "parts": [
+        "dilated"
+      ],
+      "alpha": 0,
+      "threshold": 0.9,
+      "lambda": 0.25,
+      "f1": 0.878526830472074,
+      "sources": {
+        "dual-original": 0.9389249459144616,
+        "talpco-weakword": 0.9325997248968363,
+        "contrast-v4": 0.8054607508532423,
+        "syntheticNER": 0.7359900373599004,
+        "tatoeba": 0.9462938304482912,
+        "wiki": 0.8774579652322599,
+        "authored-v3": 0.9370204603580563,
+        "authored-v2": 0.8544669287135439
+      }
+    },
+    {
+      "id": "dilated-joint-wide-0.35",
+      "parts": [
+        "dilated-joint",
+        "wide"
+      ],
+      "alpha": 0.35,
+      "threshold": 0.3,
+      "lambda": 0,
+      "f1": 0.8859718970901747,
+      "sources": {
+        "dual-original": 0.951313367910323,
+        "talpco-weakword": 0.9303826648224989,
+        "contrast-v4": 0.8060315284441398,
+        "syntheticNER": 0.7538509902546369,
+        "tatoeba": 0.9546666666666667,
+        "wiki": 0.8981626548924655,
+        "authored-v3": 0.921076015833266,
+        "authored-v2": 0.8722912878974006
+      }
+    },
+    {
+      "id": "q4-v3",
+      "parts": [],
+      "alpha": 0,
+      "threshold": 0,
+      "f1": 0.8791620406881526,
+      "sources": {
+        "dual-original": 0.8783333333333333,
+        "talpco-weakword": 0.9261992619926199,
+        "contrast-v4": 0.8114754098360656,
+        "syntheticNER": 0.7901785714285714,
+        "tatoeba": 0.9622725255215269,
+        "wiki": 0.9072311407870436,
+        "authored-v3": 0.9099768352104801,
+        "authored-v2": 0.8476292473955798
+      },
+      "kind": "hybrid",
+      "lambda": 0
+    },
+    {
+      "id": "hybrid-dilated-joint",
+      "parts": [
+        "dilated-joint"
+      ],
+      "alpha": 0.5,
+      "threshold": 0.3,
+      "f1": 0.8863868569395017,
+      "sources": {
+        "dual-original": 0.9173306772908366,
+        "talpco-weakword": 0.9401473296500921,
+        "contrast-v4": 0.8106995884773662,
+        "syntheticNER": 0.7778481012658228,
+        "tatoeba": 0.9551708832667555,
+        "wiki": 0.9104859335038363,
+        "authored-v3": 0.9185563717662089,
+        "authored-v2": 0.8608559702950948
+      },
+      "kind": "hybrid",
+      "lambda": 0
+    }
+  ],
+  "overRawLimit": [],
+  "sourceFiles": {
+    "../parallel-exact-js.mjs": "6fdb3afb47f55e4124db79fd1e8e43a5e9586353f34cd0fce17ec6cdb3f6e508",
+    "clean-source.py": "f2738ebe1ccd4372126eb54890a46cdecd25b446e028df1f51256e3bd13c415e",
+    "data/clean-source.json": "1621b2b285a0d52231f0bfe5390aedad0320d0fe04e9ea35d3f317c5eefd692e",
+    "score.py": "9de77aabf513194aa5db2a53d8b6c04e142d6d6fddfeef3c389c8a819d043410",
+    "bench_decode.mjs": "e99d39a0bc413731360c1f2224487be78c1582e9ac6ce3b1d3187f1038dd6a50",
+    "bench_infer.py": "a9a9109fd72fbc0c7800153afced916577d5a908256973ea747b37c9c0aa5773",
+    "bench_features.mjs": "d8eaf6c49ec7f87757d5f2fd2e90a31b3aa6b40986a060a47867003cd97bf59e",
+    "replay-selected.mjs": "816113de5635e6caa3720fec0219edd01aef55c7409b951d5ae9ebf1021a4a39",
+    "repro-benchmark.sh": "e874a6b6b1d380315c337a70ea7d5f869b59148f3bb26f90ad719e51fa84a1f3",
+    "data/train.jsonl": "580d7ecf4d697705223e3d2b008e0318e1a246ca118e647e74e22bc8435a8890",
+    "data/dev.jsonl": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+    "data/lineage.json": "5400872ced59c007f2dc07f031d6f8dc53e3002838ae0701fbb35980c902b274",
+    "data/source-wiki-new.json": "d01ad9f2452d3af3dcace705c12b0c16c7dc954eb2d6a3b79236519c051734c6",
+    "data/dual-train.jsonl": "dc5a4181e8ea4668be4600f7c5d7fb56232c29ebf67650040bdcbe4b949feafb",
+    "data/dual-dev.jsonl": "363980c07b04ef65bdc1943540c99d0ca120a866643aea1b0c0a71550bedd1b0",
+    "data.mjs": "e42311303b06b31bcadeb1f41bb9dbde50d600d3a003129dffee1b6560a639bd",
+    "dual.py": "46a9e545aa84a0254d612b6d4d11e28e728c9ac625083c6c765359b958c5a864",
+    "fetch_new.py": "1b644b038b21591a0e90c254f55e9335e829663a6374382a09bca275b3c321d5",
+    "features.mjs": "2b7121e297ad14ce65acb0de0753e3cbdb1dd983f7e2713034aeb4f9daad69b1",
+    "runtime.mjs": "37174d4e07646c9b5f4f4c5e64225fe84e426591f6be84f78d364ffa29a54100",
+    "variant.mjs": "c59d4c9605f18ef30b42ae5cbfa7bbc399e456ed22d055e04e8e412c30a0881c",
+    "node-loader.mjs": "e9ade7ea657bd7ac50256773bb7c9538d4aacff3ecfbc4fcfdcbc8bf72afb87a",
+    "pack.mjs": "7bb064746988cc737ff3d92c2e96e191b754c1f277348cf8f221033f0a87131c",
+    "span.mjs": "df7ac7a4bdf5e1534dc007837df009a231a9c62a13ffc04a526c15982669e997",
+    "span_train.mjs": "52947f558bad692d9f1a47ffae102d067d742c0ebf22178fa6373cdc1a9f2f26",
+    "train.py": "7065f1eb791c72cb3050ba2f37ff5d1c42717609bd5a17da2ed7f8b4c2cb0f73",
+    "prepare.mjs": "943a2e2b15368c0b72071390da0e76cf0e5ed6c3cd5015a5676c8bc0dc23b06e",
+    "calibrate.mjs": "bcb6204d6795aaa81f21d1f7f697616d2db0ec5f4899b23a48e273cffbe55b76",
+    "models/calibration.json": "ec7f57f5ebdeb60813393f35de2a3539074cc245e491b18610953f51db34ccf3",
+    "models/hybrid-calibration.json": "3b50752142ea8fca89147c90ea1328e12c1166fb5b65690ac0a9dfa594924169",
+    "models/span.bin": "09f5660e0a2bb5d7c9ad3b9ccd60d175e1954141990ed5939c3c8c845ddd555a",
+    "hybrid_dev.mjs": "932591611b6021ec7fd9df11c9dfbd9bc391e9d51c5ccc6b78c0022fa30c450f",
+    "hybrid-v3/q4.mjs": "c588f5adad3531a6e30e1c58e261072bad7f10a36b9abfd5c275f351dd6e6870",
+    "hybrid-v3/runtime.mjs": "b1b04a10f3c05b5f3748c64c91d237416e16f2b8f47f29b776e6512e32fcccf7",
+    "hybrid-v3/base/runtime.mjs": "79fffb8e2234e4c668625fd6ae16754e6dfa032ff09103bcdb6dd5a12caf7c0d",
+    "hybrid-v3/base/v1-runtime.mjs": "31e0006ef5ced805abed42c9406d6f5665b590304fb83a64b7fe0c57b8864b83",
+    "hybrid-v3/config.json": "fe4a59738f2cf5af9eeb3041f5134390be7c12b62c5a67ee69da2d43a6e898bb",
+    "hybrid-v3/stats.q4": "4886875a00729a92447936b3d150603c8dc53b64ee2a9253ae7c2496aa697837",
+    "hybrid-v3/base.q4": "b7b260dc7b85db3d1401a32ad305713d06c4ab80ca8c373195481bea5797de3e",
+    "hybrid-v3/residual.q4": "78654dc83f0d490a5a19c748ea90e23f660012c1daffdb5653e12548be040f5d",
+    "hybrid-v3/span.q4": "b7ab58a0db0221ffe0ba1acb1ff28436b782a681b6c9d041855f3e493a6b621a",
+    "lex/build.py": "a38c2eda78f3443b900cb18775ad5c175d8dee87a8b02a1ded7f1e1facb39fec",
+    "lex/lookup.mjs": "3124967d6d84f661a344a9305355505bed90e57ae4afc35072851b6803670c3f",
+    "lex/words.bloom": "f635188727cbcc2b787a7dd44d5c3ad76719b31444d3cb816a629af6834fa4fa",
+    "lex/metadata.json": "219dcea4ebabd72d934aa09bdaddb61eb783fd45301d0b6fe2b50ae6b9d8127e",
+    "lex/NOTICE": "cf1d2d386815ece43d068947bbe296f5f0536120facbd0fa84496af4b38231d4",
+    "hybrid_lex_dev.mjs": "b1685af76c3c3e57432a7225323d3202731977619a67b69ce6d9e91e69226226",
+    "models/lex-calibration.json": "139114b94881865e545c2f8f7f45bd007622653e50ed0edcd63d375598127244",
+    "models/dilated-joint.bin": "8456428970683607a71f65d7b1e28eac79e86f0e70bd3b7cbe09ec071c833c0c",
+    "models/dilated-joint.json": "622b49dc2f3d9e485cc3fa352c033ba68fb458827be4232676dd35092a982410",
+    "models/dilated-joint-training.json": "f44bdea290d14551b6521d91cc867263429f460d91eed5280e733a309a509855",
+    "models/dilated-joint-parity.json": "8dc6b44d7ca626f7a5dcb37ee7f19464bf6bdc811a8c78c4aed99a2122060e82",
+    "models/cascade.bin": "9d15410098baf334882ca278c6c9b6caf5231ccb29d7f6d0ad54cad042412d98",
+    "models/cascade.json": "035ef156f935e7f05da4554088c481b04ede0f668d4b0a01b3fb3b77eded402f",
+    "models/cascade-training.json": "43f7db9945d305d1b771d8e7e1674928c55b978d1c34f19788f238b091ceefe7",
+    "models/cascade-parity.json": "e16877b641abb6a85b4ab70eb03d9fd796234bb3661da612d02dc5825e3344f5",
+    "models/wide.bin": "e04fc07598bf8f2351dacd1317bcfe2d33dae21f51605b74a8d282538005aa41",
+    "models/wide.json": "f8f30a6491836f3e2a7f5e020fe7128458e264988a9b030b783864c6e61a9910",
+    "models/wide-training.json": "8d30f3f8e8335922c51804697fd4ae3f24810f4774a8ed4d489434d6815cb834",
+    "models/wide-parity.json": "1f6e917686ea88fe7967c0cf185c3bf78fafecb4af6ea9a3b20f67753ff2f139",
+    "models/joint.bin": "eee45209a8f07dcddd0bdad8a93911e59a980bf85da117256848d0f0e2942134",
+    "models/joint.json": "f8640bb7f71939e250c94cf0f45d2dbfed69f6d0339ebffcd8221615b5898901",
+    "models/joint-training.json": "fb5c633b4710aaf5acc75edeb7d2f13867e3c32e461d689bc13ace2015dc1f37",
+    "models/joint-parity.json": "dd2d8cf73b0514b91be17bf5a8c668d42d4264081a585893d3399b4c0e118ff2",
+    "models/dilated.bin": "fbdcc81b4abf505e1d16c960f6382344c6f7ccb192b4920becb3fdb3bf29aeb2",
+    "models/dilated.json": "4b13aa9f770bab975d1ddba18be3b923bfb284dc57ed05c574a567479b1314f5",
+    "models/dilated-training.json": "7aa478df59c70afdf795cfaf1009b2206962a2f17cbb66c8f8b0950221b27ec8",
+    "models/dilated-parity.json": "de175ef4c99ec5de80a122ebd84b85f09d00399e8789ec0aa89f12c3e09be6eb",
+    "models/sizes.json": "1bef2b9918d83593f56a698a80147fcea9430cfbc828db25fff4e3c58e3d9138"
+  },
+  "benchmark": "OpenThai2.0-WordSeg-Benchmark pinned 08fb0d91d870da6ed3acb7bf2a5f676e88697ea0; no benchmark file used before freeze"
+}
