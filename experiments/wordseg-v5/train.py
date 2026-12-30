@@ -115,27 +115,34 @@ def stats(data,model):
 def fit(mode,train,dev):
  torch.manual_seed(SEED);np.random.seed(SEED);random.seed(SEED)
  model=Segmenter(mode);opt=torch.optim.AdamW(model.parameters(),lr=.003,weight_decay=.01)
- historical=[];best=None;start=time.perf_counter();first_epoch=1
+ historical=[];best=None;start=time.perf_counter();first_epoch=1;next_step=0;resume_tot=0;resume_count=0;resume_elapsed=0
+ data_sha=hashlib.sha256((D/'lineage.json').read_bytes()).hexdigest()
  checkpoint=M/f'{mode}.pt'
  if checkpoint.exists():
   state=torch.load(checkpoint,map_location='cpu',weights_only=False)
   assert state['mode']==mode and state['batch']==BATCH and state['epochs']==EPOCHS
   model.load_state_dict(state['model']);opt.load_state_dict(state['optimizer'])
-  historical=state['historical'];best=state['best'];first_epoch=state['epoch']+1
-  print('RESUME',mode,'epoch',first_epoch,flush=True)
+  assert state.get('data_sha',data_sha)==data_sha,'checkpoint dataset differs'
+  historical=state['historical'];best=state['best'];next_step=state.get('next_step',0);first_epoch=state['epoch']+(0 if next_step else 1)
+  resume_tot=state.get('running_tot',0);resume_count=state.get('running_count',0);resume_elapsed=state.get('running_elapsed',0)
+  print('RESUME',mode,'epoch',first_epoch,'step',next_step,flush=True)
   if first_epoch>EPOCHS:
    print('FINISHED',mode,'checkpoint',best['f1'],flush=True);return
+ def save_checkpoint(epoch,next_step=0,tot=0,count=0,elapsed=0):
+  tmp=checkpoint.with_suffix('.pt.tmp');torch.save({'mode':mode,'batch':BATCH,'epochs':EPOCHS,'epoch':epoch,'next_step':next_step,'running_tot':tot,'running_count':count,'running_elapsed':elapsed,'data_sha':data_sha,'model':model.state_dict(),'optimizer':opt.state_dict(),'historical':historical,'best':best},tmp);tmp.replace(checkpoint)
  print('START',mode,'parameters',sum(x.numel() for x in model.parameters()),flush=True)
  for epoch in range(first_epoch,EPOCHS+1):
-  model.train();tot=0;count=0;t=time.perf_counter()
+  model.train();tot=resume_tot if epoch==first_epoch else 0;count=resume_count if epoch==first_epoch else 0;t=time.perf_counter()-(resume_elapsed if epoch==first_epoch else 0)
   for group in opt.param_groups:group['lr']=.003*(.85**(epoch-1))
   for i,(x,y,mask,am,ak,idx) in enumerate(train.batches(SEED+epoch)):
+   if epoch==first_epoch and i<next_step:continue
    opt.zero_grad(set_to_none=True);logits,morph=model(x,aux=True)
    loss=(F.binary_cross_entropy_with_logits(logits,y,reduction='none')*mask).sum()/mask.sum().clamp(min=1)
    if morph is not None and ak.sum()>0:
     loss=loss+.18*(F.binary_cross_entropy_with_logits(morph,am,reduction='none')*ak).sum()/ak.sum()
    loss.backward();torch.nn.utils.clip_grad_norm_(model.parameters(),1.0);opt.step();tot+=loss.item();count+=1
    if i%100==0:print(mode,'epoch',epoch,'step',i,'loss',round(loss.item(),4),'seconds',round(time.perf_counter()-t,1),flush=True)
+   if (i+1)%100==0:save_checkpoint(epoch,i+1,tot,count,time.perf_counter()-t)
   q=quantize_clone(model);d=stats(dev,q);r={'epoch':epoch,'loss':tot/count,'elapsed':round(time.perf_counter()-t,2),**d};historical.append(r)
   print('DEV',mode,json.dumps(r),flush=True)
   if best is None or d['f1']>best['f1']:
@@ -150,7 +157,7 @@ def fit(mode,train,dev):
      if len(samples)>=12:break
    (M/f'{mode}-parity.json').write_text(json.dumps(samples,separators=(',',':')))
   (M/f'{mode}-training.json').write_text(json.dumps(historical,indent=2))
-  tmp=checkpoint.with_suffix('.pt.tmp');torch.save({'mode':mode,'batch':BATCH,'epochs':EPOCHS,'epoch':epoch,'model':model.state_dict(),'optimizer':opt.state_dict(),'historical':historical,'best':best},tmp);tmp.replace(checkpoint)
+  save_checkpoint(epoch)
  print('FINISHED',mode,round(time.perf_counter()-start,1),best['f1'],flush=True)
 if __name__=='__main__':
  train=Dataset('train');dev=Dataset('dev')
