@@ -6,19 +6,27 @@ cd "$(dirname "$0")"
 export PYTHONPATH="$(realpath ../../../torchsite):${PYTHONPATH:-}"
 export THREADS=2 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 BATCH=512 EPOCHS=4
 if [[ ! -f data/lexical-train.jsonl ]]; then python synthesize.py; fi
-WORK=work; if [[ "${1:-}" == "widehash" ]]; then WORK=work-widehash; elif [[ "${1:-}" == "maskweak" ]]; then WORK=work-maskweak; fi
+MODEL=dilated; WORK=work; if [[ "${1:-}" == "widehash" ]]; then WORK=work-widehash; elif [[ "${1:-}" == "maskweak" ]]; then WORK=work-maskweak; elif [[ "${1:-}" == "hier" ]]; then WORK=work-hier; MODEL=dilated-syhier; fi
 if [[ ! -f "$WORK/data/prepared.ok" ]]; then
   python assemble.py "${1:-}"
   cp freeze-v6.mjs predict-v6.mjs benchmark-v6.sh "$WORK/"
-  (cd "$WORK" && node prepare.mjs && touch data/prepared.ok)
+  if [[ ! -f "$WORK/data/prepared.ok" ]]; then (cd "$WORK" && node prepare.mjs && touch data/prepared.ok); fi
 fi
 cd "$WORK"
 if [[ ! -f models/frozen.json ]]; then
-  python -u train.py dilated
+  python -u train.py "$MODEL"
   [[ -f models/span.bin ]] || node span_train.mjs
-  python dev_logits.py dilated
-  node calibrate.mjs dilated
-  node test.mjs dilated
+  python dev_logits.py "$MODEL"
+  node calibrate.mjs "$MODEL"
+  node test.mjs "$MODEL"
   node freeze-v6.mjs
 fi
-if [[ "${TRAIN_ONLY:-0}" != "1" && ! -f models/results-benchmark.json ]]; then bash benchmark-v6.sh; fi
+if [[ "${TRAIN_ONLY:-0}" != "1" && ! -f models/results-benchmark.json ]]; then
+  test -f ../family-frozen.json || { echo "Freeze V6 family on fixed dev before official benchmark (python family-select.py)."; exit 1; }
+  python - <<'CHECK'
+import hashlib,json,pathlib
+m=json.load(open('../family-frozen.json'));sha=hashlib.sha256(pathlib.Path('models/frozen.json').read_bytes()).hexdigest()
+assert any(r['family']=='v6' and r['frozenSha256']==sha for r in m['candidates']),'candidate not in dev-frozen V6 family'
+CHECK
+  bash benchmark-v6.sh
+fi
