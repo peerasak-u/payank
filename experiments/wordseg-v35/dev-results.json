@@ -1,0 +1,34 @@
+{
+  "selection": "independent full-text dev only",
+  "reason": "No independent dev gain over V31",
+  "V31Baseline": 0.914327744992585,
+  "best": 0.914327744992585,
+  "candidates": [
+    {
+      "parts": [
+        "v23-q4",
+        "small-i8"
+      ],
+      "fullDevF1": 0.914327744992585,
+      "estimatedRawUpperBytes": 984123
+    },
+    {
+      "parts": [
+        "v23-q4",
+        "small2-i8"
+      ],
+      "fullDevF1": 0.9141144992920086,
+      "estimatedRawUpperBytes": 984123
+    },
+    {
+      "parts": [
+        "v23-q4",
+        "small-q4",
+        "small2-q4"
+      ],
+      "fullDevF1": 0.9140171218155677,
+      "estimatedRawUpperBytes": 992046
+    }
+  ],
+  "decision": "No promoted runtime or official score; V31 remains."
+}

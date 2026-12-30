@@ -1,0 +1,8 @@
+import fs from 'node:fs';import path from 'node:path';import {createHash} from 'node:crypto';import {gzipSync} from 'node:zlib';import {pathToFileURL} from 'node:url';
+const sha=p=>createHash('sha256').update(fs.readFileSync(p)).digest('hex'),base=JSON.parse(fs.readFileSync('models/base-frozen.json')),id='v31-equivalent-fast',dir='payload/'+id;
+const a=await import(pathToFileURL(path.resolve('../../wordseg-v31/work/payload/'+base.selection.id+'/node-loader.mjs'))),b=await import(pathToFileURL(path.resolve(dir+'/node-loader.mjs')));
+let rows=0;for(const l of fs.readFileSync('data/dev.jsonl','utf8').trim().split('\n')){const r=JSON.parse(l),p=a.tokenize(r.text),q=b.tokenize(r.text);if(JSON.stringify(p)!==JSON.stringify(q))throw Error('equivalence mismatch (independent dev)');rows++}
+const files=base.size.files,bytes=Buffer.concat(files.map(f=>fs.readFileSync(dir+'/'+f))),size={id,rawBytes:bytes.length,gzipBytes:gzipSync(bytes).length,files};if(size.rawBytes>1000000)throw Error('cap');
+const selection={...base.selection,id,engineeringOnly:true,originalId:base.selection.id,identicalDevRows:rows};
+const sourceFiles=['data/train.jsonl','data/dev.jsonl','data/lineage.json','models/base-frozen.json','models/base-exact-js.json','audit.py','model.mjs','runtime.mjs','features.mjs','freeze.mjs',...files.map(f=>dir+'/'+f)];
+fs.writeFileSync('models/frozen.json',JSON.stringify({frozenAt:new Date().toISOString(),selection,variants:[selection],size,sourceFiles:Object.fromEntries(sourceFiles.map(p=>[p,sha(p)])),benchmark:'Engineering equivalence only; same V31 weights/thresholds, token digest equality required'},null,2));console.log('V31 speed equivalent independent dev',rows,size.rawBytes);

@@ -1,0 +1,313 @@
+{
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "visibleLogicalCPUs": 9,
+  "node": "v24.24.0",
+  "method": "single-process actual tokenize(); fixed independent clean dev text lengths, warmup 20, 3 repetitions, no official data; host scheduling may affect p95",
+  "models": [
+    {
+      "dir": "wordseg-v5-clean",
+      "id": "hybrid-dilated-joint-lex",
+      "groups": [
+        {
+          "lengthRange": [
+            1,
+            40
+          ],
+          "examples": 50,
+          "medianChars": 34,
+          "p50Ms": 15.728223999999955,
+          "p95Ms": 24.397597000000133,
+          "charsPerSecond": 1993.2151830581204
+        },
+        {
+          "lengthRange": [
+            41,
+            80
+          ],
+          "examples": 50,
+          "medianChars": 48,
+          "p50Ms": 19.081726999999773,
+          "p95Ms": 26.489939999999933,
+          "charsPerSecond": 2512.7280139309505
+        },
+        {
+          "lengthRange": [
+            81,
+            160
+          ],
+          "examples": 50,
+          "medianChars": 100,
+          "p50Ms": 40.796619000000646,
+          "p95Ms": 53.68047699999988,
+          "charsPerSecond": 2505.8998745861854
+        },
+        {
+          "lengthRange": [
+            161,
+            1000
+          ],
+          "examples": 25,
+          "medianChars": 180,
+          "p50Ms": 72.5671820000025,
+          "p95Ms": 117.73325400000067,
+          "charsPerSecond": 2402.4439968711804
+        }
+      ]
+    },
+    {
+      "dir": "wordseg-v13/work",
+      "id": "fulltext-v13-v11-mixed-abbr",
+      "rawBytes": 980343,
+      "groups": [
+        {
+          "lengthRange": [
+            1,
+            40
+          ],
+          "examples": 50,
+          "medianChars": 34,
+          "p50Ms": 25.722123999999894,
+          "p95Ms": 38.393336000001,
+          "charsPerSecond": 1269.3660504747863
+        },
+        {
+          "lengthRange": [
+            41,
+            80
+          ],
+          "examples": 50,
+          "medianChars": 48,
+          "p50Ms": 34.1464040000028,
+          "p95Ms": 50.743226999999024,
+          "charsPerSecond": 1399.5334184914104
+        },
+        {
+          "lengthRange": [
+            81,
+            160
+          ],
+          "examples": 50,
+          "medianChars": 100,
+          "p50Ms": 68.44530400000076,
+          "p95Ms": 98.2860639999999,
+          "charsPerSecond": 1485.8891110488123
+        },
+        {
+          "lengthRange": [
+            161,
+            1000
+          ],
+          "examples": 25,
+          "medianChars": 180,
+          "p50Ms": 107.04735100000107,
+          "p95Ms": 134.74712400000135,
+          "charsPerSecond": 1701.0695601585187
+        }
+      ]
+    },
+    {
+      "dir": "wordseg-v19/work",
+      "id": "v19-v9cascade-q4-v16-q4",
+      "rawBytes": 962024,
+      "groups": [
+        {
+          "lengthRange": [
+            1,
+            40
+          ],
+          "examples": 50,
+          "medianChars": 34,
+          "p50Ms": 27.049034999996366,
+          "p95Ms": 36.26549200000591,
+          "charsPerSecond": 1228.297971120784
+        },
+        {
+          "lengthRange": [
+            41,
+            80
+          ],
+          "examples": 50,
+          "medianChars": 48,
+          "p50Ms": 33.85320900000079,
+          "p95Ms": 47.79188399999839,
+          "charsPerSecond": 1400.6141925233092
+        },
+        {
+          "lengthRange": [
+            81,
+            160
+          ],
+          "examples": 50,
+          "medianChars": 100,
+          "p50Ms": 68.72394399999757,
+          "p95Ms": 94.29767900000297,
+          "charsPerSecond": 1493.714538924889
+        },
+        {
+          "lengthRange": [
+            161,
+            1000
+          ],
+          "examples": 25,
+          "medianChars": 180,
+          "p50Ms": 125.14340200000152,
+          "p95Ms": 154.31793099999777,
+          "charsPerSecond": 1428.4111674997473
+        }
+      ]
+    },
+    {
+      "dir": "wordseg-v24/work",
+      "id": "v24-wideq4-hybrid",
+      "rawBytes": 940067,
+      "groups": [
+        {
+          "lengthRange": [
+            1,
+            40
+          ],
+          "examples": 50,
+          "medianChars": 34,
+          "p50Ms": 14.00474899999972,
+          "p95Ms": 21.220573000013246,
+          "charsPerSecond": 2327.009828988664
+        },
+        {
+          "lengthRange": [
+            41,
+            80
+          ],
+          "examples": 50,
+          "medianChars": 48,
+          "p50Ms": 18.604525000002468,
+          "p95Ms": 24.034491000013077,
+          "charsPerSecond": 2629.3800753035025
+        },
+        {
+          "lengthRange": [
+            81,
+            160
+          ],
+          "examples": 50,
+          "medianChars": 100,
+          "p50Ms": 33.05024400001275,
+          "p95Ms": 45.706183000002056,
+          "charsPerSecond": 3098.952317896091
+        },
+        {
+          "lengthRange": [
+            161,
+            1000
+          ],
+          "examples": 25,
+          "medianChars": 180,
+          "p50Ms": 67.58018400000583,
+          "p95Ms": 84.56119500000204,
+          "charsPerSecond": 2710.9784834229326
+        }
+      ]
+    },
+    {
+      "dir": "wordseg-v25/hybrid",
+      "id": "v25-small-wide-hybrid",
+      "rawBytes": 982650,
+      "groups": [
+        {
+          "lengthRange": [
+            1,
+            40
+          ],
+          "examples": 50,
+          "medianChars": 34,
+          "p50Ms": 19.716576999999234,
+          "p95Ms": 31.119902999998885,
+          "charsPerSecond": 1642.4145322158338
+        },
+        {
+          "lengthRange": [
+            41,
+            80
+          ],
+          "examples": 50,
+          "medianChars": 48,
+          "p50Ms": 25.35845899999549,
+          "p95Ms": 32.79572300000291,
+          "charsPerSecond": 1927.5080499839282
+        },
+        {
+          "lengthRange": [
+            81,
+            160
+          ],
+          "examples": 50,
+          "medianChars": 100,
+          "p50Ms": 52.176703000004636,
+          "p95Ms": 74.61375099999714,
+          "charsPerSecond": 1927.521010580417
+        },
+        {
+          "lengthRange": [
+            161,
+            1000
+          ],
+          "examples": 25,
+          "medianChars": 180,
+          "p50Ms": 91.71839700000419,
+          "p95Ms": 121.59550799999852,
+          "charsPerSecond": 1958.1829165193672
+        }
+      ]
+    },
+    {
+      "dir": "wordseg-v31/work",
+      "id": "v31-local-grid",
+      "rawBytes": 982665,
+      "groups": [
+        {
+          "lengthRange": [
+            1,
+            40
+          ],
+          "examples": 50,
+          "medianChars": 34,
+          "p50Ms": 20.58492499998829,
+          "p95Ms": 26.739235000000917,
+          "charsPerSecond": 1685.049324846215
+        },
+        {
+          "lengthRange": [
+            41,
+            80
+          ],
+          "examples": 50,
+          "medianChars": 48,
+          "p50Ms": 26.016536000010092,
+          "p95Ms": 35.58117800000764,
+          "charsPerSecond": 1824.3160579585476
+        },
+        {
+          "lengthRange": [
+            81,
+            160
+          ],
+          "examples": 50,
+          "medianChars": 100,
+          "p50Ms": 50.37750800000504,
+          "p95Ms": 68.26556300000811,
+          "charsPerSecond": 2008.5954452509286
+        },
+        {
+          "lengthRange": [
+            161,
+            1000
+          ],
+          "examples": 25,
+          "medianChars": 180,
+          "p50Ms": 91.05086700001266,
+          "p95Ms": 113.04083799998625,
+          "charsPerSecond": 1945.3171708433242
+        }
+      ]
+    }
+  ]
+}

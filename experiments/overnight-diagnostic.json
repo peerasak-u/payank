@@ -1,0 +1,50 @@
+{
+  "purpose": "Additional held-out original multi-register synthetic sentences only, not official or selection data; no benchmark inputs or errors.",
+  "source": "V8 sealed predicate/object combinations",
+  "sourceSha256": "683fa6872cde9addee9a34a8d1cc2f8fa26f1b64a1baacd092f4e1e3c33733d9",
+  "sourceRows": 939,
+  "excludedExactTrainDevOverlap": 0,
+  "results": [
+    {
+      "id": "hybrid-dilated-joint-lex",
+      "dir": "wordseg-v5-clean",
+      "rows": 939,
+      "wordF1": 0.7202877953455321
+    },
+    {
+      "id": "fulltext-v13-v11-mixed-abbr",
+      "dir": "wordseg-v13/work",
+      "rows": 939,
+      "wordF1": 0.8519176800748363,
+      "rawBytes": 980343
+    },
+    {
+      "id": "v19-v9cascade-q4-v16-q4",
+      "dir": "wordseg-v19/work",
+      "rows": 939,
+      "wordF1": 0.9539027697075344,
+      "rawBytes": 962024
+    },
+    {
+      "id": "v24-wideq4-hybrid",
+      "dir": "wordseg-v24/work",
+      "rows": 939,
+      "wordF1": 0.8720263281617301,
+      "rawBytes": 940067
+    },
+    {
+      "id": "v25-small-wide-hybrid",
+      "dir": "wordseg-v25/hybrid",
+      "rows": 939,
+      "wordF1": 0.8552883492878823,
+      "rawBytes": 982650
+    },
+    {
+      "id": "v31-local-grid",
+      "dir": "wordseg-v31/work",
+      "rows": 939,
+      "wordF1": 0.8642820308471238,
+      "rawBytes": 982665
+    }
+  ]
+}
