@@ -1,0 +1,1778 @@
+{
+  "devSha256": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+  "selection": "full-text independent dev including non-Thai, same source macro weights; no official test scores read",
+  "oracle": [
+    {
+      "name": "mixed",
+      "abbr": true,
+      "f1": 0.9905199812545826,
+      "sources": {
+        "dual-original": 1,
+        "talpco-weakword": 0.978319783197832,
+        "contrast-v4": 1,
+        "syntheticNER": 0.9586962629952234,
+        "tatoeba": 1,
+        "wiki": 0.987143803843605,
+        "authored-v3": 1,
+        "authored-v2": 1
+      }
+    },
+    {
+      "name": "base",
+      "abbr": true,
+      "f1": 0.9862153303779843,
+      "sources": {
+        "dual-original": 1,
+        "talpco-weakword": 0.978319783197832,
+        "contrast-v4": 1,
+        "syntheticNER": 0.9242590559824369,
+        "tatoeba": 1,
+        "wiki": 0.987143803843605,
+        "authored-v3": 1,
+        "authored-v2": 1
+      }
+    },
+    {
+      "name": "contraction",
+      "abbr": true,
+      "f1": 0.9862153303779843,
+      "sources": {
+        "dual-original": 1,
+        "talpco-weakword": 0.978319783197832,
+        "contrast-v4": 1,
+        "syntheticNER": 0.9242590559824369,
+        "tatoeba": 1,
+        "wiki": 0.987143803843605,
+        "authored-v3": 1,
+        "authored-v2": 1
+      }
+    },
+    {
+      "name": "punct",
+      "abbr": true,
+      "f1": 0.9862153303779843,
+      "sources": {
+        "dual-original": 1,
+        "talpco-weakword": 0.978319783197832,
+        "contrast-v4": 1,
+        "syntheticNER": 0.9242590559824369,
+        "tatoeba": 1,
+        "wiki": 0.987143803843605,
+        "authored-v3": 1,
+        "authored-v2": 1
+      }
+    },
+    {
+      "name": "mixed",
+      "abbr": false,
+      "f1": 0.985543216520946,
+      "sources": {
+        "dual-original": 1,
+        "talpco-weakword": 0.9747520288548241,
+        "contrast-v4": 1,
+        "syntheticNER": 0.9257206208425721,
+        "tatoeba": 1,
+        "wiki": 0.9838730824701718,
+        "authored-v3": 1,
+        "authored-v2": 1
+      }
+    },
+    {
+      "name": "base",
+      "abbr": false,
+      "f1": 0.981390554296074,
+      "sources": {
+        "dual-original": 1,
+        "talpco-weakword": 0.9747520288548241,
+        "contrast-v4": 1,
+        "syntheticNER": 0.892499323043596,
+        "tatoeba": 1,
+        "wiki": 0.9838730824701718,
+        "authored-v3": 1,
+        "authored-v2": 1
+      }
+    },
+    {
+      "name": "contraction",
+      "abbr": false,
+      "f1": 0.981390554296074,
+      "sources": {
+        "dual-original": 1,
+        "talpco-weakword": 0.9747520288548241,
+        "contrast-v4": 1,
+        "syntheticNER": 0.892499323043596,
+        "tatoeba": 1,
+        "wiki": 0.9838730824701718,
+        "authored-v3": 1,
+        "authored-v2": 1
+      }
+    },
+    {
+      "name": "punct",
+      "abbr": false,
+      "f1": 0.981390554296074,
+      "sources": {
+        "dual-original": 1,
+        "talpco-weakword": 0.9747520288548241,
+        "contrast-v4": 1,
+        "syntheticNER": 0.892499323043596,
+        "tatoeba": 1,
+        "wiki": 0.9838730824701718,
+        "authored-v3": 1,
+        "authored-v2": 1
+      }
+    },
+    {
+      "name": "simple",
+      "abbr": true,
+      "f1": 0.9705896359882661,
+      "sources": {
+        "dual-original": 1,
+        "talpco-weakword": 0.9774368231046932,
+        "contrast-v4": 1,
+        "syntheticNER": 0.801715438950555,
+        "tatoeba": 1,
+        "wiki": 0.9855648258508807,
+        "authored-v3": 1,
+        "authored-v2": 1
+      }
+    },
+    {
+      "name": "simple",
+      "abbr": false,
+      "f1": 0.9662715077794779,
+      "sources": {
+        "dual-original": 1,
+        "talpco-weakword": 0.9738738738738739,
+        "contrast-v4": 1,
+        "syntheticNER": 0.7739845502118116,
+        "tatoeba": 1,
+        "wiki": 0.9823136381501376,
+        "authored-v3": 1,
+        "authored-v2": 1
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": "v11",
+      "dir": "../wordseg-v11/work",
+      "modelId": "hy-v8-q4-v9cascade-q4-lex",
+      "rule": {
+        "name": "mixed",
+        "abbr": true
+      },
+      "f1": 0.9085317595542637,
+      "sources": {
+        "dual-original": 0.9294828744123573,
+        "talpco-weakword": 0.9190672153635117,
+        "contrast-v4": 0.9401459854014599,
+        "syntheticNER": 0.7882384677636903,
+        "tatoeba": 0.9561441597915762,
+        "wiki": 0.9010605450396026,
+        "authored-v3": 0.9475209272376046,
+        "authored-v2": 0.8865939014243062
+      }
+    },
+    {
+      "name": "v11",
+      "dir": "../wordseg-v11/work",
+      "modelId": "hy-v8-q4-v9cascade-q4-lex",
+      "rule": {
+        "name": "base",
+        "abbr": true
+      },
+      "f1": 0.9048727316745195,
+      "sources": {
+        "dual-original": 0.9294828744123573,
+        "talpco-weakword": 0.9190672153635117,
+        "contrast-v4": 0.9401459854014599,
+        "syntheticNER": 0.7589662447257384,
+        "tatoeba": 0.9561441597915762,
+        "wiki": 0.9010605450396026,
+        "authored-v3": 0.9475209272376046,
+        "authored-v2": 0.8865939014243062
+      }
+    },
+    {
+      "name": "v11",
+      "dir": "../wordseg-v11/work",
+      "modelId": "hy-v8-q4-v9cascade-q4-lex",
+      "rule": {
+        "name": "contraction",
+        "abbr": true
+      },
+      "f1": 0.9048727316745195,
+      "sources": {
+        "dual-original": 0.9294828744123573,
+        "talpco-weakword": 0.9190672153635117,
+        "contrast-v4": 0.9401459854014599,
+        "syntheticNER": 0.7589662447257384,
+        "tatoeba": 0.9561441597915762,
+        "wiki": 0.9010605450396026,
+        "authored-v3": 0.9475209272376046,
+        "authored-v2": 0.8865939014243062
+      }
+    },
+    {
+      "name": "v11",
+      "dir": "../wordseg-v11/work",
+      "modelId": "hy-v8-q4-v9cascade-q4-lex",
+      "rule": {
+        "name": "punct",
+        "abbr": true
+      },
+      "f1": 0.9048727316745195,
+      "sources": {
+        "dual-original": 0.9294828744123573,
+        "talpco-weakword": 0.9190672153635117,
+        "contrast-v4": 0.9401459854014599,
+        "syntheticNER": 0.7589662447257384,
+        "tatoeba": 0.9561441597915762,
+        "wiki": 0.9010605450396026,
+        "authored-v3": 0.9475209272376046,
+        "authored-v2": 0.8865939014243062
+      }
+    },
+    {
+      "name": "v11",
+      "dir": "../wordseg-v11/work",
+      "modelId": "hy-v8-q4-v9cascade-q4-lex",
+      "rule": {
+        "name": "mixed",
+        "abbr": false
+      },
+      "f1": 0.9044417390220496,
+      "sources": {
+        "dual-original": 0.9294828744123573,
+        "talpco-weakword": 0.9155636695572797,
+        "contrast-v4": 0.9401459854014599,
+        "syntheticNER": 0.7613969608104505,
+        "tatoeba": 0.9561441597915762,
+        "wiki": 0.8986854335413623,
+        "authored-v3": 0.9475209272376046,
+        "authored-v2": 0.8865939014243062
+      }
+    },
+    {
+      "name": "v11",
+      "dir": "../wordseg-v11/work",
+      "modelId": "hy-v8-q4-v9cascade-q4-lex",
+      "rule": {
+        "name": "base",
+        "abbr": false
+      },
+      "f1": 0.9008990271584909,
+      "sources": {
+        "dual-original": 0.9294828744123573,
+        "talpco-weakword": 0.9155636695572797,
+        "contrast-v4": 0.9401459854014599,
+        "syntheticNER": 0.7330552659019812,
+        "tatoeba": 0.9561441597915762,
+        "wiki": 0.8986854335413623,
+        "authored-v3": 0.9475209272376046,
+        "authored-v2": 0.8865939014243062
+      }
+    },
+    {
+      "name": "v11",
+      "dir": "../wordseg-v11/work",
+      "modelId": "hy-v8-q4-v9cascade-q4-lex",
+      "rule": {
+        "name": "contraction",
+        "abbr": false
+      },
+      "f1": 0.9008990271584909,
+      "sources": {
+        "dual-original": 0.9294828744123573,
+        "talpco-weakword": 0.9155636695572797,
+        "contrast-v4": 0.9401459854014599,
+        "syntheticNER": 0.7330552659019812,
+        "tatoeba": 0.9561441597915762,
+        "wiki": 0.8986854335413623,
+        "authored-v3": 0.9475209272376046,
+        "authored-v2": 0.8865939014243062
+      }
+    },
+    {
+      "name": "v11",
+      "dir": "../wordseg-v11/work",
+      "modelId": "hy-v8-q4-v9cascade-q4-lex",
+      "rule": {
+        "name": "punct",
+        "abbr": false
+      },
+      "f1": 0.9008990271584909,
+      "sources": {
+        "dual-original": 0.9294828744123573,
+        "talpco-weakword": 0.9155636695572797,
+        "contrast-v4": 0.9401459854014599,
+        "syntheticNER": 0.7330552659019812,
+        "tatoeba": 0.9561441597915762,
+        "wiki": 0.8986854335413623,
+        "authored-v3": 0.9475209272376046,
+        "authored-v2": 0.8865939014243062
+      }
+    },
+    {
+      "name": "v10wide",
+      "dir": "../wordseg-v10/work-widehash",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "mixed",
+        "abbr": true
+      },
+      "f1": 0.8960691673450663,
+      "sources": {
+        "dual-original": 0.9645437741556041,
+        "talpco-weakword": 0.9230769230769231,
+        "contrast-v4": 0.9139072847682119,
+        "syntheticNER": 0.7680426098535287,
+        "tatoeba": 0.935930735930736,
+        "wiki": 0.8650086447665913,
+        "authored-v3": 0.909689557855127,
+        "authored-v2": 0.8883538083538084
+      }
+    },
+    {
+      "name": "v10wide",
+      "dir": "../wordseg-v10/work-widehash",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "base",
+        "abbr": true
+      },
+      "f1": 0.8925117577800419,
+      "sources": {
+        "dual-original": 0.9645437741556041,
+        "talpco-weakword": 0.9230769230769231,
+        "contrast-v4": 0.9139072847682119,
+        "syntheticNER": 0.7395833333333334,
+        "tatoeba": 0.935930735930736,
+        "wiki": 0.8650086447665913,
+        "authored-v3": 0.909689557855127,
+        "authored-v2": 0.8883538083538084
+      }
+    },
+    {
+      "name": "v10wide",
+      "dir": "../wordseg-v10/work-widehash",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "contraction",
+        "abbr": true
+      },
+      "f1": 0.8925117577800419,
+      "sources": {
+        "dual-original": 0.9645437741556041,
+        "talpco-weakword": 0.9230769230769231,
+        "contrast-v4": 0.9139072847682119,
+        "syntheticNER": 0.7395833333333334,
+        "tatoeba": 0.935930735930736,
+        "wiki": 0.8650086447665913,
+        "authored-v3": 0.909689557855127,
+        "authored-v2": 0.8883538083538084
+      }
+    },
+    {
+      "name": "v10wide",
+      "dir": "../wordseg-v10/work-widehash",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "punct",
+        "abbr": true
+      },
+      "f1": 0.8925117577800419,
+      "sources": {
+        "dual-original": 0.9645437741556041,
+        "talpco-weakword": 0.9230769230769231,
+        "contrast-v4": 0.9139072847682119,
+        "syntheticNER": 0.7395833333333334,
+        "tatoeba": 0.935930735930736,
+        "wiki": 0.8650086447665913,
+        "authored-v3": 0.909689557855127,
+        "authored-v2": 0.8883538083538084
+      }
+    },
+    {
+      "name": "v10masked",
+      "dir": "../wordseg-v10/work",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "mixed",
+        "abbr": true
+      },
+      "f1": 0.8924990445096481,
+      "sources": {
+        "dual-original": 0.9552688892611828,
+        "talpco-weakword": 0.9035486806187443,
+        "contrast-v4": 0.9218523878437048,
+        "syntheticNER": 0.765295358649789,
+        "tatoeba": 0.935930735930736,
+        "wiki": 0.8627242524916944,
+        "authored-v3": 0.9103437475530499,
+        "authored-v2": 0.8850283037282842
+      }
+    },
+    {
+      "name": "v10wide",
+      "dir": "../wordseg-v10/work-widehash",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "mixed",
+        "abbr": false
+      },
+      "f1": 0.8919010996018307,
+      "sources": {
+        "dual-original": 0.9645437741556041,
+        "talpco-weakword": 0.919602529358627,
+        "contrast-v4": 0.9139072847682119,
+        "syntheticNER": 0.740136770120989,
+        "tatoeba": 0.935930735930736,
+        "wiki": 0.8630443362715432,
+        "authored-v3": 0.909689557855127,
+        "authored-v2": 0.8883538083538084
+      }
+    },
+    {
+      "name": "v11",
+      "dir": "../wordseg-v11/work",
+      "modelId": "hy-v8-q4-v9cascade-q4-lex",
+      "rule": {
+        "name": "simple",
+        "abbr": true
+      },
+      "f1": 0.8914177954869722,
+      "sources": {
+        "dual-original": 0.9294828744123573,
+        "talpco-weakword": 0.918227501142074,
+        "contrast-v4": 0.9401459854014599,
+        "syntheticNER": 0.6536964980544747,
+        "tatoeba": 0.9561441597915762,
+        "wiki": 0.8995305164319248,
+        "authored-v3": 0.9475209272376046,
+        "authored-v2": 0.8865939014243062
+      }
+    },
+    {
+      "name": "v8",
+      "dir": "../wordseg-v8/work",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "mixed",
+        "abbr": true
+      },
+      "f1": 0.8911330001512536,
+      "sources": {
+        "dual-original": 0.9749830966869506,
+        "talpco-weakword": 0.908675799086758,
+        "contrast-v4": 0.8798842257597684,
+        "syntheticNER": 0.7454012263396428,
+        "tatoeba": 0.9439374185136897,
+        "wiki": 0.8796022574576726,
+        "authored-v3": 0.91856,
+        "authored-v2": 0.8780199773655464
+      }
+    },
+    {
+      "name": "v9",
+      "dir": "../wordseg-v9/work-cascade",
+      "modelId": "dilated-morphcascade-span",
+      "rule": {
+        "name": "mixed",
+        "abbr": true
+      },
+      "f1": 0.8900131125579545,
+      "sources": {
+        "dual-original": 0.9693894808050059,
+        "talpco-weakword": 0.8839574664817383,
+        "contrast-v4": 0.9214814814814815,
+        "syntheticNER": 0.7455369038102851,
+        "tatoeba": 0.9385085041430441,
+        "wiki": 0.8663880275043818,
+        "authored-v3": 0.9250924288699566,
+        "authored-v2": 0.8697506073677426
+      }
+    },
+    {
+      "name": "v10masked",
+      "dir": "../wordseg-v10/work",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "base",
+        "abbr": true
+      },
+      "f1": 0.8889831138453061,
+      "sources": {
+        "dual-original": 0.9552688892611828,
+        "talpco-weakword": 0.9035486806187443,
+        "contrast-v4": 0.9218523878437048,
+        "syntheticNER": 0.7371679133350528,
+        "tatoeba": 0.935930735930736,
+        "wiki": 0.8627242524916944,
+        "authored-v3": 0.9103437475530499,
+        "authored-v2": 0.8850283037282842
+      }
+    },
+    {
+      "name": "v10masked",
+      "dir": "../wordseg-v10/work",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "contraction",
+        "abbr": true
+      },
+      "f1": 0.8889831138453061,
+      "sources": {
+        "dual-original": 0.9552688892611828,
+        "talpco-weakword": 0.9035486806187443,
+        "contrast-v4": 0.9218523878437048,
+        "syntheticNER": 0.7371679133350528,
+        "tatoeba": 0.935930735930736,
+        "wiki": 0.8627242524916944,
+        "authored-v3": 0.9103437475530499,
+        "authored-v2": 0.8850283037282842
+      }
+    },
+    {
+      "name": "v10masked",
+      "dir": "../wordseg-v10/work",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "punct",
+        "abbr": true
+      },
+      "f1": 0.8889831138453061,
+      "sources": {
+        "dual-original": 0.9552688892611828,
+        "talpco-weakword": 0.9035486806187443,
+        "contrast-v4": 0.9218523878437048,
+        "syntheticNER": 0.7371679133350528,
+        "tatoeba": 0.935930735930736,
+        "wiki": 0.8627242524916944,
+        "authored-v3": 0.9103437475530499,
+        "authored-v2": 0.8850283037282842
+      }
+    },
+    {
+      "name": "v10masked",
+      "dir": "../wordseg-v10/work",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "mixed",
+        "abbr": false
+      },
+      "f1": 0.888463303547098,
+      "sources": {
+        "dual-original": 0.9552688892611828,
+        "talpco-weakword": 0.9000908265213442,
+        "contrast-v4": 0.9218523878437048,
+        "syntheticNER": 0.7384054194893174,
+        "tatoeba": 0.935930735930736,
+        "wiki": 0.8607861180491653,
+        "authored-v3": 0.9103437475530499,
+        "authored-v2": 0.8850283037282842
+      }
+    },
+    {
+      "name": "v10wide",
+      "dir": "../wordseg-v10/work-widehash",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "base",
+        "abbr": false
+      },
+      "f1": 0.8884629845561566,
+      "sources": {
+        "dual-original": 0.9645437741556041,
+        "talpco-weakword": 0.919602529358627,
+        "contrast-v4": 0.9139072847682119,
+        "syntheticNER": 0.7126318497555956,
+        "tatoeba": 0.935930735930736,
+        "wiki": 0.8630443362715432,
+        "authored-v3": 0.909689557855127,
+        "authored-v2": 0.8883538083538084
+      }
+    },
+    {
+      "name": "v10wide",
+      "dir": "../wordseg-v10/work-widehash",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "contraction",
+        "abbr": false
+      },
+      "f1": 0.8884629845561566,
+      "sources": {
+        "dual-original": 0.9645437741556041,
+        "talpco-weakword": 0.919602529358627,
+        "contrast-v4": 0.9139072847682119,
+        "syntheticNER": 0.7126318497555956,
+        "tatoeba": 0.935930735930736,
+        "wiki": 0.8630443362715432,
+        "authored-v3": 0.909689557855127,
+        "authored-v2": 0.8883538083538084
+      }
+    },
+    {
+      "name": "v10wide",
+      "dir": "../wordseg-v10/work-widehash",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "punct",
+        "abbr": false
+      },
+      "f1": 0.8884629845561566,
+      "sources": {
+        "dual-original": 0.9645437741556041,
+        "talpco-weakword": 0.919602529358627,
+        "contrast-v4": 0.9139072847682119,
+        "syntheticNER": 0.7126318497555956,
+        "tatoeba": 0.935930735930736,
+        "wiki": 0.8630443362715432,
+        "authored-v3": 0.909689557855127,
+        "authored-v2": 0.8883538083538084
+      }
+    },
+    {
+      "name": "v11",
+      "dir": "../wordseg-v11/work",
+      "modelId": "hy-v8-q4-v9cascade-q4-lex",
+      "rule": {
+        "name": "simple",
+        "abbr": false
+      },
+      "f1": 0.8878356954698263,
+      "sources": {
+        "dual-original": 0.9294828744123573,
+        "talpco-weakword": 0.9147286821705426,
+        "contrast-v4": 0.9401459854014599,
+        "syntheticNER": 0.6308950914340712,
+        "tatoeba": 0.9561441597915762,
+        "wiki": 0.8971739418866923,
+        "authored-v3": 0.9475209272376046,
+        "authored-v2": 0.8865939014243062
+      }
+    },
+    {
+      "name": "v8",
+      "dir": "../wordseg-v8/work",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "base",
+        "abbr": true
+      },
+      "f1": 0.8876345934698514,
+      "sources": {
+        "dual-original": 0.9749830966869506,
+        "talpco-weakword": 0.908675799086758,
+        "contrast-v4": 0.8798842257597684,
+        "syntheticNER": 0.7174139728884255,
+        "tatoeba": 0.9439374185136897,
+        "wiki": 0.8796022574576726,
+        "authored-v3": 0.91856,
+        "authored-v2": 0.8780199773655464
+      }
+    },
+    {
+      "name": "v8",
+      "dir": "../wordseg-v8/work",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "contraction",
+        "abbr": true
+      },
+      "f1": 0.8876345934698514,
+      "sources": {
+        "dual-original": 0.9749830966869506,
+        "talpco-weakword": 0.908675799086758,
+        "contrast-v4": 0.8798842257597684,
+        "syntheticNER": 0.7174139728884255,
+        "tatoeba": 0.9439374185136897,
+        "wiki": 0.8796022574576726,
+        "authored-v3": 0.91856,
+        "authored-v2": 0.8780199773655464
+      }
+    },
+    {
+      "name": "v8",
+      "dir": "../wordseg-v8/work",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "punct",
+        "abbr": true
+      },
+      "f1": 0.8876345934698514,
+      "sources": {
+        "dual-original": 0.9749830966869506,
+        "talpco-weakword": 0.908675799086758,
+        "contrast-v4": 0.8798842257597684,
+        "syntheticNER": 0.7174139728884255,
+        "tatoeba": 0.9439374185136897,
+        "wiki": 0.8796022574576726,
+        "authored-v3": 0.91856,
+        "authored-v2": 0.8780199773655464
+      }
+    },
+    {
+      "name": "v8",
+      "dir": "../wordseg-v8/work",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "mixed",
+        "abbr": false
+      },
+      "f1": 0.8869495947258572,
+      "sources": {
+        "dual-original": 0.9749830966869506,
+        "talpco-weakword": 0.9051959890610757,
+        "contrast-v4": 0.8798842257597684,
+        "syntheticNER": 0.7175572519083969,
+        "tatoeba": 0.9439374185136897,
+        "wiki": 0.87745879851143,
+        "authored-v3": 0.91856,
+        "authored-v2": 0.8780199773655464
+      }
+    },
+    {
+      "name": "v9",
+      "dir": "../wordseg-v9/work-cascade",
+      "modelId": "dilated-morphcascade-span",
+      "rule": {
+        "name": "base",
+        "abbr": true
+      },
+      "f1": 0.8865161533075677,
+      "sources": {
+        "dual-original": 0.9693894808050059,
+        "talpco-weakword": 0.8839574664817383,
+        "contrast-v4": 0.9214814814814815,
+        "syntheticNER": 0.7175612298071913,
+        "tatoeba": 0.9385085041430441,
+        "wiki": 0.8663880275043818,
+        "authored-v3": 0.9250924288699566,
+        "authored-v2": 0.8697506073677426
+      }
+    },
+    {
+      "name": "v9",
+      "dir": "../wordseg-v9/work-cascade",
+      "modelId": "dilated-morphcascade-span",
+      "rule": {
+        "name": "contraction",
+        "abbr": true
+      },
+      "f1": 0.8865161533075677,
+      "sources": {
+        "dual-original": 0.9693894808050059,
+        "talpco-weakword": 0.8839574664817383,
+        "contrast-v4": 0.9214814814814815,
+        "syntheticNER": 0.7175612298071913,
+        "tatoeba": 0.9385085041430441,
+        "wiki": 0.8663880275043818,
+        "authored-v3": 0.9250924288699566,
+        "authored-v2": 0.8697506073677426
+      }
+    },
+    {
+      "name": "v9",
+      "dir": "../wordseg-v9/work-cascade",
+      "modelId": "dilated-morphcascade-span",
+      "rule": {
+        "name": "punct",
+        "abbr": true
+      },
+      "f1": 0.8865161533075677,
+      "sources": {
+        "dual-original": 0.9693894808050059,
+        "talpco-weakword": 0.8839574664817383,
+        "contrast-v4": 0.9214814814814815,
+        "syntheticNER": 0.7175612298071913,
+        "tatoeba": 0.9385085041430441,
+        "wiki": 0.8663880275043818,
+        "authored-v3": 0.9250924288699566,
+        "authored-v2": 0.8697506073677426
+      }
+    },
+    {
+      "name": "v9",
+      "dir": "../wordseg-v9/work-cascade",
+      "modelId": "dilated-morphcascade-span",
+      "rule": {
+        "name": "mixed",
+        "abbr": false
+      },
+      "f1": 0.886074969165204,
+      "sources": {
+        "dual-original": 0.9693894808050059,
+        "talpco-weakword": 0.8804799261652053,
+        "contrast-v4": 0.9214814814814815,
+        "syntheticNER": 0.7195154069001843,
+        "tatoeba": 0.9385085041430441,
+        "wiki": 0.8643819175890118,
+        "authored-v3": 0.9250924288699566,
+        "authored-v2": 0.8697506073677426
+      }
+    },
+    {
+      "name": "v10masked",
+      "dir": "../wordseg-v10/work",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "base",
+        "abbr": false
+      },
+      "f1": 0.8850614280482263,
+      "sources": {
+        "dual-original": 0.9552688892611828,
+        "talpco-weakword": 0.9000908265213442,
+        "contrast-v4": 0.9218523878437048,
+        "syntheticNER": 0.711190415498343,
+        "tatoeba": 0.935930735930736,
+        "wiki": 0.8607861180491653,
+        "authored-v3": 0.9103437475530499,
+        "authored-v2": 0.8850283037282842
+      }
+    },
+    {
+      "name": "v10masked",
+      "dir": "../wordseg-v10/work",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "contraction",
+        "abbr": false
+      },
+      "f1": 0.8850614280482263,
+      "sources": {
+        "dual-original": 0.9552688892611828,
+        "talpco-weakword": 0.9000908265213442,
+        "contrast-v4": 0.9218523878437048,
+        "syntheticNER": 0.711190415498343,
+        "tatoeba": 0.935930735930736,
+        "wiki": 0.8607861180491653,
+        "authored-v3": 0.9103437475530499,
+        "authored-v2": 0.8850283037282842
+      }
+    },
+    {
+      "name": "v10masked",
+      "dir": "../wordseg-v10/work",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "punct",
+        "abbr": false
+      },
+      "f1": 0.8850614280482263,
+      "sources": {
+        "dual-original": 0.9552688892611828,
+        "talpco-weakword": 0.9000908265213442,
+        "contrast-v4": 0.9218523878437048,
+        "syntheticNER": 0.711190415498343,
+        "tatoeba": 0.935930735930736,
+        "wiki": 0.8607861180491653,
+        "authored-v3": 0.9103437475530499,
+        "authored-v2": 0.8850283037282842
+      }
+    },
+    {
+      "name": "v5",
+      "dir": "../wordseg-v5-clean",
+      "modelId": "hybrid-dilated-joint-lex",
+      "rule": {
+        "name": "mixed",
+        "abbr": true
+      },
+      "f1": 0.8844800914965274,
+      "sources": {
+        "dual-original": 0.9190444591904446,
+        "talpco-weakword": 0.9284738041002278,
+        "contrast-v4": 0.8117326057298773,
+        "syntheticNER": 0.7692713833157339,
+        "tatoeba": 0.9623865110246433,
+        "wiki": 0.9064997336174747,
+        "authored-v3": 0.9175307066517786,
+        "authored-v2": 0.860901528342039
+      }
+    },
+    {
+      "name": "v8",
+      "dir": "../wordseg-v8/work",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "base",
+        "abbr": false
+      },
+      "f1": 0.8835705922022922,
+      "sources": {
+        "dual-original": 0.9749830966869506,
+        "talpco-weakword": 0.9051959890610757,
+        "contrast-v4": 0.8798842257597684,
+        "syntheticNER": 0.6905252317198765,
+        "tatoeba": 0.9439374185136897,
+        "wiki": 0.87745879851143,
+        "authored-v3": 0.91856,
+        "authored-v2": 0.8780199773655464
+      }
+    },
+    {
+      "name": "v8",
+      "dir": "../wordseg-v8/work",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "contraction",
+        "abbr": false
+      },
+      "f1": 0.8835705922022922,
+      "sources": {
+        "dual-original": 0.9749830966869506,
+        "talpco-weakword": 0.9051959890610757,
+        "contrast-v4": 0.8798842257597684,
+        "syntheticNER": 0.6905252317198765,
+        "tatoeba": 0.9439374185136897,
+        "wiki": 0.87745879851143,
+        "authored-v3": 0.91856,
+        "authored-v2": 0.8780199773655464
+      }
+    },
+    {
+      "name": "v8",
+      "dir": "../wordseg-v8/work",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "punct",
+        "abbr": false
+      },
+      "f1": 0.8835705922022922,
+      "sources": {
+        "dual-original": 0.9749830966869506,
+        "talpco-weakword": 0.9051959890610757,
+        "contrast-v4": 0.8798842257597684,
+        "syntheticNER": 0.6905252317198765,
+        "tatoeba": 0.9439374185136897,
+        "wiki": 0.87745879851143,
+        "authored-v3": 0.91856,
+        "authored-v2": 0.8780199773655464
+      }
+    },
+    {
+      "name": "v9",
+      "dir": "../wordseg-v9/work-cascade",
+      "modelId": "dilated-morphcascade-span",
+      "rule": {
+        "name": "base",
+        "abbr": false
+      },
+      "f1": 0.8826888663320472,
+      "sources": {
+        "dual-original": 0.9693894808050059,
+        "talpco-weakword": 0.8804799261652053,
+        "contrast-v4": 0.9214814814814815,
+        "syntheticNER": 0.6924265842349304,
+        "tatoeba": 0.9385085041430441,
+        "wiki": 0.8643819175890118,
+        "authored-v3": 0.9250924288699566,
+        "authored-v2": 0.8697506073677426
+      }
+    },
+    {
+      "name": "v9",
+      "dir": "../wordseg-v9/work-cascade",
+      "modelId": "dilated-morphcascade-span",
+      "rule": {
+        "name": "contraction",
+        "abbr": false
+      },
+      "f1": 0.8826888663320472,
+      "sources": {
+        "dual-original": 0.9693894808050059,
+        "talpco-weakword": 0.8804799261652053,
+        "contrast-v4": 0.9214814814814815,
+        "syntheticNER": 0.6924265842349304,
+        "tatoeba": 0.9385085041430441,
+        "wiki": 0.8643819175890118,
+        "authored-v3": 0.9250924288699566,
+        "authored-v2": 0.8697506073677426
+      }
+    },
+    {
+      "name": "v9",
+      "dir": "../wordseg-v9/work-cascade",
+      "modelId": "dilated-morphcascade-span",
+      "rule": {
+        "name": "punct",
+        "abbr": false
+      },
+      "f1": 0.8826888663320472,
+      "sources": {
+        "dual-original": 0.9693894808050059,
+        "talpco-weakword": 0.8804799261652053,
+        "contrast-v4": 0.9214814814814815,
+        "syntheticNER": 0.6924265842349304,
+        "tatoeba": 0.9385085041430441,
+        "wiki": 0.8643819175890118,
+        "authored-v3": 0.9250924288699566,
+        "authored-v2": 0.8697506073677426
+      }
+    },
+    {
+      "name": "v6",
+      "dir": "../wordseg-v6-clean/work-maskweak",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "mixed",
+        "abbr": true
+      },
+      "f1": 0.8812755374456893,
+      "sources": {
+        "dual-original": 0.9718428595515091,
+        "talpco-weakword": 0.906764168190128,
+        "contrast-v4": 0.8083916083916084,
+        "syntheticNER": 0.7732760933726858,
+        "tatoeba": 0.9256198347107438,
+        "wiki": 0.8539900417171309,
+        "authored-v3": 0.9245461720599842,
+        "authored-v2": 0.8857735215717247
+      }
+    },
+    {
+      "name": "v5",
+      "dir": "../wordseg-v5-clean",
+      "modelId": "hybrid-dilated-joint-lex",
+      "rule": {
+        "name": "base",
+        "abbr": true
+      },
+      "f1": 0.8809496219773616,
+      "sources": {
+        "dual-original": 0.9190444591904446,
+        "talpco-weakword": 0.9284738041002278,
+        "contrast-v4": 0.8117326057298773,
+        "syntheticNER": 0.7410276271624064,
+        "tatoeba": 0.9623865110246433,
+        "wiki": 0.9064997336174747,
+        "authored-v3": 0.9175307066517786,
+        "authored-v2": 0.860901528342039
+      }
+    },
+    {
+      "name": "v5",
+      "dir": "../wordseg-v5-clean",
+      "modelId": "hybrid-dilated-joint-lex",
+      "rule": {
+        "name": "contraction",
+        "abbr": true
+      },
+      "f1": 0.8809496219773616,
+      "sources": {
+        "dual-original": 0.9190444591904446,
+        "talpco-weakword": 0.9284738041002278,
+        "contrast-v4": 0.8117326057298773,
+        "syntheticNER": 0.7410276271624064,
+        "tatoeba": 0.9623865110246433,
+        "wiki": 0.9064997336174747,
+        "authored-v3": 0.9175307066517786,
+        "authored-v2": 0.860901528342039
+      }
+    },
+    {
+      "name": "v5",
+      "dir": "../wordseg-v5-clean",
+      "modelId": "hybrid-dilated-joint-lex",
+      "rule": {
+        "name": "punct",
+        "abbr": true
+      },
+      "f1": 0.8809496219773616,
+      "sources": {
+        "dual-original": 0.9190444591904446,
+        "talpco-weakword": 0.9284738041002278,
+        "contrast-v4": 0.8117326057298773,
+        "syntheticNER": 0.7410276271624064,
+        "tatoeba": 0.9623865110246433,
+        "wiki": 0.9064997336174747,
+        "authored-v3": 0.9175307066517786,
+        "authored-v2": 0.860901528342039
+      }
+    },
+    {
+      "name": "v5",
+      "dir": "../wordseg-v5-clean",
+      "modelId": "hybrid-dilated-joint-lex",
+      "rule": {
+        "name": "mixed",
+        "abbr": false
+      },
+      "f1": 0.8804826321647055,
+      "sources": {
+        "dual-original": 0.9190444591904446,
+        "talpco-weakword": 0.9249658935879945,
+        "contrast-v4": 0.8117326057298773,
+        "syntheticNER": 0.7432150313152401,
+        "tatoeba": 0.9623865110246433,
+        "wiki": 0.9040843214756258,
+        "authored-v3": 0.9175307066517786,
+        "authored-v2": 0.860901528342039
+      }
+    },
+    {
+      "name": "v10wide",
+      "dir": "../wordseg-v10/work-widehash",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "simple",
+        "abbr": true
+      },
+      "f1": 0.8794010376455601,
+      "sources": {
+        "dual-original": 0.9645437741556041,
+        "talpco-weakword": 0.9222423146473779,
+        "contrast-v4": 0.9139072847682119,
+        "syntheticNER": 0.6370192307692307,
+        "tatoeba": 0.935930735930736,
+        "wiki": 0.8635215946843854,
+        "authored-v3": 0.909689557855127,
+        "authored-v2": 0.8883538083538084
+      }
+    },
+    {
+      "name": "v7",
+      "dir": "../wordseg-v7-clean/work",
+      "modelId": "context-l0.25-m0-t0.9",
+      "rule": {
+        "name": "mixed",
+        "abbr": true
+      },
+      "f1": 0.878299189680046,
+      "sources": {
+        "dual-original": 0.9680473372781065,
+        "talpco-weakword": 0.9049150206706477,
+        "contrast-v4": 0.8100208768267223,
+        "syntheticNER": 0.7590102205486821,
+        "tatoeba": 0.9428197293758184,
+        "wiki": 0.8777522625962447,
+        "authored-v3": 0.9135564652058753,
+        "authored-v2": 0.8502716049382716
+      }
+    },
+    {
+      "name": "v6",
+      "dir": "../wordseg-v6-clean/work-maskweak",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "base",
+        "abbr": true
+      },
+      "f1": 0.8776774108737888,
+      "sources": {
+        "dual-original": 0.9718428595515091,
+        "talpco-weakword": 0.906764168190128,
+        "contrast-v4": 0.8083916083916084,
+        "syntheticNER": 0.7444910807974816,
+        "tatoeba": 0.9256198347107438,
+        "wiki": 0.8539900417171309,
+        "authored-v3": 0.9245461720599842,
+        "authored-v2": 0.8857735215717247
+      }
+    },
+    {
+      "name": "v6",
+      "dir": "../wordseg-v6-clean/work-maskweak",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "contraction",
+        "abbr": true
+      },
+      "f1": 0.8776774108737888,
+      "sources": {
+        "dual-original": 0.9718428595515091,
+        "talpco-weakword": 0.906764168190128,
+        "contrast-v4": 0.8083916083916084,
+        "syntheticNER": 0.7444910807974816,
+        "tatoeba": 0.9256198347107438,
+        "wiki": 0.8539900417171309,
+        "authored-v3": 0.9245461720599842,
+        "authored-v2": 0.8857735215717247
+      }
+    },
+    {
+      "name": "v6",
+      "dir": "../wordseg-v6-clean/work-maskweak",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "punct",
+        "abbr": true
+      },
+      "f1": 0.8776774108737888,
+      "sources": {
+        "dual-original": 0.9718428595515091,
+        "talpco-weakword": 0.906764168190128,
+        "contrast-v4": 0.8083916083916084,
+        "syntheticNER": 0.7444910807974816,
+        "tatoeba": 0.9256198347107438,
+        "wiki": 0.8539900417171309,
+        "authored-v3": 0.9245461720599842,
+        "authored-v2": 0.8857735215717247
+      }
+    },
+    {
+      "name": "v6",
+      "dir": "../wordseg-v6-clean/work-maskweak",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "mixed",
+        "abbr": false
+      },
+      "f1": 0.8771512044454195,
+      "sources": {
+        "dual-original": 0.9718428595515091,
+        "talpco-weakword": 0.9032846715328468,
+        "contrast-v4": 0.8083916083916084,
+        "syntheticNER": 0.7456279809220986,
+        "tatoeba": 0.9256198347107438,
+        "wiki": 0.8521229868228404,
+        "authored-v3": 0.9245461720599842,
+        "authored-v2": 0.8857735215717247
+      }
+    },
+    {
+      "name": "v5",
+      "dir": "../wordseg-v5-clean",
+      "modelId": "hybrid-dilated-joint-lex",
+      "rule": {
+        "name": "base",
+        "abbr": false
+      },
+      "f1": 0.8770624994846634,
+      "sources": {
+        "dual-original": 0.9190444591904446,
+        "talpco-weakword": 0.9249658935879945,
+        "contrast-v4": 0.8117326057298773,
+        "syntheticNER": 0.7158539698749042,
+        "tatoeba": 0.9623865110246433,
+        "wiki": 0.9040843214756258,
+        "authored-v3": 0.9175307066517786,
+        "authored-v2": 0.860901528342039
+      }
+    },
+    {
+      "name": "v5",
+      "dir": "../wordseg-v5-clean",
+      "modelId": "hybrid-dilated-joint-lex",
+      "rule": {
+        "name": "contraction",
+        "abbr": false
+      },
+      "f1": 0.8770624994846634,
+      "sources": {
+        "dual-original": 0.9190444591904446,
+        "talpco-weakword": 0.9249658935879945,
+        "contrast-v4": 0.8117326057298773,
+        "syntheticNER": 0.7158539698749042,
+        "tatoeba": 0.9623865110246433,
+        "wiki": 0.9040843214756258,
+        "authored-v3": 0.9175307066517786,
+        "authored-v2": 0.860901528342039
+      }
+    },
+    {
+      "name": "v5",
+      "dir": "../wordseg-v5-clean",
+      "modelId": "hybrid-dilated-joint-lex",
+      "rule": {
+        "name": "punct",
+        "abbr": false
+      },
+      "f1": 0.8770624994846634,
+      "sources": {
+        "dual-original": 0.9190444591904446,
+        "talpco-weakword": 0.9249658935879945,
+        "contrast-v4": 0.8117326057298773,
+        "syntheticNER": 0.7158539698749042,
+        "tatoeba": 0.9623865110246433,
+        "wiki": 0.9040843214756258,
+        "authored-v3": 0.9175307066517786,
+        "authored-v2": 0.860901528342039
+      }
+    },
+    {
+      "name": "v10masked",
+      "dir": "../wordseg-v10/work",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "simple",
+        "abbr": true
+      },
+      "f1": 0.8760104631569331,
+      "sources": {
+        "dual-original": 0.9552688892611828,
+        "talpco-weakword": 0.9027272727272727,
+        "contrast-v4": 0.9218523878437048,
+        "syntheticNER": 0.6356921610674291,
+        "tatoeba": 0.935930735930736,
+        "wiki": 0.8612402071438056,
+        "authored-v3": 0.9103437475530499,
+        "authored-v2": 0.8850283037282842
+      }
+    },
+    {
+      "name": "v10wide",
+      "dir": "../wordseg-v10/work-widehash",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "simple",
+        "abbr": false
+      },
+      "f1": 0.8757545247209995,
+      "sources": {
+        "dual-original": 0.9645437741556041,
+        "talpco-weakword": 0.9187725631768953,
+        "contrast-v4": 0.9139072847682119,
+        "syntheticNER": 0.6132636082719277,
+        "tatoeba": 0.935930735930736,
+        "wiki": 0.8615748652556856,
+        "authored-v3": 0.909689557855127,
+        "authored-v2": 0.8883538083538084
+      }
+    },
+    {
+      "name": "v7",
+      "dir": "../wordseg-v7-clean/work",
+      "modelId": "context-l0.25-m0-t0.9",
+      "rule": {
+        "name": "base",
+        "abbr": true
+      },
+      "f1": 0.8747324046173772,
+      "sources": {
+        "dual-original": 0.9680473372781065,
+        "talpco-weakword": 0.9049150206706477,
+        "contrast-v4": 0.8100208768267223,
+        "syntheticNER": 0.7304759400473311,
+        "tatoeba": 0.9428197293758184,
+        "wiki": 0.8777522625962447,
+        "authored-v3": 0.9135564652058753,
+        "authored-v2": 0.8502716049382716
+      }
+    },
+    {
+      "name": "v7",
+      "dir": "../wordseg-v7-clean/work",
+      "modelId": "context-l0.25-m0-t0.9",
+      "rule": {
+        "name": "contraction",
+        "abbr": true
+      },
+      "f1": 0.8747324046173772,
+      "sources": {
+        "dual-original": 0.9680473372781065,
+        "talpco-weakword": 0.9049150206706477,
+        "contrast-v4": 0.8100208768267223,
+        "syntheticNER": 0.7304759400473311,
+        "tatoeba": 0.9428197293758184,
+        "wiki": 0.8777522625962447,
+        "authored-v3": 0.9135564652058753,
+        "authored-v2": 0.8502716049382716
+      }
+    },
+    {
+      "name": "v7",
+      "dir": "../wordseg-v7-clean/work",
+      "modelId": "context-l0.25-m0-t0.9",
+      "rule": {
+        "name": "punct",
+        "abbr": true
+      },
+      "f1": 0.8747324046173772,
+      "sources": {
+        "dual-original": 0.9680473372781065,
+        "talpco-weakword": 0.9049150206706477,
+        "contrast-v4": 0.8100208768267223,
+        "syntheticNER": 0.7304759400473311,
+        "tatoeba": 0.9428197293758184,
+        "wiki": 0.8777522625962447,
+        "authored-v3": 0.9135564652058753,
+        "authored-v2": 0.8502716049382716
+      }
+    },
+    {
+      "name": "v8",
+      "dir": "../wordseg-v8/work",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "simple",
+        "abbr": true
+      },
+      "f1": 0.87472220547633,
+      "sources": {
+        "dual-original": 0.9749830966869506,
+        "talpco-weakword": 0.9078467153284672,
+        "contrast-v4": 0.8798842257597684,
+        "syntheticNER": 0.6164581328200193,
+        "tatoeba": 0.9439374185136897,
+        "wiki": 0.8780880773361976,
+        "authored-v3": 0.91856,
+        "authored-v2": 0.8780199773655464
+      }
+    },
+    {
+      "name": "v7",
+      "dir": "../wordseg-v7-clean/work",
+      "modelId": "context-l0.25-m0-t0.9",
+      "rule": {
+        "name": "mixed",
+        "abbr": false
+      },
+      "f1": 0.8742930413525799,
+      "sources": {
+        "dual-original": 0.9680473372781065,
+        "talpco-weakword": 0.901421366345713,
+        "contrast-v4": 0.8100208768267223,
+        "syntheticNER": 0.732589048378522,
+        "tatoeba": 0.9428197293758184,
+        "wiki": 0.8756179024716099,
+        "authored-v3": 0.9135564652058753,
+        "authored-v2": 0.8502716049382716
+      }
+    },
+    {
+      "name": "v6",
+      "dir": "../wordseg-v6-clean/work-maskweak",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "base",
+        "abbr": false
+      },
+      "f1": 0.8736730242699084,
+      "sources": {
+        "dual-original": 0.9718428595515091,
+        "talpco-weakword": 0.9032846715328468,
+        "contrast-v4": 0.8083916083916084,
+        "syntheticNER": 0.7178025395180099,
+        "tatoeba": 0.9256198347107438,
+        "wiki": 0.8521229868228404,
+        "authored-v3": 0.9245461720599842,
+        "authored-v2": 0.8857735215717247
+      }
+    },
+    {
+      "name": "v6",
+      "dir": "../wordseg-v6-clean/work-maskweak",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "contraction",
+        "abbr": false
+      },
+      "f1": 0.8736730242699084,
+      "sources": {
+        "dual-original": 0.9718428595515091,
+        "talpco-weakword": 0.9032846715328468,
+        "contrast-v4": 0.8083916083916084,
+        "syntheticNER": 0.7178025395180099,
+        "tatoeba": 0.9256198347107438,
+        "wiki": 0.8521229868228404,
+        "authored-v3": 0.9245461720599842,
+        "authored-v2": 0.8857735215717247
+      }
+    },
+    {
+      "name": "v6",
+      "dir": "../wordseg-v6-clean/work-maskweak",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "punct",
+        "abbr": false
+      },
+      "f1": 0.8736730242699084,
+      "sources": {
+        "dual-original": 0.9718428595515091,
+        "talpco-weakword": 0.9032846715328468,
+        "contrast-v4": 0.8083916083916084,
+        "syntheticNER": 0.7178025395180099,
+        "tatoeba": 0.9256198347107438,
+        "wiki": 0.8521229868228404,
+        "authored-v3": 0.9245461720599842,
+        "authored-v2": 0.8857735215717247
+      }
+    },
+    {
+      "name": "v9",
+      "dir": "../wordseg-v9/work-cascade",
+      "modelId": "dilated-morphcascade-span",
+      "rule": {
+        "name": "simple",
+        "abbr": true
+      },
+      "f1": 0.8736106782137965,
+      "sources": {
+        "dual-original": 0.9693894808050059,
+        "talpco-weakword": 0.8831408775981524,
+        "contrast-v4": 0.9214814814814815,
+        "syntheticNER": 0.6166426166426167,
+        "tatoeba": 0.9385085041430441,
+        "wiki": 0.864879428802371,
+        "authored-v3": 0.9250924288699566,
+        "authored-v2": 0.8697506073677426
+      }
+    },
+    {
+      "name": "v10masked",
+      "dir": "../wordseg-v10/work",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "simple",
+        "abbr": false
+      },
+      "f1": 0.872473959637309,
+      "sources": {
+        "dual-original": 0.9552688892611828,
+        "talpco-weakword": 0.8992740471869328,
+        "contrast-v4": 0.9218523878437048,
+        "syntheticNER": 0.6127739806740514,
+        "tatoeba": 0.935930735930736,
+        "wiki": 0.8593195849205306,
+        "authored-v3": 0.9103437475530499,
+        "authored-v2": 0.8850283037282842
+      }
+    },
+    {
+      "name": "v8",
+      "dir": "../wordseg-v8/work",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "simple",
+        "abbr": false
+      },
+      "f1": 0.8710609887571846,
+      "sources": {
+        "dual-original": 0.9749830966869506,
+        "talpco-weakword": 0.9043715846994536,
+        "contrast-v4": 0.8798842257597684,
+        "syntheticNER": 0.5927687916270219,
+        "tatoeba": 0.9439374185136897,
+        "wiki": 0.8759628154050465,
+        "authored-v3": 0.91856,
+        "authored-v2": 0.8780199773655464
+      }
+    },
+    {
+      "name": "v7",
+      "dir": "../wordseg-v7-clean/work",
+      "modelId": "context-l0.25-m0-t0.9",
+      "rule": {
+        "name": "base",
+        "abbr": false
+      },
+      "f1": 0.8708400237703023,
+      "sources": {
+        "dual-original": 0.9680473372781065,
+        "talpco-weakword": 0.901421366345713,
+        "contrast-v4": 0.8100208768267223,
+        "syntheticNER": 0.7049649077203015,
+        "tatoeba": 0.9428197293758184,
+        "wiki": 0.8756179024716099,
+        "authored-v3": 0.9135564652058753,
+        "authored-v2": 0.8502716049382716
+      }
+    },
+    {
+      "name": "v7",
+      "dir": "../wordseg-v7-clean/work",
+      "modelId": "context-l0.25-m0-t0.9",
+      "rule": {
+        "name": "contraction",
+        "abbr": false
+      },
+      "f1": 0.8708400237703023,
+      "sources": {
+        "dual-original": 0.9680473372781065,
+        "talpco-weakword": 0.901421366345713,
+        "contrast-v4": 0.8100208768267223,
+        "syntheticNER": 0.7049649077203015,
+        "tatoeba": 0.9428197293758184,
+        "wiki": 0.8756179024716099,
+        "authored-v3": 0.9135564652058753,
+        "authored-v2": 0.8502716049382716
+      }
+    },
+    {
+      "name": "v7",
+      "dir": "../wordseg-v7-clean/work",
+      "modelId": "context-l0.25-m0-t0.9",
+      "rule": {
+        "name": "punct",
+        "abbr": false
+      },
+      "f1": 0.8708400237703023,
+      "sources": {
+        "dual-original": 0.9680473372781065,
+        "talpco-weakword": 0.901421366345713,
+        "contrast-v4": 0.8100208768267223,
+        "syntheticNER": 0.7049649077203015,
+        "tatoeba": 0.9428197293758184,
+        "wiki": 0.8756179024716099,
+        "authored-v3": 0.9135564652058753,
+        "authored-v2": 0.8502716049382716
+      }
+    },
+    {
+      "name": "v9",
+      "dir": "../wordseg-v9/work-cascade",
+      "modelId": "dilated-morphcascade-span",
+      "rule": {
+        "name": "simple",
+        "abbr": false
+      },
+      "f1": 0.8701575972248731,
+      "sources": {
+        "dual-original": 0.9693894808050059,
+        "talpco-weakword": 0.8796680497925311,
+        "contrast-v4": 0.9214814814814815,
+        "syntheticNER": 0.5944788196097096,
+        "tatoeba": 0.9385085041430441,
+        "wiki": 0.8628914057295136,
+        "authored-v3": 0.9250924288699566,
+        "authored-v2": 0.8697506073677426
+      }
+    },
+    {
+      "name": "v5",
+      "dir": "../wordseg-v5-clean",
+      "modelId": "hybrid-dilated-joint-lex",
+      "rule": {
+        "name": "simple",
+        "abbr": true
+      },
+      "f1": 0.8679202845677864,
+      "sources": {
+        "dual-original": 0.9190444591904446,
+        "talpco-weakword": 0.9276285844333182,
+        "contrast-v4": 0.8117326057298773,
+        "syntheticNER": 0.639160505604579,
+        "tatoeba": 0.9623865110246433,
+        "wiki": 0.9049773755656109,
+        "authored-v3": 0.9175307066517786,
+        "authored-v2": 0.860901528342039
+      }
+    },
+    {
+      "name": "v6",
+      "dir": "../wordseg-v6-clean/work-maskweak",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "simple",
+        "abbr": true
+      },
+      "f1": 0.8644320302975936,
+      "sources": {
+        "dual-original": 0.9718428595515091,
+        "talpco-weakword": 0.9059360730593607,
+        "contrast-v4": 0.8083916083916084,
+        "syntheticNER": 0.6408518877057116,
+        "tatoeba": 0.9256198347107438,
+        "wiki": 0.8524942853301062,
+        "authored-v3": 0.9245461720599842,
+        "authored-v2": 0.8857735215717247
+      }
+    },
+    {
+      "name": "v5",
+      "dir": "../wordseg-v5-clean",
+      "modelId": "hybrid-dilated-joint-lex",
+      "rule": {
+        "name": "simple",
+        "abbr": false
+      },
+      "f1": 0.8644059332792523,
+      "sources": {
+        "dual-original": 0.9190444591904446,
+        "talpco-weakword": 0.9241253975465697,
+        "contrast-v4": 0.8117326057298773,
+        "syntheticNER": 0.6169459523247581,
+        "tatoeba": 0.9623865110246433,
+        "wiki": 0.9025803054239073,
+        "authored-v3": 0.9175307066517786,
+        "authored-v2": 0.860901528342039
+      }
+    },
+    {
+      "name": "v7",
+      "dir": "../wordseg-v7-clean/work",
+      "modelId": "context-l0.25-m0-t0.9",
+      "rule": {
+        "name": "simple",
+        "abbr": true
+      },
+      "f1": 0.86159129302329,
+      "sources": {
+        "dual-original": 0.9680473372781065,
+        "talpco-weakword": 0.9040844424047728,
+        "contrast-v4": 0.8100208768267223,
+        "syntheticNER": 0.6276982779529469,
+        "tatoeba": 0.9428197293758184,
+        "wiki": 0.8762316102038061,
+        "authored-v3": 0.9135564652058753,
+        "authored-v2": 0.8502716049382716
+      }
+    },
+    {
+      "name": "v6",
+      "dir": "../wordseg-v6-clean/work-maskweak",
+      "modelId": "dilated-span",
+      "rule": {
+        "name": "simple",
+        "abbr": false
+      },
+      "f1": 0.8608316080021952,
+      "sources": {
+        "dual-original": 0.9718428595515091,
+        "talpco-weakword": 0.902461257976299,
+        "contrast-v4": 0.8083916083916084,
+        "syntheticNER": 0.6173725771715721,
+        "tatoeba": 0.9256198347107438,
+        "wiki": 0.8506450325841203,
+        "authored-v3": 0.9245461720599842,
+        "authored-v2": 0.8857735215717247
+      }
+    },
+    {
+      "name": "v7",
+      "dir": "../wordseg-v7-clean/work",
+      "modelId": "context-l0.25-m0-t0.9",
+      "rule": {
+        "name": "simple",
+        "abbr": false
+      },
+      "f1": 0.8580823389070522,
+      "sources": {
+        "dual-original": 0.9680473372781065,
+        "talpco-weakword": 0.9005955107650023,
+        "contrast-v4": 0.8100208768267223,
+        "syntheticNER": 0.6052315814734821,
+        "tatoeba": 0.9428197293758184,
+        "wiki": 0.8741156053931385,
+        "authored-v3": 0.9135564652058753,
+        "authored-v2": 0.8502716049382716
+      }
+    }
+  ],
+  "selected": {
+    "name": "v11",
+    "dir": "../wordseg-v11/work",
+    "modelId": "hy-v8-q4-v9cascade-q4-lex",
+    "rule": {
+      "name": "mixed",
+      "abbr": true
+    },
+    "f1": 0.9085317595542637,
+    "sources": {
+      "dual-original": 0.9294828744123573,
+      "talpco-weakword": 0.9190672153635117,
+      "contrast-v4": 0.9401459854014599,
+      "syntheticNER": 0.7882384677636903,
+      "tatoeba": 0.9561441597915762,
+      "wiki": 0.9010605450396026,
+      "authored-v3": 0.9475209272376046,
+      "authored-v2": 0.8865939014243062
+    }
+  }
+}

@@ -1,0 +1,1 @@
+V13 selected fulltext-v13-v11-mixed-abbr: independent full-text dev F1 90.85318% (V11 unchanged orthography90.08990%), raw 980,343 B, audit zero exact normalized overlaps in seven sets (V11 ancestor audit separately documented). Exact frozen standalone JS archive. Official score pending.
