@@ -1,0 +1,199 @@
+{
+  "version": 2,
+  "protocol": "All candidates and selection frozen using original dev only. No benchmark data or sealed challenge labels loaded by training, selection, or statistics. Evaluate the fixed four boundary models, two span models and baselines. The wiki source is independent; overlap is audited post-freeze.",
+  "node": "v24.24.0",
+  "development": {
+    "base": {
+      "original": {
+        "f1": 0.8366503465378012,
+        "exact": 0.34625
+      },
+      "newData": {
+        "f1": 0.714546561168594,
+        "exact": 0.06382978723404255
+      },
+      "f1": 0.7755984538531977
+    },
+    "teacher": {
+      "original": {
+        "f1": 0.8041185647425897,
+        "exact": 0.22
+      },
+      "newData": {
+        "f1": 0.7494561993276646,
+        "exact": 0.19148936170212766
+      },
+      "f1": 0.7767873820351272
+    },
+    "results": [
+      {
+        "id": "plain128",
+        "n": 131072,
+        "useStats": false,
+        "hybrid": false,
+        "scale": 0.01782748642868883,
+        "original": {
+          "f1": 0.8535112805846838,
+          "exact": 0.3325
+        },
+        "newData": {
+          "f1": 0.7383991894630193,
+          "exact": 0.13191489361702127
+        },
+        "f1": 0.7959552350238516,
+        "threshold": -0.35,
+        "sha256": "e6211311545c80b58500a981f36aa683bd4d78f42a2aa77df1465b05d1370c65",
+        "gzipBytes": 73966,
+        "ms": 8410
+      },
+      {
+        "id": "cohesion128",
+        "n": 131072,
+        "useStats": true,
+        "hybrid": false,
+        "scale": 0.019218187632523184,
+        "original": {
+          "f1": 0.8581306017925736,
+          "exact": 0.37125
+        },
+        "newData": {
+          "f1": 0.7889331377069797,
+          "exact": 0.1829787234042553
+        },
+        "f1": 0.8235318697497767,
+        "threshold": 0.75,
+        "sha256": "272af347e6bc2b4ce331df28a944a0aed8f1820c13a788a971a79c257b761d3a",
+        "gzipBytes": 65526,
+        "ms": 10468
+      },
+      {
+        "id": "hybrid128",
+        "n": 131072,
+        "useStats": true,
+        "hybrid": true,
+        "scale": 0.020257531188604398,
+        "original": {
+          "f1": 0.8694373401534526,
+          "exact": 0.3875
+        },
+        "newData": {
+          "f1": 0.7666200838490717,
+          "exact": 0.19148936170212766
+        },
+        "f1": 0.8180287120012621,
+        "threshold": 0.75,
+        "sha256": "b1f7a0fddc6ee858d615e807e12c9ab54aff7d31aebd4059d5b2b15ff95d0978",
+        "gzipBytes": 91369,
+        "ms": 13883
+      },
+      {
+        "id": "hybrid256",
+        "n": 262144,
+        "useStats": true,
+        "hybrid": true,
+        "scale": 0.02068803629537267,
+        "original": {
+          "f1": 0.8737752161383285,
+          "exact": 0.3975
+        },
+        "newData": {
+          "f1": 0.7727727727727728,
+          "exact": 0.20851063829787234
+        },
+        "f1": 0.8232739944555507,
+        "threshold": 0.75,
+        "sha256": "bacac5e54b07a970c2a8026a09f06fba2ead29c2c755039a0cff47c51dc4139d",
+        "gzipBytes": 167140,
+        "ms": 14648
+      }
+    ],
+    "selectedBoundary": "cohesion128",
+    "span": {
+      "lambda": 0.35,
+      "bias": 0,
+      "prune": -2.5,
+      "original": {
+        "f1": 0.8629261812891391,
+        "exact": 0.37875
+      },
+      "newData": {
+        "f1": 0.7782990006118703,
+        "exact": 0.17446808510638298
+      },
+      "f1": 0.8206125909505047,
+      "sha256": "f4fc09267aa18e300fc12b95f0f0b4c23fec298665c48564354fbf9e18d05485",
+      "scale": 0.04432635044488381,
+      "base": "cohesion128",
+      "n": 131072,
+      "gzipBytes": 49679
+    },
+    "selected": "cohesion128",
+    "structured": {
+      "lambda": 0.35,
+      "bias": -0.25,
+      "prune": -2.5,
+      "f1": 0.8232024690985112,
+      "original": {
+        "f1": 0.866248495216372,
+        "exact": 0.3875
+      },
+      "newData": {
+        "f1": 0.7801564429806505,
+        "exact": 0.17446808510638298
+      },
+      "base": "cohesion128",
+      "n": 131072,
+      "scale": 0.04432635044488381,
+      "sha256": "9f000d974edff1c5d059a021667c14fae0ce7ffd4ff603bce919f29cb43d81d7",
+      "gzipBytes": 49684,
+      "trainRuns": 13924,
+      "reachableRuns": 13924,
+      "updatedRuns": 32
+    }
+  },
+  "files": {
+    "freeze.mjs": "1d24068bb140a87a990b87db1f45b2f8f29b888b01cb1fb536bef6b94c313904",
+    "repro-benchmark.sh": "b69478fd03a71661c9db2730c16d2fa74c9a312a55679395be3d014c071b27fd",
+    "model.mjs": "8dfaecdb4e6179ae70ea7aa679b51dced05086933aa513ae4b1bb0b7049abb47",
+    "predict.mjs": "576252f4706177fd87bce5022615ae81d841e7df672d12bb2c996f789e166c36",
+    "score.py": "f77ba2e6044e823f1f2888ebf21e931a5e5a93af967d9606dc620a021481ed73",
+    "evaluate.mjs": "bf681e8450f896ea3d85ab807fd543ca8914021f7126094950529eebf9e88665",
+    "demo.mjs": "e800d709f6cbf5d280d325743e4110e5a04c41d7250e4a066e392c32bf3a49be",
+    "test.mjs": "222e9cb1db3faecb5a801037fe22467de0dc58489f44de6af0db5ec794c9a67e",
+    "pack.mjs": "553c3218cf4354a6071decbc468d9a6ae3b37fa06fe6f2112bcb7093617d97f7",
+    "inference.mjs": "e6ea95253d9a1dfc560d89e28a1c806fc12c10e524f4e2acc47f9880323b1ca4",
+    "node-loader.mjs": "734b19599a125084d63280952d54d9809ef46ccd011ea807183455a8fecc1739",
+    "runtime.mjs": "79fffb8e2234e4c668625fd6ae16754e6dfa032ff09103bcdb6dd5a12caf7c0d",
+    "v1-runtime.mjs": "31e0006ef5ced805abed42c9406d6f5665b590304fb83a64b7fe0c57b8864b83",
+    "prep.mjs": "6a40db186931b419da2991c4266ebc34cd403c127496b7c586b0743305fa2f3a",
+    "train.mjs": "cb3236eb283017b435fa577ec8279df86b6ae1d8c0eb7e4ba5a0452897f50fdb",
+    "structured.mjs": "c933c51eb4fda8031023a2d6aad8826b77da71eb8f73ceeeae2c745cd304a362",
+    "create_data.py": "5d4c32dc9ff8c581899d33ef487c43d27ac4eaffc1653bee830ef7602011df33",
+    "fetch_wiki.py": "62c52ab6116ee4fe4f970392f7479faf9889fa8ac96866a12b6402053b597dcd",
+    "seal.py": "0cdabe70b73ae1cbe1e9ed6f4a6617dd5a8228c2a060693a3b74239482e6c946",
+    "data/dev-manual.txt": "6ea39f0b17ddf722a8104f6d0c1790ae862c4a56cde7c8918d1c01c1deda0be7",
+    "data/sealed.jsonl": "07e6022168a58647de60a17087ac53073a4be8a40ffc92779678a5e9161d6c26",
+    "models/results-dev.json": "5b30ede26fda2cefe2fe1191a197b22a85345bdf146a5fa87758aafe3392d762",
+    "models/stats.bin": "55b357b5bb93726814183a2e786477b455dbddf69cf89b6e00aac5df0b74cc1b",
+    "models/v1-grammar-32.bin": "98485135bcd02ca13b70989a3b5c212941fbf7d9151850cf060fae8bb8dbec58",
+    "models/span128.bin": "f4fc09267aa18e300fc12b95f0f0b4c23fec298665c48564354fbf9e18d05485",
+    "models/structured128.bin": "9f000d974edff1c5d059a021667c14fae0ce7ffd4ff603bce919f29cb43d81d7",
+    "models/plain128.bin": "e6211311545c80b58500a981f36aa683bd4d78f42a2aa77df1465b05d1370c65",
+    "models/cohesion128.bin": "272af347e6bc2b4ce331df28a944a0aed8f1820c13a788a971a79c257b761d3a",
+    "models/hybrid128.bin": "b1f7a0fddc6ee858d615e807e12c9ab54aff7d31aebd4059d5b2b15ff95d0978",
+    "models/hybrid256.bin": "bacac5e54b07a970c2a8026a09f06fba2ead29c2c755039a0cff47c51dc4139d",
+    "payank/dist/context.js": "3b53ffa01f7a68db925e7e143bbaaa0cb884cc47e6966326f8aa206bb0d9f030",
+    "payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+    "payank/dist/lexicon.js": "0a78afc259d6a4d4811b845027f71ad5a79d22f0962d4a54600520bd516cf9f6",
+    "payank/dist/phonology.js": "cd86cff9d2cdbe07950b0b88fb3ed716bf28e966bfc0efcc80a3c7d7b990aecc"
+  },
+  "trainFiles": {
+    "data/train-v1.jsonl": "e37aed6a89ec8c7b891e04400da8a4ecb4ccfec45464c370d15dd142b483b42c",
+    "data/train-new.jsonl": "896007f85a91e88690125a0b2bf4135016f7e82f3e8b31cf7f246e11edd7340c",
+    "data/dev-v1.jsonl": "65ae1f9b9919d21569ed7e802f43a81d991afc692ee17e93bdfe384e4f0ed123",
+    "data/dev-new.jsonl": "f1d9abe8a5d1bc5f7cc4dfb452f4009641773df200066e590ec9a98796f587ba",
+    "data/wiki.jsonl": "a83cf51dabfb16ec05e0dfc83c575402b5ced180a42abb865a2677270e16f88f",
+    "data/wiki-pseudo.jsonl": "4bd0e2a7c061fcdf5a60ff625cd80c4c0b7e303bcefc4923cf52de29a7dfa5d5",
+    "data/wiki-source.json": "7f4633cbac88aa9723e3cb574fd717fa6ca2b07f8401a349c646e99a09da06d9"
+  }
+}

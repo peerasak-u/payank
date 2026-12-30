@@ -1,0 +1,93 @@
+{
+  "status": "REJECTED: entire ThaiNER source removed before corrective fit; no contaminated weights shipped",
+  "source": "pythainlp/thainer-corpus-v2.2",
+  "reason": "Exact normalized overlap with benchmark BEST",
+  "train_overlap": 74,
+  "dev_overlap": 4,
+  "all_source_audit": {
+    "tud": {
+      "train:ThaiNER": 0,
+      "train:syntheticNER": 0,
+      "train:tatoeba": 0,
+      "train:wiki": 0,
+      "train:authored": 0,
+      "dev:ThaiNER": 0,
+      "dev:syntheticNER": 0,
+      "dev:tatoeba": 0,
+      "dev:wiki": 0,
+      "dev:authored": 0
+    },
+    "pud": {
+      "train:ThaiNER": 0,
+      "train:syntheticNER": 0,
+      "train:tatoeba": 0,
+      "train:wiki": 0,
+      "train:authored": 0,
+      "dev:ThaiNER": 0,
+      "dev:syntheticNER": 0,
+      "dev:tatoeba": 0,
+      "dev:wiki": 0,
+      "dev:authored": 0
+    },
+    "ws160": {
+      "train:ThaiNER": 0,
+      "train:syntheticNER": 0,
+      "train:tatoeba": 0,
+      "train:wiki": 0,
+      "train:authored": 0,
+      "dev:ThaiNER": 0,
+      "dev:syntheticNER": 0,
+      "dev:tatoeba": 0,
+      "dev:wiki": 0,
+      "dev:authored": 0
+    },
+    "vistec": {
+      "train:ThaiNER": 0,
+      "train:syntheticNER": 0,
+      "train:tatoeba": 0,
+      "train:wiki": 0,
+      "train:authored": 0,
+      "dev:ThaiNER": 0,
+      "dev:syntheticNER": 0,
+      "dev:tatoeba": 0,
+      "dev:wiki": 0,
+      "dev:authored": 0
+    },
+    "bestdd": {
+      "train:ThaiNER": 74,
+      "train:syntheticNER": 0,
+      "train:tatoeba": 0,
+      "train:wiki": 0,
+      "train:authored": 0,
+      "dev:ThaiNER": 4,
+      "dev:syntheticNER": 0,
+      "dev:tatoeba": 0,
+      "dev:wiki": 0,
+      "dev:authored": 0
+    },
+    "orchidndd": {
+      "train:ThaiNER": 0,
+      "train:syntheticNER": 0,
+      "train:tatoeba": 0,
+      "train:wiki": 0,
+      "train:authored": 0,
+      "dev:ThaiNER": 0,
+      "dev:syntheticNER": 0,
+      "dev:tatoeba": 0,
+      "dev:wiki": 0,
+      "dev:authored": 0
+    },
+    "khm": {
+      "train:ThaiNER": 0,
+      "train:syntheticNER": 0,
+      "train:tatoeba": 0,
+      "train:wiki": 0,
+      "train:authored": 0,
+      "dev:ThaiNER": 0,
+      "dev:syntheticNER": 0,
+      "dev:tatoeba": 0,
+      "dev:wiki": 0,
+      "dev:authored": 0
+    }
+  }
+}

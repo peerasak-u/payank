@@ -1,0 +1,72 @@
+{
+  "tud": {
+    "train:syntheticNER": 0,
+    "train:tatoeba": 0,
+    "train:wiki": 0,
+    "train:authored": 0,
+    "dev:syntheticNER": 0,
+    "dev:tatoeba": 0,
+    "dev:wiki": 0,
+    "dev:authored": 0
+  },
+  "pud": {
+    "train:syntheticNER": 0,
+    "train:tatoeba": 0,
+    "train:wiki": 0,
+    "train:authored": 0,
+    "dev:syntheticNER": 0,
+    "dev:tatoeba": 0,
+    "dev:wiki": 0,
+    "dev:authored": 0
+  },
+  "ws160": {
+    "train:syntheticNER": 0,
+    "train:tatoeba": 0,
+    "train:wiki": 0,
+    "train:authored": 0,
+    "dev:syntheticNER": 0,
+    "dev:tatoeba": 0,
+    "dev:wiki": 0,
+    "dev:authored": 0
+  },
+  "vistec": {
+    "train:syntheticNER": 0,
+    "train:tatoeba": 0,
+    "train:wiki": 0,
+    "train:authored": 0,
+    "dev:syntheticNER": 0,
+    "dev:tatoeba": 0,
+    "dev:wiki": 0,
+    "dev:authored": 0
+  },
+  "bestdd": {
+    "train:syntheticNER": 0,
+    "train:tatoeba": 0,
+    "train:wiki": 0,
+    "train:authored": 0,
+    "dev:syntheticNER": 0,
+    "dev:tatoeba": 0,
+    "dev:wiki": 0,
+    "dev:authored": 0
+  },
+  "orchidndd": {
+    "train:syntheticNER": 0,
+    "train:tatoeba": 0,
+    "train:wiki": 0,
+    "train:authored": 0,
+    "dev:syntheticNER": 0,
+    "dev:tatoeba": 0,
+    "dev:wiki": 0,
+    "dev:authored": 0
+  },
+  "khm": {
+    "train:syntheticNER": 0,
+    "train:tatoeba": 0,
+    "train:wiki": 0,
+    "train:authored": 0,
+    "dev:syntheticNER": 0,
+    "dev:tatoeba": 0,
+    "dev:wiki": 0,
+    "dev:authored": 0
+  }
+}

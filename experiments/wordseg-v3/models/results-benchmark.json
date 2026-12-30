@@ -1,0 +1,282 @@
+{
+  "resid128": {
+    "sets": {
+      "tud": {
+        "lines": 363,
+        "word_f1": 80.73,
+        "boundary_f1": 91.37,
+        "clean_lines": 363,
+        "clean_word_f1": 80.73
+      },
+      "pud": {
+        "lines": 1000,
+        "word_f1": 76.04,
+        "boundary_f1": 89.31,
+        "clean_lines": 1000,
+        "clean_word_f1": 76.04
+      },
+      "ws160": {
+        "lines": 160,
+        "word_f1": 75.93,
+        "boundary_f1": 86.67,
+        "clean_lines": 160,
+        "clean_word_f1": 75.93
+      },
+      "vistec": {
+        "lines": 10000,
+        "word_f1": 75.91,
+        "boundary_f1": 87.59,
+        "clean_lines": 10000,
+        "clean_word_f1": 75.91
+      },
+      "bestdd": {
+        "lines": 13072,
+        "word_f1": 79.42,
+        "boundary_f1": 90.09,
+        "clean_lines": 13072,
+        "clean_word_f1": 79.42
+      },
+      "orchidndd": {
+        "lines": 1747,
+        "word_f1": 74.96,
+        "boundary_f1": 86.32,
+        "clean_lines": 1747,
+        "clean_word_f1": 74.96
+      },
+      "khm": {
+        "lines": 13731,
+        "word_f1": 78.33,
+        "boundary_f1": 89.81,
+        "clean_lines": 13731,
+        "clean_word_f1": 78.33
+      }
+    },
+    "avg_word_f1": 77.33,
+    "avg_boundary_f1": 88.74,
+    "avg_clean_word_f1": 77.33
+  },
+  "left128": {
+    "sets": {
+      "tud": {
+        "lines": 363,
+        "word_f1": 80.89,
+        "boundary_f1": 91.41,
+        "clean_lines": 363,
+        "clean_word_f1": 80.89
+      },
+      "pud": {
+        "lines": 1000,
+        "word_f1": 75.7,
+        "boundary_f1": 89.11,
+        "clean_lines": 1000,
+        "clean_word_f1": 75.7
+      },
+      "ws160": {
+        "lines": 160,
+        "word_f1": 76.19,
+        "boundary_f1": 86.77,
+        "clean_lines": 160,
+        "clean_word_f1": 76.19
+      },
+      "vistec": {
+        "lines": 10000,
+        "word_f1": 75.9,
+        "boundary_f1": 87.62,
+        "clean_lines": 10000,
+        "clean_word_f1": 75.9
+      },
+      "bestdd": {
+        "lines": 13072,
+        "word_f1": 79.48,
+        "boundary_f1": 90.1,
+        "clean_lines": 13072,
+        "clean_word_f1": 79.48
+      },
+      "orchidndd": {
+        "lines": 1747,
+        "word_f1": 74.76,
+        "boundary_f1": 86.21,
+        "clean_lines": 1747,
+        "clean_word_f1": 74.76
+      },
+      "khm": {
+        "lines": 13731,
+        "word_f1": 78.61,
+        "boundary_f1": 89.93,
+        "clean_lines": 13731,
+        "clean_word_f1": 78.61
+      }
+    },
+    "avg_word_f1": 77.36,
+    "avg_boundary_f1": 88.74,
+    "avg_clean_word_f1": 77.36
+  },
+  "bi128": {
+    "sets": {
+      "tud": {
+        "lines": 363,
+        "word_f1": 81.02,
+        "boundary_f1": 91.45,
+        "clean_lines": 363,
+        "clean_word_f1": 81.02
+      },
+      "pud": {
+        "lines": 1000,
+        "word_f1": 75.67,
+        "boundary_f1": 89.04,
+        "clean_lines": 1000,
+        "clean_word_f1": 75.67
+      },
+      "ws160": {
+        "lines": 160,
+        "word_f1": 76.54,
+        "boundary_f1": 86.91,
+        "clean_lines": 160,
+        "clean_word_f1": 76.54
+      },
+      "vistec": {
+        "lines": 10000,
+        "word_f1": 75.81,
+        "boundary_f1": 87.55,
+        "clean_lines": 10000,
+        "clean_word_f1": 75.81
+      },
+      "bestdd": {
+        "lines": 13072,
+        "word_f1": 79.46,
+        "boundary_f1": 90.07,
+        "clean_lines": 13072,
+        "clean_word_f1": 79.46
+      },
+      "orchidndd": {
+        "lines": 1747,
+        "word_f1": 74.43,
+        "boundary_f1": 86.04,
+        "clean_lines": 1747,
+        "clean_word_f1": 74.43
+      },
+      "khm": {
+        "lines": 13731,
+        "word_f1": 78.78,
+        "boundary_f1": 90.01,
+        "clean_lines": 13731,
+        "clean_word_f1": 78.78
+      }
+    },
+    "avg_word_f1": 77.39,
+    "avg_boundary_f1": 88.72,
+    "avg_clean_word_f1": 77.39
+  },
+  "bi256": {
+    "sets": {
+      "tud": {
+        "lines": 363,
+        "word_f1": 81.1,
+        "boundary_f1": 91.47,
+        "clean_lines": 363,
+        "clean_word_f1": 81.1
+      },
+      "pud": {
+        "lines": 1000,
+        "word_f1": 75.67,
+        "boundary_f1": 88.98,
+        "clean_lines": 1000,
+        "clean_word_f1": 75.67
+      },
+      "ws160": {
+        "lines": 160,
+        "word_f1": 76.39,
+        "boundary_f1": 86.93,
+        "clean_lines": 160,
+        "clean_word_f1": 76.39
+      },
+      "vistec": {
+        "lines": 10000,
+        "word_f1": 76.16,
+        "boundary_f1": 87.67,
+        "clean_lines": 10000,
+        "clean_word_f1": 76.16
+      },
+      "bestdd": {
+        "lines": 13072,
+        "word_f1": 79.74,
+        "boundary_f1": 90.2,
+        "clean_lines": 13072,
+        "clean_word_f1": 79.74
+      },
+      "orchidndd": {
+        "lines": 1747,
+        "word_f1": 74.38,
+        "boundary_f1": 85.98,
+        "clean_lines": 1747,
+        "clean_word_f1": 74.38
+      },
+      "khm": {
+        "lines": 13731,
+        "word_f1": 79.23,
+        "boundary_f1": 90.22,
+        "clean_lines": 13731,
+        "clean_word_f1": 79.23
+      }
+    },
+    "avg_word_f1": 77.52,
+    "avg_boundary_f1": 88.78,
+    "avg_clean_word_f1": 77.52
+  },
+  "gap": {
+    "sets": {
+      "tud": {
+        "lines": 363,
+        "word_f1": 81.84,
+        "boundary_f1": 91.85,
+        "clean_lines": 363,
+        "clean_word_f1": 81.84
+      },
+      "pud": {
+        "lines": 1000,
+        "word_f1": 76.15,
+        "boundary_f1": 89.24,
+        "clean_lines": 1000,
+        "clean_word_f1": 76.15
+      },
+      "ws160": {
+        "lines": 160,
+        "word_f1": 77.14,
+        "boundary_f1": 87.33,
+        "clean_lines": 160,
+        "clean_word_f1": 77.14
+      },
+      "vistec": {
+        "lines": 10000,
+        "word_f1": 76.55,
+        "boundary_f1": 87.88,
+        "clean_lines": 10000,
+        "clean_word_f1": 76.55
+      },
+      "bestdd": {
+        "lines": 13072,
+        "word_f1": 80.2,
+        "boundary_f1": 90.42,
+        "clean_lines": 13072,
+        "clean_word_f1": 80.2
+      },
+      "orchidndd": {
+        "lines": 1747,
+        "word_f1": 74.62,
+        "boundary_f1": 86.11,
+        "clean_lines": 1747,
+        "clean_word_f1": 74.62
+      },
+      "khm": {
+        "lines": 13731,
+        "word_f1": 80.24,
+        "boundary_f1": 90.71,
+        "clean_lines": 13731,
+        "clean_word_f1": 80.24
+      }
+    },
+    "avg_word_f1": 78.11,
+    "avg_boundary_f1": 89.08,
+    "avg_clean_word_f1": 78.11
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "version": 3,
+  "protocol": "Frozen V2 hybrid256 first pass; independent new trained residuals, no test or sealed diagnostic data loaded by training; equal weight no-anchor / left / both ablations; larger both and joint gap trial. Select using held-out source dev only. Evaluate fixed trials post-freeze. The prior V2 results are historical reference, not tuning labels. A rejected preliminary post-freeze audit found exact overlap from ThaiNER. This corrective rerun excludes the entire ThaiNER source, on independent remaining sources, with unchanged architecture/optimizer/grid and no use of benchmark examples or scores in fitting/selection. Both diagnostic probes are repeats of the preregistered trial, not newly sealed tests.",
+  "node": "v24.24.0",
+  "dev": {
+    "original": {
+      "sources": {
+        "syntheticNER": {
+          "f1": 0.614846288427893,
+          "n": 180,
+          "exact": 0.08333333333333333
+        },
+        "tatoeba": {
+          "f1": 0.9339092872570195,
+          "n": 180,
+          "exact": 0.7388888888888889
+        },
+        "wiki": {
+          "f1": 0.8776048536006331,
+          "n": 180,
+          "exact": 0.29444444444444445
+        },
+        "authored": {
+          "f1": 0.8578366100101825,
+          "n": 647,
+          "exact": 0.34775888717156106
+        }
+      },
+      "f1": 0.8210492598239321
+    },
+    "intl": {
+      "sources": {
+        "syntheticNER": {
+          "f1": 0.4333672431332655,
+          "n": 180,
+          "exact": 0.03333333333333333
+        },
+        "tatoeba": {
+          "f1": 1,
+          "n": 180,
+          "exact": 1
+        },
+        "wiki": {
+          "f1": 1,
+          "n": 180,
+          "exact": 1
+        },
+        "authored": {
+          "f1": 0.818140243902439,
+          "n": 647,
+          "exact": 0.1375579598145286
+        }
+      },
+      "f1": 0.8128768717589261
+    },
+    "results": [
+      {
+        "id": "resid128",
+        "mode": "none",
+        "n": 131072,
+        "scale": 0.021703186936265842,
+        "sources": {
+          "syntheticNER": {
+            "f1": 0.7519872813990461,
+            "n": 180,
+            "exact": 0.15
+          },
+          "tatoeba": {
+            "f1": 0.9437418229393807,
+            "n": 180,
+            "exact": 0.8
+          },
+          "wiki": {
+            "f1": 0.890479978785468,
+            "n": 180,
+            "exact": 0.3388888888888889
+          },
+          "authored": {
+            "f1": 0.9113782051282051,
+            "n": 647,
+            "exact": 0.47913446676970634
+          }
+        },
+        "f1": 0.8743968220630249,
+        "threshold": 0,
+        "sha256": "b2fdae415b8c296a06414693600552c5de9d698eae09f2ec3b5b1eb22a8cce06",
+        "gzip": 87572,
+        "ms": 6618
+      },
+      {
+        "id": "left128",
+        "mode": "left",
+        "n": 131072,
+        "scale": 0.015404796037148304,
+        "sources": {
+          "syntheticNER": {
+            "f1": 0.7506603275224512,
+            "n": 180,
+            "exact": 0.15
+          },
+          "tatoeba": {
+            "f1": 0.9411251635412123,
+            "n": 180,
+            "exact": 0.7833333333333333
+          },
+          "wiki": {
+            "f1": 0.8960317460317461,
+            "n": 180,
+            "exact": 0.3277777777777778
+          },
+          "authored": {
+            "f1": 0.91851138915624,
+            "n": 647,
+            "exact": 0.5301391035548686
+          }
+        },
+        "f1": 0.8765821565629124,
+        "threshold": 0,
+        "sha256": "37af04edd5b90f17fa6b0ff69471cc580b9c19e3e0d0c36cb83ae8e80ee37dc2",
+        "gzip": 94921,
+        "ms": 6351
+      },
+      {
+        "id": "bi128",
+        "mode": "both",
+        "n": 131072,
+        "scale": 0.017345796419879583,
+        "sources": {
+          "syntheticNER": {
+            "f1": 0.7519747235387045,
+            "n": 180,
+            "exact": 0.14444444444444443
+          },
+          "tatoeba": {
+            "f1": 0.9486062717770035,
+            "n": 180,
+            "exact": 0.8166666666666667
+          },
+          "wiki": {
+            "f1": 0.895298301066772,
+            "n": 180,
+            "exact": 0.3388888888888889
+          },
+          "authored": {
+            "f1": 0.9214131218457101,
+            "n": 647,
+            "exact": 0.5486862442040186
+          }
+        },
+        "f1": 0.8793231045570475,
+        "threshold": -0.3,
+        "sha256": "cebb41b1793477cefb66d6f5264013fc38fba0ddb07a83ccabac89207523ae43",
+        "gzip": 92745,
+        "ms": 7799
+      },
+      {
+        "id": "bi256",
+        "mode": "both",
+        "n": 262144,
+        "scale": 0.01662850192212683,
+        "sources": {
+          "syntheticNER": {
+            "f1": 0.7555205047318612,
+            "n": 180,
+            "exact": 0.15555555555555556
+          },
+          "tatoeba": {
+            "f1": 0.9495213228894691,
+            "n": 180,
+            "exact": 0.8166666666666667
+          },
+          "wiki": {
+            "f1": 0.905556285301458,
+            "n": 180,
+            "exact": 0.38333333333333336
+          },
+          "authored": {
+            "f1": 0.9126710958136557,
+            "n": 647,
+            "exact": 0.4868624420401855
+          }
+        },
+        "f1": 0.8808173021841109,
+        "threshold": -0.3,
+        "sha256": "9c17ff7f00b26d6a516bc3c730c0ec2e9bc09b57b8af1ba6efe79ea548aef35d",
+        "gzip": 173512,
+        "ms": 8982
+      }
+    ],
+    "span": {
+      "id": "gap",
+      "base": "bi256",
+      "n": 65536,
+      "scale": 0.032152232222669705,
+      "sources": {
+        "syntheticNER": {
+          "f1": 0.7437973361190912,
+          "n": 180,
+          "exact": 0.12777777777777777
+        },
+        "tatoeba": {
+          "f1": 0.9613882863340564,
+          "n": 180,
+          "exact": 0.85
+        },
+        "wiki": {
+          "f1": 0.9051611212994498,
+          "n": 180,
+          "exact": 0.38333333333333336
+        },
+        "authored": {
+          "f1": 0.9121519189340141,
+          "n": 647,
+          "exact": 0.4806800618238022
+        }
+      },
+      "f1": 0.8806246656716528,
+      "lambda": 0.12,
+      "bias": -0.2,
+      "prune": -2.5,
+      "sha256": "8836a555fe169b6f7d625770533375fd571de66cc94238aed245c8db7424efb4",
+      "gzip": 31864
+    },
+    "bestBi": "bi256",
+    "selected": "bi256"
+  },
+  "files": {
+    "runtime.mjs": "b1b04a10f3c05b5f3748c64c91d237416e16f2b8f47f29b776e6512e32fcccf7",
+    "train.mjs": "1009c877e64cb6a034575db06732f88f265f5e41836e8ba7d313a6426608636e",
+    "model.mjs": "78ba8dcda6a93344d39e8741ba8b6f6b208786284ab749bafe4b541724a92eea",
+    "freeze.mjs": "1177a4e16b7964c8abad77e36148054a528aa86c9ba0b79f7659af76aab0305d",
+    "predict.mjs": "6bc6f31d8544c59a4f7ea286f68a624c6d05f24dc2455801f8d39cf062dca137",
+    "diagnostic.mjs": "8c0bd9c210dadc8bb335f82e1a068ebaeb6c5c3ff95811d17e9cf807b4afde31",
+    "score.py": "493d2fb52c1ded0a237a3f76e25561b1ef8e74b8559b7e92b5bcd789768ced65",
+    "audit.py": "86e2d092965e2926256c1c7543ebb7a2f437d62d5e3edfcb7354ff5556616ffc",
+    "pack.mjs": "e526157af9231b05fca508c6aa996bcd8603be13de4f4d1cb40f56574a490655",
+    "inference.mjs": "bbd818808766a4cfef82b25abd791157383339029e896f086e421ea0acabd2d1",
+    "node-loader.mjs": "9461cfaa8637145fc834b95053e0698baf2b5ad318719f16327769a699e59f21",
+    "test.mjs": "57258e059e012e3a35db04aa120e2f666e97be938877dce7cb44df6ebdd1fd92",
+    "demo.mjs": "178b89d0528d36ddea53734754e12759ca602d71ddf6d95438bde0e5e05e5d76",
+    "fetch.py": "ee315b0cceda30581f3bcdead023b0a307b7f570d640f9e260ab3b1f4757a46b",
+    "prep.py": "96ce78695482d2a6f5b891c7c052a871cef9a73f15086841776042ce640bc642",
+    "labels.mjs": "c83091833441640bc2049d75c20c2b9516f2d8ee08edae75859c40c0cdd4b00e",
+    "authored.py": "54f76ab3afb960b4444d8074cedbd99a4d872904a67d56ea0fb2fcbfb63393c8",
+    "seal.py": "b4cab50f4182311bf8de7119fb385aa289e3bb1b66edc66ee3a6f6e0b327457c",
+    "seal_right.py": "2555de5c377812ef14df4584eb496851cfd99df6322aeccae3425f6a1e89250a",
+    "repro-benchmark.sh": "eccda2e3bcdd5f5615d5b1b4d5245d47149d54f14cdd32ee2792beebb40fd2c3",
+    "data/sealed-v3.jsonl": "ee5c048947e880a6b4a291d5cea09aa6dce7446b4834d4f39489681c9ca8b3da",
+    "data/sealed-right.jsonl": "f5eaa08da354b4357d96fd7ea4f8bf7346872f8e718cb67b713a813b34d39f09",
+    "data/sources.json": "134b625a2ab0f394720786fc2e2e79692a43e7e66d62f2e28df5fdd42f1968d1",
+    "base/hybrid256.bin": "bacac5e54b07a970c2a8026a09f06fba2ead29c2c755039a0cff47c51dc4139d",
+    "base/stats.bin": "55b357b5bb93726814183a2e786477b455dbddf69cf89b6e00aac5df0b74cc1b",
+    "base/v2-frozen.json": "10cb7e8001a3b0927c18cb17b203910fc01ceb13728f6d2e43b12d1f24961e55",
+    "base/runtime.mjs": "79fffb8e2234e4c668625fd6ae16754e6dfa032ff09103bcdb6dd5a12caf7c0d",
+    "base/v1-runtime.mjs": "31e0006ef5ced805abed42c9406d6f5665b590304fb83a64b7fe0c57b8864b83",
+    "base/payank/dist/context.js": "3b53ffa01f7a68db925e7e143bbaaa0cb884cc47e6966326f8aa206bb0d9f030",
+    "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+    "base/payank/dist/lexicon.js": "0a78afc259d6a4d4811b845027f71ad5a79d22f0962d4a54600520bd516cf9f6",
+    "base/payank/dist/phonology.js": "cd86cff9d2cdbe07950b0b88fb3ed716bf28e966bfc0efcc80a3c7d7b990aecc",
+    "models/dev.json": "5a731898a5336e66c3c198bb67ab3de680265e298bb1a8f120b5395cfcb2fbc5",
+    "models/gap64.bin": "8836a555fe169b6f7d625770533375fd571de66cc94238aed245c8db7424efb4",
+    "models/resid128.bin": "b2fdae415b8c296a06414693600552c5de9d698eae09f2ec3b5b1eb22a8cce06",
+    "models/left128.bin": "37af04edd5b90f17fa6b0ff69471cc580b9c19e3e0d0c36cb83ae8e80ee37dc2",
+    "models/bi128.bin": "cebb41b1793477cefb66d6f5264013fc38fba0ddb07a83ccabac89207523ae43",
+    "models/bi256.bin": "9c17ff7f00b26d6a516bc3c730c0ec2e9bc09b57b8af1ba6efe79ea548aef35d"
+  },
+  "sourceFiles": {
+    "data/train-raw.jsonl": "c84829d0a9201a17c33dc8b503f9ced06ec5799bbfa0b95cbc727b2262189bc1",
+    "data/dev-raw.jsonl": "211586a16e1f065c27b0316bf2f6c8534127c2b5e7f712f1e23c568981a76777",
+    "data/train.jsonl": "74bed0de6df2abea8ea87e1c63ab89fb072b799baaa917571ff5d64e2f13a75c",
+    "data/dev.jsonl": "d9f6788c9ebf0e57ef7cd3aa044e54b64dc97d786fabb4b994e6753b91368184",
+    "data/authored-train.jsonl": "e19f65e0986359e511f78bfdf8f0551bb5960add6e0fec0d997b9549271fde89",
+    "data/authored-dev.jsonl": "8f5667049807223d30b0536cd44faaec6742aa3d568ef6617535585cc10e19ac",
+    "data/wiki.jsonl": "b52d9af5ec9c5121ca9aa541ede2e482324e15bf1a77fbc81bf9329e1b6b4dd6",
+    "data/openner.jsonl": "43d2018cd660c73e9abf5f256b4915b59c83413e61026da509949aab823b338e",
+    "data/tatoeba.tsv.bz2": "364ae97ffacd1cca0ce199dc52bbe7f578fbd6aabe5ea5972c5035f07946999f",
+    "data/v2-wiki-source.json": "7f4633cbac88aa9723e3cb574fd717fa6ca2b07f8401a349c646e99a09da06d9"
+  }
+}

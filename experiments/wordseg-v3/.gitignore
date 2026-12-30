@@ -1,0 +1,14 @@
+data/train*.jsonl
+data/dev*.jsonl
+data/authored-*.jsonl
+data/wiki.jsonl
+data/openner.jsonl
+data/thainer-*.parquet
+data/tatoeba.tsv.bz2
+data/v2-wiki-source.json
+benchmark/
+predictions/
+payload/
+.venv/
+__pycache__/
+*.log

@@ -1,0 +1,54 @@
+{
+  "method": "60 interleaved 500 UTF16-character inputs/model, 16 warmups; actual minimal payload; shared Linux cloud, not Apple hardware.",
+  "models": {
+    "v2": {
+      "rawBytes": 557384,
+      "gzipBytes": 246383,
+      "p50Ms": 18.58333499999935,
+      "p95Ms": 44.87643200000093,
+      "iterations": 60
+    },
+    "intl": {
+      "rawBytes": null,
+      "gzipBytes": null,
+      "p50Ms": 0.2237459999996645,
+      "p95Ms": 1.025127999997494,
+      "iterations": 60
+    },
+    "resid128": {
+      "rawBytes": 698242,
+      "gzipBytes": 339191,
+      "p50Ms": 20.16106099999888,
+      "p95Ms": 52.8162599999996,
+      "iterations": 60
+    },
+    "left128": {
+      "rawBytes": 698242,
+      "gzipBytes": 346563,
+      "p50Ms": 17.984073999999964,
+      "p95Ms": 49.23160700000153,
+      "iterations": 60
+    },
+    "bi128": {
+      "rawBytes": 698245,
+      "gzipBytes": 344414,
+      "p50Ms": 29.541274999999587,
+      "p95Ms": 62.64311799999996,
+      "iterations": 60
+    },
+    "bi256": {
+      "rawBytes": 829316,
+      "gzipBytes": 425203,
+      "p50Ms": 28.072407999999996,
+      "p95Ms": 50.412516999997024,
+      "iterations": 60
+    },
+    "gap": {
+      "rawBytes": 894938,
+      "gzipBytes": 457448,
+      "p50Ms": 49.36960299999919,
+      "p95Ms": 145.13108699999793,
+      "iterations": 60
+    }
+  }
+}
