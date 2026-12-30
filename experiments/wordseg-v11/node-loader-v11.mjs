@@ -1,0 +1,5 @@
+import fs from 'node:fs';import {createModel} from './runtime.mjs';import {runs,tokenizeOther} from './features.mjs';import {createHybrid} from './hybrid-v3/q4.mjs';
+const read=f=>fs.readFileSync(new URL(f,import.meta.url)),v=JSON.parse(read('config.json')),models=v.parts.map(id=>createModel(JSON.parse(read(id+'.json')),read(id+'.bin'))),hc=JSON.parse(read('hybrid-v3/config.json')),hy=createHybrid(hc,Object.fromEntries(Object.keys(hc.arrays).map(k=>[k,read('hybrid-v3/'+k+'.q4')])));
+let lx=null;if(v.lexWeight){const {createLex}=await import('./lex/lookup.mjs');lx=createLex(read('lex/words.bloom'))}
+export function tokenize(text){const out=[];for(const r of runs(text)){if(!r.thai){out.push(...tokenizeOther(r.text));continue}const s=r.text,q=hy.logits(s),x=models[0].logits(s);let z=x;if(models.length>1){const y=models[1].logits(s);z=Float32Array.from(x,(a,i)=>(1-v.beta)*a+v.beta*y[i])}out.push(...hy.decodeWith(q,z,v.alpha,v.threshold,0,lx,v.lexWeight||0))}return out}
+export function segment(text){let end=0;return tokenize(text).map(text=>{const start=end;end+=text.length;return {text,start,end}})}
