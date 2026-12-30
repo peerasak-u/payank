@@ -1,7 +1,7 @@
 """Keep V5 dev exactly fixed; add independent lexical train, no benchmark read."""
 from pathlib import Path
 import json,hashlib,shutil,sys,subprocess
-D=Path(__file__).resolve().parent; V5=D.parent/'wordseg-v5'; wide='widehash' in sys.argv; masked='maskweak' in sys.argv; hier='hier' in sys.argv; W=D/('work-widehash' if wide else 'work-maskweak' if masked else 'work-hier' if hier else 'work'); (W/'data').mkdir(parents=True,exist_ok=True)
+D=Path(__file__).resolve().parent; V5=D.parent/'wordseg-v5'; wide='widehash' in sys.argv; masked='maskweak' in sys.argv; hier='hier' in sys.argv; spanloss='spanloss' in sys.argv; W=D/('work-widehash' if wide else 'work-maskweak' if masked else 'work-hier' if hier else 'work-spanloss' if spanloss else 'work'); (W/'data').mkdir(parents=True,exist_ok=True)
 for name in ['train.py','prepare.mjs','features.mjs','runtime.mjs','model.mjs','variant.mjs','span.mjs','span_train.mjs','test.mjs','score.py','audit.py','pack.mjs','node-loader.mjs','dev_logits.py','calibrate.mjs']:
  shutil.copy2(V5/name,W/name)
 if wide:
@@ -18,6 +18,7 @@ if masked:
  txt=txt.replace("auxcuts,'aux labels')","auxcuts,'aux labels',uncertain,'abstained weak boundary positions')")
  p.write_text(txt)
 if hier:subprocess.check_call([sys.executable,str(D/'hierarchy.py'),str(W)])
+if spanloss:subprocess.check_call([sys.executable,str(D/'spanloss.py'),str(W)])
 shutil.copytree(V5/'payank',W/'payank',dirs_exist_ok=True)
 dev=V5/'data/dev.jsonl'; train=V5/'data/train.jsonl'; extra=D/'data/lexical-train.jsonl'
 diag=D/'data/lexical-diagnostic.jsonl'; out=W/'data/train.jsonl'
@@ -36,12 +37,12 @@ with out.open('w') as f:
    seen.add(r['text']);counts[r['source']]=counts.get(r['source'],0)+1;chars+=len(r['text'])
    f.write(json.dumps(r,ensure_ascii=False,separators=(',',':'))+'\n')
 shutil.copy2(dev,W/'data/dev.jsonl')
-lineage={'v5TrainSha256':sha(train),'v5DevSha256':sha(dev),'lexicalTrainSha256':sha(extra),'diagnosticSha256':sha(diag),'trainSha256':sha(out),'devSha256':sha(W/'data/dev.jsonl'),'sourceCounts':counts,'chars':chars,'lexical':json.loads((D/'data/lexical-lineage.json').read_text()),'wideHash':wide,'maskWeak':masked,'hierarchy':hier,'note':'V5 dev unchanged; original lexical templates approximate labels. No benchmark data used.'}
+lineage={'v5TrainSha256':sha(train),'v5DevSha256':sha(dev),'lexicalTrainSha256':sha(extra),'diagnosticSha256':sha(diag),'trainSha256':sha(out),'devSha256':sha(W/'data/dev.jsonl'),'sourceCounts':counts,'chars':chars,'lexical':json.loads((D/'data/lexical-lineage.json').read_text()),'wideHash':wide,'maskWeak':masked,'hierarchy':hier,'wordSpanLoss':spanloss,'note':'V5 dev unchanged; original lexical templates approximate labels. No benchmark data used.'}
 (W/'data/lineage.json').write_text(json.dumps(lineage,indent=2))
 print(json.dumps(lineage,indent=2))
 # Hierarchical variant has exactly the same serialized features; reuse only
 # after matching both corpus snapshots and feature/preparation code.
-if hier:
+if hier or spanloss:
  base=D/'work'; bd=base/'data'; wd=W/'data'
  if (bd/'prepared.ok').exists() and all(sha(bd/f)==sha(wd/f) for f in ('train.jsonl','dev.jsonl')) and all(sha(base/f)==sha(W/f) for f in ('features.mjs','prepare.mjs')):
   for split in ['train','dev']:
