@@ -1,0 +1,51 @@
+{
+  "evaluation": "Clean independently dev-frozen package; seven-set exact overlap audit passed. Official Word F1 pending, not claimed.",
+  "id": "context-l0.25-m0-t0.9",
+  "devWordF1": 0.881284236373296,
+  "rawRuntimeBytes": 650735,
+  "compressedArchiveBytes": 450301,
+  "archiveSha256": "ebe1f6baf6d2b92bcfa420b040ba16e5843d9f46486814e313a1aa37a57c6319",
+  "frozenSha256": "d306ed7deac0c0b8087a8e65da79b3f0fd2cf701979e8b7782b5d46c2fcc5052",
+  "zeroExactOverlapSets": [
+    "tud",
+    "pud",
+    "ws160",
+    "vistec",
+    "bestdd",
+    "orchidndd",
+    "khm"
+  ],
+  "sourceLineage": {
+    "v5TrainSha256": "580d7ecf4d697705223e3d2b008e0318e1a246ca118e647e74e22bc8435a8890",
+    "v5DevSha256": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+    "lexicalTrainSha256": "1312166b545dc29b16c4fce8c5fe3e2220beb7c8a076ab974d8553e6e0ebbc6e",
+    "diagnosticSha256": "45e4b5879a8722b9bc0cce34c8b8cdbff8345f3b73eb30fc31513bc8254f3102",
+    "trainSha256": "5f5fbfc9431932cedd1e9134eef239c21c5cf7cc4c3c37db8570066df1db789a",
+    "devSha256": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+    "sourceCounts": {
+      "dual-original": 1952,
+      "talpco-weakword": 1228,
+      "contrast-v4": 2071,
+      "syntheticNER": 4904,
+      "tatoeba": 4500,
+      "wiki": 24006,
+      "authored-v3": 7455,
+      "authored-v2": 26437,
+      "authored-lexical-v6": 47378
+    },
+    "chars": 6222988,
+    "lexical": {
+      "source": "Thai Wiktionary via Kaikki/Wiktextract",
+      "sourceSha256": "660dcdc5b1534f254af435694c5a978a335885548fa5f4d2adfc8b2aeeba7703",
+      "sourceUrl": "https://kaikki.org/thwiktionary/raw-wiktextract-data.jsonl.gz",
+      "license": "CC BY-SA 4.0 (headword source; see V5 lex/NOTICE)",
+      "headwords": 25182,
+      "note": "POS-derived original templates, synthetic weak labels; no glosses/examples used. No benchmark text, predictions, or labels. Template/lexical diagnostics are not official dev or benchmark."
+    },
+    "wideHash": false,
+    "maskWeak": false,
+    "hierarchy": false,
+    "wordSpanLoss": false,
+    "note": "V5 dev unchanged; original lexical templates approximate labels. No benchmark data used."
+  }
+}

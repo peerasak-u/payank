@@ -1,0 +1,92 @@
+{
+  "frozenAt": "2026-12-30T17:26:16.436Z",
+  "selection": {
+    "lambda": 0.25,
+    "mu": 0,
+    "threshold": 0.9,
+    "f1": 0.881284236373296,
+    "sources": {
+      "dual-original": 0.9680473372781065,
+      "talpco-weakword": 0.9254284390921723,
+      "contrast-v4": 0.8100208768267223,
+      "syntheticNER": 0.7591054313099042,
+      "tatoeba": 0.9413870246085011,
+      "wiki": 0.8834391229082516,
+      "authored-v3": 0.9135564652058753,
+      "authored-v2": 0.8492891937568346
+    },
+    "id": "context-l0.25-m0-t0.9",
+    "parts": [
+      "dilated"
+    ]
+  },
+  "variants": [
+    {
+      "lambda": 0.25,
+      "mu": 0,
+      "threshold": 0.9,
+      "f1": 0.881284236373296,
+      "sources": {
+        "dual-original": 0.9680473372781065,
+        "talpco-weakword": 0.9254284390921723,
+        "contrast-v4": 0.8100208768267223,
+        "syntheticNER": 0.7591054313099042,
+        "tatoeba": 0.9413870246085011,
+        "wiki": 0.8834391229082516,
+        "authored-v3": 0.9135564652058753,
+        "authored-v2": 0.8492891937568346
+      },
+      "id": "context-l0.25-m0-t0.9",
+      "parts": [
+        "dilated"
+      ]
+    }
+  ],
+  "size": {
+    "id": "context-l0.25-m0-t0.9",
+    "rawBytes": 650735,
+    "gzipBytes": 446436,
+    "files": [
+      "features.mjs",
+      "runtime.mjs",
+      "span.mjs",
+      "context.mjs",
+      "payank/dist/context.js",
+      "payank/dist/index.js",
+      "payank/dist/lexicon.js",
+      "payank/dist/phonology.js",
+      "node-loader.mjs",
+      "config.json",
+      "dilated.json",
+      "dilated.bin",
+      "context.bin",
+      "context-meta.json"
+    ]
+  },
+  "sourceFiles": {
+    "data/train.jsonl": "5f5fbfc9431932cedd1e9134eef239c21c5cf7cc4c3c37db8570066df1db789a",
+    "data/dev.jsonl": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+    "data/lineage.json": "8774b063ee33b5df2dc801e270f42a967c7c5139e1750fb3382fc4cb7327acee",
+    "data/base-frozen.json": "5d784a9fd534753d31594fd74072ef586ff6c58d0a386acf428f4ff0af57a7a9",
+    "features.mjs": "2b7121e297ad14ce65acb0de0753e3cbdb1dd983f7e2713034aeb4f9daad69b1",
+    "runtime.mjs": "37174d4e07646c9b5f4f4c5e64225fe84e426591f6be84f78d364ffa29a54100",
+    "span.mjs": "df7ac7a4bdf5e1534dc007837df009a231a9c62a13ffc04a526c15982669e997",
+    "context.mjs": "5d23c272d88d29fae5040a2d92bab1781574c421a4672aa5385dbfc3c66236fb",
+    "train-context.mjs": "a87a9a3c5080a88fcb2d0f18872c0e83850d8c2e1105b7d179d09fc4a52fc108",
+    "dev-context.mjs": "95bd254180f7e49a67d7e26b9da4a48bf324fc263e2f0cd8208709759f6228a2",
+    "node-loader-v7.mjs": "34be59e26c2d4a3ca656a01845c769575226719f59fe16bce6b07f5ccb508bd4",
+    "freeze-v7.mjs": "b51d787a322654e40b6e8b4f1c896c11a8f625201fd9770aabccd65a1497a708",
+    "audit.py": "673347748de42495fed45d5857d9e605a9fccafd2af4dae72e3fe92575e291d1",
+    "score.py": "9de77aabf513194aa5db2a53d8b6c04e142d6d6fddfeef3c389c8a819d043410",
+    "predict-v6.mjs": "39cb511cefa343188fbb8fa471d40c910dc36a12649452f01007591d62387539",
+    "benchmark-v6.sh": "a6933f8e95ae083b293551633a6db52c992bd5438e8c31505d3b8dca9b07ecec",
+    "models/dilated.bin": "bb0680d99f2dc1ba1c16dbc31135bc722290f1402fafe0e67e347dc11665cd5f",
+    "models/dilated.json": "f49577213bbbb8306b4e67028ca201f860b0458dc8d48ef63ea14318d6c7bbaa",
+    "models/dilated-parity.json": "0de0f682b705de2cec09b868cd7ef823631a7c2aeee36b368eda859a1874fc98",
+    "models/context.bin": "93c83009c0c425e8a115efc6583d3bf128f5aee315b75be3068bce1c56f4e2b1",
+    "models/context-meta.json": "d99ce1f5631853bad07588573488d6d7f8177d547fb041c98e8c50baf5820bb5",
+    "models/span.bin": "3d2e3e9dcd69070b19625765400c4a1da2573a64beb33cc1acc6354af7e626f8",
+    "models/context-calibration.json": "7a37c07b407b554e0fda93fb4e86fc2d1e3f8ec08ff0757a352862daedcaeceb"
+  },
+  "benchmark": "OpenThai2.0-WordSeg-Benchmark pinned 08fb0d91d870da6ed3acb7bf2a5f676e88697ea0"
+}

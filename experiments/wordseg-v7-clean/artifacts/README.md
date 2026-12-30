@@ -1,0 +1,3 @@
+# Clean audited V7 runtime checkpoint
+
+`contextspan-runtime.tar.gz` contains the exact standalone Node/JS package from the independently dev-frozen V7-clean selection. All seven exact-normalized overlap checks passed after removal of wiki-new. Raw runtime: 650,735 bytes, archive: 450,301 bytes. **Official Word F1 has not yet been calculated at this checkpoint.** The archive contains no benchmark rows, predictions, raw corpora, or rejected model weights. Extract and import the included node-loader.mjs. See CLEAN.md and the clean data source lineage for attribution (Thai Wiktionary contributors/Kaikki CC BY-SA 4.0; TALPCo CC BY 4.0; independent Tatoeba/Wikipedia snapshots as recorded). The metadata, frozen manifest and overlap report support reproduction and verification.
