@@ -1,0 +1,10 @@
+// Dev only. No benchmark reads. Compare contextual span and existing count prior.
+import fs from 'node:fs';import {runs} from './features.mjs';import {decode} from './context.mjs';
+const read=p=>fs.readFileSync(p,'utf8').trim().split('\n').map(JSON.parse),gold=read('data/dev.runs.jsonl'),rows=[];let j=0,o=0;
+for(const r of read('data/dev.jsonl'))for(const a of runs(r.text))if(a.thai&&a.text.length>=2){const g=gold[j++];if(g.n!==a.text.length||g.source!==r.source)throw Error('run mismatch');rows.push({...g,text:a.text,offset:o});o+=g.n}
+const buffer=fs.readFileSync('models/dilated-dev-logits.bin'),z=new Float32Array(buffer.buffer,buffer.byteOffset,buffer.byteLength/4);if(z.length!==o)throw Error('bad logits');
+const q=fs.readFileSync('models/context.bin'),w=new Int8Array(q.buffer,q.byteOffset,q.byteLength),meta=JSON.parse(fs.readFileSync('models/context-meta.json')),cb=fs.readFileSync('models/span.bin'),count=new Int8Array(cb.buffer,cb.byteOffset,cb.byteLength);
+const variants=[];for(const lambda of [0,.1,.25,.5,1])for(const mu of [0,.25])for(const threshold of [-.6,0,.6,.9,1.2])variants.push({lambda,mu,threshold});
+const out=[];for(const v of variants){const c={};for(const r of rows){const zz=z.subarray(r.offset,r.offset+r.n),g=new Set(r.gold.slice(1).map((b,i)=>r.gold[i]+':'+b));const p=decode(r.text,zz,w,meta.scale,count,v);let a=0,tp=0;for(const t of p){let b=a+t.length;if(g.has(a+':'+b))tp++;a=b}const u=c[r.source]??=[0,0,0];u[0]+=tp;u[1]+=p.length;u[2]+=g.size}
+ const sources=Object.fromEntries(Object.entries(c).map(([k,[t,p,g]])=>[k,2*t/(p+g)])),a=Object.entries(sources).filter(([k])=>/^(authored|contrast|dual)/.test(k)).map(x=>x[1]),b=Object.entries(sources).filter(([k])=>!/^(authored|contrast|dual)/.test(k)).map(x=>x[1]);const result={...v,f1:.5*a.reduce((p,q)=>p+q)/a.length+.5*b.reduce((p,q)=>p+q)/b.length,sources};out.push(result);console.log('DEV_CONTEXT',JSON.stringify(result))}
+out.sort((a,b)=>b.f1-a.f1);fs.writeFileSync('models/context-calibration.json',JSON.stringify({selected:out[0],variants:out},null,2));console.log('SELECTED_CONTEXT',out[0]);
