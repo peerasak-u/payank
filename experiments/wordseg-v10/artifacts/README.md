@@ -1,0 +1,1 @@
+V10 widehash: selected by independent clean dev only. Raw standalone bytes: 911,153. Audit zero exact normalized train/dev overlap across all seven official sets. Archived files are exact frozen JS runtime. Official score pending.

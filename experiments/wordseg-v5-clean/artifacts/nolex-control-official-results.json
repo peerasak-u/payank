@@ -1,0 +1,187 @@
+{
+  "variant": "hybrid-dilated-joint",
+  "predeclaredControl": "highest independent dev nolex hybrid under raw cap, not selected by official score",
+  "score": {
+    "avg_word_f1_unrounded": 78.42396302470809,
+    "avg_word_f1": 78.43,
+    "avg_boundary_f1_unrounded": 89.26415351102477,
+    "avg_boundary_f1": 89.26
+  },
+  "exactJS": {
+    "id": "hybrid-dilated-joint",
+    "rawBytes": 863513,
+    "bundleSha256": "2aac94f597dbc0436902e98dc491b22889fc43ea2592bd73ff4d0919cc6774ea",
+    "sets": {
+      "tud": {
+        "lines": 363,
+        "seconds": 16.453,
+        "workers": 2,
+        "predictionSha256": "fd99a0336a16d10ae08cc1ed3a7971d172d9212cc7af1d50fcfc3125e2437b8a"
+      },
+      "pud": {
+        "lines": 1000,
+        "seconds": 47.527,
+        "workers": 2,
+        "predictionSha256": "0af05d23a8906abbd17ecaf9b03ffa822b0acfc16276d8e82d432ce48a58e8ed"
+      },
+      "ws160": {
+        "lines": 160,
+        "seconds": 8.343,
+        "workers": 2,
+        "predictionSha256": "b9f2c4637fd8ae980abc476d1c4e8ff860724d315a9ea8163344bd4e62ec0cd4"
+      },
+      "vistec": {
+        "lines": 10000,
+        "seconds": 961.772,
+        "workers": 2,
+        "predictionSha256": "38e9f1ae7bb76e37ec95dccf16a939eddf72d148f5828e1d753a506d4af96d60"
+      },
+      "bestdd": {
+        "lines": 13072,
+        "seconds": 610.67,
+        "workers": 2,
+        "predictionSha256": "330593026215f67e256eb397567b18bc41e70ea4500612a3489114a9ca4d9e2a"
+      },
+      "orchidndd": {
+        "lines": 1747,
+        "seconds": 54.512,
+        "workers": 2,
+        "predictionSha256": "e83cdfb58d360869f3bc07d6fff73a8cc76ea36743fe37cf5db7ffd2cebde9ec"
+      },
+      "khm": {
+        "lines": 13731,
+        "seconds": 578.085,
+        "workers": 2,
+        "predictionSha256": "47d3801a9e02f802b0d9efd959b40d639d7133709afaa2c0a3af012d0b29e4b2"
+      }
+    }
+  },
+  "overlap": {
+    "tud": {
+      "train:dual-original": 0,
+      "train:talpco-weakword": 0,
+      "train:contrast-v4": 0,
+      "train:syntheticNER": 0,
+      "train:tatoeba": 0,
+      "train:wiki": 0,
+      "train:authored-v3": 0,
+      "train:authored-v2": 0,
+      "dev:dual-original": 0,
+      "dev:talpco-weakword": 0,
+      "dev:contrast-v4": 0,
+      "dev:syntheticNER": 0,
+      "dev:tatoeba": 0,
+      "dev:wiki": 0,
+      "dev:authored-v3": 0,
+      "dev:authored-v2": 0
+    },
+    "pud": {
+      "train:dual-original": 0,
+      "train:talpco-weakword": 0,
+      "train:contrast-v4": 0,
+      "train:syntheticNER": 0,
+      "train:tatoeba": 0,
+      "train:wiki": 0,
+      "train:authored-v3": 0,
+      "train:authored-v2": 0,
+      "dev:dual-original": 0,
+      "dev:talpco-weakword": 0,
+      "dev:contrast-v4": 0,
+      "dev:syntheticNER": 0,
+      "dev:tatoeba": 0,
+      "dev:wiki": 0,
+      "dev:authored-v3": 0,
+      "dev:authored-v2": 0
+    },
+    "ws160": {
+      "train:dual-original": 0,
+      "train:talpco-weakword": 0,
+      "train:contrast-v4": 0,
+      "train:syntheticNER": 0,
+      "train:tatoeba": 0,
+      "train:wiki": 0,
+      "train:authored-v3": 0,
+      "train:authored-v2": 0,
+      "dev:dual-original": 0,
+      "dev:talpco-weakword": 0,
+      "dev:contrast-v4": 0,
+      "dev:syntheticNER": 0,
+      "dev:tatoeba": 0,
+      "dev:wiki": 0,
+      "dev:authored-v3": 0,
+      "dev:authored-v2": 0
+    },
+    "vistec": {
+      "train:dual-original": 0,
+      "train:talpco-weakword": 0,
+      "train:contrast-v4": 0,
+      "train:syntheticNER": 0,
+      "train:tatoeba": 0,
+      "train:wiki": 0,
+      "train:authored-v3": 0,
+      "train:authored-v2": 0,
+      "dev:dual-original": 0,
+      "dev:talpco-weakword": 0,
+      "dev:contrast-v4": 0,
+      "dev:syntheticNER": 0,
+      "dev:tatoeba": 0,
+      "dev:wiki": 0,
+      "dev:authored-v3": 0,
+      "dev:authored-v2": 0
+    },
+    "bestdd": {
+      "train:dual-original": 0,
+      "train:talpco-weakword": 0,
+      "train:contrast-v4": 0,
+      "train:syntheticNER": 0,
+      "train:tatoeba": 0,
+      "train:wiki": 0,
+      "train:authored-v3": 0,
+      "train:authored-v2": 0,
+      "dev:dual-original": 0,
+      "dev:talpco-weakword": 0,
+      "dev:contrast-v4": 0,
+      "dev:syntheticNER": 0,
+      "dev:tatoeba": 0,
+      "dev:wiki": 0,
+      "dev:authored-v3": 0,
+      "dev:authored-v2": 0
+    },
+    "orchidndd": {
+      "train:dual-original": 0,
+      "train:talpco-weakword": 0,
+      "train:contrast-v4": 0,
+      "train:syntheticNER": 0,
+      "train:tatoeba": 0,
+      "train:wiki": 0,
+      "train:authored-v3": 0,
+      "train:authored-v2": 0,
+      "dev:dual-original": 0,
+      "dev:talpco-weakword": 0,
+      "dev:contrast-v4": 0,
+      "dev:syntheticNER": 0,
+      "dev:tatoeba": 0,
+      "dev:wiki": 0,
+      "dev:authored-v3": 0,
+      "dev:authored-v2": 0
+    },
+    "khm": {
+      "train:dual-original": 0,
+      "train:talpco-weakword": 0,
+      "train:contrast-v4": 0,
+      "train:syntheticNER": 0,
+      "train:tatoeba": 0,
+      "train:wiki": 0,
+      "train:authored-v3": 0,
+      "train:authored-v2": 0,
+      "dev:dual-original": 0,
+      "dev:talpco-weakword": 0,
+      "dev:contrast-v4": 0,
+      "dev:syntheticNER": 0,
+      "dev:tatoeba": 0,
+      "dev:wiki": 0,
+      "dev:authored-v3": 0,
+      "dev:authored-v2": 0
+    }
+  }
+}
