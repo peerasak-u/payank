@@ -1,0 +1,25 @@
+{
+  "selection": "independent full-text dev only; no official scoring",
+  "reason": "No independent dev gain over V25",
+  "V25Baseline": 0.9142876302168339,
+  "best": 0.9142876302168339,
+  "candidates": [
+    {
+      "mode": "constant",
+      "fullDevF1": 0.9142876302168339
+    },
+    {
+      "mode": "resist",
+      "fullDevF1": 0.9142876302168339
+    },
+    {
+      "mode": "reinforce",
+      "fullDevF1": 0.9139769672052908
+    },
+    {
+      "mode": "uncertainty",
+      "fullDevF1": 0.9137318813584964
+    }
+  ],
+  "decision": "No promoted runtime; constant lexical prior remains."
+}
