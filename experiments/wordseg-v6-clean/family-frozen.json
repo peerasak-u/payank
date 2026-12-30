@@ -1,0 +1,80 @@
+{
+  "frozenAt": "2026-12-30T17:52:04.350093+00:00",
+  "fixedDevSha256": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+  "selectionRule": "highest independent dev macro objective; smaller raw bytes tiebreak; no official benchmark scores read",
+  "overallWinner": {
+    "family": "v5",
+    "variant": "dev-winner",
+    "devF1": 0.888163385243993,
+    "id": "hybrid-dilated-joint-lex",
+    "rawBytes": 931439,
+    "frozenSha256": "594aac7f3738f90976f58219be03ff809570925caf6319cd80689eb56e0a7b22"
+  },
+  "v6Winner": {
+    "family": "v6",
+    "variant": "maskweak",
+    "id": "dilated-span",
+    "devF1": 0.8845018360347586,
+    "rawBytes": 649008,
+    "frozenSha256": "000f5a5853f2d3adaf74d50aa451242f219a12e77bdfd97da47dcae626549fc1"
+  },
+  "candidates": [
+    {
+      "family": "v5",
+      "variant": "dev-winner",
+      "devF1": 0.888163385243993,
+      "id": "hybrid-dilated-joint-lex",
+      "rawBytes": 931439,
+      "frozenSha256": "594aac7f3738f90976f58219be03ff809570925caf6319cd80689eb56e0a7b22"
+    },
+    {
+      "family": "v6",
+      "variant": "maskweak",
+      "id": "dilated-span",
+      "devF1": 0.8845018360347586,
+      "rawBytes": 649008,
+      "frozenSha256": "000f5a5853f2d3adaf74d50aa451242f219a12e77bdfd97da47dcae626549fc1"
+    },
+    {
+      "family": "v6",
+      "variant": "hier",
+      "id": "dilated-syhier-span",
+      "devF1": 0.8818765764544227,
+      "rawBytes": 667066,
+      "frozenSha256": "668eaa7e37d83764888bbb123836d6d70bc92f58302e15c4ddc59a972f45f8df"
+    },
+    {
+      "family": "v6",
+      "variant": "widehash",
+      "id": "dilated-span",
+      "devF1": 0.8779754271742521,
+      "rawBytes": 911159,
+      "frozenSha256": "d274a0cfca778dd563199dd8896343a78aca3ce8e0f238c87b888cf8e11d6008"
+    },
+    {
+      "family": "v6",
+      "variant": "bigspan",
+      "id": "dilated-span",
+      "devF1": 0.8774359042587088,
+      "rawBytes": 911148,
+      "frozenSha256": "b5b857f15bff33edcb9a928a4ba81f430535538cd93c1bb09ca8d63ffdcd7383"
+    },
+    {
+      "family": "v6",
+      "variant": "spanloss",
+      "id": "dilated-span",
+      "devF1": 0.8767052601335327,
+      "rawBytes": 649001,
+      "frozenSha256": "2e53634b2d383e125b409655a5f6ceb93d8fc120f3ef82a9e47933defe085bfa"
+    },
+    {
+      "family": "v6",
+      "variant": "baseline",
+      "id": "dilated-span",
+      "devF1": 0.8763209587110334,
+      "rawBytes": 649004,
+      "frozenSha256": "5d784a9fd534753d31594fd74072ef586ff6c58d0a386acf428f4ff0af57a7a9"
+    }
+  ],
+  "unfinished": []
+}
