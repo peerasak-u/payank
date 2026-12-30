@@ -14,7 +14,7 @@ function metric(variant,threshold,lambda){const cnt={};for(const r of rows){cons
  const source=Object.fromEntries(Object.entries(cnt).map(([k,[tp,p,g]])=>[k,2*tp/(p+g)])),a=Object.entries(source).filter(([k])=>/^(authored|contrast|dual)/.test(k)).map(x=>x[1]),b=Object.entries(source).filter(([k])=>!/^(authored|contrast|dual)/.test(k)).map(x=>x[1]);
  return {f1:.5*a.reduce((p,q)=>p+q,0)/a.length+.5*b.reduce((p,q)=>p+q,0)/b.length,sources:source}
 }
-const all=[];for(const v of candidates){let best=null;const lambdas=v.parts.length===1?[0,.25,.5,1]:[0];for(const lambda of lambdas)for(const threshold of [-.9,-.6,-.3,0,.3,.6,.9]){const r={...v,threshold,lambda,...metric(v,threshold,lambda)};if(!best||r.f1>best.f1)best=r}all.push(best);console.log('DEV',JSON.stringify(best))}
-all.sort((a,b)=>b.f1-a.f1);const group={};for(const r of all){const key=r.parts.join('+');if(!group[key])group[key]=r}
+const all=[];for(const v of candidates){let plain=null,span=null;const lambdas=v.parts.length===1?[0,.25,.5,1]:[0];for(const lambda of lambdas)for(const threshold of [-.9,-.6,-.3,0,.3,.6,.9]){const r={...v,id:v.id+(lambda?'-span':''),threshold,lambda,...metric(v,threshold,lambda)};if(!lambda&&(!plain||r.f1>plain.f1))plain=r;if(lambda&&(!span||r.f1>span.f1))span=r}all.push(plain);if(span)all.push(span);console.log('DEV',JSON.stringify([plain,span]))}
+all.sort((a,b)=>b.f1-a.f1);const group={};for(const r of all){const key=r.parts.join('+')+(r.lambda?'-span':'');if(!group[key])group[key]=r}
 const results=Object.values(group);results.sort((a,b)=>b.f1-a.f1);
 const file='models/calibration.json';fs.writeFileSync(file,JSON.stringify({selection:'independent dev; equal authored and natural families',all,variants:results,selected:results[0]},null,2));console.log('SELECTED',results[0]);

@@ -13,3 +13,8 @@ data/wiki-new-*.jsonl
 data/source-wiki-new.json
 models/*-dev-logits.bin
 models/*.pt
+hybrid-v3/*.q4
+hybrid-v3/config.json
+
+models/*.pt.tmp
+data/dual-*.jsonl

@@ -115,9 +115,18 @@ def stats(data,model):
 def fit(mode,train,dev):
  torch.manual_seed(SEED);np.random.seed(SEED);random.seed(SEED)
  model=Segmenter(mode);opt=torch.optim.AdamW(model.parameters(),lr=.003,weight_decay=.01)
- historical=[];best=None;start=time.perf_counter()
+ historical=[];best=None;start=time.perf_counter();first_epoch=1
+ checkpoint=M/f'{mode}.pt'
+ if checkpoint.exists():
+  state=torch.load(checkpoint,map_location='cpu',weights_only=False)
+  assert state['mode']==mode and state['batch']==BATCH and state['epochs']==EPOCHS
+  model.load_state_dict(state['model']);opt.load_state_dict(state['optimizer'])
+  historical=state['historical'];best=state['best'];first_epoch=state['epoch']+1
+  print('RESUME',mode,'epoch',first_epoch,flush=True)
+  if first_epoch>EPOCHS:
+   print('FINISHED',mode,'checkpoint',best['f1'],flush=True);return
  print('START',mode,'parameters',sum(x.numel() for x in model.parameters()),flush=True)
- for epoch in range(1,EPOCHS+1):
+ for epoch in range(first_epoch,EPOCHS+1):
   model.train();tot=0;count=0;t=time.perf_counter()
   for group in opt.param_groups:group['lr']=.003*(.85**(epoch-1))
   for i,(x,y,mask,am,ak,idx) in enumerate(train.batches(SEED+epoch)):
@@ -141,6 +150,7 @@ def fit(mode,train,dev):
      if len(samples)>=12:break
    (M/f'{mode}-parity.json').write_text(json.dumps(samples,separators=(',',':')))
   (M/f'{mode}-training.json').write_text(json.dumps(historical,indent=2))
+  tmp=checkpoint.with_suffix('.pt.tmp');torch.save({'mode':mode,'batch':BATCH,'epochs':EPOCHS,'epoch':epoch,'model':model.state_dict(),'optimizer':opt.state_dict(),'historical':historical,'best':best},tmp);tmp.replace(checkpoint)
  print('FINISHED',mode,round(time.perf_counter()-start,1),best['f1'],flush=True)
 if __name__=='__main__':
  train=Dataset('train');dev=Dataset('dev')

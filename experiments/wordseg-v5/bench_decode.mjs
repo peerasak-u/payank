@@ -1,9 +1,9 @@
 // Frozen exported weights/reference logits, actual JS features and decoding.
 // Predetermined sample and near-margin threshold checks. For span DP, evaluate
 // actual JS on fixed 100 rows/set and fail if resulting whitespace/text differs.
-import fs from 'node:fs';import {verify,load} from './model.mjs';import {legal,tokenizeOther} from './features.mjs';import {combine} from './variant.mjs';
+import fs from 'node:fs';import {verify,load} from './model.mjs';import {legal,tokenizeOther} from './features.mjs';import {combine} from './variant.mjs';import {createHybrid} from './hybrid-v3/q4.mjs';
 const f=verify(),variants=f.variants,ids=[...new Set(variants.flatMap(v=>v.parts))],models=Object.fromEntries(ids.map(id=>[id,load(id)]));
-const tableBuf=fs.readFileSync('models/span.bin'),table=new Int8Array(tableBuf.buffer,tableBuf.byteOffset,tableBuf.byteLength);const comps=Object.fromEntries(variants.map(v=>[v.id,combine(v,models,table)])),stats={};
+const tableBuf=fs.readFileSync('models/span.bin'),table=new Int8Array(tableBuf.buffer,tableBuf.byteOffset,tableBuf.byteLength);const hc=JSON.parse(fs.readFileSync('hybrid-v3/config.json')),hybrid=createHybrid(hc,Object.fromEntries(Object.keys(hc.arrays).map(k=>[k,fs.readFileSync('hybrid-v3/'+k+'.q4')])));const comps=Object.fromEntries(variants.map(v=>[v.id,combine(v,models,table,hybrid)])),stats={};
 function f32(p){const b=fs.readFileSync(p);return new Float32Array(b.buffer,b.byteOffset,b.byteLength/4)}
 for(const set of process.argv.slice(2)){
  const rows=fs.readFileSync('bench-cache/'+set+'.rows.jsonl','utf8').trim().split('\n').map(JSON.parse),scores=Object.fromEntries(ids.map(id=>[id,f32('bench-cache/'+set+'.'+id+'.logits.bin')])),out=Object.fromEntries(variants.map(v=>[v.id,[]]));let fixedChecks=0,near=0,changed=0;
@@ -14,7 +14,7 @@ for(const set of process.argv.slice(2)){
    if(!r.thai||r.text.length===1){const q=r.thai?[r.text]:tokenizeOther(r.text);for(const v of variants)p[v.id].push(...q);continue}
    const s=r.text,zs=Object.fromEntries(ids.map(id=>[id,new Float32Array(s.length)]));
    for(const w of r.windows)for(const model of ids){const lo=w.lo-w.start,hi=w.hi-w.start;zs[model].set(scores[model].subarray(w.offset+lo,w.offset+hi),w.lo)}
-   for(const v of variants){const z=v.parts.length===1?zs[v.parts[0]]:Float32Array.from(zs[v.parts[0]],(a,i)=>(1-v.alpha)*a+v.alpha*zs[v.parts[1]][i]);
+   for(const v of variants){const z=v.parts.length===0?new Float32Array(s.length):v.parts.length===1?zs[v.parts[0]]:Float32Array.from(zs[v.parts[0]],(a,i)=>(1-v.alpha)*a+v.alpha*zs[v.parts[1]][i]);
     for(let i=1;i<s.length;i++)if(legal(s,i)&&Math.abs(z[i]-v.threshold)<.001)border=true;
     p[v.id].push(...comps[v.id].decode(s,z));
    }

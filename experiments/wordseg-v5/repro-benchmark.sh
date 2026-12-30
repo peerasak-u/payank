@@ -14,4 +14,5 @@ python audit.py
 node bench_features.mjs tud pud ws160 vistec bestdd orchidndd khm
 python bench_infer.py tud pud ws160 vistec bestdd orchidndd khm
 node bench_decode.mjs tud pud ws160 vistec bestdd orchidndd khm
+node replay-selected.mjs tud pud ws160 vistec bestdd orchidndd khm
 python score.py tud pud ws160 vistec bestdd orchidndd khm
