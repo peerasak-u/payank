@@ -1,0 +1,7 @@
+{
+  "experiment": "wide source balanced soft morphology cascade, same texts/word labels",
+  "devF1": 0.9048237769377951,
+  "matchingV23DevF1": 0.905888152125911,
+  "rawBytes": 911463,
+  "decision": "no independent dev gain, not promoted, no official scoring"
+}
