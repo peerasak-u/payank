@@ -1,0 +1,8 @@
+{
+  "source": "Thai Wiktionary via Kaikki/Wiktextract",
+  "sourceSha256": "660dcdc5b1534f254af435694c5a978a335885548fa5f4d2adfc8b2aeeba7703",
+  "sourceUrl": "https://kaikki.org/thwiktionary/raw-wiktextract-data.jsonl.gz",
+  "license": "CC BY-SA 4.0 (headword source; see V5 lex/NOTICE)",
+  "headwords": 25182,
+  "note": "POS-derived original templates, synthetic weak labels; no glosses/examples used. No benchmark text, predictions, or labels. Template/lexical diagnostics are not official dev or benchmark."
+}

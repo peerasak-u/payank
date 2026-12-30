@@ -1,0 +1,15 @@
+data/*.jsonl
+work/
+
+work-widehash/
+
+work-maskweak/
+
+work-hier/
+
+work-hier-probe/
+
+work-bigspan/
+family-frozen.json
+
+work-spanloss/

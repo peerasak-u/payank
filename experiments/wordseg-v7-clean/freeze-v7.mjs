@@ -1,0 +1,12 @@
+import fs from 'node:fs';import path from 'node:path';import {gzipSync} from 'node:zlib';import {createHash} from 'node:crypto';
+const sha=p=>createHash('sha256').update(fs.readFileSync(p)).digest('hex'),c=JSON.parse(fs.readFileSync('models/context-calibration.json'));
+function pack(v,dir){const files=['features.mjs','runtime.mjs','span.mjs','context.mjs',...fs.readdirSync('payank/dist').filter(n=>n.endsWith('.js')).map(n=>'payank/dist/'+n)];
+ fs.mkdirSync(dir,{recursive:true});for(const f of files){const dst=path.join(dir,f);fs.mkdirSync(path.dirname(dst),{recursive:true});fs.copyFileSync(f,dst)}
+ fs.copyFileSync('node-loader-v7.mjs',dir+'/node-loader.mjs');files.push('node-loader.mjs');fs.writeFileSync(dir+'/config.json',JSON.stringify(v));files.push('config.json');
+ const cfg=JSON.parse(fs.readFileSync('models/dilated.json'));delete cfg.dev;fs.writeFileSync(dir+'/dilated.json',JSON.stringify(cfg));fs.copyFileSync('models/dilated.bin',dir+'/dilated.bin');files.push('dilated.json','dilated.bin');
+ if(v.lambda){for(const f of ['context.bin','context-meta.json']){fs.copyFileSync('models/'+f,dir+'/'+f);files.push(f)}}if(v.mu){fs.copyFileSync('models/span.bin',dir+'/span.bin');files.push('span.bin')}
+ const bytes=Buffer.concat(files.map(f=>fs.readFileSync(dir+'/'+f)));return {id:v.id,rawBytes:bytes.length,gzipBytes:gzipSync(bytes).length,files}}
+let winner,size;for(const v of c.variants){const id='context-l'+v.lambda+'-m'+v.mu+'-t'+v.threshold,option={...v,id,parts:['dilated']};const z=pack(option,'payload/'+id);if(z.rawBytes<=1000000){winner=option;size=z;break}}
+if(!winner)throw Error('no within cap candidate');const files=['data/train.jsonl','data/dev.jsonl','data/lineage.json','data/base-frozen.json','features.mjs','runtime.mjs','span.mjs','context.mjs','train-context.mjs','dev-context.mjs','node-loader-v7.mjs','freeze-v7.mjs','audit.py','score.py','predict-v6.mjs','benchmark-v6.sh','models/dilated.bin','models/dilated.json','models/dilated-parity.json','models/context.bin','models/context-meta.json','models/span.bin','models/context-calibration.json'];
+fs.writeFileSync('models/frozen.json',JSON.stringify({frozenAt:new Date().toISOString(),selection:winner,variants:[winner],size,sourceFiles:Object.fromEntries(files.map(f=>[f,sha(f)])),benchmark:'OpenThai2.0-WordSeg-Benchmark pinned 08fb0d91d870da6ed3acb7bf2a5f676e88697ea0'},null,2));
+console.log('V7 frozen',winner,size.rawBytes);

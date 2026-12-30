@@ -1,0 +1,6 @@
+Thai lexical membership artifact (words.bloom), derived from Thai Wiktionary contributors, licensed CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/.
+Source: https://th.wiktionary.org/ via Kaikki.org/Wiktextract, dump 2026-12-02, extraction 2026-12-19.
+Modified: filter Thai headwords by lexical POS; hash into a Bloom filter. No definitions, examples or quotations included.
+Source entries and their contributor histories: https://th.wiktionary.org/. Reproduction script and source checksum in metadata.json.
+Citation: Tatu Ylonen, Wiktextract: Wiktionary as Machine-Readable Structured Data, LREC 2022, pp. 1317–1325, https://aclanthology.org/2022.lrec-1.140/.
+This optional data component is not a requirement of the dictionary-free variants.

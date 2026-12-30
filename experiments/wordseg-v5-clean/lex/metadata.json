@@ -1,0 +1,29 @@
+{
+  "source": "https://kaikki.org/thwiktionary/raw-wiktextract-data.jsonl.gz",
+  "extractionDate": "2026-12-19",
+  "dumpDate": "2026-12-02",
+  "sourceSha256": "660dcdc5b1534f254af435694c5a978a335885548fa5f4d2adfc8b2aeeba7703",
+  "contributors": "Thai Wiktionary contributors",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modifications": "Only factual Thai headword strings with chosen lexical part-of-speech classes, filtered and hashed into Bloom membership; no glosses, examples, proper names, phrases, or corpus-derived training labels.",
+  "wordCount": 25518,
+  "posRows": {
+    "noun": 18590,
+    "verb": 6171,
+    "prep": 64,
+    "adj": 2745,
+    "pron": 109,
+    "classifier": 167,
+    "num": 114,
+    "intj": 245,
+    "adv": 1143,
+    "particle": 92,
+    "conj": 79,
+    "adj_noun": 253
+  },
+  "rawBytes": 65536,
+  "hashes": 5,
+  "fpEstimate": 0.00047029040502269106,
+  "sha256": "f635188727cbcc2b787a7dd44d5c3ad76719b31444d3cb816a629af6834fa4fa"
+}
