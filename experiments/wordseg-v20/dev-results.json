@@ -1,0 +1,18 @@
+{
+  "experiment": "selective weak-label lexical compound correction, same independent texts",
+  "stats": {
+    "rows": 140032,
+    "correctedRows": 8704,
+    "merges": 11573,
+    "sources": {
+      "talpco-weakword": 171,
+      "tatoeba": 404,
+      "wiki": 10998
+    },
+    "headwords": 863
+  },
+  "devF1": 0.8937919224757311,
+  "matchingV16DevF1": 0.9025810577030038,
+  "rawBytes": 649007,
+  "decision": "no independent dev gain, not promoted, no official scoring"
+}
