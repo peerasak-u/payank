@@ -1,0 +1,1 @@
+V17 independent full-text dev F1 90.90033% (V13 90.85318%), raw 961,397 B, zero exact normalized overlaps in seven sets (V11 ancestor audit separately documented). Deduplicated byte-identical JS code. Exact frozen standalone JS archive. Official score pending.
