@@ -1,0 +1,563 @@
+{
+  "version": 4,
+  "protocol": "Two equally wide Conv-BiLSTM models, char-only vs soft Payank syllable features; fixed 4 epochs/weighted same independent data, quantized dev checkpoint/threshold selection; Dev-only alpha/threshold calibration of a third two-model mixture; official benchmark and freshly authored sealed diagnostic never used to fit or tune. Exact source audit after freeze. Prior benchmark scores are historical only.",
+  "node": "v24.24.0",
+  "selected": "ensemble",
+  "results": [
+    {
+      "id": "char",
+      "useSyllable": false,
+      "epoch": 3,
+      "threshold": -0.3,
+      "tensors": {
+        "char.weight": {
+          "offset": 0,
+          "n": 3120,
+          "shape": [
+            130,
+            24
+          ],
+          "type": "i8",
+          "scale": 0.03097306649515948
+        },
+        "ngram.weight": {
+          "offset": 3120,
+          "n": 49164,
+          "shape": [
+            4097,
+            12
+          ],
+          "type": "i8",
+          "scale": 0.030894452192651942
+        },
+        "conv3.weight": {
+          "offset": 52284,
+          "n": 6528,
+          "shape": [
+            32,
+            68,
+            3
+          ],
+          "type": "i8",
+          "scale": 0.00386530700631029
+        },
+        "conv3.bias": {
+          "offset": 58812,
+          "n": 32,
+          "shape": [
+            32
+          ],
+          "type": "f32",
+          "scale": 1
+        },
+        "conv5.weight": {
+          "offset": 58940,
+          "n": 10880,
+          "shape": [
+            32,
+            68,
+            5
+          ],
+          "type": "i8",
+          "scale": 0.004168652174041027
+        },
+        "conv5.bias": {
+          "offset": 69820,
+          "n": 32,
+          "shape": [
+            32
+          ],
+          "type": "f32",
+          "scale": 1
+        },
+        "lstm.weight_ih_l0": {
+          "offset": 69948,
+          "n": 8192,
+          "shape": [
+            128,
+            64
+          ],
+          "type": "i8",
+          "scale": 0.006262973068267342
+        },
+        "lstm.weight_hh_l0": {
+          "offset": 78140,
+          "n": 4096,
+          "shape": [
+            128,
+            32
+          ],
+          "type": "i8",
+          "scale": 0.00641065319692056
+        },
+        "lstm.bias_ih_l0": {
+          "offset": 82236,
+          "n": 128,
+          "shape": [
+            128
+          ],
+          "type": "f32",
+          "scale": 1
+        },
+        "lstm.bias_hh_l0": {
+          "offset": 82748,
+          "n": 128,
+          "shape": [
+            128
+          ],
+          "type": "f32",
+          "scale": 1
+        },
+        "lstm.weight_ih_l0_reverse": {
+          "offset": 83260,
+          "n": 8192,
+          "shape": [
+            128,
+            64
+          ],
+          "type": "i8",
+          "scale": 0.007494145490991788
+        },
+        "lstm.weight_hh_l0_reverse": {
+          "offset": 91452,
+          "n": 4096,
+          "shape": [
+            128,
+            32
+          ],
+          "type": "i8",
+          "scale": 0.007112065168816273
+        },
+        "lstm.bias_ih_l0_reverse": {
+          "offset": 95548,
+          "n": 128,
+          "shape": [
+            128
+          ],
+          "type": "f32",
+          "scale": 1
+        },
+        "lstm.bias_hh_l0_reverse": {
+          "offset": 96060,
+          "n": 128,
+          "shape": [
+            128
+          ],
+          "type": "f32",
+          "scale": 1
+        },
+        "proj.weight": {
+          "offset": 96572,
+          "n": 4096,
+          "shape": [
+            32,
+            128
+          ],
+          "type": "i8",
+          "scale": 0.004848897457122803
+        },
+        "proj.bias": {
+          "offset": 100668,
+          "n": 32,
+          "shape": [
+            32
+          ],
+          "type": "f32",
+          "scale": 1
+        },
+        "out.weight": {
+          "offset": 100796,
+          "n": 32,
+          "shape": [
+            1,
+            32
+          ],
+          "type": "i8",
+          "scale": 0.00320555727312884
+        },
+        "out.bias": {
+          "offset": 100828,
+          "n": 1,
+          "shape": [
+            1
+          ],
+          "type": "f32",
+          "scale": 1
+        }
+      },
+      "bytes": 100832,
+      "gzipBytes": 88978,
+      "sha256": "b35c0d237cecb449c3e4f1d59bffd6f6b77e82f812f07a74b31f7fe83d3b1f21",
+      "dev": {
+        "threshold": -0.3,
+        "f1": 0.8334456103238964,
+        "sources": {
+          "contrast-v4": {
+            "f1": 0.7479784366576819,
+            "runs": 48,
+            "exact": 0
+          },
+          "syntheticNER": {
+            "f1": 0.7182701347539956,
+            "runs": 346,
+            "exact": 0.5375722543352601
+          },
+          "tatoeba": {
+            "f1": 0.9314946619217082,
+            "runs": 191,
+            "exact": 0.7539267015706806
+          },
+          "wiki": {
+            "f1": 0.8669029057406095,
+            "runs": 589,
+            "exact": 0.6604414261460102
+          },
+          "authored-v3": {
+            "f1": 0.8805051056200796,
+            "runs": 647,
+            "exact": 0.3462132921174652
+          },
+          "authored-v2": {
+            "f1": 0.8555224172493033,
+            "runs": 1097,
+            "exact": 0.41203281677301734
+          }
+        }
+      }
+    },
+    {
+      "id": "syllable",
+      "useSyllable": true,
+      "epoch": 4,
+      "threshold": 0.3,
+      "tensors": {
+        "char.weight": {
+          "offset": 0,
+          "n": 3120,
+          "shape": [
+            130,
+            24
+          ],
+          "type": "i8",
+          "scale": 0.030700732403852807
+        },
+        "ngram.weight": {
+          "offset": 3120,
+          "n": 49164,
+          "shape": [
+            4097,
+            12
+          ],
+          "type": "i8",
+          "scale": 0.029695525882750984
+        },
+        "syllable.weight": {
+          "offset": 52284,
+          "n": 49164,
+          "shape": [
+            4097,
+            12
+          ],
+          "type": "i8",
+          "scale": 0.031823131981797106
+        },
+        "pos.weight": {
+          "offset": 101448,
+          "n": 40,
+          "shape": [
+            10,
+            4
+          ],
+          "type": "i8",
+          "scale": 0.01683191614826833
+        },
+        "conv3.weight": {
+          "offset": 101488,
+          "n": 6528,
+          "shape": [
+            32,
+            68,
+            3
+          ],
+          "type": "i8",
+          "scale": 0.004708026807139239
+        },
+        "conv3.bias": {
+          "offset": 108016,
+          "n": 32,
+          "shape": [
+            32
+          ],
+          "type": "f32",
+          "scale": 1
+        },
+        "conv5.weight": {
+          "offset": 108144,
+          "n": 10880,
+          "shape": [
+            32,
+            68,
+            5
+          ],
+          "type": "i8",
+          "scale": 0.004115428511551985
+        },
+        "conv5.bias": {
+          "offset": 119024,
+          "n": 32,
+          "shape": [
+            32
+          ],
+          "type": "f32",
+          "scale": 1
+        },
+        "lstm.weight_ih_l0": {
+          "offset": 119152,
+          "n": 8192,
+          "shape": [
+            128,
+            64
+          ],
+          "type": "i8",
+          "scale": 0.006191641326964371
+        },
+        "lstm.weight_hh_l0": {
+          "offset": 127344,
+          "n": 4096,
+          "shape": [
+            128,
+            32
+          ],
+          "type": "i8",
+          "scale": 0.008615920862813634
+        },
+        "lstm.bias_ih_l0": {
+          "offset": 131440,
+          "n": 128,
+          "shape": [
+            128
+          ],
+          "type": "f32",
+          "scale": 1
+        },
+        "lstm.bias_hh_l0": {
+          "offset": 131952,
+          "n": 128,
+          "shape": [
+            128
+          ],
+          "type": "f32",
+          "scale": 1
+        },
+        "lstm.weight_ih_l0_reverse": {
+          "offset": 132464,
+          "n": 8192,
+          "shape": [
+            128,
+            64
+          ],
+          "type": "i8",
+          "scale": 0.006233757405769168
+        },
+        "lstm.weight_hh_l0_reverse": {
+          "offset": 140656,
+          "n": 4096,
+          "shape": [
+            128,
+            32
+          ],
+          "type": "i8",
+          "scale": 0.009060762059970164
+        },
+        "lstm.bias_ih_l0_reverse": {
+          "offset": 144752,
+          "n": 128,
+          "shape": [
+            128
+          ],
+          "type": "f32",
+          "scale": 1
+        },
+        "lstm.bias_hh_l0_reverse": {
+          "offset": 145264,
+          "n": 128,
+          "shape": [
+            128
+          ],
+          "type": "f32",
+          "scale": 1
+        },
+        "proj.weight": {
+          "offset": 145776,
+          "n": 4096,
+          "shape": [
+            32,
+            128
+          ],
+          "type": "i8",
+          "scale": 0.004635350441369485
+        },
+        "proj.bias": {
+          "offset": 149872,
+          "n": 32,
+          "shape": [
+            32
+          ],
+          "type": "f32",
+          "scale": 1
+        },
+        "out.weight": {
+          "offset": 150000,
+          "n": 32,
+          "shape": [
+            1,
+            32
+          ],
+          "type": "i8",
+          "scale": 0.002689286714463722
+        },
+        "out.bias": {
+          "offset": 150032,
+          "n": 1,
+          "shape": [
+            1
+          ],
+          "type": "f32",
+          "scale": 1
+        }
+      },
+      "bytes": 150036,
+      "gzipBytes": 133053,
+      "sha256": "7e8d8aab5ce5a00b6b3cb21df7397ede98ed75c1ebe336c0e976f0296dce1858",
+      "dev": {
+        "threshold": 0.3,
+        "f1": 0.8507588860928615,
+        "sources": {
+          "contrast-v4": {
+            "f1": 0.7636113025499656,
+            "runs": 48,
+            "exact": 0
+          },
+          "syntheticNER": {
+            "f1": 0.7646109137875363,
+            "runs": 346,
+            "exact": 0.5895953757225434
+          },
+          "tatoeba": {
+            "f1": 0.9375,
+            "runs": 191,
+            "exact": 0.7905759162303665
+          },
+          "wiki": {
+            "f1": 0.8881880733944955,
+            "runs": 589,
+            "exact": 0.6977928692699491
+          },
+          "authored-v3": {
+            "f1": 0.8816781898177247,
+            "runs": 647,
+            "exact": 0.3786707882534776
+          },
+          "authored-v2": {
+            "f1": 0.8689648370074469,
+            "runs": 1097,
+            "exact": 0.422971741112124
+          }
+        }
+      }
+    },
+    {
+      "id": "ensemble",
+      "alpha": 0.5,
+      "threshold": 0.6,
+      "dev": {
+        "f1": 0.8608200267019842,
+        "sources": {
+          "contrast-v4": {
+            "f1": 0.778236914600551,
+            "runs": 48,
+            "exact": 0
+          },
+          "syntheticNER": {
+            "f1": 0.7774538386783285,
+            "runs": 346,
+            "exact": 0.6069364161849711
+          },
+          "tatoeba": {
+            "f1": 0.9379741186970103,
+            "runs": 191,
+            "exact": 0.7853403141361257
+          },
+          "wiki": {
+            "f1": 0.886002886002886,
+            "runs": 589,
+            "exact": 0.6926994906621392
+          },
+          "authored-v3": {
+            "f1": 0.9040858179523584,
+            "runs": 647,
+            "exact": 0.446676970633694
+          },
+          "authored-v2": {
+            "f1": 0.8811665842807711,
+            "runs": 1097,
+            "exact": 0.47584320875113945
+          }
+        }
+      }
+    }
+  ],
+  "files": {
+    "freeze.mjs": "4dd7036ab2e0e2ad421d8f71e91c6de73ff39984e1110f5100f93fc8338bc702",
+    "features.mjs": "e8c3849c7d94cbb7060822a21832436d88857d19e60aa65a2f676c32681405df",
+    "data.mjs": "54b1fe85cc2258e1eb6405c0fc69c613411f5a045a63f759ce9d11e19725876b",
+    "prepare.mjs": "d05395eca4ccca4b1a2d50078f5996cbf0cfa6b8a120d4ed6799bd98f96f4216",
+    "contexts.py": "9479dd5947a70d9d6b2c2b79a24e198839a92baafd6968c7a716e2a9abaf9cb5",
+    "train.py": "5308b61beb4a85a1adb7a874381230f62a26428265c2c8856e743a86a252a047",
+    "ensemble.py": "7b4b828f19b3e4cb89756672939e73bcfbc662a3244ca391060103e36ad8918e",
+    "models/ensemble.json": "05462d3f2145e18ea5e185e3746add48b0e561d878858b4878590cc3b8671e5a",
+    "runtime.mjs": "ceb63777bbc7e176ea355baf538d05fbc25e16d5b860b48a3f71ae8a5ff7ba79",
+    "model.mjs": "12392027c5cdd97ff2018b104cbe45dfda8215ab38cfdaaa5580519e4386ded7",
+    "node-loader.mjs": "9d60302888cf1995ad99a2fba15b4716234208e034015cd8258c1cbf67b3e24b",
+    "demo.mjs": "5e87964042f78fdcd04e1dd369a4ca43b5cdd54a2c0863f39bc3637cab81f4b7",
+    "pack.mjs": "771154923b10ba5cf8b5b6f86809f5f4a967112d60b8023db40a5a4c62ab3a56",
+    "test.mjs": "54f484281d0c5f2d9049871a689b3c293dc04eef60af0ef212c02c27908920e8",
+    "predict.mjs": "1920d64b0e1946526b35a872744e3ae9fc1c53cf51bbdde306a246f741c89750",
+    "bench_features.mjs": "d8eaf6c49ec7f87757d5f2fd2e90a31b3aa6b40986a060a47867003cd97bf59e",
+    "bench_infer.py": "21425511a9bbd843e5848f3dce73c4e2358347c1136c6abc402384d24c520695",
+    "bench_decode.mjs": "f31e1daf2d76642c8f879cf8fad57ce127f4c86f482967458c45e0d6d3afe612",
+    "score.py": "0d0427bf3b75b45ef2e5107ed74fd717c3722437d46389ce9bd946cebe8d1f6b",
+    "audit.py": "673347748de42495fed45d5857d9e605a9fccafd2af4dae72e3fe92575e291d1",
+    "diagnostic.mjs": "6fcf3943317b740eb62c5b252f331998ebe66f1bc2ed0ab7b70395c99c49f548",
+    "repro-data.sh": "7f64297a7e2a6445dc27270063cea563e6108d488c29541230e20358fcf843eb",
+    "repro-benchmark.sh": "e14c449b10d8ce30aa97cbac6146e5abbece10667e2703257f2ae8ed591f0fff",
+    "data/sealed-v4.jsonl": "0499931cb1b8ad6870dfec751efbcba3e299b23fcb32a23a91f595370b70a806",
+    "data/lineage.json": "a5cf8cda78d68f8f2046d6bfad0a1614830e03ea773e843d1b5c42325937b6c5",
+    "models/char.bin": "b35c0d237cecb449c3e4f1d59bffd6f6b77e82f812f07a74b31f7fe83d3b1f21",
+    "models/char.json": "5a9664a0fd1b7ae19e2153833ce34d327c6b4c126e2faf18cf2a0c838a0bda1a",
+    "models/char-parity.json": "0c9a93c239f33a2df4267ea4d71ddc8c0d051dc59928d2887035d96e84dfd0e3",
+    "models/char-training.json": "a56c7e7355f84e9743a2ac20bb1258c9cb71f03c64c81d2ac46345fc2cc25c23",
+    "models/syllable.bin": "7e8d8aab5ce5a00b6b3cb21df7397ede98ed75c1ebe336c0e976f0296dce1858",
+    "models/syllable.json": "6bfe8b7b3d7ef5c2e9e06f2c08f764dba863a5037d6dc5a96a30247fb2c99b8b",
+    "models/syllable-parity.json": "528b2fa01bd08a50f3b9b4d09401d07d024b94e2cd594c70f23726271449286a",
+    "models/syllable-training.json": "33911d3db067754ef17fd1aba241fc671b9929e90ec1550be91250a162e2b238",
+    "payank/dist/context.js": "3b53ffa01f7a68db925e7e143bbaaa0cb884cc47e6966326f8aa206bb0d9f030",
+    "payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+    "payank/dist/lexicon.js": "0a78afc259d6a4d4811b845027f71ad5a79d22f0962d4a54600520bd516cf9f6",
+    "payank/dist/phonology.js": "cd86cff9d2cdbe07950b0b88fb3ed716bf28e966bfc0efcc80a3c7d7b990aecc"
+  },
+  "sourceFiles": {
+    "data/train.jsonl": "2e01bfdbdcb7f8526c54edd54a42bdbd985dd57b37702eb236a986ca61e162b2",
+    "data/dev.jsonl": "d53d0979c7bc035dad88d836b43fe30952b664eaf20f55ed86d64837c725a385",
+    "data/contrast-train.jsonl": "876d80141bdb000aa048a7fbe8e0cbc97be7fb7977f746a06e634eada3914629",
+    "data/contrast-dev.jsonl": "d341927ee69b066737028ebd78811bc290c2247f4bb7d05dab85b3dbdbf76993",
+    "data/train.x.bin": "974f58537ff06b85d6c4e6571c1e4d1482223250b07232ac3eeb0b96bb7c1d20",
+    "data/train.y.bin": "cd61571af1b39c1c1f343461011db9c13f62142fd97c1ae77b299401ab3d204a",
+    "data/train.mask.bin": "03a6b0729730a8280eac290149fc4e0947badadce97bd2c9aeda98f20b8fa18f",
+    "data/train.index.jsonl": "63b68553876767b0f315a616ea1c4430ff6384cf766615af2a0f52503ecd48e2",
+    "data/dev.x.bin": "8aaab07b10cb04cc65642509d78c4d5630093ecef82de19b51ebd7eea4f3cff5",
+    "data/dev.y.bin": "374a1bbce856cede1edd8cde45636156d4c7a083114630d17bba583860558ec2",
+    "data/dev.mask.bin": "bd5dc0f5a8ce90f8deb15a74a1370294a43ef405ebbf8118ed6b826c533c0019",
+    "data/dev.index.jsonl": "aba27e9178e65f3e9bdffad6dc96e822c76745fa50116264c9234a2901e41960"
+  }
+}

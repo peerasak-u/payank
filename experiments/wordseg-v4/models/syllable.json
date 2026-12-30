@@ -1,0 +1,241 @@
+{
+  "id": "syllable",
+  "useSyllable": true,
+  "epoch": 4,
+  "threshold": 0.3,
+  "tensors": {
+    "char.weight": {
+      "offset": 0,
+      "n": 3120,
+      "shape": [
+        130,
+        24
+      ],
+      "type": "i8",
+      "scale": 0.030700732403852807
+    },
+    "ngram.weight": {
+      "offset": 3120,
+      "n": 49164,
+      "shape": [
+        4097,
+        12
+      ],
+      "type": "i8",
+      "scale": 0.029695525882750984
+    },
+    "syllable.weight": {
+      "offset": 52284,
+      "n": 49164,
+      "shape": [
+        4097,
+        12
+      ],
+      "type": "i8",
+      "scale": 0.031823131981797106
+    },
+    "pos.weight": {
+      "offset": 101448,
+      "n": 40,
+      "shape": [
+        10,
+        4
+      ],
+      "type": "i8",
+      "scale": 0.01683191614826833
+    },
+    "conv3.weight": {
+      "offset": 101488,
+      "n": 6528,
+      "shape": [
+        32,
+        68,
+        3
+      ],
+      "type": "i8",
+      "scale": 0.004708026807139239
+    },
+    "conv3.bias": {
+      "offset": 108016,
+      "n": 32,
+      "shape": [
+        32
+      ],
+      "type": "f32",
+      "scale": 1
+    },
+    "conv5.weight": {
+      "offset": 108144,
+      "n": 10880,
+      "shape": [
+        32,
+        68,
+        5
+      ],
+      "type": "i8",
+      "scale": 0.004115428511551985
+    },
+    "conv5.bias": {
+      "offset": 119024,
+      "n": 32,
+      "shape": [
+        32
+      ],
+      "type": "f32",
+      "scale": 1
+    },
+    "lstm.weight_ih_l0": {
+      "offset": 119152,
+      "n": 8192,
+      "shape": [
+        128,
+        64
+      ],
+      "type": "i8",
+      "scale": 0.006191641326964371
+    },
+    "lstm.weight_hh_l0": {
+      "offset": 127344,
+      "n": 4096,
+      "shape": [
+        128,
+        32
+      ],
+      "type": "i8",
+      "scale": 0.008615920862813634
+    },
+    "lstm.bias_ih_l0": {
+      "offset": 131440,
+      "n": 128,
+      "shape": [
+        128
+      ],
+      "type": "f32",
+      "scale": 1
+    },
+    "lstm.bias_hh_l0": {
+      "offset": 131952,
+      "n": 128,
+      "shape": [
+        128
+      ],
+      "type": "f32",
+      "scale": 1
+    },
+    "lstm.weight_ih_l0_reverse": {
+      "offset": 132464,
+      "n": 8192,
+      "shape": [
+        128,
+        64
+      ],
+      "type": "i8",
+      "scale": 0.006233757405769168
+    },
+    "lstm.weight_hh_l0_reverse": {
+      "offset": 140656,
+      "n": 4096,
+      "shape": [
+        128,
+        32
+      ],
+      "type": "i8",
+      "scale": 0.009060762059970164
+    },
+    "lstm.bias_ih_l0_reverse": {
+      "offset": 144752,
+      "n": 128,
+      "shape": [
+        128
+      ],
+      "type": "f32",
+      "scale": 1
+    },
+    "lstm.bias_hh_l0_reverse": {
+      "offset": 145264,
+      "n": 128,
+      "shape": [
+        128
+      ],
+      "type": "f32",
+      "scale": 1
+    },
+    "proj.weight": {
+      "offset": 145776,
+      "n": 4096,
+      "shape": [
+        32,
+        128
+      ],
+      "type": "i8",
+      "scale": 0.004635350441369485
+    },
+    "proj.bias": {
+      "offset": 149872,
+      "n": 32,
+      "shape": [
+        32
+      ],
+      "type": "f32",
+      "scale": 1
+    },
+    "out.weight": {
+      "offset": 150000,
+      "n": 32,
+      "shape": [
+        1,
+        32
+      ],
+      "type": "i8",
+      "scale": 0.002689286714463722
+    },
+    "out.bias": {
+      "offset": 150032,
+      "n": 1,
+      "shape": [
+        1
+      ],
+      "type": "f32",
+      "scale": 1
+    }
+  },
+  "bytes": 150036,
+  "gzipBytes": 133053,
+  "sha256": "7e8d8aab5ce5a00b6b3cb21df7397ede98ed75c1ebe336c0e976f0296dce1858",
+  "dev": {
+    "threshold": 0.3,
+    "f1": 0.8507588860928615,
+    "sources": {
+      "contrast-v4": {
+        "f1": 0.7636113025499656,
+        "runs": 48,
+        "exact": 0.0
+      },
+      "syntheticNER": {
+        "f1": 0.7646109137875363,
+        "runs": 346,
+        "exact": 0.5895953757225434
+      },
+      "tatoeba": {
+        "f1": 0.9375,
+        "runs": 191,
+        "exact": 0.7905759162303665
+      },
+      "wiki": {
+        "f1": 0.8881880733944955,
+        "runs": 589,
+        "exact": 0.6977928692699491
+      },
+      "authored-v3": {
+        "f1": 0.8816781898177247,
+        "runs": 647,
+        "exact": 0.3786707882534776
+      },
+      "authored-v2": {
+        "f1": 0.8689648370074469,
+        "runs": 1097,
+        "exact": 0.422971741112124
+      }
+    }
+  }
+}

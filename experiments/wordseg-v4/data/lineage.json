@@ -1,0 +1,20 @@
+{
+  "v2_commit": "1b0fb8d84baebd4639446924c78df84ca04f36e6",
+  "v3_clean_commit": "d673fff86c268b360a77ee32d67ad51006d23ccd",
+  "verified_prior_sources": {
+    "source-v1/train.jsonl": "e37aed6a89ec8c7b891e04400da8a4ecb4ccfec45464c370d15dd142b483b42c",
+    "source-v1/dev.jsonl": "65ae1f9b9919d21569ed7e802f43a81d991afc692ee17e93bdfe384e4f0ed123",
+    "source-v2/data/train-new.jsonl": "896007f85a91e88690125a0b2bf4135016f7e82f3e8b31cf7f246e11edd7340c",
+    "source-v2/data/dev-new.jsonl": "f1d9abe8a5d1bc5f7cc4dfb452f4009641773df200066e590ec9a98796f587ba",
+    "source-v2/data/wiki.jsonl": "a83cf51dabfb16ec05e0dfc83c575402b5ced180a42abb865a2677270e16f88f",
+    "../clean/data/train.jsonl": "74bed0de6df2abea8ea87e1c63ab89fb072b799baaa917571ff5d64e2f13a75c",
+    "../clean/data/dev.jsonl": "d9f6788c9ebf0e57ef7cd3aa044e54b64dc97d786fabb4b994e6753b91368184"
+  },
+  "v4_original": {
+    "contrast-train": "876d80141bdb000aa048a7fbe8e0cbc97be7fb7977f746a06e634eada3914629",
+    "contrast-dev": "d341927ee69b066737028ebd78811bc290c2247f4bb7d05dab85b3dbdbf76993",
+    "sealed-v4": "0499931cb1b8ad6870dfec751efbcba3e299b23fcb32a23a91f595370b70a806",
+    "train": "2e01bfdbdcb7f8526c54edd54a42bdbd985dd57b37702eb236a986ca61e162b2",
+    "dev": "d53d0979c7bc035dad88d836b43fe30952b664eaf20f55ed86d64837c725a385"
+  }
+}

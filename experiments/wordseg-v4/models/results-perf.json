@@ -1,0 +1,47 @@
+{
+  "method": "40 interleaved inputs of 500 UTF16 characters/model after 10 warmups. Actual minimal neural payload; shared Linux cloud CPU, not Apple hardware.",
+  "models": {
+    "v2": {
+      "rawBytes": 557384,
+      "gzipBytes": 246383,
+      "p50Ms": 14.294330000000627,
+      "p95Ms": 31.19068100000004,
+      "iterations": 40
+    },
+    "v3-gap": {
+      "rawBytes": 894938,
+      "gzipBytes": 457448,
+      "p50Ms": 41.44971700000315,
+      "p95Ms": 66.04942700000174,
+      "iterations": 40
+    },
+    "intl": {
+      "rawBytes": null,
+      "gzipBytes": null,
+      "p50Ms": 0.1711169999998674,
+      "p95Ms": 1.3505759999970905,
+      "iterations": 40
+    },
+    "char": {
+      "rawBytes": 129453,
+      "gzipBytes": 99821,
+      "p50Ms": 41.236127000000124,
+      "p95Ms": 65.62428999999975,
+      "iterations": 40
+    },
+    "syllable": {
+      "rawBytes": 178874,
+      "gzipBytes": 143893,
+      "p50Ms": 48.77885000000242,
+      "p95Ms": 84.52501299999858,
+      "iterations": 40
+    },
+    "ensemble": {
+      "rawBytes": 281572,
+      "gzipBytes": 233564,
+      "p50Ms": 96.61852100000033,
+      "p95Ms": 182.8765139999996,
+      "iterations": 40
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "tud": {
+    "lines": 363,
+    "jsFixedRows": 100,
+    "nearThresholdRecomputedRows": 0,
+    "nearThresholdChangedRows": 0,
+    "nonBorderlineDifferences": 0
+  },
+  "pud": {
+    "lines": 1000,
+    "jsFixedRows": 100,
+    "nearThresholdRecomputedRows": 7,
+    "nearThresholdChangedRows": 0,
+    "nonBorderlineDifferences": 0
+  },
+  "ws160": {
+    "lines": 160,
+    "jsFixedRows": 100,
+    "nearThresholdRecomputedRows": 0,
+    "nearThresholdChangedRows": 0,
+    "nonBorderlineDifferences": 0
+  },
+  "vistec": {
+    "lines": 10000,
+    "jsFixedRows": 100,
+    "nearThresholdRecomputedRows": 154,
+    "nearThresholdChangedRows": 0,
+    "nonBorderlineDifferences": 0
+  },
+  "bestdd": {
+    "lines": 13072,
+    "jsFixedRows": 100,
+    "nearThresholdRecomputedRows": 93,
+    "nearThresholdChangedRows": 0,
+    "nonBorderlineDifferences": 0
+  },
+  "orchidndd": {
+    "lines": 1747,
+    "jsFixedRows": 100,
+    "nearThresholdRecomputedRows": 5,
+    "nearThresholdChangedRows": 0,
+    "nonBorderlineDifferences": 0
+  },
+  "khm": {
+    "lines": 13731,
+    "jsFixedRows": 100,
+    "nearThresholdRecomputedRows": 101,
+    "nearThresholdChangedRows": 0,
+    "nonBorderlineDifferences": 0
+  }
+}

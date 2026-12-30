@@ -1,0 +1,221 @@
+{
+  "id": "char",
+  "useSyllable": false,
+  "epoch": 3,
+  "threshold": -0.3,
+  "tensors": {
+    "char.weight": {
+      "offset": 0,
+      "n": 3120,
+      "shape": [
+        130,
+        24
+      ],
+      "type": "i8",
+      "scale": 0.03097306649515948
+    },
+    "ngram.weight": {
+      "offset": 3120,
+      "n": 49164,
+      "shape": [
+        4097,
+        12
+      ],
+      "type": "i8",
+      "scale": 0.030894452192651942
+    },
+    "conv3.weight": {
+      "offset": 52284,
+      "n": 6528,
+      "shape": [
+        32,
+        68,
+        3
+      ],
+      "type": "i8",
+      "scale": 0.00386530700631029
+    },
+    "conv3.bias": {
+      "offset": 58812,
+      "n": 32,
+      "shape": [
+        32
+      ],
+      "type": "f32",
+      "scale": 1
+    },
+    "conv5.weight": {
+      "offset": 58940,
+      "n": 10880,
+      "shape": [
+        32,
+        68,
+        5
+      ],
+      "type": "i8",
+      "scale": 0.004168652174041027
+    },
+    "conv5.bias": {
+      "offset": 69820,
+      "n": 32,
+      "shape": [
+        32
+      ],
+      "type": "f32",
+      "scale": 1
+    },
+    "lstm.weight_ih_l0": {
+      "offset": 69948,
+      "n": 8192,
+      "shape": [
+        128,
+        64
+      ],
+      "type": "i8",
+      "scale": 0.006262973068267342
+    },
+    "lstm.weight_hh_l0": {
+      "offset": 78140,
+      "n": 4096,
+      "shape": [
+        128,
+        32
+      ],
+      "type": "i8",
+      "scale": 0.00641065319692056
+    },
+    "lstm.bias_ih_l0": {
+      "offset": 82236,
+      "n": 128,
+      "shape": [
+        128
+      ],
+      "type": "f32",
+      "scale": 1
+    },
+    "lstm.bias_hh_l0": {
+      "offset": 82748,
+      "n": 128,
+      "shape": [
+        128
+      ],
+      "type": "f32",
+      "scale": 1
+    },
+    "lstm.weight_ih_l0_reverse": {
+      "offset": 83260,
+      "n": 8192,
+      "shape": [
+        128,
+        64
+      ],
+      "type": "i8",
+      "scale": 0.007494145490991788
+    },
+    "lstm.weight_hh_l0_reverse": {
+      "offset": 91452,
+      "n": 4096,
+      "shape": [
+        128,
+        32
+      ],
+      "type": "i8",
+      "scale": 0.007112065168816273
+    },
+    "lstm.bias_ih_l0_reverse": {
+      "offset": 95548,
+      "n": 128,
+      "shape": [
+        128
+      ],
+      "type": "f32",
+      "scale": 1
+    },
+    "lstm.bias_hh_l0_reverse": {
+      "offset": 96060,
+      "n": 128,
+      "shape": [
+        128
+      ],
+      "type": "f32",
+      "scale": 1
+    },
+    "proj.weight": {
+      "offset": 96572,
+      "n": 4096,
+      "shape": [
+        32,
+        128
+      ],
+      "type": "i8",
+      "scale": 0.004848897457122803
+    },
+    "proj.bias": {
+      "offset": 100668,
+      "n": 32,
+      "shape": [
+        32
+      ],
+      "type": "f32",
+      "scale": 1
+    },
+    "out.weight": {
+      "offset": 100796,
+      "n": 32,
+      "shape": [
+        1,
+        32
+      ],
+      "type": "i8",
+      "scale": 0.00320555727312884
+    },
+    "out.bias": {
+      "offset": 100828,
+      "n": 1,
+      "shape": [
+        1
+      ],
+      "type": "f32",
+      "scale": 1
+    }
+  },
+  "bytes": 100832,
+  "gzipBytes": 88978,
+  "sha256": "b35c0d237cecb449c3e4f1d59bffd6f6b77e82f812f07a74b31f7fe83d3b1f21",
+  "dev": {
+    "threshold": -0.3,
+    "f1": 0.8334456103238964,
+    "sources": {
+      "contrast-v4": {
+        "f1": 0.7479784366576819,
+        "runs": 48,
+        "exact": 0.0
+      },
+      "syntheticNER": {
+        "f1": 0.7182701347539956,
+        "runs": 346,
+        "exact": 0.5375722543352601
+      },
+      "tatoeba": {
+        "f1": 0.9314946619217082,
+        "runs": 191,
+        "exact": 0.7539267015706806
+      },
+      "wiki": {
+        "f1": 0.8669029057406095,
+        "runs": 589,
+        "exact": 0.6604414261460102
+      },
+      "authored-v3": {
+        "f1": 0.8805051056200796,
+        "runs": 647,
+        "exact": 0.3462132921174652
+      },
+      "authored-v2": {
+        "f1": 0.8555224172493033,
+        "runs": 1097,
+        "exact": 0.41203281677301734
+      }
+    }
+  }
+}

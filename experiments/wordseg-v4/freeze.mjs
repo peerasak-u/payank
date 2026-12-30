@@ -1,0 +1,11 @@
+import fs from 'node:fs';import {createHash} from 'node:crypto';
+const hash=p=>createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+if(hash('data/sealed-v4.jsonl')!=='0499931cb1b8ad6870dfec751efbcba3e299b23fcb32a23a91f595370b70a806')throw Error('pre-fit sealed set changed');
+const ids=['char','syllable'],results=[...ids.map(id=>JSON.parse(fs.readFileSync('models/'+id+'.json'))),JSON.parse(fs.readFileSync('models/ensemble.json'))];
+for(const id of ids){if(JSON.parse(fs.readFileSync('models/'+id+'-training.json')).length!==4)throw Error('four epochs not completed '+id)}
+for(const r of results.filter(x=>x.id!=='ensemble'))if(hash('models/'+r.id+'.bin')!==r.sha256)throw Error('weights changed');
+const files=['freeze.mjs','features.mjs','data.mjs','prepare.mjs','contexts.py','train.py','ensemble.py','models/ensemble.json','runtime.mjs','model.mjs','node-loader.mjs','demo.mjs','pack.mjs','test.mjs','predict.mjs','bench_features.mjs','bench_infer.py','bench_decode.mjs','score.py','audit.py','diagnostic.mjs','repro-data.sh','repro-benchmark.sh','data/sealed-v4.jsonl','data/lineage.json',...ids.flatMap(id=>['models/'+id+'.bin','models/'+id+'.json','models/'+id+'-parity.json','models/'+id+'-training.json']),...fs.readdirSync('payank/dist').filter(s=>s.endsWith('.js')).map(s=>'payank/dist/'+s)];
+const sources=['data/train.jsonl','data/dev.jsonl','data/contrast-train.jsonl','data/contrast-dev.jsonl','data/train.x.bin','data/train.y.bin','data/train.mask.bin','data/train.index.jsonl','data/dev.x.bin','data/dev.y.bin','data/dev.mask.bin','data/dev.index.jsonl'];
+const selected=[...results].sort((a,b)=>b.dev.f1-a.dev.f1)[0].id;
+const report={version:4,protocol:'Two equally wide Conv-BiLSTM models, char-only vs soft Payank syllable features; fixed 4 epochs/weighted same independent data, quantized dev checkpoint/threshold selection; Dev-only alpha/threshold calibration of a third two-model mixture; official benchmark and freshly authored sealed diagnostic never used to fit or tune. Exact source audit after freeze. Prior benchmark scores are historical only.',node:process.version,selected,results,files:Object.fromEntries(files.map(f=>[f,hash(f)])),sourceFiles:Object.fromEntries(sources.map(f=>[f,hash(f)]))};
+fs.writeFileSync('models/frozen.json',JSON.stringify(report,null,2));console.log('frozen',selected,hash('models/frozen.json'))

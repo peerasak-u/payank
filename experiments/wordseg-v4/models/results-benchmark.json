@@ -1,0 +1,125 @@
+{
+  "char": {
+    "sets": {
+      "tud": {
+        "lines": 363,
+        "word_f1": 79.18,
+        "boundary_f1": 90.42
+      },
+      "pud": {
+        "lines": 1000,
+        "word_f1": 73.53,
+        "boundary_f1": 87.94
+      },
+      "ws160": {
+        "lines": 160,
+        "word_f1": 73.56,
+        "boundary_f1": 85.33
+      },
+      "vistec": {
+        "lines": 10000,
+        "word_f1": 73.35,
+        "boundary_f1": 86.18
+      },
+      "bestdd": {
+        "lines": 13072,
+        "word_f1": 77.61,
+        "boundary_f1": 89.08
+      },
+      "orchidndd": {
+        "lines": 1747,
+        "word_f1": 73.08,
+        "boundary_f1": 84.93
+      },
+      "khm": {
+        "lines": 13731,
+        "word_f1": 78.57,
+        "boundary_f1": 89.75
+      }
+    },
+    "avg_word_f1": 75.55,
+    "avg_boundary_f1": 87.66
+  },
+  "syllable": {
+    "sets": {
+      "tud": {
+        "lines": 363,
+        "word_f1": 79.66,
+        "boundary_f1": 90.85
+      },
+      "pud": {
+        "lines": 1000,
+        "word_f1": 74.83,
+        "boundary_f1": 88.56
+      },
+      "ws160": {
+        "lines": 160,
+        "word_f1": 75.62,
+        "boundary_f1": 86.42
+      },
+      "vistec": {
+        "lines": 10000,
+        "word_f1": 74.85,
+        "boundary_f1": 87.01
+      },
+      "bestdd": {
+        "lines": 13072,
+        "word_f1": 78.42,
+        "boundary_f1": 89.52
+      },
+      "orchidndd": {
+        "lines": 1747,
+        "word_f1": 74.46,
+        "boundary_f1": 85.77
+      },
+      "khm": {
+        "lines": 13731,
+        "word_f1": 78.42,
+        "boundary_f1": 89.75
+      }
+    },
+    "avg_word_f1": 76.61,
+    "avg_boundary_f1": 88.27
+  },
+  "ensemble": {
+    "sets": {
+      "tud": {
+        "lines": 363,
+        "word_f1": 80.27,
+        "boundary_f1": 91.2
+      },
+      "pud": {
+        "lines": 1000,
+        "word_f1": 75.79,
+        "boundary_f1": 89.15
+      },
+      "ws160": {
+        "lines": 160,
+        "word_f1": 76.42,
+        "boundary_f1": 86.99
+      },
+      "vistec": {
+        "lines": 10000,
+        "word_f1": 75.44,
+        "boundary_f1": 87.36
+      },
+      "bestdd": {
+        "lines": 13072,
+        "word_f1": 78.76,
+        "boundary_f1": 89.77
+      },
+      "orchidndd": {
+        "lines": 1747,
+        "word_f1": 75.16,
+        "boundary_f1": 86.3
+      },
+      "khm": {
+        "lines": 13731,
+        "word_f1": 78.39,
+        "boundary_f1": 89.82
+      }
+    },
+    "avg_word_f1": 77.18,
+    "avg_boundary_f1": 88.66
+  }
+}

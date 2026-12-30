@@ -1,0 +1,24 @@
+import fs from 'node:fs';
+import {featureMatrix,windows,runs,legal,FEATURES} from './features.mjs';
+const read=n=>fs.readFileSync('data/'+n+'.jsonl','utf8').trim().split('\n').map(JSON.parse);
+for(const name of ['train','dev']){
+ const rows=read(name),files=['x','y','mask','index','runs'].map(x=>fs.openSync('data/'+name+'.'+x+(x==='index'||x==='runs'?'.jsonl':'.bin'),'w'));
+ let offset=0,runId=0,chars=0,illegal=0,count=0;
+ for(const r of rows){
+  let off=0;const gold=new Set([0]);for(const t of r.tokens){off+=t.length;gold.add(off)}
+  for(const run of runs(r.text)){
+   if(!run.thai||run.text.length<2)continue;
+   const s=run.text,n=s.length,x=featureMatrix(s,true),g=[0];for(let i=1;i<n;i++)if(gold.has(run.start+i)){g.push(i);if(!legal(s,i))illegal++}g.push(n);
+   fs.writeSync(files[4],JSON.stringify({runId,n,gold:g,source:r.source})+'\n');
+   for(const w of windows(n)){
+    const l=w.end-w.start,feat=x.subarray(w.start*FEATURES,w.end*FEATURES),y=new Uint8Array(l),mask=new Uint8Array(l);
+    for(let j=0;j<l;j++){const i=w.start+j;y[j]=gold.has(run.start+i)?1:0;mask[j]=(i>0&&i>=w.lo&&i<w.hi&&legal(s,i))?1:0}
+    fs.writeSync(files[0],Buffer.from(feat.buffer,feat.byteOffset,feat.byteLength));fs.writeSync(files[1],Buffer.from(y));fs.writeSync(files[2],Buffer.from(mask));
+    fs.writeSync(files[3],JSON.stringify({offset,length:l,pad:w.pad,runId,start:w.start,lo:w.lo,hi:w.hi,weight:r.weight,source:r.source})+'\n');
+    offset+=l;count++;chars+=l
+   }runId++
+  }
+ }
+ for(const f of files)fs.closeSync(f);
+ console.log(name,rows.length,runId,'runs',count,'windows',chars,'char instances',illegal,'gold cuts prohibited by spelling rules')
+}
