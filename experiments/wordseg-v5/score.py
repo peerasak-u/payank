@@ -18,6 +18,6 @@ for m in [v['id'] for v in json.load(open('models/frozen.json'))['variants']]:
   r['sets'][n]={'lines':len(rows),'word_f1':round(wf,2),'boundary_f1':round(bf,2),'word_f1_unrounded':wf,'boundary_f1_unrounded':bf}
  for k in ['word_f1','boundary_f1']:
   r['avg_'+k+'_unrounded']=sum(raw[k])/len(names)
-  r['avg_'+k]=round(r['avg_'+k+'_unrounded'],2)
+  r['avg_'+k]=round(sum(v[k] for v in r['sets'].values())/len(names),2)
  out[m]=r;print(m,r['avg_word_f1'],r['avg_boundary_f1'],flush=True)
 pathlib.Path('models/results-benchmark.json').write_text(json.dumps(out,indent=2))

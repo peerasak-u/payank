@@ -1,9 +1,9 @@
 // Frozen exported weights/reference logits, actual JS features and decoding.
 // Predetermined sample and near-margin threshold checks. For span DP, evaluate
 // actual JS on fixed 100 rows/set and fail if resulting whitespace/text differs.
-import fs from 'node:fs';import {verify,load} from './model.mjs';import {legal,tokenizeOther} from './features.mjs';import {combine} from './variant.mjs';import {createHybrid} from './hybrid-v3/q4.mjs';
+import fs from 'node:fs';import {verify,load} from './model.mjs';import {legal,tokenizeOther} from './features.mjs';import {combine} from './variant.mjs';import {createHybrid} from './hybrid-v3/q4.mjs';import {createLex} from './lex/lookup.mjs';
 const f=verify(),variants=f.variants,ids=[...new Set(variants.flatMap(v=>v.parts))],models=Object.fromEntries(ids.map(id=>[id,load(id)]));
-const tableBuf=fs.readFileSync('models/span.bin'),table=new Int8Array(tableBuf.buffer,tableBuf.byteOffset,tableBuf.byteLength);const hc=JSON.parse(fs.readFileSync('hybrid-v3/config.json')),hybrid=createHybrid(hc,Object.fromEntries(Object.keys(hc.arrays).map(k=>[k,fs.readFileSync('hybrid-v3/'+k+'.q4')])));const comps=Object.fromEntries(variants.map(v=>[v.id,combine(v,models,table,hybrid)])),stats={};
+const tableBuf=fs.readFileSync('models/span.bin'),table=new Int8Array(tableBuf.buffer,tableBuf.byteOffset,tableBuf.byteLength);const hc=JSON.parse(fs.readFileSync('hybrid-v3/config.json')),hybrid=createHybrid(hc,Object.fromEntries(Object.keys(hc.arrays).map(k=>[k,fs.readFileSync('hybrid-v3/'+k+'.q4')])));const lex=variants.some(v=>v.lexWeight)?createLex(fs.readFileSync('lex/words.bloom')):null;const comps=Object.fromEntries(variants.map(v=>[v.id,combine(v,models,table,hybrid,lex)])),stats={};
 function f32(p){const b=fs.readFileSync(p);return new Float32Array(b.buffer,b.byteOffset,b.byteLength/4)}
 for(const set of process.argv.slice(2)){
  const rows=fs.readFileSync('bench-cache/'+set+'.rows.jsonl','utf8').trim().split('\n').map(JSON.parse),scores=Object.fromEntries(ids.map(id=>[id,f32('bench-cache/'+set+'.'+id+'.logits.bin')])),out=Object.fromEntries(variants.map(v=>[v.id,[]]));let fixedChecks=0,near=0,changed=0;

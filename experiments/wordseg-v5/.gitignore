@@ -18,3 +18,6 @@ hybrid-v3/config.json
 
 models/*.pt.tmp
 data/dual-*.jsonl
+
+lex/words.bloom
+lex/metadata.json

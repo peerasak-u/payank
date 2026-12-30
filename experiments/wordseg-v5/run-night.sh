@@ -11,6 +11,7 @@ if [[ ! -f models/frozen.json ]]; then
   python -u dev_logits.py "${modes[@]}"
   node calibrate.mjs "${modes[@]}"
   node hybrid_dev.mjs "${modes[@]}"
+  if [[ -f lex/words.bloom ]]; then node hybrid_lex_dev.mjs; fi
   for mode in "${modes[@]}"; do node test.mjs "$mode"; done
   node freeze.mjs
 fi
