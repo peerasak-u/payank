@@ -1,0 +1,66 @@
+{
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "reportedLogicalCPUs": 9,
+  "method": "80 interleaved 500 UTF16-char inputs/model after 24/model warmups. No other experiment workers running. Actual minimal V2 payload. Wall-clock, shared cloud CPU, not Mac/iPhone.",
+  "models": {
+    "v1": {
+      "rawBytes": 57089,
+      "gzipBytes": 31217,
+      "p50Ms": 10.274226000001363,
+      "p95Ms": 22.745206999999937,
+      "iterations": 80
+    },
+    "intl": {
+      "rawBytes": null,
+      "gzipBytes": null,
+      "p50Ms": 0.19613399999980174,
+      "p95Ms": 0.97961800000121,
+      "iterations": 80
+    },
+    "plain128": {
+      "rawBytes": 164170,
+      "gzipBytes": 86301,
+      "p50Ms": 12.077360999999655,
+      "p95Ms": 24.58353100000022,
+      "iterations": 80
+    },
+    "cohesion128": {
+      "rawBytes": 426313,
+      "gzipBytes": 143576,
+      "p50Ms": 14.473551999999472,
+      "p95Ms": 32.61310299999968,
+      "iterations": 80
+    },
+    "hybrid128": {
+      "rawBytes": 426313,
+      "gzipBytes": 169368,
+      "p50Ms": 14.587464000000182,
+      "p95Ms": 30.39741199999844,
+      "iterations": 80
+    },
+    "hybrid256": {
+      "rawBytes": 557384,
+      "gzipBytes": 246383,
+      "p50Ms": 13.941996000001382,
+      "p95Ms": 30.919503999999506,
+      "iterations": 80
+    },
+    "span": {
+      "rawBytes": 557468,
+      "gzipBytes": 194658,
+      "p50Ms": 22.8891679999997,
+      "p95Ms": 41.047811000000365,
+      "iterations": 80
+    },
+    "structured": {
+      "rawBytes": 557472,
+      "gzipBytes": 194670,
+      "p50Ms": 21.24521100000129,
+      "p95Ms": 39.27825000000121,
+      "iterations": 80
+    }
+  }
+}

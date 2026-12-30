@@ -1,0 +1,10 @@
+data/train-*.jsonl
+data/dev-*.jsonl
+data/wiki.jsonl
+data/wiki-pseudo.jsonl
+benchmark/
+predictions/
+payload/
+.venv/
+__pycache__/
+*.log

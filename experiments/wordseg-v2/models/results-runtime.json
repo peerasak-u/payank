@@ -1,0 +1,66 @@
+{
+  "v1": {
+    "rawBytes": 57089,
+    "gzipBytes": 31217,
+    "p50Ms": 13.975889999999708,
+    "p95Ms": 25.49112999999943,
+    "sampleChars": 500,
+    "iterations": 60
+  },
+  "intl": {
+    "rawBytes": null,
+    "gzipBytes": null,
+    "p50Ms": 0.05871800000022631,
+    "p95Ms": 0.33659500000067055,
+    "sampleChars": 500,
+    "iterations": 60
+  },
+  "plain128": {
+    "rawBytes": 164170,
+    "gzipBytes": 86301,
+    "p50Ms": 13.041849000000184,
+    "p95Ms": 22.455668000000514,
+    "sampleChars": 500,
+    "iterations": 60
+  },
+  "cohesion128": {
+    "rawBytes": 426313,
+    "gzipBytes": 143576,
+    "p50Ms": 23.40415899999971,
+    "p95Ms": 47.60092999999961,
+    "sampleChars": 500,
+    "iterations": 60
+  },
+  "hybrid128": {
+    "rawBytes": 426313,
+    "gzipBytes": 169368,
+    "p50Ms": 13.68467899999996,
+    "p95Ms": 24.158900000000358,
+    "sampleChars": 500,
+    "iterations": 60
+  },
+  "hybrid256": {
+    "rawBytes": 557384,
+    "gzipBytes": 246383,
+    "p50Ms": 13.338991000000533,
+    "p95Ms": 20.02521700000034,
+    "sampleChars": 500,
+    "iterations": 60
+  },
+  "span": {
+    "rawBytes": 557468,
+    "gzipBytes": 194658,
+    "p50Ms": 20.92117600000165,
+    "p95Ms": 35.64572899999985,
+    "sampleChars": 500,
+    "iterations": 60
+  },
+  "structured": {
+    "rawBytes": 557472,
+    "gzipBytes": 194670,
+    "p50Ms": 22.613423999999213,
+    "p95Ms": 33.09156299999995,
+    "sampleChars": 500,
+    "iterations": 60
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "tud": {
+    "train-v1": 0,
+    "train-new": 0,
+    "wiki": 0,
+    "dev-v1": 0,
+    "dev-new": 0,
+    "dev-manual": 0
+  },
+  "pud": {
+    "train-v1": 0,
+    "train-new": 0,
+    "wiki": 0,
+    "dev-v1": 0,
+    "dev-new": 0,
+    "dev-manual": 0
+  },
+  "ws160": {
+    "train-v1": 0,
+    "train-new": 0,
+    "wiki": 0,
+    "dev-v1": 0,
+    "dev-new": 0,
+    "dev-manual": 0
+  },
+  "vistec": {
+    "train-v1": 0,
+    "train-new": 0,
+    "wiki": 0,
+    "dev-v1": 0,
+    "dev-new": 0,
+    "dev-manual": 0
+  },
+  "bestdd": {
+    "train-v1": 0,
+    "train-new": 0,
+    "wiki": 0,
+    "dev-v1": 0,
+    "dev-new": 0,
+    "dev-manual": 0
+  },
+  "orchidndd": {
+    "train-v1": 0,
+    "train-new": 0,
+    "wiki": 0,
+    "dev-v1": 0,
+    "dev-new": 0,
+    "dev-manual": 0
+  },
+  "khm": {
+    "train-v1": 0,
+    "train-new": 0,
+    "wiki": 0,
+    "dev-v1": 0,
+    "dev-new": 0,
+    "dev-manual": 0
+  }
+}
