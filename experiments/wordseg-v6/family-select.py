@@ -23,6 +23,11 @@ if missing and not args.allow_incomplete:raise SystemExit('unfinished: '+', '.jo
 results.sort(key=lambda r:(-r['devF1'],r['rawBytes'],r['variant']))
 family=next((v for v in results if v['family']=='v6'),None)
 assert family is not None
+pre=D/'v6-preselection.json'
+if pre.exists():
+ q=json.loads(pre.read_text());assert q['devSha256']==devsha and q['winner']['variant']==family['variant'] and q['winner']['frozenSha256']==family['frozenSha256'],'V6 frozen selection differs from preselection'
+ for row in q['candidates']:
+  assert any(r['family']=='v6' and r['variant']==row['variant'] and r['frozenSha256']==row['frozenSha256'] for r in results),'V6 candidate hash changed: '+row['variant']
 manifest={'frozenAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'fixedDevSha256':devsha,'selectionRule':'highest independent dev macro objective; smaller raw bytes tiebreak; no official benchmark scores read','overallWinner':results[0],'v6Winner':family,'candidates':results,'unfinished':missing}
 p=D/'family-frozen.json'
 if p.exists():raise SystemExit('Family already frozen; do not overwrite selection after evaluation.')

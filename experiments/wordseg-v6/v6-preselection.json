@@ -1,0 +1,64 @@
+{
+  "timestamp": "2026-12-30T16:49:17.468019+00:00",
+  "evaluation": "Independent dev-only; no official benchmark accessed; official results pending",
+  "devSha256": "f79f582eded5d7d0212b14c96e26c9c6a7c0345e5b337f71c7f0d1cf468fc5a1",
+  "selectionRule": "highest identical dev macro objective, smaller raw bytes break ties",
+  "winner": {
+    "variant": "widehash",
+    "id": "dilated-span",
+    "devF1": 0.8841453529178259,
+    "rawBytes": 911151,
+    "gzipBytes": 759777,
+    "frozenSha256": "7c507ed0e5ec1c0d6f2aad7390fcc3cb275897f26efb26e6f903dea94a35b993"
+  },
+  "candidates": [
+    {
+      "variant": "widehash",
+      "id": "dilated-span",
+      "devF1": 0.8841453529178259,
+      "rawBytes": 911151,
+      "gzipBytes": 759777,
+      "frozenSha256": "7c507ed0e5ec1c0d6f2aad7390fcc3cb275897f26efb26e6f903dea94a35b993"
+    },
+    {
+      "variant": "baseline",
+      "id": "dilated-span",
+      "devF1": 0.8836981407219049,
+      "rawBytes": 648899,
+      "gzipBytes": 533969,
+      "frozenSha256": "9233068c42c65401c13fc9f497866baeea0afa1c97d75352bf9544b9b32b9dc1"
+    },
+    {
+      "variant": "bigspan",
+      "id": "dilated-span",
+      "devF1": 0.88330658625913,
+      "rawBytes": 911043,
+      "gzipBytes": 729700,
+      "frozenSha256": "168767900282a99fa9f960e012ce9a179c42eff7d85d2a381f24cff412bd4d4b"
+    },
+    {
+      "variant": "spanloss",
+      "id": "dilated-span",
+      "devF1": 0.8808096261434863,
+      "rawBytes": 649000,
+      "gzipBytes": 534928,
+      "frozenSha256": "d5980123b871cf55e88c3294bc54e906dc6f1815525cb48da4f3932eb275e0fb"
+    },
+    {
+      "variant": "hier",
+      "id": "dilated-syhier-span",
+      "devF1": 0.8796760195875193,
+      "rawBytes": 667064,
+      "gzipBytes": 550548,
+      "frozenSha256": "a2d7f3e3dc57c5adefeb711592e02ee900d1e670cc8a75a4f922d1240b708ae9"
+    },
+    {
+      "variant": "maskweak",
+      "id": "dilated-span",
+      "devF1": 0.8743911358895269,
+      "rawBytes": 649005,
+      "gzipBytes": 535835,
+      "frozenSha256": "f1c91a8c6ce762c9ec5abd80228803e7be54260cbbe42ffd236d918eabace6f0"
+    }
+  ]
+}
