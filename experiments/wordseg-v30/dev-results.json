@@ -1,0 +1,10 @@
+{
+  "experiment": "original entity/dialect semantic augmentation",
+  "newRows": 13845,
+  "newChars": 618827,
+  "newSourceSha256": "5cc98e3e114058bb2dec68dfab78445d3b69c85484c5769ca7c59d8b6b00e014",
+  "devF1": 0.8977444538863208,
+  "matchingV23DevF1": 0.905888152125911,
+  "rawBytes": 911156,
+  "decision": "no independent dev gain, not promoted, no official scoring"
+}
