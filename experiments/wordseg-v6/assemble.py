@@ -1,9 +1,12 @@
 """Keep V5 dev exactly fixed; add independent lexical train, no benchmark read."""
 from pathlib import Path
-import json,hashlib,shutil
-D=Path(__file__).resolve().parent; V5=D.parent/'wordseg-v5'; W=D/'work'; (W/'data').mkdir(parents=True,exist_ok=True)
+import json,hashlib,shutil,sys
+D=Path(__file__).resolve().parent; V5=D.parent/'wordseg-v5'; wide='widehash' in sys.argv; W=D/('work-widehash' if wide else 'work'); (W/'data').mkdir(parents=True,exist_ok=True)
 for name in ['train.py','prepare.mjs','features.mjs','runtime.mjs','model.mjs','variant.mjs','span.mjs','span_train.mjs','test.mjs','score.py','audit.py','pack.mjs','node-loader.mjs','dev_logits.py','calibrate.mjs']:
  shutil.copy2(V5/name,W/name)
+if wide:
+ p=W/'train.py';p.write_text(p.read_text().replace('nn.Embedding(8193,16','nn.Embedding(16385,16'))
+ p=W/'features.mjs';p.write_text(p.read_text().replace('HASH_N=8193','HASH_N=16385').replace('hash(s)&8191','hash(s)&16383'))
 shutil.copytree(V5/'payank',W/'payank',dirs_exist_ok=True)
 dev=V5/'data/dev.jsonl'; train=V5/'data/train.jsonl'; extra=D/'data/lexical-train.jsonl'
 diag=D/'data/lexical-diagnostic.jsonl'; out=W/'data/train.jsonl'
