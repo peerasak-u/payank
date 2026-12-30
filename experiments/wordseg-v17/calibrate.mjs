@@ -1,0 +1,18 @@
+// Full independent dev; exact V13 generic orthography, compare precision only.
+import fs from 'node:fs';import {runs} from './features.mjs';import {createHybrid} from './hybrid-v3/q4.mjs';import {createLex} from './lex/lookup.mjs';import {other,post} from './rules.mjs';
+const read=p=>fs.readFileSync(p,'utf8').trim().split('\n').map(JSON.parse),hc=JSON.parse(fs.readFileSync('hybrid-v3/config.json')),hy=createHybrid(hc,Object.fromEntries(Object.keys(hc.arrays).map(k=>[k,fs.readFileSync('hybrid-v3/'+k+'.q4')]))),lex=createLex(fs.readFileSync('lex/words.bloom')),rule={name:'mixed',abbr:true};
+const ids=['v8-q4','v9cascade-q4'],rr=read('data/dev.runs.jsonl'),rows=read('data/dev.jsonl');let j=0,offset=0;
+function spans(tokens){let o=0,g=[];for(const t of tokens){for(const a of t.matchAll(/\S+/g))g.push((o+a.index)+':'+(o+a.index+a[0].length));o+=t.length;}return g}
+const rdata=rows.map(r=>({source:r.source,gold:new Set(spans(r.tokens)),runs:runs(r.text).map(a=>{if(!a.thai)return {...a,p:other(a.text,rule)};if(a.text.length<2)return {...a,p:[a.text]};const g=rr[j++];if(g.n!==a.text.length||g.source!==r.source)throw Error('run mismatch');const x={...a,offset,q:hy.logits(a.text)};offset+=g.n;return x})}));
+const zs=Object.fromEntries(ids.map(id=>{const b=fs.readFileSync('models/'+id+'-dev-logits.bin');if(b.byteLength!==offset*4)throw Error('bad logits');return [id,new Float32Array(b.buffer,b.byteOffset,b.byteLength/4)]}));
+const baseFiles=['runtime.mjs','features.mjs','rules.mjs','node-loader-v15.mjs',...fs.readdirSync('payank/dist').filter(n=>n.endsWith('.js')).map(n=>'payank/dist/'+n),...['q4.mjs','runtime.mjs','config.json','stats.q4','base.q4','residual.q4','span.q4','base/runtime.mjs','base/v1-runtime.mjs'].map(n=>'hybrid-v3/'+n),'lex/lookup.mjs','lex/words.bloom','lex/metadata.json','lex/NOTICE'];
+const baseBytes=baseFiles.reduce((n,p)=>n+fs.statSync(p).size,0),sizeFor=(parts)=>baseBytes+parts.reduce((n,id)=>{const c=JSON.parse(fs.readFileSync('models/'+id+'.json'));delete c.dev;return n+Buffer.byteLength(JSON.stringify(c))+fs.statSync('models/'+id+'.bin').size},0)+1800; // conservative config reserve
+const cs=[];const parts=ids,size=sizeFor(parts);if(size>1000000)throw Error('cap');for(const spanMultiplier of [0,.5,1,2])for(const prune of [-3.5,-2.5,-1.5])for(const threshold of [.3,.6,.9])for(const lexWeight of [.25,.5,1])cs.push({id:'v17-lattice',parts,alpha:.5,beta:.5,threshold,lexWeight,spanMultiplier,prune,rule,estimatedRawUpperBytes:size});
+
+console.log('eligible configs',cs.length,'base bytes',baseBytes);
+const counts=cs.map(()=>({}));
+for(let rn=0;rn<rdata.length;rn++){const r=rdata[rn];for(let k=0;k<cs.length;k++){const c=cs[k],pred=post(r.runs.flatMap(a=>{if(a.p)return a.p;const x=zs[c.parts[0]].subarray(a.offset,a.offset+a.text.length),y=zs[c.parts[1]].subarray(a.offset,a.offset+a.text.length),z=Float32Array.from(x,(p,i)=>(1-c.beta)*p+c.beta*y[i]);return hy.decodeWith(a.q,z,c.alpha,c.threshold,0,lex,c.lexWeight,c.spanMultiplier,c.prune)}),rule);
+ const p=new Set(spans(pred)),v=counts[k][r.source]??=[0,0,0];for(const t of p)if(r.gold.has(t))v[0]++;v[1]+=p.size;v[2]+=r.gold.size}
+ if(rn%500===0)console.log('V17 independent dev row',rn,rdata.length)}
+const all=cs.map((c,k)=>{const sources=Object.fromEntries(Object.entries(counts[k]).map(([s,[t,p,g]])=>[s,2*t/(p+g)])),a=Object.entries(sources).filter(([k])=>/^(authored|contrast|dual)/.test(k)).map(x=>x[1]),b=Object.entries(sources).filter(([k])=>!/^(authored|contrast|dual)/.test(k)).map(x=>x[1]);return {...c,f1:.5*a.reduce((x,y)=>x+y)/a.length+.5*b.reduce((x,y)=>x+y)/b.length,sources}}).sort((a,b)=>b.f1-a.f1);
+fs.writeFileSync('models/v17-calibration.json',JSON.stringify({all,selected:all[0]},null,2));console.log('V17 winner',all[0]);

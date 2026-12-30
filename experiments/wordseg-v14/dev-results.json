@@ -1,0 +1,8 @@
+{
+  "experiment": "exact span integrity auxiliary loss on strong labels only",
+  "sameTrainingTextsWordLabels": true,
+  "devF1": 0.8754161103617702,
+  "matchingV10MaskedDevF1": 0.8954554105598267,
+  "rawBytes": 649000,
+  "decision": "no independent dev gain, not promoted, no official scoring"
+}
