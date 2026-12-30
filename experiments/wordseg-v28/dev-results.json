@@ -1,0 +1,7 @@
+{
+  "experiment": "weak-source loss mask .35 epochs3\u20134, same V23 text/labels and weights",
+  "devF1": 0.9025938048843831,
+  "matchingV23DevF1": 0.905888152125911,
+  "rawBytes": 911157,
+  "decision": "no independent dev gain, not promoted, no official scoring"
+}
