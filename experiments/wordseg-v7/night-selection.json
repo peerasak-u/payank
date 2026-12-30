@@ -1,0 +1,39 @@
+{
+  "timestamp": "2026-12-30T17:06:51.907908+00:00",
+  "selectionRule": "independent dev macro objective only, smaller size tiebreak; official benchmark never used for selection",
+  "devSha256": "f79f582eded5d7d0212b14c96e26c9c6a7c0345e5b337f71c7f0d1cf468fc5a1",
+  "winner": {
+    "family": "v5",
+    "variant": "dev-winner",
+    "devF1": 0.8940520752713839,
+    "id": "hybrid-joint-lex",
+    "rawBytes": 975313,
+    "frozenSha256": "1e8d34bfae6ff9d1925ff66c2ec3b6d26c68357263c02220862e4cbcad8841e6"
+  },
+  "familyWinners": [
+    {
+      "family": "v5",
+      "variant": "dev-winner",
+      "devF1": 0.8940520752713839,
+      "id": "hybrid-joint-lex",
+      "rawBytes": 975313,
+      "frozenSha256": "1e8d34bfae6ff9d1925ff66c2ec3b6d26c68357263c02220862e4cbcad8841e6"
+    },
+    {
+      "family": "v7",
+      "variant": "contextspan",
+      "id": "context-l0.1-m0.25-t1.2",
+      "devF1": 0.8844562866804158,
+      "rawBytes": 912808,
+      "frozenSha256": "b787d0448614593dd405a4c6e4352332b3b195eaad9f8cf5917a73aa20836f10"
+    },
+    {
+      "family": "v6",
+      "variant": "widehash",
+      "id": "dilated-span",
+      "devF1": 0.8841453529178259,
+      "rawBytes": 911151,
+      "frozenSha256": "7c507ed0e5ec1c0d6f2aad7390fcc3cb275897f26efb26e6f903dea94a35b993"
+    }
+  ]
+}
