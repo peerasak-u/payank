@@ -1,0 +1,49 @@
+{
+  "id": "dilated-span",
+  "rawBytes": 649008,
+  "bundleSha256": "5082b729cb48bd54406972b2941a958f4b8f8bba06bbc257b769110d211cdaf1",
+  "sets": {
+    "tud": {
+      "lines": 363,
+      "seconds": 11.254,
+      "workers": 3,
+      "predictionSha256": "dfa1eba16e1b3e7db4d0bdf920250f07a2ab82c8848d2973eda6a9737cfb5056"
+    },
+    "pud": {
+      "lines": 1000,
+      "seconds": 31.914,
+      "workers": 3,
+      "predictionSha256": "c176e94ed4de15e56cee07e9d06ff0038763df616a75eabcf2d544a3445fb777"
+    },
+    "ws160": {
+      "lines": 160,
+      "seconds": 6.797,
+      "workers": 3,
+      "predictionSha256": "e6de7b106d33af44114a99266738cd3e31151dfe5a7c7103ac162929cf3ccb38"
+    },
+    "vistec": {
+      "lines": 10000,
+      "seconds": 529.348,
+      "workers": 3,
+      "predictionSha256": "e213864a7218ddb5d6ae97e9a74cb4be3f48fd85916245cb6a5adfad61147655"
+    },
+    "bestdd": {
+      "lines": 13072,
+      "seconds": 687.979,
+      "workers": 3,
+      "predictionSha256": "5e35a5f09f33ccd96906e9ab215c7e23ae35298cfe1bf0712c60be8d75e523ec"
+    },
+    "orchidndd": {
+      "lines": 1747,
+      "seconds": 38.108,
+      "workers": 3,
+      "predictionSha256": "84e46ae1b707c696f6762ed8ce8ce3148233f57233b56704cd1b9678122adfed"
+    },
+    "khm": {
+      "lines": 13731,
+      "seconds": 565.871,
+      "workers": 3,
+      "predictionSha256": "cf9e6682e71b5c0556e3e6d7a1cce5fe686bef874ca1aa9a387c8501dddad5b5"
+    }
+  }
+}
