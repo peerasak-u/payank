@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-12-30T18:48:08.843781+00:00",
+  "selection": "independent clean dev only",
+  "devSha256": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+  "winner": {
+    "variant": "cascade",
+    "id": "dilated-morphcascade-span",
+    "devF1": 0.89254678782248,
+    "rawBytes": 649318,
+    "frozenSha256": "49eec0b2ab4601179140264a6fa0b161ea609d2dee4e4d50a096d8080119a563"
+  },
+  "candidates": [
+    {
+      "variant": "cascade",
+      "id": "dilated-morphcascade-span",
+      "devF1": 0.89254678782248,
+      "rawBytes": 649318,
+      "frozenSha256": "49eec0b2ab4601179140264a6fa0b161ea609d2dee4e4d50a096d8080119a563"
+    },
+    {
+      "variant": "joint",
+      "id": "dilated-joint-span",
+      "devF1": 0.8849394485860427,
+      "rawBytes": 649251,
+      "frozenSha256": "d4796e4786e8473e48f0cc3491e25dd288380334996f0243c2ae2bc09ba843ed"
+    }
+  ]
+}

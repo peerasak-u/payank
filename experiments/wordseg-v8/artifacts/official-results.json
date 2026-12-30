@@ -1,0 +1,59 @@
+{
+  "dilated-span": {
+    "sets": {
+      "tud": {
+        "lines": 363,
+        "word_f1": 80.38,
+        "boundary_f1": 91.08,
+        "word_f1_unrounded": 80.37624017523515,
+        "boundary_f1_unrounded": 91.07575757575758
+      },
+      "pud": {
+        "lines": 1000,
+        "word_f1": 75.88,
+        "boundary_f1": 89.25,
+        "word_f1_unrounded": 75.87677725118483,
+        "boundary_f1_unrounded": 89.25401416176324
+      },
+      "ws160": {
+        "lines": 160,
+        "word_f1": 75.95,
+        "boundary_f1": 86.61,
+        "word_f1_unrounded": 75.95299512754372,
+        "boundary_f1_unrounded": 86.6061293984109
+      },
+      "vistec": {
+        "lines": 10000,
+        "word_f1": 75.52,
+        "boundary_f1": 87.21,
+        "word_f1_unrounded": 75.52017713595934,
+        "boundary_f1_unrounded": 87.21001812467098
+      },
+      "bestdd": {
+        "lines": 13072,
+        "word_f1": 79.02,
+        "boundary_f1": 89.78,
+        "word_f1_unrounded": 79.02282344237298,
+        "boundary_f1_unrounded": 89.78066966948097
+      },
+      "orchidndd": {
+        "lines": 1747,
+        "word_f1": 75.32,
+        "boundary_f1": 86.43,
+        "word_f1_unrounded": 75.3166133389535,
+        "boundary_f1_unrounded": 86.42941562705187
+      },
+      "khm": {
+        "lines": 13731,
+        "word_f1": 78.03,
+        "boundary_f1": 89.55,
+        "word_f1_unrounded": 78.02575674511493,
+        "boundary_f1_unrounded": 89.55139268572293
+      }
+    },
+    "avg_word_f1_unrounded": 77.15591188805206,
+    "avg_word_f1": 77.16,
+    "avg_boundary_f1_unrounded": 88.55819960612264,
+    "avg_boundary_f1": 88.56
+  }
+}

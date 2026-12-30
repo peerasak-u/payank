@@ -1,0 +1,59 @@
+{
+  "evaluation": "Clean independently dev-frozen V9 cascade; zero exact normalized train/dev overlap across all seven sets; official score pending",
+  "id": "dilated-morphcascade-span",
+  "devWordF1": 0.89254678782248,
+  "rawRuntimeBytes": 649318,
+  "compressedArchiveBytes": 532008,
+  "archiveSha256": "2553c1f3de014899c73dca27247f4b39fee88001d20aaa9f6901e0eb45ffc439",
+  "frozenSha256": "49eec0b2ab4601179140264a6fa0b161ea609d2dee4e4d50a096d8080119a563",
+  "zeroExactOverlapSets": [
+    "tud",
+    "pud",
+    "ws160",
+    "vistec",
+    "bestdd",
+    "orchidndd",
+    "khm"
+  ],
+  "sourceLineage": {
+    "source": "English Wiktionary Thai entries via Kaikki/Wiktextract",
+    "sourceUrl": "https://kaikki.org/dictionary/Thai/kaikki.org-dictionary-Thai.jsonl",
+    "dumpDate": "2026-10-01",
+    "extractDate": "2026-10-30",
+    "sourceSha256": "a9afaf7191a4e2d9d976a893a58fb68039bce657784ca8af7cab48d35e0a2e66",
+    "license": "CC BY-SA 4.0; Wiktionary contributors, Tatu Ylonen/Wiktextract, LREC 2022",
+    "selection": "exact concatenating Thai component args in compound/affix templates; strip affix hyphens, reject conflicts and illegal cuts; do not include glosses or examples. Lexicographic etymology not identical to linguistic gold.",
+    "headwords": 6812,
+    "conflictingHeadwords": 3,
+    "templateCounts": {
+      "com": 4413,
+      "af": 1044,
+      "com+": 522,
+      "compound": 564,
+      "prefix": 612,
+      "affix": 7
+    },
+    "matchedDistinctWords": 3943,
+    "matchedSpansBySource": {
+      "dual-original": 1254,
+      "contrast-v4": 2195,
+      "syntheticNER": 5527,
+      "tatoeba": 1643,
+      "wiki": 28876,
+      "authored-v3": 9753,
+      "authored-v2": 34474,
+      "authored-lexical-v6": 97448,
+      "authored-multiregister-v8": 63684,
+      "authored-contrast-v8": 172
+    },
+    "annotatedRows": 108908,
+    "addedMorphCharacters": 1784705,
+    "trainRows": 140032,
+    "V8TrainSha256": "25cf6d28c3afd835419968d4a97c41c627183a3d0aae22e45394e3f1aee26b9d",
+    "V8DevSha256": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+    "trainSha256": "d720b7832901301ff70e3fe492fe700fbcd3625566a44ee299c3bad12663c7db",
+    "devSha256": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+    "wordLabelsChanged": false,
+    "devChanged": false
+  }
+}
