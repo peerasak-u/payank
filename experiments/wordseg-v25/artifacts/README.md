@@ -1,0 +1,1 @@
+V25 full-text dev F1 91.42876%, raw 982,650 B, zero exact normalized overlaps all seven sets. Tiny complement 37,665 parameters, weights 38,220 B, beta 0.25. Exact standalone JS archive. Official score pending.
