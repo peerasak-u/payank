@@ -1,0 +1,59 @@
+{
+  "context-l0.25-m0-t0.9": {
+    "sets": {
+      "tud": {
+        "lines": 363,
+        "word_f1": 79.93,
+        "boundary_f1": 90.94,
+        "word_f1_unrounded": 79.93005634350106,
+        "boundary_f1_unrounded": 90.9368092080189
+      },
+      "pud": {
+        "lines": 1000,
+        "word_f1": 75.4,
+        "boundary_f1": 88.94,
+        "word_f1_unrounded": 75.39909769217421,
+        "boundary_f1_unrounded": 88.94250100522719
+      },
+      "ws160": {
+        "lines": 160,
+        "word_f1": 75.77,
+        "boundary_f1": 86.64,
+        "word_f1_unrounded": 75.77282530553559,
+        "boundary_f1_unrounded": 86.64259927797833
+      },
+      "vistec": {
+        "lines": 10000,
+        "word_f1": 75.02,
+        "boundary_f1": 87.02,
+        "word_f1_unrounded": 75.01714657219179,
+        "boundary_f1_unrounded": 87.02311244602315
+      },
+      "bestdd": {
+        "lines": 13072,
+        "word_f1": 78.09,
+        "boundary_f1": 89.36,
+        "word_f1_unrounded": 78.08932142166033,
+        "boundary_f1_unrounded": 89.35635058513583
+      },
+      "orchidndd": {
+        "lines": 1747,
+        "word_f1": 74.79,
+        "boundary_f1": 86.06,
+        "word_f1_unrounded": 74.79002902116046,
+        "boundary_f1_unrounded": 86.06019043599821
+      },
+      "khm": {
+        "lines": 13731,
+        "word_f1": 77.39,
+        "boundary_f1": 89.24,
+        "word_f1_unrounded": 77.39410670081932,
+        "boundary_f1_unrounded": 89.24285374930714
+      }
+    },
+    "avg_word_f1_unrounded": 76.62751186529182,
+    "avg_word_f1": 76.63,
+    "avg_boundary_f1_unrounded": 88.31491667252696,
+    "avg_boundary_f1": 88.31
+  }
+}

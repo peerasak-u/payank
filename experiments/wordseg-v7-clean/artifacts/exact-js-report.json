@@ -1,0 +1,35 @@
+{
+  "id": "context-l0.25-m0-t0.9",
+  "rawBytes": 650735,
+  "bundleSha256": "da6247ef2bf9650cc8624e85f53f835a7c33ee01902fe69e005dd1658aff8bb8",
+  "sets": {
+    "tud": {
+      "lines": 363,
+      "seconds": 18.105
+    },
+    "pud": {
+      "lines": 1000,
+      "seconds": 57.277
+    },
+    "ws160": {
+      "lines": 160,
+      "seconds": 6.375
+    },
+    "vistec": {
+      "lines": 10000,
+      "seconds": 1662.671
+    },
+    "bestdd": {
+      "lines": 13072,
+      "seconds": 1272.785
+    },
+    "orchidndd": {
+      "lines": 1747,
+      "seconds": 46.239
+    },
+    "khm": {
+      "lines": 13731,
+      "seconds": 729.336
+    }
+  }
+}
