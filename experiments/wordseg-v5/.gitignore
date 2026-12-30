@@ -1,0 +1,15 @@
+__pycache__/
+source-*/
+benchmark/
+bench-cache/
+predictions/
+payload/
+data/*.bin
+data/*.index.jsonl
+data/*.runs.jsonl
+data/train.jsonl
+data/dev.jsonl
+data/wiki-new-*.jsonl
+data/source-wiki-new.json
+models/*-dev-logits.bin
+models/*.pt

@@ -1,0 +1,5 @@
+import fs from 'node:fs';import {createHash} from 'node:crypto';import {pack} from './pack.mjs';
+const sha=p=>createHash('sha256').update(fs.readFileSync(p)).digest('hex'),c=JSON.parse(fs.readFileSync('models/calibration.json'));
+const sourceFiles={};for(const p of ['data/train.jsonl','data/dev.jsonl','data/lineage.json','data/source-wiki-new.json','data/dual-train.jsonl','data/dual-dev.jsonl','data.mjs','dual.py','fetch_new.py','features.mjs','runtime.mjs','variant.mjs','node-loader.mjs','pack.mjs','span.mjs','span_train.mjs','train.py','prepare.mjs','calibrate.mjs','models/calibration.json','models/span.bin'])sourceFiles[p]=sha(p);
+for(const id of new Set(c.variants.flatMap(v=>v.parts)))for(const f of [id+'.bin',id+'.json',id+'-training.json',id+'-parity.json'])sourceFiles['models/'+f]=sha('models/'+f);
+fs.writeFileSync('models/frozen.json',JSON.stringify({frozenAt:new Date().toISOString(),selection:c.selected,variants:c.variants,sourceFiles,benchmark:'OpenThai2.0-WordSeg-Benchmark pinned 08fb0d91d870da6ed3acb7bf2a5f676e88697ea0; never seen before this freeze'},null,2));console.log('frozen',c.selected)
