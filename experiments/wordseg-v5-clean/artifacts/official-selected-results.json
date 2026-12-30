@@ -1,0 +1,59 @@
+{
+  "hybrid-dilated-joint-lex": {
+    "sets": {
+      "tud": {
+        "lines": 363,
+        "word_f1": 82.84,
+        "boundary_f1": 92.34,
+        "word_f1_unrounded": 82.84038755736869,
+        "boundary_f1_unrounded": 92.33877001346701
+      },
+      "pud": {
+        "lines": 1000,
+        "word_f1": 77.35,
+        "boundary_f1": 89.91,
+        "word_f1_unrounded": 77.34609250398724,
+        "boundary_f1_unrounded": 89.90740058457986
+      },
+      "ws160": {
+        "lines": 160,
+        "word_f1": 77.61,
+        "boundary_f1": 87.65,
+        "word_f1_unrounded": 77.6068376068376,
+        "boundary_f1_unrounded": 87.65015015015015
+      },
+      "vistec": {
+        "lines": 10000,
+        "word_f1": 77.55,
+        "boundary_f1": 88.37,
+        "word_f1_unrounded": 77.55437322994858,
+        "boundary_f1_unrounded": 88.36563596223911
+      },
+      "bestdd": {
+        "lines": 13072,
+        "word_f1": 81.06,
+        "boundary_f1": 90.81,
+        "word_f1_unrounded": 81.0649863241353,
+        "boundary_f1_unrounded": 90.81090418051164
+      },
+      "orchidndd": {
+        "lines": 1747,
+        "word_f1": 75.07,
+        "boundary_f1": 86.41,
+        "word_f1_unrounded": 75.06540780343533,
+        "boundary_f1_unrounded": 86.40882261571917
+      },
+      "khm": {
+        "lines": 13731,
+        "word_f1": 81.5,
+        "boundary_f1": 91.38,
+        "word_f1_unrounded": 81.49941266632551,
+        "boundary_f1_unrounded": 91.38153352005152
+      }
+    },
+    "avg_word_f1_unrounded": 78.9967853845769,
+    "avg_word_f1": 79.0,
+    "avg_boundary_f1_unrounded": 89.55188814667407,
+    "avg_boundary_f1": 89.55
+  }
+}
