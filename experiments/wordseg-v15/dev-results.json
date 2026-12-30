@@ -1,0 +1,57 @@
+{
+  "selection": "independent full-text dev only; no official scoring",
+  "reason": "No independent full-text dev gain",
+  "baseline": 0.9085317595542637,
+  "best": 0.9085317595542637,
+  "candidates": [
+    {
+      "parts": [
+        "v8-q4",
+        "v9cascade-q4"
+      ],
+      "fullDevF1": 0.9085317595542637,
+      "estimatedRawUpperBytes": 962632
+    },
+    {
+      "parts": [
+        "v8-q4",
+        "v9cascade-blocks"
+      ],
+      "fullDevF1": 0.9082257719009308,
+      "estimatedRawUpperBytes": 989468
+    },
+    {
+      "parts": [
+        "v8-stem",
+        "v9cascade-q4"
+      ],
+      "fullDevF1": 0.9077541083337495,
+      "estimatedRawUpperBytes": 974249
+    },
+    {
+      "parts": [
+        "v8-blocks",
+        "v9cascade-q4"
+      ],
+      "fullDevF1": 0.9077021780013821,
+      "estimatedRawUpperBytes": 989466
+    },
+    {
+      "parts": [
+        "v8-q4",
+        "v9cascade-stem"
+      ],
+      "fullDevF1": 0.9074959899747443,
+      "estimatedRawUpperBytes": 974259
+    },
+    {
+      "parts": [
+        "v8-stem",
+        "v9cascade-stem"
+      ],
+      "fullDevF1": 0.9068249595614855,
+      "estimatedRawUpperBytes": 985876
+    }
+  ],
+  "decision": "No promoted model; Q4 original precision remains."
+}
