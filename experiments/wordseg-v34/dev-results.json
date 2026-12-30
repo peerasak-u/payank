@@ -1,0 +1,8 @@
+{
+  "selection": "independent full-text dev only; no official scoring",
+  "reason": "No independent dev gain over V31",
+  "V31Baseline": 0.914327744992585,
+  "best": 0.914327744992585,
+  "configs": 6,
+  "decision": "No promoted runtime; fixed V31 threshold remains."
+}
