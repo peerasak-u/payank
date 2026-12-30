@@ -1,55 +1,52 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <title>Payank - Analyze Thai Word</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Payank is a tiny, offline, grammar-first Thai orthographic syllable segmenter. Try the actual JavaScript runtime in your browser.">
+<meta name="theme-color" content="#f8f7f2">
+<title>Payank · พยางค์ — Tiny Thai syllable segmentation</title>
+<style>
+:root{color-scheme:light;--bg:#f8f7f2;--paper:#fffefb;--ink:#152c25;--muted:#52665d;--line:#d9dfd6;--accent:#1e7054;--soft:#e4f1e6;--warn:#9a501e;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 var(--sans)}a{color:var(--accent);text-underline-offset:4px}button,select,textarea{font:inherit;color:inherit}button,select{cursor:pointer}button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #7ac69a;outline-offset:3px}button{border:1px solid var(--line);background:var(--paper);border-radius:8px;padding:8px 12px}button:hover{border-color:var(--accent)}.wrap{max-width:1060px;margin:auto;padding:0 28px}header{border-bottom:1px solid var(--line)}nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:16px}nav a{text-decoration:none}nav .links{display:flex;gap:20px;align-items:center}.brand{font-weight:800;font-size:18px;color:var(--ink);letter-spacing:-.03em}.brand span{color:var(--accent);margin-left:6px;font-weight:500}.eyebrow{font:600 12px var(--mono);letter-spacing:.11em;text-transform:uppercase;color:var(--accent)}.hero{padding:68px 0 40px}.hero h1{font-size:clamp(38px,6.6vw,76px);line-height:1.03;letter-spacing:-.065em;margin:12px 0 20px;max-width:880px}.hero h1 em{font-style:normal;color:var(--accent)}.hero p{max-width:700px;font-size:18px;margin:0;color:var(--muted)}.hero small{display:block;margin-top:14px;color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--paper);margin-bottom:34px}.stat{padding:20px 22px;border-right:1px solid var(--line)}.stat:last-child{border:0}.value{font:700 clamp(25px,4vw,38px)/1.15 var(--mono);letter-spacing:-.055em}.caption{color:var(--muted);font-size:12px;margin-top:7px}.card{border:1px solid var(--line);border-radius:16px;background:var(--paper);overflow:hidden;box-shadow:0 14px 40px #183b2310}.card-head{padding:22px 24px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px}.card-head h2,h2{font-size:25px;margin:0;letter-spacing:-.035em}.status{font:11px var(--mono);color:var(--accent);display:flex;gap:8px;align-items:center;white-space:nowrap}.dot{width:8px;height:8px;border-radius:50%;background:#47a77c}.toolbar{padding:16px 24px;display:flex;flex-wrap:wrap;align-items:center;gap:8px;border-bottom:1px solid var(--line)}.toolbar .label{color:var(--muted);font-size:12px;margin-right:3px}.example{font-size:13px;padding:7px 10px}.grid{display:grid;grid-template-columns:1fr 1fr}.pane{padding:22px 24px;min-width:0}.pane:first-child{border-right:1px solid var(--line)}.pane-top{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:12px}.pane-top label,.pane-top strong{font-size:13px}.subtle{font-size:12px;color:var(--muted)}textarea{display:block;width:100%;min-height:188px;resize:vertical;border:1px solid var(--line);border-radius:10px;background:#fbfcf8;font-size:21px;line-height:1.9;padding:15px;outline:none;overflow-wrap:anywhere}#tokens{min-height:146px;display:flex;flex-wrap:wrap;align-content:flex-start;align-items:center;gap:5px;white-space:pre-wrap;overflow-wrap:anywhere}.token{border:1px solid #bbd8c3;color:#19543d;background:#e9f4e9;font-size:19px;line-height:1.5;padding:5px 9px;max-width:100%;overflow-wrap:anywhere;border-radius:7px}.token:nth-of-type(3n){background:#e1eee2}.token[aria-pressed="true"]{background:#1e7054;color:white;border-color:#1e7054}.token.unknown{background:#fff1dd;color:var(--warn);border-color:#e6bb81}.other{font-size:19px;max-width:100%;overflow-wrap:anywhere;color:var(--muted);white-space:pre-wrap}.metadata{font:11px var(--mono);color:var(--muted);margin-top:12px;display:flex;flex-wrap:wrap;gap:12px}.meta-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);padding:15px 24px;flex-wrap:wrap}.switches{display:flex;flex-wrap:wrap;align-items:center;gap:13px}.switches label{font-size:12px}.switches select{border:1px solid var(--line);border-radius:7px;padding:6px 8px;background:var(--paper);max-width:100%}.copy{background:var(--ink);border-color:var(--ink);color:white;font-size:13px}.detail{background:#f4f7f0;border-top:1px solid var(--line);padding:16px 24px;display:flex;gap:16px;align-items:baseline;flex-wrap:wrap;min-height:58px}.detail b{font-size:13px}.detail span{font:12px var(--mono);overflow-wrap:anywhere}.legend{display:flex;gap:13px;align-items:center;font-size:12px;color:var(--muted);flex-wrap:wrap}.swatch{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;background:#bbd8c3}.swatch.u{background:#e6bb81}.swatch.o{background:#b4bdb6}.below{padding:52px 0 40px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px}.below h2{margin-bottom:12px}.below p{color:var(--muted);margin:0 0 15px}.steps{list-style:none;margin:0;padding:0}.steps li{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.steps li span{font:13px var(--mono);color:var(--accent);padding-top:3px}.code{margin:0;border-radius:11px;background:#162e25;color:#e1f1e4;padding:20px;overflow:auto;font:13px/1.8 var(--mono);white-space:pre}.code small{color:#a8c9b2}.bench{border-top:1px solid var(--line);padding:33px 0 40px}.bench p{color:var(--muted);max-width:820px}.bench table{border-collapse:collapse;width:100%;text-align:left;font-size:14px}.bench th,.bench td{border-bottom:1px solid var(--line);padding:12px 8px}.bench th{color:var(--muted);font-size:12px}.bench td:not(:first-child){font-family:var(--mono)}footer{border-top:1px solid var(--line);padding:22px 0 35px;color:var(--muted);font-size:12px}footer .foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.error{color:#a43e26}
+@media(max-width:720px){.wrap{padding:0 17px}.hero{padding:45px 0 30px}.hero p{font-size:16px}.stats{grid-template-columns:1fr 1fr}.stat{border-bottom:1px solid var(--line);padding:16px}.stat:nth-child(2){border-right:0}.stat:nth-child(3){border-bottom:0}.grid{grid-template-columns:1fr}.pane:first-child{border-right:0;border-bottom:1px solid var(--line)}.card-head,.toolbar,.pane,.meta-bar,.detail{padding-left:16px;padding-right:16px}.card-head h2{font-size:21px}.below{grid-template-columns:1fr;gap:24px;padding-top:35px}nav .links{gap:12px;font-size:12px}.bench table{font-size:12px}.bench th,.bench td{padding:10px 4px}textarea{min-height:145px}#tokens{min-height:110px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="#">Payank<span lang="th">พยางค์</span></a><div class="links"><a href="#playground">Playground</a><a href="https://github.com/peerasak-u/payank/tree/main">GitHub ↗</a></div></nav></div></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">THAI NLP / OPEN SOURCE</div><h1>Thai syllables.<br><em>5.72 KB.</em></h1><p>A tiny grammar-first Thai orthographic syllable segmenter for JavaScript and TypeScript. No full dictionary, no large model, no runtime dependencies.</p><small lang="th">แบ่งพยางค์ไทยจากหลักการสะกดและบริบท ทำงานบนเครื่องโดยไม่ส่งข้อความไปยังเซิร์ฟเวอร์</small></section>
+<div class="stats" aria-label="Reported library benchmarks"><div class="stat"><div class="value">5.72 KB</div><div class="caption">Compiled ESM · gzip</div></div><div class="stat"><div class="value">0</div><div class="caption">Runtime dependencies</div></div><div class="stat"><div class="value">90/100</div><div class="caption">Synthetic shipping · exact</div></div><div class="stat"><div class="value">3.46 ms</div><div class="caption">Node p95 · 500 UTF-16 units</div></div></div>
+<section class="card" id="playground" aria-labelledby="playtitle"><div class="card-head"><h2 id="playtitle">Try Payank <span class="subtle">/ ทดลองแบ่งพยางค์</span></h2><div class="status" id="status"><span class="dot"></span> Loading runtime</div></div>
+<div class="toolbar"><span class="label">Examples</span><button class="example" data-text="สามารถวางไว้ที่หน้าประตูได้เลยจ้า">สามารถ…</button><button class="example" data-text="วันไหนมาส่งโทรก่อนนะ">ข้อความขนส่ง</button><button class="example" data-text="สกลนครอุณหภูมิลดลงแตะ 8 องศา">ข่าว</button><button class="example" data-text="📦 ส่ง 12/34 ที่บ้าน">Mixed text</button></div>
+<div class="grid"><div class="pane"><div class="pane-top"><label for="input">INPUT · ข้อความ</label><button id="clear" type="button" class="subtle">Clear</button></div><textarea id="input" lang="th" maxlength="3000" spellcheck="false" placeholder="พิมพ์หรือวางข้อความภาษาไทย…">สามารถวางไว้ที่หน้าประตูได้เลยจ้า</textarea><div class="metadata"><span id="chars">—</span><span>Limit 3,000 UTF-16 units</span></div></div>
+<div class="pane"><div class="pane-top"><strong>OUTPUT · พยางค์</strong><span id="elapsed" class="subtle">—</span></div><div id="tokens" lang="th" aria-label="Segmentation output" aria-live="polite"></div><div class="metadata" id="counts"></div><div class="legend"><span><i class="swatch"></i>Syllable</span><span><i class="swatch u"></i>Unknown</span><span><i class="swatch o"></i>Other</span></div></div></div>
+<div class="meta-bar"><div class="switches"><label for="strategy">Decoder</label><select id="strategy"><option value="context">Global + context</option><option value="unigram">Global + unigram</option><option value="grammar">Grammar only</option><option value="greedy">Greedy baseline</option></select><label for="penalty">Span penalty <output for="penalty" id="penaltyValue">6.5</output></label><input type="range" id="penalty" min="0" max="24" step=".5" value="6.5"></div><button class="copy" id="copy" type="button">Copy tokens</button></div>
+<div class="detail" id="detail"><b>Inspect a syllable</b><span>Click any colored token to view its spelling analysis and UTF-16 offsets.</span></div><noscript>This playground requires JavaScript; the library runs entirely in your browser.</noscript></section>
+<section class="below"><div><h2>Small by design.</h2><p>Payank segments written Thai syllables, not words or phonetic pronunciations. It preserves every input character and exposes boundaries for downstream NLP.</p><ol class="steps"><li><span>01</span> Enumerate grammar-valid spelling candidates.</li><li><span>02</span> Rank with structural rules and sparse learned priors.</li><li><span>03</span> Choose the best global path using dynamic programming.</li></ol></div><div><h2>Use it in your project</h2><pre class="code"><small># Install from GitHub (not npm registry)</small>
+npm install git+https://github.com/peerasak-u/payank.git#main
 
-  <!-- Loading Bootstrap -->
-  <link href="css/vendor/bootstrap.min.css" rel="stylesheet">
+import { tokenize } from "payank";
 
-  <!-- Loading Flat UI -->
-  <link href="css/flat-ui.min.css" rel="stylesheet">
-
-  <link href="main.css" rel="stylesheet">
-
-  <link rel="shortcut icon" href="img/favicon.ico">
-
-  <!-- HTML5 shim, for IE6-8 support of HTML5 elements. All other JS at the end of file. -->
-    <!--[if lt IE 9]>
-      <script src="js/vendor/html5shiv.js"></script>
-      <script src="js/vendor/respond.min.js"></script>
-      <![endif]-->
-    </head>
-    <body>
-      <div class="container">
-        <h1 class="text-center">Payank!</h1>
-        <p class="text-center">Analyze Thai Word</p>
-        
-        <div class="row">
-          <div class="col-lg-6 col-lg-offset-3">
-            <div class="input-group">
-              <input id="wordTextField" type="text" class="form-control"/> <span class="input-group-btn">
-              <button id="wordButton" class="btn btn-default" type="button" onClick="analyzeWord()">Analyze!</button>
-            </span>
-          </div>
-          <!-- /input-group -->
-        </div>
-        <!-- /.col-lg-6 -->
-      </div>
-      <p></p>
-
-    </div>
-    <!-- /.container -->
-
-    <!-- jQuery (necessary for Flat UI's JavaScript plugins) -->
-    <script src="js/vendor/jquery.min.js"></script>
-    <!-- Include all compiled plugins (below), or include individual files as needed -->
-    <script src="js/vendor/video.js"></script>
-    <script src="js/flat-ui.min.js"></script>
-    
-    <script src="js/wordy.js"></script>   
-
-
-  </body>
-  </html>
+tokenize("ประชาชน");
+// ["ประ", "ชา", "ชน"]</pre><p><a href="https://github.com/peerasak-u/payank/tree/main#api">API reference ↗</a></p></div></section>
+<section class="bench"><h2>What the numbers mean</h2><p>Round 8 evaluation, 27 Dec 2026. Exact match requires all Thai spelling boundaries to match the reference; boundary F1 measures individual boundaries.</p><table><thead><tr><th>Test set</th><th>Exact</th><th>Boundary F1</th></tr></thead><tbody><tr><td>Guarded core (development)</td><td>87/87</td><td>100%</td></tr><tr><td>Synthetic shipping holdout</td><td>90/100</td><td>99.21%</td></tr><tr><td>External news sample</td><td>134/200</td><td>97.32%</td></tr></tbody></table><p class="subtle">5,720 bytes is the reported gzip size of the compiled library modules concatenated, not the entire website. The Node benchmark uses warm runs on a 500 UTF-16-unit input; timings vary by device. Shipping data is synthetic; the news set was held out by source-line blocks. This is not a word tokenizer and ambiguous spellings can remain unresolved.</p><a href="https://github.com/peerasak-u/payank/blob/main/docs/CONTEXT-2026-12-27.md">Read methodology &amp; reproduce ↗</a></section>
+</main>
+<footer><div class="wrap foot"><span>Payank v0.1.0 · Runtime compiled from <a href="https://github.com/peerasak-u/payank/commit/ea2f5fb">ea2f5fb</a> · No analytics or remote inference.</span><a href="./legacy.html">Original 2015 demo ↗</a></div></footer>
+<script type="module">
+import { segment } from './runtime/index.js';
+const $=id=>document.getElementById(id);
+let spans=[],timer,copyTimer;
+function options(){const mode=$('strategy').value;return {strategy:mode==='greedy'?'greedy':'global',lexicon:mode!=='grammar'&&mode!=='greedy',context:mode==='context',spanPenalty:Number($('penalty').value)}}
+function resetDetails(){const d=$('detail');d.replaceChildren();const title=document.createElement('b');title.textContent='Inspect a syllable';const tip=document.createElement('span');tip.textContent='Click any colored token to view its spelling analysis and UTF-16 offsets.';d.append(title,tip)}
+function details(span,btn){document.querySelectorAll('.token[aria-pressed="true"]').forEach(x=>x.setAttribute('aria-pressed','false'));btn.setAttribute('aria-pressed','true');const d=$('detail');d.replaceChildren();const title=document.createElement('b');title.textContent=span.text+' · '+span.kind;d.append(title);const off=document.createElement('span');off.textContent='UTF-16 ['+span.start+', '+span.end+')';d.append(off);if(span.analysis){for(const [k,v] of Object.entries(span.analysis)){if(v==null||v==='')continue;const el=document.createElement('span');el.textContent=k+': '+String(v);d.append(el)}}}
+function render(){const text=$('input').value;$('chars').textContent=text.length+' UTF-16 units';$('penaltyValue').value=$('penalty').value;try{const t=performance.now();spans=segment(text,options());const elapsed=performance.now()-t;$('elapsed').textContent=elapsed.toFixed(2)+' ms · browser';const frag=document.createDocumentFragment();let n=0,u=0,o=0;for(const span of spans){if(span.kind==='other'){o++;const e=document.createElement('span');e.className='other';e.textContent=span.text;frag.append(e);continue}span.kind==='syllable'?n++:u++;const e=document.createElement('button');e.type='button';e.className='token '+span.kind;e.textContent=span.text;e.setAttribute('aria-pressed','false');e.addEventListener('click',()=>details(span,e));frag.append(e)}$('tokens').replaceChildren(frag);$('counts').textContent=n+' syllables · '+u+' unknown · '+o+' other · '+(spans.map(s=>s.text).join('')===text?'lossless ✓':'mismatch');resetDetails();$('copy').disabled=spans.length===0;$('status').innerHTML='<span class="dot"></span> Runs locally';}catch(e){$('status').textContent='Runtime error';$('tokens').textContent='Unable to segment this input.';$('counts').textContent='';$('copy').disabled=true}}
+function schedule(){clearTimeout(timer);timer=setTimeout(render,80)}
+$('input').addEventListener('input',schedule);$('strategy').addEventListener('change',render);$('penalty').addEventListener('input',schedule);
+document.querySelectorAll('.example').forEach(b=>b.addEventListener('click',()=>{$('input').value=b.dataset.text;render()}));
+$('clear').addEventListener('click',()=>{$('input').value='';render();$('input').focus()});
+$('copy').addEventListener('click',async()=>{const content=JSON.stringify(spans.map(s=>s.text));try{await navigator.clipboard.writeText(content);$('copy').textContent='Copied ✓'}catch{const t=document.createElement('textarea');t.value=content;document.body.append(t);t.select();const ok=document.execCommand('copy');t.remove();$('copy').textContent=ok?'Copied ✓':'Copy failed'}clearTimeout(copyTimer);copyTimer=setTimeout(()=>{$('copy').textContent='Copy tokens'},1500)});
+render();
+</script>
+</body>
+</html>
