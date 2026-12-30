@@ -1,0 +1,52 @@
+{
+  "timestamp": "2026-12-30T17:03:36.935494+00:00",
+  "evaluation": "dev-only before any official test access",
+  "id": "context-l0.1-m0.25-t1.2",
+  "devF1": 0.8844562866804158,
+  "rawBytes": 912808,
+  "gzipBytes": 680956,
+  "devSha256": "f79f582eded5d7d0212b14c96e26c9c6a7c0345e5b337f71c7f0d1cf468fc5a1",
+  "frozenSha256": "b787d0448614593dd405a4c6e4352332b3b195eaad9f8cf5917a73aa20836f10",
+  "selection": {
+    "lambda": 0.1,
+    "mu": 0.25,
+    "threshold": 1.2,
+    "f1": 0.8844562866804158,
+    "sources": {
+      "dual-original": 0.9696969696969697,
+      "talpco-weakword": 0.9551692589204026,
+      "contrast-v4": 0.7636363636363637,
+      "syntheticNER": 0.716841455891425,
+      "tatoeba": 0.9649044868947134,
+      "wiki": 0.9303051809794181,
+      "authored-v3": 0.9003883033520881,
+      "authored-v2": 0.8524190401872805,
+      "wiki-new": 0.919666638027322
+    },
+    "id": "context-l0.1-m0.25-t1.2",
+    "parts": [
+      "dilated"
+    ]
+  },
+  "training": {
+    "N": 262144,
+    "scale": 0.03375769787886011,
+    "bytes": 262144,
+    "sha256": "0d36c2b580d1762874c38fecd9ecd2804250b2688cd90389d561795d627fedaa",
+    "positive": 4572812,
+    "negative": 17942148,
+    "losses": [
+      {
+        "epoch": 1,
+        "loss": 0.1413661892053238,
+        "count": 11257480
+      },
+      {
+        "epoch": 2,
+        "loss": 0.10682511394928484,
+        "count": 11257480
+      }
+    ],
+    "source": "same independent V6 training corpus, deterministic positive/near-edge negatives; no official benchmark data"
+  }
+}
