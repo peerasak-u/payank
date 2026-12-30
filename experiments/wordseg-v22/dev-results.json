@@ -1,0 +1,7 @@
+{
+  "experiment": "15% train-only hashed feature dropout same data",
+  "devF1": 0.8999259721070414,
+  "matchingV16DevF1": 0.9025810577030038,
+  "rawBytes": 649006,
+  "decision": "no independent dev gain, not promoted, no official scoring"
+}
