@@ -1,0 +1,158 @@
+{
+  "heldRows": 174,
+  "legalThaiPositions": 4775,
+  "trainTextsScanned": 39976,
+  "radii": [
+    {
+      "charactersPerSide": 2,
+      "seen": {
+        "n": 4641,
+        "correct": 4511,
+        "cut": 1153,
+        "join": 3488,
+        "extra": 114,
+        "missing": 16,
+        "accuracy": 0.9719887955182073,
+        "cutRecall": 0.9861231569817867,
+        "joinRecall": 0.9673165137614679
+      },
+      "unseen": {
+        "n": 134,
+        "correct": 120,
+        "cut": 63,
+        "join": 71,
+        "extra": 10,
+        "missing": 4,
+        "accuracy": 0.8955223880597015,
+        "cutRecall": 0.9365079365079365,
+        "joinRecall": 0.8591549295774648
+      }
+    },
+    {
+      "charactersPerSide": 3,
+      "seen": {
+        "n": 4015,
+        "correct": 3901,
+        "cut": 953,
+        "join": 3062,
+        "extra": 98,
+        "missing": 16,
+        "accuracy": 0.9716064757160647,
+        "cutRecall": 0.9832109129066107,
+        "joinRecall": 0.9679947746570868
+      },
+      "unseen": {
+        "n": 760,
+        "correct": 730,
+        "cut": 263,
+        "join": 497,
+        "extra": 26,
+        "missing": 4,
+        "accuracy": 0.9605263157894737,
+        "cutRecall": 0.9847908745247148,
+        "joinRecall": 0.9476861167002012
+      }
+    },
+    {
+      "charactersPerSide": 5,
+      "seen": {
+        "n": 2586,
+        "correct": 2512,
+        "cut": 487,
+        "join": 2099,
+        "extra": 60,
+        "missing": 14,
+        "accuracy": 0.97138437741686,
+        "cutRecall": 0.971252566735113,
+        "joinRecall": 0.9714149595045259
+      },
+      "unseen": {
+        "n": 2189,
+        "correct": 2119,
+        "cut": 729,
+        "join": 1460,
+        "extra": 64,
+        "missing": 6,
+        "accuracy": 0.9680219278209228,
+        "cutRecall": 0.9917695473251029,
+        "joinRecall": 0.9561643835616438
+      }
+    },
+    {
+      "charactersPerSide": 8,
+      "seen": {
+        "n": 1647,
+        "correct": 1599,
+        "cut": 292,
+        "join": 1355,
+        "extra": 41,
+        "missing": 7,
+        "accuracy": 0.970856102003643,
+        "cutRecall": 0.976027397260274,
+        "joinRecall": 0.9697416974169741
+      },
+      "unseen": {
+        "n": 3128,
+        "correct": 3032,
+        "cut": 924,
+        "join": 2204,
+        "extra": 83,
+        "missing": 13,
+        "accuracy": 0.969309462915601,
+        "cutRecall": 0.9859307359307359,
+        "joinRecall": 0.9623411978221416
+      }
+    },
+    {
+      "charactersPerSide": 12,
+      "seen": {
+        "n": 1158,
+        "correct": 1123,
+        "cut": 197,
+        "join": 961,
+        "extra": 30,
+        "missing": 5,
+        "accuracy": 0.9697754749568221,
+        "cutRecall": 0.9746192893401016,
+        "joinRecall": 0.9687825182101977
+      },
+      "unseen": {
+        "n": 3617,
+        "correct": 3508,
+        "cut": 1019,
+        "join": 2598,
+        "extra": 94,
+        "missing": 15,
+        "accuracy": 0.9698645286148742,
+        "cutRecall": 0.985279685966634,
+        "joinRecall": 0.9638183217859893
+      }
+    },
+    {
+      "charactersPerSide": 16,
+      "seen": {
+        "n": 933,
+        "correct": 901,
+        "cut": 151,
+        "join": 782,
+        "extra": 27,
+        "missing": 5,
+        "accuracy": 0.9657020364415863,
+        "cutRecall": 0.9668874172185431,
+        "joinRecall": 0.9654731457800512
+      },
+      "unseen": {
+        "n": 3842,
+        "correct": 3730,
+        "cut": 1065,
+        "join": 2777,
+        "extra": 97,
+        "missing": 15,
+        "accuracy": 0.9708485163977095,
+        "cutRecall": 0.9859154929577465,
+        "joinRecall": 0.9650702196615052
+      }
+    }
+  ],
+  "scope": "Independent held only; exact window coverage against pinned hard+pseudo corpus (superset of actual exposure). No fit/selection or benchmark access; descriptive, not causal or runtime dictionary."
+}

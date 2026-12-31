@@ -1,0 +1,86 @@
+{
+  "source": "Pinned T23 reviewed/authored hard-only, no official benchmark",
+  "rows": 5325,
+  "positions": 186368,
+  "radius": [
+    {
+      "charactersPerSide": 2,
+      "uniqueWindows": 42619,
+      "repeatWindows": 19558,
+      "mixedLabelWindows": 1361,
+      "repeatPositions": 163307,
+      "mixedPositions": 18728,
+      "minimumConflictingLabels": 3562,
+      "withinCorpusOracleBoundaryAccuracy": 0.9808872767857143,
+      "testPositions": 38400,
+      "seenTestPositions": 32667,
+      "seenTestMajorityAccuracy": 0.9706431567024826
+    },
+    {
+      "charactersPerSide": 3,
+      "uniqueWindows": 86961,
+      "repeatWindows": 21979,
+      "mixedLabelWindows": 533,
+      "repeatPositions": 121386,
+      "mixedPositions": 6897,
+      "minimumConflictingLabels": 1325,
+      "withinCorpusOracleBoundaryAccuracy": 0.9928904103708791,
+      "testPositions": 38400,
+      "seenTestPositions": 23538,
+      "seenTestMajorityAccuracy": 0.9851729118871612
+    },
+    {
+      "charactersPerSide": 5,
+      "uniqueWindows": 130958,
+      "repeatWindows": 15689,
+      "mixedLabelWindows": 122,
+      "repeatPositions": 71099,
+      "mixedPositions": 613,
+      "minimumConflictingLabels": 138,
+      "withinCorpusOracleBoundaryAccuracy": 0.999259529532967,
+      "testPositions": 38400,
+      "seenTestPositions": 13332,
+      "seenTestMajorityAccuracy": 0.9970747074707471
+    },
+    {
+      "charactersPerSide": 8,
+      "uniqueWindows": 151074,
+      "repeatWindows": 10733,
+      "mixedLabelWindows": 34,
+      "repeatPositions": 46027,
+      "mixedPositions": 94,
+      "minimumConflictingLabels": 34,
+      "withinCorpusOracleBoundaryAccuracy": 0.9998175652472527,
+      "testPositions": 38400,
+      "seenTestPositions": 8567,
+      "seenTestMajorityAccuracy": 0.9985992762927512
+    },
+    {
+      "charactersPerSide": 12,
+      "uniqueWindows": 161749,
+      "repeatWindows": 8247,
+      "mixedLabelWindows": 5,
+      "repeatPositions": 32866,
+      "mixedPositions": 11,
+      "minimumConflictingLabels": 5,
+      "withinCorpusOracleBoundaryAccuracy": 0.9999731713598901,
+      "testPositions": 38400,
+      "seenTestPositions": 6097,
+      "seenTestMajorityAccuracy": 0.9998359849106118
+    },
+    {
+      "charactersPerSide": 16,
+      "uniqueWindows": 168502,
+      "repeatWindows": 6654,
+      "mixedLabelWindows": 2,
+      "repeatPositions": 24520,
+      "mixedPositions": 4,
+      "minimumConflictingLabels": 2,
+      "withinCorpusOracleBoundaryAccuracy": 0.9999892685439561,
+      "testPositions": 38400,
+      "seenTestPositions": 4602,
+      "seenTestMajorityAccuracy": 1.0
+    }
+  ],
+  "caveat": "Identical local string with multiple cut labels can reflect semantic ambiguity OR annotation inconsistency. Exact context majority is a descriptive control only, not a proposed runtime dictionary or word F1. Review labels AI-assisted, not human gold. Row hash split does not imply lexical-family separation. Unicode Python code-point offsets for Thai-only adjacent chars are valid; non-Thai context may include astral symbols."
+}
