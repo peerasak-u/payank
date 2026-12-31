@@ -1,0 +1,113 @@
+{
+  "winner": "mlp_context",
+  "modelBytes": 28259,
+  "modelSha256": "9fc65d3362ae67d95c24a29fee3d3548e7eb4fa9a602b003e8674a95567286ae",
+  "results": {
+    "geometry": {
+      "threshold": 0.2,
+      "fit": {
+        "n": 4493,
+        "positives": 1318,
+        "focal": 232,
+        "balanced_auc": 0.5,
+        "balanced_accuracy": 0.5000000003719075,
+        "raw_auc": 0.5,
+        "focal_recall": 1.0
+      },
+      "held": {
+        "n": 4127,
+        "positives": 1263,
+        "focal": 225,
+        "balanced_auc": 0.5,
+        "balanced_accuracy": 0.49999999709139953,
+        "raw_auc": 0.5,
+        "focal_recall": 1.0
+      }
+    },
+    "orthography": {
+      "threshold": 0.48000000000000004,
+      "fit": {
+        "n": 4493,
+        "positives": 1318,
+        "focal": 232,
+        "balanced_auc": 0.7023657816385556,
+        "balanced_accuracy": 0.6503366048322916,
+        "raw_auc": 0.7436823868184914,
+        "focal_recall": 0.5431034482758621
+      },
+      "held": {
+        "n": 4127,
+        "positives": 1263,
+        "focal": 225,
+        "balanced_auc": 0.7081244896773442,
+        "balanced_accuracy": 0.6538186966446926,
+        "raw_auc": 0.7479915581859278,
+        "focal_recall": 0.4888888888888889
+      }
+    },
+    "orthography_context": {
+      "threshold": 0.52,
+      "fit": {
+        "n": 4493,
+        "positives": 1318,
+        "focal": 232,
+        "balanced_auc": 0.715032673267116,
+        "balanced_accuracy": 0.6615092106770799,
+        "raw_auc": 0.7545650173849664,
+        "focal_recall": 0.46551724137931033
+      },
+      "held": {
+        "n": 4127,
+        "positives": 1263,
+        "focal": 225,
+        "balanced_auc": 0.71930101342379,
+        "balanced_accuracy": 0.6613709961473995,
+        "raw_auc": 0.7580415079817939,
+        "focal_recall": 0.41333333333333333
+      }
+    },
+    "mlp_shape": {
+      "threshold": 0.51,
+      "fit": {
+        "n": 4493,
+        "positives": 1318,
+        "focal": 232,
+        "balanced_auc": 0.7468536513617356,
+        "balanced_accuracy": 0.6860603511380192,
+        "raw_auc": 0.745042596154995,
+        "focal_recall": 0.38362068965517243
+      },
+      "held": {
+        "n": 4127,
+        "positives": 1263,
+        "focal": 225,
+        "balanced_auc": 0.764596515681215,
+        "balanced_accuracy": 0.689707922506212,
+        "raw_auc": 0.7702650811449196,
+        "focal_recall": 0.3422222222222222
+      }
+    },
+    "mlp_context": {
+      "threshold": 0.42000000000000004,
+      "fit": {
+        "n": 4493,
+        "positives": 1318,
+        "focal": 232,
+        "balanced_auc": 0.7555124011189152,
+        "balanced_accuracy": 0.6900777842792323,
+        "raw_auc": 0.7890661106663639,
+        "focal_recall": 0.5646551724137931
+      },
+      "held": {
+        "n": 4127,
+        "positives": 1263,
+        "focal": 225,
+        "balanced_auc": 0.7710841809374065,
+        "balanced_accuracy": 0.6970084569947226,
+        "raw_auc": 0.8007866235840001,
+        "focal_recall": 0.5111111111111111
+      }
+    }
+  },
+  "caveat": "Length/number-of-syllables stratified weights, no exact surface identity. Held is native/Indic T28 family partition reused for diagnostics, distinct from T28 span scorer partition; not all held candidates unseen. Focal positives family-reserved. Candidate recognition, not tokenization score."
+}

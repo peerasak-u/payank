@@ -1,0 +1,24 @@
+{
+  "id": "T27-mixed-control",
+  "selection": "matched mixed B31 control; threshold independent fit, no new official score",
+  "trainSha256": "38e14d3ec25dd44a57d5eff349536979425752e33c1de85dedb75b1bcbe7b9d2",
+  "pseudoManifestSha256": "69b2a74bdab1964a8d71ebb5296fbcae1bd13c882035f306c6bfed21361ed867",
+  "fitFrozenSha256": "85360704fb834f0ac5590170b7e8b4cf08f3b1699f31f4ce85bba832152e10f9",
+  "bytes": 1102357,
+  "files": {
+    "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+    "abbr-model.json": "33bfb6f8814c30f2f7f6cc1f145013f1dc4cdbd19df8d0ecc800f5862e9356d7",
+    "base/features.mjs": "c87eb3c5e181d68d19535a7c47ca64d716594e037100c2386eae33c848d1915f",
+    "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+    "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+    "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+    "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+    "base/result.json": "05ec1d86688f0810eb9a17faf89f5b09de53f1df6851cd65c218d2f4630c3f81",
+    "base/rules.mjs": "0e3d119a2937f3c419976132b4132eb54495fcb845d48ef1d52082bd20bbe3b7",
+    "base/runtime.mjs": "4c547e29ec03d21be306a6e9fae8b12f9bbc6526e1d75a504e348eb1059092cd",
+    "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+    "base/weights.bin": "3dbc67ee32aac2bbbc03de098a785aef70f7f99b2d413dcceb799d29a7134ada",
+    "learned-abbr.mjs": "61febc9f4dac70133e05b24a6fe3fb292fb8a868ea391b0ffc3befa64e881ce5",
+    "node-loader.mjs": "830fe9ca834629c4f0c8c24f15bc43ea89d5b04cd96386a7e7953b41ee74944d"
+  }
+}

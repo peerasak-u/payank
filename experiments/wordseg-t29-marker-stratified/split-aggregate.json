@@ -1,0 +1,38 @@
+{
+  "corpusSha256": "38e14d3ec25dd44a57d5eff349536979425752e33c1de85dedb75b1bcbe7b9d2",
+  "seed": 20261239,
+  "allRows": 36799,
+  "trainRows": 31720,
+  "fitRows": 142,
+  "heldRows": 171,
+  "excludedRows": 5079,
+  "familiesPerFold": [
+    114,
+    112
+  ],
+  "candidateCounts": {
+    "learned-marker-only": 1178,
+    "pali-compatible-only": 177,
+    "none": 2040,
+    "both": 223
+  },
+  "matchedMarkerFreeControlGroups": 106,
+  "groupCounts": {
+    "pali-compatible-only:0": 20,
+    "pali-compatible-only:1": 20,
+    "both:0": 20,
+    "both:1": 20,
+    "learned-marker-only:0": 20,
+    "learned-marker-only:1": 20,
+    "none:0": 54,
+    "none:1": 52
+  },
+  "uniqueFiveCharSignatures": 784,
+  "familySignatureOverlapTraining": 0,
+  "familySignatureOverlapPriorT26T28": 0,
+  "goldTargetOccurrencesPerFold": [
+    153,
+    181
+  ],
+  "partitionSha256": "ee7706a652b28398ca0c294165a786ca21b02f858003858376b5e0c450b7b7f3"
+}

@@ -1,0 +1,9 @@
+{
+  "scale": 0.009898555560374823,
+  "bias": -0.04509066790342331,
+  "threshold": 0,
+  "bytes": 1048576,
+  "arm": "criterion-head",
+  "epoch": 8,
+  "trainSeconds": 11.197453022003174
+}

@@ -1,0 +1,113 @@
+{
+  "winner": "mlp_context",
+  "modelBytes": 28229,
+  "modelSha256": "ae133e4000a5caa5024240e7fcd002fd0699e1151927d373ae90078282ce4a8e",
+  "results": {
+    "geometry": {
+      "threshold": 0.2,
+      "fit": {
+        "n": 4977,
+        "positives": 1377,
+        "focal": 229,
+        "balanced_auc": 0.5,
+        "balanced_accuracy": 0.5000000003960706,
+        "raw_auc": 0.5,
+        "focal_recall": 1.0
+      },
+      "held": {
+        "n": 4585,
+        "positives": 1329,
+        "focal": 237,
+        "balanced_auc": 0.5,
+        "balanced_accuracy": 0.49999999720891947,
+        "raw_auc": 0.5,
+        "focal_recall": 1.0
+      }
+    },
+    "orthography": {
+      "threshold": 0.5,
+      "fit": {
+        "n": 4977,
+        "positives": 1377,
+        "focal": 229,
+        "balanced_auc": 0.6410634695286681,
+        "balanced_accuracy": 0.6102041874198694,
+        "raw_auc": 0.70006303961914,
+        "focal_recall": 0.4585152838427948
+      },
+      "held": {
+        "n": 4585,
+        "positives": 1329,
+        "focal": 237,
+        "balanced_auc": 0.6397692695920777,
+        "balanced_accuracy": 0.5900982208364902,
+        "raw_auc": 0.7080079515181095,
+        "focal_recall": 0.5147679324894515
+      }
+    },
+    "orthography_context": {
+      "threshold": 0.5,
+      "fit": {
+        "n": 4977,
+        "positives": 1377,
+        "focal": 229,
+        "balanced_auc": 0.7148006499270767,
+        "balanced_accuracy": 0.6607981835798087,
+        "raw_auc": 0.7584444847898006,
+        "focal_recall": 0.5240174672489083
+      },
+      "held": {
+        "n": 4585,
+        "positives": 1329,
+        "focal": 237,
+        "balanced_auc": 0.7116078566563836,
+        "balanced_accuracy": 0.6406170727619839,
+        "raw_auc": 0.7605173663300073,
+        "focal_recall": 0.510548523206751
+      }
+    },
+    "mlp_shape": {
+      "threshold": 0.49000000000000005,
+      "fit": {
+        "n": 4977,
+        "positives": 1377,
+        "focal": 229,
+        "balanced_auc": 0.7277420909615379,
+        "balanced_accuracy": 0.6683882690267953,
+        "raw_auc": 0.7851945654805133,
+        "focal_recall": 0.5065502183406113
+      },
+      "held": {
+        "n": 4585,
+        "positives": 1329,
+        "focal": 237,
+        "balanced_auc": 0.7068842778920246,
+        "balanced_accuracy": 0.6492276363541167,
+        "raw_auc": 0.7756219691885606,
+        "focal_recall": 0.35864978902953587
+      }
+    },
+    "mlp_context": {
+      "threshold": 0.49000000000000005,
+      "fit": {
+        "n": 4977,
+        "positives": 1377,
+        "focal": 229,
+        "balanced_auc": 0.773897257929437,
+        "balanced_accuracy": 0.700274947551797,
+        "raw_auc": 0.7926445372387638,
+        "focal_recall": 0.5152838427947598
+      },
+      "held": {
+        "n": 4585,
+        "positives": 1329,
+        "focal": 237,
+        "balanced_auc": 0.744768675365082,
+        "balanced_accuracy": 0.6779770180874248,
+        "raw_auc": 0.7667044738150832,
+        "focal_recall": 0.3333333333333333
+      }
+    }
+  },
+  "caveat": "Length/number-of-syllables stratified weighting, no exact surface identity, held is T26 family split reused for diagnostics and does not imply all held candidates unseen; focal positives were family-reserved. Candidate recognition, not tokenization score."
+}

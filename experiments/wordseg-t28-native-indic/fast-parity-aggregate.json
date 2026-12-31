@@ -1,0 +1,25 @@
+{
+  "exactFeaturePositions": 41397,
+  "exactTokenization": 1796,
+  "fuzzTexts": 1000,
+  "pkgs": [
+    {
+      "arm": "base41",
+      "exactTokenization": 1796,
+      "files": {
+        "features-fast.mjs": "a835a38d7a1f78c64d033b82534ace24a367353170fe9d3adf87875e95838282",
+        "native-indic-fast.mjs": "fbc34e7ab50899fe5d6e90e532f46d117d36f8bd997bc94038e9ed16139dbc86",
+        "runtime-fast.mjs": "4ebb945d5fa3a6b2af1e1b54adff43fb64d2151e31a106b3c6a227235e342ae2"
+      }
+    },
+    {
+      "arm": "indic81",
+      "exactTokenization": 1796,
+      "files": {
+        "features-fast.mjs": "a835a38d7a1f78c64d033b82534ace24a367353170fe9d3adf87875e95838282",
+        "native-indic-fast.mjs": "fbc34e7ab50899fe5d6e90e532f46d117d36f8bd997bc94038e9ed16139dbc86",
+        "runtime-fast.mjs": "4ebb945d5fa3a6b2af1e1b54adff43fb64d2151e31a106b3c6a227235e342ae2"
+      }
+    }
+  ]
+}

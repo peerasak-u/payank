@@ -1,0 +1,105 @@
+{
+  "note": "Matched pairs exact representative source & UTF-16 length; family group mean exact recall; diagnostic CIs bootstrap 2000 paired families; orthographic proxies are NOT etymology gold.",
+  "overall": {
+    "pairs": 52,
+    "markerOccurrences": 96,
+    "controlOccurrences": 76,
+    "markerExact": {
+      "base41": 52,
+      "indic81": 54
+    },
+    "controlExact": {
+      "base41": 22,
+      "indic81": 35
+    },
+    "groupMean": {
+      "marker": {
+        "base41": 0.6237179487179488,
+        "indic81": 0.597275641025641
+      },
+      "control": {
+        "base41": 0.2918956043956044,
+        "indic81": 0.40384615384615385
+      }
+    },
+    "differenceOfGains": -0.13839285714285726
+  },
+  "byCue": {
+    "pali-compatible-only": {
+      "pairs": 17,
+      "markerOccurrences": 30,
+      "controlOccurrences": 28,
+      "markerExact": {
+        "base41": 17,
+        "indic81": 15
+      },
+      "controlExact": {
+        "base41": 11,
+        "indic81": 17
+      },
+      "groupMean": {
+        "marker": {
+          "base41": 0.6470588235294118,
+          "indic81": 0.5294117647058824
+        },
+        "control": {
+          "base41": 0.37815126050420167,
+          "indic81": 0.5294117647058824
+        }
+      },
+      "differenceOfGains": -0.26890756302521013
+    },
+    "both": {
+      "pairs": 16,
+      "markerOccurrences": 25,
+      "controlOccurrences": 23,
+      "markerExact": {
+        "base41": 14,
+        "indic81": 14
+      },
+      "controlExact": {
+        "base41": 3,
+        "indic81": 6
+      },
+      "groupMean": {
+        "marker": {
+          "base41": 0.625,
+          "indic81": 0.65625
+        },
+        "control": {
+          "base41": 0.125,
+          "indic81": 0.25
+        }
+      },
+      "differenceOfGains": -0.09375
+    },
+    "learned-marker-only": {
+      "pairs": 19,
+      "markerOccurrences": 41,
+      "controlOccurrences": 25,
+      "markerExact": {
+        "base41": 21,
+        "indic81": 25
+      },
+      "controlExact": {
+        "base41": 8,
+        "indic81": 12
+      },
+      "groupMean": {
+        "marker": {
+          "base41": 0.6017543859649123,
+          "indic81": 0.6083333333333334
+        },
+        "control": {
+          "base41": 0.35526315789473684,
+          "indic81": 0.42105263157894735
+        }
+      },
+      "differenceOfGains": -0.05921052631578938
+    }
+  },
+  "pairedBootstrap95": [
+    -0.24999999999999994,
+    -0.02403846153846162
+  ]
+}

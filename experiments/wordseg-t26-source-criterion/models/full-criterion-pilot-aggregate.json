@@ -1,0 +1,70 @@
+{
+  "winner": "criterion-head",
+  "arms": {
+    "control": {
+      "fit": {
+        "threshold": 1,
+        "macro": 0.8792785723380239,
+        "micro": 0.8773418168964299,
+        "n": 165,
+        "exact": 93,
+        "extra": 95,
+        "missing": 40,
+        "by": {
+          "talpco-weakword": 0.9297052154195011,
+          "syntheticNER": 0.8822355289421158,
+          "tatoeba": 0.8951048951048951,
+          "wiki": 0.8100686498855835
+        },
+        "sha256": "b625db0b5377fc89d75caeb848d766ee2ad6a9b5731999bab8169dc796cba050"
+      },
+      "held": {
+        "macro": 0.8975752899136726,
+        "micro": 0.8770664262097986,
+        "n": 174,
+        "exact": 101,
+        "extra": 112,
+        "missing": 43,
+        "by": {
+          "talpco-weakword": 0.9585406301824212,
+          "syntheticNER": 0.887624466571835,
+          "tatoeba": 0.9337539432176656,
+          "wiki": 0.8103821196827685
+        }
+      }
+    },
+    "criterion-head": {
+      "fit": {
+        "threshold": 0,
+        "macro": 0.8938468334501897,
+        "micro": 0.8892819243013795,
+        "n": 165,
+        "exact": 94,
+        "extra": 84,
+        "missing": 31,
+        "by": {
+          "talpco-weakword": 0.9135802469135802,
+          "syntheticNER": 0.932806324110672,
+          "tatoeba": 0.8939130434782608,
+          "wiki": 0.8350877192982457
+        },
+        "sha256": "7a10f79c9cefdc5ace1d56bd16e025c439b2d681198f03efbc58b5d3a48fac6f"
+      },
+      "held": {
+        "macro": 0.9130798313997581,
+        "micro": 0.8979223125564589,
+        "n": 174,
+        "exact": 108,
+        "extra": 94,
+        "missing": 31,
+        "by": {
+          "talpco-weakword": 0.9485903814262023,
+          "syntheticNER": 0.9146853146853147,
+          "tatoeba": 0.9433962264150944,
+          "wiki": 0.8456474030724214
+        }
+      }
+    }
+  },
+  "method": "Independent pinned dev 165 fit / 174 held; group by text SHA. Threshold selected on fit only; all held scores after model-weight and threshold freeze. Exact JS base runtime + strict shape abbreviation model from T25. No official benchmark."
+}

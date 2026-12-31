@@ -1,0 +1,137 @@
+{
+  "winner": {
+    "threshold": 1,
+    "penalty": 0,
+    "fit": {
+      "n": 165,
+      "macro": 0.8822036448117633,
+      "micro": 0.8784395680947406,
+      "exact": 95,
+      "merges": 0,
+      "predicted": 1484,
+      "gold": 1387,
+      "matched": 1261
+    },
+    "held": {
+      "n": 174,
+      "macro": 0.9050110346266989,
+      "micro": 0.8846611177170036,
+      "exact": 105,
+      "merges": 0,
+      "predicted": 1735,
+      "gold": 1629,
+      "matched": 1488
+    }
+  },
+  "base": {
+    "threshold": 1,
+    "penalty": 0,
+    "fit": {
+      "n": 165,
+      "macro": 0.8822036448117633,
+      "micro": 0.8784395680947406,
+      "exact": 95,
+      "merges": 0,
+      "predicted": 1484,
+      "gold": 1387,
+      "matched": 1261
+    },
+    "held": {
+      "n": 174,
+      "macro": 0.9050110346266989,
+      "micro": 0.8846611177170036,
+      "exact": 105,
+      "merges": 0,
+      "predicted": 1735,
+      "gold": 1629,
+      "matched": 1488
+    }
+  },
+  "fitTop": [
+    {
+      "threshold": 1,
+      "penalty": 0,
+      "fit": {
+        "n": 165,
+        "macro": 0.8822036448117633,
+        "micro": 0.8784395680947406,
+        "exact": 95,
+        "merges": 0,
+        "predicted": 1484,
+        "gold": 1387,
+        "matched": 1261
+      }
+    },
+    {
+      "threshold": 0.975,
+      "penalty": 0,
+      "fit": {
+        "n": 165,
+        "macro": 0.8820893626393947,
+        "micro": 0.878354827466016,
+        "exact": 95,
+        "merges": 2,
+        "predicted": 1482,
+        "gold": 1387,
+        "matched": 1260
+      }
+    },
+    {
+      "threshold": 0.975,
+      "penalty": 0.5,
+      "fit": {
+        "n": 165,
+        "macro": 0.8820893626393947,
+        "micro": 0.878354827466016,
+        "exact": 95,
+        "merges": 2,
+        "predicted": 1482,
+        "gold": 1387,
+        "matched": 1260
+      }
+    },
+    {
+      "threshold": 0.975,
+      "penalty": 1,
+      "fit": {
+        "n": 165,
+        "macro": 0.8820893626393947,
+        "micro": 0.878354827466016,
+        "exact": 95,
+        "merges": 2,
+        "predicted": 1482,
+        "gold": 1387,
+        "matched": 1260
+      }
+    },
+    {
+      "threshold": 0.95,
+      "penalty": 0,
+      "fit": {
+        "n": 165,
+        "macro": 0.8764612002706825,
+        "micro": 0.8739084876004192,
+        "exact": 93,
+        "merges": 8,
+        "predicted": 1476,
+        "gold": 1387,
+        "matched": 1251
+      }
+    },
+    {
+      "threshold": 0.95,
+      "penalty": 0.5,
+      "fit": {
+        "n": 165,
+        "macro": 0.8764612002706825,
+        "micro": 0.8739084876004192,
+        "exact": 93,
+        "merges": 8,
+        "predicted": 1476,
+        "gold": 1387,
+        "matched": 1251
+      }
+    }
+  ],
+  "scope": "T25 merge-only residual candidate. Fit selected; held only reporting, no official."
+}

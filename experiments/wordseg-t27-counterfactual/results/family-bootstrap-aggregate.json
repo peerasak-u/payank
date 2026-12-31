@@ -1,0 +1,27 @@
+{
+  "method": "10,000 paired bootstrap draws with lexical family resampling; exploratory percentile CI",
+  "families": 90,
+  "contrasts": [
+    {
+      "a": "pseudo41",
+      "b": "replay41",
+      "observedRecallDifference": 0.02040816326530612,
+      "lower95": 0,
+      "upper95": 0.050505050505050504
+    },
+    {
+      "a": "pseudo41",
+      "b": "base41",
+      "observedRecallDifference": 0.08163265306122448,
+      "lower95": 0.02127659574468085,
+      "upper95": 0.14285714285714285
+    },
+    {
+      "a": "replay41",
+      "b": "base41",
+      "observedRecallDifference": 0.061224489795918366,
+      "lower95": 0.01020408163265306,
+      "upper95": 0.11650485436893204
+    }
+  ]
+}

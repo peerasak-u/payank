@@ -1,0 +1,123 @@
+{
+  "explanation": "Orthographic cue groups only, not verified etymology; diagnostic after fit freeze; held target occurrences from 5-character-signature excluded families",
+  "results": [
+    {
+      "arm": "base41",
+      "groups": {
+        "pali-compatible-pair": {
+          "occurrences": 33,
+          "matched": 17,
+          "internalOverSplit": 14,
+          "edgeMiss": 5,
+          "exactRecall": 0.5151515151515151
+        },
+        "no-specific-marker": {
+          "occurrences": 76,
+          "matched": 22,
+          "internalOverSplit": 33,
+          "edgeMiss": 28,
+          "exactRecall": 0.2894736842105263
+        },
+        "learned-orthography-marker": {
+          "occurrences": 42,
+          "matched": 21,
+          "internalOverSplit": 17,
+          "edgeMiss": 6,
+          "exactRecall": 0.5
+        },
+        "both": {
+          "occurrences": 30,
+          "matched": 18,
+          "internalOverSplit": 11,
+          "edgeMiss": 4,
+          "exactRecall": 0.6
+        }
+      },
+      "pairGroups": {
+        "none": {
+          "trueCut": 1096,
+          "trueJoin": 2469,
+          "predCutWhenCut": 1006,
+          "predJoinWhenJoin": 2339,
+          "cutRecall": 0.9178832116788321,
+          "joinRecall": 0.947347104090725
+        },
+        "pali-compatible-pair": {
+          "trueCut": 143,
+          "trueJoin": 237,
+          "predCutWhenCut": 135,
+          "predJoinWhenJoin": 214,
+          "cutRecall": 0.9440559440559441,
+          "joinRecall": 0.9029535864978903
+        },
+        "sanskrit-associated-pair": {
+          "trueCut": 71,
+          "trueJoin": 389,
+          "predCutWhenCut": 67,
+          "predJoinWhenJoin": 378,
+          "cutRecall": 0.9436619718309859,
+          "joinRecall": 0.9717223650385605
+        }
+      }
+    },
+    {
+      "arm": "indic81",
+      "groups": {
+        "pali-compatible-pair": {
+          "occurrences": 33,
+          "matched": 16,
+          "internalOverSplit": 14,
+          "edgeMiss": 4,
+          "exactRecall": 0.48484848484848486
+        },
+        "no-specific-marker": {
+          "occurrences": 76,
+          "matched": 35,
+          "internalOverSplit": 25,
+          "edgeMiss": 23,
+          "exactRecall": 0.4605263157894737
+        },
+        "learned-orthography-marker": {
+          "occurrences": 42,
+          "matched": 25,
+          "internalOverSplit": 13,
+          "edgeMiss": 9,
+          "exactRecall": 0.5952380952380952
+        },
+        "both": {
+          "occurrences": 30,
+          "matched": 15,
+          "internalOverSplit": 11,
+          "edgeMiss": 6,
+          "exactRecall": 0.5
+        }
+      },
+      "pairGroups": {
+        "none": {
+          "trueCut": 1096,
+          "trueJoin": 2469,
+          "predCutWhenCut": 991,
+          "predJoinWhenJoin": 2357,
+          "cutRecall": 0.9041970802919708,
+          "joinRecall": 0.9546375050627784
+        },
+        "pali-compatible-pair": {
+          "trueCut": 143,
+          "trueJoin": 237,
+          "predCutWhenCut": 137,
+          "predJoinWhenJoin": 212,
+          "cutRecall": 0.958041958041958,
+          "joinRecall": 0.8945147679324894
+        },
+        "sanskrit-associated-pair": {
+          "trueCut": 71,
+          "trueJoin": 389,
+          "predCutWhenCut": 62,
+          "predJoinWhenJoin": 382,
+          "cutRecall": 0.8732394366197183,
+          "joinRecall": 0.9820051413881749
+        }
+      }
+    }
+  ]
+}

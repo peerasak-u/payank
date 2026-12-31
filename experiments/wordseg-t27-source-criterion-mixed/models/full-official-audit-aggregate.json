@@ -1,0 +1,24 @@
+{
+  "officialRows": 40073,
+  "officialRowsMin32": 34783,
+  "normalized": "NFC + remove whitespace",
+  "scope": "entire hard T23 rows + fit/held + vetted pseudo rows",
+  "train": {
+    "rows": 36799,
+    "exact": 0,
+    "containedFullRowMin32": 0,
+    "overlapBySource": {}
+  },
+  "fit_and_held": {
+    "rows": 339,
+    "exact": 0,
+    "containedFullRowMin32": 0,
+    "overlapBySource": {}
+  },
+  "pseudo": {
+    "rows": 3177,
+    "exact": 0,
+    "containedFullRowMin32": 0,
+    "overlapBySource": {}
+  }
+}

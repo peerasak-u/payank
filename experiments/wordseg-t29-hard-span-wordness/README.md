@@ -1,0 +1,7 @@
+# T29: harder span wordness negatives
+
+Follow-up to T28 shape classifier. Positive: aligned gold multi-syllable word. Negative: concatenation of two to four adjacent gold words (as opposed to arbitrary substrings), sampled deterministically. Same generic orthographic/phonological features, length/syllable-stratified balanced weighting; no exact surface identities. Uses separate T28 native/Indic family partition, not T26 split; do not compare AUC as a matched experiment. Source hard-only pinned, group-held target family signatures excluded; no official benchmark used.
+
+Fit-selected MLP24+context reaches held length-balanced AUC 0.7711, balanced accuracy 69.70%, focal positive recall 115/225 (51.11%). Geometry-only matched control AUC 0.5. Model JSON 28,259 bytes; six regimes of generic structure (known syllable grammar, Indic grapheme patterns, silent/rare marks, weak/open syllable, coda, neighbor shape), no origin label inferred. Training stopped at pre-set 12 MLP iterations, not fully converged.
+
+However actual T25 merge-only reranker still fails to improve the independent 165 fit: nontrivial best threshold 0.975 macro 88.2089% vs T25 88.2204%, two merges. Baseline selected; held macro 90.5011%. Keep shape model as research diagnostic, not deployed. This is evidence to train candidate-span/cohesion jointly with boundary prediction, instead of applying shape scores as post-processing. No official score. No raw corpus, partition identities, feature matrices, or held predictions in archive.

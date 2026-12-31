@@ -1,0 +1,23 @@
+{
+  "train": {
+    "rows": 8348,
+    "posTotal": 56035,
+    "posAligned": 53469,
+    "positive": 32034,
+    "negative": 90714
+  },
+  "fit": {
+    "rows": 238,
+    "posTotal": 2260,
+    "posAligned": 2187,
+    "positive": 1377,
+    "negative": 3600
+  },
+  "held": {
+    "rows": 241,
+    "posTotal": 2092,
+    "posAligned": 2015,
+    "positive": 1329,
+    "negative": 3256
+  }
+}

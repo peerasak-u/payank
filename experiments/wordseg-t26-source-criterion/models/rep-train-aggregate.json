@@ -1,0 +1,90 @@
+{
+  "inputs": {
+    "trainSha256": "38e14d3ec25dd44a57d5eff349536979425752e33c1de85dedb75b1bcbe7b9d2",
+    "devSha256": "e2feb2a9cc494a05fb28f02f6bd91c7ae1fc702dd375b7600db348cc457029d0",
+    "trainingOnlyHeads": 4,
+    "headDimension": 32768,
+    "sharedTableDimension": 1048576,
+    "sourceHintAmplitude": 0.65,
+    "seed": 20270101,
+    "epochs": 8,
+    "weakSampling": "one fifth stable runKey; all non-weak rows",
+    "weakFold": 1
+  },
+  "stats": {
+    "active": 426445,
+    "weak": 238726,
+    "protected": 187719,
+    "weakBySource": {
+      "wiki": 196875,
+      "tatoeba": 11312,
+      "talpco-weakword": 2881,
+      "syntheticNER": 27658
+    },
+    "massBySource": {
+      "authored-contrast-v8": 2628.6025390625,
+      "authored-multiregister-v8": 22194.08203125,
+      "authored-t22-cohesion": 7111.9814453125,
+      "authored-t22-function": 6666.74267578125,
+      "authored-t22-mixed": 5834.2021484375,
+      "authored-t22-names": 6716.84716796875,
+      "authored-t22-phonotactic": 4052.2138671875,
+      "authored-t23-cohesion": 6117.513671875,
+      "authored-t23-function": 5447.10498046875,
+      "authored-t23-mixed": 4602.267578125,
+      "authored-t23-names": 5243.90625,
+      "authored-t4-curated": 7844.517578125,
+      "authored-t5-curated": 16459.1171875,
+      "authored-t7-curated": 11670.3017578125,
+      "authored-v2": 643.13720703125,
+      "authored-v3": 941.9685668945312,
+      "aya-original-thai-fresh-reviewed": 4150.181640625,
+      "dual-original": 883.5015869140625,
+      "lotusdis-continuous-fresh-reviewed": 9858.068359375,
+      "lotusdis-fresh-reviewed": 11046.7685546875,
+      "lotusdis-fresh-reviewed-stage4": 4439.2275390625,
+      "lotusdis-fresh-reviewed-stage5": 8424.947265625,
+      "massive-fresh-reviewed": 10929.7626953125,
+      "massive-fresh-reviewed-stage4": 3698.274169921875,
+      "massive-fresh-reviewed-stage5": 5968.490234375,
+      "oasst2-fresh-reviewed": 9148.9765625,
+      "oasst2-fresh-reviewed-stage4": 4518.41748046875,
+      "oasst2-fresh-reviewed-stage5": 7016.666015625,
+      "syntheticNER": 20713.265625,
+      "talpco-weakword": 3947.725341796875,
+      "talpco-weakword-reviewed-stage4": 4025.457763671875,
+      "talpco-weakword-reviewed-stage5": 9609.8408203125,
+      "tatoeba": 8605.2578125,
+      "tatoeba-fresh-reviewed": 9988.748046875,
+      "tatoeba-fresh-reviewed-stage4": 3272.12646484375,
+      "tatoeba-fresh-reviewed-stage5": 5777.88671875,
+      "tatoeba-reviewed-stage4": 2200.0927734375,
+      "wiki": 85217.6875,
+      "wiki-repaired-reviewed": 39761.046875,
+      "wiki-repaired-reviewed-stage4": 16895.669921875,
+      "wiki-repaired-reviewed-stage5": 21869.26953125,
+      "wiki-reviewed-stage4": 303.1623229980469
+    }
+  },
+  "arms": {
+    "control": {
+      "scale": 0.009250959073464701,
+      "bias": -0.024548891931772232,
+      "threshold": 0,
+      "bytes": 1048576,
+      "arm": "control",
+      "epoch": 8,
+      "trainSeconds": 2.8199620246887207
+    },
+    "criterion-head": {
+      "scale": 0.009458695809672199,
+      "bias": -0.0285617895424366,
+      "threshold": 0,
+      "bytes": 1048576,
+      "arm": "criterion-head",
+      "epoch": 8,
+      "trainSeconds": 2.978609085083008,
+      "privateHeadNonzero": 117159
+    }
+  }
+}

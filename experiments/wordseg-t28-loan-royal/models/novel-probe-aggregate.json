@@ -1,0 +1,119 @@
+{
+  "note": "Post-freeze AI-authored stress, fictional brand-like names with intended class-like spelling, not verified etymology. Positive identities absent pinned hard + pseudo text. Negative measures one boundary only; ordinary text contains seen words. Not used to tune model.",
+  "cases": 48,
+  "positive": 32,
+  "negative": 16,
+  "models": {
+    "base41": {
+      "english_like": {
+        "total": 8,
+        "correct": 5,
+        "rate": 0.625
+      },
+      "japanese_like": {
+        "total": 8,
+        "correct": 1,
+        "rate": 0.125
+      },
+      "mandarin_like": {
+        "total": 8,
+        "correct": 4,
+        "rate": 0.5
+      },
+      "french_like": {
+        "total": 8,
+        "correct": 1,
+        "rate": 0.125
+      },
+      "weak_presyllable_lookalike": {
+        "total": 6,
+        "correct": 3,
+        "rate": 0.5
+      },
+      "royal_or_formal_lookalike": {
+        "total": 4,
+        "correct": 3,
+        "rate": 0.75
+      },
+      "loan_mark_lookalike": {
+        "total": 6,
+        "correct": 4,
+        "rate": 0.6666666666666666
+      }
+    },
+    "loan69": {
+      "english_like": {
+        "total": 8,
+        "correct": 6,
+        "rate": 0.75
+      },
+      "japanese_like": {
+        "total": 8,
+        "correct": 1,
+        "rate": 0.125
+      },
+      "mandarin_like": {
+        "total": 8,
+        "correct": 4,
+        "rate": 0.5
+      },
+      "french_like": {
+        "total": 8,
+        "correct": 4,
+        "rate": 0.5
+      },
+      "weak_presyllable_lookalike": {
+        "total": 6,
+        "correct": 3,
+        "rate": 0.5
+      },
+      "royal_or_formal_lookalike": {
+        "total": 4,
+        "correct": 3,
+        "rate": 0.75
+      },
+      "loan_mark_lookalike": {
+        "total": 6,
+        "correct": 4,
+        "rate": 0.6666666666666666
+      }
+    },
+    "T25": {
+      "english_like": {
+        "total": 8,
+        "correct": 2,
+        "rate": 0.25
+      },
+      "japanese_like": {
+        "total": 8,
+        "correct": 0,
+        "rate": 0
+      },
+      "mandarin_like": {
+        "total": 8,
+        "correct": 0,
+        "rate": 0
+      },
+      "french_like": {
+        "total": 8,
+        "correct": 2,
+        "rate": 0.25
+      },
+      "weak_presyllable_lookalike": {
+        "total": 6,
+        "correct": 4,
+        "rate": 0.6666666666666666
+      },
+      "royal_or_formal_lookalike": {
+        "total": 4,
+        "correct": 4,
+        "rate": 1
+      },
+      "loan_mark_lookalike": {
+        "total": 6,
+        "correct": 6,
+        "rate": 1
+      }
+    }
+  }
+}

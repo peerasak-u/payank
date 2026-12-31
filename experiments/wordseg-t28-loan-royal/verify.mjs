@@ -1,0 +1,3 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import{createHash}from'node:crypto';import{tokenize}from'./package/node-loader.mjs';
+const m=JSON.parse(fs.readFileSync(new URL('./models/frozen-loan69.json',import.meta.url)));let n=0;for(const [f,h]of Object.entries(m.files)){const b=fs.readFileSync(new URL('./package/'+f,import.meta.url));assert.equal(createHash('sha256').update(b).digest('hex'),h,f);n+=b.length}assert.equal(n,m.rawBytes);assert.ok(n<=1440000);for(const t of ['ท้องฟ้าสดใส','พระองค์ทรงอ่านหนังสือ','ฉันกำค้อนแน่น','ร้านกาแฟเปิดใหม่','AB-25',''])assert.equal(tokenize(t).join(''),t);
+console.log('Verified',n,'bytes and lossless round-trip');

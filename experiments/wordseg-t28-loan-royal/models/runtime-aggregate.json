@@ -1,0 +1,154 @@
+[
+  {
+    "arm": "loan69",
+    "size": 1105852,
+    "fit": {
+      "matched": 3454,
+      "predicted": 4249,
+      "gold": 4158,
+      "n": 238,
+      "exact": 41,
+      "micro": 0.8216962055429999,
+      "macro": 0.7875605601802448,
+      "known": {
+        "matched": 2499,
+        "total": 2889,
+        "recall": 0.8650051921079959
+      },
+      "unknown": {
+        "matched": 193,
+        "total": 444,
+        "recall": 0.4346846846846847
+      },
+      "focal": {
+        "matched": 107,
+        "total": 248,
+        "recall": 0.4314516129032258
+      }
+    },
+    "held": {
+      "matched": 3222,
+      "predicted": 4031,
+      "gold": 3940,
+      "n": 241,
+      "exact": 51,
+      "micro": 0.8084305607828378,
+      "macro": 0.809083599903999,
+      "known": {
+        "matched": 2303,
+        "total": 2677,
+        "recall": 0.8602913709376168
+      },
+      "unknown": {
+        "matched": 195,
+        "total": 450,
+        "recall": 0.43333333333333335
+      },
+      "focal": {
+        "matched": 114,
+        "total": 251,
+        "recall": 0.4541832669322709
+      }
+    },
+    "independentFit": {
+      "matched": 1181,
+      "predicted": 1393,
+      "gold": 1387,
+      "n": 165,
+      "exact": 74,
+      "micro": 0.8496402877697842,
+      "macro": 0.8481252982091643,
+      "known": {
+        "matched": 936,
+        "total": 1085,
+        "recall": 0.8626728110599078
+      },
+      "unknown": {
+        "matched": 34,
+        "total": 71,
+        "recall": 0.4788732394366197
+      },
+      "focal": {
+        "matched": 0,
+        "total": 0,
+        "recall": null
+      }
+    },
+    "independentHeld": {
+      "matched": 1410,
+      "predicted": 1655,
+      "gold": 1629,
+      "n": 174,
+      "exact": 91,
+      "micro": 0.8587088915956151,
+      "macro": 0.8726859720198452,
+      "known": {
+        "matched": 1129,
+        "total": 1275,
+        "recall": 0.8854901960784314
+      },
+      "unknown": {
+        "matched": 37,
+        "total": 96,
+        "recall": 0.3854166666666667
+      },
+      "focal": {
+        "matched": 0,
+        "total": 0,
+        "recall": null
+      }
+    }
+  },
+  {
+    "arm": "T25-reference",
+    "note": "Prior T25 saw these fresh family-reserved hard rows during training; family comparison is contaminated and intentionally omitted. Known/unknown here refer to new hard-only training pool, not T25 exposure.",
+    "independentFit": {
+      "matched": 1261,
+      "predicted": 1484,
+      "gold": 1387,
+      "n": 165,
+      "exact": 95,
+      "micro": 0.8784395680947406,
+      "macro": 0.8822036448117633,
+      "known": {
+        "matched": 1016,
+        "total": 1085,
+        "recall": 0.936405529953917
+      },
+      "unknown": {
+        "matched": 22,
+        "total": 71,
+        "recall": 0.30985915492957744
+      },
+      "focal": {
+        "matched": 0,
+        "total": 0,
+        "recall": null
+      }
+    },
+    "independentHeld": {
+      "matched": 1488,
+      "predicted": 1735,
+      "gold": 1629,
+      "n": 174,
+      "exact": 105,
+      "micro": 0.8846611177170036,
+      "macro": 0.9050110346266989,
+      "known": {
+        "matched": 1203,
+        "total": 1275,
+        "recall": 0.9435294117647058
+      },
+      "unknown": {
+        "matched": 31,
+        "total": 96,
+        "recall": 0.3229166666666667
+      },
+      "focal": {
+        "matched": 0,
+        "total": 0,
+        "recall": null
+      }
+    }
+  }
+]

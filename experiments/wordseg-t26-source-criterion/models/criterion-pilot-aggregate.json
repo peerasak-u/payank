@@ -1,0 +1,70 @@
+{
+  "winner": "criterion-head",
+  "arms": {
+    "control": {
+      "fit": {
+        "threshold": 0.5,
+        "macro": 0.8860896871808233,
+        "micro": 0.8852575488454707,
+        "n": 165,
+        "exact": 89,
+        "extra": 81,
+        "missing": 40,
+        "by": {
+          "talpco-weakword": 0.919774011299435,
+          "syntheticNER": 0.8782435129740519,
+          "tatoeba": 0.9071803852889667,
+          "wiki": 0.8391608391608392
+        },
+        "sha256": "23d4c2634eb0f308972a35732b741e98e783d42af984f1c315eb0d66291ed7ec"
+      },
+      "held": {
+        "macro": 0.9003141555232234,
+        "micro": 0.8809380637402285,
+        "n": 174,
+        "exact": 96,
+        "extra": 109,
+        "missing": 41,
+        "by": {
+          "talpco-weakword": 0.9533333333333334,
+          "syntheticNER": 0.8979020979020979,
+          "tatoeba": 0.9337539432176656,
+          "wiki": 0.8162672476397966
+        }
+      }
+    },
+    "criterion-head": {
+      "fit": {
+        "threshold": 0.25,
+        "macro": 0.8926106171460799,
+        "micro": 0.8932524098536238,
+        "n": 165,
+        "exact": 94,
+        "extra": 69,
+        "missing": 42,
+        "by": {
+          "talpco-weakword": 0.9232505643340858,
+          "syntheticNER": 0.8782435129740519,
+          "tatoeba": 0.9090909090909091,
+          "wiki": 0.8598574821852731
+        },
+        "sha256": "2a8268d810f78fe058035f55775272c4a46765f73b818589315a6cf273e0a0e5"
+      },
+      "held": {
+        "macro": 0.9045011589865306,
+        "micro": 0.8902991840435177,
+        "n": 174,
+        "exact": 99,
+        "extra": 95,
+        "missing": 44,
+        "by": {
+          "talpco-weakword": 0.9533333333333334,
+          "syntheticNER": 0.8870292887029289,
+          "tatoeba": 0.9337539432176656,
+          "wiki": 0.8438880706921944
+        }
+      }
+    }
+  },
+  "method": "Independent pinned dev 165 fit / 174 held; group by text SHA. Threshold selected on fit only; all held scores after model-weight and threshold freeze. Exact JS base runtime + strict shape abbreviation model from T25. No official benchmark."
+}

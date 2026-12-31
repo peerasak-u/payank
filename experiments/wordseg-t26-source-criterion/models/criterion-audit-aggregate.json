@@ -1,0 +1,252 @@
+{
+  "trainSha256": "38e14d3ec25dd44a57d5eff349536979425752e33c1de85dedb75b1bcbe7b9d2",
+  "rows": 36799,
+  "distinctTexts": 36799,
+  "trustedRows": 5331,
+  "contextMaps": {
+    "3": {
+      "keys": 84114,
+      "intraTrustedDisagreeContexts": 538,
+      "unanimousSupport2": 21862
+    },
+    "4": {
+      "keys": 111556,
+      "intraTrustedDisagreeContexts": 293,
+      "unanimousSupport2": 19519
+    },
+    "5": {
+      "keys": 126798,
+      "intraTrustedDisagreeContexts": 130,
+      "unanimousSupport2": 16986
+    },
+    "6": {
+      "keys": 136004,
+      "intraTrustedDisagreeContexts": 79,
+      "unanimousSupport2": 14930
+    }
+  },
+  "weakVsCanonical": {
+    "talpco-weakword_n3": {
+      "positions": 17120,
+      "sharedContexts": 10009,
+      "support2": 7704,
+      "deterministicSupport2": 7388,
+      "deterministicSupport3": 5977,
+      "contradict2": 273,
+      "weakSplitCanonJoin": 257,
+      "weakJoinCanonSplit": 16,
+      "contradict3": 226,
+      "singleConflict": 90
+    },
+    "talpco-weakword_n4": {
+      "positions": 17120,
+      "sharedContexts": 6190,
+      "support2": 3926,
+      "deterministicSupport2": 3838,
+      "deterministicSupport3": 2880,
+      "contradict2": 167,
+      "weakSplitCanonJoin": 165,
+      "weakJoinCanonSplit": 2,
+      "contradict3": 131,
+      "singleConflict": 92
+    },
+    "talpco-weakword_n5": {
+      "positions": 17120,
+      "sharedContexts": 3828,
+      "support2": 1959,
+      "deterministicSupport2": 1940,
+      "deterministicSupport3": 1250,
+      "contradict2": 62,
+      "weakSplitCanonJoin": 62,
+      "weakJoinCanonSplit": 0,
+      "singleConflict": 84,
+      "contradict3": 31
+    },
+    "talpco-weakword_n6": {
+      "positions": 17120,
+      "sharedContexts": 2500,
+      "support2": 1060,
+      "deterministicSupport2": 1053,
+      "deterministicSupport3": 617,
+      "contradict2": 33,
+      "weakSplitCanonJoin": 33,
+      "weakJoinCanonSplit": 0,
+      "singleConflict": 56,
+      "contradict3": 8
+    },
+    "syntheticNER_n3": {
+      "positions": 139227,
+      "sharedContexts": 58031,
+      "support2": 40432,
+      "deterministicSupport2": 37627,
+      "deterministicSupport3": 29583,
+      "contradict2": 776,
+      "weakSplitCanonJoin": 142,
+      "weakJoinCanonSplit": 634,
+      "contradict3": 548,
+      "singleConflict": 613
+    },
+    "syntheticNER_n4": {
+      "positions": 139227,
+      "sharedContexts": 35144,
+      "support2": 20385,
+      "deterministicSupport2": 19663,
+      "deterministicSupport3": 14486,
+      "singleConflict": 447,
+      "contradict2": 389,
+      "weakSplitCanonJoin": 61,
+      "weakJoinCanonSplit": 328,
+      "contradict3": 217
+    },
+    "syntheticNER_n5": {
+      "positions": 139227,
+      "sharedContexts": 23252,
+      "support2": 11876,
+      "deterministicSupport2": 11518,
+      "deterministicSupport3": 8165,
+      "singleConflict": 292,
+      "contradict2": 253,
+      "weakSplitCanonJoin": 26,
+      "weakJoinCanonSplit": 227,
+      "contradict3": 121
+    },
+    "syntheticNER_n6": {
+      "positions": 139227,
+      "sharedContexts": 17122,
+      "support2": 8229,
+      "deterministicSupport2": 7905,
+      "deterministicSupport3": 5494,
+      "contradict2": 152,
+      "weakSplitCanonJoin": 2,
+      "weakJoinCanonSplit": 150,
+      "singleConflict": 216,
+      "contradict3": 87
+    },
+    "tatoeba_n3": {
+      "positions": 59406,
+      "sharedContexts": 31771,
+      "support2": 23539,
+      "deterministicSupport2": 22109,
+      "deterministicSupport3": 17732,
+      "contradict2": 690,
+      "weakSplitCanonJoin": 546,
+      "weakJoinCanonSplit": 144,
+      "contradict3": 569,
+      "singleConflict": 242
+    },
+    "tatoeba_n4": {
+      "positions": 59406,
+      "sharedContexts": 17291,
+      "support2": 10687,
+      "deterministicSupport2": 10318,
+      "deterministicSupport3": 7313,
+      "singleConflict": 325,
+      "contradict2": 270,
+      "weakSplitCanonJoin": 232,
+      "weakJoinCanonSplit": 38,
+      "contradict3": 196
+    },
+    "tatoeba_n5": {
+      "positions": 59406,
+      "sharedContexts": 9551,
+      "support2": 5036,
+      "deterministicSupport2": 4950,
+      "deterministicSupport3": 3183,
+      "singleConflict": 262,
+      "contradict2": 142,
+      "weakSplitCanonJoin": 120,
+      "weakJoinCanonSplit": 22,
+      "contradict3": 81
+    },
+    "tatoeba_n6": {
+      "positions": 59406,
+      "sharedContexts": 5654,
+      "support2": 2453,
+      "deterministicSupport2": 2414,
+      "deterministicSupport3": 1508,
+      "singleConflict": 220,
+      "contradict2": 48,
+      "weakSplitCanonJoin": 48,
+      "weakJoinCanonSplit": 0,
+      "contradict3": 27
+    },
+    "wiki_n3": {
+      "positions": 1004084,
+      "sharedContexts": 481841,
+      "support2": 351868,
+      "deterministicSupport2": 333105,
+      "deterministicSupport3": 269064,
+      "contradict2": 13871,
+      "weakSplitCanonJoin": 12873,
+      "weakJoinCanonSplit": 998,
+      "contradict3": 10414,
+      "singleConflict": 8236
+    },
+    "wiki_n4": {
+      "positions": 1004084,
+      "sharedContexts": 298449,
+      "support2": 189932,
+      "deterministicSupport2": 183989,
+      "deterministicSupport3": 136073,
+      "singleConflict": 7361,
+      "contradict2": 7507,
+      "weakSplitCanonJoin": 7170,
+      "weakJoinCanonSplit": 337,
+      "contradict3": 4841
+    },
+    "wiki_n5": {
+      "positions": 1004084,
+      "sharedContexts": 199922,
+      "support2": 113404,
+      "deterministicSupport2": 111109,
+      "deterministicSupport3": 76072,
+      "singleConflict": 5437,
+      "contradict2": 4490,
+      "weakSplitCanonJoin": 4349,
+      "weakJoinCanonSplit": 141,
+      "contradict3": 2638
+    },
+    "wiki_n6": {
+      "positions": 1004084,
+      "sharedContexts": 144445,
+      "support2": 74233,
+      "deterministicSupport2": 72640,
+      "deterministicSupport3": 46828,
+      "singleConflict": 4637,
+      "contradict2": 2913,
+      "weakSplitCanonJoin": 2799,
+      "weakJoinCanonSplit": 114,
+      "contradict3": 1526
+    }
+  },
+  "pairedMorphVsWord": {
+    "dual-original": {
+      "ranges": 6,
+      "morphInternal": 5,
+      "wordInternal": 0,
+      "morphOnly": 5,
+      "wordOnly": 0
+    },
+    "talpco-weakword": {
+      "ranges": 998,
+      "morphInternal": 6779,
+      "wordInternal": 6441,
+      "morphOnly": 598,
+      "wordOnly": 260
+    },
+    "talpco-weakword-reviewed-stage5": {
+      "ranges": 191,
+      "morphInternal": 1526,
+      "wordInternal": 1368,
+      "morphOnly": 159,
+      "wordOnly": 1
+    },
+    "talpco-weakword-reviewed-stage4": {
+      "ranges": 39,
+      "morphInternal": 274,
+      "wordInternal": 249,
+      "morphOnly": 25,
+      "wordOnly": 0
+    }
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "scope": "public-safe: sources, aggregate, frozen standalone model weights/runtimes, no datasets or target identities",
+  "files": {
+    "README.md": {
+      "bytes": 4060,
+      "sha256": "a315675e0c2b81b75c862f296c00324d437003557cf275f0033671441b43cae2"
+    },
+    "split.py": {
+      "bytes": 5484,
+      "sha256": "ecac6952d8468a2a0a0f56dbd1e19b83e8ec7e86e9eb2b534dea6971bad428ad"
+    },
+    "extract.mjs": {
+      "bytes": 1310,
+      "sha256": "4331dfa616117e16717f8f57715aa075f60d05ff9548c096f5969dd089f50a4e"
+    },
+    "train.py": {
+      "bytes": 6181,
+      "sha256": "9812286f61357cc7a00d7abcf6b753f71bb25103edb61bfc8ea9183758416be0"
+    },
+    "package.py": {
+      "bytes": 1269,
+      "sha256": "31ea32e274012d78e63f668e863c3207664aa23c8e1e92c6be2e8618ae22a934"
+    },
+    "eval-runtime.mjs": {
+      "bytes": 3609,
+      "sha256": "f2dd5f37509527deb9301e7e8aa7d6e4ff5e935c869d7b6662cf79ec0af7c9ca"
+    },
+    "cue-audit.mjs": {
+      "bytes": 3500,
+      "sha256": "510bb785b3992ae310e38fbd1d1e32c40dca4ebbb5cda3e453864bf39f0c9020"
+    },
+    "matched-audit.mjs": {
+      "bytes": 3107,
+      "sha256": "ff9ca5caf417916bdb034cb55d60b81a89703eb94fa44304ad574630138d1360"
+    },
+    "training-feature-parity.mjs": {
+      "bytes": 983,
+      "sha256": "48112a8962a73aa26d2e82cff0b61aa0db91900043e918fe1b9d7fbc0b43143c"
+    },
+    "features.mjs": {
+      "bytes": 1664,
+      "sha256": "0d8dd72b38e042b2ac8fea4c012add1b62442074ddd3c1e0f958a6e9fbed8fbd"
+    },
+    "native-indic.mjs": {
+      "bytes": 4275,
+      "sha256": "b8705c31f21a9c81c6212642c1ac393c3ff1cfa15b28b07b76b3378f52005d0d"
+    },
+    "native-indic-fast.mjs": {
+      "bytes": 4271,
+      "sha256": "fbc34e7ab50899fe5d6e90e532f46d117d36f8bd997bc94038e9ed16139dbc86"
+    },
+    "features-fast.mjs": {
+      "bytes": 1782,
+      "sha256": "d4034b01874c8c8fafd305513c6e430b955f1f041edeccf1cfcfa7f9642bdab4"
+    },
+    "runtime.mjs": {
+      "bytes": 1167,
+      "sha256": "5c653475b9b3182480e321854d8da37062e6750f8bc36eae31bea6907695b289"
+    },
+    "split-aggregate.json": {
+      "bytes": 917,
+      "sha256": "7369a0110e664db68e2497c917e35b91eaa0683ec47f80d19f2dd144703ba8fd"
+    },
+    "fit-selection.json": {
+      "bytes": 2255,
+      "sha256": "0eff75e3d5146fcc88ecad835c22153b91bae335ecc248f14c954e2f1b4099d0"
+    },
+    "held-aggregate.json": {
+      "bytes": 1235,
+      "sha256": "a6dfbc584a176467f5767c565e6812e4ee06bfc71429b7c7bb7f44f8441df31f"
+    },
+    "runtime-aggregate.json": {
+      "bytes": 5541,
+      "sha256": "101685bc262983c947c4c50d9534ec6a037d159a07a57da76baecfebb0a71159"
+    },
+    "cue-aggregate.json": {
+      "bytes": 3423,
+      "sha256": "4aa6eae0bb37e0a2374e69ff05ccde2f6a03ce5a87a95f86fbadea5c405f0851"
+    },
+    "matched-aggregate.json": {
+      "bytes": 2443,
+      "sha256": "2a36c9a59821ea3b208211077763ae2f288e3fd49a45adbb261828e56d33814c"
+    },
+    "training-feature-parity-aggregate.json": {
+      "bytes": 44,
+      "sha256": "45746d582267ab36c6f9f1831c33ce4986bf3894f0e1a9e9f1f85984d24659c9"
+    },
+    "frozen-base41.json": {
+      "bytes": 2220,
+      "sha256": "8ae33f47716820fdf5a792686c27151190339326512849a52fa33cd32c5f2dab"
+    },
+    "frozen-indic81.json": {
+      "bytes": 2222,
+      "sha256": "19901fe33d9099b5290e834c6d4a83c5715d03fc306db900aeac1207d965cf08"
+    },
+    "package-base41/abbr-candidates.mjs": {
+      "bytes": 1711,
+      "sha256": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2"
+    },
+    "package-base41/abbr-model.json": {
+      "bytes": 27791,
+      "sha256": "33bfb6f8814c30f2f7f6cc1f145013f1dc4cdbd19df8d0ecc800f5862e9356d7"
+    },
+    "package-base41/base/features.mjs": {
+      "bytes": 2135,
+      "sha256": "c87eb3c5e181d68d19535a7c47ca64d716594e037100c2386eae33c848d1915f"
+    },
+    "package-base41/base/payank/dist/context.js": {
+      "bytes": 104,
+      "sha256": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc"
+    },
+    "package-base41/base/payank/dist/index.js": {
+      "bytes": 7058,
+      "sha256": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46"
+    },
+    "package-base41/base/payank/dist/lexicon.js": {
+      "bytes": 94,
+      "sha256": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae"
+    },
+    "package-base41/base/payank/dist/phonology.js": {
+      "bytes": 8545,
+      "sha256": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4"
+    },
+    "package-base41/base/rules.mjs": {
+      "bytes": 1432,
+      "sha256": "0e3d119a2937f3c419976132b4132eb54495fcb845d48ef1d52082bd20bbe3b7"
+    },
+    "package-base41/base/syllable-features.mjs": {
+      "bytes": 1435,
+      "sha256": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6"
+    },
+    "package-base41/features.mjs": {
+      "bytes": 1629,
+      "sha256": "f74891b8b5c7328138a732e1bcd2397a69c437428a554414aef144fb4daa189c"
+    },
+    "package-base41/learned-abbr.mjs": {
+      "bytes": 621,
+      "sha256": "61febc9f4dac70133e05b24a6fe3fb292fb8a868ea391b0ffc3befa64e881ce5"
+    },
+    "package-base41/native-indic.mjs": {
+      "bytes": 4275,
+      "sha256": "b8705c31f21a9c81c6212642c1ac393c3ff1cfa15b28b07b76b3378f52005d0d"
+    },
+    "package-base41/node-loader.mjs": {
+      "bytes": 38,
+      "sha256": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f"
+    },
+    "package-base41/result.json": {
+      "bytes": 109,
+      "sha256": "e3b26f0bfd47ecbf4cfa964c9cba66e84955f98242b280e828f4ee1278e83204"
+    },
+    "package-base41/runtime.mjs": {
+      "bytes": 1167,
+      "sha256": "5c653475b9b3182480e321854d8da37062e6750f8bc36eae31bea6907695b289"
+    },
+    "package-base41/weights.bin": {
+      "bytes": 1048576,
+      "sha256": "1d6cce7e907844642ce8e8bfcf63a7d23341e845a89a84eabf8865b7d62e8e37"
+    },
+    "package-indic81/abbr-candidates.mjs": {
+      "bytes": 1711,
+      "sha256": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2"
+    },
+    "package-indic81/abbr-model.json": {
+      "bytes": 27791,
+      "sha256": "33bfb6f8814c30f2f7f6cc1f145013f1dc4cdbd19df8d0ecc800f5862e9356d7"
+    },
+    "package-indic81/base/features.mjs": {
+      "bytes": 2135,
+      "sha256": "c87eb3c5e181d68d19535a7c47ca64d716594e037100c2386eae33c848d1915f"
+    },
+    "package-indic81/base/payank/dist/context.js": {
+      "bytes": 104,
+      "sha256": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc"
+    },
+    "package-indic81/base/payank/dist/index.js": {
+      "bytes": 7058,
+      "sha256": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46"
+    },
+    "package-indic81/base/payank/dist/lexicon.js": {
+      "bytes": 94,
+      "sha256": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae"
+    },
+    "package-indic81/base/payank/dist/phonology.js": {
+      "bytes": 8545,
+      "sha256": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4"
+    },
+    "package-indic81/base/rules.mjs": {
+      "bytes": 1432,
+      "sha256": "0e3d119a2937f3c419976132b4132eb54495fcb845d48ef1d52082bd20bbe3b7"
+    },
+    "package-indic81/base/syllable-features.mjs": {
+      "bytes": 1435,
+      "sha256": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6"
+    },
+    "package-indic81/features.mjs": {
+      "bytes": 1629,
+      "sha256": "f74891b8b5c7328138a732e1bcd2397a69c437428a554414aef144fb4daa189c"
+    },
+    "package-indic81/learned-abbr.mjs": {
+      "bytes": 621,
+      "sha256": "61febc9f4dac70133e05b24a6fe3fb292fb8a868ea391b0ffc3befa64e881ce5"
+    },
+    "package-indic81/native-indic.mjs": {
+      "bytes": 4275,
+      "sha256": "b8705c31f21a9c81c6212642c1ac393c3ff1cfa15b28b07b76b3378f52005d0d"
+    },
+    "package-indic81/node-loader.mjs": {
+      "bytes": 38,
+      "sha256": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f"
+    },
+    "package-indic81/result.json": {
+      "bytes": 108,
+      "sha256": "eecd1d7d77eaf6927d79e96baaf866f08a251e2ed1f76522a913eb8def9d3ee0"
+    },
+    "package-indic81/runtime.mjs": {
+      "bytes": 1167,
+      "sha256": "5c653475b9b3182480e321854d8da37062e6750f8bc36eae31bea6907695b289"
+    },
+    "package-indic81/weights.bin": {
+      "bytes": 1048576,
+      "sha256": "1a21dac5509a9e21c0281e365d1d1b3341c4ee47aa0bcf0978fb6d2b0c1ea78e"
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "heldRows": 174,
+  "trainRows": 36799,
+  "definition": "Gold Thai spans by exact text exposure in pinned hard training (no pseudo); approximate exposure rather than family-held. Length UTF16, small absent subset.",
+  "arms": {
+    "control": {
+      ">=3": {
+        "seenAsGold": {
+          "n": 1294,
+          "exact": 1198,
+          "distinct": 642,
+          "recall": 0.9258114374034003
+        },
+        "absent": {
+          "n": 31,
+          "exact": 9,
+          "distinct": 30,
+          "recall": 0.2903225806451613
+        },
+        "substringOnly": {
+          "n": 46,
+          "exact": 4,
+          "distinct": 45,
+          "recall": 0.08695652173913043
+        }
+      },
+      ">=6": {
+        "seenAsGold": {
+          "n": 406,
+          "exact": 366,
+          "distinct": 299,
+          "recall": 0.9014778325123153
+        },
+        "absent": {
+          "n": 27,
+          "exact": 5,
+          "distinct": 26,
+          "recall": 0.18518518518518517
+        },
+        "substringOnly": {
+          "n": 45,
+          "exact": 3,
+          "distinct": 44,
+          "recall": 0.06666666666666667
+        }
+      }
+    },
+    "criterion": {
+      ">=3": {
+        "seenAsGold": {
+          "n": 1294,
+          "exact": 1213,
+          "distinct": 642,
+          "recall": 0.9374034003091191
+        },
+        "absent": {
+          "n": 31,
+          "exact": 14,
+          "distinct": 30,
+          "recall": 0.45161290322580644
+        },
+        "substringOnly": {
+          "n": 46,
+          "exact": 10,
+          "distinct": 45,
+          "recall": 0.21739130434782608
+        }
+      },
+      ">=6": {
+        "seenAsGold": {
+          "n": 406,
+          "exact": 368,
+          "distinct": 299,
+          "recall": 0.9064039408866995
+        },
+        "absent": {
+          "n": 27,
+          "exact": 10,
+          "distinct": 26,
+          "recall": 0.37037037037037035
+        },
+        "substringOnly": {
+          "n": 45,
+          "exact": 9,
+          "distinct": 44,
+          "recall": 0.2
+        }
+      }
+    }
+  }
+}

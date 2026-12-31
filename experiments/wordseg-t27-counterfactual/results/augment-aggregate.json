@@ -1,0 +1,14 @@
+{
+  "seed": "xorshift32 0x12345678",
+  "matchedRows": 2400,
+  "distinctNovelReplacementWords": 2400,
+  "novelWholeSurfaceAbsentInOriginalTraining": 2400,
+  "allReservedSignaturesAbsent": true,
+  "allRowsSameUTF16Length": true,
+  "legalMasksPreserved": true,
+  "donorSyllablesFromReviewedTrainingOnly": true,
+  "attempts": 2573,
+  "syntax": "Replace one or two constituent syllables with same phonotactic character-class shape and syllable length, preserve overall syllable offsets; not semantics nor independently human-validated.",
+  "replaySha256": "73bf54d8bd2c2affb454f0c116fab180c987b129c8b399aaa793514220632e1a",
+  "pseudoSha256": "5e940a20b19f4d29d502787fdae173302877f409ad2b40bf60194474e38a21bf"
+}

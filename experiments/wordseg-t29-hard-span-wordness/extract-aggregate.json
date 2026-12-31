@@ -1,0 +1,17 @@
+{
+  "train": {
+    "rows": 8412,
+    "positive": 32444,
+    "negative": 89067
+  },
+  "fit": {
+    "rows": 234,
+    "positive": 1318,
+    "negative": 3175
+  },
+  "held": {
+    "rows": 223,
+    "positive": 1263,
+    "negative": 2864
+  }
+}

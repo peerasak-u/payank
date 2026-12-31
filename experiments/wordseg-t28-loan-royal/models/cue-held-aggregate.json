@@ -1,0 +1,66 @@
+{
+  "base41": {
+    "all": {
+      "matched": 115,
+      "total": 251,
+      "recall": 0.4581673306772908
+    },
+    "written_coronal_coda": {
+      "matched": 19,
+      "total": 29,
+      "recall": 0.6551724137931034
+    },
+    "first_short_open_or_implicit": {
+      "matched": 47,
+      "total": 85,
+      "recall": 0.5529411764705883
+    },
+    "indic_like_spelling": {
+      "matched": 8,
+      "total": 28,
+      "recall": 0.2857142857142857
+    },
+    "first_short_nasal_or_am": {
+      "matched": 10,
+      "total": 28,
+      "recall": 0.35714285714285715
+    },
+    "silent_mark": {
+      "matched": 18,
+      "total": 22,
+      "recall": 0.8181818181818182
+    }
+  },
+  "loan69": {
+    "all": {
+      "matched": 114,
+      "total": 251,
+      "recall": 0.4541832669322709
+    },
+    "written_coronal_coda": {
+      "matched": 18,
+      "total": 29,
+      "recall": 0.6206896551724138
+    },
+    "first_short_open_or_implicit": {
+      "matched": 47,
+      "total": 85,
+      "recall": 0.5529411764705883
+    },
+    "indic_like_spelling": {
+      "matched": 9,
+      "total": 28,
+      "recall": 0.32142857142857145
+    },
+    "first_short_nasal_or_am": {
+      "matched": 11,
+      "total": 28,
+      "recall": 0.39285714285714285
+    },
+    "silent_mark": {
+      "matched": 18,
+      "total": 22,
+      "recall": 0.8181818181818182
+    }
+  }
+}

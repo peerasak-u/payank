@@ -1,0 +1,25 @@
+[
+  {
+    "arm": "loan69",
+    "held": {
+      "objective": 0.6824109159666685,
+      "wordF1": 0.7802227655528389,
+      "sourceMacro": 0.8053932268891263,
+      "matched": 2872,
+      "predicted": 3793,
+      "gold": 3569,
+      "focalMatched": 114,
+      "focalGold": 251,
+      "focalRecall": 0.4541832669322709,
+      "nonfocalMatched": 2384,
+      "nonfocalGold": 2876,
+      "nonfocalRecall": 0.8289290681502086,
+      "exactRows": 52,
+      "rows": 241,
+      "extra": 474,
+      "missing": 250,
+      "threshold": 1.25
+    },
+    "sha256": "f13511f6cd8374be26a2ca5a16ce76a581e16d9172cdf8f22e4a240b789b26ba"
+  }
+]

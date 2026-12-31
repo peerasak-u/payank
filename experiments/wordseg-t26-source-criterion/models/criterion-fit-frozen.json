@@ -1,0 +1,37 @@
+{
+  "winner": "criterion-head",
+  "selected": {
+    "control": {
+      "threshold": 0.5,
+      "macro": 0.8860896871808233,
+      "micro": 0.8852575488454707,
+      "n": 165,
+      "exact": 89,
+      "extra": 81,
+      "missing": 40,
+      "by": {
+        "talpco-weakword": 0.919774011299435,
+        "syntheticNER": 0.8782435129740519,
+        "tatoeba": 0.9071803852889667,
+        "wiki": 0.8391608391608392
+      },
+      "sha256": "23d4c2634eb0f308972a35732b741e98e783d42af984f1c315eb0d66291ed7ec"
+    },
+    "criterion-head": {
+      "threshold": 0.25,
+      "macro": 0.8926106171460799,
+      "micro": 0.8932524098536238,
+      "n": 165,
+      "exact": 94,
+      "extra": 69,
+      "missing": 42,
+      "by": {
+        "talpco-weakword": 0.9232505643340858,
+        "syntheticNER": 0.8782435129740519,
+        "tatoeba": 0.9090909090909091,
+        "wiki": 0.8598574821852731
+      },
+      "sha256": "2a8268d810f78fe058035f55775272c4a46765f73b818589315a6cf273e0a0e5"
+    }
+  }
+}

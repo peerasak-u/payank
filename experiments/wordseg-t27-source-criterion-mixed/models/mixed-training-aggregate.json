@@ -1,0 +1,483 @@
+{
+  "method": "Identical B31 pinned hard+pseudo data, hard weights, pseudo fractional-label repeated CSR with frozen caps and teacher targets, same seed/optimizer/schedule; only weak hard source heads added; dropped at runtime.",
+  "trainingExposure": {
+    "active": 1376731,
+    "balancedMass": 711197.0625,
+    "reviewedPositions": 120478,
+    "verifiedPositions": 7123,
+    "weakEligible": 1184090,
+    "protectedPositions": 192641,
+    "fullGoldPositions": 134378,
+    "weakMassFraction": {
+      "B31": 0.5776010155677795,
+      "G19-final": 0.48460087180137634
+    },
+    "goldMassFraction": {
+      "B31": 0.3838217854499817,
+      "G19-final": 0.48303335905075073
+    },
+    "perSource": {
+      "authored-contrast-v8": {
+        "active": 500,
+        "eligible": 0,
+        "fullGold": 0,
+        "massFraction": {
+          "B31": 0.0033440382685512304,
+          "G19-final": 0.002805610653012991
+        }
+      },
+      "authored-multiregister-v8": {
+        "active": 51246,
+        "eligible": 0,
+        "fullGold": 0,
+        "massFraction": {
+          "B31": 0.027489347383379936,
+          "G19-final": 0.023063253611326218
+        }
+      },
+      "authored-t22-cohesion": {
+        "active": 2863,
+        "eligible": 0,
+        "fullGold": 2863,
+        "massFraction": {
+          "B31": 0.009213348850607872,
+          "G19-final": 0.011594847775995731
+        }
+      },
+      "authored-t22-function": {
+        "active": 2530,
+        "eligible": 0,
+        "fullGold": 2530,
+        "massFraction": {
+          "B31": 0.008636560291051865,
+          "G19-final": 0.01086896751075983
+        }
+      },
+      "authored-t22-mixed": {
+        "active": 1940,
+        "eligible": 0,
+        "fullGold": 1940,
+        "massFraction": {
+          "B31": 0.0075580282136797905,
+          "G19-final": 0.00951165147125721
+        }
+      },
+      "authored-t22-names": {
+        "active": 2544,
+        "eligible": 0,
+        "fullGold": 2544,
+        "massFraction": {
+          "B31": 0.008701466023921967,
+          "G19-final": 0.01095065101981163
+        }
+      },
+      "authored-t22-phonotactic": {
+        "active": 918,
+        "eligible": 0,
+        "fullGold": 918,
+        "massFraction": {
+          "B31": 0.005249518435448408,
+          "G19-final": 0.006606430746614933
+        }
+      },
+      "authored-t23-cohesion": {
+        "active": 2127,
+        "eligible": 0,
+        "fullGold": 2127,
+        "massFraction": {
+          "B31": 0.00792505033314228,
+          "G19-final": 0.00997354369610548
+        }
+      },
+      "authored-t23-function": {
+        "active": 1672,
+        "eligible": 0,
+        "fullGold": 1672,
+        "massFraction": {
+          "B31": 0.007056554779410362,
+          "G19-final": 0.008880559355020523
+        }
+      },
+      "authored-t23-mixed": {
+        "active": 1196,
+        "eligible": 0,
+        "fullGold": 1196,
+        "massFraction": {
+          "B31": 0.005962096620351076,
+          "G19-final": 0.007503197994083166
+        }
+      },
+      "authored-t23-names": {
+        "active": 1559,
+        "eligible": 0,
+        "fullGold": 1559,
+        "massFraction": {
+          "B31": 0.0067933169193565845,
+          "G19-final": 0.008549277670681477
+        }
+      },
+      "authored-t4-curated": {
+        "active": 3470,
+        "eligible": 0,
+        "fullGold": 3470,
+        "massFraction": {
+          "B31": 0.010162332095205784,
+          "G19-final": 0.012789123691618443
+        }
+      },
+      "authored-t5-curated": {
+        "active": 6334,
+        "eligible": 0,
+        "fullGold": 6334,
+        "massFraction": {
+          "B31": 0.02038608305156231,
+          "G19-final": 0.02565554901957512
+        }
+      },
+      "authored-t7-curated": {
+        "active": 4096,
+        "eligible": 0,
+        "fullGold": 4096,
+        "massFraction": {
+          "B31": 0.015118518844246864,
+          "G19-final": 0.01902639865875244
+        }
+      },
+      "authored-v2": {
+        "active": 99,
+        "eligible": 0,
+        "fullGold": 0,
+        "massFraction": {
+          "B31": 0.0007965826080180705,
+          "G19-final": 0.0006683241226710379
+        }
+      },
+      "authored-v3": {
+        "active": 145,
+        "eligible": 0,
+        "fullGold": 0,
+        "massFraction": {
+          "B31": 0.001166712143458426,
+          "G19-final": 0.0009788585593923926
+        }
+      },
+      "aya-original-thai-fresh-reviewed": {
+        "active": 1226,
+        "eligible": 0,
+        "fullGold": 1226,
+        "massFraction": {
+          "B31": 0.005376431159675121,
+          "G19-final": 0.006766148377209902
+        }
+      },
+      "dual-original": {
+        "active": 136,
+        "eligible": 0,
+        "fullGold": 0,
+        "massFraction": {
+          "B31": 0.0010942955268546939,
+          "G19-final": 0.0009181018685922027
+        }
+      },
+      "lotusdis-continuous-fresh-reviewed": {
+        "active": 4384,
+        "eligible": 0,
+        "fullGold": 4384,
+        "massFraction": {
+          "B31": 0.012770822271704674,
+          "G19-final": 0.016071867197752
+        }
+      },
+      "lotusdis-fresh-reviewed": {
+        "active": 5505,
+        "eligible": 0,
+        "fullGold": 5505,
+        "massFraction": {
+          "B31": 0.0143107445910573,
+          "G19-final": 0.01800983026623726
+        }
+      },
+      "lotusdis-fresh-reviewed-stage4": {
+        "active": 889,
+        "eligible": 0,
+        "fullGold": 889,
+        "massFraction": {
+          "B31": 0.0057508815079927444,
+          "G19-final": 0.007237388752400875
+        }
+      },
+      "lotusdis-fresh-reviewed-stage5": {
+        "active": 3202,
+        "eligible": 0,
+        "fullGold": 3202,
+        "massFraction": {
+          "B31": 0.010914256796240807,
+          "G19-final": 0.013735415413975716
+        }
+      },
+      "massive-fresh-reviewed": {
+        "active": 5389,
+        "eligible": 0,
+        "fullGold": 5389,
+        "massFraction": {
+          "B31": 0.014159168116748333,
+          "G19-final": 0.017819076776504517
+        }
+      },
+      "massive-fresh-reviewed-stage4": {
+        "active": 617,
+        "eligible": 0,
+        "fullGold": 617,
+        "massFraction": {
+          "B31": 0.004790999460965395,
+          "G19-final": 0.006029393058270216
+        }
+      },
+      "massive-fresh-reviewed-stage5": {
+        "active": 1607,
+        "eligible": 0,
+        "fullGold": 1607,
+        "massFraction": {
+          "B31": 0.007731993682682514,
+          "G19-final": 0.009730586782097816
+        }
+      },
+      "oasst2-fresh-reviewed": {
+        "active": 3776,
+        "eligible": 0,
+        "fullGold": 3776,
+        "massFraction": {
+          "B31": 0.01185221504420042,
+          "G19-final": 0.014915818348526955
+        }
+      },
+      "oasst2-fresh-reviewed-stage4": {
+        "active": 921,
+        "eligible": 0,
+        "fullGold": 921,
+        "massFraction": {
+          "B31": 0.005853469017893076,
+          "G19-final": 0.007366495206952095
+        }
+      },
+      "oasst2-fresh-reviewed-stage5": {
+        "active": 2221,
+        "eligible": 0,
+        "fullGold": 2221,
+        "massFraction": {
+          "B31": 0.009089874103665352,
+          "G19-final": 0.011439455673098564
+        }
+      },
+      "syntheticNER": {
+        "active": 144362,
+        "eligible": 139227,
+        "fullGold": 5044,
+        "massFraction": {
+          "B31": 0.09194500744342804,
+          "G19-final": 0.08099992573261261
+        }
+      },
+      "talpco-weakword": {
+        "active": 17648,
+        "eligible": 16778,
+        "fullGold": 678,
+        "massFraction": {
+          "B31": 0.009453428909182549,
+          "G19-final": 0.008349834941327572
+        }
+      },
+      "talpco-weakword-reviewed-stage4": {
+        "active": 731,
+        "eligible": 0,
+        "fullGold": 731,
+        "massFraction": {
+          "B31": 0.005214856006205082,
+          "G19-final": 0.006562809459865093
+        }
+      },
+      "talpco-weakword-reviewed-stage5": {
+        "active": 4166,
+        "eligible": 0,
+        "fullGold": 4166,
+        "massFraction": {
+          "B31": 0.012449252419173717,
+          "G19-final": 0.015667177736759186
+        }
+      },
+      "tatoeba": {
+        "active": 60634,
+        "eligible": 57807,
+        "fullGold": 2521,
+        "massFraction": {
+          "B31": 0.032552458345890045,
+          "G19-final": 0.028899556025862694
+        }
+      },
+      "tatoeba-fresh-reviewed": {
+        "active": 4501,
+        "eligible": 0,
+        "fullGold": 4501,
+        "massFraction": {
+          "B31": 0.012940114364027977,
+          "G19-final": 0.016284916549921036
+        }
+      },
+      "tatoeba-fresh-reviewed-stage4": {
+        "active": 483,
+        "eligible": 0,
+        "fullGold": 483,
+        "massFraction": {
+          "B31": 0.004238939378410578,
+          "G19-final": 0.0053346347995102406
+        }
+      },
+      "tatoeba-fresh-reviewed-stage5": {
+        "active": 1506,
+        "eligible": 0,
+        "fullGold": 1506,
+        "massFraction": {
+          "B31": 0.007485072594136,
+          "G19-final": 0.009419840760529041
+        }
+      },
+      "tatoeba-reviewed-stage4": {
+        "active": 254,
+        "eligible": 0,
+        "fullGold": 254,
+        "massFraction": {
+          "B31": 0.0027250105049461126,
+          "G19-final": 0.0034293802455067635
+        }
+      },
+      "wiki": {
+        "active": 983970,
+        "eligible": 970278,
+        "fullGold": 8144,
+        "massFraction": {
+          "B31": 0.4741043150424957,
+          "G19-final": 0.40271174907684326
+        }
+      },
+      "wiki-repaired-reviewed": {
+        "active": 22952,
+        "eligible": 0,
+        "fullGold": 22952,
+        "massFraction": {
+          "B31": 0.049247585237026215,
+          "G19-final": 0.06197727471590042
+        }
+      },
+      "wiki-repaired-reviewed-stage4": {
+        "active": 9753,
+        "eligible": 0,
+        "fullGold": 9753,
+        "massFraction": {
+          "B31": 0.020926792174577713,
+          "G19-final": 0.026336021721363068
+        }
+      },
+      "wiki-repaired-reviewed-stage5": {
+        "active": 12624,
+        "eligible": 0,
+        "fullGold": 12624,
+        "massFraction": {
+          "B31": 0.027087032794952393,
+          "G19-final": 0.03408857807517052
+        }
+      },
+      "wiki-reviewed-stage4": {
+        "active": 35,
+        "eligible": 0,
+        "fullGold": 35,
+        "massFraction": {
+          "B31": 0.0003754936042241752,
+          "G19-final": 0.00047255243407562375
+        }
+      }
+    },
+    "trainSha": "38e14d3ec25dd44a57d5eff349536979425752e33c1de85dedb75b1bcbe7b9d2",
+    "expandedDevSha": "e2feb2a9cc494a05fb28f02f6bd91c7ae1fc702dd375b7600db348cc457029d0",
+    "seed": 20270123,
+    "epochs": 8,
+    "pseudo": {
+      "active": 241031,
+      "softGates": 240003,
+      "hardOverrides": 1028,
+      "hardPositive": 188,
+      "repairActive": 203149,
+      "genericActive": 37882,
+      "perSource": {
+        "pseudo-lotusdis-fresh": {
+          "active": 17603,
+          "hardOverrides": 0,
+          "repair": false,
+          "lossMass": 5280.89892578125
+        },
+        "pseudo-massive-fresh": {
+          "active": 11636,
+          "hardOverrides": 0,
+          "repair": false,
+          "lossMass": 3490.7998046875
+        },
+        "pseudo-oasst2-fresh": {
+          "active": 1167,
+          "hardOverrides": 0,
+          "repair": false,
+          "lossMass": 350.0999755859375
+        },
+        "pseudo-tatoeba-fresh": {
+          "active": 7476,
+          "hardOverrides": 0,
+          "repair": false,
+          "lossMass": 2242.7998046875
+        },
+        "pseudo-wiki-repaired": {
+          "active": 203149,
+          "hardOverrides": 1028,
+          "repair": true,
+          "lossMass": 101574.5
+        }
+      },
+      "mass": 112939.1015625,
+      "genericMass": 11364.599609375,
+      "repairMass": 101574.5,
+      "massRelativeToReal": 0.15880143642425537,
+      "optimizerSubsteps": 482062,
+      "manifestSha": "69b2a74bdab1964a8d71ebb5296fbcae1bd13c882035f306c6bfed21361ed867"
+    },
+    "hardMass": {
+      "B31": 711197.0,
+      "G19-final": 711197.125
+    },
+    "arms": {
+      "B31": "robust B weak .65 all 8 epochs",
+      "G19": "same first6, final2 reviewed+explicit curated gold \u00d71.5 then normalize; all rows replayed"
+    }
+  },
+  "arms": {
+    "control": {
+      "epoch": 8,
+      "scale": 0.008600261267714612,
+      "bias": -0.016323355957865715,
+      "bytes": 1048576,
+      "arm": "control",
+      "trainSeconds": 12.929941177368164,
+      "threshold": 0
+    },
+    "criterion-head": {
+      "epoch": 8,
+      "scale": 0.00862807645572452,
+      "bias": -0.02996363677084446,
+      "bytes": 1048576,
+      "arm": "criterion-head",
+      "trainSeconds": 16.120921850204468,
+      "threshold": 0
+    }
+  },
+  "matchedOriginalB31": {
+    "new": "3dbc67ee32aac2bbbc03de098a785aef70f7f99b2d413dcceb799d29a7134ada",
+    "original": "3dbc67ee32aac2bbbc03de098a785aef70f7f99b2d413dcceb799d29a7134ada",
+    "exactWeightParity": true
+  }
+}
