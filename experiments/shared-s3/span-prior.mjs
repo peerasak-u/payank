@@ -1,0 +1,2 @@
+const N=32768,Q=24,MAX=24;const mix=x=>{x^=x>>>16;x=Math.imul(x,0x85ebca6b);x^=x>>>13;return (x>>>0)||1};
+export function createSpanPrior(bytes){if(bytes.byteLength!==N*5)throw Error('span prior byte size');const keys=new DataView(bytes.buffer,bytes.byteOffset,N*4),scores=new Int8Array(bytes.buffer,bytes.byteOffset+N*4,N);return(s,a,b)=>{if(b-a>MAX)return 0;let h=2166136261;for(let i=a;i<b;i++)h=Math.imul(h^s.charCodeAt(i),16777619);h=mix(h);let i=h&(N-1);for(;;){const k=keys.getUint32(i*4,true);if(k===h)return scores[i]/Q;if(!k)return 0;i=(i+1)&(N-1)}}}

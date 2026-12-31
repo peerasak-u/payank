@@ -1,0 +1,55 @@
+{
+  "id": "e1-char-syllable-ensemble",
+  "selection": "independent dev best fixed 180 variants, compares independently trained character and syllable shared encoders; no official feedback; speed-accuracy Pareto family",
+  "rawBytes": 1001002,
+  "files": {
+    "char-runtime.mjs": "4bd5f2ed1d6e2c51e96905910a8b66bb891bb3d3d1a71266916e791abd439a88",
+    "config.json": "513eaed5831b285b870b0fe8383014b9dfceabe5de0092de2c051a31337a48ae",
+    "ensemble.mjs": "c1457584c801febb40ae4f52e8a829dcd10db8af7ab99245d62401802c7128ef",
+    "features.mjs": "c87eb3c5e181d68d19535a7c47ca64d716594e037100c2386eae33c848d1915f",
+    "kernels.mjs": "5fe5bb695cb17f38ce806ca07d59ed5af3c2a190422ed17a957592b483cc7421",
+    "kernels.wasm": "dd3a802e0427f8fda39b60dc0f29c8a7c1541eb54b5fb6faf0ad87d273e44a82",
+    "lex/NOTICE": "cf1d2d386815ece43d068947bbe296f5f0536120facbd0fa84496af4b38231d4",
+    "lex/lookup.mjs": "3124967d6d84f661a344a9305355505bed90e57ae4afc35072851b6803670c3f",
+    "lex/metadata.json": "219dcea4ebabd72d934aa09bdaddb61eb783fd45301d0b6fe2b50ae6b9d8127e",
+    "lex/words.bloom": "f635188727cbcc2b787a7dd44d5c3ad76719b31444d3cb816a629af6834fa4fa",
+    "node-loader.mjs": "6e97231b352c737596c9d0da3be0809bff89c52a662e0eac7d433e6b3cc38e9c",
+    "payank/dist/context.js": "3b53ffa01f7a68db925e7e143bbaaa0cb884cc47e6966326f8aa206bb0d9f030",
+    "payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+    "payank/dist/lexicon.js": "0a78afc259d6a4d4811b845027f71ad5a79d22f0962d4a54600520bd516cf9f6",
+    "payank/dist/phonology.js": "cd86cff9d2cdbe07950b0b88fb3ed716bf28e966bfc0efcc80a3c7d7b990aecc",
+    "prior.bin": "21ae333867e716318ae44936d204ba45d0e96d96151f041fc32797c45731d288",
+    "prior.mjs": "23d577540a64241a611217db243133eb0a8ea9dec9e66495631d098faa6415fd",
+    "rules.mjs": "b2ea7d465a17cfff1fd3071d8d0b684ee1874602fdf48eba035b831f26becc8c",
+    "s1.bin": "a3b54427678af5380e76c62232febfd66e90639d3287b825252329ee547d41a7",
+    "s1.json": "efb49cb57fd40193f9d1f25117ec71afde6af9c9ca02281b6d0fb28af9348ee5",
+    "s2.bin": "a7e5976c9649caccdad54f891ffb807ff66e11d44d36d8fa429596ed804f433c",
+    "s2.json": "ad589158311dc4fe908506e111c6635218dad121d335dde6f0c3a71a25101a19",
+    "sy-runtime.mjs": "b48315e18dd748b1cba388b19ae4d0ebf2367deb79ce640a11dc9797619ae08a",
+    "syllable-features.mjs": "f14b8226a95a87c8a8de12c2d56accc5bb998dcdf94ef5d79e2b3c03e918ba1f"
+  },
+  "trainSha256": "62748ff8c3b8300f15217343b3afc769a79c238b97af09a179e9bc12349a87bf",
+  "devSha256": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+  "dev": {
+    "beta": 0.5,
+    "threshold": 0.3,
+    "spanWeight": 0.25,
+    "lexWeight": 1,
+    "priorWeight": 0,
+    "f1": 0.9058405857027991,
+    "by": {
+      "dual-original": 0.9785509204526263,
+      "talpco-weakword": 0.9162112932604736,
+      "contrast-v4": 0.9325426241660489,
+      "syntheticNER": 0.7823765020026703,
+      "tatoeba": 0.9371478110099697,
+      "wiki": 0.8631720430107527,
+      "authored-v3": 0.9337469179988865,
+      "authored-v2": 0.9029765737209647
+    },
+    "rule": {
+      "name": "mixed",
+      "abbr": true
+    }
+  }
+}
