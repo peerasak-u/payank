@@ -1,0 +1,20 @@
+{
+  "runtimeBytes": 174379,
+  "sharedGrammarBytes": 15801,
+  "incrementalBytesIfSharedGrammar": 158578,
+  "hypotheticalT25BytesNotIntegrated": 1411559,
+  "files": {
+    "binary-wordness-packed.bin": "1e40a6197f75856447148bea40f31e9ac0454cc73a5a50455f1635462c4be608",
+    "binary-wordness-packed.json": "1797614fe52656699b0a645941640793d22fb2b66c0609a63ad2ea3762ad5fa6",
+    "geometry-calibration.json": "ca98183215d04c5db5ade50389a6d019b3389986c5c5ad569b79ca2dc3e60e77",
+    "markov-runtime.mjs": "a9da2403a1932dffc9eae0775a1f33d0406e45de1744c680df0d837e87e2dbb7",
+    "package.json": "89c47db7851f89caec72da4f215ebc21cf1e294aeef3b45d2583562d846ab035",
+    "payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+    "payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+    "payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+    "payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+    "sequence.mjs": "122bd3e1351f2c60b15f3e869d21f40a0bba69fb4e36382dab5c02a2d5c33ccf",
+    "wordness.mjs": "19091e7c8b31daa2640ddf827145b7c344a506640d110c669c235624cdb18500"
+  },
+  "scope": "Auxiliary scorer package only; not integrated T25 tokenizer. Archive/source/results excluded. No persistent input spelling cache in standalone scorer."
+}

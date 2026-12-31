@@ -1,0 +1,300 @@
+{
+  "winner": {
+    "kind": "base",
+    "index": 0,
+    "lambda": 0,
+    "fit": {
+      "n": 165,
+      "matched": 1261,
+      "pred": 1484,
+      "gold": 1387,
+      "exact": 95,
+      "changed": 0,
+      "micro": 0.8784395680947406,
+      "macro": 0.8822036448117633
+    },
+    "held": {
+      "n": 174,
+      "matched": 1488,
+      "pred": 1735,
+      "gold": 1629,
+      "exact": 105,
+      "changed": 0,
+      "micro": 0.8846611177170036,
+      "macro": 0.9050110346266989
+    }
+  },
+  "baseline": {
+    "kind": "base",
+    "index": 0,
+    "lambda": 0,
+    "fit": {
+      "n": 165,
+      "matched": 1261,
+      "pred": 1484,
+      "gold": 1387,
+      "exact": 95,
+      "changed": 0,
+      "micro": 0.8784395680947406,
+      "macro": 0.8822036448117633
+    },
+    "held": {
+      "n": 174,
+      "matched": 1488,
+      "pred": 1735,
+      "gold": 1629,
+      "exact": 105,
+      "changed": 0,
+      "micro": 0.8846611177170036,
+      "macro": 0.9050110346266989
+    }
+  },
+  "bestUnigramFit": {
+    "kind": "unigram",
+    "index": 0,
+    "lambda": 0.1,
+    "fit": {
+      "n": 165,
+      "matched": 1259,
+      "pred": 1483,
+      "gold": 1387,
+      "exact": 94,
+      "changed": 1,
+      "micro": 0.8773519163763066,
+      "macro": 0.8808819502230746
+    },
+    "held": {
+      "n": 174,
+      "matched": 1487,
+      "pred": 1736,
+      "gold": 1629,
+      "exact": 105,
+      "changed": 1,
+      "micro": 0.8838038632986627,
+      "macro": 0.9045074519444132
+    }
+  },
+  "bestOrder2Fit": {
+    "kind": "order2",
+    "index": 1,
+    "lambda": 0.1,
+    "fit": {
+      "n": 165,
+      "matched": 1260,
+      "pred": 1485,
+      "gold": 1387,
+      "exact": 95,
+      "changed": 1,
+      "micro": 0.8774373259052924,
+      "macro": 0.8814102514044571
+    },
+    "held": {
+      "n": 174,
+      "matched": 1488,
+      "pred": 1738,
+      "gold": 1629,
+      "exact": 106,
+      "changed": 3,
+      "micro": 0.8838728838728839,
+      "macro": 0.9050665404422127
+    }
+  },
+  "allFit": [
+    {
+      "kind": "base",
+      "index": 0,
+      "lambda": 0,
+      "fit": {
+        "n": 165,
+        "matched": 1261,
+        "pred": 1484,
+        "gold": 1387,
+        "exact": 95,
+        "changed": 0,
+        "micro": 0.8784395680947406,
+        "macro": 0.8822036448117633
+      }
+    },
+    {
+      "kind": "order2",
+      "index": 1,
+      "lambda": 0.1,
+      "fit": {
+        "n": 165,
+        "matched": 1260,
+        "pred": 1485,
+        "gold": 1387,
+        "exact": 95,
+        "changed": 1,
+        "micro": 0.8774373259052924,
+        "macro": 0.8814102514044571
+      }
+    },
+    {
+      "kind": "unigram",
+      "index": 0,
+      "lambda": 0.1,
+      "fit": {
+        "n": 165,
+        "matched": 1259,
+        "pred": 1483,
+        "gold": 1387,
+        "exact": 94,
+        "changed": 1,
+        "micro": 0.8773519163763066,
+        "macro": 0.8808819502230746
+      }
+    },
+    {
+      "kind": "unigram",
+      "index": 0,
+      "lambda": 0.25,
+      "fit": {
+        "n": 165,
+        "matched": 1258,
+        "pred": 1484,
+        "gold": 1387,
+        "exact": 94,
+        "changed": 2,
+        "micro": 0.8763497039359108,
+        "macro": 0.8800885568157684
+      }
+    },
+    {
+      "kind": "order2",
+      "index": 1,
+      "lambda": 0.5,
+      "fit": {
+        "n": 165,
+        "matched": 1256,
+        "pred": 1488,
+        "gold": 1387,
+        "exact": 95,
+        "changed": 12,
+        "micro": 0.8737391304347826,
+        "macro": 0.878564425136064
+      }
+    },
+    {
+      "kind": "unigram",
+      "index": 0,
+      "lambda": 0.5,
+      "fit": {
+        "n": 165,
+        "matched": 1257,
+        "pred": 1486,
+        "gold": 1387,
+        "exact": 94,
+        "changed": 4,
+        "micro": 0.8750435085276714,
+        "macro": 0.8784547450104436
+      }
+    },
+    {
+      "kind": "order2",
+      "index": 1,
+      "lambda": 0.25,
+      "fit": {
+        "n": 165,
+        "matched": 1256,
+        "pred": 1486,
+        "gold": 1387,
+        "exact": 94,
+        "changed": 6,
+        "micro": 0.8743473720849286,
+        "macro": 0.8783911197647135
+      }
+    },
+    {
+      "kind": "order2",
+      "index": 1,
+      "lambda": 1,
+      "fit": {
+        "n": 165,
+        "matched": 1252,
+        "pred": 1486,
+        "gold": 1387,
+        "exact": 93,
+        "changed": 18,
+        "micro": 0.8715628263139575,
+        "macro": 0.87697698955801
+      }
+    },
+    {
+      "kind": "unigram",
+      "index": 0,
+      "lambda": 1,
+      "fit": {
+        "n": 165,
+        "matched": 1254,
+        "pred": 1488,
+        "gold": 1387,
+        "exact": 94,
+        "changed": 8,
+        "micro": 0.8723478260869565,
+        "macro": 0.8757376841058955
+      }
+    },
+    {
+      "kind": "unigram",
+      "index": 0,
+      "lambda": 4,
+      "fit": {
+        "n": 165,
+        "matched": 1245,
+        "pred": 1498,
+        "gold": 1387,
+        "exact": 88,
+        "changed": 22,
+        "micro": 0.8630849220103987,
+        "macro": 0.8680517622325215
+      }
+    },
+    {
+      "kind": "unigram",
+      "index": 0,
+      "lambda": 2,
+      "fit": {
+        "n": 165,
+        "matched": 1244,
+        "pred": 1492,
+        "gold": 1387,
+        "exact": 90,
+        "changed": 16,
+        "micro": 0.8641889544980896,
+        "macro": 0.8676929890663717
+      }
+    },
+    {
+      "kind": "order2",
+      "index": 1,
+      "lambda": 2,
+      "fit": {
+        "n": 165,
+        "matched": 1240,
+        "pred": 1501,
+        "gold": 1387,
+        "exact": 88,
+        "changed": 30,
+        "micro": 0.8587257617728532,
+        "macro": 0.8643967397997985
+      }
+    },
+    {
+      "kind": "order2",
+      "index": 1,
+      "lambda": 4,
+      "fit": {
+        "n": 165,
+        "matched": 1173,
+        "pred": 1550,
+        "gold": 1387,
+        "exact": 58,
+        "changed": 84,
+        "micro": 0.7987742594484167,
+        "macro": 0.8083078080768125
+      }
+    }
+  ],
+  "scope": "Frozen T25 boundary margins + fixed isolated abstract-sequence word-vs-concat Markov log-likelihood ratio, candidate DP, fit-only selected lambda, 165 fit/174 held. No benchmark. Geometry candidate score prior, not full deployable speed optimization."
+}

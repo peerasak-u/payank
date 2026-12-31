@@ -1,0 +1,87 @@
+{
+  "fitWinner": "positive_loglikelihood",
+  "arms": {
+    "positive_loglikelihood": {
+      "threshold": 0.5207185538517654,
+      "fit": {
+        "n": 5094,
+        "trueMerge": 2093,
+        "trueCut": 3001,
+        "focalJoin": 362,
+        "balancedAUC": 0.7654094033371575,
+        "withinStratumAUC": 0.7645841391808289,
+        "balancedAccuracy": 0.6989885403958961,
+        "unweightedAUC": 0.8123775591286421,
+        "focalRecall": 0.5165745856353591,
+        "strataWithBoth": 156
+      },
+      "held": {
+        "n": 4742,
+        "trueMerge": 1983,
+        "trueCut": 2759,
+        "focalJoin": 362,
+        "balancedAUC": 0.7722089846399487,
+        "withinStratumAUC": 0.7711178640940184,
+        "balancedAccuracy": 0.7044571611508662,
+        "unweightedAUC": 0.8115054439722053,
+        "focalRecall": 0.5580110497237569,
+        "strataWithBoth": 143
+      }
+    },
+    "wordness_logratio": {
+      "threshold": -0.25154437794406626,
+      "fit": {
+        "n": 5094,
+        "trueMerge": 2093,
+        "trueCut": 3001,
+        "focalJoin": 362,
+        "balancedAUC": 0.6934352219051128,
+        "withinStratumAUC": 0.6927445535644063,
+        "balancedAccuracy": 0.6443453961541904,
+        "unweightedAUC": 0.6987854661601094,
+        "focalRecall": 0.5138121546961326,
+        "strataWithBoth": 156
+      },
+      "held": {
+        "n": 4742,
+        "trueMerge": 1983,
+        "trueCut": 2759,
+        "focalJoin": 362,
+        "balancedAUC": 0.7032829025079508,
+        "withinStratumAUC": 0.7084490138568863,
+        "balancedAccuracy": 0.6549260569716548,
+        "unweightedAUC": 0.7062039843197809,
+        "focalRecall": 0.505524861878453,
+        "strataWithBoth": 143
+      }
+    },
+    "origin_mixture": {
+      "threshold": -1.3739674933814312,
+      "fit": {
+        "n": 5094,
+        "trueMerge": 2093,
+        "trueCut": 3001,
+        "focalJoin": 362,
+        "balancedAUC": 0.6363783418063501,
+        "withinStratumAUC": 0.6326016257552712,
+        "balancedAccuracy": 0.5997055087409284,
+        "unweightedAUC": 0.7021050317197979,
+        "focalRecall": 0.649171270718232,
+        "strataWithBoth": 156
+      },
+      "held": {
+        "n": 4742,
+        "trueMerge": 1983,
+        "trueCut": 2759,
+        "focalJoin": 362,
+        "balancedAUC": 0.615266129972204,
+        "withinStratumAUC": 0.6119309402471655,
+        "balancedAccuracy": 0.5737403003329447,
+        "unweightedAUC": 0.686389859291473,
+        "focalRecall": 0.6933701657458563,
+        "strataWithBoth": 143
+      }
+    }
+  },
+  "scope": "T26 fit/held true one gold token internal Payank syllable split vs two adjacent gold tokens, same legal syllable split position; geometry-balanced by whole length, syllable count, split position. Frozen grammar mean raw per-stream log likelihood (include EOS), subtract constituent scores; fit threshold equivalent per-word penalty. No token context/official benchmark."
+}

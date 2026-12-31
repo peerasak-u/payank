@@ -1,0 +1,70 @@
+{
+  "format": "uint16 bigram / uint24 trigram fixed 6-bit symbols plus IEEE float16 counts, no pruning",
+  "metadataBytes": 3099,
+  "weightBytes": 147304,
+  "combinedBytes": 150403,
+  "metadataSha256": "1797614fe52656699b0a645941640793d22fb2b66c0609a63ad2ea3762ad5fa6",
+  "weightsSha256": "1e40a6197f75856447148bea40f31e9ac0454cc73a5a50455f1635462c4be608",
+  "rawJSONBytes": 626755,
+  "scope": "Fixed FP16 count compression, no held parameter selection.",
+  "metrics": {
+    "fit": {
+      "raw": {
+        "balancedAUC": 0.8874942352237377,
+        "unweightedAUC": 0.6135549382853279,
+        "balancedAccuracy": 0.812707830015779,
+        "focalRecall": 0.6209677419354839,
+        "withinStratumAUCWeightedByMatchedMass": 0.8965296123029273,
+        "geometryStrataWithBothClasses": 39
+      },
+      "packed": {
+        "balancedAUC": 0.8874871351725269,
+        "unweightedAUC": 0.6135514281134348,
+        "balancedAccuracy": 0.812707830015779,
+        "focalRecall": 0.6209677419354839,
+        "withinStratumAUCWeightedByMatchedMass": 0.8965144270957959,
+        "geometryStrataWithBothClasses": 39
+      },
+      "shape": {
+        "balancedAUC": 0.8351917277304548,
+        "unweightedAUC": 0.7987581596870799,
+        "balancedAccuracy": 0.7519644788258762,
+        "focalRecall": 0.4112903225806452,
+        "withinStratumAUCWeightedByMatchedMass": 0.834578087618024,
+        "geometryStrataWithBothClasses": 39
+      },
+      "sameDecisionCount": 6037,
+      "samples": 6037,
+      "maxScoreDifference": 0.00023449336486536243
+    },
+    "held": {
+      "raw": {
+        "balancedAUC": 0.8804241407653082,
+        "unweightedAUC": 0.604238813801651,
+        "balancedAccuracy": 0.7934441135694907,
+        "focalRecall": 0.6095617529880478,
+        "withinStratumAUCWeightedByMatchedMass": 0.8881013572505353,
+        "geometryStrataWithBothClasses": 38
+      },
+      "packed": {
+        "balancedAUC": 0.8804321917961189,
+        "unweightedAUC": 0.6042370243898209,
+        "balancedAccuracy": 0.7941238462079863,
+        "focalRecall": 0.6095617529880478,
+        "withinStratumAUCWeightedByMatchedMass": 0.8880165376208787,
+        "geometryStrataWithBothClasses": 38
+      },
+      "shape": {
+        "balancedAUC": 0.8360712752418918,
+        "unweightedAUC": 0.7984204861776882,
+        "balancedAccuracy": 0.76524746707874,
+        "focalRecall": 0.5298804780876494,
+        "withinStratumAUCWeightedByMatchedMass": 0.8395909011098138,
+        "geometryStrataWithBothClasses": 38
+      },
+      "sameDecisionCount": 5600,
+      "samples": 5602,
+      "maxScoreDifference": 0.00023449336486536243
+    }
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "fitWinner": "binary_markov_order2",
+  "fitBestShape": "raw_shape_mlp24",
+  "fitBestOrigin": "raw_shape_plus_origin2_mlp24",
+  "arms": {
+    "geometry_logistic": {
+      "threshold": 0.2,
+      "fit": {
+        "n": 6037,
+        "positives": 3770,
+        "focal": 248,
+        "balancedAUC": 0.5,
+        "balancedAccuracy": 0.5,
+        "unweightedAUC": 0.5,
+        "focalRecall": 1.0
+      },
+      "held": {
+        "n": 5602,
+        "positives": 3563,
+        "focal": 251,
+        "balancedAUC": 0.5,
+        "balancedAccuracy": 0.5,
+        "unweightedAUC": 0.5,
+        "focalRecall": 1.0
+      }
+    },
+    "raw_shape_logistic": {
+      "threshold": 0.5900000000000001,
+      "fit": {
+        "n": 6037,
+        "positives": 3770,
+        "focal": 248,
+        "balancedAUC": 0.7600917766033206,
+        "balancedAccuracy": 0.6863296139087848,
+        "unweightedAUC": 0.731693283520094,
+        "focalRecall": 0.41935483870967744
+      },
+      "held": {
+        "n": 5602,
+        "positives": 3563,
+        "focal": 251,
+        "balancedAUC": 0.7609645702146073,
+        "balancedAccuracy": 0.6719905529681027,
+        "unweightedAUC": 0.7429218782712684,
+        "focalRecall": 0.50199203187251
+      }
+    },
+    "raw_shape_mlp24": {
+      "threshold": 0.6000000000000001,
+      "fit": {
+        "n": 6037,
+        "positives": 3770,
+        "focal": 248,
+        "balancedAUC": 0.8351917277304548,
+        "balancedAccuracy": 0.7519644788258762,
+        "unweightedAUC": 0.7987581596870799,
+        "focalRecall": 0.4112903225806452
+      },
+      "held": {
+        "n": 5602,
+        "positives": 3563,
+        "focal": 251,
+        "balancedAUC": 0.8360712752418918,
+        "balancedAccuracy": 0.76524746707874,
+        "unweightedAUC": 0.7984204861776882,
+        "focalRecall": 0.5298804780876494
+      }
+    },
+    "geometry_plus_origin2_logistic": {
+      "threshold": 0.48000000000000004,
+      "fit": {
+        "n": 6037,
+        "positives": 3770,
+        "focal": 248,
+        "balancedAUC": 0.7526569975420887,
+        "balancedAccuracy": 0.6934611740242559,
+        "unweightedAUC": 0.7329203226081982,
+        "focalRecall": 0.5604838709677419
+      },
+      "held": {
+        "n": 5602,
+        "positives": 3563,
+        "focal": 251,
+        "balancedAUC": 0.7115151370474644,
+        "balancedAccuracy": 0.6518566231572542,
+        "unweightedAUC": 0.7187633732725466,
+        "focalRecall": 0.5099601593625498
+      }
+    },
+    "geometry_plus_origin2_mlp24": {
+      "threshold": 0.5900000000000001,
+      "fit": {
+        "n": 6037,
+        "positives": 3770,
+        "focal": 248,
+        "balancedAUC": 0.8083490055161517,
+        "balancedAccuracy": 0.7326155701917241,
+        "unweightedAUC": 0.7449827943074373,
+        "focalRecall": 0.3911290322580645
+      },
+      "held": {
+        "n": 5602,
+        "positives": 3563,
+        "focal": 251,
+        "balancedAUC": 0.7585191787237067,
+        "balancedAccuracy": 0.6922345879626723,
+        "unweightedAUC": 0.726899415922214,
+        "focalRecall": 0.3745019920318725
+      }
+    },
+    "raw_shape_plus_origin0_logistic": {
+      "threshold": 0.45000000000000007,
+      "fit": {
+        "n": 6037,
+        "positives": 3770,
+        "focal": 248,
+        "balancedAUC": 0.776006369369061,
+        "balancedAccuracy": 0.7042877723472268,
+        "unweightedAUC": 0.735213985928891,
+        "focalRecall": 0.6653225806451613
+      },
+      "held": {
+        "n": 5602,
+        "positives": 3563,
+        "focal": 251,
+        "balancedAUC": 0.7757294176721741,
+        "balancedAccuracy": 0.6984435640783896,
+        "unweightedAUC": 0.7415557999861526,
+        "focalRecall": 0.7330677290836654
+      }
+    },
+    "raw_shape_plus_origin0_mlp24": {
+      "threshold": 0.48000000000000004,
+      "fit": {
+        "n": 6037,
+        "positives": 3770,
+        "focal": 248,
+        "balancedAUC": 0.8526276344276524,
+        "balancedAccuracy": 0.7703183328471475,
+        "unweightedAUC": 0.8473874960656824,
+        "focalRecall": 0.5685483870967742
+      },
+      "held": {
+        "n": 5602,
+        "positives": 3563,
+        "focal": 251,
+        "balancedAUC": 0.8403802085051502,
+        "balancedAccuracy": 0.7764433238412807,
+        "unweightedAUC": 0.8399172906322777,
+        "focalRecall": 0.5657370517928287
+      }
+    },
+    "raw_shape_plus_origin2_logistic": {
+      "threshold": 0.51,
+      "fit": {
+        "n": 6037,
+        "positives": 3770,
+        "focal": 248,
+        "balancedAUC": 0.7891826480462126,
+        "balancedAccuracy": 0.7170516686870732,
+        "unweightedAUC": 0.7514154183130348,
+        "focalRecall": 0.5806451612903226
+      },
+      "held": {
+        "n": 5602,
+        "positives": 3563,
+        "focal": 251,
+        "balancedAUC": 0.7675000206448157,
+        "balancedAccuracy": 0.6961683459016986,
+        "unweightedAUC": 0.7506548214944699,
+        "focalRecall": 0.6055776892430279
+      }
+    },
+    "raw_shape_plus_origin2_mlp24": {
+      "threshold": 0.36000000000000004,
+      "fit": {
+        "n": 6037,
+        "positives": 3770,
+        "focal": 248,
+        "balancedAUC": 0.869550257886527,
+        "balancedAccuracy": 0.7909957203316439,
+        "unweightedAUC": 0.8512762985003375,
+        "focalRecall": 0.6532258064516129
+      },
+      "held": {
+        "n": 5602,
+        "positives": 3563,
+        "focal": 251,
+        "balancedAUC": 0.84180535688951,
+        "balancedAccuracy": 0.761854648593776,
+        "unweightedAUC": 0.8382206529233416,
+        "focalRecall": 0.7211155378486056
+      }
+    },
+    "binary_markov_unigram": {
+      "threshold": -0.03713718884411005,
+      "fit": {
+        "n": 6037,
+        "positives": 3770,
+        "focal": 248,
+        "balancedAUC": 0.7333260552863866,
+        "balancedAccuracy": 0.6608798838967469,
+        "unweightedAUC": 0.5434338724567342,
+        "focalRecall": 0.7701612903225806
+      },
+      "held": {
+        "n": 5602,
+        "positives": 3563,
+        "focal": 251,
+        "balancedAUC": 0.727614542948236,
+        "balancedAccuracy": 0.6368453558817341,
+        "unweightedAUC": 0.5302884793399327,
+        "focalRecall": 0.7729083665338645
+      }
+    },
+    "binary_markov_order2": {
+      "threshold": -0.042474234986673354,
+      "fit": {
+        "n": 6037,
+        "positives": 3770,
+        "focal": 248,
+        "balancedAUC": 0.8874942352237377,
+        "balancedAccuracy": 0.812707830015779,
+        "unweightedAUC": 0.6135549382853279,
+        "focalRecall": 0.6209677419354839
+      },
+      "held": {
+        "n": 5602,
+        "positives": 3563,
+        "focal": 251,
+        "balancedAUC": 0.8804241407653082,
+        "balancedAccuracy": 0.7934441135694907,
+        "unweightedAUC": 0.604238813801651,
+        "focalRecall": 0.6095617529880478
+      }
+    }
+  },
+  "binaryWordnessGrammar": {
+    "bytes": 626755,
+    "sha256": "f99d98486b5976ffef61ed05fa133432add7798d4f5baee2c768a36ad042f4d4",
+    "vocabularySizes": [
+      33,
+      31,
+      60,
+      48
+    ]
+  },
+  "candidateModelBytes": 168684,
+  "candidateModelSHA256": "d11759ca926dff69947d8405a1df3043f9834fe129ed03381c7b333599470ce3",
+  "scope": "Same T33 reviewed hard T26 candidate sample; balanced in exact geometry strata. No context, no exact word identity feature. Direct class grammar counts trained on train candidate labels only; source-origin grammar refit excludes held signatures/independent exact words. No official benchmark. Candidate AUC not tokenizer F1."
+}

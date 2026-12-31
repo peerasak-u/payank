@@ -1,0 +1,29 @@
+{
+  "origin-sourceheld-grammar.json": {
+    "spans": 256,
+    "orders": 3,
+    "classes": 4,
+    "streams": 4,
+    "scalarScoresCompared": 12288,
+    "maxAbsoluteDifference": 1.7763568394002505e-15,
+    "allWithinTolerance1e-10": true
+  },
+  "origin-boundary-grammar.json": {
+    "spans": 256,
+    "orders": 3,
+    "classes": 4,
+    "streams": 4,
+    "scalarScoresCompared": 12288,
+    "maxAbsoluteDifference": 1.3322676295501878e-15,
+    "allWithinTolerance1e-10": true
+  },
+  "binary-wordness-grammar.json": {
+    "spans": 256,
+    "orders": 3,
+    "classes": 2,
+    "streams": 4,
+    "scalarScoresCompared": 6144,
+    "maxAbsoluteDifference": 1.7763568394002505e-15,
+    "allWithinTolerance1e-10": true
+  }
+}

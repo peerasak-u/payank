@@ -1,0 +1,300 @@
+{
+  "winner": {
+    "kind": "base",
+    "index": 0,
+    "lambda": 0,
+    "fit": {
+      "n": 165,
+      "matched": 1261,
+      "pred": 1484,
+      "gold": 1387,
+      "exact": 95,
+      "changed": 0,
+      "micro": 0.8784395680947406,
+      "macro": 0.8822036448117633
+    },
+    "held": {
+      "n": 174,
+      "matched": 1488,
+      "pred": 1735,
+      "gold": 1629,
+      "exact": 105,
+      "changed": 0,
+      "micro": 0.8846611177170036,
+      "macro": 0.9050110346266989
+    }
+  },
+  "baseline": {
+    "kind": "base",
+    "index": 0,
+    "lambda": 0,
+    "fit": {
+      "n": 165,
+      "matched": 1261,
+      "pred": 1484,
+      "gold": 1387,
+      "exact": 95,
+      "changed": 0,
+      "micro": 0.8784395680947406,
+      "macro": 0.8822036448117633
+    },
+    "held": {
+      "n": 174,
+      "matched": 1488,
+      "pred": 1735,
+      "gold": 1629,
+      "exact": 105,
+      "changed": 0,
+      "micro": 0.8846611177170036,
+      "macro": 0.9050110346266989
+    }
+  },
+  "bestPositiveFit": {
+    "kind": "positiveWordLikelihood",
+    "index": 0,
+    "lambda": 0.025,
+    "fit": {
+      "n": 165,
+      "matched": 1259,
+      "pred": 1482,
+      "gold": 1387,
+      "exact": 94,
+      "changed": 2,
+      "micro": 0.8776577204600906,
+      "macro": 0.8815714241934707
+    },
+    "held": {
+      "n": 174,
+      "matched": 1492,
+      "pred": 1737,
+      "gold": 1629,
+      "exact": 107,
+      "changed": 2,
+      "micro": 0.8865121806298277,
+      "macro": 0.9073359865586647
+    }
+  },
+  "bestOriginFit": {
+    "kind": "originMixtureLikelihood",
+    "index": 1,
+    "lambda": 0.05,
+    "fit": {
+      "n": 165,
+      "matched": 1257,
+      "pred": 1477,
+      "gold": 1387,
+      "exact": 93,
+      "changed": 9,
+      "micro": 0.8777932960893855,
+      "macro": 0.8821986001726406
+    },
+    "held": {
+      "n": 174,
+      "matched": 1488,
+      "pred": 1734,
+      "gold": 1629,
+      "exact": 105,
+      "changed": 11,
+      "micro": 0.8849241748438894,
+      "macro": 0.9049934426217618
+    }
+  },
+  "allFit": [
+    {
+      "kind": "base",
+      "index": 0,
+      "lambda": 0,
+      "fit": {
+        "n": 165,
+        "matched": 1261,
+        "pred": 1484,
+        "gold": 1387,
+        "exact": 95,
+        "changed": 0,
+        "micro": 0.8784395680947406,
+        "macro": 0.8822036448117633
+      }
+    },
+    {
+      "kind": "originMixtureLikelihood",
+      "index": 1,
+      "lambda": 0.05,
+      "fit": {
+        "n": 165,
+        "matched": 1257,
+        "pred": 1477,
+        "gold": 1387,
+        "exact": 93,
+        "changed": 9,
+        "micro": 0.8777932960893855,
+        "macro": 0.8821986001726406
+      }
+    },
+    {
+      "kind": "positiveWordLikelihood",
+      "index": 0,
+      "lambda": 0.025,
+      "fit": {
+        "n": 165,
+        "matched": 1259,
+        "pred": 1482,
+        "gold": 1387,
+        "exact": 94,
+        "changed": 2,
+        "micro": 0.8776577204600906,
+        "macro": 0.8815714241934707
+      }
+    },
+    {
+      "kind": "originMixtureLikelihood",
+      "index": 1,
+      "lambda": 0.025,
+      "fit": {
+        "n": 165,
+        "matched": 1256,
+        "pred": 1482,
+        "gold": 1387,
+        "exact": 93,
+        "changed": 6,
+        "micro": 0.8755663994423144,
+        "macro": 0.8798728764092762
+      }
+    },
+    {
+      "kind": "positiveWordLikelihood",
+      "index": 0,
+      "lambda": 0.05,
+      "fit": {
+        "n": 165,
+        "matched": 1256,
+        "pred": 1482,
+        "gold": 1387,
+        "exact": 94,
+        "changed": 5,
+        "micro": 0.8755663994423144,
+        "macro": 0.879455177958925
+      }
+    },
+    {
+      "kind": "originMixtureLikelihood",
+      "index": 1,
+      "lambda": 0.1,
+      "fit": {
+        "n": 165,
+        "matched": 1251,
+        "pred": 1475,
+        "gold": 1387,
+        "exact": 91,
+        "changed": 14,
+        "micro": 0.8742138364779874,
+        "macro": 0.8790636987423488
+      }
+    },
+    {
+      "kind": "positiveWordLikelihood",
+      "index": 0,
+      "lambda": 0.1,
+      "fit": {
+        "n": 165,
+        "matched": 1252,
+        "pred": 1476,
+        "gold": 1387,
+        "exact": 94,
+        "changed": 11,
+        "micro": 0.8746070555361509,
+        "macro": 0.8780405530034873
+      }
+    },
+    {
+      "kind": "positiveWordLikelihood",
+      "index": 0,
+      "lambda": 0.2,
+      "fit": {
+        "n": 165,
+        "matched": 1248,
+        "pred": 1477,
+        "gold": 1387,
+        "exact": 94,
+        "changed": 20,
+        "micro": 0.8715083798882681,
+        "macro": 0.8762390283778938
+      }
+    },
+    {
+      "kind": "positiveWordLikelihood",
+      "index": 0,
+      "lambda": 0.4,
+      "fit": {
+        "n": 165,
+        "matched": 1246,
+        "pred": 1476,
+        "gold": 1387,
+        "exact": 91,
+        "changed": 26,
+        "micro": 0.8704156479217604,
+        "macro": 0.8749770237927341
+      }
+    },
+    {
+      "kind": "originMixtureLikelihood",
+      "index": 1,
+      "lambda": 0.2,
+      "fit": {
+        "n": 165,
+        "matched": 1244,
+        "pred": 1474,
+        "gold": 1387,
+        "exact": 87,
+        "changed": 25,
+        "micro": 0.8696260048933939,
+        "macro": 0.8742816380894256
+      }
+    },
+    {
+      "kind": "originMixtureLikelihood",
+      "index": 1,
+      "lambda": 0.4,
+      "fit": {
+        "n": 165,
+        "matched": 1227,
+        "pred": 1462,
+        "gold": 1387,
+        "exact": 87,
+        "changed": 44,
+        "micro": 0.8613548613548614,
+        "macro": 0.8659857488753021
+      }
+    },
+    {
+      "kind": "positiveWordLikelihood",
+      "index": 0,
+      "lambda": 0.8,
+      "fit": {
+        "n": 165,
+        "matched": 1228,
+        "pred": 1483,
+        "gold": 1387,
+        "exact": 80,
+        "changed": 50,
+        "micro": 0.8557491289198607,
+        "macro": 0.858700147562814
+      }
+    },
+    {
+      "kind": "originMixtureLikelihood",
+      "index": 1,
+      "lambda": 0.8,
+      "fit": {
+        "n": 165,
+        "matched": 1177,
+        "pred": 1439,
+        "gold": 1387,
+        "exact": 70,
+        "changed": 72,
+        "micro": 0.8329794762915782,
+        "macro": 0.8332599243976834
+      }
+    }
+  ],
+  "scope": "Frozen T25 boundary margins + packed positive-word abstract Markov raw likelihood and origin mixture likelihood; penalties fixed by separate T26 merge-vs-split fit, candidate DP, fit-only selected lambda, 165 fit/174 held. No benchmark. Geometry candidate score prior, not full deployable speed optimization."
+}
