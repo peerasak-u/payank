@@ -1,0 +1,42 @@
+{
+  "original": {
+    "rows": 140073,
+    "chars": 7418145,
+    "thaiTokens": 1560869,
+    "wordTypes": 38208,
+    "hapaxTypes": 6721,
+    "typesAtLeast5": 8636,
+    "uniqueAdjacentWordPairs": 299270,
+    "pairTokens": 1420797,
+    "top100TokenShare": 0.4457158159973707,
+    "top100PairShare": 0.14885448097089168
+  },
+  "T5": {
+    "rows": 36056,
+    "chars": 2358211,
+    "thaiTokens": 522662,
+    "wordTypes": 20677,
+    "hapaxTypes": 8102,
+    "typesAtLeast5": 7024,
+    "uniqueAdjacentWordPairs": 191341,
+    "pairTokens": 486607,
+    "top100TokenShare": 0.36402876046087146,
+    "top100PairShare": 0.06317418368416401
+  },
+  "T6": {
+    "rows": 35799,
+    "chars": 2340291,
+    "thaiTokens": 516993,
+    "wordTypes": 20675,
+    "hapaxTypes": 8100,
+    "typesAtLeast5": 7031,
+    "uniqueAdjacentWordPairs": 191419,
+    "pairTokens": 481195,
+    "top100TokenShare": 0.3643202132330612,
+    "top100PairShare": 0.06234063113706501
+  },
+  "authenticTypes": 17015,
+  "authenticTypesAtLeast5": 6164,
+  "T6RetainedAuthenticTypesAtLeast5": 6159,
+  "note": "Token-type counts reflect weak labels and spelling, not true dictionary coverage. Near-duplicate reduction and lexical repair change token counts. No official benchmark or results."
+}
