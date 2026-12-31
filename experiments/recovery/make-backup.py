@@ -1,7 +1,7 @@
 """Create private recovery archive of verified immutable checkpoints only. No corpus or official test data."""
 import pathlib,json,tarfile,io,hashlib,os
 root=pathlib.Path(__file__).parent;items=[];meta={}
-for name in ('s3','t1','s4','s5','s6'):
+for name in ('s3','t1','s4','s5','s6','s7'):
  p=root/name/'models';info=p/'checkpoint-info.json'
  if not info.is_file():continue
  raw=info.read_bytes();d=json.loads(raw);f=p/d['filename'];f=f if f.is_file() else p/'checkpoint.pt';b=f.read_bytes();assert hashlib.sha256(b).hexdigest()==d['sha256'],name

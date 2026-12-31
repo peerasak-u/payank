@@ -1,0 +1,3 @@
+# Predeclared compact character-rate distilled alternative
+
+Fresh character-rate shared depthwise network with explicit grammar syllable features, wider 32K ngram/syllable embeddings, width80. T1 train-only soft targets aligned from existing syllable offsets to character windows with exact raw-run keys and full coverage, same independent data and no benchmark exposed teacher. Neural params 1,102,050, estimated raw standalone near 1.37MB (actual cap validated at freeze). Backprop and finite JS logit smoke pass. Queued only after S6 actual score; stop if user stretch attained, otherwise independently train/select/freeze/audit/actual official without test inputs in training.
