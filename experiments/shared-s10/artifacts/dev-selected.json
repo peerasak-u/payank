@@ -1,0 +1,21 @@
+{
+  "threshold": 0,
+  "spanWeight": 0,
+  "lexWeight": 1,
+  "priorWeight": 0.5,
+  "f1": 0.8803846308475545,
+  "by": {
+    "dual-original": 0.8992196579777519,
+    "talpco-weakword": 0.9195088676671214,
+    "contrast-v4": 0.9100219458668617,
+    "syntheticNER": 0.7841456882699518,
+    "tatoeba": 0.9373913043478261,
+    "wiki": 0.8680209874882282,
+    "authored-v3": 0.8649527644416912,
+    "authored-v2": 0.8598158307210031
+  },
+  "rule": {
+    "name": "mixed",
+    "abbr": true
+  }
+}

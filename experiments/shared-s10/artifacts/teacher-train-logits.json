@@ -1,0 +1,18 @@
+{
+  "teacherTrainSha": "62748ff8c3b8300f15217343b3afc769a79c238b97af09a179e9bc12349a87bf",
+  "baseTrainSha": "62748ff8c3b8300f15217343b3afc769a79c238b97af09a179e9bc12349a87bf",
+  "teacherBestSha": "79c5a870dc070dc078c04569feb4a5d20c59c304202b319ce99950636505875b",
+  "sourceTargetSha": "ced4e390e8e4710a64992384ac2a4fcd8698ed11ca925016175e1e9c9b679846",
+  "studentTrainSha": "8cc24172d60106ac54a6a65ab0017a03f212bf3cf754b43ec75d7a748a7021cf",
+  "studentRunsSha": "1961a75aa039a6451a899145bcdb872e622614751b027432140f0646e846fb5b",
+  "targetSha": "f5de56c7854a10cb9ff5f6b380e8d2ee89f61d7eb39e6d9d4c8d644fcaf81af5",
+  "shape": [
+    730977,
+    12
+  ],
+  "reviewCount": {
+    "unchangedWindows": 96776,
+    "qualityWindows": 296,
+    "correctedOffsets": 4339
+  }
+}
