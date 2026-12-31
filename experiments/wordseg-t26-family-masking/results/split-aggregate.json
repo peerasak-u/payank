@@ -1,0 +1,20 @@
+{
+  "corpusSha256": "38e14d3ec25dd44a57d5eff349536979425752e33c1de85dedb75b1bcbe7b9d2",
+  "seed": 20261231,
+  "allRows": 36799,
+  "trainRows": 33992,
+  "fitRows": 238,
+  "heldRows": 241,
+  "excludedRows": 2807,
+  "familiesPerFold": [
+    90,
+    90
+  ],
+  "uniqueFiveCharSignatures": 543,
+  "familySignatureOverlapTraining": 0,
+  "goldTargetOccurrencesPerFold": [
+    248,
+    251
+  ],
+  "partitionSha256": "9fa5195432e479c4a7651ecfde78857beeea69cdbcf9f75822622833434d0f77"
+}
