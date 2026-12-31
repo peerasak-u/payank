@@ -1,0 +1,34 @@
+{
+  "fingerprint": {
+    "schema": 1,
+    "data": {
+      "dev.index.jsonl": "01b48f1fcc6d5da2435f85e953b935912fe99d584aa2d5656710be018db4e4f4",
+      "dev.jsonl": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+      "dev.length.bin": "565e743a9247222729429a7224c12e054bd3d09b8bf1fad5d6b389f2d9b22acd",
+      "dev.local.bin": "e4d7325c0b8bcf0767125c6b56d8e7efc94a5017b26477b9cb759ba604e70830",
+      "dev.mask.bin": "9f56b0919da2e27da13a390dd21824332e31ef61ba09ef7d72eabb32844cd711",
+      "dev.runs.jsonl": "c9aad47ed9bdbba2d8e6de7fd8fb5155fe671f588bfdcd5376d4d7945e7c6067",
+      "dev.x.bin": "7f2804bed76c1d1a365269af1843f8a0e732514425322c5c0824fa3750176b29",
+      "dev.y.bin": "d964a6678fae2616275d68e0c9ee11b0352bafb814cadf4fe8d179f9c21ce33e",
+      "train.index.jsonl": "123a1958ef711f9faec38a60a96712eef61751dc7d0809a8e0664a8821d3c920",
+      "train.jsonl": "f5fc1664e68ff627a51114dc6a37ebf78eb67973d8c1406a7ac21c529792e478",
+      "train.length.bin": "3ed2e0b41c1450e90404279d9bc3e6df87dcbd3d1f8572ebbe854035ed39d964",
+      "train.local.bin": "846b92cecffe5b3ea671d14312cfb070b0b778ddd398ccab1c99d5eb6f06c89d",
+      "train.mask.bin": "7c2438c0e8629ed1cea96075e13223e684f7fbfcc4460bafca0e63c508cfa20f",
+      "train.runs.jsonl": "c1536b9428195291ed803f304cc668f12107d82059f671d6094200248eeac073",
+      "train.x.bin": "72b411e3320cbe79ac794df11a46324c985eecc55b7fac69ea11125f421bf037",
+      "train.y.bin": "ac2921540e4a6f9a23ce28bfd956b9c18f837a7bfc633b8e258053836e04b81d"
+    },
+    "trainerSha": "97161edd165c54516674c0f6d769dd0512bf78679841e2a00d6c6a9d4508ffa4",
+    "checkpointSha": "d87a4028ba6ea9ea472f1751a1c0fafd086e6178a303c6ac3614341c2a71ba4f",
+    "seed": 20270103,
+    "batch": 512,
+    "epochs": 8,
+    "extra": {}
+  },
+  "epoch": 8,
+  "best": 0.8982605013741679,
+  "best_epoch": 7,
+  "bestWeightsSha": "e81392f653dc58385d72afaab9ccea2fafb6e389b3cb4c2f6b67bd47bb0f6913",
+  "checkpointSha": "78a1d1b054fdef2ef2b0d7d13ce2b81dba62e9cde2a6cd385d0c10622d6501ae"
+}
