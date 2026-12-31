@@ -1,0 +1,28 @@
+{
+  "rows": 139,
+  "labels": {
+    "khmer": 61,
+    "modern": 78
+  },
+  "families": 130,
+  "byLanguage": {
+    "khmer": 61,
+    "english": 24,
+    "japanese": 29,
+    "chinese": 18,
+    "french": 7
+  },
+  "byKind": {
+    "ordinary": 38,
+    "royal_example": 10,
+    "ordinary_or_established": 13,
+    "established_loan": 30,
+    "established_loan_or_name": 14,
+    "standardized_transliteration": 16,
+    "government_usage": 18
+  },
+  "royalSubset": 10,
+  "sourceCount": 10,
+  "sha256": "0ad72b1465ede8f648c15760e99f8315c928066464a84a01737cbe3bbb173978",
+  "notes": "Manual source-grounded isolated word spelling sample. Khmer includes separately labeled royal register for documented Khmer-origin senses. Modern combines English/Japanese loans and standardized transliterations, Chinese government usages, French examples. Source selection is illustrative, not random or representative. No benchmark consulted, no runtime dictionary."
+}

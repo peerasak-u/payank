@@ -1,0 +1,24 @@
+{
+  "stats": {
+    "train": {
+      "rows": 4658,
+      "positive": 50502,
+      "negative": 30744,
+      "focal": 0
+    },
+    "fit": {
+      "rows": 238,
+      "positive": 3770,
+      "negative": 2267,
+      "focal": 248
+    },
+    "held": {
+      "rows": 241,
+      "positive": 3563,
+      "negative": 2039,
+      "focal": 251
+    }
+  },
+  "cacheUniqueSpans": 34558,
+  "scope": "Only pinned hard training corpus reviewed/authored train, T26 family held fit/held. Isolated word shape, no context, no raw samples in report."
+}

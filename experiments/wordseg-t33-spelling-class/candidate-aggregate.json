@@ -1,0 +1,158 @@
+{
+  "fitWinner": "raw_shape_plus_type_mlp24",
+  "fitBestRawShape": "raw_shape_mlp24",
+  "fitBestWithType": "raw_shape_plus_type_mlp24",
+  "arms": {
+    "geometry_logistic": {
+      "threshold": 0.2,
+      "fit": {
+        "n": 6037,
+        "positives": 3770,
+        "focal": 248,
+        "balancedAUC": 0.5,
+        "balancedAccuracy": 0.5,
+        "unweightedAUC": 0.5,
+        "focalRecall": 1.0
+      },
+      "held": {
+        "n": 5602,
+        "positives": 3563,
+        "focal": 251,
+        "balancedAUC": 0.5,
+        "balancedAccuracy": 0.5,
+        "unweightedAUC": 0.5,
+        "focalRecall": 1.0
+      }
+    },
+    "raw_shape_logistic": {
+      "threshold": 0.5900000000000001,
+      "fit": {
+        "n": 6037,
+        "positives": 3770,
+        "focal": 248,
+        "balancedAUC": 0.7600917766033206,
+        "balancedAccuracy": 0.6863296139087848,
+        "unweightedAUC": 0.731693283520094,
+        "focalRecall": 0.41935483870967744
+      },
+      "held": {
+        "n": 5602,
+        "positives": 3563,
+        "focal": 251,
+        "balancedAUC": 0.7609645702146073,
+        "balancedAccuracy": 0.6719905529681027,
+        "unweightedAUC": 0.7429218782712684,
+        "focalRecall": 0.50199203187251
+      }
+    },
+    "raw_shape_mlp24": {
+      "threshold": 0.6000000000000001,
+      "fit": {
+        "n": 6037,
+        "positives": 3770,
+        "focal": 248,
+        "balancedAUC": 0.8351917277304548,
+        "balancedAccuracy": 0.7519644788258762,
+        "unweightedAUC": 0.7987581596870799,
+        "focalRecall": 0.4112903225806452
+      },
+      "held": {
+        "n": 5602,
+        "positives": 3563,
+        "focal": 251,
+        "balancedAUC": 0.8360712752418918,
+        "balancedAccuracy": 0.76524746707874,
+        "unweightedAUC": 0.7984204861776882,
+        "focalRecall": 0.5298804780876494
+      }
+    },
+    "geometry_plus_type_logistic": {
+      "threshold": 0.53,
+      "fit": {
+        "n": 6037,
+        "positives": 3770,
+        "focal": 248,
+        "balancedAUC": 0.6846016369640862,
+        "balancedAccuracy": 0.6371415182322812,
+        "unweightedAUC": 0.6920661339785809,
+        "focalRecall": 0.33064516129032256
+      },
+      "held": {
+        "n": 5602,
+        "positives": 3563,
+        "focal": 251,
+        "balancedAUC": 0.6809435615710167,
+        "balancedAccuracy": 0.6276923358636582,
+        "unweightedAUC": 0.6879562397960511,
+        "focalRecall": 0.3904382470119522
+      }
+    },
+    "geometry_plus_type_mlp24": {
+      "threshold": 0.54,
+      "fit": {
+        "n": 6037,
+        "positives": 3770,
+        "focal": 248,
+        "balancedAUC": 0.7045563008863449,
+        "balancedAccuracy": 0.656630001928326,
+        "unweightedAUC": 0.7182719072752993,
+        "focalRecall": 0.3346774193548387
+      },
+      "held": {
+        "n": 5602,
+        "positives": 3563,
+        "focal": 251,
+        "balancedAUC": 0.7018241659643537,
+        "balancedAccuracy": 0.6488161250203243,
+        "unweightedAUC": 0.7107042065080358,
+        "focalRecall": 0.4063745019920319
+      }
+    },
+    "raw_shape_plus_type_logistic": {
+      "threshold": 0.51,
+      "fit": {
+        "n": 6037,
+        "positives": 3770,
+        "focal": 248,
+        "balancedAUC": 0.76603689010416,
+        "balancedAccuracy": 0.6883456982159003,
+        "unweightedAUC": 0.8357339593919914,
+        "focalRecall": 0.5766129032258065
+      },
+      "held": {
+        "n": 5602,
+        "positives": 3563,
+        "focal": 251,
+        "balancedAUC": 0.7647507011192689,
+        "balancedAccuracy": 0.684956448271694,
+        "unweightedAUC": 0.8433369254628761,
+        "focalRecall": 0.6215139442231076
+      }
+    },
+    "raw_shape_plus_type_mlp24": {
+      "threshold": 0.4700000000000001,
+      "fit": {
+        "n": 6037,
+        "positives": 3770,
+        "focal": 248,
+        "balancedAUC": 0.847897600327676,
+        "balancedAccuracy": 0.7682463681795891,
+        "unweightedAUC": 0.83508691770636,
+        "focalRecall": 0.5524193548387096
+      },
+      "held": {
+        "n": 5602,
+        "positives": 3563,
+        "focal": 251,
+        "balancedAUC": 0.8211255756918517,
+        "balancedAccuracy": 0.7416777899625459,
+        "unweightedAUC": 0.8260542354208015,
+        "focalRecall": 0.5099601593625498
+      }
+    }
+  },
+  "classModelSha256": "2a7c1adea4b74a89252b61cc6618d2e8e5e2bf4e39a6da8d8b41d9a126d51761",
+  "scope": "Word-candidate ranking, not tokenizer/Word F1. Isolated spelling only, balanced within exact character-length and Payank syllable-count strata. Positive actual gold token vs negatives concatenated 2\u20134 gold tokens, reviewed training and T26 family-held fit/held. Type posterior and density learned offline on independently curated isolated types, excluded reserved signatures and independent exact words. No official benchmark.",
+  "candidateModelBytes": 83140,
+  "candidateModelSha256": "dab6db0c842ee016a7bc36db067f00ecc5bd14f9a4d4fcf4976b90718e5dac4b"
+}

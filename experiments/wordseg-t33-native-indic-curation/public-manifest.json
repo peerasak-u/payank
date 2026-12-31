@@ -1,0 +1,25 @@
+{
+  "scope": "public-safe aggregate reports, provenance links and generic audit source; no raw word list or data-building literals",
+  "files": {
+    "README.md": {
+      "bytes": 7569,
+      "sha256": "4b8e844529b62313968ce8d7ebcfe10d387b00a3203aa807412425a9796dc51d"
+    },
+    "origin-aggregate.json": {
+      "bytes": 1099,
+      "sha256": "e6d03437d9c68dac47ebc04a477edc10d2e5a3c60d4ca7eb7fb5c3a5ee4036ec"
+    },
+    "cue-distribution-aggregate.json": {
+      "bytes": 39086,
+      "sha256": "94ed9f5b3b7b0cd9ca4bef7c3e9e04d2a26d7867522e789934823ffdba8e2dca"
+    },
+    "length-distribution-aggregate.json": {
+      "bytes": 1013,
+      "sha256": "a1307c40f208ee5d057d0e557132b165c5d62b0e2d904d245478860bc6a22e97"
+    },
+    "orthographic-audit.mjs": {
+      "bytes": 4983,
+      "sha256": "b0af75c6f710cf1eca7b4b3370b2aee9f24cba9b483c004443e7b4b7436bc2d4"
+    }
+  }
+}

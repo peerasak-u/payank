@@ -1,0 +1,38 @@
+{
+  "rows": 328,
+  "labels": {
+    "native": 110,
+    "pali": 80,
+    "sanskrit": 109,
+    "indic": 29
+  },
+  "bySplit": {
+    "native:fit": 29,
+    "pali:fit": 9,
+    "sanskrit:fit": 13,
+    "indic:held": 29,
+    "native:held": 19,
+    "pali:held": 52,
+    "sanskrit:held": 66,
+    "native:train": 62,
+    "pali:train": 19,
+    "sanskrit:train": 30
+  },
+  "bySource": {
+    "native:native_dltv": 43,
+    "native:native_mooc": 38,
+    "native:native_dltv2": 10,
+    "pali:pali_dltv": 22,
+    "pali:loans_dltv": 8,
+    "sanskrit:sans_dltv": 39,
+    "sanskrit:loans_dltv": 7,
+    "indic:academ": 29,
+    "native:tai_compare": 19,
+    "pali:academ": 50,
+    "sanskrit:academ": 63
+  },
+  "distinctFamilyGroups": 291,
+  "familySplitOverlap": 0,
+  "dataSha256": "b75c7c14ee95c1287698be57e5b00a83bd2fad2540af698b7a3809af31b7e7f4",
+  "notes": "All rows are isolated source-grounded examples; native is pedagogical/comparative native-like, not independently proven historical origin. Academic table labels retain dual or blend as indic. No benchmark material, no segmentation labels, no word list runtime."
+}

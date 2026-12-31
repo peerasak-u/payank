@@ -1,0 +1,1604 @@
+{
+  "inputRows": 474,
+  "distinctLabeledWords": 474,
+  "crossCoarseConflictExcluded": 0,
+  "excluded": {},
+  "eligible": 474,
+  "familyGroups": 429,
+  "classSourceCounts": {
+    "indic": {
+      "pali_dltv": 22,
+      "loans_dltv": 15,
+      "sans_dltv": 39,
+      "academ": 142
+    },
+    "khmer": {
+      "https://dltv.ac.th/utils/files/download/167717#page=2": 22,
+      "https://www.bpi.ac.th/upload/media/2023/12/9649657174ef08655.pdf#page=20": 25,
+      "https://study.racha1.ac.th/courses/32102-4-2/29041/": 13
+    },
+    "modern": {
+      "https://study.racha1.ac.th/courses/32102-4-2/29041/": 12,
+      "https://dltv.ac.th/utils/files/download/173990#page=2": 12,
+      "https://registrar.ku.ac.th/wp-content/uploads/2017/05/6-thai-language.pdf#page=137": 14,
+      "https://ethesisarchive.library.tu.ac.th/thesis/2016/TU_2016_5706032017_6861_5098.pdf#page=69": 6,
+      "https://www.orst.go.th/FILEROOM/CABROYINWEB/DRAWER004/GENERAL/DATA0000/00000754.PDF#page=69": 9,
+      "https://eastasia.mfa.go.th/th/page/%E0%B8%88%E0%B8%B5%E0%B8%99": 9,
+      "https://thaibizchina.com/figure_publication/tibet-2/": 9,
+      "https://www.orst.go.th/FILEROOM/CABROYINWEB/DRAWER004/GENERAL/DATA0000/00000756.PDF#page=2": 7,
+      "https://elearning.mcu.ac.th/pluginfile.php/55292/mod_resource/content/1/%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B8%95%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B9%83%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2%20%28%E0%B9%80%E0%B8%AD%E0%B8%81%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%AD%E0%B8%9A%E0%B8%AA%E0%B8%AD%E0%B8%99%29.pdf#page=96": 8
+    },
+    "native": {
+      "native_dltv": 43,
+      "native_mooc": 38,
+      "native_dltv2": 10,
+      "tai_compare": 19
+    }
+  },
+  "coarse": {
+    "folds": 5,
+    "classCounts": {
+      "native": 110,
+      "indic": 218,
+      "khmer": 60,
+      "modern": 86
+    },
+    "classGroups": {
+      "indic": 183,
+      "khmer": 59,
+      "modern": 79,
+      "native": 108
+    },
+    "labels": [
+      "indic",
+      "khmer",
+      "modern",
+      "native"
+    ],
+    "arms": {
+      "geometry": {
+        "features": 2,
+        "balancedAccuracy": 0.5220953669401504,
+        "accuracy": 0.5590717299578059,
+        "confusion": [
+          [
+            105,
+            18,
+            51,
+            44
+          ],
+          [
+            30,
+            1,
+            16,
+            13
+          ],
+          [
+            22,
+            3,
+            57,
+            4
+          ],
+          [
+            4,
+            0,
+            4,
+            102
+          ]
+        ],
+        "perClassRecall": {
+          "indic": 0.481651376146789,
+          "khmer": 0.016666666666666666,
+          "modern": 0.6627906976744186,
+          "native": 0.9272727272727272
+        }
+      },
+      "consonant": {
+        "features": 20,
+        "balancedAccuracy": 0.6456706493137045,
+        "accuracy": 0.6139240506329114,
+        "confusion": [
+          [
+            101,
+            52,
+            35,
+            30
+          ],
+          [
+            8,
+            32,
+            10,
+            10
+          ],
+          [
+            8,
+            16,
+            59,
+            3
+          ],
+          [
+            4,
+            4,
+            3,
+            99
+          ]
+        ],
+        "perClassRecall": {
+          "indic": 0.463302752293578,
+          "khmer": 0.5333333333333333,
+          "modern": 0.686046511627907,
+          "native": 0.9
+        }
+      },
+      "written_coda": {
+        "features": 17,
+        "balancedAccuracy": 0.6950915168325026,
+        "accuracy": 0.70042194092827,
+        "confusion": [
+          [
+            146,
+            33,
+            27,
+            12
+          ],
+          [
+            5,
+            40,
+            9,
+            6
+          ],
+          [
+            18,
+            19,
+            46,
+            3
+          ],
+          [
+            3,
+            2,
+            5,
+            100
+          ]
+        ],
+        "perClassRecall": {
+          "indic": 0.6697247706422018,
+          "khmer": 0.6666666666666666,
+          "modern": 0.5348837209302325,
+          "native": 0.9090909090909091
+        }
+      },
+      "vowels": {
+        "features": 27,
+        "balancedAccuracy": 0.6933110440871268,
+        "accuracy": 0.6856540084388185,
+        "confusion": [
+          [
+            129,
+            23,
+            27,
+            39
+          ],
+          [
+            8,
+            33,
+            4,
+            15
+          ],
+          [
+            16,
+            7,
+            59,
+            4
+          ],
+          [
+            1,
+            4,
+            1,
+            104
+          ]
+        ],
+        "perClassRecall": {
+          "indic": 0.591743119266055,
+          "khmer": 0.55,
+          "modern": 0.686046511627907,
+          "native": 0.9454545454545454
+        }
+      },
+      "tones_and_marks": {
+        "features": 13,
+        "balancedAccuracy": 0.6399898817490027,
+        "accuracy": 0.6223628691983122,
+        "confusion": [
+          [
+            118,
+            54,
+            18,
+            28
+          ],
+          [
+            5,
+            40,
+            3,
+            12
+          ],
+          [
+            16,
+            23,
+            42,
+            5
+          ],
+          [
+            1,
+            9,
+            5,
+            95
+          ]
+        ],
+        "perClassRecall": {
+          "indic": 0.5412844036697247,
+          "khmer": 0.6666666666666666,
+          "modern": 0.4883720930232558,
+          "native": 0.8636363636363636
+        }
+      },
+      "full": {
+        "features": 71,
+        "balancedAccuracy": 0.7735482087786334,
+        "accuracy": 0.7848101265822784,
+        "confusion": [
+          [
+            170,
+            18,
+            20,
+            10
+          ],
+          [
+            8,
+            42,
+            3,
+            7
+          ],
+          [
+            11,
+            5,
+            63,
+            7
+          ],
+          [
+            5,
+            5,
+            3,
+            97
+          ]
+        ],
+        "perClassRecall": {
+          "indic": 0.7798165137614679,
+          "khmer": 0.7,
+          "modern": 0.7325581395348837,
+          "native": 0.8818181818181818
+        }
+      }
+    }
+  },
+  "coarseSourceHeld": {
+    "trainCounts": {
+      "native": 91,
+      "indic": 71,
+      "khmer": 38,
+      "modern": 58
+    },
+    "heldCounts": {
+      "indic": 147,
+      "native": 19,
+      "khmer": 22,
+      "modern": 28
+    },
+    "heldGroups": 185,
+    "labels": [
+      "indic",
+      "khmer",
+      "modern",
+      "native"
+    ],
+    "arms": {
+      "geometry": {
+        "features": 2,
+        "balancedAccuracy": 0.5522796439149822,
+        "accuracy": 0.38425925925925924,
+        "confusion": [
+          [
+            38,
+            32,
+            43,
+            34
+          ],
+          [
+            5,
+            4,
+            10,
+            3
+          ],
+          [
+            1,
+            3,
+            23,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            18
+          ]
+        ],
+        "perClassRecall": {
+          "indic": 0.2585034013605442,
+          "khmer": 0.18181818181818182,
+          "modern": 0.8214285714285714,
+          "native": 0.9473684210526315
+        },
+        "lengthMatched": {
+          "effectiveBalancedRows": 8.0,
+          "supportRows": 99,
+          "balancedAccuracy": 0.3578869047619048
+        },
+        "lengthAndSyllableMatched": {
+          "effectiveBalancedRows": 8.0,
+          "supportRows": 51,
+          "balancedAccuracy": 0.25
+        }
+      },
+      "consonant": {
+        "features": 20,
+        "balancedAccuracy": 0.6123832308042834,
+        "accuracy": 0.44907407407407407,
+        "confusion": [
+          [
+            49,
+            36,
+            36,
+            26
+          ],
+          [
+            2,
+            10,
+            8,
+            2
+          ],
+          [
+            3,
+            4,
+            20,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            18
+          ]
+        ],
+        "perClassRecall": {
+          "indic": 0.3333333333333333,
+          "khmer": 0.45454545454545453,
+          "modern": 0.7142857142857143,
+          "native": 0.9473684210526315
+        },
+        "lengthMatched": {
+          "effectiveBalancedRows": 8.0,
+          "supportRows": 99,
+          "balancedAccuracy": 0.5376752112135177
+        },
+        "lengthAndSyllableMatched": {
+          "effectiveBalancedRows": 8.0,
+          "supportRows": 51,
+          "balancedAccuracy": 0.33676470588235297
+        }
+      },
+      "written_coda": {
+        "features": 17,
+        "balancedAccuracy": 0.663310060866452,
+        "accuracy": 0.5925925925925926,
+        "confusion": [
+          [
+            80,
+            22,
+            36,
+            9
+          ],
+          [
+            2,
+            11,
+            7,
+            2
+          ],
+          [
+            2,
+            5,
+            20,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            17
+          ]
+        ],
+        "perClassRecall": {
+          "indic": 0.54421768707483,
+          "khmer": 0.5,
+          "modern": 0.7142857142857143,
+          "native": 0.8947368421052632
+        },
+        "lengthMatched": {
+          "effectiveBalancedRows": 8.0,
+          "supportRows": 99,
+          "balancedAccuracy": 0.5105102726574501
+        },
+        "lengthAndSyllableMatched": {
+          "effectiveBalancedRows": 8.0,
+          "supportRows": 51,
+          "balancedAccuracy": 0.4438725490196078
+        }
+      },
+      "vowels": {
+        "features": 27,
+        "balancedAccuracy": 0.6869588744588744,
+        "accuracy": 0.5879629629629629,
+        "confusion": [
+          [
+            77,
+            16,
+            27,
+            27
+          ],
+          [
+            3,
+            12,
+            2,
+            5
+          ],
+          [
+            1,
+            7,
+            19,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            19
+          ]
+        ],
+        "perClassRecall": {
+          "indic": 0.5238095238095238,
+          "khmer": 0.5454545454545454,
+          "modern": 0.6785714285714286,
+          "native": 1.0
+        },
+        "lengthMatched": {
+          "effectiveBalancedRows": 8.0,
+          "supportRows": 99,
+          "balancedAccuracy": 0.5997383832565284
+        },
+        "lengthAndSyllableMatched": {
+          "effectiveBalancedRows": 8.0,
+          "supportRows": 51,
+          "balancedAccuracy": 0.48455882352941176
+        }
+      },
+      "tones_and_marks": {
+        "features": 13,
+        "balancedAccuracy": 0.6759268300621684,
+        "accuracy": 0.5694444444444444,
+        "confusion": [
+          [
+            73,
+            38,
+            14,
+            22
+          ],
+          [
+            3,
+            12,
+            4,
+            3
+          ],
+          [
+            1,
+            6,
+            20,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            18
+          ]
+        ],
+        "perClassRecall": {
+          "indic": 0.4965986394557823,
+          "khmer": 0.5454545454545454,
+          "modern": 0.7142857142857143,
+          "native": 0.9473684210526315
+        },
+        "lengthMatched": {
+          "effectiveBalancedRows": 8.0,
+          "supportRows": 99,
+          "balancedAccuracy": 0.47081173195084486
+        },
+        "lengthAndSyllableMatched": {
+          "effectiveBalancedRows": 8.0,
+          "supportRows": 51,
+          "balancedAccuracy": 0.3308823529411765
+        }
+      },
+      "full": {
+        "features": 71,
+        "balancedAccuracy": 0.7186594733587215,
+        "accuracy": 0.625,
+        "confusion": [
+          [
+            82,
+            23,
+            32,
+            10
+          ],
+          [
+            2,
+            14,
+            1,
+            5
+          ],
+          [
+            1,
+            3,
+            22,
+            2
+          ],
+          [
+            0,
+            2,
+            0,
+            17
+          ]
+        ],
+        "perClassRecall": {
+          "indic": 0.5578231292517006,
+          "khmer": 0.6363636363636364,
+          "modern": 0.7857142857142857,
+          "native": 0.8947368421052632
+        },
+        "lengthMatched": {
+          "effectiveBalancedRows": 8.0,
+          "supportRows": 99,
+          "balancedAccuracy": 0.6606758832565285
+        },
+        "lengthAndSyllableMatched": {
+          "effectiveBalancedRows": 8.0,
+          "supportRows": 51,
+          "balancedAccuracy": 0.5375
+        }
+      }
+    }
+  },
+  "binaryNativeIndicSourceHeld": {
+    "trainCounts": {
+      "native": 91,
+      "indic": 71
+    },
+    "heldCounts": {
+      "indic": 147,
+      "native": 19
+    },
+    "heldGroups": 135,
+    "labels": [
+      "indic",
+      "native"
+    ],
+    "arms": {
+      "geometry": {
+        "features": 2,
+        "balancedAccuracy": 0.8580379520229144,
+        "accuracy": 0.7891566265060241,
+        "confusion": [
+          [
+            113,
+            34
+          ],
+          [
+            1,
+            18
+          ]
+        ],
+        "perClassRecall": {
+          "indic": 0.7687074829931972,
+          "native": 0.9473684210526315
+        },
+        "lengthMatched": {
+          "effectiveBalancedRows": 32.0,
+          "supportRows": 121,
+          "balancedAccuracy": 0.6381888440860216
+        },
+        "lengthAndSyllableMatched": {
+          "effectiveBalancedRows": 31.999999999999996,
+          "supportRows": 85,
+          "balancedAccuracy": 0.5
+        }
+      },
+      "consonant": {
+        "features": 20,
+        "balancedAccuracy": 0.8580379520229144,
+        "accuracy": 0.7891566265060241,
+        "confusion": [
+          [
+            113,
+            34
+          ],
+          [
+            1,
+            18
+          ]
+        ],
+        "perClassRecall": {
+          "indic": 0.7687074829931972,
+          "native": 0.9473684210526315
+        },
+        "lengthMatched": {
+          "effectiveBalancedRows": 32.0,
+          "supportRows": 121,
+          "balancedAccuracy": 0.7016969086021507
+        },
+        "lengthAndSyllableMatched": {
+          "effectiveBalancedRows": 31.999999999999996,
+          "supportRows": 85,
+          "balancedAccuracy": 0.6065651260504201
+        }
+      },
+      "written_coda": {
+        "features": 17,
+        "balancedAccuracy": 0.8623344074471895,
+        "accuracy": 0.8373493975903614,
+        "confusion": [
+          [
+            122,
+            25
+          ],
+          [
+            2,
+            17
+          ]
+        ],
+        "perClassRecall": {
+          "indic": 0.8299319727891157,
+          "native": 0.8947368421052632
+        },
+        "lengthMatched": {
+          "effectiveBalancedRows": 32.0,
+          "supportRows": 121,
+          "balancedAccuracy": 0.811659946236559
+        },
+        "lengthAndSyllableMatched": {
+          "effectiveBalancedRows": 31.999999999999996,
+          "supportRows": 85,
+          "balancedAccuracy": 0.80344012605042
+        }
+      },
+      "vowels": {
+        "features": 27,
+        "balancedAccuracy": 0.8809523809523809,
+        "accuracy": 0.7891566265060241,
+        "confusion": [
+          [
+            112,
+            35
+          ],
+          [
+            0,
+            19
+          ]
+        ],
+        "perClassRecall": {
+          "indic": 0.7619047619047619,
+          "native": 1.0
+        },
+        "lengthMatched": {
+          "effectiveBalancedRows": 32.0,
+          "supportRows": 121,
+          "balancedAccuracy": 0.6700268817204302
+        },
+        "lengthAndSyllableMatched": {
+          "effectiveBalancedRows": 31.999999999999996,
+          "supportRows": 85,
+          "balancedAccuracy": 0.5481617647058824
+        }
+      },
+      "tones_and_marks": {
+        "features": 13,
+        "balancedAccuracy": 0.8988542785535266,
+        "accuracy": 0.8614457831325302,
+        "confusion": [
+          [
+            125,
+            22
+          ],
+          [
+            1,
+            18
+          ]
+        ],
+        "perClassRecall": {
+          "indic": 0.8503401360544217,
+          "native": 0.9473684210526315
+        },
+        "lengthMatched": {
+          "effectiveBalancedRows": 32.0,
+          "supportRows": 121,
+          "balancedAccuracy": 0.6509156586021506
+        },
+        "lengthAndSyllableMatched": {
+          "effectiveBalancedRows": 31.999999999999996,
+          "supportRows": 85,
+          "balancedAccuracy": 0.534375
+        }
+      },
+      "full": {
+        "features": 71,
+        "balancedAccuracy": 0.9183673469387755,
+        "accuracy": 0.8554216867469879,
+        "confusion": [
+          [
+            123,
+            24
+          ],
+          [
+            0,
+            19
+          ]
+        ],
+        "perClassRecall": {
+          "indic": 0.8367346938775511,
+          "native": 1.0
+        },
+        "lengthMatched": {
+          "effectiveBalancedRows": 32.0,
+          "supportRows": 121,
+          "balancedAccuracy": 0.8445060483870966
+        },
+        "lengthAndSyllableMatched": {
+          "effectiveBalancedRows": 31.999999999999996,
+          "supportRows": 85,
+          "balancedAccuracy": 0.8426995798319327
+        }
+      }
+    }
+  },
+  "fine": {
+    "folds": 5,
+    "classCounts": {
+      "native": 110,
+      "pali": 80,
+      "sanskrit": 109,
+      "khmer": 60,
+      "modern": 86
+    },
+    "classGroups": {
+      "khmer": 59,
+      "modern": 79,
+      "native": 108,
+      "pali": 75,
+      "sanskrit": 103
+    },
+    "labels": [
+      "khmer",
+      "modern",
+      "native",
+      "pali",
+      "sanskrit"
+    ],
+    "arms": {
+      "geometry": {
+        "features": 2,
+        "balancedAccuracy": 0.4209246077157321,
+        "accuracy": 0.451685393258427,
+        "confusion": [
+          [
+            0,
+            7,
+            13,
+            31,
+            9
+          ],
+          [
+            0,
+            50,
+            4,
+            21,
+            11
+          ],
+          [
+            1,
+            4,
+            101,
+            3,
+            1
+          ],
+          [
+            0,
+            15,
+            8,
+            44,
+            13
+          ],
+          [
+            2,
+            19,
+            22,
+            60,
+            6
+          ]
+        ],
+        "perClassRecall": {
+          "khmer": 0.0,
+          "modern": 0.5813953488372093,
+          "native": 0.9181818181818182,
+          "pali": 0.55,
+          "sanskrit": 0.05504587155963303
+        }
+      },
+      "consonant": {
+        "features": 20,
+        "balancedAccuracy": 0.6013868954102579,
+        "accuracy": 0.6202247191011236,
+        "confusion": [
+          [
+            28,
+            11,
+            11,
+            6,
+            4
+          ],
+          [
+            13,
+            53,
+            4,
+            14,
+            2
+          ],
+          [
+            8,
+            2,
+            96,
+            2,
+            2
+          ],
+          [
+            14,
+            12,
+            7,
+            43,
+            4
+          ],
+          [
+            22,
+            16,
+            9,
+            6,
+            56
+          ]
+        ],
+        "perClassRecall": {
+          "khmer": 0.4666666666666667,
+          "modern": 0.6162790697674418,
+          "native": 0.8727272727272727,
+          "pali": 0.5375,
+          "sanskrit": 0.5137614678899083
+        }
+      },
+      "written_coda": {
+        "features": 17,
+        "balancedAccuracy": 0.5916862566350511,
+        "accuracy": 0.6,
+        "confusion": [
+          [
+            35,
+            7,
+            6,
+            6,
+            6
+          ],
+          [
+            16,
+            47,
+            4,
+            14,
+            5
+          ],
+          [
+            2,
+            5,
+            100,
+            2,
+            1
+          ],
+          [
+            15,
+            8,
+            2,
+            42,
+            13
+          ],
+          [
+            12,
+            14,
+            8,
+            32,
+            43
+          ]
+        ],
+        "perClassRecall": {
+          "khmer": 0.5833333333333334,
+          "modern": 0.5465116279069767,
+          "native": 0.9090909090909091,
+          "pali": 0.525,
+          "sanskrit": 0.3944954128440367
+        }
+      },
+      "vowels": {
+        "features": 27,
+        "balancedAccuracy": 0.6281606603694292,
+        "accuracy": 0.6359550561797753,
+        "confusion": [
+          [
+            34,
+            4,
+            13,
+            5,
+            4
+          ],
+          [
+            6,
+            55,
+            4,
+            12,
+            9
+          ],
+          [
+            7,
+            2,
+            98,
+            0,
+            3
+          ],
+          [
+            5,
+            10,
+            7,
+            49,
+            9
+          ],
+          [
+            11,
+            12,
+            15,
+            24,
+            47
+          ]
+        ],
+        "perClassRecall": {
+          "khmer": 0.5666666666666667,
+          "modern": 0.6395348837209303,
+          "native": 0.8909090909090909,
+          "pali": 0.6125,
+          "sanskrit": 0.43119266055045874
+        }
+      },
+      "tones_and_marks": {
+        "features": 13,
+        "balancedAccuracy": 0.5386042309159441,
+        "accuracy": 0.5348314606741573,
+        "confusion": [
+          [
+            38,
+            3,
+            13,
+            6,
+            0
+          ],
+          [
+            24,
+            38,
+            5,
+            15,
+            4
+          ],
+          [
+            8,
+            5,
+            97,
+            0,
+            0
+          ],
+          [
+            20,
+            7,
+            5,
+            42,
+            6
+          ],
+          [
+            29,
+            7,
+            10,
+            40,
+            23
+          ]
+        ],
+        "perClassRecall": {
+          "khmer": 0.6333333333333333,
+          "modern": 0.4418604651162791,
+          "native": 0.8818181818181818,
+          "pali": 0.525,
+          "sanskrit": 0.21100917431192662
+        }
+      },
+      "full": {
+        "features": 71,
+        "balancedAccuracy": 0.7233339798669434,
+        "accuracy": 0.7415730337078652,
+        "confusion": [
+          [
+            36,
+            7,
+            8,
+            6,
+            3
+          ],
+          [
+            4,
+            63,
+            7,
+            6,
+            6
+          ],
+          [
+            7,
+            3,
+            97,
+            3,
+            0
+          ],
+          [
+            6,
+            9,
+            1,
+            52,
+            12
+          ],
+          [
+            4,
+            5,
+            1,
+            17,
+            82
+          ]
+        ],
+        "perClassRecall": {
+          "khmer": 0.6,
+          "modern": 0.7325581395348837,
+          "native": 0.8818181818181818,
+          "pali": 0.65,
+          "sanskrit": 0.7522935779816514
+        }
+      }
+    }
+  },
+  "fineSourceHeld": {
+    "trainCounts": {
+      "native": 91,
+      "pali": 28,
+      "sanskrit": 43,
+      "khmer": 38,
+      "modern": 58
+    },
+    "heldCounts": {
+      "native": 19,
+      "pali": 52,
+      "sanskrit": 66,
+      "khmer": 22,
+      "modern": 28
+    },
+    "heldGroups": 160,
+    "labels": [
+      "khmer",
+      "modern",
+      "native",
+      "pali",
+      "sanskrit"
+    ],
+    "arms": {
+      "geometry": {
+        "features": 2,
+        "balancedAccuracy": 0.4712419159787581,
+        "accuracy": 0.40641711229946526,
+        "confusion": [
+          [
+            0,
+            10,
+            3,
+            4,
+            5
+          ],
+          [
+            0,
+            23,
+            1,
+            3,
+            1
+          ],
+          [
+            0,
+            0,
+            18,
+            0,
+            1
+          ],
+          [
+            0,
+            22,
+            5,
+            14,
+            11
+          ],
+          [
+            0,
+            17,
+            16,
+            12,
+            21
+          ]
+        ],
+        "perClassRecall": {
+          "khmer": 0.0,
+          "modern": 0.8214285714285714,
+          "native": 0.9473684210526315,
+          "pali": 0.2692307692307692,
+          "sanskrit": 0.3181818181818182
+        },
+        "lengthMatched": {
+          "effectiveBalancedRows": 10.0,
+          "supportRows": 90,
+          "balancedAccuracy": 0.3208198051948052
+        },
+        "lengthAndSyllableMatched": {
+          "effectiveBalancedRows": 10.0,
+          "supportRows": 49,
+          "balancedAccuracy": 0.2
+        }
+      },
+      "consonant": {
+        "features": 20,
+        "balancedAccuracy": 0.565197959934802,
+        "accuracy": 0.5026737967914439,
+        "confusion": [
+          [
+            8,
+            8,
+            2,
+            3,
+            1
+          ],
+          [
+            4,
+            20,
+            1,
+            3,
+            0
+          ],
+          [
+            1,
+            0,
+            18,
+            0,
+            0
+          ],
+          [
+            7,
+            22,
+            2,
+            18,
+            3
+          ],
+          [
+            14,
+            13,
+            7,
+            2,
+            30
+          ]
+        ],
+        "perClassRecall": {
+          "khmer": 0.36363636363636365,
+          "modern": 0.7142857142857143,
+          "native": 0.9473684210526315,
+          "pali": 0.34615384615384615,
+          "sanskrit": 0.45454545454545453
+        },
+        "lengthMatched": {
+          "effectiveBalancedRows": 10.0,
+          "supportRows": 90,
+          "balancedAccuracy": 0.5044542957042957
+        },
+        "lengthAndSyllableMatched": {
+          "effectiveBalancedRows": 10.0,
+          "supportRows": 49,
+          "balancedAccuracy": 0.31445887445887444
+        }
+      },
+      "written_coda": {
+        "features": 17,
+        "balancedAccuracy": 0.5398697793434637,
+        "accuracy": 0.44919786096256686,
+        "confusion": [
+          [
+            11,
+            7,
+            2,
+            1,
+            1
+          ],
+          [
+            5,
+            20,
+            1,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            17,
+            1,
+            0
+          ],
+          [
+            8,
+            16,
+            1,
+            11,
+            16
+          ],
+          [
+            9,
+            13,
+            4,
+            15,
+            25
+          ]
+        ],
+        "perClassRecall": {
+          "khmer": 0.5,
+          "modern": 0.7142857142857143,
+          "native": 0.8947368421052632,
+          "pali": 0.21153846153846154,
+          "sanskrit": 0.3787878787878788
+        },
+        "lengthMatched": {
+          "effectiveBalancedRows": 10.0,
+          "supportRows": 90,
+          "balancedAccuracy": 0.4143031968031968
+        },
+        "lengthAndSyllableMatched": {
+          "effectiveBalancedRows": 10.0,
+          "supportRows": 49,
+          "balancedAccuracy": 0.3557575757575758
+        }
+      },
+      "vowels": {
+        "features": 27,
+        "balancedAccuracy": 0.624991674991675,
+        "accuracy": 0.5508021390374331,
+        "confusion": [
+          [
+            12,
+            2,
+            5,
+            2,
+            1
+          ],
+          [
+            6,
+            19,
+            1,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            19,
+            0,
+            0
+          ],
+          [
+            2,
+            16,
+            6,
+            24,
+            4
+          ],
+          [
+            7,
+            9,
+            10,
+            11,
+            29
+          ]
+        ],
+        "perClassRecall": {
+          "khmer": 0.5454545454545454,
+          "modern": 0.6785714285714286,
+          "native": 1.0,
+          "pali": 0.46153846153846156,
+          "sanskrit": 0.4393939393939394
+        },
+        "lengthMatched": {
+          "effectiveBalancedRows": 10.0,
+          "supportRows": 90,
+          "balancedAccuracy": 0.5488105644355643
+        },
+        "lengthAndSyllableMatched": {
+          "effectiveBalancedRows": 10.0,
+          "supportRows": 49,
+          "balancedAccuracy": 0.3922077922077922
+        }
+      },
+      "tones_and_marks": {
+        "features": 13,
+        "balancedAccuracy": 0.5525439472807893,
+        "accuracy": 0.44919786096256686,
+        "confusion": [
+          [
+            12,
+            4,
+            3,
+            3,
+            0
+          ],
+          [
+            6,
+            18,
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            18,
+            0,
+            0
+          ],
+          [
+            15,
+            8,
+            3,
+            20,
+            6
+          ],
+          [
+            17,
+            4,
+            6,
+            23,
+            16
+          ]
+        ],
+        "perClassRecall": {
+          "khmer": 0.5454545454545454,
+          "modern": 0.6428571428571429,
+          "native": 0.9473684210526315,
+          "pali": 0.38461538461538464,
+          "sanskrit": 0.24242424242424243
+        },
+        "lengthMatched": {
+          "effectiveBalancedRows": 10.0,
+          "supportRows": 90,
+          "balancedAccuracy": 0.4205844155844155
+        },
+        "lengthAndSyllableMatched": {
+          "effectiveBalancedRows": 10.0,
+          "supportRows": 49,
+          "balancedAccuracy": 0.24363636363636365
+        }
+      },
+      "full": {
+        "features": 71,
+        "balancedAccuracy": 0.6568527963264805,
+        "accuracy": 0.6149732620320856,
+        "confusion": [
+          [
+            14,
+            1,
+            5,
+            1,
+            1
+          ],
+          [
+            3,
+            19,
+            2,
+            1,
+            3
+          ],
+          [
+            1,
+            0,
+            17,
+            1,
+            0
+          ],
+          [
+            6,
+            12,
+            2,
+            22,
+            10
+          ],
+          [
+            10,
+            9,
+            2,
+            2,
+            43
+          ]
+        ],
+        "perClassRecall": {
+          "khmer": 0.6363636363636364,
+          "modern": 0.6785714285714286,
+          "native": 0.8947368421052632,
+          "pali": 0.4230769230769231,
+          "sanskrit": 0.6515151515151515
+        },
+        "lengthMatched": {
+          "effectiveBalancedRows": 10.0,
+          "supportRows": 90,
+          "balancedAccuracy": 0.6227666083916084
+        },
+        "lengthAndSyllableMatched": {
+          "effectiveBalancedRows": 10.0,
+          "supportRows": 49,
+          "balancedAccuracy": 0.448073593073593
+        }
+      }
+    }
+  },
+  "meansByCoarseClass": {
+    "indic": {
+      "length": 5.045871559633028,
+      "syllableCount": 1.9908256880733946,
+      "rareConsonants": 0.481651376146789,
+      "indicSibilants": 0.19724770642201836,
+      "indicVowelsIndependent": 0.03669724770642202,
+      "rrPair": 0.0779816513761468,
+      "paliCompatiblePairs": 0.14220183486238533,
+      "crossVargaPairs": 0.16972477064220184,
+      "codaCanonical": 0.2798165137614679,
+      "codaAltK": 0.04128440366972477,
+      "codaAltT": 0.28440366972477066,
+      "codaAltP": 0.06422018348623854,
+      "codaAltN": 0.24770642201834864,
+      "codaWrittenJorNya": 0.05045871559633028,
+      "codaWrittenRorL": 0.22935779816513763,
+      "thaiTone1": 0.0,
+      "thaiTone2": 0.0,
+      "thaiTone34": 0.0,
+      "silentMark": 0.1651376146788991,
+      "shortMark": 0.0,
+      "vowelLeadMaiMuan": 0.0,
+      "vowelLeadMaiMalai": 0.027522935779816515,
+      "vowelAm": 0.0,
+      "shortWeakInitial": 0.18807339449541285,
+      "unknownSyllables": 0.009174311926605505
+    },
+    "khmer": {
+      "length": 4.816666666666666,
+      "syllableCount": 1.8333333333333333,
+      "rareConsonants": 0.06666666666666667,
+      "indicSibilants": 0.0,
+      "indicVowelsIndependent": 0.0,
+      "rrPair": 0.03333333333333333,
+      "paliCompatiblePairs": 0.016666666666666666,
+      "crossVargaPairs": 0.11666666666666667,
+      "codaCanonical": 0.65,
+      "codaAltK": 0.0,
+      "codaAltT": 0.08333333333333333,
+      "codaAltP": 0.0,
+      "codaAltN": 0.21666666666666667,
+      "codaWrittenJorNya": 0.13333333333333333,
+      "codaWrittenRorL": 0.15,
+      "thaiTone1": 0.0,
+      "thaiTone2": 0.0,
+      "thaiTone34": 0.0,
+      "silentMark": 0.0,
+      "shortMark": 0.05,
+      "vowelLeadMaiMuan": 0.0,
+      "vowelLeadMaiMalai": 0.016666666666666666,
+      "vowelAm": 0.2833333333333333,
+      "shortWeakInitial": 0.11666666666666667,
+      "unknownSyllables": 0.0
+    },
+    "modern": {
+      "length": 6.941860465116279,
+      "syllableCount": 2.441860465116279,
+      "rareConsonants": 0.03488372093023256,
+      "indicSibilants": 0.011627906976744186,
+      "indicVowelsIndependent": 0.0,
+      "rrPair": 0.0,
+      "paliCompatiblePairs": 0.11627906976744186,
+      "crossVargaPairs": 0.18604651162790697,
+      "codaCanonical": 0.7441860465116279,
+      "codaAltK": 0.011627906976744186,
+      "codaAltT": 0.12790697674418605,
+      "codaAltP": 0.05813953488372093,
+      "codaAltN": 0.046511627906976744,
+      "codaWrittenJorNya": 0.011627906976744186,
+      "codaWrittenRorL": 0.03488372093023256,
+      "thaiTone1": 0.12790697674418605,
+      "thaiTone2": 0.10465116279069768,
+      "thaiTone34": 0.011627906976744186,
+      "silentMark": 0.1744186046511628,
+      "shortMark": 0.09302325581395349,
+      "vowelLeadMaiMuan": 0.0,
+      "vowelLeadMaiMalai": 0.046511627906976744,
+      "vowelAm": 0.0,
+      "shortWeakInitial": 0.011627906976744186,
+      "unknownSyllables": 0.023255813953488372
+    },
+    "native": {
+      "length": 3.536363636363636,
+      "syllableCount": 1.1,
+      "rareConsonants": 0.06363636363636363,
+      "indicSibilants": 0.01818181818181818,
+      "indicVowelsIndependent": 0.0,
+      "rrPair": 0.0,
+      "paliCompatiblePairs": 0.01818181818181818,
+      "crossVargaPairs": 0.02727272727272727,
+      "codaCanonical": 0.6363636363636364,
+      "codaAltK": 0.0,
+      "codaAltT": 0.0,
+      "codaAltP": 0.0,
+      "codaAltN": 0.0,
+      "codaWrittenJorNya": 0.0,
+      "codaWrittenRorL": 0.0,
+      "thaiTone1": 0.18181818181818182,
+      "thaiTone2": 0.18181818181818182,
+      "thaiTone34": 0.0,
+      "silentMark": 0.0,
+      "shortMark": 0.02727272727272727,
+      "vowelLeadMaiMuan": 0.07272727272727272,
+      "vowelLeadMaiMalai": 0.03636363636363636,
+      "vowelAm": 0.02727272727272727,
+      "shortWeakInitial": 0.0,
+      "unknownSyllables": 0.0
+    }
+  },
+  "caveat": "Curated externally sourced example words may be selected for pedagogical cues, not representative class population. Family-grouped out-of-fold scores are illustrative, not proof of etymology or word boundary. No exact lexical identities used as inference features. No benchmark data/labels. Payank structural syllable parses may be wrong.",
+  "boundaryAuxiliaryRefit": {
+    "rows": 357,
+    "classCounts": {
+      "native": 58,
+      "indic": 183,
+      "khmer": 45,
+      "modern": 71
+    },
+    "excluded": {
+      "natural-exact-word": 94,
+      "reserved-signature": 23
+    },
+    "policy": "refit fixed model only for separate boundary diagnostic, no exact diagnostic words nor reserved target signatures"
+  }
+}

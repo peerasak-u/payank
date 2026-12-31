@@ -1,0 +1,43 @@
+{
+  "rows": 146,
+  "labelSplit": {
+    "khmer": {
+      "held": 22,
+      "train": 25,
+      "fit": 13
+    },
+    "modern": {
+      "fit": 12,
+      "held": 28,
+      "train": 46
+    }
+  },
+  "languageSplit": {
+    "chinese": {
+      "held": 9,
+      "train": 9
+    },
+    "english": {
+      "fit": 12,
+      "held": 12,
+      "train": 8
+    },
+    "french": {
+      "held": 7
+    },
+    "japanese": {
+      "train": 29
+    },
+    "khmer": {
+      "held": 22,
+      "train": 25,
+      "fit": 13
+    }
+  },
+  "sourceGroupCount": 11,
+  "families": 138,
+  "sourceGroupOverlapAcrossSplits": 0,
+  "familyOverlapAcrossSplits": 0,
+  "sha256": "24c7aa2ff93f3e5bd1487aa686f08237c73b580440aa6c4e0b57c1f05950c457",
+  "notes": "Removed one Khmer variant from a linked train/held document family; added eight ordinary English loan examples from independent MCU course to avoid entirely unseen English as modern held. Source group is exact document; ORST publisher appears in train Japanese and held French as distinct official documents. Language and domain shifts confound held scores."
+}

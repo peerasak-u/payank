@@ -1,0 +1,270 @@
+{
+  "winner": {
+    "kind": "base",
+    "index": 0,
+    "lambda": 0,
+    "fit": {
+      "n": 165,
+      "matched": 1261,
+      "pred": 1484,
+      "gold": 1387,
+      "exact": 95,
+      "changed": 0,
+      "micro": 0.8784395680947406,
+      "macro": 0.8822036448117633
+    },
+    "held": {
+      "n": 174,
+      "matched": 1488,
+      "pred": 1735,
+      "gold": 1629,
+      "exact": 105,
+      "changed": 0,
+      "micro": 0.8846611177170036,
+      "macro": 0.9050110346266989
+    }
+  },
+  "baseline": {
+    "kind": "base",
+    "index": 0,
+    "lambda": 0,
+    "fit": {
+      "n": 165,
+      "matched": 1261,
+      "pred": 1484,
+      "gold": 1387,
+      "exact": 95,
+      "changed": 0,
+      "micro": 0.8784395680947406,
+      "macro": 0.8822036448117633
+    },
+    "held": {
+      "n": 174,
+      "matched": 1488,
+      "pred": 1735,
+      "gold": 1629,
+      "exact": 105,
+      "changed": 0,
+      "micro": 0.8846611177170036,
+      "macro": 0.9050110346266989
+    }
+  },
+  "bestRawFit": {
+    "kind": "rawShape",
+    "index": 0,
+    "lambda": 0.2,
+    "fit": {
+      "n": 165,
+      "matched": 1256,
+      "pred": 1481,
+      "gold": 1387,
+      "exact": 93,
+      "changed": 19,
+      "micro": 0.8758716875871687,
+      "macro": 0.880700651857231
+    },
+    "held": {
+      "n": 174,
+      "matched": 1483,
+      "pred": 1754,
+      "gold": 1629,
+      "exact": 107,
+      "changed": 30,
+      "micro": 0.8767366242979604,
+      "macro": 0.899210654875902
+    }
+  },
+  "bestTypeFit": {
+    "kind": "rawPlusType",
+    "index": 1,
+    "lambda": 0.025,
+    "fit": {
+      "n": 165,
+      "matched": 1256,
+      "pred": 1483,
+      "gold": 1387,
+      "exact": 93,
+      "changed": 5,
+      "micro": 0.8752613240418119,
+      "macro": 0.878561370598816
+    },
+    "held": {
+      "n": 174,
+      "matched": 1488,
+      "pred": 1742,
+      "gold": 1629,
+      "exact": 106,
+      "changed": 7,
+      "micro": 0.8828240878077722,
+      "macro": 0.9046814513618067
+    }
+  },
+  "allFit": [
+    {
+      "kind": "base",
+      "index": 0,
+      "lambda": 0,
+      "fit": {
+        "n": 165,
+        "matched": 1261,
+        "pred": 1484,
+        "gold": 1387,
+        "exact": 95,
+        "changed": 0,
+        "micro": 0.8784395680947406,
+        "macro": 0.8822036448117633
+      }
+    },
+    {
+      "kind": "rawShape",
+      "index": 0,
+      "lambda": 0.2,
+      "fit": {
+        "n": 165,
+        "matched": 1256,
+        "pred": 1481,
+        "gold": 1387,
+        "exact": 93,
+        "changed": 19,
+        "micro": 0.8758716875871687,
+        "macro": 0.880700651857231
+      }
+    },
+    {
+      "kind": "rawShape",
+      "index": 0,
+      "lambda": 0.025,
+      "fit": {
+        "n": 165,
+        "matched": 1257,
+        "pred": 1480,
+        "gold": 1387,
+        "exact": 95,
+        "changed": 8,
+        "micro": 0.8768747820020928,
+        "macro": 0.8803317002214468
+      }
+    },
+    {
+      "kind": "rawShape",
+      "index": 0,
+      "lambda": 0.05,
+      "fit": {
+        "n": 165,
+        "matched": 1257,
+        "pred": 1480,
+        "gold": 1387,
+        "exact": 95,
+        "changed": 8,
+        "micro": 0.8768747820020928,
+        "macro": 0.8803317002214468
+      }
+    },
+    {
+      "kind": "rawShape",
+      "index": 0,
+      "lambda": 0.1,
+      "fit": {
+        "n": 165,
+        "matched": 1255,
+        "pred": 1479,
+        "gold": 1387,
+        "exact": 92,
+        "changed": 16,
+        "micro": 0.875785066294487,
+        "macro": 0.8801852550331236
+      }
+    },
+    {
+      "kind": "rawPlusType",
+      "index": 1,
+      "lambda": 0.025,
+      "fit": {
+        "n": 165,
+        "matched": 1256,
+        "pred": 1483,
+        "gold": 1387,
+        "exact": 93,
+        "changed": 5,
+        "micro": 0.8752613240418119,
+        "macro": 0.878561370598816
+      }
+    },
+    {
+      "kind": "rawPlusType",
+      "index": 1,
+      "lambda": 0.1,
+      "fit": {
+        "n": 165,
+        "matched": 1253,
+        "pred": 1493,
+        "gold": 1387,
+        "exact": 90,
+        "changed": 16,
+        "micro": 0.8701388888888889,
+        "macro": 0.873364877245586
+      }
+    },
+    {
+      "kind": "rawPlusType",
+      "index": 1,
+      "lambda": 0.05,
+      "fit": {
+        "n": 165,
+        "matched": 1251,
+        "pred": 1487,
+        "gold": 1387,
+        "exact": 91,
+        "changed": 12,
+        "micro": 0.8705636743215032,
+        "macro": 0.8731846871246849
+      }
+    },
+    {
+      "kind": "rawShape",
+      "index": 0,
+      "lambda": 0.4,
+      "fit": {
+        "n": 165,
+        "matched": 1244,
+        "pred": 1489,
+        "gold": 1387,
+        "exact": 88,
+        "changed": 42,
+        "micro": 0.8650904033379694,
+        "macro": 0.8693094725666557
+      }
+    },
+    {
+      "kind": "rawPlusType",
+      "index": 1,
+      "lambda": 0.2,
+      "fit": {
+        "n": 165,
+        "matched": 1251,
+        "pred": 1507,
+        "gold": 1387,
+        "exact": 87,
+        "changed": 30,
+        "micro": 0.8645473393227368,
+        "macro": 0.868933835857014
+      }
+    },
+    {
+      "kind": "rawPlusType",
+      "index": 1,
+      "lambda": 0.4,
+      "fit": {
+        "n": 165,
+        "matched": 1229,
+        "pred": 1529,
+        "gold": 1387,
+        "exact": 78,
+        "changed": 48,
+        "micro": 0.8429355281207133,
+        "macro": 0.8473044153397267
+      }
+    }
+  ],
+  "scope": "Frozen T25 boundary margins + fixed isolated shape scorer, candidate DP, fit-only selected lambda, 165 fit/174 held. No benchmark. Geometry candidate score prior, not full deployable speed optimization."
+}
