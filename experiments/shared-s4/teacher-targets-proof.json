@@ -1,0 +1,8 @@
+{
+  "teacherFinalCheckpointSha": "74e288a0050854423bae4a3598a5d0169cf7fae68d1a0e72a736864e61aeff2a",
+  "teacherBestWeightsSha": "79c5a870dc070dc078c04569feb4a5d20c59c304202b319ce99950636505875b",
+  "teacherBestEpoch": 6,
+  "targetSha": "ced4e390e8e4710a64992384ac2a4fcd8698ed11ca925016175e1e9c9b679846",
+  "studentTrainSha": "62748ff8c3b8300f15217343b3afc769a79c238b97af09a179e9bc12349a87bf",
+  "studentRunsSha": "e734a65cdf614f3749787430084d38539291e65af9b92f77f2fa40354670a910"
+}
