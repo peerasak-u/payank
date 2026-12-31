@@ -1,0 +1,35 @@
+{
+  "note": "50 original held-out synthetic diagnostics; approximate assistant labels, not official; no use for training or selection",
+  "results": [
+    {
+      "model": "s3/package",
+      "wordF1": 78.16666666666666,
+      "exact": 7,
+      "n": 50
+    },
+    {
+      "model": "s4/package",
+      "wordF1": 81.19800332778702,
+      "exact": 13,
+      "n": 50
+    },
+    {
+      "model": "s5/package",
+      "wordF1": 81.5126050420168,
+      "exact": 10,
+      "n": 50
+    },
+    {
+      "model": "s6/package",
+      "wordF1": 80,
+      "exact": 15,
+      "n": 50
+    },
+    {
+      "model": "v39-f32",
+      "wordF1": 82.53706754530478,
+      "exact": 13,
+      "n": 50
+    }
+  ]
+}
