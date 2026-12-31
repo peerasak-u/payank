@@ -1,0 +1,59 @@
+{
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "visibleLogicalCPUs": 9,
+  "node": "v24.24.0",
+  "method": "single-process actual tokenize(); fixed independent clean dev text lengths, warmup 20, 3 repetitions, no official data; host scheduling may affect p95",
+  "models": [
+    {
+      "dir": "wordseg-v36/work",
+      "id": "v36-v9cascade-q4-v16-q4",
+      "rawBytes": 1396843,
+      "groups": [
+        {
+          "lengthRange": [
+            1,
+            40
+          ],
+          "examples": 50,
+          "medianChars": 34,
+          "p50Ms": 32.113940000000184,
+          "p95Ms": 45.157109999999875,
+          "charsPerSecond": 1057.8308765875975
+        },
+        {
+          "lengthRange": [
+            41,
+            80
+          ],
+          "examples": 50,
+          "medianChars": 48,
+          "p50Ms": 42.64847099999952,
+          "p95Ms": 63.094834000001356,
+          "charsPerSecond": 1120.7399130117747
+        },
+        {
+          "lengthRange": [
+            81,
+            160
+          ],
+          "examples": 50,
+          "medianChars": 100,
+          "p50Ms": 102.5443090000008,
+          "p95Ms": 143.45243599999958,
+          "charsPerSecond": 980.4988557642604
+        },
+        {
+          "lengthRange": [
+            161,
+            1000
+          ],
+          "examples": 25,
+          "medianChars": 180,
+          "p50Ms": 181.499275999995,
+          "p95Ms": 264.5660710000011,
+          "charsPerSecond": 966.244347181592
+        }
+      ]
+    }
+  ]
+}
