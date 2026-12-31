@@ -1,0 +1,13 @@
+{
+  "baseTrainSha": "62748ff8c3b8300f15217343b3afc769a79c238b97af09a179e9bc12349a87bf",
+  "correctedBaseSha": "3d8b6e13a4afb49a1ed8343b0712f1e5bf3f132ea76f48f9dbc4ae6b5a51321c",
+  "manualCutsSha": "262d94326ebb1c9827c32e2913d1a787a50a950fb6ee3ce9c533a4f6a8cb68cd",
+  "curatedTrainSha": "915b30c78c687970a23722876a7549f7136634eb370a1876b7a374ff90b4cc87",
+  "curatedDiagnosticSha": "ac172aac62562896948840600358a15aab74b04cbf4716fc63d5144db690089f",
+  "trainSha": "28e5ae40a637abafd186cb39cde4e7431adcb8580bf1c53a6226e1dad7f13882",
+  "devSha": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+  "rows": 140178,
+  "reviewedAndCurated": 168,
+  "diagnosticRows": 50,
+  "orthographicIllegalCuts": 0
+}
