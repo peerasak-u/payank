@@ -1,0 +1,87 @@
+{
+  "teacherModels": [
+    {
+      "id": "t1",
+      "weight": 0.5,
+      "bestSha": "79c5a870dc070dc078c04569feb4a5d20c59c304202b319ce99950636505875b",
+      "doneSha": "14ea328c0c9b9b90ead62b1b4a25285d72fe3886fff78abb8d40bd5635f2f94a",
+      "rawLogitSha": "0a4267066fe9da1392ea066716274e399a45ef77bdf9cb4020771b968c1295e3"
+    },
+    {
+      "id": "t2-clean",
+      "weight": 0.5,
+      "bestSha": "897c4accb4dcd34f8b1e2955dd27b1a00bde488095736b89208be73677c43033",
+      "doneSha": "b16a3f55f8c0680aca712180d087b15720fc554dcb8180065227ec7ac715cdbf",
+      "rawLogitSha": "0a654b3e7aae236fbc1ff36082c022ef326fb922ba36256c469f0ec146adef2f"
+    }
+  ],
+  "teacherTrainSha": "mixed-independent",
+  "studentTrainSha": "f095accadfcd3feb8e050d43be2c81fcad5c351cb4a63c719835ae77b429a36f",
+  "studentRunsSha": "c9c685f5ddaffa4264bce64d73f8f6660e3348eeb41e250f5d8a54439957ee2e",
+  "sourceTeacherTrainSha": "fac4294ff6c4846f0145dd340d4a2d20e331f2614beb8d7777c678a420951758",
+  "sourceTeacherRunsSha": "1338e9e2d36db2f4cd42bdf5e7f49249db4a5018f50a4f38af55f1154fa4c857",
+  "targetSha": "653c923f09be4dc00305522168d075b45d87650cb1ddbabed2007e1aaa89ba52",
+  "shape": [
+    727298,
+    12
+  ],
+  "selection": {
+    "family": "mix-boundary",
+    "wT1": 0.5,
+    "alpha": 0.0,
+    "edgeThreshold": 0.0,
+    "temperature": 1.0,
+    "config": 3,
+    "marginalThreshold": 0.5,
+    "fit": {
+      "familyMacro": 83.93842377111868,
+      "micro": 82.71954674220963,
+      "exact": 38,
+      "n": 90,
+      "sources": {
+        "talpco-weakword": {
+          "f1": 84.0,
+          "n": 23
+        },
+        "syntheticNER": {
+          "f1": 81.17647058823529,
+          "n": 23
+        },
+        "tatoeba": {
+          "f1": 91.28919860627178,
+          "n": 23
+        },
+        "wiki": {
+          "f1": 79.28802588996764,
+          "n": 21
+        }
+      }
+    }
+  },
+  "freezeSha": "7f40456737e251690b71f005f111a839462729e8ef83b659a1e13f0936c59e2e",
+  "cleanDevSha": "920139395a6b53b07f4b553479d0e9dd0287fac7a6876ab33227664cb36612f6",
+  "rows": 35911,
+  "runs": 96470,
+  "teacherCharCount": 2161353,
+  "qualityReviewedRuns": 864,
+  "windows": {
+    "mixed": 95198,
+    "newReviewedHard": 240,
+    "existingReviewedHard": 624,
+    "curatedHard": 408
+  },
+  "correctedOffsets": {
+    "hardWindowLabelChanges": 340,
+    "verifiedOffsets": 6558,
+    "changedCuts": 0,
+    "newVerifiedOffsets": 0,
+    "allDifferentFloat16Values": 23278
+  },
+  "note": "T10 relabel adaptation of immutable T9 train-only fresh T1+T2 .5/.5-.5 mixture. Exact row/run/window and byte-identical x/local features; all quality-reviewed and curated windows hard \u00b16; every T9\u2192T10 changed or explicitly verified cut hard \u00b16. Other logits bit preserved. No official or hidden reserve.",
+  "parentTargetSha": "2e580a4c9627946b1fe4c69989136c4da07feaf0dab3d2f6b0fc9fe57877ef65",
+  "parentStudentTrainSha": "c64e2f88dd8bd2a1098b8bf3e8c4caa34bcebd7d11eed22b10832dee3417240e",
+  "parentStudentRunsSha": "658c0c2a61f0a127310975e9d494ba9e7d39253e01a03e1459432bbb0d05073b",
+  "qualityReviewedRows": 440,
+  "previousQualityReviewedRuns": 624,
+  "newQualityReviewedRuns": 240
+}

@@ -1,0 +1,2 @@
+
+Actual canonical split clarification: first SHA256 **byte** parity. Initial training diagnostics used historical first-eight-hex parity; no model selection or hyperparameter adjustments from diagnostics (all eight epochs fixed before training). Initial JS calibration stopped on split-size assertion before scoring. Root confirmed first-byte split, then the two frozen weight hashes were verified and canonical full-text calibration and held scoring run once. See manifest and report.

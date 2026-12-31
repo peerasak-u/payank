@@ -1,0 +1,127 @@
+{
+  "decision": "retain hard; no promotion of pseudo treatment",
+  "files": {
+    "weights.bin": {
+      "bytes": 1048576,
+      "sha256": "18bca9ce76e7e928a49777d0b7c4781e24c2551601ffeb62e65b87cde5565528"
+    },
+    "result.json": {
+      "bytes": 697,
+      "sha256": "d952f0525d5780b2ac6d1ff6dc72c09b7f24043390e0d8993c8cc9e659b3f6bf"
+    },
+    "runtime.mjs": {
+      "bytes": 2443,
+      "sha256": "109d0ccc7bddc8b286d642afdd81e5999897976c8aff1f22f42f810777f6c52b"
+    },
+    "features.mjs": {
+      "bytes": 2135,
+      "sha256": "c87eb3c5e181d68d19535a7c47ca64d716594e037100c2386eae33c848d1915f"
+    },
+    "rules.mjs": {
+      "bytes": 2017,
+      "sha256": "b2ea7d465a17cfff1fd3071d8d0b684ee1874602fdf48eba035b831f26becc8c"
+    },
+    "syllable-features.mjs": {
+      "bytes": 1435,
+      "sha256": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6"
+    },
+    "payank/dist/context.js": {
+      "bytes": 2893,
+      "sha256": "3b53ffa01f7a68db925e7e143bbaaa0cb884cc47e6966326f8aa206bb0d9f030"
+    },
+    "payank/dist/index.js": {
+      "bytes": 7058,
+      "sha256": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46"
+    },
+    "payank/dist/lexicon.js": {
+      "bytes": 1236,
+      "sha256": "0a78afc259d6a4d4811b845027f71ad5a79d22f0962d4a54600520bd516cf9f6"
+    },
+    "payank/dist/phonology.js": {
+      "bytes": 8545,
+      "sha256": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4"
+    }
+  },
+  "fitHeldSplit": "first SHA256 byte parity: even165/odd174",
+  "splitMismatchNote": "Initial Python epoch diagnostic used first 8 hex parity from historical grouping, not current canonical first byte. No epoch or hyperparameter selection: both fixed 8, models frozen before corrected final calibration. Initial JS failed assertion before scoring. Root confirmed first byte, canonical calibration and held performed once. No model weights adjusted.",
+  "trainingInputs": {
+    "active": 1391380,
+    "balancedMass": 627208.5,
+    "perSource": {
+      "authored-contrast-v8": {
+        "active": 500,
+        "balancedMassFraction": 0.0029254232067614794
+      },
+      "authored-multiregister-v8": {
+        "active": 51246,
+        "balancedMassFraction": 0.033919185400009155
+      },
+      "authored-t4-curated": {
+        "active": 3470,
+        "balancedMassFraction": 0.01578902266919613
+      },
+      "authored-t5-curated": {
+        "active": 6334,
+        "balancedMassFraction": 0.02920990251004696
+      },
+      "authored-t7-curated": {
+        "active": 4096,
+        "balancedMassFraction": 0.023489350453019142
+      },
+      "authored-v2": {
+        "active": 99,
+        "balancedMassFraction": 0.0006968646193854511
+      },
+      "authored-v3": {
+        "active": 145,
+        "balancedMassFraction": 0.0010206601582467556
+      },
+      "dual-original": {
+        "active": 136,
+        "balancedMassFraction": 0.0009573088609613478
+      },
+      "syntheticNER": {
+        "active": 144362,
+        "balancedMassFraction": 0.11937213689088821
+      },
+      "talpco-weakword": {
+        "active": 22441,
+        "balancedMassFraction": 0.024344971403479576
+      },
+      "tatoeba": {
+        "active": 60879,
+        "balancedMassFraction": 0.04485723748803139
+      },
+      "wiki": {
+        "active": 1097672,
+        "balancedMassFraction": 0.7034178972244263
+      }
+    },
+    "pseudoAdmitted": 212825,
+    "pseudoOptimizerSubsteps": 425650,
+    "pseudoMass": 63847.5,
+    "pseudoMassRelativeToReal": 0.10179629176855087,
+    "pseudoPairCap": 0.3,
+    "positiveGate": 36557,
+    "negativeGate": 176268,
+    "hardTrainSha": "8b1d4a13d69c6d6037c4ac7d74d5b315730f565f48184febd683fd7281ee7a95",
+    "expandedDevSha": "e2feb2a9cc494a05fb28f02f6bd91c7ae1fc702dd375b7600db348cc457029d0",
+    "pseudoManifestSha": "211e3829d8bc6d3a8c0d20d7ecb69f765afaf102c1a3d83ce4786b07b1ac6bb8",
+    "epochs": 8,
+    "seed": 20270123,
+    "softBCE": "weighted complementary labels, no hard pseudo targets"
+  },
+  "frozenModelHashes": {
+    "hard.bin": "18bca9ce76e7e928a49777d0b7c4781e24c2551601ffeb62e65b87cde5565528",
+    "pseudo.bin": "3558328a7bd617d752067c91c7e7f1d988978d95a0985d212e42745739292570",
+    "hard.json": "bea56ca468c4964bacd3766f6a291c402f927e6108435686fd807fec98371e6d",
+    "pseudo.json": "799c246e6b87d1471e8f6d122e3b988ffb5dd8e7f983d9461d56ef9da453cb80",
+    "models-precalibration.sha256": "932cad93f33c8fb5c384c8cf43e8cc9ebec7d9069a31132e7ab745d10e96a1cd",
+    "calibration.json": "ac5993ef64ede586d5370e891470eb362952aed23a9ae1a0ed157709a8ed8446",
+    "report.json": "162350f98e91d002b44002f64f5d7783f80203fe7e04c850808cfb2c52664155",
+    "train.py": "592d4495fccddb828c79939c96da414b8cb22ceececfb948317a6069d0b4cc59",
+    "calibrate-first-byte.mjs": "238ff2f264cfab977fda4d86299a336eabef040c507c10799d31595f5dea589f",
+    "PROTOCOL.md": "96de559fca6fc4d84f412bd8e834d23f252eb11bb727395cb8f4e754002d6a57"
+  },
+  "rawDeploymentBytes": 1077035
+}

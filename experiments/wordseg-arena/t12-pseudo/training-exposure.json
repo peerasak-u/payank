@@ -1,0 +1,67 @@
+{
+  "active": 1391380,
+  "balancedMass": 627208.5,
+  "perSource": {
+    "authored-contrast-v8": {
+      "active": 500,
+      "balancedMassFraction": 0.0029254232067614794
+    },
+    "authored-multiregister-v8": {
+      "active": 51246,
+      "balancedMassFraction": 0.033919185400009155
+    },
+    "authored-t4-curated": {
+      "active": 3470,
+      "balancedMassFraction": 0.01578902266919613
+    },
+    "authored-t5-curated": {
+      "active": 6334,
+      "balancedMassFraction": 0.02920990251004696
+    },
+    "authored-t7-curated": {
+      "active": 4096,
+      "balancedMassFraction": 0.023489350453019142
+    },
+    "authored-v2": {
+      "active": 99,
+      "balancedMassFraction": 0.0006968646193854511
+    },
+    "authored-v3": {
+      "active": 145,
+      "balancedMassFraction": 0.0010206601582467556
+    },
+    "dual-original": {
+      "active": 136,
+      "balancedMassFraction": 0.0009573088609613478
+    },
+    "syntheticNER": {
+      "active": 144362,
+      "balancedMassFraction": 0.11937213689088821
+    },
+    "talpco-weakword": {
+      "active": 22441,
+      "balancedMassFraction": 0.024344971403479576
+    },
+    "tatoeba": {
+      "active": 60879,
+      "balancedMassFraction": 0.04485723748803139
+    },
+    "wiki": {
+      "active": 1097672,
+      "balancedMassFraction": 0.7034178972244263
+    }
+  },
+  "pseudoAdmitted": 212825,
+  "pseudoOptimizerSubsteps": 425650,
+  "pseudoMass": 63847.5,
+  "pseudoMassRelativeToReal": 0.10179629176855087,
+  "pseudoPairCap": 0.3,
+  "positiveGate": 36557,
+  "negativeGate": 176268,
+  "hardTrainSha": "8b1d4a13d69c6d6037c4ac7d74d5b315730f565f48184febd683fd7281ee7a95",
+  "expandedDevSha": "e2feb2a9cc494a05fb28f02f6bd91c7ae1fc702dd375b7600db348cc457029d0",
+  "pseudoManifestSha": "211e3829d8bc6d3a8c0d20d7ecb69f765afaf102c1a3d83ce4786b07b1ac6bb8",
+  "epochs": 8,
+  "seed": 20270123,
+  "softBCE": "weighted complementary labels, no hard pseudo targets"
+}

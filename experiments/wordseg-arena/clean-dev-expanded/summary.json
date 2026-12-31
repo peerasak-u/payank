@@ -1,0 +1,16 @@
+{
+  "oldRows": 193,
+  "newAccepted": 146,
+  "newRejectedIllegal": 0,
+  "newBySource": {
+    "talpco-weakword": 57,
+    "tatoeba": 54,
+    "wiki": 35
+  },
+  "totalRows": 339,
+  "sourceSha256": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+  "goldSha256": "e2feb2a9cc494a05fb28f02f6bd91c7ae1fc702dd375b7600db348cc457029d0",
+  "manifestSha256": "a98cb6b42192fa6aab2ab570e2bdd0cccb07575eb8051810d1c4a39c353d5798",
+  "fit": 165,
+  "notes": "Blind independent validation at source-macro level; no official/evaluation output access. Train-only sources untouched; expanded set for future fit calibration only."
+}

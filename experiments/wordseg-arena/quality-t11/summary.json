@@ -1,0 +1,39 @@
+{
+  "stats": {
+    "reviewedRows": 633,
+    "reviewedCutChanges": 1016,
+    "numericDateRepairs": 1045
+  },
+  "bySource": {
+    "dual-original": {},
+    "talpco-weakword": {
+      "reviewedRows": 36,
+      "reviewedCutChanges": 38
+    },
+    "syntheticNER": {
+      "reviewedRows": 157,
+      "reviewedCutChanges": 166
+    },
+    "tatoeba": {
+      "reviewedRows": 171,
+      "reviewedCutChanges": 127,
+      "numericDateRepairs": 2
+    },
+    "wiki": {
+      "numericDateRepairs": 1043,
+      "reviewedRows": 269,
+      "reviewedCutChanges": 685
+    },
+    "authored-v3": {},
+    "authored-v2": {},
+    "authored-multiregister-v8": {},
+    "authored-contrast-v8": {},
+    "authored-t4-curated": {},
+    "authored-t5-curated": {}
+  },
+  "rows": 35911,
+  "sha256": "146e870ffe6b1738a329439bdf1e51d7c3e0132ca554779f936352023f158742",
+  "baseSha256": "3e1ae34cca6ba40da19b2f553aa63f2f2a433f5f1f395625288d3c8816641b86",
+  "reviewSha256": "cbb8abd92795cc1d8dcb2d2d9c458c061aedeb03a039621adf0d8da41529199f",
+  "notes": "Reviewed exact UTF16 offsets and contextual \u0e27\u0e31\u0e19\u0e17\u0e35\u0e48 before numeral only. User corpus independent, no official test data. Raw review private."
+}

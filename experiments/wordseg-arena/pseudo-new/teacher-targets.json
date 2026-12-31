@@ -1,0 +1,45 @@
+{
+  "teacherModels": [
+    {
+      "id": "t1",
+      "weight": 0.5,
+      "bestSha": "79c5a870dc070dc078c04569feb4a5d20c59c304202b319ce99950636505875b",
+      "doneSha": "14ea328c0c9b9b90ead62b1b4a25285d72fe3886fff78abb8d40bd5635f2f94a",
+      "rawLogitSha": "b457aff2beb6f09fac139abf980ba06d049f08550d99fb0434cd39014d28b444"
+    },
+    {
+      "id": "t2-clean",
+      "weight": 0.5,
+      "bestSha": "897c4accb4dcd34f8b1e2955dd27b1a00bde488095736b89208be73677c43033",
+      "doneSha": "b16a3f55f8c0680aca712180d087b15720fc554dcb8180065227ec7ac715cdbf",
+      "rawLogitSha": "7c06fa322063d1be833e73fb2567ea0cea70dc23f2d4e0314b5583d9230c7190"
+    }
+  ],
+  "targetSha": "6f1e0915f93b0ae243f937198d91c7fc9a00ba09c710f380fde94e5bc83ac1a7",
+  "maskSha": "4c732aee1b4e1478bc15daf6c66b6d5baf7615ac338b193c2b7d587998ec596c",
+  "studentTrainSha": "7ac9935f1882b894b411a12368867caa3e4c373bb116aaea519e56d34ebb85e5",
+  "studentRunsSha": "d882dea965168c34e7f6dbaa023be5277a574285ecc7c545cb54ec9975cbed59",
+  "selectionSha": "87af755c92bf25d52e20669e6753cda4208050081b27a8d5821873657cd07381",
+  "preparedSha": "c56f1782cfe0071c3b0e357da355a87b452c3ccea4a11c094b03c2b4156a5fe7",
+  "shape": [
+    134280,
+    12
+  ],
+  "teacherMix": "0.5*T1+0.5*T2-0.5",
+  "gate": "legal&central&((T1>0.5 & T2>0 & mix>=6) OR (T1<=0.5 & T2<=0 & mix<=-3)); abstain else",
+  "fitCalibrationSha": "10feb883757db27e9b4bc58e7fa864700688f7af9821449b243caa758b81ce4c",
+  "cleanFitFreezeSha": "7f40456737e251690b71f005f111a839462729e8ef83b659a1e13f0936c59e2e",
+  "rows": 3582,
+  "runs": 18924,
+  "teacherCharCount": 398695,
+  "legalPositions": 261813,
+  "positiveGate": 36557,
+  "negativeGate": 176268,
+  "gateCoverage": 0.812889352323987,
+  "rowsWithGatedPositions": 3582,
+  "rowsWithPositiveGate": 3579,
+  "rowsWithNegativeGate": 3582,
+  "windowsWithAnyGate": 18520,
+  "spanLengthLoss": "disabled all sentinel255",
+  "gold": "absent; train.teacher-logits.f16 + train.mask.bin only; exact soft BCE at accepted positions, do not train hard BCE or span auxiliary on this pseudo data."
+}

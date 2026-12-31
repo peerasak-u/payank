@@ -1,0 +1,94 @@
+{
+  "active": 1391088,
+  "reviewed": 10443,
+  "weakEligible": 1314619,
+  "disagree": 13603,
+  "strongDisagree": 4944,
+  "relativeRemovedMass": 0.003879749681800604,
+  "perSource": {
+    "authored-contrast-v8": {
+      "active": 500,
+      "oldMassFraction": 0.001997083192691207,
+      "balancedMassFraction": 0.002938904333859682,
+      "confidenceMassFraction": 0.0029503509867936373,
+      "disagree": 0
+    },
+    "authored-multiregister-v8": {
+      "active": 51246,
+      "oldMassFraction": 0.033301521092653275,
+      "balancedMassFraction": 0.03391038998961449,
+      "confidenceMassFraction": 0.03404245898127556,
+      "disagree": 0
+    },
+    "authored-t4-curated": {
+      "active": 3470,
+      "oldMassFraction": 0.012128781527280807,
+      "balancedMassFraction": 0.01578492298722267,
+      "confidenceMassFraction": 0.01584639959037304,
+      "disagree": 0
+    },
+    "authored-t5-curated": {
+      "active": 6334,
+      "oldMassFraction": 0.026700446382164955,
+      "balancedMassFraction": 0.02920232154428959,
+      "confidenceMassFraction": 0.02931605651974678,
+      "disagree": 0
+    },
+    "authored-t7-curated": {
+      "active": 4096,
+      "oldMassFraction": 0.020161215215921402,
+      "balancedMassFraction": 0.023483257740736008,
+      "confidenceMassFraction": 0.023574726656079292,
+      "disagree": 0
+    },
+    "authored-v2": {
+      "active": 99,
+      "oldMassFraction": 0.00047572480980306864,
+      "balancedMassFraction": 0.0007000757614150643,
+      "confidenceMassFraction": 0.0007028022664599121,
+      "disagree": 0
+    },
+    "authored-v3": {
+      "active": 145,
+      "oldMassFraction": 0.0006967686931602657,
+      "balancedMassFraction": 0.0010253634536638856,
+      "confidenceMassFraction": 0.0010293570812791586,
+      "disagree": 0
+    },
+    "dual-original": {
+      "active": 136,
+      "oldMassFraction": 0.0006535209831781685,
+      "balancedMassFraction": 0.0009617202449589968,
+      "confidenceMassFraction": 0.0009654659079387784,
+      "disagree": 0
+    },
+    "syntheticNER": {
+      "active": 144362,
+      "oldMassFraction": 0.12223672866821289,
+      "balancedMassFraction": 0.1199222207069397,
+      "confidenceMassFraction": 0.11935261636972427,
+      "disagree": 3065
+    },
+    "talpco-weakword": {
+      "active": 22432,
+      "oldMassFraction": 0.020286520943045616,
+      "balancedMassFraction": 0.02411040849983692,
+      "confidenceMassFraction": 0.02419600635766983,
+      "disagree": 20
+    },
+    "tatoeba": {
+      "active": 60806,
+      "oldMassFraction": 0.04394203796982765,
+      "balancedMassFraction": 0.04412493482232094,
+      "confidenceMassFraction": 0.0442676916718483,
+      "disagree": 124
+    },
+    "wiki": {
+      "active": 1097462,
+      "oldMassFraction": 0.7174195647239685,
+      "balancedMassFraction": 0.7038354873657227,
+      "confidenceMassFraction": 0.7037560939788818,
+      "disagree": 10394
+    }
+  }
+}

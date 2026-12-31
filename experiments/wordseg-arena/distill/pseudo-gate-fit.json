@@ -1,0 +1,116 @@
+{
+  "note": "90 clean fit rows only. Confidence is calibrated to assistant-reviewed Thai legal cuts; this is not external generalization, nor an official test. Whole-row segmentation F1 can be lower than per-cut precision. Thresholds are exploratory; new pseudo corpus requires source disjointness and held-out quality checks.",
+  "nLegalFitCuts": 2440,
+  "grid": [
+    {
+      "minAbsMixedLogit": 0,
+      "selected": 2392,
+      "coverage": 0.980327868852459,
+      "precisionCut": 0.8795888399412628,
+      "precisionNoCut": 0.9953243717124488,
+      "cutN": 681,
+      "noCutN": 1711,
+      "precisionOverall": 0.9623745819397993
+    },
+    {
+      "minAbsMixedLogit": 1,
+      "selected": 2380,
+      "coverage": 0.9754098360655737,
+      "precisionCut": 0.8869047619047619,
+      "precisionNoCut": 0.9959016393442623,
+      "cutN": 672,
+      "noCutN": 1708,
+      "precisionOverall": 0.9651260504201681
+    },
+    {
+      "minAbsMixedLogit": 1.5,
+      "selected": 2365,
+      "coverage": 0.9692622950819673,
+      "precisionCut": 0.8897280966767371,
+      "precisionNoCut": 0.9958896065766295,
+      "cutN": 662,
+      "noCutN": 1703,
+      "precisionOverall": 0.9661733615221987
+    },
+    {
+      "minAbsMixedLogit": 2,
+      "selected": 2345,
+      "coverage": 0.9610655737704918,
+      "precisionCut": 0.890937019969278,
+      "precisionNoCut": 0.9964580873671782,
+      "cutN": 651,
+      "noCutN": 1694,
+      "precisionOverall": 0.9671641791044776
+    },
+    {
+      "minAbsMixedLogit": 2.5,
+      "selected": 2316,
+      "coverage": 0.9491803278688524,
+      "precisionCut": 0.9023622047244094,
+      "precisionNoCut": 0.9976204640095181,
+      "cutN": 635,
+      "noCutN": 1681,
+      "precisionOverall": 0.9715025906735751
+    },
+    {
+      "minAbsMixedLogit": 3,
+      "selected": 2283,
+      "coverage": 0.9356557377049181,
+      "precisionCut": 0.9121951219512195,
+      "precisionNoCut": 0.9982014388489209,
+      "cutN": 615,
+      "noCutN": 1668,
+      "precisionOverall": 0.9750328515111695
+    },
+    {
+      "minAbsMixedLogit": 4,
+      "selected": 2189,
+      "coverage": 0.8971311475409836,
+      "precisionCut": 0.9357798165137615,
+      "precisionNoCut": 0.9981751824817519,
+      "cutN": 545,
+      "noCutN": 1644,
+      "precisionOverall": 0.9826404751027866
+    },
+    {
+      "minAbsMixedLogit": 5,
+      "selected": 2054,
+      "coverage": 0.8418032786885246,
+      "precisionCut": 0.9504310344827587,
+      "precisionNoCut": 0.9987421383647799,
+      "cutN": 464,
+      "noCutN": 1590,
+      "precisionOverall": 0.9878286270691334
+    },
+    {
+      "minAbsMixedLogit": 6,
+      "selected": 1822,
+      "coverage": 0.7467213114754099,
+      "precisionCut": 0.9601139601139601,
+      "precisionNoCut": 1.0,
+      "cutN": 351,
+      "noCutN": 1471,
+      "precisionOverall": 0.9923161361141603
+    },
+    {
+      "minAbsMixedLogit": 7,
+      "selected": 1599,
+      "coverage": 0.655327868852459,
+      "precisionCut": 0.972,
+      "precisionNoCut": 1.0,
+      "cutN": 250,
+      "noCutN": 1349,
+      "precisionOverall": 0.9956222639149468
+    },
+    {
+      "minAbsMixedLogit": 8,
+      "selected": 1306,
+      "coverage": 0.5352459016393443,
+      "precisionCut": 0.9681528662420382,
+      "precisionNoCut": 1.0,
+      "cutN": 157,
+      "noCutN": 1149,
+      "precisionOverall": 0.9961715160796325
+    }
+  ]
+}

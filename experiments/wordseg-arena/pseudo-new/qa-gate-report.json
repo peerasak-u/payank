@@ -1,0 +1,16 @@
+{
+  "note": "Fresh wiki QA: 18 hash-selected held docs excluded entirely from pseudo training; 14 blind reviewed and 4 abstained ambiguous/incomplete. Neither threshold nor model selected on QA. Small assistant-reviewed sample, descriptive not external or official accuracy.",
+  "nReviewedRows": 14,
+  "nLegalCuts": 1028,
+  "positiveGate": 160,
+  "positiveCorrect": 154,
+  "positivePrecision": 0.9625,
+  "negativeGate": 653,
+  "negativeCorrect": 652,
+  "negativePrecision": 0.998468606431853,
+  "coverage": 0.7908560311284046,
+  "overallPrecision": 0.991389913899139,
+  "teacher1Sha": "79c5a870dc070dc078c04569feb4a5d20c59c304202b319ce99950636505875b",
+  "teacher2Sha": "897c4accb4dcd34f8b1e2955dd27b1a00bde488095736b89208be73677c43033",
+  "qaSha": "9e14ccdf5e47b856e623d21c3c83a696ad7ea624611b53c7be4d37ad29d3a25a"
+}

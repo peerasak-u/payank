@@ -1,0 +1,141 @@
+{
+  "baseSha256": "146e870ffe6b1738a329439bdf1e51d7c3e0132ca554779f936352023f158742",
+  "sha256": "8b1d4a13d69c6d6037c4ac7d74d5b315730f565f48184febd683fd7281ee7a95",
+  "rows": 35911,
+  "bytes": 17537821,
+  "proposals": 625,
+  "changedRows": 593,
+  "cutChanges": 745,
+  "candidateSha256": "8bee0f6759a02bd6ca651abaa64213e010ff1888dfe621210ee89867f74c33c4",
+  "rules": {
+    "national_team": {
+      "raw": 180,
+      "already": 15,
+      "eligible": 165,
+      "remove_cuts": 165,
+      "add_cuts": 0
+    },
+    "participate": {
+      "raw": 244,
+      "already": 43,
+      "eligible": 201,
+      "remove_cuts": 201,
+      "add_cuts": 0
+    },
+    "domain": {
+      "raw": 118,
+      "already": 4,
+      "eligible": 109,
+      "remove_cuts": 109,
+      "add_cuts": 109,
+      "unaligned": 4,
+      "reviewed_skip": 1
+    },
+    "travel": {
+      "raw": 51,
+      "already": 11,
+      "eligible": 38,
+      "remove_cuts": 38,
+      "add_cuts": 0,
+      "unaligned": 2
+    },
+    "recruit": {
+      "raw": 56,
+      "already": 33,
+      "eligible": 23,
+      "remove_cuts": 23,
+      "add_cuts": 0
+    },
+    "head_office": {
+      "raw": 19,
+      "eligible": 18,
+      "remove_cuts": 18,
+      "add_cuts": 0,
+      "already": 1
+    },
+    "income": {
+      "raw": 12,
+      "eligible": 9,
+      "remove_cuts": 9,
+      "add_cuts": 0,
+      "qa_abstain": 1,
+      "already": 2
+    },
+    "river": {
+      "raw": 108,
+      "already": 87,
+      "eligible": 21,
+      "remove_cuts": 21,
+      "add_cuts": 0
+    },
+    "rail": {
+      "raw": 155,
+      "already": 146,
+      "eligible": 8,
+      "remove_cuts": 8,
+      "add_cuts": 0,
+      "unaligned": 1
+    },
+    "rail_electric": {
+      "raw": 21,
+      "already": 20,
+      "eligible": 1,
+      "remove_cuts": 2,
+      "add_cuts": 0
+    },
+    "number_marker": {
+      "raw": 55,
+      "already": 41,
+      "eligible": 14,
+      "remove_cuts": 14,
+      "add_cuts": 0
+    },
+    "launch_official": {
+      "raw": 5,
+      "eligible": 5,
+      "remove_cuts": 10,
+      "add_cuts": 5
+    },
+    "mobile_phone": {
+      "raw": 9,
+      "eligible": 8,
+      "remove_cuts": 8,
+      "add_cuts": 0,
+      "already": 1
+    },
+    "since_time": {
+      "raw": 216,
+      "already": 209,
+      "eligible": 5,
+      "remove_cuts": 5,
+      "add_cuts": 0,
+      "unaligned": 2
+    }
+  },
+  "bySource": {
+    "talpco-weakword": {
+      "eligible": 1,
+      "cut_changes": 1
+    },
+    "syntheticNER": {
+      "eligible": 25,
+      "cut_changes": 25
+    },
+    "tatoeba": {
+      "eligible": 2,
+      "cut_changes": 3
+    },
+    "wiki": {
+      "eligible": 597,
+      "cut_changes": 716
+    }
+  },
+  "blindQaApproved": true,
+  "excluded": [
+    "causative",
+    "next_enum",
+    "aux_receive",
+    "income rule on typo row15636"
+  ],
+  "notes": "A5 context guards, B blind independent QA. Train-only. Exact outer alignment, no qualityReviewed edits, no verifiedCuts changes except adding newly verified offsets. Overlaps abstained. No model outputs/official/hidden data used."
+}

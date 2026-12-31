@@ -1,0 +1,50 @@
+{
+  "id": "arena-t9-balanced",
+  "selection": "Fresh objective-only C2 active-boundary source balance; three arms, independent clean fit, one held diagnostic after freeze; no official training or tuning",
+  "files": {
+    "node-loader.mjs": "eb391ba842dd0de1a0bc697e46358607da4777b3fc61d8e85d768a42514592bd",
+    "weights.bin": "322cb256851a76b049e6653f64dd6f0707e5d301573190beed0bd16b77d672dd",
+    "syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+    "runtime.mjs": "109d0ccc7bddc8b286d642afdd81e5999897976c8aff1f22f42f810777f6c52b",
+    "rules.mjs": "b2ea7d465a17cfff1fd3071d8d0b684ee1874602fdf48eba035b831f26becc8c",
+    "result.json": "92dbb5343f8dbe41db3f134312f3970fc26033fe98b7c36467eacabb096d6b8a",
+    "features.mjs": "c87eb3c5e181d68d19535a7c47ca64d716594e037100c2386eae33c848d1915f",
+    "payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+    "payank/dist/lexicon.js": "0a78afc259d6a4d4811b845027f71ad5a79d22f0962d4a54600520bd516cf9f6",
+    "payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+    "payank/dist/context.js": "3b53ffa01f7a68db925e7e143bbaaa0cb884cc47e6966326f8aa206bb0d9f030"
+  },
+  "rawBytes": 1077082,
+  "trainSha256": "c64e2f88dd8bd2a1098b8bf3e8c4caa34bcebd7d11eed22b10832dee3417240e",
+  "devSha256": "920139395a6b53b07f4b553479d0e9dd0287fac7a6876ab33227664cb36612f6",
+  "dev": {
+    "f1": 0.8609248118838435,
+    "micro": 0.8506385341476957,
+    "threshold": 0.75,
+    "sources": {
+      "talpco-weakword": 0.8947368421052632,
+      "syntheticNER": 0.8275862068965517,
+      "tatoeba": 0.8888888888888888,
+      "wiki": 0.8324873096446701
+    },
+    "epoch": 8,
+    "scale": 0.008234047514247143,
+    "bias": -0.02909000590443611,
+    "bytes": 1048576,
+    "arm": "balanced",
+    "fit": {
+      "arm": "balanced",
+      "threshold": 0.75,
+      "macro": 0.8602200771284316,
+      "micro": 0.8474923234390993,
+      "n": 98,
+      "exact": 38,
+      "by": {
+        "talpco-weakword": 0.8961038961038961,
+        "syntheticNER": 0.8183079056865464,
+        "tatoeba": 0.8888888888888888,
+        "wiki": 0.8375796178343949
+      }
+    }
+  }
+}
