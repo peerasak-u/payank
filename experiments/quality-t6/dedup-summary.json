@@ -1,0 +1,15 @@
+{
+  "wikiRows": 23952,
+  "comparedPairs": 15790,
+  "familyStats": {
+    "duplicateFamilies": 154,
+    "candidateRows": 561,
+    "largestFamily": 54
+  },
+  "quarantinedNearDuplicates": 250,
+  "allRowsBefore": 36049,
+  "allRowsAfter": 35799,
+  "trainSha256": "3e1ae34cca6ba40da19b2f553aa63f2f2a433f5f1f395625288d3c8816641b86",
+  "baseSha256": "4da413b1f8430552a0db7f2ebf9ecb64508a76e11f24198313912c9466ad79b2",
+  "note": "Number/weekday normalization plus minhash candidate search; every dropped row is directly >=0.88 character 5-gram Jaccard or exact normalized duplicate with two kept rows. No benchmark data."
+}

@@ -1,0 +1,46 @@
+{
+  "sources": {
+    "talpco-weakword": {
+      "reviewed": 1,
+      "weakTP": 5,
+      "weakPred": 5,
+      "weakGold": 5,
+      "teacherTP": 3,
+      "teacherPred": 4,
+      "teacherGold": 5,
+      "accepted": 1,
+      "corrected": 0,
+      "weakF1": 100.0,
+      "teacherF1": 66.66666666666667
+    },
+    "tatoeba": {
+      "reviewed": 20,
+      "weakTP": 106,
+      "weakPred": 139,
+      "weakGold": 127,
+      "teacherTP": 103,
+      "teacherPred": 130,
+      "teacherGold": 127,
+      "accepted": 18,
+      "corrected": 11,
+      "uncertainOrTypo": 2,
+      "weakF1": 79.69924812030075,
+      "teacherF1": 80.1556420233463
+    },
+    "wiki": {
+      "reviewed": 20,
+      "weakTP": 29,
+      "weakPred": 74,
+      "weakGold": 54,
+      "teacherTP": 42,
+      "teacherPred": 70,
+      "teacherGold": 54,
+      "accepted": 9,
+      "corrected": 9,
+      "uncertainOrTypo": 11,
+      "weakF1": 45.3125,
+      "teacherF1": 67.74193548387096
+    }
+  },
+  "note": "Independent T5 train-only T1 disagreement active review, biased hard-case sample, not representative or human gold. Excluded uncertain/typo examples from corrections."
+}
