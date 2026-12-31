@@ -1,0 +1,8 @@
+{
+  "rows": 36219,
+  "sha256": "5d5a9d74c6197bb1cfde5bc8c2dc53585ce27134626a318096944144dc19305e",
+  "baseSha": "680234cffa638660a7cada0cfe2b0d48ed59a44dc8b87a7c1b4aa839650216dc",
+  "reserveSourceRowsRemoved": 352,
+  "newConversationGold": 200,
+  "note": "Control for repair experiment: same permanent source-doc reserve exclusions and fresh conversational hard gold; all other original T15 fragments retained."
+}

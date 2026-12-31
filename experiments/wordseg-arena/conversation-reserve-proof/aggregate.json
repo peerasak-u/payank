@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 1,
+  "note": "Saved from completed read-only diagnostic; no inference rerun. No raw text, row IDs, predictions, per-row hashes, official data or Wiki reserve. No model/threshold selection, tuning, or training based on this diagnostic.",
+  "corpusInfo": {
+    "Tatoeba": {
+      "rows": 22,
+      "manifestSha": "cbd9b932bfcb4f863d2cab8ae9d1bb6a719fe9d38281dfac66d946b56f7f2d58"
+    },
+    "MASSIVE": {
+      "rows": 24,
+      "manifestSha": "64adea29a7c9ec118d02494e068b5b20e8a7cc2746416f5db52c9a1d9bf14716",
+      "excludedAbstention": 1
+    },
+    "LOTUSDIS": {
+      "rows": 20,
+      "manifestSha": "212d0b725dd180ee2f3402cd0743cf8c261f3a664f50b485be0e595bf7dc7783"
+    },
+    "OASST2": {
+      "rows": 25,
+      "manifestSha": "55cbc8652df50f5b79e95332b838858e4daf346fc4e714e2e6a1c5522802a992",
+      "rawSha": "ff4df0437ff8224ba7760784bce8e138c2d04a935888f425d711a81f36944bd7"
+    }
+  },
+  "results": {
+    "C2+lex": {
+      "entry": "arena-c2-lex/package/node-loader.mjs",
+      "entrySha": "216cb5cf0e312825f2478fb50c617c7e35451e238e9caedeef1385ac5ffd4751",
+      "bySource": {
+        "Tatoeba": {
+          "rows": 22,
+          "word": [
+            122,
+            129,
+            129
+          ],
+          "boundary": [
+            104,
+            107,
+            107
+          ],
+          "exact": 18,
+          "wordF1": 94.57364341085271,
+          "boundaryF1": 97.19626168224299,
+          "exactPct": 81.81818181818181
+        },
+        "MASSIVE": {
+          "rows": 24,
+          "word": [
+            170,
+            205,
+            189
+          ],
+          "boundary": [
+            144,
+            162,
+            146
+          ],
+          "exact": 10,
+          "wordF1": 86.29441624365482,
+          "boundaryF1": 93.50649350649351,
+          "exactPct": 41.666666666666664
+        },
+        "LOTUSDIS": {
+          "rows": 20,
+          "word": [
+            228,
+            252,
+            247
+          ],
+          "boundary": [
+            202,
+            213,
+            208
+          ],
+          "exact": 11,
+          "wordF1": 91.38276553106212,
+          "boundaryF1": 95.96199524940617,
+          "exactPct": 55.0
+        },
+        "OASST2": {
+          "rows": 25,
+          "word": [
+            243,
+            289,
+            274
+          ],
+          "boundary": [
+            224,
+            245,
+            230
+          ],
+          "exact": 8,
+          "wordF1": 86.32326820603907,
+          "boundaryF1": 94.3157894736842,
+          "exactPct": 32.0
+        }
+      },
+      "micro": {
+        "rows": 91,
+        "word": [
+          763,
+          875,
+          839
+        ],
+        "boundary": [
+          674,
+          727,
+          691
+        ],
+        "exact": 47,
+        "wordF1": 89.03150525087514,
+        "boundaryF1": 95.06346967559944,
+        "exactPct": 51.64835164835165
+      },
+      "macro": {
+        "wordF1": 89.64352334790217,
+        "boundaryF1": 95.24513497795672,
+        "exactPct": 52.62121212121212
+      }
+    },
+    "T17-control": {
+      "entry": "arena-student/t17-repair-ablation/control-deploy/runtime.mjs",
+      "entrySha": "109d0ccc7bddc8b286d642afdd81e5999897976c8aff1f22f42f810777f6c52b",
+      "bySource": {
+        "Tatoeba": {
+          "rows": 22,
+          "word": [
+            117,
+            124,
+            129
+          ],
+          "boundary": [
+            101,
+            102,
+            107
+          ],
+          "exact": 17,
+          "wordF1": 92.4901185770751,
+          "boundaryF1": 96.65071770334929,
+          "exactPct": 77.27272727272727
+        },
+        "MASSIVE": {
+          "rows": 24,
+          "word": [
+            170,
+            190,
+            189
+          ],
+          "boundary": [
+            139,
+            147,
+            146
+          ],
+          "exact": 14,
+          "wordF1": 89.70976253298153,
+          "boundaryF1": 94.88054607508532,
+          "exactPct": 58.333333333333336
+        },
+        "LOTUSDIS": {
+          "rows": 20,
+          "word": [
+            232,
+            249,
+            247
+          ],
+          "boundary": [
+            203,
+            210,
+            208
+          ],
+          "exact": 13,
+          "wordF1": 93.54838709677419,
+          "boundaryF1": 97.12918660287082,
+          "exactPct": 65.0
+        },
+        "OASST2": {
+          "rows": 25,
+          "word": [
+            247,
+            285,
+            274
+          ],
+          "boundary": [
+            224,
+            241,
+            230
+          ],
+          "exact": 9,
+          "wordF1": 88.37209302325581,
+          "boundaryF1": 95.11677282377919,
+          "exactPct": 36.0
+        }
+      },
+      "micro": {
+        "rows": 91,
+        "word": [
+          766,
+          848,
+          839
+        ],
+        "boundary": [
+          667,
+          700,
+          691
+        ],
+        "exact": 53,
+        "wordF1": 90.81209247184351,
+        "boundaryF1": 95.90222861250899,
+        "exactPct": 58.24175824175824
+      },
+      "macro": {
+        "wordF1": 91.03009030752166,
+        "boundaryF1": 95.94430580127116,
+        "exactPct": 59.15151515151515
+      }
+    },
+    "T17-repair": {
+      "entry": "arena-student/t17-repair-ablation/repair-deploy/runtime.mjs",
+      "entrySha": "109d0ccc7bddc8b286d642afdd81e5999897976c8aff1f22f42f810777f6c52b",
+      "bySource": {
+        "Tatoeba": {
+          "rows": 22,
+          "word": [
+            119,
+            126,
+            129
+          ],
+          "boundary": [
+            102,
+            104,
+            107
+          ],
+          "exact": 18,
+          "wordF1": 93.33333333333333,
+          "boundaryF1": 96.6824644549763,
+          "exactPct": 81.81818181818181
+        },
+        "MASSIVE": {
+          "rows": 24,
+          "word": [
+            171,
+            192,
+            189
+          ],
+          "boundary": [
+            140,
+            149,
+            146
+          ],
+          "exact": 14,
+          "wordF1": 89.76377952755905,
+          "boundaryF1": 94.91525423728814,
+          "exactPct": 58.333333333333336
+        },
+        "LOTUSDIS": {
+          "rows": 20,
+          "word": [
+            231,
+            250,
+            247
+          ],
+          "boundary": [
+            203,
+            211,
+            208
+          ],
+          "exact": 13,
+          "wordF1": 92.95774647887323,
+          "boundaryF1": 96.89737470167064,
+          "exactPct": 65.0
+        },
+        "OASST2": {
+          "rows": 25,
+          "word": [
+            248,
+            287,
+            274
+          ],
+          "boundary": [
+            225,
+            243,
+            230
+          ],
+          "exact": 10,
+          "wordF1": 88.41354723707664,
+          "boundaryF1": 95.13742071881607,
+          "exactPct": 40.0
+        }
+      },
+      "micro": {
+        "rows": 91,
+        "word": [
+          769,
+          855,
+          839
+        ],
+        "boundary": [
+          670,
+          707,
+          691
+        ],
+        "exact": 55,
+        "wordF1": 90.79102715466352,
+        "boundaryF1": 95.85121602288984,
+        "exactPct": 60.43956043956044
+      },
+      "macro": {
+        "wordF1": 91.11710164421056,
+        "boundaryF1": 95.90812852818779,
+        "exactPct": 61.28787878787879
+      }
+    },
+    "S10": {
+      "entry": "s10/package/node-loader.mjs",
+      "entrySha": "3f2f578315853e85a231d701704f5b0aabed4ddd202a53477b7f13d5a789f233",
+      "bySource": {
+        "Tatoeba": {
+          "rows": 22,
+          "word": [
+            123,
+            130,
+            129
+          ],
+          "boundary": [
+            105,
+            108,
+            107
+          ],
+          "exact": 18,
+          "wordF1": 94.98069498069498,
+          "boundaryF1": 97.67441860465117,
+          "exactPct": 81.81818181818181
+        },
+        "MASSIVE": {
+          "rows": 24,
+          "word": [
+            163,
+            209,
+            189
+          ],
+          "boundary": [
+            143,
+            166,
+            146
+          ],
+          "exact": 7,
+          "wordF1": 81.90954773869346,
+          "boundaryF1": 91.66666666666667,
+          "exactPct": 29.166666666666668
+        },
+        "LOTUSDIS": {
+          "rows": 20,
+          "word": [
+            235,
+            258,
+            247
+          ],
+          "boundary": [
+            207,
+            219,
+            208
+          ],
+          "exact": 12,
+          "wordF1": 93.06930693069307,
+          "boundaryF1": 96.95550351288057,
+          "exactPct": 60.0
+        },
+        "OASST2": {
+          "rows": 25,
+          "word": [
+            245,
+            294,
+            274
+          ],
+          "boundary": [
+            226,
+            250,
+            230
+          ],
+          "exact": 7,
+          "wordF1": 86.26760563380282,
+          "boundaryF1": 94.16666666666667,
+          "exactPct": 28.0
+        }
+      },
+      "micro": {
+        "rows": 91,
+        "word": [
+          766,
+          891,
+          839
+        ],
+        "boundary": [
+          681,
+          743,
+          691
+        ],
+        "exact": 44,
+        "wordF1": 88.55491329479769,
+        "boundaryF1": 94.97907949790795,
+        "exactPct": 48.35164835164835
+      },
+      "macro": {
+        "wordF1": 89.05678882097108,
+        "boundaryF1": 95.11581386271627,
+        "exactPct": 49.74621212121212
+      }
+    }
+  },
+  "interpretation": {
+    "repairMinusC2MacroWordF1pp": 1.4735782963083892,
+    "repairMinusControlMacroWordF1pp": 0.08701133668890293,
+    "repairMinusControlMacroBoundaryF1pp": -0.03617727308336782,
+    "repairMinusControlExactRows": 2,
+    "promotionCriterion": false,
+    "limitation": "Tiny independently group-held conversational samples; assistant-reviewed labels, not official benchmarks. Matched repair effect is small and inconclusive."
+  }
+}

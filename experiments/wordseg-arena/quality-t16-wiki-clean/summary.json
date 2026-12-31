@@ -1,0 +1,108 @@
+{
+  "baseSha256": "680234cffa638660a7cada0cfe2b0d48ed59a44dc8b87a7c1b4aa839650216dc",
+  "baseSource": "/tmp/payank-next/quality-t15-active/train.jsonl",
+  "beforeRows": 36371,
+  "beforeSourceCounts": {
+    "authored-contrast-v8": 24,
+    "authored-multiregister-v8": 1134,
+    "authored-t4-curated": 105,
+    "authored-t5-curated": 191,
+    "authored-t7-curated": 112,
+    "authored-v2": 3,
+    "authored-v3": 6,
+    "dual-original": 6,
+    "massive-fresh-reviewed": 225,
+    "syntheticNER": 4904,
+    "talpco-weakword": 1228,
+    "tatoeba": 4496,
+    "tatoeba-fresh-reviewed": 235,
+    "wiki": 23702
+  },
+  "blindWikiAuditAbstentions": {
+    "18123": {
+      "reasons": [
+        "era_abbreviation_at_end"
+      ],
+      "sourceLineSha256": "e345f6a6aafe97647940726ee5e769a3b9872f6c245544c8b71b29052775b7f6",
+      "status": "quarantined"
+    },
+    "20053": {
+      "reasons": [],
+      "sourceLineSha256": "46291d74decf8e709f4be111e3452358a20b741222145328c87b3edf1512b282",
+      "status": "retained_manual_review"
+    },
+    "23556": {
+      "reasons": [
+        "era_abbreviation_at_end"
+      ],
+      "sourceLineSha256": "51ecad8941d90176c9eea3a4ad463ac8ca7889fd566147ee377bb3285672802f",
+      "status": "quarantined"
+    },
+    "29429": {
+      "reasons": [],
+      "sourceLineSha256": "f7f22f03a688e207d9ec0fcfd4b550ae47aa9d4405ccd9616e62ad8b7fe38548",
+      "status": "retained_manual_review"
+    },
+    "33540": {
+      "reasons": [
+        "era_abbreviation_at_end"
+      ],
+      "sourceLineSha256": "24356792e5daa5b17e41f6715223439acbd3c0bf7d6c73a11ba36bc69a14d2ff",
+      "status": "quarantined"
+    }
+  },
+  "includeEmpty": false,
+  "keptRows": 31960,
+  "keptSourceCounts": {
+    "authored-contrast-v8": 24,
+    "authored-multiregister-v8": 1134,
+    "authored-t4-curated": 105,
+    "authored-t5-curated": 191,
+    "authored-t7-curated": 112,
+    "authored-v2": 3,
+    "authored-v3": 6,
+    "dual-original": 6,
+    "massive-fresh-reviewed": 225,
+    "syntheticNER": 4904,
+    "talpco-weakword": 1228,
+    "tatoeba": 4496,
+    "tatoeba-fresh-reviewed": 235,
+    "wiki": 19291
+  },
+  "keptTrainSha256": "7e0e285e842ba0ae4df59c5ad5a1c185b249345d297f79866fe46f3932fbfe9b",
+  "notes": "Wiki train raw integrity guards only; all kept rows exact source bytes/order, no edits/relabel. Quarantine preserves all original content and row identity. Non-Wiki protected. Two prior blind abstentions not auto removed unless guard matches; retained manual review, not silently relabeled.",
+  "quarantineSha256": "65fd0840c2de7de651b0b8611d3cc0f5ade8653bc36130f9a81e65db4e9545ee",
+  "quarantinedRows": 4411,
+  "reviewedRemovedCounts": {
+    "era_abbreviation_at_end": 30,
+    "mismatched_curly_brackets": 1,
+    "mismatched_round_brackets": 3,
+    "orphan_year_close_at_start": 1,
+    "unique": 32
+  },
+  "ruleCounts": {
+    "era_abbreviation_at_end": 4010,
+    "mismatched_curly_brackets": 6,
+    "mismatched_round_brackets": 724,
+    "mismatched_square_brackets": 7,
+    "orphan_year_close_at_start": 317,
+    "raw_wiki_markup": 6
+  },
+  "ruleOverlapCounts": {
+    "era_abbreviation_at_end": 3669,
+    "era_abbreviation_at_end+mismatched_round_brackets": 274,
+    "era_abbreviation_at_end+mismatched_square_brackets": 1,
+    "era_abbreviation_at_end+orphan_year_close_at_start": 6,
+    "era_abbreviation_at_end+orphan_year_close_at_start+mismatched_round_brackets": 60,
+    "mismatched_curly_brackets": 1,
+    "mismatched_round_brackets": 139,
+    "mismatched_round_brackets+mismatched_curly_brackets": 1,
+    "mismatched_round_brackets+mismatched_square_brackets": 1,
+    "mismatched_square_brackets": 2,
+    "orphan_year_close_at_start": 1,
+    "orphan_year_close_at_start+mismatched_round_brackets": 249,
+    "orphan_year_close_at_start+mismatched_square_brackets": 1,
+    "raw_wiki_markup+mismatched_curly_brackets": 4,
+    "raw_wiki_markup+mismatched_square_brackets": 2
+  }
+}

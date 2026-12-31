@@ -1,0 +1,41 @@
+{
+  "trainSourceSha": "8b1d4a13d69c6d6037c4ac7d74d5b315730f565f48184febd683fd7281ee7a95",
+  "studentRunsSha": "dba1f3d671fed213c383b99225d4bcb384dcedf2c21435965f8f4ac06d9999b0",
+  "studentMaskSha": "03df31ac2849edb19db75b5eed952401c229a7f1859f65bbe4a3d1e3c1bbd2d5",
+  "oldCharFeatureSha": "868c0c67775918c5f295f871d91e1cae868b59fa66af83921c107d15200f5d66",
+  "files": {
+    "train.runs.jsonl": "cb2277305b68877a7855075456d24cd98e45b6e48b7eff6f11a97c7abd3e5414",
+    "train.index.jsonl": "511e97af5d1921f6981b6a81240988cb73d3da4785df3109a76282c2d6543224",
+    "train.hard.bin": "d905ec256a259a6ec7679d87f975585014d3fcfa8a8071540e21f9cee74cc246",
+    "train.length.bin": "e1d3f6dc172ee2cc4d49793aa613c16c8a15e76dc9a6966f08eb91b0679d8a5b",
+    "train.mask.bin": "31059e0777308dbbc38ec8c4f1564e38b64b566e74b5ca18128046ef25d3f232",
+    "train.y.bin": "bb6ed03e775de715d43d9ed8547254d61de179278106862d6977dac976cdc0df",
+    "train.x.bin": "868c0c67775918c5f295f871d91e1cae868b59fa66af83921c107d15200f5d66"
+  },
+  "rows": 35911,
+  "runs": 96470,
+  "windows": 96476,
+  "charInstances": 2161641,
+  "counts": {
+    "spanStarts": 451556,
+    "active": 1391380,
+    "hardActive": 38296
+  },
+  "actualSpanLabels": 451556,
+  "multipliers": {
+    "dual-original": 3.1857963687245325,
+    "talpco-weakword": 1.5734282166834117,
+    "syntheticNER": 0.9557389106173597,
+    "tatoeba": 1.0257715409256425,
+    "wiki": 0.9557389106173597,
+    "authored-v3": 3.1857963687245325,
+    "authored-v2": 3.1857963687245325,
+    "authored-multiregister-v8": 1.2474454420807721,
+    "authored-contrast-v8": 3.1857963687245325,
+    "authored-t4-curated": 2.1305157162793074,
+    "authored-t5-curated": 1.3850399250584802,
+    "authored-t7-curated": 1.6133315668200463
+  },
+  "weighting": "active-boundary mass, reviewed/verified legal active positions +1.5x",
+  "note": "Same source/text identities T2->T12; T12 legal observed targets fully projected; no official inputs or held labels in training."
+}

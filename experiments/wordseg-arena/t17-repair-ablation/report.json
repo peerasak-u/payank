@@ -1,0 +1,65 @@
+{
+  "fitSelected": "control",
+  "advance": false,
+  "decision": "retain T17 control",
+  "fit": [
+    {
+      "arm": "repair",
+      "threshold": 0.25,
+      "macro": 0.8487004441760742,
+      "micro": 0.8430092751631741,
+      "n": 165,
+      "exact": 78,
+      "by": {
+        "talpco-weakword": 0.869281045751634,
+        "syntheticNER": 0.8416988416988417,
+        "tatoeba": 0.9125214408233276,
+        "wiki": 0.7713004484304933
+      }
+    },
+    {
+      "arm": "control",
+      "threshold": 0.75,
+      "macro": 0.8481888704106328,
+      "micro": 0.8440430705105939,
+      "n": 165,
+      "exact": 74,
+      "by": {
+        "talpco-weakword": 0.8741721854304636,
+        "syntheticNER": 0.8352941176470589,
+        "tatoeba": 0.9050086355785838,
+        "wiki": 0.7782805429864253
+      }
+    }
+  ],
+  "held": {
+    "control": {
+      "macro": 0.8624141017698016,
+      "micro": 0.8457210541901096,
+      "n": 174,
+      "exact": 79,
+      "by": {
+        "talpco-weakword": 0.8520900321543409,
+        "syntheticNER": 0.8867132867132868,
+        "tatoeba": 0.9245283018867925,
+        "wiki": 0.7863247863247863
+      }
+    },
+    "repair": {
+      "macro": 0.8676393672805439,
+      "micro": 0.8486803519061583,
+      "n": 174,
+      "exact": 83,
+      "by": {
+        "talpco-weakword": 0.8571428571428571,
+        "syntheticNER": 0.9033149171270718,
+        "tatoeba": 0.9295774647887324,
+        "wiki": 0.7805222300635145
+      }
+    }
+  },
+  "fitDelta": 0.0005115737654413088,
+  "heldDelta": 0.005225265510742316,
+  "latencyMs": 12.115094,
+  "chars100": 4152
+}

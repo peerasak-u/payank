@@ -1,0 +1,38 @@
+{
+  "parents": [
+    {
+      "dir": "pseudo-dialogue-active-filtered",
+      "targetManifestSha": "f13f8e767abb6f8708864bc59ec0c31f8ada57c8733e6180acf7a4c7c6b8ed08",
+      "rows": 1713,
+      "positiveGate": 6060,
+      "negativeGate": 18392
+    },
+    {
+      "dir": "pseudo-conversation-new",
+      "targetManifestSha": "17f5ba23c101298d670ba9be9760a19e4cce9f5980d97bd0d3985012b4a9f935",
+      "rows": 1263,
+      "positiveGate": 6628,
+      "negativeGate": 20725
+    }
+  ],
+  "studentTrainSha": "6361567211fde3518df59a8bcc56177f7f99efc9162526601744e85d6330246b",
+  "studentRunsSha": "a51f21c948ee116561b251c6a3745683ad45b1b67595a6f92f46819feae0097a",
+  "targetSha": "04fb55d3e08682ebf11989bdaa088d227e6b66877b9d3dc51ad811d21e01ed51",
+  "maskSha": "358b7a39913825d88826d1ab95170d2e67367ebeb72994ef9221878062030a90",
+  "hardMaskSha": "a501bc9ae7cbc845f61c9f33f05b0b4f6195350ffe26e35c2547c470f0a09b4c",
+  "hardYSha": "a501bc9ae7cbc845f61c9f33f05b0b4f6195350ffe26e35c2547c470f0a09b4c",
+  "hardOverrides": 0,
+  "shape": [
+    32362,
+    12
+  ],
+  "rows": 2976,
+  "runs": 4118,
+  "gateCoverage": 0.8192974964811564,
+  "legalPositions": 63231,
+  "positiveGate": 12688,
+  "negativeGate": 39117,
+  "teacherMix": "Independent never-official T1/T2 fixed .5/.5-.5 gates, exact transferred reviewed/verified hard overrides on repaired Wiki only",
+  "gate": "Original frozen asymmetric gates, all abstained positions masked; verified hard overrides only",
+  "note": "No full pseudo words or span length supervision. Exact source held-group exclusions and new gold IDs excluded; repaired old fragment replacement tracked in private hard dataset."
+}

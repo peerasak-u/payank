@@ -1,0 +1,16 @@
+{
+  "note": "Fresh LOTUSDIS true conversational group-held QA: 25 IDs from two permanently held sessions; 20 blind reviewed, 5 abstained. Entire 27-row sessions excluded from training. Neither threshold nor model selected on QA. Small assistant-reviewed sample, descriptive not external or official accuracy.",
+  "nReviewedRows": 20,
+  "nLegalCuts": 587,
+  "positiveGate": 112,
+  "positiveCorrect": 110,
+  "positivePrecision": 0.9821428571428571,
+  "negativeGate": 363,
+  "negativeCorrect": 362,
+  "negativePrecision": 0.9972451790633609,
+  "coverage": 0.8091993185689949,
+  "overallPrecision": 0.9936842105263158,
+  "teacher1Sha": "79c5a870dc070dc078c04569feb4a5d20c59c304202b319ce99950636505875b",
+  "teacher2Sha": "897c4accb4dcd34f8b1e2955dd27b1a00bde488095736b89208be73677c43033",
+  "qaSha": "212d0b725dd180ee2f3402cd0743cf8c261f3a664f50b485be0e595bf7dc7783"
+}

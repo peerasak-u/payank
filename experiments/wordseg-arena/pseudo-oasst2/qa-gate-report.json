@@ -1,0 +1,16 @@
+{
+  "note": "Fresh OASST2 human Thai group-held QA: 25 blind reviewed; all 26 rows in 11 trees excluded from training. Neither threshold nor model selected on QA. Small assistant-reviewed sample, descriptive not external or official accuracy.",
+  "nReviewedRows": 25,
+  "nLegalCuts": 687,
+  "positiveGate": 138,
+  "positiveCorrect": 134,
+  "positivePrecision": 0.9710144927536232,
+  "negativeGate": 435,
+  "negativeCorrect": 434,
+  "negativePrecision": 0.9977011494252873,
+  "coverage": 0.834061135371179,
+  "overallPrecision": 0.9912739965095986,
+  "teacher1Sha": "79c5a870dc070dc078c04569feb4a5d20c59c304202b319ce99950636505875b",
+  "teacher2Sha": "897c4accb4dcd34f8b1e2955dd27b1a00bde488095736b89208be73677c43033",
+  "qaSha": "d0dd55f0cce9717abea51210d0b02b011dbb2c0d5349595812d87d9f7ff08896"
+}

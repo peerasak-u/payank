@@ -1,0 +1,20 @@
+{
+  "teacherWeightsSha": "c3b8f7a81a70ec0a3e8aed4bd6701db46d7a0ad9e235c8dd750e19fc40b60dca",
+  "teacherFitFreezeSha": "c3f6aedae26f40770e8cd54b33030ab1fc53df683ec2719630cf1555d9fce3e9",
+  "teacherTrainSha": "8b1d4a13d69c6d6037c4ac7d74d5b315730f565f48184febd683fd7281ee7a95",
+  "studentTrainSha": "8b1d4a13d69c6d6037c4ac7d74d5b315730f565f48184febd683fd7281ee7a95",
+  "studentRunsSha": "dba1f3d671fed213c383b99225d4bcb384dcedf2c21435965f8f4ac06d9999b0",
+  "targetSha": "3087655b58577ac2f07a52686fd9db73bb3dafa76d54fc1bd95733daa54fd16f",
+  "shape": [
+    727298,
+    12
+  ],
+  "calibratedThreshold": 1,
+  "windows": {
+    "hardOffsets": 7303,
+    "coveredOffsets": 2115125,
+    "mixedWindows": 94972,
+    "hardWindows": 1498
+  },
+  "note": "Fresh never-official-tested T13, raw calibrated logits with reviewed/curated windows hard \u00b16 and verified legal cut offsets hard \u00b16; exact T12 alignment; no official data."
+}

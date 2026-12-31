@@ -1,0 +1,84 @@
+{
+  "bestEpoch": 6,
+  "fit": {
+    "threshold": 1,
+    "macro": 83.30091000544601,
+    "micro": 82.79457768508864,
+    "exact": 71,
+    "rows": 165,
+    "sources": {
+      "talpco-weakword": {
+        "f1": 84.4542447629548,
+        "rows": 59
+      },
+      "syntheticNER": {
+        "f1": 82.05128205128206,
+        "rows": 23
+      },
+      "tatoeba": {
+        "f1": 89.87993138936535,
+        "rows": 48
+      },
+      "wiki": {
+        "f1": 76.81818181818181,
+        "rows": 35
+      }
+    }
+  },
+  "bestWeightsSha": "c3b8f7a81a70ec0a3e8aed4bd6701db46d7a0ad9e235c8dd750e19fc40b60dca",
+  "fingerprint": {
+    "schema": 1,
+    "data": {
+      "dev.x.bin": "5d847ea6d3fce9646af7369a62e4a9c49d2049a9d55d9cffcc2413897dd1a9bd",
+      "train.hard.bin": "d905ec256a259a6ec7679d87f975585014d3fcfa8a8071540e21f9cee74cc246",
+      "train.index.jsonl": "511e97af5d1921f6981b6a81240988cb73d3da4785df3109a76282c2d6543224",
+      "train.length.bin": "e1d3f6dc172ee2cc4d49793aa613c16c8a15e76dc9a6966f08eb91b0679d8a5b",
+      "train.mask.bin": "31059e0777308dbbc38ec8c4f1564e38b64b566e74b5ca18128046ef25d3f232",
+      "train.runs.jsonl": "cb2277305b68877a7855075456d24cd98e45b6e48b7eff6f11a97c7abd3e5414",
+      "train.x.bin": "868c0c67775918c5f295f871d91e1cae868b59fa66af83921c107d15200f5d66",
+      "train.y.bin": "bb6ed03e775de715d43d9ed8547254d61de179278106862d6977dac976cdc0df"
+    },
+    "trainerSha": "7302cb9949bc16a84602d8dbc843b0b17d24c9b81d2b305e7aab29117f7721d3",
+    "checkpointSha": "d87a4028ba6ea9ea472f1751a1c0fafd086e6178a303c6ac3614341c2a71ba4f",
+    "seed": 20261231,
+    "batch": 512,
+    "epochs": 6,
+    "extra": {
+      "prepSha": "5eb051ca5aec465a61f18a18ba8237a4f2721cd0d842a46b037e1ed57ba342f8",
+      "devRowsSha": "b41b311449b2187f385992696e95eeda1dce1db2e102e34d03443de04da3fff8",
+      "devWindowsSha": "62d4509d971ca8d9bbdb6856b8c0c02f051501d6f2b7d9d88102a8222c97bd31",
+      "devSourceSha": "e2feb2a9cc494a05fb28f02f6bd91c7ae1fc702dd375b7600db348cc457029d0",
+      "threads": 5,
+      "windowCharBudget": 8192,
+      "fitOnly": true
+    }
+  },
+  "completedEpochs": 6,
+  "parameters": 2260426,
+  "note": "Only fit165 used for selection; held174 descriptive once after this freeze; no official data.",
+  "held": {
+    "threshold": 1,
+    "macro": 85.45031459959343,
+    "micro": 83.6849925705795,
+    "exact": 74,
+    "rows": 174,
+    "sources": {
+      "talpco-weakword": {
+        "f1": 86.26817447495961,
+        "rows": 43
+      },
+      "syntheticNER": {
+        "f1": 86.32478632478633,
+        "rows": 32
+      },
+      "tatoeba": {
+        "f1": 91.50943396226415,
+        "rows": 49
+      },
+      "wiki": {
+        "f1": 77.69886363636364,
+        "rows": 50
+      }
+    }
+  }
+}

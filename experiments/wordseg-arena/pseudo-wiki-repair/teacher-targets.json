@@ -1,0 +1,57 @@
+{
+  "teacherModels": [
+    {
+      "id": "t1",
+      "weight": 0.5,
+      "bestSha": "79c5a870dc070dc078c04569feb4a5d20c59c304202b319ce99950636505875b",
+      "doneSha": "14ea328c0c9b9b90ead62b1b4a25285d72fe3886fff78abb8d40bd5635f2f94a",
+      "rawLogitSha": "d955281540c6ad3ed485cb8b9c3fc8c367ce9811cea5d2069708f13d87b69b72"
+    },
+    {
+      "id": "t2-clean",
+      "weight": 0.5,
+      "bestSha": "897c4accb4dcd34f8b1e2955dd27b1a00bde488095736b89208be73677c43033",
+      "doneSha": "b16a3f55f8c0680aca712180d087b15720fc554dcb8180065227ec7ac715cdbf",
+      "rawLogitSha": "f962316e7ab759cef6bd6f47a6f24283d9551a2e2e9b9b3f9d290c59757f0d28"
+    }
+  ],
+  "targetSha": "11dba26334c12e51ee14521b38cab9eb65a277b65129a7561b2c920f0f928b54",
+  "maskSha": "8ae4835aab1872b591a21bbd54cd4ecac3f7140abb4f22422a907653b5cbab31",
+  "studentTrainSha": "2921d5ed0f99e9b2c3df19bbd13ededa8d03546476c4f8a54eec7f173ea14753",
+  "studentRunsSha": "239fc0e32ffc13f18e61cc84f4f887887f1dbe53cadc11a07d022746c85b5599",
+  "selectionSha": "3e5f9804029134909dcd6c5e80777cc0ce244d607e8dda4de571b73357d8e905",
+  "preparedSha": "4d8346d6a02e496b4a2dbfb29deb5fcce86c2b2f7364fa1b57f3954539c038a9",
+  "shape": [
+    73241,
+    12
+  ],
+  "teacherMix": "0.5*T1+0.5*T2-0.5",
+  "gate": "legal&central&((T1>0.5 & T2>0 & mix>=6) OR (T1<=0.5 & T2<=0 & mix<=-3)); abstain else",
+  "fitCalibrationSha": "10feb883757db27e9b4bc58e7fa864700688f7af9821449b243caa758b81ce4c",
+  "cleanFitFreezeSha": "7f40456737e251690b71f005f111a839462729e8ef83b659a1e13f0936c59e2e",
+  "rows": 805,
+  "runs": 10225,
+  "teacherCharCount": 215891,
+  "legalPositions": 141274,
+  "positiveGate": 19727,
+  "negativeGate": 96384,
+  "gateCoverage": 0.8218851310219857,
+  "rowsWithGatedPositions": 805,
+  "rowsWithPositiveGate": 805,
+  "rowsWithNegativeGate": 805,
+  "windowsWithAnyGate": 10022,
+  "spanLengthLoss": "disabled all sentinel255",
+  "gold": "absent; train.teacher-logits.f16 + train.mask.bin only; exact soft BCE at accepted positions, do not train hard BCE or span auxiliary on this pseudo data.",
+  "originalGateTargetSha": "78f8a24c83d5d57da3c1b614680c5b9b1ea954b0300387fc09e6c8123247420e",
+  "originalGateMaskSha": "0261c64ac8bd38eb5f58b92c6bb3cc363461d17db11febd3633772b933091fa7",
+  "originalPositiveGate": 19667,
+  "originalNegativeGate": 96201,
+  "hardMaskSha": "f1902268b24088fb6fff93d47ca50216a396a5090562034a704cd29791389364",
+  "hardYSha": "a877a82ae382106ab815b0cf282c22e9d7ea7e9b6df1d6e3f6cbb6dc3ea4f6ef",
+  "hardOverrides": {
+    "hardOverrides": 778,
+    "addedHardPreviouslyAbstained": 243,
+    "teacherDisagreedWithVerified": 3
+  },
+  "note": "Recovered source text with fixed T1/T2 confidence gates plus exact already-verified or fully reviewed interior labels transferred only through source-aligned offsets. Hard flag/y must use exact hard BCE, no full pseudo segmentation or span-length loss. All reserve and old prior fragments accounted separately; no official."
+}
