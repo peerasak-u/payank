@@ -1,0 +1,17 @@
+{
+  "heldRows": 59,
+  "heldFamilies": 16,
+  "heldMetaSha": "d63b31266097a866dd47027afc6bdf5e84a977c0efc0490169e12afc16017f39",
+  "chosenRows": 4099,
+  "positions": 133123,
+  "categoryCounts": {
+    "0": 4624,
+    "1": 3772,
+    "2": 3902,
+    "3": 2878,
+    "-1": 117947
+  },
+  "trainSha": "38e14d3ec25dd44a57d5eff349536979425752e33c1de85dedb75b1bcbe7b9d2",
+  "baseSha": "7a10f79c9cefdc5ace1d56bd16e025c439b2d681198f03efbc58b5d3a48fac6f",
+  "binarySha": "39b190bcffcefd6ac9b8c79c5ba45fbf2604815316eee63d946f932e27249693"
+}

@@ -1,0 +1,23 @@
+{
+  "method": "3 fresh Node processes \u00d7 7 warmed serial repeats, each pinned CPU0 same cloud host, 100 sentences/7146 chars, no initialization, median of process medians; external load not measured",
+  "results": {
+    "arena-t31-criterion-experts/full-package": {
+      "wallMedian": 26.561225000000036,
+      "cpuMedian": 26.587,
+      "p50Median": 0.2263629999999921,
+      "p95Median": 0.48097199999995155
+    },
+    "arena-t31-criterion-experts/full-control-package": {
+      "wallMedian": 22.24603000000002,
+      "cpuMedian": 22.313,
+      "p50Median": 0.1560259999999971,
+      "p95Median": 0.4146329999999807
+    },
+    "arena-t25-nodict-contrast/package": {
+      "wallMedian": 28.714869999999905,
+      "cpuMedian": 28.529,
+      "p50Median": 0.23928599999999278,
+      "p95Median": 0.5363579999999502
+    }
+  }
+}

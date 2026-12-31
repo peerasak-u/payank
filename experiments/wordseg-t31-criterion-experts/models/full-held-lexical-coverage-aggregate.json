@@ -1,0 +1,91 @@
+{
+  "heldRows": 174,
+  "trainRows": 36799,
+  "definition": "Gold Thai spans by exact text exposure in pinned hard training (no pseudo); approximate exposure rather than family-held. Length UTF16, small absent subset.",
+  "arms": {
+    "control": {
+      ">=3": {
+        "seenAsGold": {
+          "n": 1294,
+          "exact": 1213,
+          "distinct": 642,
+          "recall": 0.9374034003091191
+        },
+        "absent": {
+          "n": 31,
+          "exact": 14,
+          "distinct": 30,
+          "recall": 0.45161290322580644
+        },
+        "substringOnly": {
+          "n": 46,
+          "exact": 10,
+          "distinct": 45,
+          "recall": 0.21739130434782608
+        }
+      },
+      ">=6": {
+        "seenAsGold": {
+          "n": 406,
+          "exact": 368,
+          "distinct": 299,
+          "recall": 0.9064039408866995
+        },
+        "absent": {
+          "n": 27,
+          "exact": 10,
+          "distinct": 26,
+          "recall": 0.37037037037037035
+        },
+        "substringOnly": {
+          "n": 45,
+          "exact": 9,
+          "distinct": 44,
+          "recall": 0.2
+        }
+      }
+    },
+    "criterion": {
+      ">=3": {
+        "seenAsGold": {
+          "n": 1294,
+          "exact": 1199,
+          "distinct": 642,
+          "recall": 0.9265842349304482
+        },
+        "absent": {
+          "n": 31,
+          "exact": 16,
+          "distinct": 30,
+          "recall": 0.5161290322580645
+        },
+        "substringOnly": {
+          "n": 46,
+          "exact": 12,
+          "distinct": 45,
+          "recall": 0.2608695652173913
+        }
+      },
+      ">=6": {
+        "seenAsGold": {
+          "n": 406,
+          "exact": 362,
+          "distinct": 299,
+          "recall": 0.8916256157635468
+        },
+        "absent": {
+          "n": 27,
+          "exact": 12,
+          "distinct": 26,
+          "recall": 0.4444444444444444
+        },
+        "substringOnly": {
+          "n": 45,
+          "exact": 11,
+          "distinct": 44,
+          "recall": 0.24444444444444444
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "families": 8,
+  "rows": 16,
+  "source": "AI-authored contrast, focal labels only, not human gold; common surfaces not lexical OOV, no training/selection",
+  "arms": {
+    "T23": {
+      "exactFocal": 8,
+      "internalCutMatch": 10,
+      "bothContextsCorrect": 0
+    },
+    "T25": {
+      "exactFocal": 8,
+      "internalCutMatch": 10,
+      "bothContextsCorrect": 0
+    },
+    "T26source": {
+      "exactFocal": 8,
+      "internalCutMatch": 9,
+      "bothContextsCorrect": 1
+    },
+    "T29contrast": {
+      "exactFocal": 3,
+      "internalCutMatch": 6,
+      "bothContextsCorrect": 0
+    },
+    "T30contrast": {
+      "exactFocal": 5,
+      "internalCutMatch": 7,
+      "bothContextsCorrect": 0
+    }
+  }
+}

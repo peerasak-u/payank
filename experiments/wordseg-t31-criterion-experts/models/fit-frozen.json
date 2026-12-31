@@ -1,0 +1,43 @@
+{
+  "prior": {
+    "macro": 0.8938468334501897,
+    "micro": 0.8892819243013795,
+    "by": {
+      "talpco-weakword": 0.9135802469135802,
+      "syntheticNER": 0.932806324110672,
+      "tatoeba": 0.8939130434782608,
+      "wiki": 0.8350877192982457
+    },
+    "g": 1387,
+    "p": 1440,
+    "t": 1257,
+    "exact": 94,
+    "n": 165,
+    "extra": 84,
+    "missing": 31
+  },
+  "selected": {
+    "lambda": 0.75,
+    "threshold": 0.25,
+    "macro": 0.8947812787420916,
+    "micro": 0.8922967189728959,
+    "by": {
+      "talpco-weakword": 0.9131905298759865,
+      "syntheticNER": 0.9105367793240556,
+      "tatoeba": 0.9036777583187391,
+      "wiki": 0.8517200474495848
+    },
+    "g": 1387,
+    "p": 1417,
+    "t": 1251,
+    "exact": 95,
+    "n": 165,
+    "extra": 71,
+    "missing": 41
+  },
+  "qualified": true,
+  "baseSHA256": "7a10f79c9cefdc5ace1d56bd16e025c439b2d681198f03efbc58b5d3a48fac6f",
+  "expertsSHA256": "2094a2ccd5ea75dcff067af6ece7c1dac4ef4340cc6e9ca38a62195a68a225e3",
+  "routerSHA256": "f264eb9a457eee0606415ecb8fb9b500b18668ff5606328907ff09f1076cba26",
+  "selection": "fits-only sorted macro then micro; require macro strictly improves and micro within .2pp; thresholds relative to base frozen threshold0, same offsets as T23"
+}

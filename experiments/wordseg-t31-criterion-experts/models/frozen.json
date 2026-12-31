@@ -1,0 +1,28 @@
+{
+  "id": "T31-criterion-experts",
+  "selection": "T31 experts selected by independent fit only; held macro/micro no severe regression",
+  "trainSha256": "38e14d3ec25dd44a57d5eff349536979425752e33c1de85dedb75b1bcbe7b9d2",
+  "fitFrozenSha256": "3dfd2f72d66c777f65f8b5801a23f3816e0405fbfa2f112e955628904e5586fd",
+  "bytes": 1252477,
+  "files": {
+    "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+    "abbr-model.json": "33bfb6f8814c30f2f7f6cc1f145013f1dc4cdbd19df8d0ecc800f5862e9356d7",
+    "base/features.mjs": "c87eb3c5e181d68d19535a7c47ca64d716594e037100c2386eae33c848d1915f",
+    "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+    "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+    "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+    "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+    "base/result.json": "3efb1ff65417e040b89113c955566351b99421116255e31ca8e632c79fd0f085",
+    "base/rules.mjs": "0e3d119a2937f3c419976132b4132eb54495fcb845d48ef1d52082bd20bbe3b7",
+    "base/runtime.mjs": "4c547e29ec03d21be306a6e9fae8b12f9bbc6526e1d75a504e348eb1059092cd",
+    "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+    "base/weights.bin": "7a10f79c9cefdc5ace1d56bd16e025c439b2d681198f03efbc58b5d3a48fac6f",
+    "experts.bin": "2094a2ccd5ea75dcff067af6ece7c1dac4ef4340cc6e9ca38a62195a68a225e3",
+    "features.mjs": "8cd56860ef8408ac721e1dc11229a56bda1d7a18b59203bf1c64c134d3fdc134",
+    "learned-abbr.mjs": "61febc9f4dac70133e05b24a6fe3fb292fb8a868ea391b0ffc3befa64e881ce5",
+    "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+    "result.json": "9d59cf4e9f35f2545b00084cab9c6933048ae4a8a13f614768b62a8c62d6e9f9",
+    "router.bin": "f264eb9a457eee0606415ecb8fb9b500b18668ff5606328907ff09f1076cba26",
+    "runtime.mjs": "9aa80a1e758aab8d086c43f7ac54e9a9e8a391f74d8b73d12e6f8e946d5a8cad"
+  }
+}

@@ -17,6 +17,7 @@ The experimental branch preserves successful and unsuccessful results; it is not
 | [T25 strict contrast](wordseg-t25-strict-nodict-contrast/) | 80.6304% | 1,252,981 | Strict reference; much better punctuation safety |
 | [T26 source criterion, hard only](wordseg-t26-source-criterion/) | 80.1186% | 1,102,363 | Source-specific training heads deleted at inference; 19.558 ms /100 vs T25 27.894 on matched pinned CPU |
 | [T27 source criterion, mixed](wordseg-t27-source-criterion-mixed/) | 79.7379% | 1,102,365 | Matched independent improvement; official lower; not promoted |
+| [T31 criterion experts](wordseg-t31-criterion-experts/) | 79.5081% | 1,252,477 | Retrained residuals from scratch on source-aware hard backbone; weak fit gain did not transfer; not promoted |
 
 All official scores are frozen JS predictions across 40,073 texts / seven sets. No claim of achieving 85%. Reference speed tests are cloud CPU, not the user's Mac; compare only within the matched measurement.
 
@@ -35,6 +36,8 @@ All official scores are frozen JS predictions across 40,073 texts / seven sets. 
 - [T30 cross-fit criterion denoising](wordseg-t30-criterion-denoise/): 8,899 weak-label teacher replacements, 0 protected; exact matched control. Fit 87.928→87.869 (reject), held 89.758→90.004. A teacher label guess is not gold; retain source-head training as stronger matched evidence.
 
 - [T30 full-hard loan contrast](wordseg-t30-full-contrast/): 35,668 hard rows after removing 1,131 rows containing held/fit synthetic signatures, same 642 augmented/replay. Synthetic novel span 51→95/160, masked100/160, negative separation 113→109,108/128; independent held macro 89.312→88.983,88.614. Narrow OOV benefit with tradeoff; no official.
+
+- [T31 same-surface contextual diagnostic](wordseg-t31-same-surface-probe/): 8 authored ambiguity families, 16 contexts changing segmentation of same string. T23/T25 8/16 exact focal, 0/8 correct in both contexts. T26 source 1/8 both. Small illustrative non-human-gold probe; no training/selection.
 
 ## Current direction
 Payank's structure should provide **probabilistic** priors rather than hard rules or mandatory etymology classes: native Thai-like syllable structure, Indic consonant sequences and silent/implicit vowel marks, Khmer-like weak presyllables and clusters, modern transliteration and adapted codas, plus mixed/unknown forms. Royal register is context, not one etymology. Common cues can cross word boundaries (45.3% of Pali-compatible grapheme-pair occurrences in one held diagnostic). A span-level type estimate should combine contextual evidence and phonology, with no forced origin label.

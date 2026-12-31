@@ -1,0 +1,116 @@
+{
+  "fit": {
+    "prior": {
+      "macro": 0.8938468334501897,
+      "micro": 0.8892819243013795,
+      "by": {
+        "talpco-weakword": 0.9135802469135802,
+        "syntheticNER": 0.932806324110672,
+        "tatoeba": 0.8939130434782608,
+        "wiki": 0.8350877192982457
+      },
+      "g": 1387,
+      "p": 1440,
+      "t": 1257,
+      "exact": 94,
+      "n": 165,
+      "extra": 84,
+      "missing": 31
+    },
+    "candidate": {
+      "lambda": 0.75,
+      "threshold": 0.25,
+      "macro": 0.8947812787420916,
+      "micro": 0.8922967189728959,
+      "by": {
+        "talpco-weakword": 0.9131905298759865,
+        "syntheticNER": 0.9105367793240556,
+        "tatoeba": 0.9036777583187391,
+        "wiki": 0.8517200474495848
+      },
+      "g": 1387,
+      "p": 1417,
+      "t": 1251,
+      "exact": 95,
+      "n": 165,
+      "extra": 71,
+      "missing": 41
+    }
+  },
+  "held": {
+    "prior": {
+      "macro": 0.9130798313997581,
+      "micro": 0.8979223125564589,
+      "by": {
+        "talpco-weakword": 0.9485903814262023,
+        "syntheticNER": 0.9146853146853147,
+        "tatoeba": 0.9433962264150944,
+        "wiki": 0.8456474030724214
+      },
+      "g": 1629,
+      "p": 1692,
+      "t": 1491,
+      "exact": 108,
+      "n": 174,
+      "extra": 94,
+      "missing": 31
+    },
+    "candidate": {
+      "macro": 0.910557821483517,
+      "micro": 0.8967605207387224,
+      "by": {
+        "talpco-weakword": 0.9485903814262023,
+        "syntheticNER": 0.9055007052186178,
+        "tatoeba": 0.9385826771653544,
+        "wiki": 0.8495575221238938
+      },
+      "g": 1629,
+      "p": 1674,
+      "t": 1481,
+      "exact": 105,
+      "n": 174,
+      "extra": 85,
+      "missing": 40
+    }
+  },
+  "residualOnlyHoldout": {
+    "note": "16 T23 authored families omitted from residual training but T26 shared backbone has seen them; NOT independent whole-model holdout",
+    "prior": {
+      "macro": 0.9742336776955652,
+      "micro": 0.975,
+      "by": {
+        "authored-t23-cohesion": 1,
+        "authored-t23-names": 0.9866666666666667,
+        "authored-t23-function": 0.9878542510121457,
+        "authored-t23-mixed": 0.9224137931034483
+      },
+      "g": 475,
+      "p": 485,
+      "t": 468,
+      "exact": 52,
+      "n": 59,
+      "extra": 10,
+      "missing": 0
+    },
+    "candidate": {
+      "macro": 0.9743289384719406,
+      "micro": 0.9749478079331941,
+      "by": {
+        "authored-t23-cohesion": 0.9882352941176471,
+        "authored-t23-names": 0.9866666666666667,
+        "authored-t23-function": 1,
+        "authored-t23-mixed": 0.9224137931034483
+      },
+      "g": 475,
+      "p": 483,
+      "t": 467,
+      "exact": 52,
+      "n": 59,
+      "extra": 9,
+      "missing": 1
+    }
+  },
+  "fitQualified": true,
+  "advance": true,
+  "criteria": "fit strictly improves macro and micro within .2pp, held veto if macro/micro severe regression >.5pp, no retuning; no official selection"
+}
