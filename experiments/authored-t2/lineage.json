@@ -1,0 +1,11 @@
+{
+  "baseTrainSha256": "62748ff8c3b8300f15217343b3afc769a79c238b97af09a179e9bc12349a87bf",
+  "baseDevSha256": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+  "authoredTrainSha256": "57ac9dc08e06199e05ef324e79e4c818677f093131cb4311c6bdee455bb0ca99",
+  "authoredDiagnosticSha256": "e4a310f66a8f05078c64997d028a80a0781a953ce2d1e94fa2b45a8dd14b9619",
+  "added": 2058,
+  "removedDuplicate": 0,
+  "trainSha256": "f5fc1664e68ff627a51114dc6a37ebf78eb67973d8c1406a7ac21c529792e478",
+  "devSha256": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+  "notes": "Independent original teacher-authored synthetic weak annotations; no benchmark source, no official per-set tuning. Diagnostic family held out; original dev unchanged."
+}

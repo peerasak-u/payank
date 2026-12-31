@@ -1,0 +1,3 @@
+# Teacher-authored independent Thai data pilot
+
+Original annotations authored without viewing official benchmark inputs/labels/errors. 2,058 new training examples, 376 sealed diagnostics held out by template family/manual row. No duplicated normalized examples against the independent base train/dev. Synthetic labels are approximate, not human gold. Existing dev unchanged. S5 predeclared fresh S3-sized architecture trained on the augmented train, same seed and decoder selection protocol; freeze prior to exact normalized overlap audit, reject affected source on any overlap. No official result claimed until verified.

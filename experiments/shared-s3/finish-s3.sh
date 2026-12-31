@@ -3,6 +3,7 @@ set -euo pipefail
 cd /tmp/payank-next
 while ! grep -q '^FINISHED' s3-train.log; do sleep 20; done
 cd s3
+if grep -q "PASS train exact full span parity" ../grammar-fast-train.log; then cp ../grammar-fast/dist/phonology.js payank/dist/phonology.js; echo "Using independently verified exact grammar dispatch"; fi
 node dev-select-prior.mjs > ../s3-dev-select.log 2>&1
 node parity-dev.mjs >> ../s3-dev-select.log 2>&1
 mkdir -p package
