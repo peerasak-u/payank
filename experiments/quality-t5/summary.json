@@ -1,0 +1,140 @@
+{
+  "bySource": {
+    "authored-lexical-v6": {
+      "n": 15,
+      "grade1": 9,
+      "rowsWithConfidentEdits": 9,
+      "addedCuts": 11,
+      "removedCuts": 1,
+      "oldCuts": 141,
+      "reviewCuts": 151,
+      "tp": 140,
+      "grade0": 6,
+      "partialReviewBoundaryF1": 95.89
+    },
+    "authored-v2": {
+      "n": 15,
+      "grade2": 3,
+      "rowsWithConfidentEdits": 4,
+      "addedCuts": 1,
+      "removedCuts": 5,
+      "oldCuts": 111,
+      "reviewCuts": 107,
+      "tp": 106,
+      "grade1": 4,
+      "grade0": 8,
+      "partialReviewBoundaryF1": 97.25
+    },
+    "wiki": {
+      "n": 15,
+      "grade2": 15,
+      "rowsWithConfidentEdits": 11,
+      "addedCuts": 5,
+      "removedCuts": 16,
+      "oldCuts": 417,
+      "reviewCuts": 406,
+      "tp": 401,
+      "partialReviewBoundaryF1": 97.45
+    },
+    "authored-multiregister-v8": {
+      "n": 15,
+      "grade1": 4,
+      "rowsWithConfidentEdits": 1,
+      "addedCuts": 1,
+      "removedCuts": 0,
+      "oldCuts": 151,
+      "reviewCuts": 152,
+      "tp": 151,
+      "grade2": 7,
+      "grade0": 4,
+      "partialReviewBoundaryF1": 99.67
+    },
+    "authored-v3": {
+      "n": 10,
+      "grade1": 2,
+      "rowsWithConfidentEdits": 0,
+      "addedCuts": 0,
+      "removedCuts": 0,
+      "oldCuts": 84,
+      "reviewCuts": 84,
+      "tp": 84,
+      "grade2": 6,
+      "grade0": 2,
+      "partialReviewBoundaryF1": 100.0
+    },
+    "syntheticNER": {
+      "n": 10,
+      "grade2": 10,
+      "rowsWithConfidentEdits": 5,
+      "addedCuts": 4,
+      "removedCuts": 1,
+      "oldCuts": 94,
+      "reviewCuts": 97,
+      "tp": 93,
+      "partialReviewBoundaryF1": 97.38
+    },
+    "tatoeba": {
+      "n": 10,
+      "grade2": 8,
+      "rowsWithConfidentEdits": 4,
+      "addedCuts": 3,
+      "removedCuts": 3,
+      "oldCuts": 62,
+      "reviewCuts": 62,
+      "tp": 59,
+      "grade0": 2,
+      "partialReviewBoundaryF1": 95.16
+    },
+    "contrast-v4": {
+      "n": 10,
+      "grade2": 1,
+      "rowsWithConfidentEdits": 0,
+      "addedCuts": 0,
+      "removedCuts": 0,
+      "oldCuts": 123,
+      "reviewCuts": 123,
+      "tp": 123,
+      "grade0": 7,
+      "grade1": 2,
+      "partialReviewBoundaryF1": 100.0
+    },
+    "dual-original": {
+      "n": 10,
+      "grade0": 1,
+      "rowsWithConfidentEdits": 0,
+      "addedCuts": 0,
+      "removedCuts": 0,
+      "oldCuts": 77,
+      "reviewCuts": 77,
+      "tp": 77,
+      "grade1": 3,
+      "grade2": 6,
+      "partialReviewBoundaryF1": 100.0
+    },
+    "talpco-weakword": {
+      "n": 10,
+      "grade2": 10,
+      "rowsWithConfidentEdits": 3,
+      "addedCuts": 2,
+      "removedCuts": 3,
+      "oldCuts": 59,
+      "reviewCuts": 58,
+      "tp": 56,
+      "partialReviewBoundaryF1": 95.73
+    },
+    "authored-contrast-v8": {
+      "n": 10,
+      "grade2": 7,
+      "rowsWithConfidentEdits": 3,
+      "addedCuts": 0,
+      "removedCuts": 3,
+      "oldCuts": 88,
+      "reviewCuts": 85,
+      "tp": 85,
+      "grade0": 1,
+      "grade1": 2,
+      "partialReviewBoundaryF1": 98.27
+    }
+  },
+  "notes": "Uniform source-stratified small sample. Subjective semantic grades, conservative partial boundary edits only, not human gold or corpus-wide accuracy."
+}

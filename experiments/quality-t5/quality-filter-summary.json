@@ -1,0 +1,33 @@
+{
+  "before": {
+    "dual-original": 112,
+    "authored-multiregister-v8": 1134,
+    "talpco-weakword": 1228,
+    "syntheticNER": 4904,
+    "tatoeba": 4498,
+    "wiki": 24047,
+    "authored-v3": 444,
+    "authored-v2": 14027,
+    "authored-contrast-v8": 119
+  },
+  "after": {
+    "authored-multiregister-v8": 1134,
+    "dual-original": 6,
+    "talpco-weakword": 1228,
+    "syntheticNER": 4904,
+    "tatoeba": 4498,
+    "wiki": 24047,
+    "authored-v3": 6,
+    "authored-v2": 3,
+    "authored-contrast-v8": 24
+  },
+  "removed": {
+    "dual-original": 106,
+    "authored-v3": 438,
+    "authored-v2": 14024,
+    "authored-contrast-v8": 95
+  },
+  "totalBefore": 50513,
+  "totalAfter": 35850,
+  "reason": "Second-pass random retained samples showed semantic implausibility in V2/V3/dual; only explicitly natural-reviewed rows remain. V8 contrast retained actual base contexts not repetitive prefix variants. V8 multi kept bounded predicate-object family diversity. Raw quarantined examples unchanged in original corpus."
+}

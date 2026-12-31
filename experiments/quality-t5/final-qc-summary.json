@@ -1,0 +1,37 @@
+{
+  "before": {
+    "dual-original": 6,
+    "talpco-weakword": 1228,
+    "syntheticNER": 4904,
+    "tatoeba": 4498,
+    "wiki": 24026,
+    "authored-v3": 6,
+    "authored-v2": 3,
+    "authored-multiregister-v8": 1134,
+    "authored-contrast-v8": 24,
+    "authored-t4-curated": 105,
+    "authored-t5-curated": 191
+  },
+  "after": {
+    "dual-original": 6,
+    "talpco-weakword": 1228,
+    "syntheticNER": 4904,
+    "tatoeba": 4498,
+    "wiki": 23957,
+    "authored-v3": 6,
+    "authored-v2": 3,
+    "authored-multiregister-v8": 1134,
+    "authored-contrast-v8": 24,
+    "authored-t4-curated": 105,
+    "authored-t5-curated": 191
+  },
+  "excludedReasons": {
+    "extreme_character_fragments": 13,
+    "repeated_list_prefix": 56
+  },
+  "rows": 36056,
+  "normalizedUniqueRows": 36056,
+  "trainSha256": "8cc24172d60106ac54a6a65ab0017a03f212bf3cf754b43ec75d7a748a7021cf",
+  "sourceSha256": "c5dfad3a490b522859af7ed5b3d6d2ccf1396244a68d1a1fbc717d86a0cecac5",
+  "notes": "Conservative extreme fragmentation and duplicate list prefix cap. No official data. Retains natural authentic prose and most distinct NER contexts; avoids treating all proper names as errors."
+}

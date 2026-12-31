@@ -1,0 +1,99 @@
+{
+  "sourceCounts": {
+    "dual-original": {
+      "grouped": 1952,
+      "original": 1952,
+      "retained": 112,
+      "families": 28,
+      "largestFamily": 126,
+      "quarantined": 1840
+    },
+    "talpco-weakword": {
+      "ungrouped": 1228,
+      "original": 1228,
+      "retained": 1228,
+      "families": 1228,
+      "largestFamily": 1,
+      "quarantined": 0
+    },
+    "contrast-v4": {
+      "grouped": 2071,
+      "original": 2071,
+      "families": 169,
+      "largestFamily": 309,
+      "quarantined": 2071
+    },
+    "syntheticNER": {
+      "ungrouped": 4904,
+      "original": 4904,
+      "retained": 4904,
+      "families": 4904,
+      "largestFamily": 1,
+      "quarantined": 0
+    },
+    "tatoeba": {
+      "ungrouped": 4500,
+      "original": 4500,
+      "retained": 4498,
+      "families": 4500,
+      "largestFamily": 1,
+      "quarantined": 2
+    },
+    "wiki": {
+      "ungrouped": 24047,
+      "original": 24047,
+      "retained": 24047,
+      "families": 24047,
+      "largestFamily": 1,
+      "quarantined": 0
+    },
+    "authored-v3": {
+      "grouped": 7455,
+      "original": 7455,
+      "retained": 444,
+      "families": 49,
+      "largestFamily": 368,
+      "quarantined": 7011
+    },
+    "authored-v2": {
+      "ungrouped": 10645,
+      "original": 26437,
+      "grouped": 15792,
+      "retained": 14027,
+      "families": 11894,
+      "largestFamily": 809,
+      "quarantined": 12410
+    },
+    "authored-lexical-v6": {
+      "grouped": 47378,
+      "original": 47378,
+      "families": 42,
+      "largestFamily": 2060,
+      "quarantined": 47378
+    },
+    "authored-multiregister-v8": {
+      "grouped": 19981,
+      "original": 19981,
+      "retained": 1134,
+      "families": 567,
+      "largestFamily": 55,
+      "quarantined": 18847
+    },
+    "authored-contrast-v8": {
+      "ungrouped": 120,
+      "original": 120,
+      "retained": 119,
+      "families": 120,
+      "largestFamily": 1,
+      "quarantined": 1
+    }
+  },
+  "v6KnownTemplates": 42,
+  "v2KnownTemplates": 50,
+  "v3KnownTemplates": 31,
+  "v8Frames": 20,
+  "v8Formats": 16,
+  "selectedRows": 50513,
+  "quarantinedRows": 89560,
+  "note": "No official benchmark. Exact source generator patterns where matched; repeated anchors otherwise. Quarantined rows preserved in original immutable base, not used in T5 quality corpus. Character trigram naturalness only rank within caps using independent authentic training text; subjective sample explicit reject. Preserve multiple grammatical formats per relation, not duplicate lexical variants."
+}
