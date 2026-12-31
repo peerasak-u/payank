@@ -34,6 +34,8 @@ All official scores are frozen JS predictions across 40,073 texts / seven sets. 
 
 - [T30 cross-fit criterion denoising](wordseg-t30-criterion-denoise/): 8,899 weak-label teacher replacements, 0 protected; exact matched control. Fit 87.928→87.869 (reject), held 89.758→90.004. A teacher label guess is not gold; retain source-head training as stronger matched evidence.
 
+- [T30 full-hard loan contrast](wordseg-t30-full-contrast/): 35,668 hard rows after removing 1,131 rows containing held/fit synthetic signatures, same 642 augmented/replay. Synthetic novel span 51→95/160, masked100/160, negative separation 113→109,108/128; independent held macro 89.312→88.983,88.614. Narrow OOV benefit with tradeoff; no official.
+
 ## Current direction
 Payank's structure should provide **probabilistic** priors rather than hard rules or mandatory etymology classes: native Thai-like syllable structure, Indic consonant sequences and silent/implicit vowel marks, Khmer-like weak presyllables and clusters, modern transliteration and adapted codas, plus mixed/unknown forms. Royal register is context, not one etymology. Common cues can cross word boundaries (45.3% of Pali-compatible grapheme-pair occurrences in one held diagnostic). A span-level type estimate should combine contextual evidence and phonology, with no forced origin label.
 

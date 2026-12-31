@@ -1,0 +1,18 @@
+{
+  "allHard": 36799,
+  "hardRowsRemovedForSyntheticFitHeldSignatures": 1131,
+  "hardRowsRemovedForIndependentExactOverlap": 0,
+  "hardRowsTrain": 35668,
+  "syntheticTrainRows": 642,
+  "matchedReplayRows": 642,
+  "reservedSyntheticFitHeldSignatures": 538,
+  "signatureOverlapTrain": 0,
+  "independentFitRows": 165,
+  "independentHeldRows": 174,
+  "syntheticFitRows": 248,
+  "syntheticHeldRows": 288,
+  "meanCharLengthSynthetic": 23.049844236760123,
+  "meanCharLengthReplay": 23.034267912772584,
+  "hardSha256": "38e14d3ec25dd44a57d5eff349536979425752e33c1de85dedb75b1bcbe7b9d2",
+  "note": "Full hard-only pool, no pseudo or official rows loaded for training; fixed independent fit/held and existing synthetic family fit/held. Natural T26 family metrics excluded because full pool includes many formerly reserved groups."
+}

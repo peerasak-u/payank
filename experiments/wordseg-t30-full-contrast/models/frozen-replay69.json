@@ -1,0 +1,89 @@
+{
+  "id": "T30-replay69",
+  "rawBytes": 1105850,
+  "files": {
+    "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+    "abbr-model.json": "33bfb6f8814c30f2f7f6cc1f145013f1dc4cdbd19df8d0ecc800f5862e9356d7",
+    "base/features.mjs": "c87eb3c5e181d68d19535a7c47ca64d716594e037100c2386eae33c848d1915f",
+    "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+    "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+    "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+    "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+    "base/rules.mjs": "0e3d119a2937f3c419976132b4132eb54495fcb845d48ef1d52082bd20bbe3b7",
+    "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+    "features.mjs": "72c976d261f60750d81cbc33ad3b79adbe056a1aef92c7762695c7a13483d480",
+    "learned-abbr.mjs": "61febc9f4dac70133e05b24a6fe3fb292fb8a868ea391b0ffc3befa64e881ce5",
+    "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+    "result.json": "f0b71eb90be89dfe5ef3c98633f9bdbbc1d6369d49b126c80630c59846838e96",
+    "runtime.mjs": "5c653475b9b3182480e321854d8da37062e6750f8bc36eae31bea6907695b289",
+    "weights.bin": "c6f1c4fe338f1f2af7a9a2bc5936033e4ed7c15e56b24c93e423e5f174444edf"
+  },
+  "selection": {
+    "arm": "replay69",
+    "features": 69,
+    "dropProbabilitySyntheticOnly": 0.0,
+    "epoch": 2,
+    "scale": 0.008567100434791385,
+    "bias": -9.9245022283867e-05,
+    "objective": 0.6035740878629933,
+    "wordF1": 0.8622486969471332,
+    "sourceMacro": 0.8634980804584226,
+    "matched": 1158,
+    "predicted": 1379,
+    "gold": 1307,
+    "focalMatched": 0,
+    "focalGold": 0,
+    "focalRecall": 0.0,
+    "nonfocalMatched": 1013,
+    "nonfocalGold": 1156,
+    "nonfocalRecall": 0.8762975778546713,
+    "exactRows": 87,
+    "rows": 165,
+    "extra": 111,
+    "missing": 39,
+    "threshold": 0.75,
+    "selectionObjective": 0.8031396200531314,
+    "syntheticFit": {
+      "positive": {
+        "correct": 46,
+        "total": 160,
+        "rate": 0.2875
+      },
+      "english_like": {
+        "correct": 10,
+        "total": 32,
+        "rate": 0.3125
+      },
+      "japanese_like": {
+        "correct": 4,
+        "total": 32,
+        "rate": 0.125
+      },
+      "mandarin_like": {
+        "correct": 2,
+        "total": 32,
+        "rate": 0.0625
+      },
+      "french_like": {
+        "correct": 0,
+        "total": 32,
+        "rate": 0.0
+      },
+      "khmer_presyllable_like": {
+        "correct": 30,
+        "total": 32,
+        "rate": 0.9375
+      },
+      "negative": {
+        "correct": 74,
+        "total": 88,
+        "rate": 0.8409090909090909
+      },
+      "negative_noun_modifier": {
+        "correct": 74,
+        "total": 88,
+        "rate": 0.8409090909090909
+      }
+    }
+  }
+}
