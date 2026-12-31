@@ -1,0 +1,79 @@
+{
+  "heldScope": "174 independent held; Thai tokens length >=3 UTF-16 code units; diagnostic only; no benchmark rows or train update",
+  "trainingRowsScanned": 39976,
+  "distinctTargets": 717,
+  "aggregate": {
+    "seen_as_gold_token": {
+      "n": 1294,
+      "correct": 1218,
+      "baseCorrect": 1218,
+      "unique": 642,
+      "recall": 0.9412673879443586,
+      "baseRecall": 0.9412673879443586
+    },
+    "seen_as_gold_token (3-5)": {
+      "n": 888,
+      "correct": 857,
+      "baseCorrect": 857,
+      "unique": 343,
+      "recall": 0.9650900900900901,
+      "baseRecall": 0.9650900900900901
+    },
+    "seen_as_gold_token (6+)": {
+      "n": 406,
+      "correct": 361,
+      "baseCorrect": 361,
+      "unique": 299,
+      "recall": 0.8891625615763546,
+      "baseRecall": 0.8891625615763546
+    },
+    "not_in_pinned_training_strings": {
+      "n": 31,
+      "correct": 10,
+      "baseCorrect": 10,
+      "unique": 30,
+      "recall": 0.3225806451612903,
+      "baseRecall": 0.3225806451612903
+    },
+    "not_in_pinned_training_strings (6+)": {
+      "n": 27,
+      "correct": 7,
+      "baseCorrect": 7,
+      "unique": 26,
+      "recall": 0.25925925925925924,
+      "baseRecall": 0.25925925925925924
+    },
+    "substring_only": {
+      "n": 46,
+      "correct": 6,
+      "baseCorrect": 6,
+      "unique": 45,
+      "recall": 0.13043478260869565,
+      "baseRecall": 0.13043478260869565
+    },
+    "substring_only (6+)": {
+      "n": 45,
+      "correct": 5,
+      "baseCorrect": 5,
+      "unique": 44,
+      "recall": 0.1111111111111111,
+      "baseRecall": 0.1111111111111111
+    },
+    "not_in_pinned_training_strings (3-5)": {
+      "n": 4,
+      "correct": 3,
+      "baseCorrect": 3,
+      "unique": 4,
+      "recall": 0.75,
+      "baseRecall": 0.75
+    },
+    "substring_only (3-5)": {
+      "n": 1,
+      "correct": 1,
+      "baseCorrect": 1,
+      "unique": 1,
+      "recall": 1.0,
+      "baseRecall": 1.0
+    }
+  }
+}

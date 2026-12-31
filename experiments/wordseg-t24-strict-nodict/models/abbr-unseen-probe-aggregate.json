@@ -1,0 +1,26 @@
+{
+  "T23:unseen_abbr": {
+    "n": 36,
+    "exact": 0,
+    "spanCrossing": 9,
+    "falseMerges": 0
+  },
+  "T23:punctuation_lookalike": {
+    "n": 18,
+    "exact": 17,
+    "spanCrossing": 0,
+    "falseMerges": 0
+  },
+  "T24:unseen_abbr": {
+    "n": 36,
+    "exact": 27,
+    "spanCrossing": 9,
+    "falseMerges": 0
+  },
+  "T24:punctuation_lookalike": {
+    "n": 18,
+    "exact": 6,
+    "spanCrossing": 0,
+    "falseMerges": 12
+  }
+}

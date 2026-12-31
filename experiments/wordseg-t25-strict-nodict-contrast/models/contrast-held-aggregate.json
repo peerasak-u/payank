@@ -1,0 +1,195 @@
+{
+  "reference": {
+    "T23": {
+      "devFit": 0.8785276970679822,
+      "devHeld": 0.9030111405813502,
+      "stressFit": {
+        "positive": {
+          "n": 66,
+          "correct": 0,
+          "rate": 0
+        },
+        "negative": {
+          "n": 96,
+          "correct": 96,
+          "rate": 1
+        }
+      },
+      "stressHeld": {
+        "positive": {
+          "n": 66,
+          "correct": 0,
+          "rate": 0
+        },
+        "negative": {
+          "n": 102,
+          "correct": 102,
+          "rate": 1
+        }
+      }
+    },
+    "T24": {
+      "devFit": 0.883581545902836,
+      "devHeld": 0.9050110346266989,
+      "stressFit": {
+        "positive": {
+          "n": 66,
+          "correct": 37,
+          "rate": 0.5606060606060606
+        },
+        "negative": {
+          "n": 96,
+          "correct": 70,
+          "rate": 0.7291666666666666
+        }
+      },
+      "stressHeld": {
+        "positive": {
+          "n": 66,
+          "correct": 43,
+          "rate": 0.6515151515151515
+        },
+        "negative": {
+          "n": 102,
+          "correct": 54,
+          "rate": 0.5294117647058824
+        }
+      }
+    }
+  },
+  "fitTop": [
+    {
+      "name": "mlp16",
+      "threshold": 0.3,
+      "devFit": 0.8822036448117633,
+      "stressFit": {
+        "positive": {
+          "n": 66,
+          "correct": 34,
+          "rate": 0.5151515151515151
+        },
+        "negative": {
+          "n": 96,
+          "correct": 96,
+          "rate": 1
+        }
+      },
+      "min": 0.5151515151515151,
+      "balanced": 0.7575757575757576,
+      "eligible": true
+    },
+    {
+      "name": "mlp16",
+      "threshold": 0.5,
+      "devFit": 0.8822036448117633,
+      "stressFit": {
+        "positive": {
+          "n": 66,
+          "correct": 34,
+          "rate": 0.5151515151515151
+        },
+        "negative": {
+          "n": 96,
+          "correct": 96,
+          "rate": 1
+        }
+      },
+      "min": 0.5151515151515151,
+      "balanced": 0.7575757575757576,
+      "eligible": true
+    },
+    {
+      "name": "mlp16",
+      "threshold": 0.7,
+      "devFit": 0.8799402107882951,
+      "stressFit": {
+        "positive": {
+          "n": 66,
+          "correct": 34,
+          "rate": 0.5151515151515151
+        },
+        "negative": {
+          "n": 96,
+          "correct": 96,
+          "rate": 1
+        }
+      },
+      "min": 0.5151515151515151,
+      "balanced": 0.7575757575757576,
+      "eligible": true
+    },
+    {
+      "name": "mlp16",
+      "threshold": 0.85,
+      "devFit": 0.8785443436128957,
+      "stressFit": {
+        "positive": {
+          "n": 66,
+          "correct": 34,
+          "rate": 0.5151515151515151
+        },
+        "negative": {
+          "n": 96,
+          "correct": 96,
+          "rate": 1
+        }
+      },
+      "min": 0.5151515151515151,
+      "balanced": 0.7575757575757576,
+      "eligible": true
+    },
+    {
+      "name": "linear",
+      "threshold": 0.5,
+      "devFit": 0.8821730790486285,
+      "stressFit": {
+        "positive": {
+          "n": 66,
+          "correct": 34,
+          "rate": 0.5151515151515151
+        },
+        "negative": {
+          "n": 96,
+          "correct": 95,
+          "rate": 0.9895833333333334
+        }
+      },
+      "min": 0.5151515151515151,
+      "balanced": 0.7523674242424243,
+      "eligible": true
+    }
+  ],
+  "winner": {
+    "name": "mlp16",
+    "threshold": 0.3,
+    "devFit": 0.8822036448117633,
+    "stressFit": {
+      "positive": {
+        "n": 66,
+        "correct": 34,
+        "rate": 0.5151515151515151
+      },
+      "negative": {
+        "n": 96,
+        "correct": 96,
+        "rate": 1
+      }
+    },
+    "min": 0.5151515151515151,
+    "balanced": 0.7575757575757576,
+    "eligible": true,
+    "devHeld": 0.9050110346266989,
+    "stressHeld": {
+      "positive": {
+        "n": 66,
+        "correct": 38,
+        "rate": 0.5757575757575758
+      },
+      "negative": {
+        "n": 102,
+        "correct": 99,
+        "rate": 0.9705882352941176
+      }
+    }
+  }
+}
