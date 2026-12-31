@@ -1,0 +1,281 @@
+{
+  "scope": "public-safe: source, aggregate and three frozen standalone runtime/model packages. Excludes authored raw corpus, focus identities, private split/source generators, logs, predictions, superseded run and replay rows.",
+  "files": {
+    "README.md": {
+      "bytes": 5905,
+      "sha256": "3487f3a09d666fc86e76e16514facd61447be4a78b0b0a03c3bbb2ec2b6f2bd0"
+    },
+    "audit-safe.py": {
+      "bytes": 2557,
+      "sha256": "00bf6a07c5a4a267a596a8c639a53e58e2fcfef26485301fe6bfe469b6860d89"
+    },
+    "extract.mjs": {
+      "bytes": 3681,
+      "sha256": "fef9f801c5e8f67955c7c98ac3f86e1d33f5cc4367e777be496872ad5a3289c5"
+    },
+    "train.py": {
+      "bytes": 5349,
+      "sha256": "8b141d586a73d75e3369d8b50e371b3bb3071e0a63af06f213907b0cc1c839df"
+    },
+    "package.py": {
+      "bytes": 1266,
+      "sha256": "2267096b5668741057ce947b2f1247b6b68f8bc8da08a2597b79ecebd3fb296a"
+    },
+    "eval-runtime.mjs": {
+      "bytes": 3389,
+      "sha256": "65b7080f57b6441ededaf689a8b498c5874d3dac2bf8c0214043ebb6f673e662"
+    },
+    "feature-parity.mjs": {
+      "bytes": 743,
+      "sha256": "749f65876009dca107494bc768320f9ac257b6f5a9f4c7270419410970e14f41"
+    },
+    "features.mjs": {
+      "bytes": 1664,
+      "sha256": "0d8dd72b38e042b2ac8fea4c012add1b62442074ddd3c1e0f958a6e9fbed8fbd"
+    },
+    "native-indic.mjs": {
+      "bytes": 4275,
+      "sha256": "b8705c31f21a9c81c6212642c1ac393c3ff1cfa15b28b07b76b3378f52005d0d"
+    },
+    "native-indic-fast.mjs": {
+      "bytes": 4271,
+      "sha256": "fbc34e7ab50899fe5d6e90e532f46d117d36f8bd997bc94038e9ed16139dbc86"
+    },
+    "features-fast.mjs": {
+      "bytes": 1782,
+      "sha256": "d4034b01874c8c8fafd305513c6e430b955f1f041edeccf1cfcfa7f9642bdab4"
+    },
+    "runtime.mjs": {
+      "bytes": 1167,
+      "sha256": "5c653475b9b3182480e321854d8da37062e6750f8bc36eae31bea6907695b289"
+    },
+    "contrast-aggregate.json": {
+      "bytes": 771,
+      "sha256": "559eb131a4ff346e1272acc89fbf6fa6870fde8626e5160765f4bcc4e8bcbc16"
+    },
+    "replay-aggregate.json": {
+      "bytes": 304,
+      "sha256": "de1734f42d63e7d2c87f15d7edd0e9a289d4e2f6ec76f6341c1714c5d757534a"
+    },
+    "audit-aggregate.json": {
+      "bytes": 426,
+      "sha256": "2d94c8efeb3a7ddf87733290cb29a94caea093dc7f37a0edbd86e157d620f06b"
+    },
+    "fit-selection.json": {
+      "bytes": 1787,
+      "sha256": "3cdb60babcec1d743ecf9d8625b38cb376dedfc847562e9061779d70e17f8ee8"
+    },
+    "runtime-aggregate.json": {
+      "bytes": 4906,
+      "sha256": "6d3afce0308180a5e7258bd9dbebf113557099836b0a7858bcacfd17542c0838"
+    },
+    "feature-parity-aggregate.json": {
+      "bytes": 49,
+      "sha256": "52f62cbd6be8ef07927f623eed4c5a4f460f8bedcb6af0c9ec2e2de6f9544d5a"
+    },
+    "frozen-matched-replay.json": {
+      "bytes": 1955,
+      "sha256": "e4e30ea0080e7dad08284700475e48e5cdd3345a5ee2d55e9255da8e7cf23d24"
+    },
+    "frozen-contrast.json": {
+      "bytes": 1942,
+      "sha256": "65633f830c66377d7713a40118fcba6c034a8889e3b5efafdcf0080bd5999348"
+    },
+    "frozen-contrast-mask45.json": {
+      "bytes": 1957,
+      "sha256": "1ae9b06c38657f7abb35b70523f09ef4093396dbc96c2a8a71baac6e573022c0"
+    },
+    "package-matched-replay/abbr-candidates.mjs": {
+      "bytes": 1711,
+      "sha256": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2"
+    },
+    "package-matched-replay/abbr-model.json": {
+      "bytes": 27791,
+      "sha256": "33bfb6f8814c30f2f7f6cc1f145013f1dc4cdbd19df8d0ecc800f5862e9356d7"
+    },
+    "package-matched-replay/base/features.mjs": {
+      "bytes": 2135,
+      "sha256": "c87eb3c5e181d68d19535a7c47ca64d716594e037100c2386eae33c848d1915f"
+    },
+    "package-matched-replay/base/payank/dist/context.js": {
+      "bytes": 104,
+      "sha256": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc"
+    },
+    "package-matched-replay/base/payank/dist/index.js": {
+      "bytes": 7058,
+      "sha256": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46"
+    },
+    "package-matched-replay/base/payank/dist/lexicon.js": {
+      "bytes": 94,
+      "sha256": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae"
+    },
+    "package-matched-replay/base/payank/dist/phonology.js": {
+      "bytes": 8545,
+      "sha256": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4"
+    },
+    "package-matched-replay/base/rules.mjs": {
+      "bytes": 1432,
+      "sha256": "0e3d119a2937f3c419976132b4132eb54495fcb845d48ef1d52082bd20bbe3b7"
+    },
+    "package-matched-replay/base/syllable-features.mjs": {
+      "bytes": 1435,
+      "sha256": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6"
+    },
+    "package-matched-replay/features.mjs": {
+      "bytes": 1629,
+      "sha256": "f74891b8b5c7328138a732e1bcd2397a69c437428a554414aef144fb4daa189c"
+    },
+    "package-matched-replay/learned-abbr.mjs": {
+      "bytes": 621,
+      "sha256": "61febc9f4dac70133e05b24a6fe3fb292fb8a868ea391b0ffc3befa64e881ce5"
+    },
+    "package-matched-replay/native-indic.mjs": {
+      "bytes": 4275,
+      "sha256": "b8705c31f21a9c81c6212642c1ac393c3ff1cfa15b28b07b76b3378f52005d0d"
+    },
+    "package-matched-replay/node-loader.mjs": {
+      "bytes": 38,
+      "sha256": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f"
+    },
+    "package-matched-replay/result.json": {
+      "bytes": 110,
+      "sha256": "d7905d01782c0917ba9442ac67c3123878b00e9c451f81783b6ec0609bd97f14"
+    },
+    "package-matched-replay/runtime.mjs": {
+      "bytes": 1167,
+      "sha256": "5c653475b9b3182480e321854d8da37062e6750f8bc36eae31bea6907695b289"
+    },
+    "package-matched-replay/weights.bin": {
+      "bytes": 1048576,
+      "sha256": "13347f506276aa7166cf14523052bd75e35de3c3f5bcbbf4c6af8b3ccfc40afd"
+    },
+    "package-contrast/abbr-candidates.mjs": {
+      "bytes": 1711,
+      "sha256": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2"
+    },
+    "package-contrast/abbr-model.json": {
+      "bytes": 27791,
+      "sha256": "33bfb6f8814c30f2f7f6cc1f145013f1dc4cdbd19df8d0ecc800f5862e9356d7"
+    },
+    "package-contrast/base/features.mjs": {
+      "bytes": 2135,
+      "sha256": "c87eb3c5e181d68d19535a7c47ca64d716594e037100c2386eae33c848d1915f"
+    },
+    "package-contrast/base/payank/dist/context.js": {
+      "bytes": 104,
+      "sha256": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc"
+    },
+    "package-contrast/base/payank/dist/index.js": {
+      "bytes": 7058,
+      "sha256": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46"
+    },
+    "package-contrast/base/payank/dist/lexicon.js": {
+      "bytes": 94,
+      "sha256": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae"
+    },
+    "package-contrast/base/payank/dist/phonology.js": {
+      "bytes": 8545,
+      "sha256": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4"
+    },
+    "package-contrast/base/rules.mjs": {
+      "bytes": 1432,
+      "sha256": "0e3d119a2937f3c419976132b4132eb54495fcb845d48ef1d52082bd20bbe3b7"
+    },
+    "package-contrast/base/syllable-features.mjs": {
+      "bytes": 1435,
+      "sha256": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6"
+    },
+    "package-contrast/features.mjs": {
+      "bytes": 1629,
+      "sha256": "f74891b8b5c7328138a732e1bcd2397a69c437428a554414aef144fb4daa189c"
+    },
+    "package-contrast/learned-abbr.mjs": {
+      "bytes": 621,
+      "sha256": "61febc9f4dac70133e05b24a6fe3fb292fb8a868ea391b0ffc3befa64e881ce5"
+    },
+    "package-contrast/native-indic.mjs": {
+      "bytes": 4275,
+      "sha256": "b8705c31f21a9c81c6212642c1ac393c3ff1cfa15b28b07b76b3378f52005d0d"
+    },
+    "package-contrast/node-loader.mjs": {
+      "bytes": 38,
+      "sha256": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f"
+    },
+    "package-contrast/result.json": {
+      "bytes": 109,
+      "sha256": "3620ebfdc90c4da19c44779964cf5b9dd872a41c1d06fb0cc81cad7c5438327f"
+    },
+    "package-contrast/runtime.mjs": {
+      "bytes": 1167,
+      "sha256": "5c653475b9b3182480e321854d8da37062e6750f8bc36eae31bea6907695b289"
+    },
+    "package-contrast/weights.bin": {
+      "bytes": 1048576,
+      "sha256": "9a1ee0f18c022244b79b431838f9b14dc90ae8ed75211c773f373a6b1c976a38"
+    },
+    "package-contrast-mask45/abbr-candidates.mjs": {
+      "bytes": 1711,
+      "sha256": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2"
+    },
+    "package-contrast-mask45/abbr-model.json": {
+      "bytes": 27791,
+      "sha256": "33bfb6f8814c30f2f7f6cc1f145013f1dc4cdbd19df8d0ecc800f5862e9356d7"
+    },
+    "package-contrast-mask45/base/features.mjs": {
+      "bytes": 2135,
+      "sha256": "c87eb3c5e181d68d19535a7c47ca64d716594e037100c2386eae33c848d1915f"
+    },
+    "package-contrast-mask45/base/payank/dist/context.js": {
+      "bytes": 104,
+      "sha256": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc"
+    },
+    "package-contrast-mask45/base/payank/dist/index.js": {
+      "bytes": 7058,
+      "sha256": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46"
+    },
+    "package-contrast-mask45/base/payank/dist/lexicon.js": {
+      "bytes": 94,
+      "sha256": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae"
+    },
+    "package-contrast-mask45/base/payank/dist/phonology.js": {
+      "bytes": 8545,
+      "sha256": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4"
+    },
+    "package-contrast-mask45/base/rules.mjs": {
+      "bytes": 1432,
+      "sha256": "0e3d119a2937f3c419976132b4132eb54495fcb845d48ef1d52082bd20bbe3b7"
+    },
+    "package-contrast-mask45/base/syllable-features.mjs": {
+      "bytes": 1435,
+      "sha256": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6"
+    },
+    "package-contrast-mask45/features.mjs": {
+      "bytes": 1629,
+      "sha256": "f74891b8b5c7328138a732e1bcd2397a69c437428a554414aef144fb4daa189c"
+    },
+    "package-contrast-mask45/learned-abbr.mjs": {
+      "bytes": 621,
+      "sha256": "61febc9f4dac70133e05b24a6fe3fb292fb8a868ea391b0ffc3befa64e881ce5"
+    },
+    "package-contrast-mask45/native-indic.mjs": {
+      "bytes": 4275,
+      "sha256": "b8705c31f21a9c81c6212642c1ac393c3ff1cfa15b28b07b76b3378f52005d0d"
+    },
+    "package-contrast-mask45/node-loader.mjs": {
+      "bytes": 38,
+      "sha256": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f"
+    },
+    "package-contrast-mask45/result.json": {
+      "bytes": 109,
+      "sha256": "9c634673ce6c5e25a9d34bd550be103fb3b458b045fb7edff6084d5f8b29d03c"
+    },
+    "package-contrast-mask45/runtime.mjs": {
+      "bytes": 1167,
+      "sha256": "5c653475b9b3182480e321854d8da37062e6750f8bc36eae31bea6907695b289"
+    },
+    "package-contrast-mask45/weights.bin": {
+      "bytes": 1048576,
+      "sha256": "f5afa5fadc43a6aa110e7b4888fb40208d4d954fc7ce864f087be42b7b51d742"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "rows": {
+    "train:join": 37,
+    "train:cut": 35,
+    "fit:join": 6,
+    "fit:cut": 5,
+    "held:join": 18,
+    "held:cut": 14
+  },
+  "families": {
+    "held": 9,
+    "train": 20,
+    "fit": 3
+  },
+  "rejected": {
+    "prior diagnostic signature": 7,
+    "non-novel cross signature": 6,
+    "unpaired family": 4
+  },
+  "sha256": "91a7cc02ef5e042387527be497d40cf6fdcf26b1ab3d0a667e2a987f4035baad",
+  "pinnedHardRows": 36799,
+  "pinnedPseudoRows": 3177,
+  "otherAuthoredAugmentedRowsAudited": 642,
+  "priorFamilyPartitionsAudited": 4,
+  "priorLoanContrastFitHeldAudited": true,
+  "leakage": {
+    "heldAndFitSignaturesInPinnedOrOtherFoldText": 0,
+    "priorReservedSignaturesInAuthoredText": 0
+  },
+  "cueCounts": {
+    "train": 20,
+    "fit": 3,
+    "held": 9
+  }
+}

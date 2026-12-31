@@ -1,0 +1,16 @@
+{
+  "authoredRows": 115,
+  "pinnedHard": 36799,
+  "pinnedPseudo": 3177,
+  "otherAuthoredTrainingAudited": 642,
+  "allChecksPassed": true,
+  "violations": {
+    "normalizedAuthoredExactInNaturalDev": 0,
+    "exactAuthoredTextInPinnedOrAug": 0,
+    "targetSignatureInPinnedOrAug": 0,
+    "crossFoldTargetSignature": 0,
+    "priorDiagnosticSignatureInAuthoredText": 0,
+    "focalSpanMismatch": 0,
+    "focalCueMismatch": 0
+  }
+}

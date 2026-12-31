@@ -1,0 +1,71 @@
+{
+  "arms": [
+    {
+      "arm": "matched-replay",
+      "features": 81,
+      "dropProbability": 0.0,
+      "epoch": 2,
+      "scale": 0.008384671736889936,
+      "bias": -0.00012448894267436117,
+      "micro": 0.8670862643465383,
+      "sourceMacro": 0.8690753723778828,
+      "matched": 1171,
+      "predicted": 1394,
+      "gold": 1307,
+      "threshold": -0.25,
+      "rows": 165
+    },
+    {
+      "arm": "contrast",
+      "features": 81,
+      "dropProbability": 0.0,
+      "epoch": 2,
+      "scale": 0.008385121353029266,
+      "bias": -0.0001268227060791105,
+      "micro": 0.8670862643465383,
+      "sourceMacro": 0.8690753723778828,
+      "matched": 1171,
+      "predicted": 1394,
+      "gold": 1307,
+      "threshold": -0.25,
+      "rows": 165
+    },
+    {
+      "arm": "contrast-mask45",
+      "features": 81,
+      "dropProbability": 0.45,
+      "epoch": 2,
+      "scale": 0.00835772198954905,
+      "bias": -0.00012520533346105367,
+      "micro": 0.8670862643465383,
+      "sourceMacro": 0.8681847543837043,
+      "matched": 1171,
+      "predicted": 1394,
+      "gold": 1307,
+      "threshold": -0.25,
+      "rows": 165
+    }
+  ],
+  "winner": {
+    "arm": "matched-replay",
+    "features": 81,
+    "dropProbability": 0.0,
+    "epoch": 2,
+    "scale": 0.008384671736889936,
+    "bias": -0.00012448894267436117,
+    "micro": 0.8670862643465383,
+    "sourceMacro": 0.8690753723778828,
+    "matched": 1171,
+    "predicted": 1394,
+    "gold": 1307,
+    "threshold": -0.25,
+    "rows": 165
+  },
+  "criterion": "natural 165 fit only: macro over training-source groups, micro tie-break; synthetic fit/held not used for tuning; benchmark never loaded",
+  "epochs": 5,
+  "repeat": 64,
+  "extraWeight": 1.5,
+  "matchedFocalTrain": 62,
+  "hardPositions": 1412478,
+  "seed": 20261240
+}

@@ -39,6 +39,8 @@ All official scores are frozen JS predictions across 40,073 texts / seven sets. 
 
 - [T31 same-surface contextual diagnostic](wordseg-t31-same-surface-probe/): 8 authored ambiguity families, 16 contexts changing segmentation of same string. T23/T25 8/16 exact focal, 0/8 correct in both contexts. T26 source 1/8 both. Small illustrative non-human-gold probe; no training/selection.
 
+- [T30 same-grapheme Indic contrast](wordseg-t30-indic-contrast/): 9 novel held paired cue families, 32 focal probes; replay balanced cue 76.19%, contrast 79.76%, masked 82.54%; false merges 2→1, both-context families 4→5/9. Natural held 89.302→89.266. Tiny authored set, not human gold; no official and no promotion.
+
 ## Current direction
 Payank's structure should provide **probabilistic** priors rather than hard rules or mandatory etymology classes: native Thai-like syllable structure, Indic consonant sequences and silent/implicit vowel marks, Khmer-like weak presyllables and clusters, modern transliteration and adapted codas, plus mixed/unknown forms. Royal register is context, not one etymology. Common cues can cross word boundaries (45.3% of Pali-compatible grapheme-pair occurrences in one held diagnostic). A span-level type estimate should combine contextual evidence and phonology, with no forced origin label.
 

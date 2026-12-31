@@ -1,0 +1,226 @@
+[
+  {
+    "arm": "matched-replay",
+    "size": 1106721,
+    "naturalFit": {
+      "rows": 165,
+      "matched": 1242,
+      "predicted": 1467,
+      "gold": 1387,
+      "micro": 0.8703573931324456,
+      "macro": 0.8746550902291685,
+      "exact": 91
+    },
+    "naturalHeld": {
+      "rows": 174,
+      "matched": 1458,
+      "predicted": 1722,
+      "gold": 1629,
+      "micro": 0.8701880035810206,
+      "macro": 0.8930163183523787,
+      "exact": 97
+    },
+    "contrastFit": {
+      "join": {
+        "total": 6,
+        "correctCue": 4,
+        "exactSpanEligible": 6,
+        "exactSpan": 4
+      },
+      "cut": {
+        "total": 5,
+        "correctCue": 4,
+        "exactSpanEligible": 5,
+        "exactSpan": 3
+      },
+      "family": 3,
+      "familyBothCueAll": 1,
+      "balancedCue": 0.7333333333333334
+    },
+    "contrastHeld": {
+      "join": {
+        "total": 18,
+        "correctCue": 12,
+        "exactSpanEligible": 16,
+        "exactSpan": 8
+      },
+      "cut": {
+        "total": 14,
+        "correctCue": 12,
+        "exactSpanEligible": 13,
+        "exactSpan": 8
+      },
+      "family": 9,
+      "familyBothCueAll": 4,
+      "balancedCue": 0.7619047619047619
+    }
+  },
+  {
+    "arm": "contrast",
+    "size": 1106720,
+    "naturalFit": {
+      "rows": 165,
+      "matched": 1242,
+      "predicted": 1467,
+      "gold": 1387,
+      "micro": 0.8703573931324456,
+      "macro": 0.8746550902291685,
+      "exact": 91
+    },
+    "naturalHeld": {
+      "rows": 174,
+      "matched": 1457,
+      "predicted": 1722,
+      "gold": 1629,
+      "micro": 0.8695911668158759,
+      "macro": 0.8926596849714942,
+      "exact": 97
+    },
+    "contrastFit": {
+      "join": {
+        "total": 6,
+        "correctCue": 4,
+        "exactSpanEligible": 6,
+        "exactSpan": 4
+      },
+      "cut": {
+        "total": 5,
+        "correctCue": 4,
+        "exactSpanEligible": 5,
+        "exactSpan": 3
+      },
+      "family": 3,
+      "familyBothCueAll": 1,
+      "balancedCue": 0.7333333333333334
+    },
+    "contrastHeld": {
+      "join": {
+        "total": 18,
+        "correctCue": 12,
+        "exactSpanEligible": 16,
+        "exactSpan": 8
+      },
+      "cut": {
+        "total": 14,
+        "correctCue": 13,
+        "exactSpanEligible": 13,
+        "exactSpan": 9
+      },
+      "family": 9,
+      "familyBothCueAll": 5,
+      "balancedCue": 0.7976190476190477
+    }
+  },
+  {
+    "arm": "contrast-mask45",
+    "size": 1106720,
+    "naturalFit": {
+      "rows": 165,
+      "matched": 1242,
+      "predicted": 1467,
+      "gold": 1387,
+      "micro": 0.8703573931324456,
+      "macro": 0.8740284653898414,
+      "exact": 90
+    },
+    "naturalHeld": {
+      "rows": 174,
+      "matched": 1457,
+      "predicted": 1722,
+      "gold": 1629,
+      "micro": 0.8695911668158759,
+      "macro": 0.8926596849714942,
+      "exact": 97
+    },
+    "contrastFit": {
+      "join": {
+        "total": 6,
+        "correctCue": 4,
+        "exactSpanEligible": 6,
+        "exactSpan": 4
+      },
+      "cut": {
+        "total": 5,
+        "correctCue": 4,
+        "exactSpanEligible": 5,
+        "exactSpan": 3
+      },
+      "family": 3,
+      "familyBothCueAll": 1,
+      "balancedCue": 0.7333333333333334
+    },
+    "contrastHeld": {
+      "join": {
+        "total": 18,
+        "correctCue": 13,
+        "exactSpanEligible": 16,
+        "exactSpan": 9
+      },
+      "cut": {
+        "total": 14,
+        "correctCue": 13,
+        "exactSpanEligible": 13,
+        "exactSpan": 9
+      },
+      "family": 9,
+      "familyBothCueAll": 5,
+      "balancedCue": 0.8253968253968254
+    }
+  },
+  {
+    "arm": "T25-reference",
+    "note": "All authored held/fit signatures absent pinned hard+pseudo used for T25. Standalone strict baseline; not a matched training arm.",
+    "naturalFit": {
+      "rows": 165,
+      "matched": 1261,
+      "predicted": 1484,
+      "gold": 1387,
+      "micro": 0.8784395680947406,
+      "macro": 0.8822036448117633,
+      "exact": 95
+    },
+    "naturalHeld": {
+      "rows": 174,
+      "matched": 1488,
+      "predicted": 1735,
+      "gold": 1629,
+      "micro": 0.8846611177170036,
+      "macro": 0.9050110346266989,
+      "exact": 105
+    },
+    "contrastFit": {
+      "join": {
+        "total": 6,
+        "correctCue": 6,
+        "exactSpanEligible": 6,
+        "exactSpan": 6
+      },
+      "cut": {
+        "total": 5,
+        "correctCue": 4,
+        "exactSpanEligible": 5,
+        "exactSpan": 4
+      },
+      "family": 3,
+      "familyBothCueAll": 2,
+      "balancedCue": 0.9
+    },
+    "contrastHeld": {
+      "join": {
+        "total": 18,
+        "correctCue": 11,
+        "exactSpanEligible": 16,
+        "exactSpan": 9
+      },
+      "cut": {
+        "total": 14,
+        "correctCue": 12,
+        "exactSpanEligible": 13,
+        "exactSpan": 10
+      },
+      "family": 9,
+      "familyBothCueAll": 4,
+      "balancedCue": 0.7341269841269842
+    }
+  }
+]

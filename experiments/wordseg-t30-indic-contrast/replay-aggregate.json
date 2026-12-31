@@ -1,0 +1,8 @@
+{
+  "matchedTrainExamples": 62,
+  "unmatchedTrainExamples": 10,
+  "matchedCut": 27,
+  "matchedJoin": 35,
+  "replayCandidatePositions": 2045,
+  "replaySourcePolicy": "reviewed/authored pinned hard only, no prior diagnostic signatures in chosen texts; exact same grapheme pair & focal label; equal count"
+}
