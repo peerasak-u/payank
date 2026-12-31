@@ -1,0 +1,60 @@
+{
+  "id": "s18-contextual-syllable-offset",
+  "selection": "best fixed 525-vector independent full-text dev grid, including optional independently learned span prior; fused DP exact independent-dev parity",
+  "rawBytes": 1325348,
+  "files": {
+    "config.json": "fe79a43eca7942b302cc261194d784c92c3726f86344c564884f1bdeef3ac516",
+    "features.mjs": "c87eb3c5e181d68d19535a7c47ca64d716594e037100c2386eae33c848d1915f",
+    "kernels.mjs": "5fe5bb695cb17f38ce806ca07d59ed5af3c2a190422ed17a957592b483cc7421",
+    "kernels.wasm": "dd3a802e0427f8fda39b60dc0f29c8a7c1541eb54b5fb6faf0ad87d273e44a82",
+    "lex/NOTICE": "cf1d2d386815ece43d068947bbe296f5f0536120facbd0fa84496af4b38231d4",
+    "lex/build.py": "a38c2eda78f3443b900cb18775ad5c175d8dee87a8b02a1ded7f1e1facb39fec",
+    "lex/lookup.mjs": "3124967d6d84f661a344a9305355505bed90e57ae4afc35072851b6803670c3f",
+    "lex/metadata.json": "219dcea4ebabd72d934aa09bdaddb61eb783fd45301d0b6fe2b50ae6b9d8127e",
+    "lex/words.bloom": "f635188727cbcc2b787a7dd44d5c3ad76719b31444d3cb816a629af6834fa4fa",
+    "node-loader.mjs": "3f2f578315853e85a231d701704f5b0aabed4ddd202a53477b7f13d5a789f233",
+    "payank/dist/context.js": "3b53ffa01f7a68db925e7e143bbaaa0cb884cc47e6966326f8aa206bb0d9f030",
+    "payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+    "payank/dist/lexicon.js": "0a78afc259d6a4d4811b845027f71ad5a79d22f0962d4a54600520bd516cf9f6",
+    "payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+    "rules.mjs": "b2ea7d465a17cfff1fd3071d8d0b684ee1874602fdf48eba035b831f26becc8c",
+    "runtime.mjs": "77f59f46274cba3989e5e93efaf35b0734612f4a1295c4295ab9ee7821aa58c3",
+    "s3.bin": "df650f395cbc1d036fd6cff0c908f90c85f16af6a9169a231a33423f46ed074d",
+    "s3.json": "c496a7ac10e85dae38a1480057331775398399963272171fb1e4ab1c3d0c04b2",
+    "span-prior.bin": "03ad0778124b051bb1636c309ad10cd5230a1287c3ff8c9cfd2db357e5d2f65b",
+    "span-prior.mjs": "485c61079f468b651d7642e9e175844b09a66d941fa21ac083ddb94899cdf242",
+    "syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6"
+  },
+  "trainSha256": "58eb22335e744df64288915e263a6150d19a541392de7d7c070d94a6107c597f",
+  "devSha256": "e2feb2a9cc494a05fb28f02f6bd91c7ae1fc702dd375b7600db348cc457029d0",
+  "completedRunSha": "c4f4933f7b715207b7b5bbd26b72c3be1ca8ebba8bdd3de95e229747e23149aa",
+  "dev": {
+    "threshold": 0.9,
+    "spanWeight": 0.1,
+    "lexWeight": 0,
+    "priorWeight": 0.5,
+    "f1": 0.8454017920559398,
+    "by": {
+      "talpco-weakword": 0.8681318681318682,
+      "syntheticNER": 0.837573385518591,
+      "tatoeba": 0.8976109215017065,
+      "wiki": 0.7782909930715936
+    },
+    "rule": {
+      "name": "mixed",
+      "abbr": true
+    }
+  },
+  "extraPseudo": {
+    "studentTrainSha": "8fe50c1bbeb506acf8858147f9629bdb3db0cf8ad28c058fce9eb52af540208d",
+    "targetSha": "997d6e95088fdd63cb6a38373e3488ba4e1ecf731c567e236f335326b6521853",
+    "maskSha": "00c19cc0e824dc4af4f2d70b51534df970c235b1e88ef03755cf5cf6c527e476",
+    "hardMaskSha": "e5b652e9647521c35cd3b40c0c2b5e7f208a31a53f19e7291001c1f532353a01",
+    "hardYSha": "3b082c2d2ae5461ee3cc78c1a5ac34c69b00340c7dfecbf494b7087951909733",
+    "hardOverrides": 778,
+    "rows": 3781,
+    "gateCoverage": 0.8210850590450112,
+    "teacherMix": "Independent never-official T1/T2 fixed .5/.5-.5 gates, exact transferred reviewed/verified hard overrides on repaired Wiki only",
+    "gate": "Original frozen asymmetric gates, all abstained positions masked; verified hard overrides only"
+  }
+}

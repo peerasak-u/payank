@@ -1,0 +1,7 @@
+{
+  "checkedRepairedRows": 1317,
+  "officialRowsMin32Chars": 34783,
+  "containedFullOfficialRowsMatched": 0,
+  "minNormalizedChars": 32,
+  "note": "Post-freeze exact contained official row check on new restored paragraphs only, aggregate no row identifiers. Exact row audit separate."
+}

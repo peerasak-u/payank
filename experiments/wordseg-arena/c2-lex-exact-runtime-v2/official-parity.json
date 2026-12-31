@@ -1,0 +1,15 @@
+{
+  "exactAllSevenSets": true,
+  "rows": 40073,
+  "parent": "arena-c2-lex",
+  "parentOfficialAggregate": {
+    "wordF1Unrounded": 80.27932307937748,
+    "boundaryF1Unrounded": 90.31202586868574,
+    "lines": 40073,
+    "sets": 7,
+    "rawBytes": 1242149,
+    "actualStandaloneJS": true,
+    "auditZero": true
+  },
+  "note": "Engineering parity only, no benchmark-guided tuning or score changes. Identical SHA-256 serialized prediction outputs."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "arena-c2-lex-exact-runtime-v2",
+  "selection": "Exact runtime-only transformation: reuse identical original Payank grammar ends, remove per-position array allocations. No weights/thresholds changed. Whole-token independent 339 parity and exact Float32 589 runs.",
+  "rawBytes": 1242235,
+  "files": {
+    "node-loader.mjs": "458540589f47070b5547f74d87b04e9819eea23992618885373abfe19f57ec4c",
+    "prior.bin": "876ebf36ab132d98c3a8a23351ad18435f2b8c472c815689d3305c94d2d2f4a6",
+    "result.json": "6f33f4d7338c10655698bcb8cb73d0c179cd61af466f3b5631a0abde48127b82",
+    "weights.bin": "806185ae7ccf3fe2fe984eaa8a19ee7d9e73d6a274e84b6adaac36dc0f4aecd6",
+    "rules.mjs": "b2ea7d465a17cfff1fd3071d8d0b684ee1874602fdf48eba035b831f26becc8c",
+    "syllable-features.mjs": "21ff81ec30ef27c3154cf61d740ad2520f1ee3fd7e3c92bac4a14f240c1ca9cc",
+    "features.mjs": "c87eb3c5e181d68d19535a7c47ca64d716594e037100c2386eae33c848d1915f",
+    "runtime.mjs": "22bb79828092f7612e2e5e30bc6c3826bfd64972f7c1e08d085ee4229fcc452f",
+    "payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+    "payank/dist/lexicon.js": "0a78afc259d6a4d4811b845027f71ad5a79d22f0962d4a54600520bd516cf9f6",
+    "payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+    "payank/dist/context.js": "3b53ffa01f7a68db925e7e143bbaaa0cb884cc47e6966326f8aa206bb0d9f030"
+  },
+  "trainSha256": "3e1ae34cca6ba40da19b2f553aa63f2f2a433f5f1f395625288d3c8816641b86",
+  "devSha256": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+  "arenaAggregate": {
+    "model": "arena-c2-lex/package",
+    "microWordF1": 89.89830508474576,
+    "familyMacroWordF1": 89.91688481218816,
+    "exact": 28,
+    "n": 60
+  },
+  "priorSha": "876ebf36ab132d98c3a8a23351ad18435f2b8c472c815689d3305c94d2d2f4a6",
+  "baseWeightsSha": "806185ae7ccf3fe2fe984eaa8a19ee7d9e73d6a274e84b6adaac36dc0f4aecd6",
+  "parentFrozenSha": "756a42b93ebb6494134be290d9e113fd40ae5d410145190e7f6dd2e1334bfe80"
+}
