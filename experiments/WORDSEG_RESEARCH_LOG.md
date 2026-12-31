@@ -55,6 +55,8 @@ All official scores are frozen JS predictions across 40,073 texts / seven sets. 
 
 - [T35 direct grammar boundary encoder](wordseg-t35-grammar-boundary-encoder/): 14,658 matched hard train rows, base41/geometry65/grammar65. Grammar focal family-held 99/251 vs82 geometry but fit loses; held general macro88.33 vs T25 90.50, threshold-free junction AUC worse; 257.14 ms/100 vs31.05 T25, 1,261,824 bytes. No official/no promotion. Frozen T34 vowel-frame bug เอาะ→V_AU documented, 1,606/236,797 train junctions and 12/2,138 independent held affected-frame uses; impact unknown, future exact-frame regression spec.
 
+- [T35 post-freeze OpenThai diagnostic](wordseg-t35-grammar-boundary-encoder/OFFICIAL_DIAGNOSTIC.md): all 40,073 rows / 7 pinned sets, frozen T25 80.6304 Word F1, T35 base 79.3964, geometry 79.0295, grammar 77.1583; boundary F1 90.6169/90.0076/89.8286/88.8645. Grammar loses to geometry in all seven sets; no tuning or promotion. Zero exact normalized and contained official full-row overlap (>=32 chars) in hard pool and independent references.
+
 ## Current direction
 Payank's structure should provide **probabilistic** priors rather than hard rules or mandatory etymology classes: native Thai-like syllable structure, Indic consonant sequences and silent/implicit vowel marks, Khmer-like weak presyllables and clusters, modern transliteration and adapted codas, plus mixed/unknown forms. Royal register is context, not one etymology. Common cues can cross word boundaries (45.3% of Pali-compatible grapheme-pair occurrences in one held diagnostic). A span-level type estimate should combine contextual evidence and phonology, with no forced origin label.
 

@@ -1,6 +1,6 @@
 # Payank T35: directly learned structural Markov boundary features
 
-Archived matched architecture pilot, **not promoted**. No dictionary, no benchmark input/labels in training or selection, no official score. T34 abstract positive-word Markov model gave strong matched candidate wordness signal but a posthoc decoder did not improve T25. T35 puts the structural evidence directly into a trainable sparse boundary encoder instead of a postprocessor.
+Archived matched architecture pilot, **not promoted**. No dictionary, no benchmark input/labels in training or selection, no official score at archive time. A later [post-freeze OpenThai diagnostic](OFFICIAL_DIAGNOSTIC.md) confirms no promotion. T34 abstract positive-word Markov model gave strong matched candidate wordness signal but a posthoc decoder did not improve T25. T35 puts the structural evidence directly into a trainable sparse boundary encoder instead of a postprocessor.
 
 ## Matched design
 
