@@ -1,0 +1,3 @@
+import fs from 'node:fs';import {createShared,candidates,decode,runs,other,post} from './runtime.mjs';import {createLex} from './lex/lookup.mjs';const read=f=>fs.readFileSync(new URL(f,import.meta.url)),cfg=JSON.parse(read('s3.json')),v=JSON.parse(read('config.json')),m=createShared(cfg,read('s3.bin'));const lex=v.lexWeight?createLex(read('lex/words.bloom')):null;
+export function tokenize(text){let out=[];for(const r of runs(text)){if(r.thai){const g=candidates(r.text,m.logits(r.text),lex);for(const [a,b] of decode(g,v.threshold,v.spanWeight,v.lexWeight))out.push(r.text.slice(a,b))}else out.push(...other(r.text,v.rule))}return post(out,v.rule)}
+export function segment(text){let i=0;return tokenize(text).map(t=>{const s=i;i+=t.length;return{text:t,start:s,end:i}})}
