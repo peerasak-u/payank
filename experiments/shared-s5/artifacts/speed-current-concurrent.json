@@ -1,0 +1,38 @@
+{
+  "note": "Single pinned CPU0; concurrent model training, so wall latency provisional. CPU process time separately recorded.",
+  "chars": 7146,
+  "models": [
+    {
+      "name": "s5",
+      "init": 66.53669000000001,
+      "wall": [
+        215.778772,
+        111.41080700000009,
+        81.98847100000012
+      ],
+      "cpu": [
+        216.254,
+        111.421,
+        81.995
+      ],
+      "wallMedian": 111.41080700000009,
+      "cpuMedian": 111.421
+    },
+    {
+      "name": "s3",
+      "init": 54.663629000000014,
+      "wall": [
+        166.00385799999992,
+        114.34709799999996,
+        83.20341100000019
+      ],
+      "cpu": [
+        166.038,
+        114.369,
+        83.227
+      ],
+      "wallMedian": 114.34709799999996,
+      "cpuMedian": 114.369
+    }
+  ]
+}
