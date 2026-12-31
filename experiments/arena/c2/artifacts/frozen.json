@@ -1,0 +1,51 @@
+{
+  "id": "arena-c2-wide-sparse-context",
+  "selection": "Fresh independently trained T6 sparse logistic pilot variant preregistered before arena reserve; independent fixed dev threshold, hidden 60-row validation before official; no teacher",
+  "rawBytes": 1076636,
+  "files": {
+    "features.mjs": "c87eb3c5e181d68d19535a7c47ca64d716594e037100c2386eae33c848d1915f",
+    "node-loader.mjs": "eb391ba842dd0de1a0bc697e46358607da4777b3fc61d8e85d768a42514592bd",
+    "payank/dist/context.js": "3b53ffa01f7a68db925e7e143bbaaa0cb884cc47e6966326f8aa206bb0d9f030",
+    "payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+    "payank/dist/lexicon.js": "0a78afc259d6a4d4811b845027f71ad5a79d22f0962d4a54600520bd516cf9f6",
+    "payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+    "result.json": "6f33f4d7338c10655698bcb8cb73d0c179cd61af466f3b5631a0abde48127b82",
+    "rules.mjs": "b2ea7d465a17cfff1fd3071d8d0b684ee1874602fdf48eba035b831f26becc8c",
+    "runtime.mjs": "53edf996a8d0be2f0058a2759f55e0144d5891fcce3c346f77f88bfa3c251eca",
+    "syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+    "weights.bin": "806185ae7ccf3fe2fe984eaa8a19ee7d9e73d6a274e84b6adaac36dc0f4aecd6"
+  },
+  "trainSha256": "3e1ae34cca6ba40da19b2f553aa63f2f2a433f5f1f395625288d3c8816641b86",
+  "devSha256": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+  "sourceSha256": "0a659f5d689986b04000864cf006a1bc5c19fc3a4b3d51a90605d271776c6864",
+  "arenaDevSha256": "796c2416484e431d424ef19ef7d065de67d5dfedc740625b9894b09ad207362b",
+  "arenaAggregate": {
+    "note": "Hidden 60 original assistant-annotated arena validation rows, 10 families. Independent from training/dev; directional comparison only, not official/human gold. Used for arena finalist evaluation, no per-example tuning.",
+    "results": [
+      {
+        "model": "arena-student/wide/runtime.mjs",
+        "microWordF1": 89.89830508474576,
+        "familyMacroWordF1": 89.89699818190776,
+        "exact": 27,
+        "n": 60
+      }
+    ]
+  },
+  "independentDev": {
+    "macro": 0.8860115820437764,
+    "micro": 0.8790485477467438,
+    "by": {
+      "dual-original": 0.9138476920513248,
+      "talpco-weakword": 0.8846153846153846,
+      "contrast-v4": 0.9408327246165084,
+      "syntheticNER": 0.8030385241454151,
+      "tatoeba": 0.9216867469879518,
+      "wiki": 0.877324289556777,
+      "authored-v3": 0.8626814952116157,
+      "authored-v2": 0.8840657991652344
+    },
+    "latencyMs": 25.33430199999998,
+    "n": 2741,
+    "chars100": 4152
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "note": "Hidden 60 original assistant-annotated arena validation rows, 10 families. Independent from training/dev; directional comparison only, not official/human gold. Used for arena finalist evaluation, no per-example tuning.",
+  "results": [
+    {
+      "model": "arena-student/wide/runtime.mjs",
+      "microWordF1": 89.89830508474576,
+      "familyMacroWordF1": 89.89699818190776,
+      "exact": 27,
+      "n": 60
+    }
+  ]
+}

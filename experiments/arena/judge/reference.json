@@ -1,0 +1,33 @@
+{
+  "note": "Hidden 60 original assistant-annotated arena validation rows, 10 families. Independent from training/dev; directional comparison only, not official/human gold. Used for arena finalist evaluation, no per-example tuning.",
+  "results": [
+    {
+      "model": "s4/package",
+      "microWordF1": 85.94594594594595,
+      "familyMacroWordF1": 85.8245246291074,
+      "exact": 21,
+      "n": 60
+    },
+    {
+      "model": "s10/package",
+      "microWordF1": 87.09030100334448,
+      "familyMacroWordF1": 86.98357147328736,
+      "exact": 22,
+      "n": 60
+    },
+    {
+      "model": "s11/package",
+      "microWordF1": 86.51911468812877,
+      "familyMacroWordF1": 86.39641005683316,
+      "exact": 17,
+      "n": 60
+    },
+    {
+      "model": "v46-cachehead",
+      "microWordF1": 86.53717347622238,
+      "familyMacroWordF1": 86.38158333896942,
+      "exact": 24,
+      "n": 60
+    }
+  ]
+}
