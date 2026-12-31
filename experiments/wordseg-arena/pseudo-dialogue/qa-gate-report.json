@@ -1,0 +1,16 @@
+{
+  "note": "Fresh conversational Tatoeba QA: 25 permanently reserved IDs; 22 blind reviewed and 3 abstained. Reserve never used for training. Neither threshold nor model selected on QA. Small assistant-reviewed sample, descriptive not external or official accuracy.",
+  "nReviewedRows": 22,
+  "nLegalCuts": 310,
+  "positiveGate": 68,
+  "positiveCorrect": 67,
+  "positivePrecision": 0.9852941176470589,
+  "negativeGate": 201,
+  "negativeCorrect": 201,
+  "negativePrecision": 1.0,
+  "coverage": 0.867741935483871,
+  "overallPrecision": 0.9962825278810409,
+  "teacher1Sha": "79c5a870dc070dc078c04569feb4a5d20c59c304202b319ce99950636505875b",
+  "teacher2Sha": "897c4accb4dcd34f8b1e2955dd27b1a00bde488095736b89208be73677c43033",
+  "qaSha": "cbd9b932bfcb4f863d2cab8ae9d1bb6a719fe9d38281dfac66d946b56f7f2d58"
+}

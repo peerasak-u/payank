@@ -1,0 +1,13 @@
+{
+  "rows": 36071,
+  "baseSha256": "8b1d4a13d69c6d6037c4ac7d74d5b315730f565f48184febd683fd7281ee7a95",
+  "sha256": "3a43639f6ef812341a85b7da32ce8aad5865d338459ad175249d57b58c1984de",
+  "newRows": 160,
+  "fullReviewedRows": 793,
+  "newSource": "tatoeba-fresh-reviewed",
+  "rawSelectionSha": "728ed2f1469482328829ba945d24a78de33e39d6b1cfc4c6ddc7bcae9617d248",
+  "reviewSha": "7dbd92a6900788ce1e862c6ffcf82cf3dab94af7ba87f3d22553ce996d87439e",
+  "reserveSha": "593b53a2fe6ae9f84d833d38071f4bd949371fd2b8686707b72d7d813929e4fd",
+  "sourceLicense": "CC BY 2.0 FR",
+  "notes": "New data disjoint from independent original train/dev/pseudo sources, hash-only reserves, includes attribution. No official data accessed. All newly appended rows reviewed by AI, not human gold."
+}

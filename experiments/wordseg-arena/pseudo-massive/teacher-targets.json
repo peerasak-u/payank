@@ -1,0 +1,45 @@
+{
+  "teacherModels": [
+    {
+      "id": "t1",
+      "weight": 0.5,
+      "bestSha": "79c5a870dc070dc078c04569feb4a5d20c59c304202b319ce99950636505875b",
+      "doneSha": "14ea328c0c9b9b90ead62b1b4a25285d72fe3886fff78abb8d40bd5635f2f94a",
+      "rawLogitSha": "cce4b55ddf7e76e16136720d4d3d5a29782db7df1ae3dc8ec2458e6780f6cb21"
+    },
+    {
+      "id": "t2-clean",
+      "weight": 0.5,
+      "bestSha": "897c4accb4dcd34f8b1e2955dd27b1a00bde488095736b89208be73677c43033",
+      "doneSha": "b16a3f55f8c0680aca712180d087b15720fc554dcb8180065227ec7ac715cdbf",
+      "rawLogitSha": "d497fbe3294c8c5973f95a6d28dba8dff983dbf28f1bf85f94c9ecd7bbec9c30"
+    }
+  ],
+  "targetSha": "88d267c5e1866938fb3be10c4af394fe2b241412da042d4351af6752fbd07f0a",
+  "maskSha": "a95afcfda19bc4a72491f21e13d186477a4c5cc55f5819f3b229892bda92a9b8",
+  "studentTrainSha": "037dd7ce141f9b8b74e58c618969f028287a1ab030fbe48284baa48ab4d27cb0",
+  "studentRunsSha": "89c7fd66ebc4e5550631d35c930891c7f67907dcec6cd3f97f5883296bd7b670",
+  "selectionSha": "cd682e393b66f3b1b1524e4b1a34e2f3741ca25e8a232cad25b884773235dbbd",
+  "preparedSha": "c7cb813025ef385b6202616da4b5156a360bb3ab767ff9134b71b6c38b355c5e",
+  "shape": [
+    9621,
+    12
+  ],
+  "teacherMix": "0.5*T1+0.5*T2-0.5",
+  "gate": "legal&central&((T1>0.5 & T2>0 & mix>=6) OR (T1<=0.5 & T2<=0 & mix<=-3)); abstain else",
+  "fitCalibrationSha": "10feb883757db27e9b4bc58e7fa864700688f7af9821449b243caa758b81ce4c",
+  "cleanFitFreezeSha": "7f40456737e251690b71f005f111a839462729e8ef83b659a1e13f0936c59e2e",
+  "rows": 963,
+  "runs": 1697,
+  "teacherCharCount": 29391,
+  "legalPositions": 18141,
+  "positiveGate": 3440,
+  "negativeGate": 11908,
+  "gateCoverage": 0.8460393583595172,
+  "rowsWithGatedPositions": 963,
+  "rowsWithPositiveGate": 939,
+  "rowsWithNegativeGate": 963,
+  "windowsWithAnyGate": 1675,
+  "spanLengthLoss": "disabled all sentinel255",
+  "gold": "absent; train.teacher-logits.f16 + train.mask.bin only; exact soft BCE at accepted positions, do not train hard BCE or span auxiliary on this pseudo data."
+}

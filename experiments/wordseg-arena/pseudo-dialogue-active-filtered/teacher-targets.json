@@ -1,0 +1,22 @@
+{
+  "parentManifestSha": "5ea7586aba3b77965ba1032579b40f6d63d43b1fe6dd8e3648dc5836f5b85605",
+  "excludedReviewManifestSha": "a030c89a40e806041ab5c4d87f4b1049a126b48b8e08748abf7a956e5c1bee13",
+  "excludedRows": 150,
+  "studentTrainSha": "2006b0ae6363541a5b1dbb69842f885c89f2b2d8958a243c60395b27a3775295",
+  "studentRunsSha": "c9b79775ca270d293119d49e432f3bcc927b16c83ec70f56fd3e717a011261a9",
+  "targetSha": "40c8f3c98f2dff6338180a9c40215b1bfa6a31eb87f29f315bc24a86c709a240",
+  "maskSha": "ebf297881e3a66159a4c65823843009effe8bca6639e71a5a5804a7b7f3af941",
+  "shape": [
+    14961,
+    12
+  ],
+  "rows": 1713,
+  "runs": 2457,
+  "legalPositions": 28482,
+  "positiveGate": 6060,
+  "negativeGate": 18392,
+  "gateCoverage": 0.8585071273084756,
+  "teacherMix": "0.5*T1+0.5*T2-0.5; same unchanged fixed gates",
+  "gate": "positive: T1>.5 & T2>0 & mix>=6; negative: T1<=.5 & T2<=0 & mix<=-3; all others abstain",
+  "note": "Only remove 150 now independently blind-labeled hard gold rows; all retained masks and soft values bit-identical, no newly inferred labels."
+}

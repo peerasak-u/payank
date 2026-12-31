@@ -1,0 +1,16 @@
+{
+  "note": "Fresh MASSIVE Thai train raw-source QA: 25 IDs permanently reserved; 24 blind reviewed, 1 abstained. Never training. Neither threshold nor model selected on QA. Small assistant-reviewed sample, descriptive not external or official accuracy.",
+  "nReviewedRows": 24,
+  "nLegalCuts": 491,
+  "positiveGate": 88,
+  "positiveCorrect": 86,
+  "positivePrecision": 0.9772727272727273,
+  "negativeGate": 318,
+  "negativeCorrect": 314,
+  "negativePrecision": 0.9874213836477987,
+  "coverage": 0.8268839103869654,
+  "overallPrecision": 0.9852216748768473,
+  "teacher1Sha": "79c5a870dc070dc078c04569feb4a5d20c59c304202b319ce99950636505875b",
+  "teacher2Sha": "897c4accb4dcd34f8b1e2955dd27b1a00bde488095736b89208be73677c43033",
+  "qaSha": "36bd9e6d6b66fe1f4ca3e3a70f84fee627201fb670d83155b4df9e5c2733f261"
+}

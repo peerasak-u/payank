@@ -1,0 +1,43 @@
+{
+  "selected": "T14 hard",
+  "advance": false,
+  "decision": "retain T12 pending root decision",
+  "fit": {
+    "arm": "hard",
+    "threshold": 1,
+    "macro": 0.849840475581202,
+    "micro": 0.8457502623294858,
+    "n": 165,
+    "exact": 79,
+    "by": {
+      "talpco-weakword": 0.8765294771968855,
+      "syntheticNER": 0.8356435643564356,
+      "tatoeba": 0.9081455805892548,
+      "wiki": 0.7790432801822323
+    }
+  },
+  "held": {
+    "macro": 0.8696341650302026,
+    "micro": 0.8528708133971292,
+    "n": 174,
+    "exact": 83,
+    "by": {
+      "talpco-weakword": 0.8921568627450981,
+      "syntheticNER": 0.8652482269503546,
+      "tatoeba": 0.9242902208201893,
+      "wiki": 0.7968413496051687
+    }
+  },
+  "baseFit": {
+    "macro": 0.8492947828369393,
+    "micro": 0.8450606585788561
+  },
+  "baseHeld": {
+    "macro": 0.8645119008691718,
+    "micro": 0.847086660751257
+  },
+  "fitDelta": 0.000545692744262749,
+  "heldDelta": 0.005122264161030787,
+  "latencyMs": 37.83225200000015,
+  "chars100": 4152
+}

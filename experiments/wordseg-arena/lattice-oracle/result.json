@@ -1,0 +1,28 @@
+{
+  "n": 1256,
+  "gold": 12553,
+  "actualTP": 11357,
+  "actualP": 12973,
+  "actualExact": 613,
+  "thaiGold": 12296,
+  "thaiRepresentable": 12296,
+  "thaiMissingIllegal": 0,
+  "thaiMissingMaxLen": 0,
+  "thaiRepresentableMissed": 1128,
+  "nonThaiGold": 221,
+  "nonThaiActualMiss": 39,
+  "mixedRunGold": 36,
+  "mixedRunActualMiss": 29,
+  "actualF1": 88.98378124265454,
+  "actualRecall": 90.47239703656497,
+  "thaiLegalSpanRecallUpper": 100,
+  "oracleFeasibleF1": 99.47815002190973,
+  "oracleFeasibleRecall": 99.4662630446905,
+  "oracle": {
+    "tp": 12486,
+    "p": 12550,
+    "exact": 1217,
+    "pen": 0.49739075010954864,
+    "iter": 1
+  }
+}

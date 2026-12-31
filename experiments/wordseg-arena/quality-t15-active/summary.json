@@ -1,0 +1,10 @@
+{
+  "rows": 36371,
+  "baseSha256": "224c0c0d22d7815ea11da684901ace719a3cd420a678bf7e91725e09c3b40a90",
+  "sha256": "680234cffa638660a7cada0cfe2b0d48ed59a44dc8b87a7c1b4aa839650216dc",
+  "newRows": 150,
+  "fullReviewedRows": 1093,
+  "reviewSha": "a030c89a40e806041ab5c4d87f4b1049a126b48b8e08748abf7a956e5c1bee13",
+  "parentPseudoSourceSha": "36040c583953228d7473770a65bc15f73366a4ca9a3cff3ebba4566b05b8fcd6",
+  "notes": "Newly reviewed 150 dialogue pseudo rows promoted to hard gold. Remove their source/IDs from pseudo treatment in any T15 train. No official or reserve data."
+}

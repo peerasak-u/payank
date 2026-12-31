@@ -1,0 +1,130 @@
+{
+  "decision": "reject; fit qualifies, held and speed fail",
+  "files": {
+    "weights.bin": {
+      "bytes": 1048576,
+      "sha256": "5bf3e99e666313fe51d59084b475412e7b96152b26c38ffd8f8f44ac846d8c50"
+    },
+    "result.json": {
+      "bytes": 183,
+      "sha256": "22ff2f4477dd181afcc026b6530f26a35a404e705582de125792937650126702"
+    },
+    "runtime.mjs": {
+      "bytes": 2908,
+      "sha256": "76c6710be1702d90823482f55e61928a55939979e62fa0901cf788bd378b7566"
+    },
+    "raw-runtime.mjs": {
+      "bytes": 1872,
+      "sha256": "212c93eff4867de09953225fcde6ca75458128e7a2828b9ab9ba33a9055ddee1"
+    },
+    "raw-legal.mjs": {
+      "bytes": 628,
+      "sha256": "5ce1c52602d642a20dc31be0dc24ce867c6c271c8aa65d9515b6af4b5bc17b34"
+    },
+    "features.mjs": {
+      "bytes": 2135,
+      "sha256": "c87eb3c5e181d68d19535a7c47ca64d716594e037100c2386eae33c848d1915f"
+    },
+    "rules.mjs": {
+      "bytes": 2017,
+      "sha256": "b2ea7d465a17cfff1fd3071d8d0b684ee1874602fdf48eba035b831f26becc8c"
+    },
+    "syllable-features.mjs": {
+      "bytes": 1435,
+      "sha256": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6"
+    },
+    "payank/dist/context.js": {
+      "bytes": 2893,
+      "sha256": "3b53ffa01f7a68db925e7e143bbaaa0cb884cc47e6966326f8aa206bb0d9f030"
+    },
+    "payank/dist/index.js": {
+      "bytes": 7058,
+      "sha256": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46"
+    },
+    "payank/dist/lexicon.js": {
+      "bytes": 1236,
+      "sha256": "0a78afc259d6a4d4811b845027f71ad5a79d22f0962d4a54600520bd516cf9f6"
+    },
+    "payank/dist/phonology.js": {
+      "bytes": 8545,
+      "sha256": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4"
+    }
+  },
+  "rawDeploymentBytes": 1079486,
+  "trainingExposure": {
+    "active": 1396778,
+    "balancedMass": 630361.375,
+    "perSource": {
+      "authored-contrast-v8": {
+        "active": 500,
+        "balancedMassFraction": 0.0029149334877729416
+      },
+      "authored-multiregister-v8": {
+        "active": 51246,
+        "balancedMassFraction": 0.028506552800536156
+      },
+      "authored-t4-curated": {
+        "active": 3470,
+        "balancedMassFraction": 0.013269499875605106
+      },
+      "authored-t5-curated": {
+        "active": 6334,
+        "balancedMassFraction": 0.02454875037074089
+      },
+      "authored-t7-curated": {
+        "active": 4096,
+        "balancedMassFraction": 0.019741056486964226
+      },
+      "authored-v2": {
+        "active": 99,
+        "balancedMassFraction": 0.0006943658809177577
+      },
+      "authored-v3": {
+        "active": 145,
+        "balancedMassFraction": 0.001017000526189804
+      },
+      "dual-original": {
+        "active": 136,
+        "balancedMassFraction": 0.0009538763551972806
+      },
+      "massive-fresh-reviewed": {
+        "active": 2922,
+        "balancedMassFraction": 0.013613970018923283
+      },
+      "syntheticNER": {
+        "active": 144362,
+        "balancedMassFraction": 0.11894412338733673
+      },
+      "talpco-weakword": {
+        "active": 22441,
+        "balancedMassFraction": 0.020460134372115135
+      },
+      "tatoeba": {
+        "active": 60879,
+        "balancedMassFraction": 0.041907899081707
+      },
+      "tatoeba-fresh-reviewed": {
+        "active": 2476,
+        "balancedMassFraction": 0.012531992048025131
+      },
+      "wiki": {
+        "active": 1097672,
+        "balancedMassFraction": 0.7008957862854004
+      }
+    },
+    "hardTrainSha": "224c0c0d22d7815ea11da684901ace719a3cd420a678bf7e91725e09c3b40a90",
+    "expandedDevSha": "e2feb2a9cc494a05fb28f02f6bd91c7ae1fc702dd375b7600db348cc457029d0",
+    "epochs": 8,
+    "seed": 20270123,
+    "method": "identical T12 hard active-boundary mass balancing; new independent T14 corpus only",
+    "modeGroupRaw": 698389,
+    "modeGroupFull": 698389,
+    "eachRowRawEpochs": 4,
+    "eachRowFullEpochs": 4,
+    "optimizerRowsPerEpoch": 1396778,
+    "trainingMode": "balanced deterministic groups alternate each epoch, only grammar feature values zeroed for raw mode"
+  },
+  "resultSha": "a040e1e3c1631e4031297395b27b6780a2f4aeff80ed08977a4fd95e619e5603",
+  "freezeSha": "57381f208af7ffb35246aa4ccd87b720908e4f1b2e7f34977d52e4da546a37e5",
+  "protocolSha": "c8408d5197dc1d58261107ca68fae21d063bb6f67639a908af87ad2f82e8b342"
+}

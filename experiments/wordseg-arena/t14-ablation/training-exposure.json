@@ -1,0 +1,67 @@
+{
+  "active": 1396778,
+  "balancedMass": 630361.375,
+  "perSource": {
+    "authored-contrast-v8": {
+      "active": 500,
+      "balancedMassFraction": 0.0029149334877729416
+    },
+    "authored-multiregister-v8": {
+      "active": 51246,
+      "balancedMassFraction": 0.028506552800536156
+    },
+    "authored-t4-curated": {
+      "active": 3470,
+      "balancedMassFraction": 0.013269499875605106
+    },
+    "authored-t5-curated": {
+      "active": 6334,
+      "balancedMassFraction": 0.02454875037074089
+    },
+    "authored-t7-curated": {
+      "active": 4096,
+      "balancedMassFraction": 0.019741056486964226
+    },
+    "authored-v2": {
+      "active": 99,
+      "balancedMassFraction": 0.0006943658809177577
+    },
+    "authored-v3": {
+      "active": 145,
+      "balancedMassFraction": 0.001017000526189804
+    },
+    "dual-original": {
+      "active": 136,
+      "balancedMassFraction": 0.0009538763551972806
+    },
+    "massive-fresh-reviewed": {
+      "active": 2922,
+      "balancedMassFraction": 0.013613970018923283
+    },
+    "syntheticNER": {
+      "active": 144362,
+      "balancedMassFraction": 0.11894412338733673
+    },
+    "talpco-weakword": {
+      "active": 22441,
+      "balancedMassFraction": 0.020460134372115135
+    },
+    "tatoeba": {
+      "active": 60879,
+      "balancedMassFraction": 0.041907899081707
+    },
+    "tatoeba-fresh-reviewed": {
+      "active": 2476,
+      "balancedMassFraction": 0.012531992048025131
+    },
+    "wiki": {
+      "active": 1097672,
+      "balancedMassFraction": 0.7008957862854004
+    }
+  },
+  "hardTrainSha": "224c0c0d22d7815ea11da684901ace719a3cd420a678bf7e91725e09c3b40a90",
+  "expandedDevSha": "e2feb2a9cc494a05fb28f02f6bd91c7ae1fc702dd375b7600db348cc457029d0",
+  "epochs": 8,
+  "seed": 20270123,
+  "method": "identical T12 hard active-boundary mass balancing; new independent T14 corpus only"
+}

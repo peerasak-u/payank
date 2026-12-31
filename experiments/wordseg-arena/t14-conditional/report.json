@@ -1,0 +1,417 @@
+{
+  "advance": false,
+  "decision": "reject conditional",
+  "config": {
+    "epoch": 8,
+    "scale": 0.011265467471025121,
+    "bias": -0.07852280884981155,
+    "bytes": 1048576,
+    "rawThreshold": 0.5,
+    "fullThreshold": 1,
+    "band": 1,
+    "fitQualified": true
+  },
+  "fit": {
+    "raw": {
+      "th": 0.5,
+      "macro": 0.8390604526157024,
+      "micro": 0.8351877607788595,
+      "n": 165,
+      "exact": 71,
+      "by": {
+        "talpco-weakword": 0.8543046357615894,
+        "syntheticNER": 0.837573385518591,
+        "tatoeba": 0.8788927335640139,
+        "wiki": 0.7854710556186152
+      },
+      "fullRuns": 0,
+      "runs": 275,
+      "fullChars": 0,
+      "chars": 5945,
+      "skipRunFraction": 1,
+      "skipCharFraction": 1
+    },
+    "full": {
+      "th": 1,
+      "macro": 0.8473132062500602,
+      "micro": 0.8458304134548003,
+      "n": 165,
+      "exact": 75,
+      "by": {
+        "talpco-weakword": 0.876803551609323,
+        "syntheticNER": 0.8165680473372781,
+        "tatoeba": 0.9027777777777778,
+        "wiki": 0.7931034482758621
+      },
+      "fullRuns": 275,
+      "runs": 275,
+      "fullChars": 5945,
+      "chars": 5945,
+      "skipRunFraction": 0,
+      "skipCharFraction": 0
+    },
+    "bandGrid": [
+      {
+        "band": 0,
+        "macro": 0.8390604526157024,
+        "micro": 0.8351877607788595,
+        "n": 165,
+        "exact": 71,
+        "by": {
+          "talpco-weakword": 0.8543046357615894,
+          "syntheticNER": 0.837573385518591,
+          "tatoeba": 0.8788927335640139,
+          "wiki": 0.7854710556186152
+        },
+        "fullRuns": 0,
+        "runs": 275,
+        "fullChars": 0,
+        "chars": 5945,
+        "skipRunFraction": 1,
+        "skipCharFraction": 1
+      },
+      {
+        "band": 0.05,
+        "macro": 0.8442057205841388,
+        "micro": 0.8395405499477898,
+        "n": 165,
+        "exact": 74,
+        "by": {
+          "talpco-weakword": 0.8577728776185226,
+          "syntheticNER": 0.8447937131630648,
+          "tatoeba": 0.889273356401384,
+          "wiki": 0.7849829351535836
+        },
+        "fullRuns": 9,
+        "runs": 275,
+        "fullChars": 286,
+        "chars": 5945,
+        "skipRunFraction": 0.9672727272727273,
+        "skipCharFraction": 0.951892346509672
+      },
+      {
+        "band": 0.1,
+        "macro": 0.8418360080348318,
+        "micro": 0.8381482770623042,
+        "n": 165,
+        "exact": 72,
+        "by": {
+          "talpco-weakword": 0.8599779492833517,
+          "syntheticNER": 0.8346456692913385,
+          "tatoeba": 0.8877374784110535,
+          "wiki": 0.7849829351535836
+        },
+        "fullRuns": 23,
+        "runs": 275,
+        "fullChars": 733,
+        "chars": 5945,
+        "skipRunFraction": 0.9163636363636364,
+        "skipCharFraction": 0.8767031118587048
+      },
+      {
+        "band": 0.2,
+        "macro": 0.8444070957931362,
+        "micro": 0.8414081561519693,
+        "n": 165,
+        "exact": 72,
+        "by": {
+          "talpco-weakword": 0.86438809261301,
+          "syntheticNER": 0.8346456692913385,
+          "tatoeba": 0.8877374784110535,
+          "wiki": 0.7908571428571428
+        },
+        "fullRuns": 45,
+        "runs": 275,
+        "fullChars": 1475,
+        "chars": 5945,
+        "skipRunFraction": 0.8363636363636363,
+        "skipCharFraction": 0.751892346509672
+      },
+      {
+        "band": 0.3,
+        "macro": 0.8440314454600875,
+        "micro": 0.8417015341701534,
+        "n": 165,
+        "exact": 73,
+        "by": {
+          "talpco-weakword": 0.8675496688741722,
+          "syntheticNER": 0.8290766208251473,
+          "tatoeba": 0.8877374784110535,
+          "wiki": 0.7917620137299771
+        },
+        "fullRuns": 64,
+        "runs": 275,
+        "fullChars": 2147,
+        "chars": 5945,
+        "skipRunFraction": 0.7672727272727272,
+        "skipCharFraction": 0.6388561816652649
+      },
+      {
+        "band": 0.5,
+        "macro": 0.8430548433700823,
+        "micro": 0.840782122905028,
+        "n": 165,
+        "exact": 71,
+        "by": {
+          "talpco-weakword": 0.8640883977900552,
+          "syntheticNER": 0.8228346456692913,
+          "tatoeba": 0.8931034482758621,
+          "wiki": 0.7921928817451206
+        },
+        "fullRuns": 99,
+        "runs": 275,
+        "fullChars": 3074,
+        "chars": 5945,
+        "skipRunFraction": 0.64,
+        "skipCharFraction": 0.48292682926829267
+      },
+      {
+        "band": 0.75,
+        "macro": 0.8465999682879282,
+        "micro": 0.8449422471123557,
+        "n": 165,
+        "exact": 74,
+        "by": {
+          "talpco-weakword": 0.8736141906873615,
+          "syntheticNER": 0.8165680473372781,
+          "tatoeba": 0.903114186851211,
+          "wiki": 0.7931034482758621
+        },
+        "fullRuns": 120,
+        "runs": 275,
+        "fullChars": 3559,
+        "chars": 5945,
+        "skipRunFraction": 0.5636363636363636,
+        "skipCharFraction": 0.4013456686291001
+      },
+      {
+        "band": 1,
+        "macro": 0.8486551569529295,
+        "micro": 0.8469352014010508,
+        "n": 165,
+        "exact": 76,
+        "by": {
+          "talpco-weakword": 0.876803551609323,
+          "syntheticNER": 0.8165680473372781,
+          "tatoeba": 0.9081455805892548,
+          "wiki": 0.7931034482758621
+        },
+        "fullRuns": 142,
+        "runs": 275,
+        "fullChars": 4122,
+        "chars": 5945,
+        "skipRunFraction": 0.48363636363636364,
+        "skipCharFraction": 0.30664423885618164
+      },
+      {
+        "band": 1.5,
+        "macro": 0.8473132062500602,
+        "micro": 0.8458304134548003,
+        "n": 165,
+        "exact": 75,
+        "by": {
+          "talpco-weakword": 0.876803551609323,
+          "syntheticNER": 0.8165680473372781,
+          "tatoeba": 0.9027777777777778,
+          "wiki": 0.7931034482758621
+        },
+        "fullRuns": 182,
+        "runs": 275,
+        "fullChars": 5008,
+        "chars": 5945,
+        "skipRunFraction": 0.3381818181818182,
+        "skipCharFraction": 0.15761143818334736
+      },
+      {
+        "band": 2,
+        "macro": 0.8473132062500602,
+        "micro": 0.8458304134548003,
+        "n": 165,
+        "exact": 75,
+        "by": {
+          "talpco-weakword": 0.876803551609323,
+          "syntheticNER": 0.8165680473372781,
+          "tatoeba": 0.9027777777777778,
+          "wiki": 0.7931034482758621
+        },
+        "fullRuns": 206,
+        "runs": 275,
+        "fullChars": 5396,
+        "chars": 5945,
+        "skipRunFraction": 0.2509090909090909,
+        "skipCharFraction": 0.09234650967199327
+      },
+      {
+        "band": 3,
+        "macro": 0.8473132062500602,
+        "micro": 0.8458304134548003,
+        "n": 165,
+        "exact": 75,
+        "by": {
+          "talpco-weakword": 0.876803551609323,
+          "syntheticNER": 0.8165680473372781,
+          "tatoeba": 0.9027777777777778,
+          "wiki": 0.7931034482758621
+        },
+        "fullRuns": 233,
+        "runs": 275,
+        "fullChars": 5758,
+        "chars": 5945,
+        "skipRunFraction": 0.15272727272727274,
+        "skipCharFraction": 0.031455004205214465
+      },
+      {
+        "band": 4,
+        "macro": 0.8473132062500602,
+        "micro": 0.8458304134548003,
+        "n": 165,
+        "exact": 75,
+        "by": {
+          "talpco-weakword": 0.876803551609323,
+          "syntheticNER": 0.8165680473372781,
+          "tatoeba": 0.9027777777777778,
+          "wiki": 0.7931034482758621
+        },
+        "fullRuns": 244,
+        "runs": 275,
+        "fullChars": 5860,
+        "chars": 5945,
+        "skipRunFraction": 0.11272727272727273,
+        "skipCharFraction": 0.014297729184188394
+      },
+      {
+        "band": null,
+        "macro": 0.8473132062500602,
+        "micro": 0.8458304134548003,
+        "n": 165,
+        "exact": 75,
+        "by": {
+          "talpco-weakword": 0.876803551609323,
+          "syntheticNER": 0.8165680473372781,
+          "tatoeba": 0.9027777777777778,
+          "wiki": 0.7931034482758621
+        },
+        "fullRuns": 275,
+        "runs": 275,
+        "fullChars": 5945,
+        "chars": 5945,
+        "skipRunFraction": 0,
+        "skipCharFraction": 0
+      }
+    ],
+    "chosen": {
+      "band": 1,
+      "macro": 0.8486551569529295,
+      "micro": 0.8469352014010508,
+      "n": 165,
+      "exact": 76,
+      "by": {
+        "talpco-weakword": 0.876803551609323,
+        "syntheticNER": 0.8165680473372781,
+        "tatoeba": 0.9081455805892548,
+        "wiki": 0.7931034482758621
+      },
+      "fullRuns": 142,
+      "runs": 275,
+      "fullChars": 4122,
+      "chars": 5945,
+      "skipRunFraction": 0.48363636363636364,
+      "skipCharFraction": 0.30664423885618164
+    }
+  },
+  "held": {
+    "raw": {
+      "macro": 0.8561113332308364,
+      "micro": 0.8406055209260909,
+      "n": 174,
+      "exact": 73,
+      "by": {
+        "talpco-weakword": 0.8488745980707395,
+        "syntheticNER": 0.8591549295774648,
+        "tatoeba": 0.9295774647887324,
+        "wiki": 0.7868383404864091
+      },
+      "fullRuns": 0,
+      "runs": 314,
+      "fullChars": 0,
+      "chars": 7242,
+      "skipRunFraction": 1,
+      "skipCharFraction": 1
+    },
+    "full": {
+      "macro": 0.8601236401140111,
+      "micro": 0.8451882845188284,
+      "n": 174,
+      "exact": 76,
+      "by": {
+        "talpco-weakword": 0.8626817447495961,
+        "syntheticNER": 0.8595744680851064,
+        "tatoeba": 0.9242902208201893,
+        "wiki": 0.7939481268011528
+      },
+      "fullRuns": 314,
+      "runs": 314,
+      "fullChars": 7242,
+      "chars": 7242,
+      "skipRunFraction": 0,
+      "skipCharFraction": 0
+    },
+    "conditional": {
+      "macro": 0.8613886877975798,
+      "micro": 0.8461308634598148,
+      "n": 174,
+      "exact": 77,
+      "by": {
+        "talpco-weakword": 0.867741935483871,
+        "syntheticNER": 0.8595744680851064,
+        "tatoeba": 0.9242902208201893,
+        "wiki": 0.7939481268011528
+      },
+      "fullRuns": 154,
+      "runs": 314,
+      "fullChars": 4941,
+      "chars": 7242,
+      "skipRunFraction": 0.5095541401273885,
+      "skipCharFraction": 0.31772990886495445
+    }
+  },
+  "fixedFull": {
+    "fit": {
+      "macro": 0.849840475581202,
+      "micro": 0.8457502623294858,
+      "exact": 79
+    },
+    "held": {
+      "macro": 0.8696341650302026,
+      "micro": 0.8528708133971292,
+      "exact": 83
+    }
+  },
+  "fixedRaw": {
+    "fit": {
+      "macro": 0.8427958726134487,
+      "micro": 0.8377253814147018,
+      "exact": 71
+    },
+    "held": {
+      "macro": 0.8558363166403793,
+      "micro": 0.8389955686853766,
+      "exact": 75
+    }
+  },
+  "latencyMs": {
+    "conditional": 10.581953999999996,
+    "fixedFull": 11.504259999999931,
+    "fixedRaw": 2.501643999999942
+  },
+  "speedup": 1.087158383035868,
+  "latencySampleGate": {
+    "runs": 127,
+    "chars": 4048,
+    "fullRuns": 91,
+    "fullChars": 3471,
+    "skipRunFraction": 0.28346456692913385,
+    "skipCharFraction": 0.14253952569169961
+  },
+  "chars100": 4152
+}

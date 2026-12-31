@@ -1,0 +1,13 @@
+{
+  "rows": 36221,
+  "baseSha256": "3a43639f6ef812341a85b7da32ce8aad5865d338459ad175249d57b58c1984de",
+  "sha256": "224c0c0d22d7815ea11da684901ace719a3cd420a678bf7e91725e09c3b40a90",
+  "newRows": 150,
+  "fullReviewedRows": 943,
+  "newSource": "massive-fresh-reviewed",
+  "rawSelectionSha": "0ce71a25251921cf315e5953c18443a4151a616af2e2cae0a1a9c4621e4d2906",
+  "reviewSha": "77fe7f19a0bc2fad60ba81d1a7031a142f979ee2edef3f2bde1b12f76a2aac01",
+  "reserveSha": "9fc17321255443dea21b6f854a5422114830143a60f4f03ae3353f3436af90a0",
+  "sourceLicense": "CC BY 4.0",
+  "notes": "New data disjoint from independent original train/dev/pseudo sources, hash-only reserves, includes attribution. No official data accessed. All newly appended rows reviewed by AI, not human gold."
+}

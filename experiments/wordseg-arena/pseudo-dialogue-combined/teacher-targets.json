@@ -1,0 +1,39 @@
+{
+  "parents": [
+    {
+      "dir": "pseudo-tatoeba",
+      "selectionSha": "09234b9c99120d4c53274fb486717263b211f333f5d86671b5d956b6a6495d55",
+      "targetManifestSha": "92f20731fef6f6ce16956be69947ce20a81d5bdce409f60512e310fe55515019",
+      "rows": 900,
+      "positiveGate": 2920,
+      "negativeGate": 7743
+    },
+    {
+      "dir": "pseudo-massive",
+      "selectionSha": "cd682e393b66f3b1b1524e4b1a34e2f3741ca25e8a232cad25b884773235dbbd",
+      "targetManifestSha": "af9d89a9e689237aea20875445e7415d2a958ae0fb867cd77163087f05879dbb",
+      "rows": 963,
+      "positiveGate": 3440,
+      "negativeGate": 11908
+    }
+  ],
+  "studentTrainSha": "36040c583953228d7473770a65bc15f73366a4ca9a3cff3ebba4566b05b8fcd6",
+  "studentRunsSha": "7f6f325122a4c36e810854b2777d36d6960b9bfa035ba201645085b7652f4fb4",
+  "targetSha": "5b518e529cc0d8ea77a5f00b077722f5daacb6236b43e98718a6b2961a7e0b0c",
+  "maskSha": "0a4f406516cc0e0f411f9ee68606edbb699bdfba125ceb68a2ef403917ddebe3",
+  "shape": [
+    16156,
+    12
+  ],
+  "rows": 1863,
+  "runs": 2649,
+  "gateCoverage": 0.8486736924532611,
+  "legalPositions": 30649,
+  "positiveGate": 6360,
+  "negativeGate": 19651,
+  "teacherCharCount": 49166,
+  "windowsWithAnyGate": 2622,
+  "teacherMix": "0.5*T1+0.5*T2-0.5; same unchanged fixed gates",
+  "gate": "positive: T1>.5 & T2>0 & mix>=6; negative: T1<=.5 & T2<=0 & mix<=-3; all others abstain",
+  "note": "Soft BCE only; no full pseudo segmentation, hard targets or span loss. All source reserve and reviewed gold IDs excluded."
+}
