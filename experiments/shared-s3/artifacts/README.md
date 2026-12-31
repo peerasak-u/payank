@@ -1,0 +1,3 @@
+# Frozen S3 candidate
+
+Best independent quantized epoch 6 of 8, full-text grid independent dev 90.41260284523405%. Selected spanWeight=0, lexical weight 1, independent hashed prior weight .25, threshold -.3. Fused DP exact independent full-dev Thai-run parity. Raw standalone package 1,176,724 bytes; archive SHA256 `f5155a8663cc926d1d8c453bae0974002d844f805c522055ab0f240a3bd908e7`. Provisional paired fixed 100/7146-char speed median 113ms on pinned CPU0 under concurrent training, not isolated headline. Frozen before any official aggregate; official overlap audit and actual JS inference pending.
