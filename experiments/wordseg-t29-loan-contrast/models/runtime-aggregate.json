@@ -1,0 +1,872 @@
+[
+  {
+    "arm": "T28",
+    "syntheticFit": {
+      "positive": {
+        "correct": 68,
+        "total": 160,
+        "rate": 0.425
+      },
+      "english_like": {
+        "correct": 15,
+        "total": 32,
+        "rate": 0.46875
+      },
+      "japanese_like": {
+        "correct": 5,
+        "total": 32,
+        "rate": 0.15625
+      },
+      "mandarin_like": {
+        "correct": 4,
+        "total": 32,
+        "rate": 0.125
+      },
+      "french_like": {
+        "correct": 14,
+        "total": 32,
+        "rate": 0.4375
+      },
+      "khmer_presyllable_like": {
+        "correct": 30,
+        "total": 32,
+        "rate": 0.9375
+      },
+      "negative": {
+        "correct": 57,
+        "total": 88,
+        "rate": 0.6477272727272727
+      },
+      "negative_noun_modifier": {
+        "correct": 57,
+        "total": 88,
+        "rate": 0.6477272727272727
+      }
+    },
+    "syntheticHeld": {
+      "positive": {
+        "correct": 73,
+        "total": 160,
+        "rate": 0.45625
+      },
+      "english_like": {
+        "correct": 11,
+        "total": 32,
+        "rate": 0.34375
+      },
+      "japanese_like": {
+        "correct": 13,
+        "total": 32,
+        "rate": 0.40625
+      },
+      "mandarin_like": {
+        "correct": 4,
+        "total": 32,
+        "rate": 0.125
+      },
+      "french_like": {
+        "correct": 20,
+        "total": 32,
+        "rate": 0.625
+      },
+      "khmer_presyllable_like": {
+        "correct": 25,
+        "total": 32,
+        "rate": 0.78125
+      },
+      "negative": {
+        "correct": 101,
+        "total": 128,
+        "rate": 0.7890625
+      },
+      "negative_noun_modifier": {
+        "correct": 101,
+        "total": 128,
+        "rate": 0.7890625
+      }
+    },
+    "fit": {
+      "matched": 3454,
+      "predicted": 4249,
+      "gold": 4158,
+      "n": 238,
+      "exact": 41,
+      "micro": 0.8216962055429999,
+      "macro": 0.7875605601802448,
+      "known": {
+        "matched": 2499,
+        "total": 2889,
+        "recall": 0.8650051921079959
+      },
+      "unknown": {
+        "matched": 193,
+        "total": 444,
+        "recall": 0.4346846846846847
+      },
+      "focal": {
+        "matched": 107,
+        "total": 248,
+        "recall": 0.4314516129032258
+      }
+    },
+    "held": {
+      "matched": 3222,
+      "predicted": 4031,
+      "gold": 3940,
+      "n": 241,
+      "exact": 51,
+      "micro": 0.8084305607828378,
+      "macro": 0.809083599903999,
+      "known": {
+        "matched": 2303,
+        "total": 2677,
+        "recall": 0.8602913709376168
+      },
+      "unknown": {
+        "matched": 195,
+        "total": 450,
+        "recall": 0.43333333333333335
+      },
+      "focal": {
+        "matched": 114,
+        "total": 251,
+        "recall": 0.4541832669322709
+      }
+    },
+    "independentFit": {
+      "matched": 1181,
+      "predicted": 1393,
+      "gold": 1387,
+      "n": 165,
+      "exact": 74,
+      "micro": 0.8496402877697842,
+      "macro": 0.8481252982091643,
+      "known": {
+        "matched": 936,
+        "total": 1085,
+        "recall": 0.8626728110599078
+      },
+      "unknown": {
+        "matched": 34,
+        "total": 71,
+        "recall": 0.4788732394366197
+      },
+      "focal": {
+        "matched": 0,
+        "total": 0,
+        "recall": null
+      }
+    },
+    "independentHeld": {
+      "matched": 1410,
+      "predicted": 1655,
+      "gold": 1629,
+      "n": 174,
+      "exact": 91,
+      "micro": 0.8587088915956151,
+      "macro": 0.8726859720198452,
+      "known": {
+        "matched": 1129,
+        "total": 1275,
+        "recall": 0.8854901960784314
+      },
+      "unknown": {
+        "matched": 37,
+        "total": 96,
+        "recall": 0.3854166666666667
+      },
+      "focal": {
+        "matched": 0,
+        "total": 0,
+        "recall": null
+      }
+    }
+  },
+  {
+    "arm": "T25",
+    "syntheticFit": {
+      "positive": {
+        "correct": 35,
+        "total": 160,
+        "rate": 0.21875
+      },
+      "english_like": {
+        "correct": 9,
+        "total": 32,
+        "rate": 0.28125
+      },
+      "japanese_like": {
+        "correct": 5,
+        "total": 32,
+        "rate": 0.15625
+      },
+      "mandarin_like": {
+        "correct": 0,
+        "total": 32,
+        "rate": 0
+      },
+      "french_like": {
+        "correct": 0,
+        "total": 32,
+        "rate": 0
+      },
+      "khmer_presyllable_like": {
+        "correct": 21,
+        "total": 32,
+        "rate": 0.65625
+      },
+      "negative": {
+        "correct": 77,
+        "total": 88,
+        "rate": 0.875
+      },
+      "negative_noun_modifier": {
+        "correct": 77,
+        "total": 88,
+        "rate": 0.875
+      }
+    },
+    "syntheticHeld": {
+      "positive": {
+        "correct": 32,
+        "total": 160,
+        "rate": 0.2
+      },
+      "english_like": {
+        "correct": 7,
+        "total": 32,
+        "rate": 0.21875
+      },
+      "japanese_like": {
+        "correct": 4,
+        "total": 32,
+        "rate": 0.125
+      },
+      "mandarin_like": {
+        "correct": 0,
+        "total": 32,
+        "rate": 0
+      },
+      "french_like": {
+        "correct": 6,
+        "total": 32,
+        "rate": 0.1875
+      },
+      "khmer_presyllable_like": {
+        "correct": 15,
+        "total": 32,
+        "rate": 0.46875
+      },
+      "negative": {
+        "correct": 117,
+        "total": 128,
+        "rate": 0.9140625
+      },
+      "negative_noun_modifier": {
+        "correct": 117,
+        "total": 128,
+        "rate": 0.9140625
+      }
+    },
+    "independentFit": {
+      "matched": 1261,
+      "predicted": 1484,
+      "gold": 1387,
+      "n": 165,
+      "exact": 95,
+      "micro": 0.8784395680947406,
+      "macro": 0.8822036448117633,
+      "known": {
+        "matched": 1016,
+        "total": 1085,
+        "recall": 0.936405529953917
+      },
+      "unknown": {
+        "matched": 22,
+        "total": 71,
+        "recall": 0.30985915492957744
+      },
+      "focal": {
+        "matched": 0,
+        "total": 0,
+        "recall": null
+      }
+    },
+    "independentHeld": {
+      "matched": 1488,
+      "predicted": 1735,
+      "gold": 1629,
+      "n": 174,
+      "exact": 105,
+      "micro": 0.8846611177170036,
+      "macro": 0.9050110346266989,
+      "known": {
+        "matched": 1203,
+        "total": 1275,
+        "recall": 0.9435294117647058
+      },
+      "unknown": {
+        "matched": 31,
+        "total": 96,
+        "recall": 0.3229166666666667
+      },
+      "focal": {
+        "matched": 0,
+        "total": 0,
+        "recall": null
+      }
+    }
+  },
+  {
+    "arm": "replay69",
+    "size": 1105853,
+    "fit": {
+      "matched": 3562,
+      "predicted": 4484,
+      "gold": 4158,
+      "n": 238,
+      "exact": 35,
+      "micro": 0.8243462161536681,
+      "macro": 0.801056702203089,
+      "known": {
+        "matched": 2632,
+        "total": 2889,
+        "recall": 0.9110418830044998
+      },
+      "unknown": {
+        "matched": 154,
+        "total": 444,
+        "recall": 0.34684684684684686
+      },
+      "focal": {
+        "matched": 93,
+        "total": 248,
+        "recall": 0.375
+      }
+    },
+    "held": {
+      "matched": 3308,
+      "predicted": 4271,
+      "gold": 3940,
+      "n": 241,
+      "exact": 49,
+      "micro": 0.8057483863110462,
+      "macro": 0.8194984737772115,
+      "known": {
+        "matched": 2419,
+        "total": 2677,
+        "recall": 0.903623459096003
+      },
+      "unknown": {
+        "matched": 137,
+        "total": 450,
+        "recall": 0.30444444444444446
+      },
+      "focal": {
+        "matched": 90,
+        "total": 251,
+        "recall": 0.35856573705179284
+      }
+    },
+    "independentFit": {
+      "matched": 1217,
+      "predicted": 1449,
+      "gold": 1387,
+      "n": 165,
+      "exact": 82,
+      "micro": 0.8582510578279267,
+      "macro": 0.8617200496116674,
+      "known": {
+        "matched": 972,
+        "total": 1085,
+        "recall": 0.895852534562212
+      },
+      "unknown": {
+        "matched": 25,
+        "total": 71,
+        "recall": 0.352112676056338
+      },
+      "focal": {
+        "matched": 0,
+        "total": 0,
+        "recall": null
+      }
+    },
+    "independentHeld": {
+      "matched": 1432,
+      "predicted": 1726,
+      "gold": 1629,
+      "n": 174,
+      "exact": 88,
+      "micro": 0.8536512667660209,
+      "macro": 0.8716096085054066,
+      "known": {
+        "matched": 1163,
+        "total": 1275,
+        "recall": 0.912156862745098
+      },
+      "unknown": {
+        "matched": 20,
+        "total": 96,
+        "recall": 0.20833333333333334
+      },
+      "focal": {
+        "matched": 0,
+        "total": 0,
+        "recall": null
+      }
+    },
+    "syntheticFit": {
+      "positive": {
+        "correct": 53,
+        "total": 160,
+        "rate": 0.33125
+      },
+      "english_like": {
+        "correct": 17,
+        "total": 32,
+        "rate": 0.53125
+      },
+      "japanese_like": {
+        "correct": 4,
+        "total": 32,
+        "rate": 0.125
+      },
+      "mandarin_like": {
+        "correct": 2,
+        "total": 32,
+        "rate": 0.0625
+      },
+      "french_like": {
+        "correct": 0,
+        "total": 32,
+        "rate": 0
+      },
+      "khmer_presyllable_like": {
+        "correct": 30,
+        "total": 32,
+        "rate": 0.9375
+      },
+      "negative": {
+        "correct": 76,
+        "total": 88,
+        "rate": 0.8636363636363636
+      },
+      "negative_noun_modifier": {
+        "correct": 76,
+        "total": 88,
+        "rate": 0.8636363636363636
+      }
+    },
+    "syntheticHeld": {
+      "positive": {
+        "correct": 49,
+        "total": 160,
+        "rate": 0.30625
+      },
+      "english_like": {
+        "correct": 11,
+        "total": 32,
+        "rate": 0.34375
+      },
+      "japanese_like": {
+        "correct": 6,
+        "total": 32,
+        "rate": 0.1875
+      },
+      "mandarin_like": {
+        "correct": 0,
+        "total": 32,
+        "rate": 0
+      },
+      "french_like": {
+        "correct": 8,
+        "total": 32,
+        "rate": 0.25
+      },
+      "khmer_presyllable_like": {
+        "correct": 24,
+        "total": 32,
+        "rate": 0.75
+      },
+      "negative": {
+        "correct": 115,
+        "total": 128,
+        "rate": 0.8984375
+      },
+      "negative_noun_modifier": {
+        "correct": 115,
+        "total": 128,
+        "rate": 0.8984375
+      }
+    }
+  },
+  {
+    "arm": "contrast69",
+    "size": 1105852,
+    "fit": {
+      "matched": 3451,
+      "predicted": 4235,
+      "gold": 4158,
+      "n": 238,
+      "exact": 43,
+      "micro": 0.8223519599666389,
+      "macro": 0.8042736994568281,
+      "known": {
+        "matched": 2494,
+        "total": 2889,
+        "recall": 0.8632744894427138
+      },
+      "unknown": {
+        "matched": 197,
+        "total": 444,
+        "recall": 0.4436936936936937
+      },
+      "focal": {
+        "matched": 116,
+        "total": 248,
+        "recall": 0.46774193548387094
+      }
+    },
+    "held": {
+      "matched": 3241,
+      "predicted": 4053,
+      "gold": 3940,
+      "n": 241,
+      "exact": 54,
+      "micro": 0.8109595896409358,
+      "macro": 0.8079051197480678,
+      "known": {
+        "matched": 2328,
+        "total": 2677,
+        "recall": 0.8696301830407173
+      },
+      "unknown": {
+        "matched": 185,
+        "total": 450,
+        "recall": 0.4111111111111111
+      },
+      "focal": {
+        "matched": 110,
+        "total": 251,
+        "recall": 0.43824701195219123
+      }
+    },
+    "independentFit": {
+      "matched": 1159,
+      "predicted": 1390,
+      "gold": 1387,
+      "n": 165,
+      "exact": 70,
+      "micro": 0.8347137198415556,
+      "macro": 0.8324109505456386,
+      "known": {
+        "matched": 919,
+        "total": 1085,
+        "recall": 0.8470046082949308
+      },
+      "unknown": {
+        "matched": 30,
+        "total": 71,
+        "recall": 0.4225352112676056
+      },
+      "focal": {
+        "matched": 0,
+        "total": 0,
+        "recall": null
+      }
+    },
+    "independentHeld": {
+      "matched": 1409,
+      "predicted": 1648,
+      "gold": 1629,
+      "n": 174,
+      "exact": 92,
+      "micro": 0.8599328654256942,
+      "macro": 0.8745186158634066,
+      "known": {
+        "matched": 1128,
+        "total": 1275,
+        "recall": 0.8847058823529412
+      },
+      "unknown": {
+        "matched": 39,
+        "total": 96,
+        "recall": 0.40625
+      },
+      "focal": {
+        "matched": 0,
+        "total": 0,
+        "recall": null
+      }
+    },
+    "syntheticFit": {
+      "positive": {
+        "correct": 94,
+        "total": 160,
+        "rate": 0.5875
+      },
+      "english_like": {
+        "correct": 18,
+        "total": 32,
+        "rate": 0.5625
+      },
+      "japanese_like": {
+        "correct": 11,
+        "total": 32,
+        "rate": 0.34375
+      },
+      "mandarin_like": {
+        "correct": 18,
+        "total": 32,
+        "rate": 0.5625
+      },
+      "french_like": {
+        "correct": 17,
+        "total": 32,
+        "rate": 0.53125
+      },
+      "khmer_presyllable_like": {
+        "correct": 30,
+        "total": 32,
+        "rate": 0.9375
+      },
+      "negative": {
+        "correct": 65,
+        "total": 88,
+        "rate": 0.7386363636363636
+      },
+      "negative_noun_modifier": {
+        "correct": 65,
+        "total": 88,
+        "rate": 0.7386363636363636
+      }
+    },
+    "syntheticHeld": {
+      "positive": {
+        "correct": 121,
+        "total": 160,
+        "rate": 0.75625
+      },
+      "english_like": {
+        "correct": 22,
+        "total": 32,
+        "rate": 0.6875
+      },
+      "japanese_like": {
+        "correct": 21,
+        "total": 32,
+        "rate": 0.65625
+      },
+      "mandarin_like": {
+        "correct": 20,
+        "total": 32,
+        "rate": 0.625
+      },
+      "french_like": {
+        "correct": 28,
+        "total": 32,
+        "rate": 0.875
+      },
+      "khmer_presyllable_like": {
+        "correct": 30,
+        "total": 32,
+        "rate": 0.9375
+      },
+      "negative": {
+        "correct": 102,
+        "total": 128,
+        "rate": 0.796875
+      },
+      "negative_noun_modifier": {
+        "correct": 102,
+        "total": 128,
+        "rate": 0.796875
+      }
+    }
+  },
+  {
+    "arm": "contrastmask69",
+    "size": 1105851,
+    "fit": {
+      "matched": 3487,
+      "predicted": 4317,
+      "gold": 4158,
+      "n": 238,
+      "exact": 43,
+      "micro": 0.8228908554572272,
+      "macro": 0.7959679993333639,
+      "known": {
+        "matched": 2541,
+        "total": 2889,
+        "recall": 0.8795430944963655
+      },
+      "unknown": {
+        "matched": 179,
+        "total": 444,
+        "recall": 0.40315315315315314
+      },
+      "focal": {
+        "matched": 106,
+        "total": 248,
+        "recall": 0.4274193548387097
+      }
+    },
+    "held": {
+      "matched": 3258,
+      "predicted": 4123,
+      "gold": 3940,
+      "n": 241,
+      "exact": 47,
+      "micro": 0.8081359295547563,
+      "macro": 0.8039440233685192,
+      "known": {
+        "matched": 2356,
+        "total": 2677,
+        "recall": 0.8800896525961898
+      },
+      "unknown": {
+        "matched": 167,
+        "total": 450,
+        "recall": 0.3711111111111111
+      },
+      "focal": {
+        "matched": 98,
+        "total": 251,
+        "recall": 0.3904382470119522
+      }
+    },
+    "independentFit": {
+      "matched": 1169,
+      "predicted": 1412,
+      "gold": 1387,
+      "n": 165,
+      "exact": 69,
+      "micro": 0.8352983208288675,
+      "macro": 0.8347967065325046,
+      "known": {
+        "matched": 929,
+        "total": 1085,
+        "recall": 0.8562211981566821
+      },
+      "unknown": {
+        "matched": 29,
+        "total": 71,
+        "recall": 0.4084507042253521
+      },
+      "focal": {
+        "matched": 0,
+        "total": 0,
+        "recall": null
+      }
+    },
+    "independentHeld": {
+      "matched": 1423,
+      "predicted": 1675,
+      "gold": 1629,
+      "n": 174,
+      "exact": 91,
+      "micro": 0.8613801452784504,
+      "macro": 0.8768872105955188,
+      "known": {
+        "matched": 1143,
+        "total": 1275,
+        "recall": 0.8964705882352941
+      },
+      "unknown": {
+        "matched": 35,
+        "total": 96,
+        "recall": 0.3645833333333333
+      },
+      "focal": {
+        "matched": 0,
+        "total": 0,
+        "recall": null
+      }
+    },
+    "syntheticFit": {
+      "positive": {
+        "correct": 83,
+        "total": 160,
+        "rate": 0.51875
+      },
+      "english_like": {
+        "correct": 19,
+        "total": 32,
+        "rate": 0.59375
+      },
+      "japanese_like": {
+        "correct": 10,
+        "total": 32,
+        "rate": 0.3125
+      },
+      "mandarin_like": {
+        "correct": 10,
+        "total": 32,
+        "rate": 0.3125
+      },
+      "french_like": {
+        "correct": 16,
+        "total": 32,
+        "rate": 0.5
+      },
+      "khmer_presyllable_like": {
+        "correct": 28,
+        "total": 32,
+        "rate": 0.875
+      },
+      "negative": {
+        "correct": 73,
+        "total": 88,
+        "rate": 0.8295454545454546
+      },
+      "negative_noun_modifier": {
+        "correct": 73,
+        "total": 88,
+        "rate": 0.8295454545454546
+      }
+    },
+    "syntheticHeld": {
+      "positive": {
+        "correct": 105,
+        "total": 160,
+        "rate": 0.65625
+      },
+      "english_like": {
+        "correct": 18,
+        "total": 32,
+        "rate": 0.5625
+      },
+      "japanese_like": {
+        "correct": 18,
+        "total": 32,
+        "rate": 0.5625
+      },
+      "mandarin_like": {
+        "correct": 13,
+        "total": 32,
+        "rate": 0.40625
+      },
+      "french_like": {
+        "correct": 26,
+        "total": 32,
+        "rate": 0.8125
+      },
+      "khmer_presyllable_like": {
+        "correct": 30,
+        "total": 32,
+        "rate": 0.9375
+      },
+      "negative": {
+        "correct": 110,
+        "total": 128,
+        "rate": 0.859375
+      },
+      "negative_noun_modifier": {
+        "correct": 110,
+        "total": 128,
+        "rate": 0.859375
+      }
+    }
+  }
+]

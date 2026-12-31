@@ -1,0 +1,9 @@
+{
+  "scale": 0.010098496759970358,
+  "bias": -0.04429832473397255,
+  "threshold": 1,
+  "bytes": 1048576,
+  "epoch": 8,
+  "arm": "cross-fit-denoised",
+  "trainSeconds": 11.071700811386108
+}

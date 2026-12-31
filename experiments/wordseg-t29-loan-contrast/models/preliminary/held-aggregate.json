@@ -1,0 +1,197 @@
+[
+  {
+    "arm": "replay69",
+    "held": {
+      "objective": 0.6639336152846468,
+      "wordF1": 0.776023548300776,
+      "sourceMacro": 0.801743513299726,
+      "matched": 2900,
+      "predicted": 3905,
+      "gold": 3569,
+      "focalMatched": 101,
+      "focalGold": 251,
+      "focalRecall": 0.40239043824701193,
+      "nonfocalMatched": 2412,
+      "nonfocalGold": 2876,
+      "nonfocalRecall": 0.8386648122392212,
+      "exactRows": 49,
+      "rows": 241,
+      "extra": 537,
+      "missing": 201,
+      "threshold": 1.0
+    },
+    "syntheticHeld": {
+      "positive": {
+        "correct": 65,
+        "total": 160,
+        "rate": 0.40625
+      },
+      "english_like": {
+        "correct": 10,
+        "total": 32,
+        "rate": 0.3125
+      },
+      "japanese_like": {
+        "correct": 9,
+        "total": 32,
+        "rate": 0.28125
+      },
+      "mandarin_like": {
+        "correct": 2,
+        "total": 32,
+        "rate": 0.0625
+      },
+      "french_like": {
+        "correct": 19,
+        "total": 32,
+        "rate": 0.59375
+      },
+      "khmer_presyllable_like": {
+        "correct": 25,
+        "total": 32,
+        "rate": 0.78125
+      },
+      "negative": {
+        "correct": 105,
+        "total": 128,
+        "rate": 0.8203125
+      },
+      "negative_noun_modifier": {
+        "correct": 105,
+        "total": 128,
+        "rate": 0.8203125
+      }
+    },
+    "sha256": "1efa988eec50ae6ee66897fed9fb9eaa450d92bc7ef3344cbb9534959ff500c2"
+  },
+  {
+    "arm": "contrast69",
+    "held": {
+      "objective": 0.6801312334554399,
+      "wordF1": 0.785503355704698,
+      "sourceMacro": 0.8180250027640171,
+      "matched": 2926,
+      "predicted": 3881,
+      "gold": 3569,
+      "focalMatched": 109,
+      "focalGold": 251,
+      "focalRecall": 0.4342629482071713,
+      "nonfocalMatched": 2427,
+      "nonfocalGold": 2876,
+      "nonfocalRecall": 0.8438803894297635,
+      "exactRows": 54,
+      "rows": 241,
+      "extra": 512,
+      "missing": 200,
+      "threshold": 1.25
+    },
+    "syntheticHeld": {
+      "positive": {
+        "correct": 104,
+        "total": 160,
+        "rate": 0.65
+      },
+      "english_like": {
+        "correct": 20,
+        "total": 32,
+        "rate": 0.625
+      },
+      "japanese_like": {
+        "correct": 21,
+        "total": 32,
+        "rate": 0.65625
+      },
+      "mandarin_like": {
+        "correct": 17,
+        "total": 32,
+        "rate": 0.53125
+      },
+      "french_like": {
+        "correct": 20,
+        "total": 32,
+        "rate": 0.625
+      },
+      "khmer_presyllable_like": {
+        "correct": 26,
+        "total": 32,
+        "rate": 0.8125
+      },
+      "negative": {
+        "correct": 105,
+        "total": 128,
+        "rate": 0.8203125
+      },
+      "negative_noun_modifier": {
+        "correct": 105,
+        "total": 128,
+        "rate": 0.8203125
+      }
+    },
+    "sha256": "0992ef7ef53d905c559ef770aa2b24760ea8ad28fa6a70fac192a632e009aad1"
+  },
+  {
+    "arm": "contrastmask69",
+    "held": {
+      "objective": 0.6838576209570552,
+      "wordF1": 0.7891193105305683,
+      "sourceMacro": 0.8149739708945511,
+      "matched": 2930,
+      "predicted": 3857,
+      "gold": 3569,
+      "focalMatched": 110,
+      "focalGold": 251,
+      "focalRecall": 0.43824701195219123,
+      "nonfocalMatched": 2434,
+      "nonfocalGold": 2876,
+      "nonfocalRecall": 0.8463143254520167,
+      "exactRows": 54,
+      "rows": 241,
+      "extra": 493,
+      "missing": 205,
+      "threshold": 1.25
+    },
+    "syntheticHeld": {
+      "positive": {
+        "correct": 113,
+        "total": 160,
+        "rate": 0.70625
+      },
+      "english_like": {
+        "correct": 20,
+        "total": 32,
+        "rate": 0.625
+      },
+      "japanese_like": {
+        "correct": 24,
+        "total": 32,
+        "rate": 0.75
+      },
+      "mandarin_like": {
+        "correct": 16,
+        "total": 32,
+        "rate": 0.5
+      },
+      "french_like": {
+        "correct": 27,
+        "total": 32,
+        "rate": 0.84375
+      },
+      "khmer_presyllable_like": {
+        "correct": 26,
+        "total": 32,
+        "rate": 0.8125
+      },
+      "negative": {
+        "correct": 106,
+        "total": 128,
+        "rate": 0.828125
+      },
+      "negative_noun_modifier": {
+        "correct": 106,
+        "total": 128,
+        "rate": 0.828125
+      }
+    },
+    "sha256": "b6eb17faef29a6bacaa6dc303e63a64107f31c0fad733509c39e93d8d85a68f2"
+  }
+]

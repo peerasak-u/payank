@@ -1,0 +1,1 @@
+Superseded pre-audit results. Authored training contexts overlapped 5-character anchors of two T26 natural-fit families and one natural-held family. Natural-family comparisons invalid; not used to promote. Corrected protocol drops all affected paired synthetic and replay rows, reruns all arms unchanged, and reports clean metrics separately.

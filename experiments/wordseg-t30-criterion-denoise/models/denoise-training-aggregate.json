@@ -1,0 +1,173 @@
+{
+  "trainSha256": "38e14d3ec25dd44a57d5eff349536979425752e33c1de85dedb75b1bcbe7b9d2",
+  "devSha256": "e2feb2a9cc494a05fb28f02f6bd91c7ae1fc702dd375b7600db348cc457029d0",
+  "split": {
+    "rows": 36799,
+    "componentCount": 35376,
+    "foldRows": [
+      18526,
+      18273
+    ],
+    "normalizedTextGroups": 36799,
+    "foldGroupSha256": "ed07c6890b689716d48f1cf565c7c45788042be568d642e8c7eec3817c73fded",
+    "groupKeys": "normalized NFC whitespace-free source text, family, familyId, sourceDocSha256, sessionGroup, wikiDocId (union-find transitive components)",
+    "foldPositions": [
+      693288,
+      683443
+    ],
+    "foldWeakPositions": [
+      596530,
+      587560
+    ]
+  },
+  "featureConfig": {
+    "size": 1048576,
+    "features": 41,
+    "sourceHeads": 4,
+    "headDim": 32768,
+    "headAmplitude": 0.65,
+    "epochs": 8,
+    "seed": 20261231,
+    "margin": 3.0,
+    "direction": "weak wiki/tatoeba/talpco cut->join only; syntheticNER join->cut only",
+    "objective": "hard high-margin crossfit correction on weak positions only; protected untouched; no source heads in student"
+  },
+  "stats": {
+    "active": 1376731,
+    "weak": 1184090,
+    "protected": 192641,
+    "weakBySource": {
+      "wiki": 970278,
+      "tatoeba": 57807,
+      "talpco-weakword": 16778,
+      "syntheticNER": 139227
+    },
+    "massBySource": {
+      "authored-contrast-v8": 4603.8408203125,
+      "authored-multiregister-v8": 37845.44140625,
+      "authored-t22-cohesion": 12684.306640625,
+      "authored-t22-function": 11890.21875,
+      "authored-t22-mixed": 10405.37109375,
+      "authored-t22-names": 11979.5791015625,
+      "authored-t22-phonotactic": 7227.17333984375,
+      "authored-t23-cohesion": 10910.662109375,
+      "authored-t23-function": 9714.978515625,
+      "authored-t23-mixed": 8208.203125,
+      "authored-t23-names": 9352.572265625,
+      "authored-t4-curated": 13990.794921875,
+      "authored-t5-curated": 28066.1484375,
+      "authored-t7-curated": 20814.12890625,
+      "authored-v2": 1096.6802978515625,
+      "authored-v3": 1606.248779296875,
+      "aya-original-thai-fresh-reviewed": 7401.89892578125,
+      "dual-original": 1506.550537109375,
+      "lotusdis-continuous-fresh-reviewed": 17581.98828125,
+      "lotusdis-fresh-reviewed": 19702.05078125,
+      "lotusdis-fresh-reviewed-stage4": 7917.41845703125,
+      "lotusdis-fresh-reviewed-stage5": 15025.998046875,
+      "massive-fresh-reviewed": 19493.36328125,
+      "massive-fresh-reviewed-stage4": 6595.9189453125,
+      "massive-fresh-reviewed-stage5": 10644.87890625,
+      "oasst2-fresh-reviewed": 16317.31640625,
+      "oasst2-fresh-reviewed-stage4": 8058.6533203125,
+      "oasst2-fresh-reviewed-stage5": 12514.3134765625,
+      "syntheticNER": 126583.53125,
+      "talpco-weakword": 13014.826171875,
+      "talpco-weakword-reviewed-stage4": 7179.4521484375,
+      "talpco-weakword-reviewed-stage5": 17139.26953125,
+      "tatoeba": 44815.98046875,
+      "tatoeba-fresh-reviewed": 17815.0546875,
+      "tatoeba-fresh-reviewed-stage4": 5835.87841796875,
+      "tatoeba-fresh-reviewed-stage5": 10304.93359375,
+      "tatoeba-reviewed-stage4": 3751.606689453125,
+      "wiki": 652714.125,
+      "wiki-repaired-reviewed": 67800.6953125,
+      "wiki-repaired-reviewed-stage4": 28810.5703125,
+      "wiki-repaired-reviewed-stage5": 37291.5625,
+      "wiki-reviewed-stage4": 516.9536743164062
+    }
+  },
+  "teachers": [
+    {
+      "heldFold": 0,
+      "trainPositions": 683443,
+      "predictedHeldPositions": 693288,
+      "teacherSharedWeightSHA256": "f80eb897c7dd277145c60131ad2ca5cd83bb5084c10ad666e179035c0c14c410",
+      "seconds": 14.722738265991211
+    },
+    {
+      "heldFold": 1,
+      "trainPositions": 693288,
+      "predictedHeldPositions": 683443,
+      "teacherSharedWeightSHA256": "4efeb45674d0849e39eb865e7edb65399fab1c6b4bca0f5dc22d3a584087f433",
+      "seconds": 10.117532014846802
+    }
+  ],
+  "corrections": {
+    "wiki": {
+      "weakPositions": 970278,
+      "originalCut": 279413,
+      "cutToJoin": 8170,
+      "joinToCut": 0,
+      "totalChanged": 8170,
+      "fractionChanged": 0.008420267181158389,
+      "lossWeightChanged": 5310.6982421875
+    },
+    "tatoeba": {
+      "weakPositions": 57807,
+      "originalCut": 20439,
+      "cutToJoin": 122,
+      "joinToCut": 0,
+      "totalChanged": 122,
+      "fractionChanged": 0.0021104710502188317,
+      "lossWeightChanged": 82.66090393066406
+    },
+    "talpco-weakword": {
+      "weakPositions": 16778,
+      "originalCut": 5903,
+      "cutToJoin": 26,
+      "joinToCut": 0,
+      "totalChanged": 26,
+      "fractionChanged": 0.0015496483490284897,
+      "lossWeightChanged": 17.11827850341797
+    },
+    "syntheticNER": {
+      "weakPositions": 139227,
+      "originalCut": 30131,
+      "cutToJoin": 0,
+      "joinToCut": 581,
+      "totalChanged": 581,
+      "fractionChanged": 0.004173041148627781,
+      "lossWeightChanged": 474.1240234375
+    },
+    "protectedChanged": 0,
+    "totalChanged": 8899,
+    "targetSha256": "8ee457fb4cc0af7454f812005400099cd08fecab8a52c62105d0ba5f26424f4e",
+    "outOfFoldScoreSha256": "efe4ba1a2659a4ebe77b6f91cff955b08439788231802e8ab4ff0593cc671aa0"
+  },
+  "arms": {
+    "control": {
+      "scale": 0.009825701788654478,
+      "bias": -0.03841633349657059,
+      "threshold": 0,
+      "bytes": 1048576,
+      "epoch": 8,
+      "arm": "control",
+      "trainSeconds": 11.382083892822266
+    },
+    "criterion-head": {
+      "scale": 0.010098496759970358,
+      "bias": -0.04429832473397255,
+      "threshold": 0,
+      "bytes": 1048576,
+      "epoch": 8,
+      "arm": "criterion-head",
+      "trainSeconds": 11.071700811386108
+    }
+  },
+  "matchedT26Control": {
+    "new": "b625db0b5377fc89d75caeb848d766ee2ad6a9b5731999bab8169dc796cba050",
+    "original": "b625db0b5377fc89d75caeb848d766ee2ad6a9b5731999bab8169dc796cba050",
+    "exactWeightParity": true
+  }
+}

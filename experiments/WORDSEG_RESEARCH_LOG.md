@@ -1,0 +1,42 @@
+# Payank word segmentation research log (2026-12-31)
+
+The experimental branch preserves successful and unsuccessful results; it is not a production release or a main-branch merge.
+
+## Constraints
+- Maximum **1,440,000 runtime bytes**, including weights and runtime source.
+- Preserve dictionary-free Payank syllable grammar. No explicit word, spelling or abbreviation lookup in strict models; learned weights may still encode lexical familiarity.
+- Never train on the official OpenThai benchmark or use its labels for parameter/model selection. Select on independently defined fit; freeze before an optional full official evaluation. Audit exact normalized/contained overlap separately after freeze.
+- Scores labeled *independent*, *family-held*, or *synthetic* are not comparable to official OpenThai scores. AI-authored examples are not human gold. A family holdout using five-character signatures is a conservative surface proxy, not proof of semantic/etymological separation.
+
+## Frozen official results
+
+| Version | Official Word F1 | Runtime bytes | Notes |
+|---|---:|---:|---|
+| [T23 exact](wordseg-t23-multi-expert-exact-v2/) | **80.6789%** | 1,227,328 | Overall score champion; active abbreviation list |
+| [T24 strict](wordseg-t24-strict-nodict/) | 80.6658% | 1,226,518 | Removes explicit lists; punctuation false merges |
+| [T25 strict contrast](wordseg-t25-strict-nodict-contrast/) | 80.6304% | 1,252,981 | Strict reference; much better punctuation safety |
+| [T26 source criterion, hard only](wordseg-t26-source-criterion/) | 80.1186% | 1,102,363 | Source-specific training heads deleted at inference; 19.558 ms /100 vs T25 27.894 on matched pinned CPU |
+| [T27 source criterion, mixed](wordseg-t27-source-criterion-mixed/) | 79.7379% | 1,102,365 | Matched independent improvement; official lower; not promoted |
+
+All official scores are frozen JS predictions across 40,073 texts / seven sets. No claim of achieving 85%. Reference speed tests are cloud CPU, not the user's Mac; compare only within the matched measurement.
+
+## Controlled research and negative outcomes
+
+- [T24/T25 research history](wordseg-dictionary-free-research/): confidence profile/DP, syllable lattice, small character LM residual, sparse distant context did not generalize.
+- [T26 family masking](wordseg-t26-family-masking/): 251 genuinely reserved focal occurrences: matched baseline 115, shape/distant 97, lexical masking 109. Fit gains did not persist on held.
+- [T27 counterfactual](wordseg-t27-counterfactual/): 98 reserved focal occurrences: baseline 55, matched replay 61, pseudoword 63. Small exploratory gain vs replay, overall/speed worse.
+- [T28 native/Indic](wordseg-t28-native-indic/): shape cues 93→101/234 unseen focal, full held 81.38→81.09. Special-marker subgroup did not improve reliably.
+- [T28 loan/royal](wordseg-t28-loan-royal/): novel authored transliterations 11→15/32, family-held full F1 81.47→80.84. Not origin-labeled; no official run.
+- [T28 span wordness](wordseg-t28-span-wordness/): length-matched balanced AUC .745, accuracy 67.8%; shape-only recognition cannot safely rerank T25 merges.
+- [T29 marker-stratified](wordseg-t29-marker-stratified/): held focal 78→91/181, gain entirely in marker-free matched controls; specific Indic cues not a reliable routing criterion.
+- [T29 loan contrast](wordseg-t29-loan-contrast/): audit-clean 642 augmented/matched replay rows. Fictional held exact spans 49→121/160 with contrast, 105/160 with synthetic-only masking; real-boundary held 115→102/128 and 110/128 respectively. Natural family-held 80.58→81.10 and 80.81, below recommended strict reference on independent held. Strong shape-training signal with false-merge trade-off; no official. Preliminary pre-audit results superseded.
+- [T29 hard span](wordseg-t29-hard-span-wordness/): pair whole words against adjacent gold-word concatenations; held balanced AUC .771, focal recall 115/225, but no improvement as a postprocessor.
+
+- [T30 cross-fit criterion denoising](wordseg-t30-criterion-denoise/): 8,899 weak-label teacher replacements, 0 protected; exact matched control. Fit 87.928→87.869 (reject), held 89.758→90.004. A teacher label guess is not gold; retain source-head training as stronger matched evidence.
+
+## Current direction
+Payank's structure should provide **probabilistic** priors rather than hard rules or mandatory etymology classes: native Thai-like syllable structure, Indic consonant sequences and silent/implicit vowel marks, Khmer-like weak presyllables and clusters, modern transliteration and adapted codas, plus mixed/unknown forms. Royal register is context, not one etymology. Common cues can cross word boundaries (45.3% of Pali-compatible grapheme-pair occurrences in one held diagnostic). A span-level type estimate should combine contextual evidence and phonology, with no forced origin label.
+
+Most promising matched evidence so far: model source-aware training-only heads reduce inconsistent weak source labels, and carefully designed family-disjoint counterfactual examples improve particular OOV regimes. Next test these at encoder/teacher training rather than adding runtime dictionaries or more postprocessing. Keep failed arms and audit details alongside successful ones.
+
+Raw private corpora, held rows, target identities, prediction rows, and augmentation generators that expose challenge identities are not in public archives. Each research directory documents its assumptions and limits.

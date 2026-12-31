@@ -1,0 +1,74 @@
+{
+  "familyCounts": {
+    "held": 28,
+    "fit": 28,
+    "train": 76
+  },
+  "familyCountsByType": {
+    "french_like": {
+      "held": 4,
+      "fit": 4,
+      "train": 12
+    },
+    "negative_noun_modifier": {
+      "held": 8,
+      "fit": 8,
+      "train": 16
+    },
+    "japanese_like": {
+      "held": 4,
+      "fit": 4,
+      "train": 12
+    },
+    "english_like": {
+      "held": 4,
+      "fit": 4,
+      "train": 12
+    },
+    "khmer_presyllable_like": {
+      "held": 4,
+      "fit": 4,
+      "train": 12
+    },
+    "mandarin_like": {
+      "held": 4,
+      "fit": 4,
+      "train": 12
+    }
+  },
+  "rowsBySplitKind": {
+    "train": {
+      "positive": 480,
+      "negative": 162
+    },
+    "fit": {
+      "positive": 160,
+      "negative": 88
+    },
+    "held": {
+      "positive": 160,
+      "negative": 128
+    }
+  },
+  "allTargetIdentitiesAbsentHardAndPseudo": true,
+  "familyFiveGramOverlapAcrossPartitions": 0,
+  "hardSha256": "38e14d3ec25dd44a57d5eff349536979425752e33c1de85dedb75b1bcbe7b9d2",
+  "pseudoSha256": "34127d482766d9779faaaf67c287a31f5d3e8f4807dcc19cbe8e59e49007d123",
+  "replayTrainRows": 642,
+  "meanCharLengthSynthetic": 23.049844236760123,
+  "meanCharLengthReplay": 23.109034267912772,
+  "note": "AI-authored fictional positive brands and compositional noun-modifier lookalikes, not human gold or etymological labels. Probe targets and variants absent pinned corpus; variant signatures disjoint across folds.",
+  "trainWeightsByKind": {
+    "positive": 2.00625,
+    "negative": 5.944444444444445
+  },
+  "matchedReplayWeightSum": 1926.0,
+  "preAuditTrainRows": 664,
+  "removedPairsDueToNaturalFamilySignatureOverlap": 22,
+  "removedSyntheticKinds": {
+    "negative": 22
+  },
+  "naturalFamilySignatureOverlapAfterCorrection": 0,
+  "targetSignaturesAnywhereInSyntheticTrainFitOrHeld": 0,
+  "syntheticTrainExactIndependentTextOverlap": 0
+}

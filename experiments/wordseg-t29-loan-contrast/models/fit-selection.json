@@ -1,0 +1,281 @@
+{
+  "arms": [
+    {
+      "arm": "replay69",
+      "features": 69,
+      "dropProbabilitySyntheticOnly": 0.0,
+      "epoch": 2,
+      "scale": 0.008366988399836022,
+      "bias": -2.7149400921189226e-05,
+      "objective": 0.6678159851301115,
+      "wordF1": 0.7933085501858737,
+      "sourceMacro": 0.7953936217192805,
+      "matched": 3201,
+      "predicted": 4287,
+      "gold": 3783,
+      "focalMatched": 93,
+      "focalGold": 248,
+      "focalRecall": 0.375,
+      "nonfocalMatched": 2694,
+      "nonfocalGold": 3085,
+      "nonfocalRecall": 0.8732576985413291,
+      "exactRows": 34,
+      "rows": 238,
+      "extra": 625,
+      "missing": 121,
+      "threshold": 0.75,
+      "selectionObjective": 0.6467041441365325,
+      "syntheticFit": {
+        "positive": {
+          "correct": 53,
+          "total": 160,
+          "rate": 0.33125
+        },
+        "english_like": {
+          "correct": 17,
+          "total": 32,
+          "rate": 0.53125
+        },
+        "japanese_like": {
+          "correct": 4,
+          "total": 32,
+          "rate": 0.125
+        },
+        "mandarin_like": {
+          "correct": 2,
+          "total": 32,
+          "rate": 0.0625
+        },
+        "french_like": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "khmer_presyllable_like": {
+          "correct": 30,
+          "total": 32,
+          "rate": 0.9375
+        },
+        "negative": {
+          "correct": 76,
+          "total": 88,
+          "rate": 0.8636363636363636
+        },
+        "negative_noun_modifier": {
+          "correct": 76,
+          "total": 88,
+          "rate": 0.8636363636363636
+        }
+      }
+    },
+    {
+      "arm": "contrast69",
+      "features": 69,
+      "dropProbabilitySyntheticOnly": 0.0,
+      "epoch": 1,
+      "scale": 0.007596572083751048,
+      "bias": 2.7492833396536298e-05,
+      "objective": 0.6935195115914528,
+      "wordF1": 0.7902813299232737,
+      "sourceMacro": 0.7977223655586184,
+      "matched": 3090,
+      "predicted": 4037,
+      "gold": 3783,
+      "focalMatched": 116,
+      "focalGold": 248,
+      "focalRecall": 0.46774193548387094,
+      "nonfocalMatched": 2576,
+      "nonfocalGold": 3085,
+      "nonfocalRecall": 0.8350081037277147,
+      "exactRows": 41,
+      "rows": 238,
+      "extra": 496,
+      "missing": 242,
+      "threshold": 1.25,
+      "selectionObjective": 0.6843841126594714,
+      "syntheticFit": {
+        "positive": {
+          "correct": 94,
+          "total": 160,
+          "rate": 0.5875
+        },
+        "english_like": {
+          "correct": 18,
+          "total": 32,
+          "rate": 0.5625
+        },
+        "japanese_like": {
+          "correct": 11,
+          "total": 32,
+          "rate": 0.34375
+        },
+        "mandarin_like": {
+          "correct": 18,
+          "total": 32,
+          "rate": 0.5625
+        },
+        "french_like": {
+          "correct": 17,
+          "total": 32,
+          "rate": 0.53125
+        },
+        "khmer_presyllable_like": {
+          "correct": 30,
+          "total": 32,
+          "rate": 0.9375
+        },
+        "negative": {
+          "correct": 65,
+          "total": 88,
+          "rate": 0.7386363636363636
+        },
+        "negative_noun_modifier": {
+          "correct": 65,
+          "total": 88,
+          "rate": 0.7386363636363636
+        }
+      }
+    },
+    {
+      "arm": "contrastmask69",
+      "features": 69,
+      "dropProbabilitySyntheticOnly": 0.4,
+      "epoch": 1,
+      "scale": 0.007583573108582984,
+      "bias": 2.7937428967561573e-05,
+      "objective": 0.681990199719992,
+      "wordF1": 0.7910919903833987,
+      "sourceMacro": 0.7894758401535786,
+      "matched": 3126,
+      "predicted": 4120,
+      "gold": 3783,
+      "focalMatched": 106,
+      "focalGold": 248,
+      "focalRecall": 0.4274193548387097,
+      "nonfocalMatched": 2615,
+      "nonfocalGold": 3085,
+      "nonfocalRecall": 0.8476499189627229,
+      "exactRows": 41,
+      "rows": 238,
+      "extra": 537,
+      "missing": 200,
+      "threshold": 1.0,
+      "selectionObjective": 0.6796374579858125,
+      "syntheticFit": {
+        "positive": {
+          "correct": 83,
+          "total": 160,
+          "rate": 0.51875
+        },
+        "english_like": {
+          "correct": 19,
+          "total": 32,
+          "rate": 0.59375
+        },
+        "japanese_like": {
+          "correct": 10,
+          "total": 32,
+          "rate": 0.3125
+        },
+        "mandarin_like": {
+          "correct": 10,
+          "total": 32,
+          "rate": 0.3125
+        },
+        "french_like": {
+          "correct": 16,
+          "total": 32,
+          "rate": 0.5
+        },
+        "khmer_presyllable_like": {
+          "correct": 28,
+          "total": 32,
+          "rate": 0.875
+        },
+        "negative": {
+          "correct": 73,
+          "total": 88,
+          "rate": 0.8295454545454546
+        },
+        "negative_noun_modifier": {
+          "correct": 73,
+          "total": 88,
+          "rate": 0.8295454545454546
+        }
+      }
+    }
+  ],
+  "winner": {
+    "arm": "contrast69",
+    "features": 69,
+    "dropProbabilitySyntheticOnly": 0.0,
+    "epoch": 1,
+    "scale": 0.007596572083751048,
+    "bias": 2.7492833396536298e-05,
+    "objective": 0.6935195115914528,
+    "wordF1": 0.7902813299232737,
+    "sourceMacro": 0.7977223655586184,
+    "matched": 3090,
+    "predicted": 4037,
+    "gold": 3783,
+    "focalMatched": 116,
+    "focalGold": 248,
+    "focalRecall": 0.46774193548387094,
+    "nonfocalMatched": 2576,
+    "nonfocalGold": 3085,
+    "nonfocalRecall": 0.8350081037277147,
+    "exactRows": 41,
+    "rows": 238,
+    "extra": 496,
+    "missing": 242,
+    "threshold": 1.25,
+    "selectionObjective": 0.6843841126594714,
+    "syntheticFit": {
+      "positive": {
+        "correct": 94,
+        "total": 160,
+        "rate": 0.5875
+      },
+      "english_like": {
+        "correct": 18,
+        "total": 32,
+        "rate": 0.5625
+      },
+      "japanese_like": {
+        "correct": 11,
+        "total": 32,
+        "rate": 0.34375
+      },
+      "mandarin_like": {
+        "correct": 18,
+        "total": 32,
+        "rate": 0.5625
+      },
+      "french_like": {
+        "correct": 17,
+        "total": 32,
+        "rate": 0.53125
+      },
+      "khmer_presyllable_like": {
+        "correct": 30,
+        "total": 32,
+        "rate": 0.9375
+      },
+      "negative": {
+        "correct": 65,
+        "total": 88,
+        "rate": 0.7386363636363636
+      },
+      "negative_noun_modifier": {
+        "correct": 65,
+        "total": 88,
+        "rate": 0.7386363636363636
+      }
+    }
+  },
+  "criterion": "0.70*(0.7 natural Thai micro F1 + 0.3 natural focal exact recall) + 0.15 synthetic positive span recall + 0.15 negative-boundary recall; both held partitions excluded",
+  "epochs": 5,
+  "seed": 20261231,
+  "trainingPositions": 1282004,
+  "fitRows": 238
+}
