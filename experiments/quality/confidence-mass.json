@@ -1,0 +1,107 @@
+{
+  "bySource": {
+    "dual-original": {
+      "activeHardMass": 108803.2131553206,
+      "eligibleAdd": 0,
+      "eligibleRemove": 0,
+      "activeAdd": 0,
+      "activeRemove": 0,
+      "removedAddMass": 0.0,
+      "removedRemoveMass": 0.0
+    },
+    "talpco-weakword": {
+      "activeHardMass": 36816.39136326813,
+      "eligibleAdd": 22,
+      "eligibleRemove": 5,
+      "activeAdd": 1,
+      "activeRemove": 4,
+      "removedAddMass": 1.3243901744959095,
+      "removedRemoveMass": 5.297560697983638
+    },
+    "contrast-v4": {
+      "activeHardMass": 154938.4656458754,
+      "eligibleAdd": 0,
+      "eligibleRemove": 0,
+      "activeAdd": 0,
+      "activeRemove": 0,
+      "removedAddMass": 0.0,
+      "removedRemoveMass": 0.0
+    },
+    "syntheticNER": {
+      "activeHardMass": 184673.71842613182,
+      "eligibleAdd": 898,
+      "eligibleRemove": 19,
+      "activeAdd": 886,
+      "activeRemove": 19,
+      "removedAddMass": 906.7256731026033,
+      "removedRemoveMass": 19.444455743735393
+    },
+    "tatoeba": {
+      "activeHardMass": 95235.45172671194,
+      "eligibleAdd": 67,
+      "eligibleRemove": 22,
+      "activeAdd": 13,
+      "activeRemove": 13,
+      "removedAddMass": 16.3230280819705,
+      "removedRemoveMass": 16.323028081970502
+    },
+    "wiki": {
+      "activeHardMass": 674243.6064610857,
+      "eligibleAdd": 2066,
+      "eligibleRemove": 1783,
+      "activeAdd": 866,
+      "activeRemove": 1371,
+      "removedAddMass": 421.22831495376244,
+      "removedRemoveMass": 669.3708740115991
+    },
+    "authored-v3": {
+      "activeHardMass": 264361.2660626171,
+      "eligibleAdd": 0,
+      "eligibleRemove": 0,
+      "activeAdd": 0,
+      "activeRemove": 0,
+      "removedAddMass": 0.0,
+      "removedRemoveMass": 0.0
+    },
+    "authored-v2": {
+      "activeHardMass": 582519.1723547707,
+      "eligibleAdd": 0,
+      "eligibleRemove": 0,
+      "activeAdd": 0,
+      "activeRemove": 0,
+      "removedAddMass": 0.0,
+      "removedRemoveMass": 0.0
+    },
+    "authored-lexical-v6": {
+      "activeHardMass": 1381867.4438782998,
+      "eligibleAdd": 0,
+      "eligibleRemove": 0,
+      "activeAdd": 0,
+      "activeRemove": 0,
+      "removedAddMass": 0.0,
+      "removedRemoveMass": 0.0
+    },
+    "authored-multiregister-v8": {
+      "activeHardMass": 752626.8563446874,
+      "eligibleAdd": 0,
+      "eligibleRemove": 0,
+      "activeAdd": 0,
+      "activeRemove": 0,
+      "removedAddMass": 0.0,
+      "removedRemoveMass": 0.0
+    },
+    "authored-contrast-v8": {
+      "activeHardMass": 11023.742216076855,
+      "eligibleAdd": 0,
+      "eligibleRemove": 0,
+      "activeAdd": 0,
+      "activeRemove": 0,
+      "removedAddMass": 0.0,
+      "removedRemoveMass": 0.0
+    }
+  },
+  "allActiveHardMass": 4247109.327634846,
+  "removedHardMass": 2056.0373248481205,
+  "fractionRemoved": 0.0004841027546595082,
+  "note": "S8 hard BCE denominator remains original mass; weighted removal combines selective label damping with global hard/soft balance shift. No official input/metric."
+}
