@@ -1,0 +1,50 @@
+{
+  "id": "arena-soft-exact",
+  "selection": "Same exact sparse SGD, same clean T6+T7 data, 41 feature slots, matched hard vs exact fractional structured T1 posterior vs MC. Epoch+threshold selected hash-half independent dev, held half and hidden reserve descriptive. Fresh model, no official tuning.",
+  "rawBytes": 1076612,
+  "files": {
+    "features.mjs": "c87eb3c5e181d68d19535a7c47ca64d716594e037100c2386eae33c848d1915f",
+    "node-loader.mjs": "eb391ba842dd0de1a0bc697e46358607da4777b3fc61d8e85d768a42514592bd",
+    "payank/dist/context.js": "3b53ffa01f7a68db925e7e143bbaaa0cb884cc47e6966326f8aa206bb0d9f030",
+    "payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+    "payank/dist/lexicon.js": "0a78afc259d6a4d4811b845027f71ad5a79d22f0962d4a54600520bd516cf9f6",
+    "payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+    "result.json": "e470b157abba33ba720948d008085a58b79d0c2f90eb03c499453e44de1c0867",
+    "rules.mjs": "b2ea7d465a17cfff1fd3071d8d0b684ee1874602fdf48eba035b831f26becc8c",
+    "runtime.mjs": "53edf996a8d0be2f0058a2759f55e0144d5891fcce3c346f77f88bfa3c251eca",
+    "syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+    "weights.bin": "fd0f6348348f33de82cdcee61efad9fd1c0b3076d68e8e26b5e4ff77467bb7a0"
+  },
+  "trainSha256": "fac4294ff6c4846f0145dd340d4a2d20e331f2614beb8d7777c678a420951758",
+  "devSha256": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+  "structuredTeacherTargetSha": "72727bce63c30f6f05926ca87af541f21a3deccb027cd235c3d6723c88185329",
+  "independentDev": {
+    "fit": [
+      0.8839129608317977,
+      0.8629047718471118,
+      0.9049211498164835
+    ],
+    "held": [
+      0.891751563221457,
+      0.8764412957390402,
+      0.9070618307038738
+    ],
+    "threshold": 0.5,
+    "epoch": 6,
+    "scale": 0.00824886982835184,
+    "bias": -0.19315449705377405,
+    "bytes": 1048576,
+    "seconds": 1.8164408206939697,
+    "f1": 0.891751563221457,
+    "mode": "exact",
+    "softWeight": 0.35,
+    "sourceTargetSha": "72727bce63c30f6f05926ca87af541f21a3deccb027cd235c3d6723c88185329"
+  },
+  "arenaAggregate": {
+    "model": "arena-soft-exact/package",
+    "microWordF1": 89.64577656675749,
+    "familyMacroWordF1": 89.60871077931287,
+    "exact": 26,
+    "n": 60
+  }
+}

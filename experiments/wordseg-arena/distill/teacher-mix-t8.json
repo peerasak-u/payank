@@ -1,0 +1,79 @@
+{
+  "teacherModels": [
+    {
+      "id": "t1",
+      "weight": 0.5,
+      "bestSha": "79c5a870dc070dc078c04569feb4a5d20c59c304202b319ce99950636505875b",
+      "doneSha": "14ea328c0c9b9b90ead62b1b4a25285d72fe3886fff78abb8d40bd5635f2f94a",
+      "rawLogitSha": "0a4267066fe9da1392ea066716274e399a45ef77bdf9cb4020771b968c1295e3"
+    },
+    {
+      "id": "t2-clean",
+      "weight": 0.5,
+      "bestSha": "897c4accb4dcd34f8b1e2955dd27b1a00bde488095736b89208be73677c43033",
+      "doneSha": "b16a3f55f8c0680aca712180d087b15720fc554dcb8180065227ec7ac715cdbf",
+      "rawLogitSha": "0a654b3e7aae236fbc1ff36082c022ef326fb922ba36256c469f0ec146adef2f"
+    }
+  ],
+  "teacherTrainSha": "mixed-independent",
+  "studentTrainSha": "67bbb24d3659c6258adc29186a686e483071edcd7b88aba12460262455bb5180",
+  "studentRunsSha": "0bb597d2e4eb850c1c721be332ab9b80489e82f43e2df27c45d70aa6335d4d70",
+  "sourceTeacherTrainSha": "fac4294ff6c4846f0145dd340d4a2d20e331f2614beb8d7777c678a420951758",
+  "sourceTeacherRunsSha": "1338e9e2d36db2f4cd42bdf5e7f49249db4a5018f50a4f38af55f1154fa4c857",
+  "targetSha": "eee1064befcd4244484a46474b987bd42c45cad5bba37f8c6f8cc09e7610c7ef",
+  "shape": [
+    727298,
+    12
+  ],
+  "selection": {
+    "family": "mix-boundary",
+    "wT1": 0.5,
+    "alpha": 0.0,
+    "edgeThreshold": 0.0,
+    "temperature": 1.0,
+    "config": 3,
+    "marginalThreshold": 0.5,
+    "fit": {
+      "familyMacro": 83.93842377111868,
+      "micro": 82.71954674220963,
+      "exact": 38,
+      "n": 90,
+      "sources": {
+        "talpco-weakword": {
+          "f1": 84.0,
+          "n": 23
+        },
+        "syntheticNER": {
+          "f1": 81.17647058823529,
+          "n": 23
+        },
+        "tatoeba": {
+          "f1": 91.28919860627178,
+          "n": 23
+        },
+        "wiki": {
+          "f1": 79.28802588996764,
+          "n": 21
+        }
+      }
+    }
+  },
+  "freezeSha": "7f40456737e251690b71f005f111a839462729e8ef83b659a1e13f0936c59e2e",
+  "cleanDevSha": "920139395a6b53b07f4b553479d0e9dd0287fac7a6876ab33227664cb36612f6",
+  "rows": 35911,
+  "runs": 96470,
+  "teacherCharCount": 2161353,
+  "qualityReviewedRuns": 453,
+  "windows": {
+    "mixed": 95609,
+    "qualityReviewedHard": 453,
+    "curatedHard": 408
+  },
+  "correctedOffsets": {
+    "override": 6558,
+    "changedFromOld": 6558,
+    "changedFromT6T7": 1042,
+    "declaredVerified": 6558
+  },
+  "note": "Fresh train-only teacher logits from independently trained T1 and final T2; exact run identity and 100% char center coverage; all curated/qualityReviewed windows hard and explicit reviewed cuts preserved. No official or hidden reserve."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "t8-lex-1",
+  "selection": "T8 quality-reviewed train-specific sparse classifier and lexical prior, clean held validation fit-only thresholds; exact/MC/hard separately preregistered. No official training or tuning.",
+  "rawBytes": 1242128,
+  "files": {
+    "features.mjs": "c87eb3c5e181d68d19535a7c47ca64d716594e037100c2386eae33c848d1915f",
+    "node-loader.mjs": "c5454ec7fec8ef1b6d253f2ed2ffc39377713437fa44e31b522a766793a86771",
+    "payank/dist/context.js": "3b53ffa01f7a68db925e7e143bbaaa0cb884cc47e6966326f8aa206bb0d9f030",
+    "payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+    "payank/dist/lexicon.js": "0a78afc259d6a4d4811b845027f71ad5a79d22f0962d4a54600520bd516cf9f6",
+    "payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+    "prior.bin": "b763ab3804fd27e0ec2bb3057c67d95fb593fa3db849ed911328c5271a9ed0ba",
+    "result.json": "11a241a8a7b62fa7f309712bf5321b42150c202bead3580ddc70c0645cc17e90",
+    "rules.mjs": "b2ea7d465a17cfff1fd3071d8d0b684ee1874602fdf48eba035b831f26becc8c",
+    "runtime.mjs": "53edf996a8d0be2f0058a2759f55e0144d5891fcce3c346f77f88bfa3c251eca",
+    "syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+    "weights.bin": "2128e1a999ba11628b91e106f708823a7e01e67ccbd7a514a5e3ddecd36b3679"
+  },
+  "trainSha256": "67bbb24d3659c6258adc29186a686e483071edcd7b88aba12460262455bb5180",
+  "devSha256": "920139395a6b53b07f4b553479d0e9dd0287fac7a6876ab33227664cb36612f6",
+  "priorSha": "b763ab3804fd27e0ec2bb3057c67d95fb593fa3db849ed911328c5271a9ed0ba",
+  "cleanCalibration": {
+    "model": "t8-sparse-hard/package",
+    "cfg": [
+      1.5,
+      0.125,
+      0.3,
+      0
+    ],
+    "fit": {
+      "macro": 0.8690021609198189,
+      "micro": 0.8589595375722543,
+      "n": 90,
+      "exact": 46
+    },
+    "held": {
+      "macro": 0.8873654446504897,
+      "micro": 0.8658649398704903,
+      "n": 103,
+      "exact": 47
+    }
+  }
+}

@@ -1,0 +1,8 @@
+import fs from 'node:fs';import{runs,legal}from './syllable-features.mjs';import{other,post}from './rules.mjs';import{segment}from './payank/dist/index.js';import{boundary}from './runtime.mjs';
+const cfg=[.5,.125,-2.5,0];
+const raw=fs.readFileSync(new URL('prior.bin',import.meta.url)),N=32768,keys=new DataView(raw.buffer,raw.byteOffset,N*4),score=new Int8Array(raw.buffer,raw.byteOffset+N*4,N),mask=N-1,rule={name:'mixed',abbr:true};
+const mix=x=>{x^=x>>>16;x=Math.imul(x,0x85ebca6b);x^=x>>>13;return (x>>>0)||1};
+function fromHash(h){h=mix(h);let k=h&mask;while(keys.getUint32(k*4,true)&&keys.getUint32(k*4,true)!==h)k=(k+1)&mask;return keys.getUint32(k*4,true)===h?score[k]/16:cfg[2]}
+export function tokenize(text){let out=[];const[t,p,u,sy]=cfg;for(const run of runs(text)){if(!run.thai){out.push(...other(run.text,rule));continue}const s=run.text,n=s.length,c=[0],z=boundary(s),syl=sy?new Uint8Array(n+1):null;if(sy){syl[n]=1;for(const w of segment(s,{lexicon:false,context:false}))syl[w.end]=1}for(let i=1;i<n;i++)if(legal(s,i))c.push(i);c.push(n);const m=c.length,a=new Float64Array(m).fill(-Infinity),bk=new Int32Array(m).fill(-1),add=new Float64Array(m);a[0]=0;for(let j=1;j<m;j++)add[j]=(j===m-1?0:z[c[j]]-t)+sy*(syl?syl[c[j]]:0);
+for(let i=0;i<m-1;i++){let from=c[i],k=from,h=2166136261;for(let j=i+1;j<m;j++){const end=c[j],len=end-from;if(len>32&&j>i+1)break;for(;k<Math.min(end,from+18);k++)h=Math.imul(h^s.charCodeAt(k),16777619);const prior=len<=18?fromHash(h):u;const b=a[i]+add[j]+p*prior;if(b>=a[j]){a[j]=b;bk[j]=i}}}
+let tokens=[];for(let j=m-1;j>0;){const i=bk[j];if(i<0)throw Error('disconnected');tokens.push(s.slice(c[i],c[j]));j=i}out.push(...tokens.reverse())}return post(out,rule)}

@@ -1,0 +1,37 @@
+{
+  "tud": {
+    "lines": 363,
+    "ms": 738.3594479999999,
+    "sha256": "a769a4e2431970532faa1fc3eacc2ea447c1e0a8effec1671e7faa48045bdb45"
+  },
+  "pud": {
+    "lines": 1000,
+    "ms": 1254.11264,
+    "sha256": "76f86e52dd954750dd7305b2a3e51dcb6280a495ffba161fe4e9210dc7bbc08a"
+  },
+  "ws160": {
+    "lines": 160,
+    "ms": 583.9871229999999,
+    "sha256": "b96a636f694986f146817a495bdf906532587345db685f4f6cc13efe273bdce7"
+  },
+  "vistec": {
+    "lines": 10000,
+    "ms": 12189.53751,
+    "sha256": "fd6f9f620d39d589a0f9eb97a5c2f6ed6dbd06b20120046d424022adf2e85669"
+  },
+  "bestdd": {
+    "lines": 13072,
+    "ms": 14700.949504999999,
+    "sha256": "ff4d840fa4ef9c8c1b4df835329bc5ce8be6494456323e7de5d584f0b591bd9d"
+  },
+  "orchidndd": {
+    "lines": 1747,
+    "ms": 1593.842407,
+    "sha256": "194ef0a1776e3f4b7a0259861591856a019a4b482f0c3cd50e11d6f90f714a25"
+  },
+  "khm": {
+    "lines": 13731,
+    "ms": 10253.620187,
+    "sha256": "144c3a8a5d3271209d7f064c8699ab601adfcfb47a7e0661dd04369f02f9f1d4"
+  }
+}

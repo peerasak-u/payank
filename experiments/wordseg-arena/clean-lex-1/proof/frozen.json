@@ -1,0 +1,43 @@
+{
+  "id": "clean-lex-1",
+  "selection": "Fresh clean validation calibration; row SHA hash fit-only, held independent source macro. Existing model inference base only, no teacher or train using benchmark. Lexical table trained independent T6. No official tuning.",
+  "rawBytes": 1242148,
+  "files": {
+    "features.mjs": "c87eb3c5e181d68d19535a7c47ca64d716594e037100c2386eae33c848d1915f",
+    "node-loader.mjs": "71068c0edcfb9d3be85d3947b1109b5dd34940a59f3dc857d34c9b207b141bd9",
+    "payank/dist/context.js": "3b53ffa01f7a68db925e7e143bbaaa0cb884cc47e6966326f8aa206bb0d9f030",
+    "payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+    "payank/dist/lexicon.js": "0a78afc259d6a4d4811b845027f71ad5a79d22f0962d4a54600520bd516cf9f6",
+    "payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+    "prior.bin": "876ebf36ab132d98c3a8a23351ad18435f2b8c472c815689d3305c94d2d2f4a6",
+    "result.json": "6f33f4d7338c10655698bcb8cb73d0c179cd61af466f3b5631a0abde48127b82",
+    "rules.mjs": "b2ea7d465a17cfff1fd3071d8d0b684ee1874602fdf48eba035b831f26becc8c",
+    "runtime.mjs": "53edf996a8d0be2f0058a2759f55e0144d5891fcce3c346f77f88bfa3c251eca",
+    "syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+    "weights.bin": "806185ae7ccf3fe2fe984eaa8a19ee7d9e73d6a274e84b6adaac36dc0f4aecd6"
+  },
+  "trainSha256": "3e1ae34cca6ba40da19b2f553aa63f2f2a433f5f1f395625288d3c8816641b86",
+  "devSha256": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+  "cleanDevSha256": "920139395a6b53b07f4b553479d0e9dd0287fac7a6876ab33227664cb36612f6",
+  "cleanCalibration": {
+    "model": "arena-c2/package",
+    "cfg": [
+      1.5,
+      0.25,
+      0,
+      0
+    ],
+    "fit": {
+      "macro": 0.8656447303546156,
+      "micro": 0.8569774174869716,
+      "n": 90,
+      "exact": 43
+    },
+    "held": {
+      "macro": 0.8902284050305116,
+      "micro": 0.8675588371019843,
+      "n": 103,
+      "exact": 47
+    }
+  }
+}
