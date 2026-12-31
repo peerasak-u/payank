@@ -1,0 +1,24 @@
+{
+  "hardRows": 35049,
+  "baseRows": 36371,
+  "removedOldRows": 1905,
+  "sourceReserveRowsExcluded": 352,
+  "oldFragmentsReplaced": 1553,
+  "newFullReviewedWiki": 87,
+  "newFreshConversationGold": 496,
+  "newActiveReviewGold": 296,
+  "newRepairPartialRows": 1230,
+  "retainedFullReviewedRows": 1658,
+  "transferredPriorHardOffsets": 1236,
+  "stats": {
+    "fullGoldRepair": 87,
+    "transferredHardConflicts": 0,
+    "partialRepair": 1230
+  },
+  "trainSha": "b0d8921d34bd3fdf5ee5a9544ddcaad6450b31da74319f5acdd384036b30ca44",
+  "pseudoRepairSha": "24c32481ff7f9470a7c4d2662cf54311e9727c4fb838f5fafaffb99408fde8bd",
+  "replacedPrivateSha": "0e148a924caf6bce71b2eed50630a262befd31f7b7c936d3ea5ed69273b78048",
+  "baseSha": "680234cffa638660a7cada0cfe2b0d48ed59a44dc8b87a7c1b4aa839650216dc",
+  "selectedRecoverySha": "f685de373bac19a4e8b5d237df1ab835a026b30b93b9da3322092463d388a68e",
+  "notes": "Exact source text, no guessed missing content. Unrepaired fragments kept, not blanket deleted. Non-reviewed restored text partial teacher gates only. All reserve doc groups excluded. No official or prior label reconstruction."
+}

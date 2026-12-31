@@ -1,0 +1,63 @@
+{
+  "report": {
+    "advance": false,
+    "ownAdvance": false,
+    "decision": "retain prior",
+    "config": {
+      "variant": "strong",
+      "scale": 0.00175182,
+      "lambda": 1.5,
+      "threshold": 0.75,
+      "fitQualified": true
+    },
+    "fit": {
+      "baseline": {
+        "macro": 0.8550486602895472,
+        "micro": 0.8509598603839441,
+        "n": 165,
+        "exact": 76
+      },
+      "selected": {
+        "variant": "strong",
+        "lambda": 1.5,
+        "threshold": 0.75,
+        "macro": 0.8746707829085759,
+        "micro": 0.8716144917340837,
+        "n": 165,
+        "exact": 84
+      },
+      "fitQualified": true
+    },
+    "held": {
+      "baseline": {
+        "macro": 0.8692464591404888,
+        "micro": 0.8541604533253803,
+        "n": 174,
+        "exact": 84
+      },
+      "candidate": {
+        "macro": 0.896167350246808,
+        "micro": 0.8788782816229117,
+        "n": 174,
+        "exact": 98
+      }
+    },
+    "prior": {
+      "fit": {
+        "macro": 0.8717493600628534,
+        "micro": 0.8718672785033533
+      },
+      "held": {
+        "macro": 0.8952110083279827,
+        "micro": 0.8795936659695249
+      }
+    },
+    "latencyMs": {
+      "baseline": 26.336438999999928,
+      "candidate": 107.57095400000003
+    },
+    "chars100": 7146
+  },
+  "deploymentRawBytes": 1343234,
+  "protocol": "Stage2 exact T18 repaired source: 35,049 hard rows,1,658 reviewed; target 3,910 pseudo rows,1,190 hard transfers; verify source, parent hashes, masks, no exact hard/pseudo/dev overlap. Fresh C2 base identical T17 repair: same 2^20 int8/41 features, hard active source balance, 8 epochs fixed seed20270123, admitted pseudo paired CE p=sigmoid on soft gates, p=hardY exact on hard masks, generic cap .3/repaired .5 both per-position and aggregate relative hard mass, no span aux/abstention updates. Base calibrates threshold on canonical fit165 only, freezes before next stage. Same earlier T17 residual graph max32+base-long edges, 15 hashed features, 2^18 int8, only reviewed/curated hard, cost-aug structured perceptron margin .35, eta .05, gentle/strong decay .9999/.9995, same 6 epochs and grid \u03bb[0,.25,.5,.75,1,1.5]/threshold[-.25,0,.25,.5,.75], no new tuning. Fit threshold and config selection same algorithm as T17 residual. Held174 once after base and residual both frozen. Primary stage2 benchmark-independent improvement vs fixed T17 residual prior fit/held >=.2pp macro & nonworse micro; secondary architectural replication if residual improves own base fit/held similarly. Original100 latency <100ms, payload\u22641.44MB. No official/hidden data or logs.\n"
+}

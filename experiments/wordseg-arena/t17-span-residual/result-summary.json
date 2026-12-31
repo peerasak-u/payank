@@ -1,0 +1,68 @@
+{
+  "report": {
+    "advance": true,
+    "decision": "promote residual",
+    "config": {
+      "variant": "gentle",
+      "scale": 0.00329655,
+      "lambda": 1.5,
+      "threshold": -0.25,
+      "fitQualified": true
+    },
+    "fit": {
+      "baseline": {
+        "macro": 0.8487004441760742,
+        "micro": 0.8430092751631741,
+        "n": 165,
+        "exact": 78
+      },
+      "selected": {
+        "variant": "gentle",
+        "lambda": 1.5,
+        "threshold": -0.25,
+        "macro": 0.8717493600628534,
+        "micro": 0.8718672785033533,
+        "n": 165,
+        "exact": 79
+      },
+      "fitQualified": true
+    },
+    "held": {
+      "baseline": {
+        "macro": 0.8676393672805439,
+        "micro": 0.8486803519061583,
+        "n": 174,
+        "exact": 83
+      },
+      "candidate": {
+        "macro": 0.8952110083279827,
+        "micro": 0.8795936659695249,
+        "n": 174,
+        "exact": 92
+      }
+    },
+    "latencyMs": {
+      "baseline": 15.399721999999883,
+      "candidate": 88.65245899999991
+    },
+    "chars100": 4152
+  },
+  "deploymentRawBytes": 1343234,
+  "protocol": "T17 structured discriminative residual. Fixed never-official-audited T17 repair base, only qualityReviewed or explicit curated T4/T5/T7 hard rows, exact duplicate and dev-overlap filtering, representable Thai gold paths only, no weak unlabeled spans. Candidate span endpoints all legal; length<=32, plus unchanged greedy long spans to preserve base representability. 15 hashed residual features, no full span string dictionary. Base score sum of cut logits minus threshold. Structured cost-aug Viterbi margin0.35 symmetric span difference (constant omitted), structured perceptron gold minus predicted edge updates eta=.05, two preregistered decay .9999/.9995, 6 epochs fixed, epoch averaged, quantized 2^18 int8. Fit165 only chooses decay, residual factor [0,.25,.5,.75,1,1.5], threshold[-.25,0,.25,.5,.75]; lambda0 exact baseline check, criterion >=.2pp macro against fixed T17 repair and nonworse micro; held174 once after freeze and same criteria, speed under100ms/100 sample. No official/hidden data, no held tuning.\n",
+  "officialAggregate": {
+    "wordF1Unrounded": 78.49627691233744,
+    "boundaryF1Unrounded": 89.6687945627583,
+    "lines": 40073,
+    "sets": 7,
+    "rawBytes": 1343274,
+    "actualStandaloneJS": true,
+    "auditZero": true
+  },
+  "containedAudit": {
+    "checkedRepairedRows": 838,
+    "officialRowsMin32Chars": 34783,
+    "containedFullOfficialRowsMatched": 0,
+    "minNormalizedChars": 32,
+    "note": "Post-freeze exact contained official row check on new restored paragraphs only, aggregate no row identifiers. Exact row audit separate."
+  }
+}
