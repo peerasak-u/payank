@@ -1,0 +1,86 @@
+{
+  "scope": "Browser ESM scoring and weights loaded via HTTP fetch, Node JS engine. Runtime parity against frozen official prediction hashes; live browser UI verified separately.",
+  "samples": 80,
+  "models": {
+    "t23": {
+      "samples": 80,
+      "sets": {
+        "tud": {
+          "rows": 363,
+          "equalFrozen": true,
+          "sha256": "47a68da6c7349ed6965a93664c0bfdcf07c6782f625e11cda8bcbd870171cf1c"
+        },
+        "pud": {
+          "rows": 1000,
+          "equalFrozen": true,
+          "sha256": "f45e07c36ecb76d336ae6af83345741fab5aa8d076121d8938827116e8dc2fbb"
+        },
+        "ws160": {
+          "rows": 160,
+          "equalFrozen": true,
+          "sha256": "162f87d82a94ac54af331444a273ab42c5d1821b0e115e3594a728201e793fbf"
+        },
+        "vistec": {
+          "rows": 10000,
+          "equalFrozen": true,
+          "sha256": "c9e997641c4fcb56877a0b44d25582664638780d13696be2f68c41475ac07571"
+        },
+        "bestdd": {
+          "rows": 13072,
+          "equalFrozen": true,
+          "sha256": "bf8deb80051b7c1d8756753fdafb3b113699eca32b890812dc4efff65d216d7e"
+        },
+        "orchidndd": {
+          "rows": 1747,
+          "equalFrozen": true,
+          "sha256": "a9f7afebe32dd0ee08e62f6dfd8848f60fa01b38d676f5e0276563ac4e68e7db"
+        },
+        "khm": {
+          "rows": 13731,
+          "equalFrozen": true,
+          "sha256": "354a23ffca880280c8f93cbbcc4e7de7d0a97dc22cf1873090a75ef53dc3be86"
+        }
+      }
+    },
+    "t25": {
+      "samples": 80,
+      "sets": {
+        "tud": {
+          "rows": 363,
+          "equalFrozen": true,
+          "sha256": "23b25d639f951f095643b813664f19c9fb93887aac83e4c1ba7e3072f516e563"
+        },
+        "pud": {
+          "rows": 1000,
+          "equalFrozen": true,
+          "sha256": "d982881f9baf5bad7932bb2b9c51701da6b9033a5eb4ee3c2c365af78f953038"
+        },
+        "ws160": {
+          "rows": 160,
+          "equalFrozen": true,
+          "sha256": "9e4ab735ea30174868e55ce1f5462eaf2b73b3c7683d9aaf6a2fb2d82edf19b1"
+        },
+        "vistec": {
+          "rows": 10000,
+          "equalFrozen": true,
+          "sha256": "cbedf1c85a9bb9b06e6afd804ea9dcdbbcd33641bab1278bbd9b2be55a1f3dc7"
+        },
+        "bestdd": {
+          "rows": 13072,
+          "equalFrozen": true,
+          "sha256": "31649f4fc67d31ecfe9318dc2a3b6fc96e1a8821fdbaead1d6ed1bfec8040213"
+        },
+        "orchidndd": {
+          "rows": 1747,
+          "equalFrozen": true,
+          "sha256": "98233a53e4a0f6b4fbc5d43bf9be09d85bd8b9ce4ca1dd69565d591122e541b0"
+        },
+        "khm": {
+          "rows": 13731,
+          "equalFrozen": true,
+          "sha256": "e1aa2cd5ad01f4358459fc93972124fa654f1340bf83d6e2061f127a7db30043"
+        }
+      }
+    }
+  }
+}

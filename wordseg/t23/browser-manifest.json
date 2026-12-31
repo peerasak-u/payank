@@ -1,0 +1,41 @@
+{
+  "id": "arena-t23-soft-experts-exact-v2",
+  "sourceFrozenPackageBytes": 1227328,
+  "sourceFiles": {
+    "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+    "features.mjs": "8cd56860ef8408ac721e1dc11229a56bda1d7a18b59203bf1c64c134d3fdc134",
+    "runtime.mjs": "8dedb8516d6bebd86c0152789fb2866a6dbf09b3774c5275f2d9a215e4a677da",
+    "result.json": "c7b05922a08a6d186f1bccb4806f71e29a1cd2de874ac8250c6519259a839eb3",
+    "router.bin": "5646e798f09f58e26f37b3e57fa158e8a763a14c6e8deb556fcdfa3c219366fd",
+    "experts.bin": "4bd04ddb2f20cad60ba7ddfd58923a39517d4fae780bc8ade444f4613e8540dd",
+    "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+    "base/rules.mjs": "b2ea7d465a17cfff1fd3071d8d0b684ee1874602fdf48eba035b831f26becc8c",
+    "base/features.mjs": "c87eb3c5e181d68d19535a7c47ca64d716594e037100c2386eae33c848d1915f",
+    "base/runtime.mjs": "4c547e29ec03d21be306a6e9fae8b12f9bbc6526e1d75a504e348eb1059092cd",
+    "base/result.json": "5698d155b9131a0ddaea61eba15086c6f4059fbce06a2c7a1a9d40627014c00d",
+    "base/weights.bin": "240b0c499f3220b25afde0c5c950da79430481a6dcd3f565eb9414ef7e708d59",
+    "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+    "base/payank/dist/lexicon.js": "0a78afc259d6a4d4811b845027f71ad5a79d22f0962d4a54600520bd516cf9f6",
+    "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+    "base/payank/dist/context.js": "3b53ffa01f7a68db925e7e143bbaaa0cb884cc47e6966326f8aa206bb0d9f030"
+  },
+  "browserFiles": {
+    "base/features.mjs": "c87eb3c5e181d68d19535a7c47ca64d716594e037100c2386eae33c848d1915f",
+    "base/payank/dist/context.js": "3b53ffa01f7a68db925e7e143bbaaa0cb884cc47e6966326f8aa206bb0d9f030",
+    "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+    "base/payank/dist/lexicon.js": "0a78afc259d6a4d4811b845027f71ad5a79d22f0962d4a54600520bd516cf9f6",
+    "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+    "base/result.json": "5698d155b9131a0ddaea61eba15086c6f4059fbce06a2c7a1a9d40627014c00d",
+    "base/rules.mjs": "b2ea7d465a17cfff1fd3071d8d0b684ee1874602fdf48eba035b831f26becc8c",
+    "base/runtime.mjs": "2b1760a4eb770ec11f3e6d085f3c3d79c1c323d4d12d8658bc7f4ca949726e37",
+    "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+    "base/weights.bin": "240b0c499f3220b25afde0c5c950da79430481a6dcd3f565eb9414ef7e708d59",
+    "browser-loader.mjs": "a77a27c0195bbb513dd71d0701474e10fb98dca3e4cc17c9ab97580d8656b8c8",
+    "experts.bin": "4bd04ddb2f20cad60ba7ddfd58923a39517d4fae780bc8ade444f4613e8540dd",
+    "features.mjs": "8cd56860ef8408ac721e1dc11229a56bda1d7a18b59203bf1c64c134d3fdc134",
+    "result.json": "c7b05922a08a6d186f1bccb4806f71e29a1cd2de874ac8250c6519259a839eb3",
+    "router.bin": "5646e798f09f58e26f37b3e57fa158e8a763a14c6e8deb556fcdfa3c219366fd",
+    "runtime.mjs": "06fe215a30ab6c7c2b9e086ad730b0237aca48b97e6b2db05b5a7febc0c07052"
+  },
+  "adaptation": "Only replace Node fs loading with browser fetch; scoring code and original weights unchanged. T25 abbreviation model fetches JSON at import."
+}
