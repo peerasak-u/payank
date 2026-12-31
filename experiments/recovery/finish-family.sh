@@ -18,6 +18,15 @@ cp -r payank lex package/
 node --input-type=module - <<'JS'
 import fs from 'node:fs';const v=JSON.parse(fs.readFileSync('models/dev-selection-prior.json')).selected;fs.writeFileSync('package/config.json',JSON.stringify(v));if(v.priorWeight)fs.copyFileSync('models/span-prior.bin','package/span-prior.bin');
 JS
+# Zero-weight auxiliary head removal is an engineering-only exact transform; run full independent-token parity before freeze.
+if node -e 'if(JSON.parse(require("fs").readFileSync("package/config.json")).spanWeight!==0)process.exit(1)'; then
+ cp -a package package-unpruned
+ if node ../prune-unused-length.mjs package && node ../package-parity.mjs package-unpruned package data/dev.jsonl; then
+  rm -rf package-unpruned
+ else
+  rm -rf package; mv package-unpruned package; echo 'Pruning not eligible; retained full package'
+ fi
+fi
 python - "$EXP" <<'PY'
 import pathlib,json,hashlib,sys
 p=pathlib.Path('package');h=lambda p:hashlib.sha256(p.read_bytes()).hexdigest();files={str(f.relative_to(p)):h(f) for f in sorted(p.rglob('*')) if f.is_file()};raw=sum((p/f).stat().st_size for f in files);assert raw<=1440000,raw

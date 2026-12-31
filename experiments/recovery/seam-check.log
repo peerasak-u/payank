@@ -1,0 +1,147 @@
+[
+  {
+    "doc": 0,
+    "syllables": 95,
+    "chars": 302,
+    "changedLegalLogits": 0,
+    "maxDiff": 0,
+    "tokenBoundaryDiff": 0
+  },
+  {
+    "doc": 0,
+    "syllables": 96,
+    "chars": 305,
+    "changedLegalLogits": 0,
+    "maxDiff": 0,
+    "tokenBoundaryDiff": 0
+  },
+  {
+    "doc": 0,
+    "syllables": 97,
+    "chars": 310,
+    "changedLegalLogits": 169,
+    "maxDiff": 1.5679798126220703,
+    "tokenBoundaryDiff": 2
+  },
+  {
+    "doc": 0,
+    "syllables": 127,
+    "chars": 401,
+    "changedLegalLogits": 199,
+    "maxDiff": 1.7162604331970215,
+    "tokenBoundaryDiff": 0
+  },
+  {
+    "doc": 0,
+    "syllables": 128,
+    "chars": 404,
+    "changedLegalLogits": 199,
+    "maxDiff": 1.7162604331970215,
+    "tokenBoundaryDiff": 0
+  },
+  {
+    "doc": 0,
+    "syllables": 129,
+    "chars": 409,
+    "changedLegalLogits": 201,
+    "maxDiff": 1.7162604331970215,
+    "tokenBoundaryDiff": 0
+  },
+  {
+    "doc": 1,
+    "syllables": 95,
+    "chars": 293,
+    "changedLegalLogits": 0,
+    "maxDiff": 0,
+    "tokenBoundaryDiff": 0
+  },
+  {
+    "doc": 1,
+    "syllables": 96,
+    "chars": 296,
+    "changedLegalLogits": 0,
+    "maxDiff": 0,
+    "tokenBoundaryDiff": 0
+  },
+  {
+    "doc": 1,
+    "syllables": 97,
+    "chars": 301,
+    "changedLegalLogits": 173,
+    "maxDiff": 2.435330390930176,
+    "tokenBoundaryDiff": 2
+  },
+  {
+    "doc": 1,
+    "syllables": 127,
+    "chars": 390,
+    "changedLegalLogits": 201,
+    "maxDiff": 2.5207839012145996,
+    "tokenBoundaryDiff": 2
+  },
+  {
+    "doc": 1,
+    "syllables": 128,
+    "chars": 393,
+    "changedLegalLogits": 201,
+    "maxDiff": 2.520754814147949,
+    "tokenBoundaryDiff": 2
+  },
+  {
+    "doc": 1,
+    "syllables": 129,
+    "chars": 396,
+    "changedLegalLogits": 203,
+    "maxDiff": 2.520754814147949,
+    "tokenBoundaryDiff": 2
+  },
+  {
+    "doc": 2,
+    "syllables": 95,
+    "chars": 291,
+    "changedLegalLogits": 0,
+    "maxDiff": 0,
+    "tokenBoundaryDiff": 0
+  },
+  {
+    "doc": 2,
+    "syllables": 96,
+    "chars": 294,
+    "changedLegalLogits": 0,
+    "maxDiff": 0,
+    "tokenBoundaryDiff": 0
+  },
+  {
+    "doc": 2,
+    "syllables": 97,
+    "chars": 300,
+    "changedLegalLogits": 180,
+    "maxDiff": 1.9399967193603516,
+    "tokenBoundaryDiff": 0
+  },
+  {
+    "doc": 2,
+    "syllables": 127,
+    "chars": 393,
+    "changedLegalLogits": 210,
+    "maxDiff": 1.8266868591308594,
+    "tokenBoundaryDiff": 0
+  },
+  {
+    "doc": 2,
+    "syllables": 128,
+    "chars": 398,
+    "changedLegalLogits": 210,
+    "maxDiff": 1.8266868591308594,
+    "tokenBoundaryDiff": 0
+  },
+  {
+    "doc": 2,
+    "syllables": 129,
+    "chars": 401,
+    "changedLegalLogits": 212,
+    "maxDiff": 2.014587640762329,
+    "tokenBoundaryDiff": 0
+  }
+]
+SUMMARY 18 5 cases with differing tokens
