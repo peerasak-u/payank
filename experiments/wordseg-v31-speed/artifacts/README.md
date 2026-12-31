@@ -1,0 +1,1 @@
+V31 equivalent speed-only runtime, raw 983,084 B. All 2,741 independent dev tokenizations identical, all seven official prediction digests identical (40,073 rows), zero exact overlap. Same official Word F1 80.00 displayed, unrounded79.99910540899866; not strictly above80. Exact standalone runtime. Timing: see experiments/overnight-speed-equivalent.json.

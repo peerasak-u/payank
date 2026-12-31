@@ -1,0 +1,1 @@
+V36 user-approved floppy-size cap 1,440,000 raw bytes. Independent full-text dev F1 91.57278%, raw 1,396,843 B, zero exact normalized overlaps all seven sets. Exact standalone runtime. Official score pending.

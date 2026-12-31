@@ -7,6 +7,7 @@ for f in base['size']['files']:
  p=P/f;p.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(B/'payload'/id/f,p)
 for f in ['train.jsonl','dev.jsonl','lineage.json']:shutil.copy2(B/'data'/f,W/'data'/f)
 for f in ['audit.py','model.mjs','runtime.mjs','features.mjs']:shutil.copy2(B/f,W/f)
+shutil.copytree(B/'payank',W/'payank',dirs_exist_ok=True) # verifier import only; not additional runtime bytes
 shutil.copy2(B/'models/frozen.json',W/'models/base-frozen.json');shutil.copy2(B/'models/results-selected-js.json',W/'models/base-exact-js.json')
 # Small convolution summation order preserved: c then k, skipping only invalid input padding.
 p=P/'runtime-small.mjs';s=p.read_text();a=s.index('function conv(');b=s.index('\nfunction emb',a)
