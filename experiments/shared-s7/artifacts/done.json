@@ -1,0 +1,36 @@
+{
+  "fingerprint": {
+    "schema": 1,
+    "data": {
+      "dev.index.jsonl": "70877971a625ee47b85f0625ebefeb44727d12832973ed6ffaba4058cd5efd6e",
+      "dev.jsonl": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756",
+      "dev.mask.bin": "bbbda8c911250ccf785d406f087f906ea744022a3210b54e3a1e96f290dbd231",
+      "dev.morph.bin": "ed983c9f69363b1f4bef4950121f0cbebead41eac68d246ba6772e2e6c7c9ff3",
+      "dev.morphmask.bin": "136953187bbb20dfd747871b7697b385ec1b5529425bc996e2c3e556e5982211",
+      "dev.runs.jsonl": "0500064051afa99139fde868f5f46fdd4dbf08af97be78876c82f52323482284",
+      "dev.x.bin": "39caf126ded1cb7ae12fc48548fddba68604e41efd810df20fa37a53c9e90fe1",
+      "dev.y.bin": "2f3ff14e2085404bd2874b12350cabf8901dba8a0b0ba9f31df6c7d6c81c7d38",
+      "train.index.jsonl": "d22ff64b5fa138b95130578beb69664574c3d3697e04e151f90f6356d8f8ae51",
+      "train.jsonl": "62748ff8c3b8300f15217343b3afc769a79c238b97af09a179e9bc12349a87bf",
+      "train.mask.bin": "a08eb181220e96eadf1fa05139148060192afbfe72812659a1abeec876dce83c",
+      "train.morph.bin": "d3a6a255a3b54f7c416c056653f006441a4a9d4c96ef4fefbf17f756130f4915",
+      "train.morphmask.bin": "d384f2f687aa6a9ef8d969be03a318dbad5de5f96cca3131a5acde1f94036203",
+      "train.runs.jsonl": "a45db781e1321ae3badd80b9ebab428528cf70e87d7d65353fb130622a9cb3d9",
+      "train.x.bin": "1b2030f945fe5261be083b1b28496318ecb8101263864c36aee2added8960c57",
+      "train.y.bin": "9eaf1df4dd11f94c1cc23fd0fe78044129ef1f82de9ac55deadc41d381b17a67"
+    },
+    "trainerSha": "77296c0278b104ab77e9a54b807634014fbf87c80932e3215550b393bd2fd3ca",
+    "checkpointSha": "d87a4028ba6ea9ea472f1751a1c0fafd086e6178a303c6ac3614341c2a71ba4f",
+    "seed": 20270105,
+    "batch": 512,
+    "epochs": 8,
+    "extra": {
+      "teacherTargetSha": "ebae9a0acc4df6e7ed85c315d181320c06ccd3b825bda0b94f7125829dc5cccf"
+    }
+  },
+  "epoch": 8,
+  "best": 0.8995754057530896,
+  "best_epoch": 8,
+  "bestWeightsSha": "fd103e93154bdcff83eab9464de959da0a8c79c2fe04ce5efb62546404b77bd0",
+  "checkpointSha": "6d30443f7ca58ed9ff015b70856a3092caca104b599223f23eeed939dc03d850"
+}
