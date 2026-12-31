@@ -1,0 +1,22 @@
+{
+  "scope": "Previously authored single illustrative pair, no training/selection; not benchmark. Exact example strings remain private. Independently reproduced frozen T25.",
+  "readingA": [
+    0.2792579159140587,
+    -0.765750840306282
+  ],
+  "readingB": [
+    -0.6425234526395798,
+    -1.390035331249237
+  ],
+  "baseDisadvantageDesiredVsWrongReadingB": -1.4003281146287918,
+  "finalDisadvantageDesiredVsWrongReadingB": -0.7475118786096572,
+  "crossRunMarginsA": [
+    -0.5532155483961105,
+    0.08091077208518982
+  ],
+  "crossRunMarginsB": [
+    -0.5532155483961105,
+    0.08091077208518982
+  ],
+  "identical": true
+}
