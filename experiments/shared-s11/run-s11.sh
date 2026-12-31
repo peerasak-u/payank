@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd /tmp/payank-next
-while [ ! -s s10/models/official-aggregate.json ]; do sleep 15; done
+while [ ! -s s10/models/official-aggregate.json ] || [ ! -f s10/bench-complete ]; do sleep 15; done
 if python - <<'PY'
 import json,sys
 sys.exit(0 if json.load(open('s10/models/official-aggregate.json'))['wordF1Unrounded']>=85 else 1)
