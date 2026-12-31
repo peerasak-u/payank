@@ -1,0 +1,31 @@
+{
+  "rawReviewedRowsMined": 5325,
+  "rawConflictingSurfaceCandidates": 570,
+  "manuallyScreenedCandidateFamilies": 34,
+  "retainedFamilies": {
+    "train": 15,
+    "fit": 4,
+    "held": 7
+  },
+  "retainedRows": {
+    "train:mined-reviewed": 33,
+    "train:authored-focal": 21,
+    "fit:mined-reviewed": 13,
+    "fit:authored-focal": 7,
+    "held:mined-reviewed": 12,
+    "held:authored-focal": 13
+  },
+  "rejections": {
+    "prior diagnostic context signature": 47,
+    "uncertain adjacent noun criterion": 1,
+    "uncertain proper-name context": 1,
+    "unpaired after integrity checks": 4,
+    "cross split target signature in context": 13
+  },
+  "pairedDistinctContextsAll": true,
+  "priorDiagnosticSignatureInRetainedAuthoredOrMinedContexts": 0,
+  "groupSplitOverlap": 0,
+  "normalizedContextSplitOverlap": 0,
+  "dataSha256": "004e0fa984a8bef0b31d1add7444ec4f29ea2d6b678c562cb2af5e987d58fdbe",
+  "notes": "Genuine semantic/contextual flips manually vetted by AI; no human gold. Mined full gold tokens/offsets, authored focal-only a/b/cuts. Fit/held lexical signature exclusion performed separately by trainer."
+}

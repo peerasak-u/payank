@@ -1,0 +1,52 @@
+{
+  "corpusSha256": "38e14d3ec25dd44a57d5eff349536979425752e33c1de85dedb75b1bcbe7b9d2",
+  "inputContexts": 99,
+  "rejectedContexts": {
+    "authored focal train/fit excluded": 28
+  },
+  "remainingHardTrainRows": 35580,
+  "excludedHardRows": {
+    "held/fit/probe surface signatures": 1158,
+    "independent contained either direction >=32": 2,
+    "prior held exact normalized": 59
+  },
+  "reservedSignatureCount": 39,
+  "fitSignatureCount": 9,
+  "heldSignatureCount": 16,
+  "priorProbeSignatureCount": 14,
+  "signatureOverlapTraining": 0,
+  "priorHeldNormalizedOverlapTraining": 0,
+  "priorHeldContainedOverlapTrainingMin32": 0,
+  "independentContainedOverlapTrainingMin32": 0,
+  "pairFamilies": {
+    "train": 11,
+    "fit": 4,
+    "held": 7
+  },
+  "pairedRelatedGroups": {
+    "train": 10,
+    "fit": 3,
+    "held": 7
+  },
+  "pairs": {
+    "fit": 11,
+    "held": 17,
+    "train": 17
+  },
+  "pairKinds": {
+    "fit:mined-only": 11,
+    "held:authored-or-mixed": 11,
+    "held:mined-only": 6,
+    "train:mined-only": 17
+  },
+  "pairedContexts": {
+    "train": 28,
+    "fit": 13,
+    "held": 23
+  },
+  "independentFitRows": 165,
+  "independentHeldRows": 174,
+  "heldSignatureCaveat": "Surface-level 5-gram/full short-string reservation only, not complete semantic family exclusion. All exact held/fit family strings absent from hard train.",
+  "partitionSHA256": "265c233f610860eec5478fdc5d2137b0631d45ff806c7280650f4558a94d8569",
+  "trainEligible": true
+}

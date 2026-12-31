@@ -1,0 +1,112 @@
+[
+  {
+    "arm": "base81",
+    "groups": [
+      {
+        "fold": "fit",
+        "positions": 3864,
+        "exactDecisions": 3864,
+        "maxScoreDifference": 9.5367431640625e-7
+      },
+      {
+        "fold": "held",
+        "positions": 4775,
+        "exactDecisions": 4775,
+        "maxScoreDifference": 9.5367431640625e-7
+      }
+    ],
+    "focal": {
+      "positions": 90,
+      "exactDecisions": 90,
+      "maxScoreDifference": 4.76837158203125e-7
+    }
+  },
+  {
+    "arm": "natural-replay",
+    "groups": [
+      {
+        "fold": "fit",
+        "positions": 3864,
+        "exactDecisions": 3864,
+        "maxScoreDifference": 9.5367431640625e-7
+      },
+      {
+        "fold": "held",
+        "positions": 4775,
+        "exactDecisions": 4775,
+        "maxScoreDifference": 9.5367431640625e-7
+      }
+    ],
+    "focal": {
+      "positions": 90,
+      "exactDecisions": 90,
+      "maxScoreDifference": 4.76837158203125e-7
+    }
+  },
+  {
+    "arm": "context-replay",
+    "groups": [
+      {
+        "fold": "fit",
+        "positions": 3864,
+        "exactDecisions": 3864,
+        "maxScoreDifference": 9.5367431640625e-7
+      },
+      {
+        "fold": "held",
+        "positions": 4775,
+        "exactDecisions": 4775,
+        "maxScoreDifference": 9.5367431640625e-7
+      }
+    ],
+    "focal": {
+      "positions": 90,
+      "exactDecisions": 90,
+      "maxScoreDifference": 4.76837158203125e-7
+    }
+  },
+  {
+    "arm": "natural-rank",
+    "groups": [
+      {
+        "fold": "fit",
+        "positions": 3864,
+        "exactDecisions": 3864,
+        "maxScoreDifference": 9.5367431640625e-7
+      },
+      {
+        "fold": "held",
+        "positions": 4775,
+        "exactDecisions": 4775,
+        "maxScoreDifference": 9.5367431640625e-7
+      }
+    ],
+    "focal": {
+      "positions": 90,
+      "exactDecisions": 90,
+      "maxScoreDifference": 4.76837158203125e-7
+    }
+  },
+  {
+    "arm": "context-rank",
+    "groups": [
+      {
+        "fold": "fit",
+        "positions": 3864,
+        "exactDecisions": 3864,
+        "maxScoreDifference": 9.5367431640625e-7
+      },
+      {
+        "fold": "held",
+        "positions": 4775,
+        "exactDecisions": 4775,
+        "maxScoreDifference": 9.5367431640625e-7
+      }
+    ],
+    "focal": {
+      "positions": 90,
+      "exactDecisions": 90,
+      "maxScoreDifference": 4.76837158203125e-7
+    }
+  }
+]

@@ -1,0 +1,514 @@
+[
+  {
+    "arm": "base81",
+    "size": 1103719,
+    "independentFit": {
+      "n": 165,
+      "matched": 1233,
+      "predicted": 1475,
+      "gold": 1387,
+      "exactRows": 88,
+      "micro": 0.8616352201257862,
+      "macro": 0.8676620021343617,
+      "known": {
+        "correct": 998,
+        "total": 1095,
+        "recall": 0.9114155251141552
+      },
+      "unknown": {
+        "correct": 14,
+        "total": 61,
+        "recall": 0.22950819672131148
+      }
+    },
+    "independentHeld": {
+      "n": 174,
+      "matched": 1450,
+      "predicted": 1728,
+      "gold": 1629,
+      "exactRows": 94,
+      "micro": 0.8638665475126601,
+      "macro": 0.8847668668014457,
+      "known": {
+        "correct": 1182,
+        "total": 1290,
+        "recall": 0.9162790697674419
+      },
+      "unknown": {
+        "correct": 21,
+        "total": 81,
+        "recall": 0.25925925925925924
+      }
+    },
+    "pairFit": {
+      "pairs": 11,
+      "cutCorrect": 9,
+      "joinCorrect": 6,
+      "bothCorrect": 4,
+      "bothRate": 0.36363636363636365,
+      "bothContextsAllInternalCutsAndEndpointsExact": 4,
+      "rankCorrect": 9,
+      "rankTie": 0,
+      "groupMacroBoth": 0.3333333333333333,
+      "relatedGroups": 3,
+      "byKind": {
+        "mined-only": {
+          "pairs": 11,
+          "cutCorrect": 9,
+          "joinCorrect": 6,
+          "bothCorrect": 4,
+          "rankCorrect": 9,
+          "families": 3
+        }
+      }
+    },
+    "pairHeld": {
+      "pairs": 17,
+      "cutCorrect": 9,
+      "joinCorrect": 5,
+      "bothCorrect": 2,
+      "bothRate": 0.11764705882352941,
+      "bothContextsAllInternalCutsAndEndpointsExact": 2,
+      "rankCorrect": 9,
+      "rankTie": 0,
+      "groupMacroBoth": 0.14285714285714285,
+      "relatedGroups": 7,
+      "byKind": {
+        "authored-or-mixed": {
+          "pairs": 11,
+          "cutCorrect": 9,
+          "joinCorrect": 2,
+          "bothCorrect": 2,
+          "rankCorrect": 7,
+          "families": 6
+        },
+        "mined-only": {
+          "pairs": 6,
+          "cutCorrect": 0,
+          "joinCorrect": 3,
+          "bothCorrect": 0,
+          "rankCorrect": 2,
+          "families": 2
+        }
+      }
+    }
+  },
+  {
+    "arm": "natural-replay",
+    "size": 1103721,
+    "independentFit": {
+      "n": 165,
+      "matched": 1231,
+      "predicted": 1477,
+      "gold": 1387,
+      "exactRows": 88,
+      "micro": 0.8596368715083799,
+      "macro": 0.8660947085502614,
+      "known": {
+        "correct": 996,
+        "total": 1095,
+        "recall": 0.9095890410958904
+      },
+      "unknown": {
+        "correct": 14,
+        "total": 61,
+        "recall": 0.22950819672131148
+      }
+    },
+    "independentHeld": {
+      "n": 174,
+      "matched": 1449,
+      "predicted": 1729,
+      "gold": 1629,
+      "exactRows": 94,
+      "micro": 0.863013698630137,
+      "macro": 0.8842681392937513,
+      "known": {
+        "correct": 1181,
+        "total": 1290,
+        "recall": 0.9155038759689923
+      },
+      "unknown": {
+        "correct": 21,
+        "total": 81,
+        "recall": 0.25925925925925924
+      }
+    },
+    "pairFit": {
+      "pairs": 11,
+      "cutCorrect": 9,
+      "joinCorrect": 6,
+      "bothCorrect": 4,
+      "bothRate": 0.36363636363636365,
+      "bothContextsAllInternalCutsAndEndpointsExact": 4,
+      "rankCorrect": 9,
+      "rankTie": 0,
+      "groupMacroBoth": 0.3333333333333333,
+      "relatedGroups": 3,
+      "byKind": {
+        "mined-only": {
+          "pairs": 11,
+          "cutCorrect": 9,
+          "joinCorrect": 6,
+          "bothCorrect": 4,
+          "rankCorrect": 9,
+          "families": 3
+        }
+      }
+    },
+    "pairHeld": {
+      "pairs": 17,
+      "cutCorrect": 9,
+      "joinCorrect": 5,
+      "bothCorrect": 2,
+      "bothRate": 0.11764705882352941,
+      "bothContextsAllInternalCutsAndEndpointsExact": 2,
+      "rankCorrect": 9,
+      "rankTie": 0,
+      "groupMacroBoth": 0.14285714285714285,
+      "relatedGroups": 7,
+      "byKind": {
+        "authored-or-mixed": {
+          "pairs": 11,
+          "cutCorrect": 9,
+          "joinCorrect": 2,
+          "bothCorrect": 2,
+          "rankCorrect": 7,
+          "families": 6
+        },
+        "mined-only": {
+          "pairs": 6,
+          "cutCorrect": 0,
+          "joinCorrect": 3,
+          "bothCorrect": 0,
+          "rankCorrect": 2,
+          "families": 2
+        }
+      }
+    }
+  },
+  {
+    "arm": "context-replay",
+    "size": 1103722,
+    "independentFit": {
+      "n": 165,
+      "matched": 1234,
+      "predicted": 1529,
+      "gold": 1387,
+      "exactRows": 81,
+      "micro": 0.8463648834019204,
+      "macro": 0.8566473690757557,
+      "known": {
+        "correct": 1005,
+        "total": 1095,
+        "recall": 0.9178082191780822
+      },
+      "unknown": {
+        "correct": 6,
+        "total": 61,
+        "recall": 0.09836065573770492
+      }
+    },
+    "independentHeld": {
+      "n": 174,
+      "matched": 1456,
+      "predicted": 1779,
+      "gold": 1629,
+      "exactRows": 87,
+      "micro": 0.8544600938967136,
+      "macro": 0.8756742086399064,
+      "known": {
+        "correct": 1190,
+        "total": 1290,
+        "recall": 0.9224806201550387
+      },
+      "unknown": {
+        "correct": 13,
+        "total": 81,
+        "recall": 0.16049382716049382
+      }
+    },
+    "pairFit": {
+      "pairs": 11,
+      "cutCorrect": 11,
+      "joinCorrect": 6,
+      "bothCorrect": 6,
+      "bothRate": 0.5454545454545454,
+      "bothContextsAllInternalCutsAndEndpointsExact": 6,
+      "rankCorrect": 10,
+      "rankTie": 0,
+      "groupMacroBoth": 0.5,
+      "relatedGroups": 3,
+      "byKind": {
+        "mined-only": {
+          "pairs": 11,
+          "cutCorrect": 11,
+          "joinCorrect": 6,
+          "bothCorrect": 6,
+          "rankCorrect": 10,
+          "families": 3
+        }
+      }
+    },
+    "pairHeld": {
+      "pairs": 17,
+      "cutCorrect": 16,
+      "joinCorrect": 2,
+      "bothCorrect": 2,
+      "bothRate": 0.11764705882352941,
+      "bothContextsAllInternalCutsAndEndpointsExact": 2,
+      "rankCorrect": 8,
+      "rankTie": 0,
+      "groupMacroBoth": 0.07142857142857142,
+      "relatedGroups": 7,
+      "byKind": {
+        "authored-or-mixed": {
+          "pairs": 11,
+          "cutCorrect": 10,
+          "joinCorrect": 0,
+          "bothCorrect": 0,
+          "rankCorrect": 6,
+          "families": 6
+        },
+        "mined-only": {
+          "pairs": 6,
+          "cutCorrect": 6,
+          "joinCorrect": 2,
+          "bothCorrect": 2,
+          "rankCorrect": 2,
+          "families": 2
+        }
+      }
+    }
+  },
+  {
+    "arm": "natural-rank",
+    "size": 1103720,
+    "independentFit": {
+      "n": 165,
+      "matched": 1232,
+      "predicted": 1476,
+      "gold": 1387,
+      "exactRows": 88,
+      "micro": 0.8606356968215159,
+      "macro": 0.8668774678601008,
+      "known": {
+        "correct": 997,
+        "total": 1095,
+        "recall": 0.9105022831050228
+      },
+      "unknown": {
+        "correct": 14,
+        "total": 61,
+        "recall": 0.22950819672131148
+      }
+    },
+    "independentHeld": {
+      "n": 174,
+      "matched": 1450,
+      "predicted": 1728,
+      "gold": 1629,
+      "exactRows": 94,
+      "micro": 0.8638665475126601,
+      "macro": 0.8847668668014457,
+      "known": {
+        "correct": 1182,
+        "total": 1290,
+        "recall": 0.9162790697674419
+      },
+      "unknown": {
+        "correct": 21,
+        "total": 81,
+        "recall": 0.25925925925925924
+      }
+    },
+    "pairFit": {
+      "pairs": 11,
+      "cutCorrect": 9,
+      "joinCorrect": 6,
+      "bothCorrect": 4,
+      "bothRate": 0.36363636363636365,
+      "bothContextsAllInternalCutsAndEndpointsExact": 4,
+      "rankCorrect": 9,
+      "rankTie": 0,
+      "groupMacroBoth": 0.3333333333333333,
+      "relatedGroups": 3,
+      "byKind": {
+        "mined-only": {
+          "pairs": 11,
+          "cutCorrect": 9,
+          "joinCorrect": 6,
+          "bothCorrect": 4,
+          "rankCorrect": 9,
+          "families": 3
+        }
+      }
+    },
+    "pairHeld": {
+      "pairs": 17,
+      "cutCorrect": 9,
+      "joinCorrect": 5,
+      "bothCorrect": 2,
+      "bothRate": 0.11764705882352941,
+      "bothContextsAllInternalCutsAndEndpointsExact": 2,
+      "rankCorrect": 9,
+      "rankTie": 0,
+      "groupMacroBoth": 0.14285714285714285,
+      "relatedGroups": 7,
+      "byKind": {
+        "authored-or-mixed": {
+          "pairs": 11,
+          "cutCorrect": 9,
+          "joinCorrect": 2,
+          "bothCorrect": 2,
+          "rankCorrect": 7,
+          "families": 6
+        },
+        "mined-only": {
+          "pairs": 6,
+          "cutCorrect": 0,
+          "joinCorrect": 3,
+          "bothCorrect": 0,
+          "rankCorrect": 2,
+          "families": 2
+        }
+      }
+    }
+  },
+  {
+    "arm": "context-rank",
+    "size": 1103722,
+    "independentFit": {
+      "n": 165,
+      "matched": 1234,
+      "predicted": 1527,
+      "gold": 1387,
+      "exactRows": 82,
+      "micro": 0.846945778997941,
+      "macro": 0.857093278074091,
+      "known": {
+        "correct": 1004,
+        "total": 1095,
+        "recall": 0.9168949771689497
+      },
+      "unknown": {
+        "correct": 7,
+        "total": 61,
+        "recall": 0.11475409836065574
+      }
+    },
+    "independentHeld": {
+      "n": 174,
+      "matched": 1456,
+      "predicted": 1779,
+      "gold": 1629,
+      "exactRows": 87,
+      "micro": 0.8544600938967136,
+      "macro": 0.8756742086399064,
+      "known": {
+        "correct": 1190,
+        "total": 1290,
+        "recall": 0.9224806201550387
+      },
+      "unknown": {
+        "correct": 13,
+        "total": 81,
+        "recall": 0.16049382716049382
+      }
+    },
+    "pairFit": {
+      "pairs": 11,
+      "cutCorrect": 11,
+      "joinCorrect": 6,
+      "bothCorrect": 6,
+      "bothRate": 0.5454545454545454,
+      "bothContextsAllInternalCutsAndEndpointsExact": 6,
+      "rankCorrect": 10,
+      "rankTie": 0,
+      "groupMacroBoth": 0.5,
+      "relatedGroups": 3,
+      "byKind": {
+        "mined-only": {
+          "pairs": 11,
+          "cutCorrect": 11,
+          "joinCorrect": 6,
+          "bothCorrect": 6,
+          "rankCorrect": 10,
+          "families": 3
+        }
+      }
+    },
+    "pairHeld": {
+      "pairs": 17,
+      "cutCorrect": 16,
+      "joinCorrect": 2,
+      "bothCorrect": 2,
+      "bothRate": 0.11764705882352941,
+      "bothContextsAllInternalCutsAndEndpointsExact": 2,
+      "rankCorrect": 8,
+      "rankTie": 0,
+      "groupMacroBoth": 0.07142857142857142,
+      "relatedGroups": 7,
+      "byKind": {
+        "authored-or-mixed": {
+          "pairs": 11,
+          "cutCorrect": 10,
+          "joinCorrect": 0,
+          "bothCorrect": 0,
+          "rankCorrect": 6,
+          "families": 6
+        },
+        "mined-only": {
+          "pairs": 6,
+          "cutCorrect": 6,
+          "joinCorrect": 2,
+          "bothCorrect": 2,
+          "rankCorrect": 2,
+          "families": 2
+        }
+      }
+    }
+  },
+  {
+    "arm": "T25-reference",
+    "independentFit": {
+      "n": 165,
+      "matched": 1261,
+      "predicted": 1484,
+      "gold": 1387,
+      "exactRows": 95,
+      "micro": 0.8784395680947406,
+      "macro": 0.8822036448117633,
+      "known": {
+        "correct": 1024,
+        "total": 1095,
+        "recall": 0.9351598173515981
+      },
+      "unknown": {
+        "correct": 14,
+        "total": 61,
+        "recall": 0.22950819672131148
+      }
+    },
+    "independentHeld": {
+      "n": 174,
+      "matched": 1488,
+      "predicted": 1735,
+      "gold": 1629,
+      "exactRows": 105,
+      "micro": 0.8846611177170036,
+      "macro": 0.9050110346266989,
+      "known": {
+        "correct": 1214,
+        "total": 1290,
+        "recall": 0.9410852713178295
+      },
+      "unknown": {
+        "correct": 20,
+        "total": 81,
+        "recall": 0.24691358024691357
+      }
+    },
+    "note": "Previously trained on many source rows of new paired holdout; no comparable OOV pair score."
+  }
+]

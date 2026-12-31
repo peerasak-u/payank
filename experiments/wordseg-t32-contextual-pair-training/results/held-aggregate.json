@@ -1,0 +1,227 @@
+[
+  {
+    "arm": "base81",
+    "held": {
+      "wordF1": 0.8510502864417568,
+      "sourceMacro": 0.8691732758222472,
+      "matched": 1337,
+      "predicted": 1627,
+      "gold": 1515,
+      "exactRows": 90,
+      "rows": 174,
+      "extra": 150,
+      "missing": 38
+    },
+    "pairHeld": {
+      "pairs": 17,
+      "relatedFamilies": 7,
+      "cutCorrect": 9,
+      "joinCorrect": 5,
+      "bothCorrect": 2,
+      "bothRate": 0.11764705882352941,
+      "familyMacroBoth": 0.14285714285714285,
+      "rankCorrect": 9,
+      "rankTie": 0,
+      "meanMargin": 0.04819136987741807,
+      "byKind": {
+        "authored-or-mixed": {
+          "pairs": 11,
+          "cutCorrect": 9,
+          "joinCorrect": 2,
+          "bothCorrect": 2,
+          "rankCorrect": 7,
+          "families": 6
+        },
+        "mined-only": {
+          "pairs": 6,
+          "cutCorrect": 0,
+          "joinCorrect": 3,
+          "bothCorrect": 0,
+          "rankCorrect": 2,
+          "families": 2
+        }
+      }
+    },
+    "sha256": "9c1a545191b1bca54573999108b1363b3fe15349ce888e61e73be0cedd2d5c1b"
+  },
+  {
+    "arm": "natural-replay",
+    "held": {
+      "wordF1": 0.8501431753102132,
+      "sourceMacro": 0.8686510650175373,
+      "matched": 1336,
+      "predicted": 1628,
+      "gold": 1515,
+      "exactRows": 90,
+      "rows": 174,
+      "extra": 151,
+      "missing": 38
+    },
+    "pairHeld": {
+      "pairs": 17,
+      "relatedFamilies": 7,
+      "cutCorrect": 9,
+      "joinCorrect": 5,
+      "bothCorrect": 2,
+      "bothRate": 0.11764705882352941,
+      "familyMacroBoth": 0.14285714285714285,
+      "rankCorrect": 9,
+      "rankTie": 0,
+      "meanMargin": 0.04269256559772151,
+      "byKind": {
+        "authored-or-mixed": {
+          "pairs": 11,
+          "cutCorrect": 9,
+          "joinCorrect": 2,
+          "bothCorrect": 2,
+          "rankCorrect": 7,
+          "families": 6
+        },
+        "mined-only": {
+          "pairs": 6,
+          "cutCorrect": 0,
+          "joinCorrect": 3,
+          "bothCorrect": 0,
+          "rankCorrect": 2,
+          "families": 2
+        }
+      }
+    },
+    "sha256": "08c5d31b9c785803652dad30a7fc1b44432f92e2939d6706e6e42fc42123d152"
+  },
+  {
+    "arm": "context-replay",
+    "held": {
+      "wordF1": 0.8412151581584717,
+      "sourceMacro": 0.8621826983331675,
+      "matched": 1343,
+      "predicted": 1678,
+      "gold": 1515,
+      "exactRows": 83,
+      "rows": 174,
+      "extra": 182,
+      "missing": 19
+    },
+    "pairHeld": {
+      "pairs": 17,
+      "relatedFamilies": 7,
+      "cutCorrect": 16,
+      "joinCorrect": 2,
+      "bothCorrect": 2,
+      "bothRate": 0.11764705882352941,
+      "familyMacroBoth": 0.07142857142857142,
+      "rankCorrect": 8,
+      "rankTie": 0,
+      "meanMargin": -0.07003077868788049,
+      "byKind": {
+        "authored-or-mixed": {
+          "pairs": 11,
+          "cutCorrect": 10,
+          "joinCorrect": 0,
+          "bothCorrect": 0,
+          "rankCorrect": 6,
+          "families": 6
+        },
+        "mined-only": {
+          "pairs": 6,
+          "cutCorrect": 6,
+          "joinCorrect": 2,
+          "bothCorrect": 2,
+          "rankCorrect": 2,
+          "families": 2
+        }
+      }
+    },
+    "sha256": "d5b206d0e5308a175a0453663f0043e4528673ae93824627584565ac55891979"
+  },
+  {
+    "arm": "natural-rank",
+    "held": {
+      "wordF1": 0.8510502864417568,
+      "sourceMacro": 0.8691732758222472,
+      "matched": 1337,
+      "predicted": 1627,
+      "gold": 1515,
+      "exactRows": 90,
+      "rows": 174,
+      "extra": 150,
+      "missing": 38
+    },
+    "pairHeld": {
+      "pairs": 17,
+      "relatedFamilies": 7,
+      "cutCorrect": 9,
+      "joinCorrect": 5,
+      "bothCorrect": 2,
+      "bothRate": 0.11764705882352941,
+      "familyMacroBoth": 0.14285714285714285,
+      "rankCorrect": 9,
+      "rankTie": 0,
+      "meanMargin": 0.04636621825835284,
+      "byKind": {
+        "authored-or-mixed": {
+          "pairs": 11,
+          "cutCorrect": 9,
+          "joinCorrect": 2,
+          "bothCorrect": 2,
+          "rankCorrect": 7,
+          "families": 6
+        },
+        "mined-only": {
+          "pairs": 6,
+          "cutCorrect": 0,
+          "joinCorrect": 3,
+          "bothCorrect": 0,
+          "rankCorrect": 2,
+          "families": 2
+        }
+      }
+    },
+    "sha256": "0173c2d96ea9ece095128be84b632face7e6c4af5e1df357c37eea01550c8689"
+  },
+  {
+    "arm": "context-rank",
+    "held": {
+      "wordF1": 0.8412151581584717,
+      "sourceMacro": 0.8621826983331675,
+      "matched": 1343,
+      "predicted": 1678,
+      "gold": 1515,
+      "exactRows": 83,
+      "rows": 174,
+      "extra": 182,
+      "missing": 19
+    },
+    "pairHeld": {
+      "pairs": 17,
+      "relatedFamilies": 7,
+      "cutCorrect": 16,
+      "joinCorrect": 2,
+      "bothCorrect": 2,
+      "bothRate": 0.11764705882352941,
+      "familyMacroBoth": 0.07142857142857142,
+      "rankCorrect": 8,
+      "rankTie": 0,
+      "meanMargin": -0.08599251318220863,
+      "byKind": {
+        "authored-or-mixed": {
+          "pairs": 11,
+          "cutCorrect": 10,
+          "joinCorrect": 0,
+          "bothCorrect": 0,
+          "rankCorrect": 6,
+          "families": 6
+        },
+        "mined-only": {
+          "pairs": 6,
+          "cutCorrect": 6,
+          "joinCorrect": 2,
+          "bothCorrect": 2,
+          "rankCorrect": 2,
+          "families": 2
+        }
+      }
+    },
+    "sha256": "7edba47b37a999fdf219f1449f8d6cc1b52d7132a00163b549b60ed36f4fd2b8"
+  }
+]

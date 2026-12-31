@@ -1,0 +1,10 @@
+{
+  "trainPairs": 17,
+  "totalFeaturesPerSide": 81,
+  "meanExactlyCancelledFeatureOccurrences": 42.705882352941174,
+  "minCancelled": 24,
+  "maxCancelled": 62,
+  "meanSameLegacy41Slots": 27.529411764705884,
+  "meanSameNew40Slots": 15.176470588235293,
+  "note": "Counts cancellation by multiset intersection including possible hash collisions; diagnostic from train pairs only."
+}

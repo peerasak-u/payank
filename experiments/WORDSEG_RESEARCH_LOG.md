@@ -43,6 +43,9 @@ All official scores are frozen JS predictions across 40,073 texts / seven sets. 
 
 - [T32 context-radius diagnostic](wordseg-t32-context-radius/): 5,325 reviewed/authored hard rows, 186,368 legal positions. Exact context collisions shrink as radius grows, but exact coverage collapses. T25 independent held radius2 seen boundary accuracy97.20% vs unseen89.55%; radius8 unseen96.93%. Descriptive coverage, not word F1 or proof of memorization.
 
+- [T32 same-surface curation](wordseg-t32-same-surface-curation/): 570 candidate conflicts mined from reviewed/authored rows, 34 selected families manually screened, retained 26 families /99 contexts (58 mined,41 authored focal-only). Not 570 verified errors; ambiguous guidelines excluded; not human gold.
+- [T32 paired-context ranking](wordseg-t32-contextual-pair-training/): 17 mined train pairs; 17 held pairs across 7 groups, only 6 mined-only pairs. Exact multiset cancellation mean 42.7/81 hashed features. Context ranking fit improves paired 4→6/11 vs natural rank, but both correct held 2/17 across all arms, held rank 8/17 vs9/17, broad independent held 87.57 vs88.48 matched natural rank, T25 90.50. Preliminary, no official/no promotion.
+
 ## Current direction
 Payank's structure should provide **probabilistic** priors rather than hard rules or mandatory etymology classes: native Thai-like syllable structure, Indic consonant sequences and silent/implicit vowel marks, Khmer-like weak presyllables and clusters, modern transliteration and adapted codas, plus mixed/unknown forms. Royal register is context, not one etymology. Common cues can cross word boundaries (45.3% of Pali-compatible grapheme-pair occurrences in one held diagnostic). A span-level type estimate should combine contextual evidence and phonology, with no forced origin label.
 

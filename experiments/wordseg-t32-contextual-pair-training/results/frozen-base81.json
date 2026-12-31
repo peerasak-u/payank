@@ -1,0 +1,61 @@
+{
+  "id": "T26-base81",
+  "rawBytes": 1103719,
+  "files": {
+    "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+    "abbr-model.json": "33bfb6f8814c30f2f7f6cc1f145013f1dc4cdbd19df8d0ecc800f5862e9356d7",
+    "base/features.mjs": "c87eb3c5e181d68d19535a7c47ca64d716594e037100c2386eae33c848d1915f",
+    "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+    "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+    "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+    "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+    "base/rules.mjs": "0e3d119a2937f3c419976132b4132eb54495fcb845d48ef1d52082bd20bbe3b7",
+    "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+    "features.mjs": "20b3145399059d5dc8078bf12915362c02c862e6e1fc418480e8ae8e524e5b50",
+    "learned-abbr.mjs": "61febc9f4dac70133e05b24a6fe3fb292fb8a868ea391b0ffc3befa64e881ce5",
+    "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+    "result.json": "b4f5423df3da374021622ec3a54ecf060fb89b78c0703a4e544c42d1d43e9336",
+    "runtime.mjs": "5c653475b9b3182480e321854d8da37062e6750f8bc36eae31bea6907695b289",
+    "weights.bin": "9c1a545191b1bca54573999108b1363b3fe15349ce888e61e73be0cedd2d5c1b"
+  },
+  "selection": {
+    "arm": "base81",
+    "features": 81,
+    "epoch": 2,
+    "scale": 0.007802412265867699,
+    "bias": -0.0004302765300963074,
+    "threshold": 0.5,
+    "selectionObjective": 0.7790553153342036,
+    "wordF1": 0.8558791006266127,
+    "sourceMacro": 0.8595451707479841,
+    "matched": 1161,
+    "predicted": 1406,
+    "gold": 1307,
+    "exactRows": 84,
+    "rows": 165,
+    "extra": 129,
+    "missing": 30,
+    "pairFit": {
+      "pairs": 11,
+      "relatedFamilies": 3,
+      "cutCorrect": 9,
+      "joinCorrect": 6,
+      "bothCorrect": 4,
+      "bothRate": 0.36363636363636365,
+      "familyMacroBoth": 0.3333333333333333,
+      "rankCorrect": 9,
+      "rankTie": 0,
+      "meanMargin": 1.1483732234945279,
+      "byKind": {
+        "mined-only": {
+          "pairs": 11,
+          "cutCorrect": 9,
+          "joinCorrect": 6,
+          "bothCorrect": 4,
+          "rankCorrect": 9,
+          "families": 3
+        }
+      }
+    }
+  }
+}

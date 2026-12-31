@@ -1,0 +1,23 @@
+{
+  "candidateSurfaces": 570,
+  "wholeVsSplitCandidates": 391,
+  "shiftOrMultiCutCandidates": 179,
+  "sampledExactSourceIntersection": 109,
+  "sampledRoughPrefixSourceIntersection": 367,
+  "sourceIntersectionMethod": "A pair of pattern groups have a shared source among up to first five stored examples per pattern; rough clan = substring before first hyphen. Descriptive only, not proof of inconsistency or semantic contrast.",
+  "retainedFamilyGroupCounts": {
+    "train": 14,
+    "fit": 3,
+    "held": 7
+  },
+  "minedOnlyBothPatternFamilyCounts": {
+    "train": 11,
+    "fit": 4,
+    "held": 2
+  },
+  "mixedAuthoredAndMinedBothPatternFamilyCounts": {
+    "train": 15,
+    "fit": 4,
+    "held": 7
+  }
+}

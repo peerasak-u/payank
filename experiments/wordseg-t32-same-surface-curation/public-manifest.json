@@ -1,0 +1,17 @@
+{
+  "scope": "public-safe curation aggregates only, no source text/targets or authoring scripts",
+  "files": {
+    "README.md": {
+      "bytes": 4664,
+      "sha256": "46f4eb2caa05a67b56f7888aea82bc5fbd61bf8cbe77f8a7894fb3350a3f811a"
+    },
+    "curation-aggregate.json": {
+      "bytes": 1116,
+      "sha256": "6cff7fe48f99cfc2230b5905c9e5d889f82bf776649940f022a4abf814c4c1b0"
+    },
+    "mine-aggregate.json": {
+      "bytes": 704,
+      "sha256": "eda5d22712d00fd38fbf45ae8aa87b747e335e4d576dbf789e00c4b1bd9d59f0"
+    }
+  }
+}
