@@ -1,0 +1,10 @@
+{
+  "archiveBytes": 1117604,
+  "archiveSha256": "f2949472d234ed00b494924806eaf5731bb8b31d51d7ea5752476fe40cccc536",
+  "rawBytes": 1398277,
+  "independentParity": {
+    "speed100": 100,
+    "sealedSynthetic": 939,
+    "mismatches": 0
+  }
+}

@@ -1,0 +1,1 @@
+import fs from 'node:fs';import {tokenize,profile} from './v36-profile/node-loader.mjs';const rows=JSON.parse(fs.readFileSync('sentences.json'));for(const s of rows.slice(0,10))tokenize(s);for(const k of Object.keys(profile))profile[k]=0;let t=performance.now();for(const s of rows)tokenize(s);console.log({total:performance.now()-t,profile});
