@@ -1,0 +1,84 @@
+{
+  "id": "v46-cachehead",
+  "base": "V39 exact f32 WASM convolution",
+  "selection": "engineering-only f64 SIMD projection across outputs, identical accumulation order, no training/selection on official; 461524 bitwise identical independent-dev float32 logits and 100 exact original speed sentences",
+  "payloadFiles": {
+    "config.json": "19bea13b282a51be098cbfec0e17d568747b246de000e6983db920baa051c50b",
+    "features-narrow.mjs": "2b7121e297ad14ce65acb0de0753e3cbdb1dd983f7e2713034aeb4f9daad69b1",
+    "features.mjs": "c87eb3c5e181d68d19535a7c47ca64d716594e037100c2386eae33c848d1915f",
+    "gating.mjs": "a97566041037a43e9dca1144e0456425491d040b813e5e949de7dc5b2d7ae57c",
+    "head.mjs": "352d5809305a22093fa4d9075f1fd6568af144ece66b328bc911dd4ed87dbc37",
+    "head.wasm": "919206a238d0802c0cb760ad20028b5bafbe8efc197de38123c9766a94f61f65",
+    "hybrid-v3/base/runtime.mjs": "962a9021697932b4d6358be8a35a3277377d7773c542824e59acc9deffec533c",
+    "hybrid-v3/base/v1-runtime.mjs": "cc444a310f90fc2e2db25bd2a957451bbf58504222fbc33f0442ef74df01081e",
+    "hybrid-v3/base.q4": "b7b260dc7b85db3d1401a32ad305713d06c4ab80ca8c373195481bea5797de3e",
+    "hybrid-v3/config.json": "fe4a59738f2cf5af9eeb3041f5134390be7c12b62c5a67ee69da2d43a6e898bb",
+    "hybrid-v3/q4.mjs": "44827666b9863b8e4dc4946e9e8bb5b247d4fadcb50139314f37a3ba93c14328",
+    "hybrid-v3/residual.q4": "78654dc83f0d490a5a19c748ea90e23f660012c1daffdb5653e12548be040f5d",
+    "hybrid-v3/runtime.mjs": "b1b04a10f3c05b5f3748c64c91d237416e16f2b8f47f29b776e6512e32fcccf7",
+    "hybrid-v3/span.q4": "b7ab58a0db0221ffe0ba1acb1ff28436b782a681b6c9d041855f3e493a6b621a",
+    "hybrid-v3/stats.q4": "4886875a00729a92447936b3d150603c8dc53b64ee2a9253ae7c2496aa697837",
+    "kernels.mjs": "5fe5bb695cb17f38ce806ca07d59ed5af3c2a190422ed17a957592b483cc7421",
+    "kernels.wasm": "dd3a802e0427f8fda39b60dc0f29c8a7c1541eb54b5fb6faf0ad87d273e44a82",
+    "lex/NOTICE": "cf1d2d386815ece43d068947bbe296f5f0536120facbd0fa84496af4b38231d4",
+    "lex/lookup.mjs": "3124967d6d84f661a344a9305355505bed90e57ae4afc35072851b6803670c3f",
+    "lex/metadata.json": "219dcea4ebabd72d934aa09bdaddb61eb783fd45301d0b6fe2b50ae6b9d8127e",
+    "lex/words.bloom": "f635188727cbcc2b787a7dd44d5c3ad76719b31444d3cb816a629af6834fa4fa",
+    "node-loader.mjs": "58eacab043987ec06474476d5b80ff382aeba255f100dbf2094da459f4e4e8a8",
+    "payank/dist/context.js": "3b53ffa01f7a68db925e7e143bbaaa0cb884cc47e6966326f8aa206bb0d9f030",
+    "payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+    "payank/dist/lexicon.js": "0a78afc259d6a4d4811b845027f71ad5a79d22f0962d4a54600520bd516cf9f6",
+    "payank/dist/phonology.js": "cd86cff9d2cdbe07950b0b88fb3ed716bf28e966bfc0efcc80a3c7d7b990aecc",
+    "prior.bin": "21ae333867e716318ae44936d204ba45d0e96d96151f041fc32797c45731d288",
+    "prior.mjs": "23d577540a64241a611217db243133eb0a8ea9dec9e66495631d098faa6415fd",
+    "rules.mjs": "b2ea7d465a17cfff1fd3071d8d0b684ee1874602fdf48eba035b831f26becc8c",
+    "runtime-narrow.mjs": "eb8ffca465105d97d8d7c791074a56dbe874e1a1e454aa2922194318eaf509c9",
+    "runtime-small.mjs": "c45e0c532f9923017557784231f2d3d4953571a5489a0508dbb3550a420ca451",
+    "runtime.mjs": "496fef67369963782841f9da104ec6fdd11a2080244d5a28598a1f0ee9f49fcd",
+    "small-i8.bin": "c3089ac7c1a73f870228888df68d7006194f3ffc1e1c5f72c5d55f370ab34cf5",
+    "small-i8.json": "f8b02cbab1e4d943872789b7d0777ef4f55ed88c87d1554575be7a8a1bf4d080",
+    "v16-q4.bin": "6833bc8903d7bf9cb5042fad9f81b1760fe538bcd62395ce71cf63fe44b312e6",
+    "v16-q4.json": "0da41e9280cb627ebb9e28d58968c1cc3faf279f19377f84ae3efe34454f7b77",
+    "v23-q4.bin": "849bc952ab5d546fac78c9de89b5364f0d77192758476a999828edfec1bb6ac3",
+    "v23-q4.json": "114200f2bcc3a161baec3bfe80ca4b618fa265124d84d0fda0b6a85881aac7f5",
+    "v9cascade-q4.bin": "225c5f25c9d75e2a083a3ecfc33a6d467d4f9d89b694377cfdb7dd2d04042c83",
+    "v9cascade-q4.json": "0991d3607572c5095af4ac1d7d8584929acfa847d720df048ef6e1429712a308"
+  },
+  "rawBytes": 1399681,
+  "devParity": {
+    "rows": 2741,
+    "thaiRuns": 3518,
+    "exactFloat32Logits": 461524,
+    "devSha256": "827c52de9270d07fa0e96e3f234b3be5962a76e1024530df0eaa73b7ffc2e756"
+  },
+  "speedEvidence": {
+    "v39": [
+      {
+        "ms": 1135.254409000001,
+        "cpu": 1133.569
+      },
+      {
+        "ms": 1128.6994329999998,
+        "cpu": 1127.601
+      },
+      {
+        "ms": 1108.5158949999986,
+        "cpu": 1106.38
+      }
+    ],
+    "v46": [
+      {
+        "ms": 948.0585919999994,
+        "cpu": 947.987
+      },
+      {
+        "ms": 952.6299959999997,
+        "cpu": 950.355
+      },
+      {
+        "ms": 911.5589619999992,
+        "cpu": 911.502
+      }
+    ]
+  }
+}
