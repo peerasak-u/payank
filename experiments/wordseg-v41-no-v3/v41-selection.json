@@ -1,0 +1,1364 @@
+{
+  "selected": {
+    "threshold": 0,
+    "priorWeight": 0.1,
+    "lexWeight": 0.5,
+    "f1": 0.9080914658975499,
+    "by": {
+      "dual-original": 0.9835843628363513,
+      "talpco-weakword": 0.9129046967624259,
+      "contrast-v4": 0.9430656934306569,
+      "syntheticNER": 0.7720510095642933,
+      "tatoeba": 0.9414316702819957,
+      "wiki": 0.8626718270385694,
+      "authored-v3": 0.9494324045407637,
+      "authored-v2": 0.899590062725342
+    }
+  },
+  "all": [
+    {
+      "threshold": 0,
+      "priorWeight": 0.1,
+      "lexWeight": 0.5,
+      "f1": 0.9080914658975499,
+      "by": {
+        "dual-original": 0.9835843628363513,
+        "talpco-weakword": 0.9129046967624259,
+        "contrast-v4": 0.9430656934306569,
+        "syntheticNER": 0.7720510095642933,
+        "tatoeba": 0.9414316702819957,
+        "wiki": 0.8626718270385694,
+        "authored-v3": 0.9494324045407637,
+        "authored-v2": 0.899590062725342
+      }
+    },
+    {
+      "threshold": 0.3,
+      "priorWeight": 0.1,
+      "lexWeight": 0.5,
+      "f1": 0.9079960527836908,
+      "by": {
+        "dual-original": 0.9871230091494408,
+        "talpco-weakword": 0.9100867183934277,
+        "contrast-v4": 0.9429824561403509,
+        "syntheticNER": 0.7803576194288764,
+        "tatoeba": 0.9373913043478261,
+        "wiki": 0.8567212235041588,
+        "authored-v3": 0.9480385135672794,
+        "authored-v2": 0.901267577738166
+      }
+    },
+    {
+      "threshold": 0.3,
+      "priorWeight": 0.1,
+      "lexWeight": 1,
+      "f1": 0.9079538111381209,
+      "by": {
+        "dual-original": 0.9819042787079316,
+        "talpco-weakword": 0.9157175398633257,
+        "contrast-v4": 0.9430656934306569,
+        "syntheticNER": 0.7677248677248677,
+        "tatoeba": 0.94275802254987,
+        "wiki": 0.8667732480682121,
+        "authored-v3": 0.9468591370558376,
+        "authored-v2": 0.8988277017042656
+      }
+    },
+    {
+      "threshold": 0.9,
+      "priorWeight": 0.25,
+      "lexWeight": 0,
+      "f1": 0.9079316827227728,
+      "by": {
+        "dual-original": 0.9871230091494408,
+        "talpco-weakword": 0.9104204753199269,
+        "contrast-v4": 0.9452154857560263,
+        "syntheticNER": 0.7833827893175074,
+        "tatoeba": 0.9346689895470384,
+        "wiki": 0.8520021645021645,
+        "authored-v3": 0.95,
+        "authored-v2": 0.900640548190079
+      }
+    },
+    {
+      "threshold": 1.2,
+      "priorWeight": 0.25,
+      "lexWeight": 0.5,
+      "f1": 0.9078512590830565,
+      "by": {
+        "dual-original": 0.9866169744197866,
+        "talpco-weakword": 0.9137380191693291,
+        "contrast-v4": 0.9430656934306569,
+        "syntheticNER": 0.7820478366030637,
+        "tatoeba": 0.933391380060949,
+        "wiki": 0.854251012145749,
+        "authored-v3": 0.949813091545375,
+        "authored-v2": 0.8998860652895427
+      }
+    },
+    {
+      "threshold": 0.6,
+      "priorWeight": 0.25,
+      "lexWeight": 0,
+      "f1": 0.9077987966827195,
+      "by": {
+        "dual-original": 0.9830795262267343,
+        "talpco-weakword": 0.9129046967624259,
+        "contrast-v4": 0.9452154857560263,
+        "syntheticNER": 0.7797427652733119,
+        "tatoeba": 0.9361147327249022,
+        "wiki": 0.8553763440860215,
+        "authored-v3": 0.9507988236229235,
+        "authored-v2": 0.8991579990094106
+      }
+    },
+    {
+      "threshold": -0.3,
+      "priorWeight": 0.1,
+      "lexWeight": 0,
+      "f1": 0.9077293735612425,
+      "by": {
+        "dual-original": 0.9830795262267343,
+        "talpco-weakword": 0.9101687186502508,
+        "contrast-v4": 0.9451353328456474,
+        "syntheticNER": 0.7762069885302747,
+        "tatoeba": 0.9401041666666666,
+        "wiki": 0.8593603639769838,
+        "authored-v3": 0.9475274288440133,
+        "authored-v2": 0.9002524627493689
+      }
+    },
+    {
+      "threshold": 1.2,
+      "priorWeight": 0.25,
+      "lexWeight": 0,
+      "f1": 0.9076868092563806,
+      "by": {
+        "dual-original": 0.989141499830336,
+        "talpco-weakword": 0.9098398169336385,
+        "contrast-v4": 0.9473684210526315,
+        "syntheticNER": 0.7840043525571273,
+        "tatoeba": 0.9310043668122271,
+        "wiki": 0.8496465470364328,
+        "authored-v3": 0.9496334077143768,
+        "authored-v2": 0.9008560621142744
+      }
+    },
+    {
+      "threshold": 0.6,
+      "priorWeight": 0.1,
+      "lexWeight": 0.5,
+      "f1": 0.9075950590182522,
+      "by": {
+        "dual-original": 0.9876292153872225,
+        "talpco-weakword": 0.9080932784636488,
+        "contrast-v4": 0.9451353328456474,
+        "syntheticNER": 0.7816958277254374,
+        "tatoeba": 0.9355400696864111,
+        "wiki": 0.8524811218985976,
+        "authored-v3": 0.9482909728308502,
+        "authored-v2": 0.9018946533082035
+      }
+    },
+    {
+      "threshold": 0.9,
+      "priorWeight": 0.25,
+      "lexWeight": 0.5,
+      "f1": 0.9075232592086736,
+      "by": {
+        "dual-original": 0.9835843628363513,
+        "talpco-weakword": 0.9143117593436645,
+        "contrast-v4": 0.9430656934306569,
+        "syntheticNER": 0.7770360480640854,
+        "tatoeba": 0.9352455454150369,
+        "wiki": 0.8579095666174694,
+        "authored-v3": 0.9503377036154151,
+        "authored-v2": 0.8986953943467089
+      }
+    },
+    {
+      "threshold": 0.9,
+      "priorWeight": 0.1,
+      "lexWeight": 1,
+      "f1": 0.9074488398430618,
+      "by": {
+        "dual-original": 0.9871230091494408,
+        "talpco-weakword": 0.9081772498857926,
+        "contrast-v4": 0.9429824561403509,
+        "syntheticNER": 0.7812583668005355,
+        "tatoeba": 0.935132781889421,
+        "wiki": 0.8569121012249293,
+        "authored-v3": 0.9478710704337445,
+        "authored-v2": 0.9001336832202802
+      }
+    },
+    {
+      "threshold": -0.3,
+      "priorWeight": 0.1,
+      "lexWeight": 0.5,
+      "f1": 0.9070922223122225,
+      "by": {
+        "dual-original": 0.9783783783783784,
+        "talpco-weakword": 0.9130632680928539,
+        "contrast-v4": 0.9430656934306569,
+        "syntheticNER": 0.7678476996298255,
+        "tatoeba": 0.9428076256499134,
+        "wiki": 0.8699122106943336,
+        "authored-v3": 0.9453997939614867,
+        "authored-v2": 0.8962631086603319
+      }
+    },
+    {
+      "threshold": 0.6,
+      "priorWeight": 0.25,
+      "lexWeight": 0.5,
+      "f1": 0.9069653656537505,
+      "by": {
+        "dual-original": 0.980054090601758,
+        "talpco-weakword": 0.9143897996357013,
+        "contrast-v4": 0.9430656934306569,
+        "syntheticNER": 0.7726187317590872,
+        "tatoeba": 0.94061551798873,
+        "wiki": 0.8605769230769231,
+        "authored-v3": 0.9490046791973987,
+        "authored-v2": 0.895397489539749
+      }
+    },
+    {
+      "threshold": 0,
+      "priorWeight": 0.1,
+      "lexWeight": 1,
+      "f1": 0.9068725001147928,
+      "by": {
+        "dual-original": 0.9793918918918919,
+        "talpco-weakword": 0.9171220400728597,
+        "contrast-v4": 0.9430656934306569,
+        "syntheticNER": 0.7613785845830044,
+        "tatoeba": 0.9441800086542622,
+        "wiki": 0.871032009563023,
+        "authored-v3": 0.9424614166996439,
+        "authored-v2": 0.8963483560230009
+      }
+    },
+    {
+      "threshold": 1.2,
+      "priorWeight": 0.1,
+      "lexWeight": 1,
+      "f1": 0.9068250984519114,
+      "by": {
+        "dual-original": 0.98965575716466,
+        "talpco-weakword": 0.9066788655077768,
+        "contrast-v4": 0.9429824561403509,
+        "syntheticNER": 0.779843707895446,
+        "tatoeba": 0.9350762527233115,
+        "wiki": 0.8484438430311232,
+        "authored-v3": 0.9479639811937206,
+        "authored-v2": 0.9039559239589021
+      }
+    },
+    {
+      "threshold": 0.6,
+      "priorWeight": 0.1,
+      "lexWeight": 1,
+      "f1": 0.9067729057029914,
+      "by": {
+        "dual-original": 0.9835843628363513,
+        "talpco-weakword": 0.908675799086758,
+        "contrast-v4": 0.9430656934306569,
+        "syntheticNER": 0.7725823591923485,
+        "tatoeba": 0.9391833188531712,
+        "wiki": 0.8597430406852249,
+        "authored-v3": 0.9472597299444003,
+        "authored-v2": 0.9000889415950193
+      }
+    },
+    {
+      "threshold": -0.6,
+      "priorWeight": 0.1,
+      "lexWeight": 0,
+      "f1": 0.9067692029677139,
+      "by": {
+        "dual-original": 0.980054090601758,
+        "talpco-weakword": 0.9103322712790168,
+        "contrast-v4": 0.9430656934306569,
+        "syntheticNER": 0.7696390658174098,
+        "tatoeba": 0.9423493714781102,
+        "wiki": 0.8634243837441705,
+        "authored-v3": 0.9469426600047585,
+        "authored-v2": 0.8983460873858307
+      }
+    },
+    {
+      "threshold": 0.3,
+      "priorWeight": 0.25,
+      "lexWeight": 0.5,
+      "f1": 0.9067439879938518,
+      "by": {
+        "dual-original": 0.9763673193787981,
+        "talpco-weakword": 0.9171974522292994,
+        "contrast-v4": 0.9409190371991247,
+        "syntheticNER": 0.7716701902748414,
+        "tatoeba": 0.9433145824318477,
+        "wiki": 0.8666400744581838,
+        "authored-v3": 0.9471100554235946,
+        "authored-v2": 0.8907331925551245
+      }
+    },
+    {
+      "threshold": 1.2,
+      "priorWeight": 0.25,
+      "lexWeight": 1,
+      "f1": 0.9066610852402421,
+      "by": {
+        "dual-original": 0.9815660409267715,
+        "talpco-weakword": 0.9157175398633257,
+        "contrast-v4": 0.9409190371991247,
+        "syntheticNER": 0.7720510095642933,
+        "tatoeba": 0.9366319444444444,
+        "wiki": 0.8624246483590087,
+        "authored-v3": 0.9467840431437862,
+        "authored-v2": 0.8971944184211824
+      }
+    },
+    {
+      "threshold": 0.3,
+      "priorWeight": 0.25,
+      "lexWeight": 0,
+      "f1": 0.9065792817477496,
+      "by": {
+        "dual-original": 0.9785436729177226,
+        "talpco-weakword": 0.9116575591985429,
+        "contrast-v4": 0.9430656934306569,
+        "syntheticNER": 0.77822257806245,
+        "tatoeba": 0.9392361111111112,
+        "wiki": 0.8553071877927988,
+        "authored-v3": 0.9508535132989282,
+        "authored-v2": 0.8957479381697862
+      }
+    },
+    {
+      "threshold": 0.9,
+      "priorWeight": 0.1,
+      "lexWeight": 0.5,
+      "f1": 0.9065132166963572,
+      "by": {
+        "dual-original": 0.9901628222523745,
+        "talpco-weakword": 0.9033440219880898,
+        "contrast-v4": 0.9441997063142438,
+        "syntheticNER": 0.7873205093470604,
+        "tatoeba": 0.9283842794759826,
+        "wiki": 0.8468102397399431,
+        "authored-v3": 0.9481576008932844,
+        "authored-v2": 0.9037265535598786
+      }
+    },
+    {
+      "threshold": 0,
+      "priorWeight": 0,
+      "lexWeight": 1,
+      "f1": 0.9065031866004054,
+      "by": {
+        "dual-original": 0.9850998984083983,
+        "talpco-weakword": 0.9114963503649635,
+        "contrast-v4": 0.9429824561403509,
+        "syntheticNER": 0.7682505972922751,
+        "tatoeba": 0.9387755102040817,
+        "wiki": 0.8630960331240818,
+        "authored-v3": 0.9432883240667196,
+        "authored-v2": 0.8990363232023721
+      }
+    },
+    {
+      "threshold": 0.3,
+      "priorWeight": 0.1,
+      "lexWeight": 0,
+      "f1": 0.906498057710887,
+      "by": {
+        "dual-original": 0.9876292153872225,
+        "talpco-weakword": 0.9033440219880898,
+        "contrast-v4": 0.9441997063142438,
+        "syntheticNER": 0.7877639415268002,
+        "tatoeba": 0.9314709733740725,
+        "wiki": 0.8493853843036607,
+        "authored-v3": 0.9479224818566074,
+        "authored-v2": 0.900268736936399
+      }
+    },
+    {
+      "threshold": -0.3,
+      "priorWeight": 0,
+      "lexWeight": 0.5,
+      "f1": 0.9062703399716023,
+      "by": {
+        "dual-original": 0.9850998984083983,
+        "talpco-weakword": 0.9114155251141552,
+        "contrast-v4": 0.9407461594732992,
+        "syntheticNER": 0.7730912973838762,
+        "tatoeba": 0.9378531073446328,
+        "wiki": 0.8588251037066774,
+        "authored-v3": 0.9441527446300716,
+        "authored-v2": 0.8989788837117081
+      }
+    },
+    {
+      "threshold": 0.3,
+      "priorWeight": 0,
+      "lexWeight": 1,
+      "f1": 0.9062334202911954,
+      "by": {
+        "dual-original": 0.9866169744197866,
+        "talpco-weakword": 0.9100045682960256,
+        "contrast-v4": 0.9429824561403509,
+        "syntheticNER": 0.773952495329597,
+        "tatoeba": 0.936003482803657,
+        "wiki": 0.8578339156140823,
+        "authored-v3": 0.9448380163973573,
+        "authored-v2": 0.8976354533287066
+      }
+    },
+    {
+      "threshold": 0,
+      "priorWeight": 0.1,
+      "lexWeight": 0,
+      "f1": 0.9062273031022952,
+      "by": {
+        "dual-original": 0.9850998984083983,
+        "talpco-weakword": 0.9048490393412626,
+        "contrast-v4": 0.9428989751098097,
+        "syntheticNER": 0.7820478366030637,
+        "tatoeba": 0.932868352223191,
+        "wiki": 0.8519962360532329,
+        "authored-v3": 0.9491795443683289,
+        "authored-v2": 0.9008785427110736
+      }
+    },
+    {
+      "threshold": 0.9,
+      "priorWeight": 0.25,
+      "lexWeight": 1,
+      "f1": 0.9061198365996657,
+      "by": {
+        "dual-original": 0.9783783783783784,
+        "talpco-weakword": 0.9157942649066909,
+        "contrast-v4": 0.9409190371991247,
+        "syntheticNER": 0.7698412698412699,
+        "tatoeba": 0.9393414211438474,
+        "wiki": 0.8643819175890118,
+        "authored-v3": 0.9459095588817613,
+        "authored-v2": 0.8943928448572411
+      }
+    },
+    {
+      "threshold": -0.6,
+      "priorWeight": 0,
+      "lexWeight": 0.5,
+      "f1": 0.9058615641759002,
+      "by": {
+        "dual-original": 0.9830795262267343,
+        "talpco-weakword": 0.9075170842824601,
+        "contrast-v4": 0.9429824561403509,
+        "syntheticNER": 0.7659687251523987,
+        "tatoeba": 0.942299349240781,
+        "wiki": 0.863042899014122,
+        "authored-v3": 0.9438095238095238,
+        "authored-v2": 0.8981929495408314
+      }
+    },
+    {
+      "threshold": 0,
+      "priorWeight": 0.25,
+      "lexWeight": 0,
+      "f1": 0.9054690707350666,
+      "by": {
+        "dual-original": 0.9770347855454239,
+        "talpco-weakword": 0.9117379435850773,
+        "contrast-v4": 0.9430656934306569,
+        "syntheticNER": 0.7668256491785903,
+        "tatoeba": 0.9367417677642981,
+        "wiki": 0.8636847710330139,
+        "authored-v3": 0.9506740681998413,
+        "authored-v2": 0.8939878871436309
+      }
+    },
+    {
+      "threshold": 0.6,
+      "priorWeight": 0.25,
+      "lexWeight": 1,
+      "f1": 0.9053281486084992,
+      "by": {
+        "dual-original": 0.9751982453180361,
+        "talpco-weakword": 0.9172727272727272,
+        "contrast-v4": 0.9353667392883079,
+        "syntheticNER": 0.764535648513549,
+        "tatoeba": 0.9446845289541919,
+        "wiki": 0.8685258964143426,
+        "authored-v3": 0.9441632394811769,
+        "authored-v2": 0.8928781636256622
+      }
+    },
+    {
+      "threshold": 0,
+      "priorWeight": 0,
+      "lexWeight": 0.5,
+      "f1": 0.9051364950644891,
+      "by": {
+        "dual-original": 0.988135593220339,
+        "talpco-weakword": 0.9052631578947369,
+        "contrast-v4": 0.9435069699192957,
+        "syntheticNER": 0.7769436997319035,
+        "tatoeba": 0.9341474051460968,
+        "wiki": 0.8518368994751716,
+        "authored-v3": 0.9434654333785185,
+        "authored-v2": 0.8977928017498509
+      }
+    },
+    {
+      "threshold": -0.6,
+      "priorWeight": 0.1,
+      "lexWeight": 0.5,
+      "f1": 0.9050592649306504,
+      "by": {
+        "dual-original": 0.9758731229964569,
+        "talpco-weakword": 0.9132212630622444,
+        "contrast-v4": 0.9430656934306569,
+        "syntheticNER": 0.7551823668328522,
+        "tatoeba": 0.9442764578833693,
+        "wiki": 0.8721007289595759,
+        "authored-v3": 0.942330511826596,
+        "authored-v2": 0.8944239744534512
+      }
+    },
+    {
+      "threshold": -0.3,
+      "priorWeight": 0.25,
+      "lexWeight": 0,
+      "f1": 0.9046812468886662,
+      "by": {
+        "dual-original": 0.9741946365322989,
+        "talpco-weakword": 0.9104952294411631,
+        "contrast-v4": 0.9409190371991247,
+        "syntheticNER": 0.7679324894514767,
+        "tatoeba": 0.9390402075226978,
+        "wiki": 0.8685396236416645,
+        "authored-v3": 0.9466434452184928,
+        "authored-v2": 0.8896853061024105
+      }
+    },
+    {
+      "threshold": 0.6,
+      "priorWeight": 0,
+      "lexWeight": 1,
+      "f1": 0.9044885021645003,
+      "by": {
+        "dual-original": 0.988642142736057,
+        "talpco-weakword": 0.9038461538461539,
+        "contrast-v4": 0.9391941391941392,
+        "syntheticNER": 0.7774496644295302,
+        "tatoeba": 0.9336823734729494,
+        "wiki": 0.8497367355204536,
+        "authored-v3": 0.9441875298995376,
+        "authored-v2": 0.8991692782171815
+      }
+    },
+    {
+      "threshold": 1.2,
+      "priorWeight": 0.1,
+      "lexWeight": 0.5,
+      "f1": 0.9043927178539183,
+      "by": {
+        "dual-original": 0.9913427261924971,
+        "talpco-weakword": 0.8976594768242313,
+        "contrast-v4": 0.9463629684055841,
+        "syntheticNER": 0.787100300628587,
+        "tatoeba": 0.9256342957130359,
+        "wiki": 0.8415882112157184,
+        "authored-v3": 0.9432635448297907,
+        "authored-v2": 0.9021902190219022
+      }
+    },
+    {
+      "threshold": 0.6,
+      "priorWeight": 0.1,
+      "lexWeight": 0,
+      "f1": 0.9043312906267745,
+      "by": {
+        "dual-original": 0.98982015609094,
+        "talpco-weakword": 0.9,
+        "contrast-v4": 0.9441176470588235,
+        "syntheticNER": 0.7869031377899045,
+        "tatoeba": 0.929602098819414,
+        "wiki": 0.841690447071613,
+        "authored-v3": 0.9430010392517387,
+        "authored-v2": 0.8995157989317626
+      }
+    },
+    {
+      "threshold": 0,
+      "priorWeight": 0.25,
+      "lexWeight": 0.5,
+      "f1": 0.9040043527941394,
+      "by": {
+        "dual-original": 0.9735289158657899,
+        "talpco-weakword": 0.9146230699364214,
+        "contrast-v4": 0.9352727272727273,
+        "syntheticNER": 0.7616797900262468,
+        "tatoeba": 0.9420916162489196,
+        "wiki": 0.8711087561266393,
+        "authored-v3": 0.9436319076606846,
+        "authored-v2": 0.8900980392156863
+      }
+    },
+    {
+      "threshold": 0.9,
+      "priorWeight": 0,
+      "lexWeight": 1,
+      "f1": 0.9038581403785888,
+      "by": {
+        "dual-original": 0.9906700593723494,
+        "talpco-weakword": 0.9,
+        "contrast-v4": 0.9441997063142438,
+        "syntheticNER": 0.7827502034174125,
+        "tatoeba": 0.9309440559440559,
+        "wiki": 0.8444203095302742,
+        "authored-v3": 0.9392388871122481,
+        "authored-v2": 0.8986419013381266
+      }
+    },
+    {
+      "threshold": -0.3,
+      "priorWeight": 0,
+      "lexWeight": 1,
+      "f1": 0.903839389211328,
+      "by": {
+        "dual-original": 0.9820764288129862,
+        "talpco-weakword": 0.9129840546697039,
+        "contrast-v4": 0.9301310043668122,
+        "syntheticNER": 0.7601476014760148,
+        "tatoeba": 0.9388816644993498,
+        "wiki": 0.8665691100172941,
+        "authored-v3": 0.9434889434889435,
+        "authored-v2": 0.8964363063595195
+      }
+    },
+    {
+      "threshold": -0.6,
+      "priorWeight": 0,
+      "lexWeight": 0,
+      "f1": 0.9035811916898908,
+      "by": {
+        "dual-original": 0.9835843628363513,
+        "talpco-weakword": 0.9006864988558353,
+        "contrast-v4": 0.9435069699192957,
+        "syntheticNER": 0.7780160857908848,
+        "tatoeba": 0.9342047930283225,
+        "wiki": 0.8528899021054043,
+        "authored-v3": 0.9401450545947239,
+        "authored-v2": 0.8956158663883089
+      }
+    },
+    {
+      "threshold": 0.3,
+      "priorWeight": 0,
+      "lexWeight": 0.5,
+      "f1": 0.9033865372257721,
+      "by": {
+        "dual-original": 0.988642142736057,
+        "talpco-weakword": 0.8990825688073395,
+        "contrast-v4": 0.9441997063142438,
+        "syntheticNER": 0.7842076798269335,
+        "tatoeba": 0.9310043668122271,
+        "wiki": 0.8464034613304489,
+        "authored-v3": 0.9373000639795266,
+        "authored-v2": 0.8962523079994011
+      }
+    },
+    {
+      "threshold": 1.2,
+      "priorWeight": 0.5,
+      "lexWeight": 0,
+      "f1": 0.9029846573947231,
+      "by": {
+        "dual-original": 0.975016880486158,
+        "talpco-weakword": 0.91,
+        "contrast-v4": 0.9409190371991247,
+        "syntheticNER": 0.7702954484961405,
+        "tatoeba": 0.933852140077821,
+        "wiki": 0.8558811722199919,
+        "authored-v3": 0.946868318948452,
+        "authored-v2": 0.891044261730097
+      }
+    },
+    {
+      "threshold": -0.3,
+      "priorWeight": 0.1,
+      "lexWeight": 1,
+      "f1": 0.9028278824466873,
+      "by": {
+        "dual-original": 0.9763752953088086,
+        "talpco-weakword": 0.9163636363636364,
+        "contrast-v4": 0.9226319595083152,
+        "syntheticNER": 0.7552996597749281,
+        "tatoeba": 0.9417350021579629,
+        "wiki": 0.8768211920529801,
+        "authored-v3": 0.9386207441346078,
+        "authored-v2": 0.8947755702722591
+      }
+    },
+    {
+      "threshold": -0.6,
+      "priorWeight": 0.25,
+      "lexWeight": 0,
+      "f1": 0.9025846850465404,
+      "by": {
+        "dual-original": 0.972526546435193,
+        "talpco-weakword": 0.9133786848072563,
+        "contrast-v4": 0.9352727272727273,
+        "syntheticNER": 0.7610062893081762,
+        "tatoeba": 0.9391979301423027,
+        "wiki": 0.8700475435816165,
+        "authored-v3": 0.9423943105491901,
+        "authored-v2": 0.8868534482758621
+      }
+    },
+    {
+      "threshold": -0.3,
+      "priorWeight": 0,
+      "lexWeight": 0,
+      "f1": 0.9023346665853531,
+      "by": {
+        "dual-original": 0.9866169744197866,
+        "talpco-weakword": 0.8963302752293578,
+        "contrast-v4": 0.9441997063142438,
+        "syntheticNER": 0.7866018368449487,
+        "tatoeba": 0.928789864569681,
+        "wiki": 0.8473982205446212,
+        "authored-v3": 0.9342294767162747,
+        "authored-v2": 0.8945109780439122
+      }
+    },
+    {
+      "threshold": 0.9,
+      "priorWeight": 0.5,
+      "lexWeight": 0,
+      "f1": 0.902304217552973,
+      "by": {
+        "dual-original": 0.9708508845829823,
+        "talpco-weakword": 0.911978221415608,
+        "contrast-v4": 0.9409190371991247,
+        "syntheticNER": 0.7700052994170641,
+        "tatoeba": 0.9339663357790245,
+        "wiki": 0.8615958438790462,
+        "authored-v3": 0.9428594009325851,
+        "authored-v2": 0.8862587172183479
+      }
+    },
+    {
+      "threshold": 0.9,
+      "priorWeight": 0.1,
+      "lexWeight": 0,
+      "f1": 0.9020441440891378,
+      "by": {
+        "dual-original": 0.9903242233916143,
+        "talpco-weakword": 0.896551724137931,
+        "contrast-v4": 0.9410029498525073,
+        "syntheticNER": 0.7966987620357634,
+        "tatoeba": 0.9241560718982902,
+        "wiki": 0.8371584699453551,
+        "authored-v3": 0.9353441360500562,
+        "authored-v2": 0.8951168154015843
+      }
+    },
+    {
+      "threshold": 1.2,
+      "priorWeight": 0,
+      "lexWeight": 1,
+      "f1": 0.9010927616694313,
+      "by": {
+        "dual-original": 0.9918533604887984,
+        "talpco-weakword": 0.896551724137931,
+        "contrast-v4": 0.9411764705882353,
+        "syntheticNER": 0.7843673134736266,
+        "tatoeba": 0.929602098819414,
+        "wiki": 0.8419187789588444,
+        "authored-v3": 0.9266998874778974,
+        "authored-v2": 0.8965724594107035
+      }
+    },
+    {
+      "threshold": 0.6,
+      "priorWeight": 0,
+      "lexWeight": 0.5,
+      "f1": 0.9005386921559838,
+      "by": {
+        "dual-original": 0.9908381404818459,
+        "talpco-weakword": 0.8936953520478601,
+        "contrast-v4": 0.9425625920471281,
+        "syntheticNER": 0.7906215921483097,
+        "tatoeba": 0.926509186351706,
+        "wiki": 0.8412180532898315,
+        "authored-v3": 0.9241778563962371,
+        "authored-v2": 0.8946867644849517
+      }
+    },
+    {
+      "threshold": 0,
+      "priorWeight": 0,
+      "lexWeight": 0,
+      "f1": 0.9003561180512186,
+      "by": {
+        "dual-original": 0.9883031022207154,
+        "talpco-weakword": 0.8949059201468563,
+        "contrast-v4": 0.9424778761061947,
+        "syntheticNER": 0.7940136054421769,
+        "tatoeba": 0.9283216783216783,
+        "wiki": 0.8417490185460945,
+        "authored-v3": 0.9224089410629573,
+        "authored-v2": 0.8906688025630757
+      }
+    },
+    {
+      "threshold": -0.6,
+      "priorWeight": 0,
+      "lexWeight": 1,
+      "f1": 0.8999955681132197,
+      "by": {
+        "dual-original": 0.9793918918918919,
+        "talpco-weakword": 0.9130632680928539,
+        "contrast-v4": 0.9047619047619048,
+        "syntheticNER": 0.7530152071316204,
+        "tatoeba": 0.9438687392055267,
+        "wiki": 0.8708222811671088,
+        "authored-v3": 0.9393532062939828,
+        "authored-v2": 0.8956880463608683
+      }
+    },
+    {
+      "threshold": 0.9,
+      "priorWeight": 0,
+      "lexWeight": 0.5,
+      "f1": 0.897083622656934,
+      "by": {
+        "dual-original": 0.9913427261924971,
+        "talpco-weakword": 0.8922651933701657,
+        "contrast-v4": 0.9356032568467801,
+        "syntheticNER": 0.7899945024738868,
+        "tatoeba": 0.9232792634809294,
+        "wiki": 0.8359961764304247,
+        "authored-v3": 0.9183607615359793,
+        "authored-v2": 0.889827100924809
+      }
+    },
+    {
+      "threshold": 0.3,
+      "priorWeight": 0,
+      "lexWeight": 0,
+      "f1": 0.8963385194428133,
+      "by": {
+        "dual-original": 0.98982015609094,
+        "talpco-weakword": 0.8922651933701657,
+        "contrast-v4": 0.9356032568467801,
+        "syntheticNER": 0.79198682766191,
+        "tatoeba": 0.9246275197195443,
+        "wiki": 0.8349223644783438,
+        "authored-v3": 0.9160342321976425,
+        "authored-v2": 0.8854486051771802
+      }
+    },
+    {
+      "threshold": 1.2,
+      "priorWeight": 0.1,
+      "lexWeight": 0,
+      "f1": 0.896013892085263,
+      "by": {
+        "dual-original": 0.9908319185059423,
+        "talpco-weakword": 0.8912442396313364,
+        "contrast-v4": 0.9243323442136498,
+        "syntheticNER": 0.7942238267148014,
+        "tatoeba": 0.9217926186291739,
+        "wiki": 0.8265418502202643,
+        "authored-v3": 0.9291579455804219,
+        "authored-v2": 0.8899863931865142
+      }
+    },
+    {
+      "threshold": -0.3,
+      "priorWeight": 0.25,
+      "lexWeight": 0.5,
+      "f1": 0.8946101790599763,
+      "by": {
+        "dual-original": 0.9711975745325923,
+        "talpco-weakword": 0.9125509741730856,
+        "contrast-v4": 0.8754398311048557,
+        "syntheticNER": 0.7550326797385621,
+        "tatoeba": 0.9426476929711083,
+        "wiki": 0.874373185537081,
+        "authored-v3": 0.9387722897270001,
+        "authored-v2": 0.8868672046955246
+      }
+    },
+    {
+      "threshold": 0.3,
+      "priorWeight": 0.25,
+      "lexWeight": 1,
+      "f1": 0.8942626574201067,
+      "by": {
+        "dual-original": 0.9742033383915023,
+        "talpco-weakword": 0.9164396003633061,
+        "contrast-v4": 0.8597348220516399,
+        "syntheticNER": 0.7593078133193497,
+        "tatoeba": 0.9442764578833693,
+        "wiki": 0.8733289212442091,
+        "authored-v3": 0.9382151029748284,
+        "authored-v2": 0.8885952031326481
+      }
+    },
+    {
+      "threshold": 1.2,
+      "priorWeight": 0.5,
+      "lexWeight": 0.5,
+      "f1": 0.8938659678191613,
+      "by": {
+        "dual-original": 0.9721894488454408,
+        "talpco-weakword": 0.9105764866091693,
+        "contrast-v4": 0.8858965272856131,
+        "syntheticNER": 0.7652495378927912,
+        "tatoeba": 0.9326424870466321,
+        "wiki": 0.8631830873554048,
+        "authored-v3": 0.9344365642237983,
+        "authored-v2": 0.8867536032944406
+      }
+    },
+    {
+      "threshold": 1.2,
+      "priorWeight": 0,
+      "lexWeight": 0.5,
+      "f1": 0.8923067813063097,
+      "by": {
+        "dual-original": 0.9913397860417728,
+        "talpco-weakword": 0.8840646651270208,
+        "contrast-v4": 0.9265033407572383,
+        "syntheticNER": 0.7885840953172624,
+        "tatoeba": 0.9195604395604395,
+        "wiki": 0.8259075907590759,
+        "authored-v3": 0.9155123531794249,
+        "authored-v2": 0.8869819797082429
+      }
+    },
+    {
+      "threshold": 0.6,
+      "priorWeight": 0.5,
+      "lexWeight": 0,
+      "f1": 0.892047487748745,
+      "by": {
+        "dual-original": 0.9681871738764518,
+        "talpco-weakword": 0.9094202898550725,
+        "contrast-v4": 0.8884150675195451,
+        "syntheticNER": 0.7625065824117957,
+        "tatoeba": 0.9335634167385677,
+        "wiki": 0.8589217114849649,
+        "authored-v3": 0.9336694501339216,
+        "authored-v2": 0.8816962099696406
+      }
+    },
+    {
+      "threshold": 0.6,
+      "priorWeight": 0,
+      "lexWeight": 0,
+      "f1": 0.8920424440186787,
+      "by": {
+        "dual-original": 0.9903242233916143,
+        "talpco-weakword": 0.8840646651270208,
+        "contrast-v4": 0.9241071428571429,
+        "syntheticNER": 0.7939226519337017,
+        "tatoeba": 0.9182776801405975,
+        "wiki": 0.8258665570626114,
+        "authored-v3": 0.9168692270296548,
+        "authored-v2": 0.882907404607087
+      }
+    },
+    {
+      "threshold": -0.6,
+      "priorWeight": 0.1,
+      "lexWeight": 1,
+      "f1": 0.8918243965851511,
+      "by": {
+        "dual-original": 0.9723719676549866,
+        "talpco-weakword": 0.9178393100317749,
+        "contrast-v4": 0.8557491289198607,
+        "syntheticNER": 0.7460978147762747,
+        "tatoeba": 0.9387931034482758,
+        "wiki": 0.8776048536006331,
+        "authored-v3": 0.9348357103459144,
+        "authored-v2": 0.8913032839034895
+      }
+    },
+    {
+      "threshold": 0.9,
+      "priorWeight": 0,
+      "lexWeight": 0,
+      "f1": 0.8875091189620155,
+      "by": {
+        "dual-original": 0.9903209373408048,
+        "talpco-weakword": 0.8754052802223251,
+        "contrast-v4": 0.907185628742515,
+        "syntheticNER": 0.7907752153375938,
+        "tatoeba": 0.9140590568532393,
+        "wiki": 0.8192105989511455,
+        "authored-v3": 0.9242424242424242,
+        "authored-v2": 0.8788738100060766
+      }
+    },
+    {
+      "threshold": 0,
+      "priorWeight": 0.25,
+      "lexWeight": 1,
+      "f1": 0.8871102182662334,
+      "by": {
+        "dual-original": 0.9707070707070707,
+        "talpco-weakword": 0.9167420814479638,
+        "contrast-v4": 0.8240930869267625,
+        "syntheticNER": 0.7527386541471048,
+        "tatoeba": 0.9413793103448276,
+        "wiki": 0.8763689141047631,
+        "authored-v3": 0.9308364151388779,
+        "authored-v2": 0.8840162133124969
+      }
+    },
+    {
+      "threshold": 0.9,
+      "priorWeight": 0.5,
+      "lexWeight": 0.5,
+      "f1": 0.8843473635905809,
+      "by": {
+        "dual-original": 0.9700235769619401,
+        "talpco-weakword": 0.9153463105477592,
+        "contrast-v4": 0.8213552361396304,
+        "syntheticNER": 0.7587293252822263,
+        "tatoeba": 0.9339663357790245,
+        "wiki": 0.8655373213340392,
+        "authored-v3": 0.9278301886792453,
+        "authored-v2": 0.8819906140007822
+      }
+    },
+    {
+      "threshold": -0.6,
+      "priorWeight": 0.25,
+      "lexWeight": 0.5,
+      "f1": 0.8838901227527364,
+      "by": {
+        "dual-original": 0.9687079407806191,
+        "talpco-weakword": 0.9114724480578139,
+        "contrast-v4": 0.8232876712328767,
+        "syntheticNER": 0.750325436084353,
+        "tatoeba": 0.936719758932415,
+        "wiki": 0.8721389108129439,
+        "authored-v3": 0.9261818752944871,
+        "authored-v2": 0.8822869408263818
+      }
+    },
+    {
+      "threshold": 1.2,
+      "priorWeight": 0.5,
+      "lexWeight": 1,
+      "f1": 0.8819471315800917,
+      "by": {
+        "dual-original": 0.969197104864501,
+        "talpco-weakword": 0.9181365897783809,
+        "contrast-v4": 0.8065173116089613,
+        "syntheticNER": 0.7597589730154571,
+        "tatoeba": 0.9339663357790245,
+        "wiki": 0.8637926474477652,
+        "authored-v3": 0.9233184208460874,
+        "authored-v2": 0.880889669300556
+      }
+    },
+    {
+      "threshold": -0.3,
+      "priorWeight": 0.25,
+      "lexWeight": 1,
+      "f1": 0.88108391814101,
+      "by": {
+        "dual-original": 0.9672103581637801,
+        "talpco-weakword": 0.9155756207674943,
+        "contrast-v4": 0.8084239130434783,
+        "syntheticNER": 0.7466251298026999,
+        "tatoeba": 0.9375807145931985,
+        "wiki": 0.8741286334341707,
+        "authored-v3": 0.920147323877439,
+        "authored-v2": 0.8789796514458184
+      }
+    },
+    {
+      "threshold": 1.2,
+      "priorWeight": 0,
+      "lexWeight": 0,
+      "f1": 0.8807222475045724,
+      "by": {
+        "dual-original": 0.9877634262406526,
+        "talpco-weakword": 0.871866295264624,
+        "contrast-v4": 0.8970698722764838,
+        "syntheticNER": 0.7834877843302444,
+        "tatoeba": 0.9094922737306843,
+        "wiki": 0.8067296996662959,
+        "authored-v3": 0.918046221930831,
+        "authored-v2": 0.8713224065967627
+      }
+    },
+    {
+      "threshold": 0.3,
+      "priorWeight": 0.5,
+      "lexWeight": 0,
+      "f1": 0.8763042646177158,
+      "by": {
+        "dual-original": 0.965528838069615,
+        "talpco-weakword": 0.9141048824593129,
+        "contrast-v4": 0.7776280323450134,
+        "syntheticNER": 0.7531446540880503,
+        "tatoeba": 0.9335634167385677,
+        "wiki": 0.8612137203166227,
+        "authored-v3": 0.9250824564158945,
+        "authored-v2": 0.8801681165086502
+      }
+    },
+    {
+      "threshold": 0.9,
+      "priorWeight": 0.5,
+      "lexWeight": 1,
+      "f1": 0.8755180709904868,
+      "by": {
+        "dual-original": 0.9652042360060514,
+        "talpco-weakword": 0.9195298372513563,
+        "contrast-v4": 0.7633689839572193,
+        "syntheticNER": 0.7563332462784017,
+        "tatoeba": 0.9366106080206986,
+        "wiki": 0.8649076517150396,
+        "authored-v3": 0.9202790624755036,
+        "authored-v2": 0.8779109422196238
+      }
+    },
+    {
+      "threshold": 0.6,
+      "priorWeight": 0.5,
+      "lexWeight": 0.5,
+      "f1": 0.875344213858509,
+      "by": {
+        "dual-original": 0.9652042360060514,
+        "talpco-weakword": 0.919602529358627,
+        "contrast-v4": 0.7633689839572193,
+        "syntheticNER": 0.756544502617801,
+        "tatoeba": 0.9348857266062958,
+        "wiki": 0.8622280817402769,
+        "authored-v3": 0.9221716616977875,
+        "authored-v2": 0.8787479888840135
+      }
+    },
+    {
+      "threshold": 0.3,
+      "priorWeight": 0.5,
+      "lexWeight": 0.5,
+      "f1": 0.8732085681349665,
+      "by": {
+        "dual-original": 0.9630500503862949,
+        "talpco-weakword": 0.919602529358627,
+        "contrast-v4": 0.7633689839572193,
+        "syntheticNER": 0.7518248175182481,
+        "tatoeba": 0.9371772805507745,
+        "wiki": 0.8587585481325618,
+        "authored-v3": 0.9169471624266144,
+        "authored-v2": 0.8749391727493917
+      }
+    },
+    {
+      "threshold": 0,
+      "priorWeight": 0.5,
+      "lexWeight": 0,
+      "f1": 0.8726178202898657,
+      "by": {
+        "dual-original": 0.9637096774193549,
+        "talpco-weakword": 0.9154993221870764,
+        "contrast-v4": 0.7633689839572193,
+        "syntheticNER": 0.7503261153143752,
+        "tatoeba": 0.9332759362892811,
+        "wiki": 0.8607495069033531,
+        "authored-v3": 0.9192322757540149,
+        "authored-v2": 0.8747807444942506
+      }
+    },
+    {
+      "threshold": 0.6,
+      "priorWeight": 0.5,
+      "lexWeight": 1,
+      "f1": 0.8723925767032099,
+      "by": {
+        "dual-original": 0.9608994797784863,
+        "talpco-weakword": 0.9196750902527075,
+        "contrast-v4": 0.7633689839572193,
+        "syntheticNER": 0.7494145199063232,
+        "tatoeba": 0.9359139784946237,
+        "wiki": 0.8605996843766439,
+        "authored-v3": 0.9143661531242668,
+        "authored-v2": 0.8749027237354086
+      }
+    },
+    {
+      "threshold": -0.6,
+      "priorWeight": 0.25,
+      "lexWeight": 1,
+      "f1": 0.8722296577567787,
+      "by": {
+        "dual-original": 0.9605770843818151,
+        "talpco-weakword": 0.9156517816869644,
+        "contrast-v4": 0.7652173913043478,
+        "syntheticNER": 0.7414684591520165,
+        "tatoeba": 0.9363714531384351,
+        "wiki": 0.8726415094339622,
+        "authored-v3": 0.9119600031247559,
+        "authored-v2": 0.8739495798319328
+      }
+    },
+    {
+      "threshold": -0.3,
+      "priorWeight": 0.5,
+      "lexWeight": 0,
+      "f1": 0.8699296544307478,
+      "by": {
+        "dual-original": 0.9605638529954691,
+        "talpco-weakword": 0.9183581416328371,
+        "contrast-v4": 0.7633689839572193,
+        "syntheticNER": 0.7458419958419958,
+        "tatoeba": 0.9333906317146541,
+        "wiki": 0.8566937385381189,
+        "authored-v3": 0.9125712946323932,
+        "authored-v2": 0.8686485961332945
+      }
+    },
+    {
+      "threshold": 0,
+      "priorWeight": 0.5,
+      "lexWeight": 0.5,
+      "f1": 0.8694351840533814,
+      "by": {
+        "dual-original": 0.957921207041073,
+        "talpco-weakword": 0.9183581416328371,
+        "contrast-v4": 0.7633689839572193,
+        "syntheticNER": 0.7420274824993518,
+        "tatoeba": 0.9347079037800687,
+        "wiki": 0.8583780951133237,
+        "authored-v3": 0.9104535873214147,
+        "authored-v2": 0.8702660710817635
+      }
+    },
+    {
+      "threshold": 0.3,
+      "priorWeight": 0.5,
+      "lexWeight": 1,
+      "f1": 0.8688555585748057,
+      "by": {
+        "dual-original": 0.957921207041073,
+        "talpco-weakword": 0.9196750902527075,
+        "contrast-v4": 0.7633689839572193,
+        "syntheticNER": 0.7382307294361097,
+        "tatoeba": 0.9343065693430657,
+        "wiki": 0.8604742565177519,
+        "authored-v3": 0.9079563182527302,
+        "authored-v2": 0.8689113137977877
+      }
+    },
+    {
+      "threshold": -0.3,
+      "priorWeight": 0.5,
+      "lexWeight": 0.5,
+      "f1": 0.8660785722331537,
+      "by": {
+        "dual-original": 0.9564343163538874,
+        "talpco-weakword": 0.9185051778478163,
+        "contrast-v4": 0.7633689839572193,
+        "syntheticNER": 0.7313932526397116,
+        "tatoeba": 0.9326469326469327,
+        "wiki": 0.857926351527814,
+        "authored-v3": 0.9038236897437895,
+        "authored-v2": 0.8645298731480585
+      }
+    },
+    {
+      "threshold": -0.6,
+      "priorWeight": 0.5,
+      "lexWeight": 0,
+      "f1": 0.865707963286511,
+      "by": {
+        "dual-original": 0.959409594095941,
+        "talpco-weakword": 0.9140027014858172,
+        "contrast-v4": 0.7633689839572193,
+        "syntheticNER": 0.7329032258064516,
+        "tatoeba": 0.9331619537275064,
+        "wiki": 0.8531942633637549,
+        "authored-v3": 0.9054075112981144,
+        "authored-v2": 0.8642154725572834
+      }
+    },
+    {
+      "threshold": 0,
+      "priorWeight": 0.5,
+      "lexWeight": 1,
+      "f1": 0.8654804166165463,
+      "by": {
+        "dual-original": 0.9523172159946461,
+        "talpco-weakword": 0.9198198198198199,
+        "contrast-v4": 0.7633689839572193,
+        "syntheticNER": 0.7264781491002571,
+        "tatoeba": 0.9343629343629344,
+        "wiki": 0.8616951808802403,
+        "authored-v3": 0.9015640806162944,
+        "authored-v2": 0.8642369682009583
+      }
+    },
+    {
+      "threshold": -0.6,
+      "priorWeight": 0.5,
+      "lexWeight": 0.5,
+      "f1": 0.8623885131704607,
+      "by": {
+        "dual-original": 0.949690790573291,
+        "talpco-weakword": 0.9172661870503597,
+        "contrast-v4": 0.7633689839572193,
+        "syntheticNER": 0.725918314924223,
+        "tatoeba": 0.9332763045337895,
+        "wiki": 0.8570313516326266,
+        "authored-v3": 0.8938547486033519,
+        "authored-v2": 0.8587014240888245
+      }
+    },
+    {
+      "threshold": -0.3,
+      "priorWeight": 0.5,
+      "lexWeight": 1,
+      "f1": 0.8623123917351525,
+      "by": {
+        "dual-original": 0.9468937875751503,
+        "talpco-weakword": 0.9198919891989199,
+        "contrast-v4": 0.7633689839572193,
+        "syntheticNER": 0.7227494229289562,
+        "tatoeba": 0.9345314505776636,
+        "wiki": 0.859263116781669,
+        "authored-v3": 0.8911105944354026,
+        "authored-v2": 0.860689788426239
+      }
+    },
+    {
+      "threshold": -0.6,
+      "priorWeight": 0.5,
+      "lexWeight": 1,
+      "f1": 0.8576319912802258,
+      "by": {
+        "dual-original": 0.942804735701184,
+        "talpco-weakword": 0.9186516853932585,
+        "contrast-v4": 0.7633689839572193,
+        "syntheticNER": 0.710828025477707,
+        "tatoeba": 0.9345874305258658,
+        "wiki": 0.8552904564315352,
+        "authored-v3": 0.8809817845013893,
+        "authored-v2": 0.8545428282536472
+      }
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# V41 independent decoder-only no-V3 ablation
+Same frozen V36 ensemble logits with V39 WASM kernels, remove V3 lattice scoring, retain legal char cuts, optional independent corpus span sketch and lexical Bloom, simple DP. 84 independent full-dev grids, selected f1 .9080914658975499 vs V36 .9157278025337804. No independent-dev gain; not promoted or officially scored. User asks no accuracy regression and speed.
