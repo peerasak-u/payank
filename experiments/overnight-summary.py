@@ -31,7 +31,9 @@ history=[
 ('V32 prior-scale grid','wordseg-v32/work','Full-text',''),
 ('V33 multi-scale context','wordseg-v33/work','Thai-run',''),
 ('V34 threshold extension','wordseg-v34/work','Full-text',''),
-('V35 small-seed diversity','wordseg-v35/hybrid','Full-text','')]
+('V35 small-seed diversity','wordseg-v35/hybrid','Full-text',''),
+('V36 floppy ensemble','wordseg-v36/work','Full-text','models/results-benchmark.json'),
+('V37 expected word F1','wordseg-v37/work','Full-text','models/results-benchmark.json')]
 rows=[];body=[]
 for name,folder,metric,result in history:
  p=R/folder;f=p/'models/frozen.json'
@@ -52,15 +54,16 @@ for name,folder,metric,result in history:
   if s and isinstance(s,dict) and 'avg_word_f1' in s:official=f"{s['avg_word_f1']:.2f}%";bf=f"{s['avg_boundary_f1']:.2f}%"
   else:official='score format check';s=None
  if name.startswith('V20') and dev<=.9025810577030038:official='not promoted'
+ if name.startswith('V37') and not s:official='not scored; V36 passed'
  rows.append((name,metric,f"{dev*100:.5f}%",f"{raw:,}",auditstatus,official,bf))
- if s and auditstatus=='0 overlap' and raw<=1000000:body.append((name,raw,s['avg_word_f1'],s['avg_word_f1_unrounded'],s['avg_boundary_f1']))
+ if s and auditstatus=='0 overlap' and raw<=(1440000 if name.startswith(('V36','V37')) else 1000000):body.append((name,raw,s['avg_word_f1'],s['avg_word_f1_unrounded'],s['avg_boundary_f1']))
 print('# Overnight Thai word segmentation experiment record\n')
-print('Target: >80.00% official OpenThai2.0 WordSeg seven-set macro Word F1, standalone raw runtime ≤1,000,000 bytes. 85% stretch. Selection and tuning solely independent dev, official evaluation after freeze; exact JS replay, pinned benchmark 08fb0d91d870da6ed3acb7bf2a5f676e88697ea0.\n')
+print('Original target: >80.00% official OpenThai2.0 WordSeg seven-set macro Word F1, standalone raw runtime ≤1,000,000 bytes. 85% stretch. At 07:13 ICT user explicitly raised raw limit to floppy disk size; V36 uses conservative 1,440,000 raw byte cap. Historical 1 MB and expanded floppy results are separate. Selection and tuning solely independent dev, official evaluation after freeze; exact JS replay, pinned benchmark 08fb0d91d870da6ed3acb7bf2a5f676e88697ea0.\n')
 print('Original V5/V6/V7 rejected without official scoring after one exact normalized overlapping TUD row in independent wiki-new source. Entire source removed (49,983 train / 999 dev rows); all clean reruns audited separately. Zero exact normalized overlap is not a guarantee of no semantic/near duplication.\n')
 print('| Experiment | Dev metric | Independent dev F1 | Raw bytes | Exact overlap audit | Official Word F1 | Boundary F1 |\n|---|---|---:|---:|---|---:|---:|')
 for row in rows:print('| '+' | '.join(row)+' |')
 print('\nV5 nolex fixed control: 78.43% official, 863,513 bytes; not an official-score-selected configuration. V15 and V27 mixed precision: no independent full-text dev improvement, no promoted runtime or official score.\n')
 if body:
- best=max(body,key=lambda z:z[3]);print(f'Highest verified descriptive official result so far: {best[0]}, {best[2]:.2f}% (unrounded {best[3]:.10f}%), {best[1]:,} raw bytes, Boundary F1 {best[4]:.2f}%. This is a descriptive report, not retroactive official-score-based calibration.\n')
-print('The official scorer displays 80.00% for V31, but the unrounded macro Word F1 is 79.99910540899866%; the strict >80.00% criterion is NOT met. No claim of 85%.\n')
+ best=max(body,key=lambda z:z[3]);original=max((z for z in body if z[1]<=1000000),key=lambda z:z[3]);print(f'Highest verified original ≤1 MB result: {original[0]}, {original[2]:.2f}% (unrounded {original[3]:.10f}%), {original[1]:,} raw bytes; Boundary {original[4]:.2f}%. Highest verified expanded-cap result so far: {best[0]}, {best[2]:.2f}% (unrounded {best[3]:.10f}%), {best[1]:,} raw bytes, Boundary {best[4]:.2f}%. Descriptive results, not retroactive official-score-based calibration.\n')
+print('Under original 1 MB cap, V31 official displays 80.00% but unrounded macro Word F1 is 79.99910540899866%; strict >80.00% did not pass. V31-equivalent-fast is engineering-only (983,084 raw bytes, identical all 2,741 independent dev tokenizations and all seven official prediction digests, exact same score). Expanded floppy-disk cap passed: V36 80.14882598548589% unrounded, official display 80.15%, 90.23% Boundary F1, 1,396,843 raw bytes, zero exact normalized overlap, all 40,073 official examples actual standalone JS. 85% stretch was not achieved. V37 expected-Word-F1 decoder is a prepared independent-dev/audit-only alternative, deliberately not officially scored once V36 passed.\n')
 print('Thai-run dev and full-text dev measure different scopes; do not compare these percentages directly. Official score uses all non-whitespace spans. Detailed artifact manifests, hashes, aggregate official results and audit proofs are in the corresponding experiment artifacts folders. No official test rows, per-set errors, predictions or training labels are committed.\n')

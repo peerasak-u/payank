@@ -1,6 +1,6 @@
 # Overnight Thai word segmentation experiment record
 
-Target: >80.00% official OpenThai2.0 WordSeg seven-set macro Word F1, standalone raw runtime ≤1,000,000 bytes. 85% stretch. Selection and tuning solely independent dev, official evaluation after freeze; exact JS replay, pinned benchmark 08fb0d91d870da6ed3acb7bf2a5f676e88697ea0.
+Original target: >80.00% official OpenThai2.0 WordSeg seven-set macro Word F1, standalone raw runtime ≤1,000,000 bytes. 85% stretch. At 07:13 ICT user explicitly raised raw limit to floppy disk size; V36 uses conservative 1,440,000 raw byte cap. Historical 1 MB and expanded floppy results are separate. Selection and tuning solely independent dev, official evaluation after freeze; exact JS replay, pinned benchmark 08fb0d91d870da6ed3acb7bf2a5f676e88697ea0.
 
 Original V5/V6/V7 rejected without official scoring after one exact normalized overlapping TUD row in independent wiki-new source. Entire source removed (49,983 train / 999 dev rows); all clean reruns audited separately. Zero exact normalized overlap is not a guarantee of no semantic/near duplication.
 
@@ -35,12 +35,14 @@ Original V5/V6/V7 rejected without official scoring after one exact normalized o
 | V33 multi-scale context | Thai-run | 90.25416% | 919,564 | not run | not promoted | — |
 | V34 threshold extension | Full-text | 91.43277% | — | not run | not promoted | — |
 | V35 small-seed diversity | Full-text | 91.43277% | — | not run | not promoted | — |
+| V36 floppy ensemble | Full-text | 91.57278% | 1,396,843 | 0 overlap | 80.15% | 90.23% |
+| V37 expected word F1 | Full-text | 91.60241% | 1,398,980 | 0 overlap | not scored; V36 passed | — |
 
 V5 nolex fixed control: 78.43% official, 863,513 bytes; not an official-score-selected configuration. V15 and V27 mixed precision: no independent full-text dev improvement, no promoted runtime or official score.
 
-Highest verified descriptive official result so far: V31 local interpolation, 80.00% (unrounded 79.9991054090%), 982,665 raw bytes, Boundary F1 90.16%. This is a descriptive report, not retroactive official-score-based calibration.
+Highest verified original ≤1 MB result: V31 local interpolation, 80.00% (unrounded 79.9991054090%), 982,665 raw bytes; Boundary 90.16%. Highest verified expanded-cap result so far: V36 floppy ensemble, 80.15% (unrounded 80.1488259855%), 1,396,843 raw bytes, Boundary 90.23%. Descriptive results, not retroactive official-score-based calibration.
 
-The official scorer displays 80.00% for V31, but the unrounded macro Word F1 is 79.99910540899866%; the strict >80.00% criterion is NOT met. No claim of 85%.
+Under original 1 MB cap, V31 official displays 80.00% but unrounded macro Word F1 is 79.99910540899866%; strict >80.00% did not pass. V31-equivalent-fast is engineering-only (983,084 raw bytes, identical all 2,741 independent dev tokenizations and all seven official prediction digests, exact same score). Expanded floppy-disk cap passed: V36 80.14882598548589% unrounded, official display 80.15%, 90.23% Boundary F1, 1,396,843 raw bytes, zero exact normalized overlap, all 40,073 official examples actual standalone JS. 85% stretch was not achieved. V37 expected-Word-F1 decoder is a prepared independent-dev/audit-only alternative, deliberately not officially scored once V36 passed.
 
 Thai-run dev and full-text dev measure different scopes; do not compare these percentages directly. Official score uses all non-whitespace spans. Detailed artifact manifests, hashes, aggregate official results and audit proofs are in the corresponding experiment artifacts folders. No official test rows, per-set errors, predictions or training labels are committed.
 
