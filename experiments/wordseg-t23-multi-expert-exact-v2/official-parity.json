@@ -1,0 +1,15 @@
+{
+  "exactAllSevenSets": true,
+  "rows": 40073,
+  "parent": "arena-t23-soft-experts",
+  "parentOfficialAggregate": {
+    "wordF1Unrounded": 80.67887194903837,
+    "boundaryF1Unrounded": 90.65218201647248,
+    "lines": 40073,
+    "sets": 7,
+    "rawBytes": 1227186,
+    "actualStandaloneJS": true,
+    "auditZero": true
+  },
+  "note": "Pure runtime engineering exact parity; no benchmark-driven tuning."
+}
