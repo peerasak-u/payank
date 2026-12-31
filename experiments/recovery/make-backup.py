@@ -1,11 +1,11 @@
 """Create private recovery archive of verified immutable checkpoints only. No corpus or official test data."""
 import pathlib,json,tarfile,io,hashlib,os
 root=pathlib.Path(__file__).parent;items=[];meta={}
-for name in ('s3','t1','s4','s5'):
+for name in ('s3','t1','s4','s5','s6'):
  p=root/name/'models';info=p/'checkpoint-info.json'
  if not info.is_file():continue
- raw=info.read_bytes();d=json.loads(raw);f=p/d['filename'];b=f.read_bytes();assert hashlib.sha256(b).hexdigest()==d['sha256'],name
- items.append((name+'/models/checkpoint.pt',b));items.append((name+'/models/'+d['filename'],b)) if False else None;items.append((name+'/models/checkpoint-info.json',raw));meta[name]={'epoch':d['epoch'],'best':d['best'],'sha256':d['sha256'],'fingerprint':d['fingerprint']}
+ raw=info.read_bytes();d=json.loads(raw);f=p/d['filename'];f=f if f.is_file() else p/'checkpoint.pt';b=f.read_bytes();assert hashlib.sha256(b).hexdigest()==d['sha256'],name
+ items.append((name+'/models/checkpoint.pt',b));items.append((name+'/models/checkpoint-info.json',raw));meta[name]={'epoch':d['epoch'],'best':d['best'],'sha256':d['sha256'],'fingerprint':d['fingerprint']}
 assert items,'No complete epoch to back up'
 out=root/'Payank-training-checkpoint.tar.gz';tmp=out.with_suffix('.tmp');manifest=json.dumps({'schema':1,'checkpoints':meta},indent=2).encode();items.append(('backup-manifest.json',manifest))
 with tarfile.open(tmp,'w:gz',compresslevel=1) as t:

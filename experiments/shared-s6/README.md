@@ -1,0 +1,3 @@
+# Predeclared dual-context local head
+
+S6 uses same independent S4 train data/seed and T1 train-only soft targets. Keep syllable-rate context; add a distinct position-independent character trigram embedding and contextual bilinear branch per legal character offset alongside position-relative fivegram. 1,048,447 neural parameters, estimated 1.324 MB raw standalone with optional span prior, cap must be measured at freeze. Finite actual JS logit and PyTorch backprop smoke passed. Train only after S4/S5 training so resources remain available; no access to official examples, labels or per-set errors. Full independent dev selects decoder and freeze before audit. Do not claim result until exact official inference.
