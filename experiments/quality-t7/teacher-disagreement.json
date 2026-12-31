@@ -1,0 +1,102 @@
+{
+  "sources": {
+    "dual-original": {
+      "active": 136,
+      "weightedActive": 204.0,
+      "signDisagree": 0,
+      "strongDisagree": 0,
+      "weightedStrongDisagree": 0.0,
+      "strongFraction": 0.0
+    },
+    "talpco-weakword": {
+      "active": 22425,
+      "weightedActive": 12817.799999999997,
+      "signDisagree": 22,
+      "strongDisagree": 1,
+      "weightedStrongDisagree": 1.4,
+      "strongFraction": 4.459308807134894e-05
+    },
+    "syntheticNER": {
+      "active": 144362,
+      "weightedActive": 122902.04999999871,
+      "signDisagree": 2976,
+      "strongDisagree": 1300,
+      "weightedStrongDisagree": 1105.6500000000096,
+      "strongFraction": 0.009005139856749006
+    },
+    "tatoeba": {
+      "active": 60777,
+      "weightedActive": 42976.200000000084,
+      "signDisagree": 103,
+      "strongDisagree": 17,
+      "weightedStrongDisagree": 13.999999999999996,
+      "strongFraction": 0.0002797110749132073
+    },
+    "wiki": {
+      "active": 1096203,
+      "weightedActive": 742516.2500000269,
+      "signDisagree": 11220,
+      "strongDisagree": 4641,
+      "weightedStrongDisagree": 3142.25000000018,
+      "strongFraction": 0.0042337048886018375
+    },
+    "authored-v3": {
+      "active": 145,
+      "weightedActive": 217.5,
+      "signDisagree": 0,
+      "strongDisagree": 0,
+      "weightedStrongDisagree": 0.0,
+      "strongFraction": 0.0
+    },
+    "authored-v2": {
+      "active": 99,
+      "weightedActive": 148.5,
+      "signDisagree": 0,
+      "strongDisagree": 0,
+      "weightedStrongDisagree": 0.0,
+      "strongFraction": 0.0
+    },
+    "authored-multiregister-v8": {
+      "active": 51246,
+      "weightedActive": 25623.0,
+      "signDisagree": 1,
+      "strongDisagree": 0,
+      "weightedStrongDisagree": 0.0,
+      "strongFraction": 0.0
+    },
+    "authored-contrast-v8": {
+      "active": 500,
+      "weightedActive": 623.4,
+      "signDisagree": 2,
+      "strongDisagree": 0,
+      "weightedStrongDisagree": 0.0,
+      "strongFraction": 0.0
+    },
+    "authored-t4-curated": {
+      "active": 3470,
+      "weightedActive": 5551.999999999999,
+      "signDisagree": 0,
+      "strongDisagree": 0,
+      "weightedStrongDisagree": 0.0,
+      "strongFraction": 0.0
+    },
+    "authored-t5-curated": {
+      "active": 6334,
+      "weightedActive": 19002.0,
+      "signDisagree": 0,
+      "strongDisagree": 0,
+      "weightedStrongDisagree": 0.0,
+      "strongFraction": 0.0
+    }
+  },
+  "total": {
+    "active": 1385697,
+    "weightedActive": 972582.7000000257,
+    "signDisagree": 14324,
+    "strongDisagree": 5959,
+    "weightedStrongDisagree": 4263.30000000019,
+    "strongFraction": 0.0043003629220529456,
+    "weightedStrongFraction": 0.004383483276023805
+  },
+  "note": "Old independently trained T1 targets with repaired positions replaced. Strong disagreement is uncertainty, not proof either teacher or hard labels correct. No benchmark data."
+}
