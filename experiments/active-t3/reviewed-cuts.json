@@ -1,0 +1,1046 @@
+[
+  {
+    "id": 2038,
+    "source": "talpco-weakword",
+    "runKey": "95b2b2ec546def795f235f38d13cb4f2f7290206f18fb4531a3298b630812c77",
+    "sourceRowSha": "c9039cbbe0e5e6b0f2931c49221a1274af3d633e4972ffcec88ee1915c08b973",
+    "runStart": 0,
+    "runEnd": 27,
+    "cuts": [
+      2,
+      6,
+      8,
+      15,
+      23,
+      27
+    ]
+  },
+  {
+    "id": 2072,
+    "source": "talpco-weakword",
+    "runKey": "c4489ef5808dc72d456829d8d0bfc55a57d366510706363c4ca4f3211ddd7992",
+    "sourceRowSha": "5ded591fd35a3fff8ed489cc9a86d37d5e30be3ae73b2be573292e64ca4db650",
+    "runStart": 0,
+    "runEnd": 45,
+    "cuts": [
+      5,
+      9,
+      12,
+      24,
+      27,
+      30,
+      33,
+      41,
+      45
+    ]
+  },
+  {
+    "id": 2080,
+    "source": "talpco-weakword",
+    "runKey": "4e48ea42af069b46c840c4ee38de7e375cb3012ea449e73aab617cfdd218f0c8",
+    "sourceRowSha": "34f85038f135630ee95b741ce53d6895cb1842fa08058505ca82e558a67d4c23",
+    "runStart": 0,
+    "runEnd": 48,
+    "cuts": [
+      4,
+      14,
+      17,
+      20,
+      27,
+      34,
+      37,
+      44,
+      48
+    ]
+  },
+  {
+    "id": 2236,
+    "source": "talpco-weakword",
+    "runKey": "093b0d19fac418a08fbc8c962a2e888946e7af28961846991f0deaf15243628d",
+    "sourceRowSha": "762700e2b82fe51cc3f79f752d51f6bb8d77182cf972f57d8b98fcd20d75cd7b",
+    "runStart": 0,
+    "runEnd": 24,
+    "cuts": [
+      4,
+      8,
+      10,
+      13,
+      15,
+      18,
+      20,
+      24
+    ]
+  },
+  {
+    "id": 2273,
+    "source": "talpco-weakword",
+    "runKey": "06f29ba9a271611a2ae828d97b27f44ed914bd25e84538043d898c36b1364612",
+    "sourceRowSha": "6325c3e6134f6357d4c7c6e8bee90f4a1b281a8816a427324fe20d1927d547be",
+    "runStart": 0,
+    "runEnd": 26,
+    "cuts": [
+      6,
+      10,
+      13,
+      19,
+      26
+    ]
+  },
+  {
+    "id": 2334,
+    "source": "talpco-weakword",
+    "runKey": "22758434040ecfdc2e23a5decd0c4cbb07f52decb105be77e1b27f96e278a2da",
+    "sourceRowSha": "4ee26768aa2252064470e0aa7b6e046c451086e7367a8c8e78d7bbb543bcdb1a",
+    "runStart": 0,
+    "runEnd": 36,
+    "cuts": [
+      2,
+      5,
+      10,
+      15,
+      18,
+      21,
+      24,
+      32,
+      36
+    ]
+  },
+  {
+    "id": 2342,
+    "source": "talpco-weakword",
+    "runKey": "4d57240e0018dd59e2fd52465b1e762b838d40de629e6606c621b739c074cba1",
+    "sourceRowSha": "28c4ed76798dcf5075223797c3ccec0f10f7815b199923cb2ac4ea7d6b8a1f15",
+    "runStart": 0,
+    "runEnd": 24,
+    "cuts": [
+      3,
+      10,
+      14,
+      18,
+      20,
+      24
+    ]
+  },
+  {
+    "id": 2370,
+    "source": "talpco-weakword",
+    "runKey": "3f48a63c6c43084f163a33331d08368b9c3dfe2b962c31f472d87b7ca6c803e5",
+    "sourceRowSha": "ef644023d183cd0d2bc7a34b5d3932e3be9ff2e074ef0a6fda950033ab1793c9",
+    "runStart": 0,
+    "runEnd": 52,
+    "cuts": [
+      3,
+      9,
+      12,
+      15,
+      23,
+      27,
+      31,
+      35,
+      37,
+      42,
+      45,
+      48,
+      52
+    ]
+  },
+  {
+    "id": 2584,
+    "source": "talpco-weakword",
+    "runKey": "edeff365835acdb0226109636023816ed917a33cef611f63cb325bfb5c26d993",
+    "sourceRowSha": "e9a44060b62aca22acdd042ea605839bcd1c52b988b01ae4ba3d42d060eeb11d",
+    "runStart": 0,
+    "runEnd": 40,
+    "cuts": [
+      3,
+      10,
+      15,
+      18,
+      22,
+      25,
+      28,
+      36,
+      40
+    ]
+  },
+  {
+    "id": 2593,
+    "source": "talpco-weakword",
+    "runKey": "ca83dffb75d728410740a75eff020038302f9b6897c7c4ea8447b7b993f597c2",
+    "sourceRowSha": "2ead64885deb95cf61884e38786bf289d80f954df3aaed7f2dfadf4b166c33ee",
+    "runStart": 0,
+    "runEnd": 53,
+    "cuts": [
+      3,
+      11,
+      16,
+      20,
+      23,
+      26,
+      34,
+      37,
+      42,
+      45,
+      49,
+      53
+    ]
+  },
+  {
+    "id": 3021,
+    "source": "talpco-weakword",
+    "runKey": "31ad2588a16a826170ab82bbf45d1bfc966dd891692856505469b811e6fb0459",
+    "sourceRowSha": "0fc6ebf8a78f7799b61d124a5296882fcf26c9da7c73f9f0908a47b3e60cb8fa",
+    "runStart": 0,
+    "runEnd": 54,
+    "cuts": [
+      6,
+      10,
+      13,
+      17,
+      20,
+      26,
+      29,
+      40,
+      47,
+      51,
+      54
+    ]
+  },
+  {
+    "id": 3030,
+    "source": "talpco-weakword",
+    "runKey": "b78a05701e9f346715d336c0d9af761dc1266f57d674a9e08fdbb269c2060378",
+    "sourceRowSha": "8a4291ed725f2a7ae66d12b5a67b50981524602e260e2ab5bb011972b27f1e9e",
+    "runStart": 0,
+    "runEnd": 32,
+    "cuts": [
+      3,
+      9,
+      14,
+      17,
+      25,
+      29,
+      32
+    ]
+  },
+  {
+    "id": 3204,
+    "source": "talpco-weakword",
+    "runKey": "3bc9a97d08ca1f227a4ae4209644467c9ed16e0be4b273d740b115a2fea2f38e",
+    "sourceRowSha": "7d724c053fb75521604353096c2a9d17db5f29ac997e6691e83b078067c95522",
+    "runStart": 0,
+    "runEnd": 31,
+    "cuts": [
+      5,
+      7,
+      18,
+      20,
+      22,
+      25,
+      28,
+      31
+    ]
+  },
+  {
+    "id": 3220,
+    "source": "talpco-weakword",
+    "runKey": "2b4a5525248239d845c1c09b29d1e230ba53383607ab021720cdeb24ab488b98",
+    "sourceRowSha": "c6c19320b16978fc695b7660f11e932079d7783beeaa38718cf9802d404eb4c8",
+    "runStart": 0,
+    "runEnd": 44,
+    "cuts": [
+      7,
+      10,
+      13,
+      21,
+      24,
+      32,
+      41,
+      44
+    ]
+  },
+  {
+    "id": 3319,
+    "source": "talpco-weakword",
+    "runKey": "5730d147a4864feaaeaf7662ea2c05c14580aaf9bce7cd451363080f19b5922a",
+    "sourceRowSha": "4315bd89725a4bb8b459ee103d24923aac920ae49f8cd84f4aa0744c0d6deace",
+    "runStart": 0,
+    "runEnd": 22,
+    "cuts": [
+      6,
+      9,
+      12,
+      18,
+      22
+    ]
+  },
+  {
+    "id": 15544,
+    "source": "tatoeba",
+    "runKey": "75e530da1ea2f71dcca9c750c90e20cf70a554777cf4914df2747b53b4b8493f",
+    "sourceRowSha": "de63f4601b6b870a88c1218fb1080b1cdf90dbdd176cf4efecfa3b45a711ae74",
+    "runStart": 0,
+    "runEnd": 31,
+    "cuts": [
+      9,
+      13,
+      24,
+      31
+    ]
+  },
+  {
+    "id": 15755,
+    "source": "tatoeba",
+    "runKey": "f927c64bad84a20f393b79d8536e7e0c56dd4f82258cff455db05c4e81fced9a",
+    "sourceRowSha": "590ba5fb170e648dd6c831cf6650e13926c981623326889e67be9cf23bdf93a2",
+    "runStart": 0,
+    "runEnd": 32,
+    "cuts": [
+      3,
+      9,
+      18,
+      27,
+      30,
+      32
+    ]
+  },
+  {
+    "id": 15880,
+    "source": "tatoeba",
+    "runKey": "6aebf258af0cf84e0fc94636ae839742f6560617c525065ecbe9a4764c1c55a4",
+    "sourceRowSha": "da4fbc4e15606c9d20357a07005cf7d0ff9a28c023a68ba29bdaacd2ed85fe4e",
+    "runStart": 0,
+    "runEnd": 45,
+    "cuts": [
+      3,
+      10,
+      17,
+      20,
+      25,
+      29,
+      35,
+      39,
+      45
+    ]
+  },
+  {
+    "id": 16092,
+    "source": "tatoeba",
+    "runKey": "0c4319832ae3a2a973b154bf3a9a01b211a955130b8d8b84225df53960188726",
+    "sourceRowSha": "d0dd94c64857adefaac4016d0fa1efcd1d3bb7fb1af7683c6ff18cdec9f2a42c",
+    "runStart": 0,
+    "runEnd": 31,
+    "cuts": [
+      2,
+      5,
+      11,
+      14,
+      16,
+      19,
+      22,
+      27,
+      31
+    ]
+  },
+  {
+    "id": 16445,
+    "source": "tatoeba",
+    "runKey": "d3510cdaeb46ef5a436b53cc6b2c849eaa625bb9af37fd6dbb01c5250a7a9c38",
+    "sourceRowSha": "ca2fc19a232f1f6fe02ffa77ee3140424a795515ed046845679f375fc0fdcd2a",
+    "runStart": 0,
+    "runEnd": 39,
+    "cuts": [
+      8,
+      11,
+      15,
+      18,
+      22,
+      25,
+      33,
+      39
+    ]
+  },
+  {
+    "id": 16465,
+    "source": "tatoeba",
+    "runKey": "a3712eae51296b7cfdeaf344ac58deedb199c2d325e146f48a6f3f03a50ca24e",
+    "sourceRowSha": "3263258750d7a6ccb519437599dd3fed35e4e1c1a370ad9317ba37184dfac238",
+    "runStart": 0,
+    "runEnd": 36,
+    "cuts": [
+      3,
+      11,
+      14,
+      16,
+      23,
+      29,
+      36
+    ]
+  },
+  {
+    "id": 16570,
+    "source": "tatoeba",
+    "runKey": "f2a975c1c6b6e62f062efd9359da07c8feb9f53d5c9171d431aec1e365b4a694",
+    "sourceRowSha": "2732737bd163505ebf051374475ad8817f2c1aef91c10ab1fd50448f0498ddcc",
+    "runStart": 0,
+    "runEnd": 18,
+    "cuts": [
+      4,
+      8,
+      12,
+      18
+    ]
+  },
+  {
+    "id": 16660,
+    "source": "tatoeba",
+    "runKey": "0b88531f9f1f7e5898782a56e4f2a46d1362720ca5e0be08e3b676386486522c",
+    "sourceRowSha": "c7ae21a9edd8d17cc7cac809d06495763424edf9d4bf8ffd51d6a3be686b0a74",
+    "runStart": 0,
+    "runEnd": 20,
+    "cuts": [
+      2,
+      12,
+      14,
+      20
+    ]
+  },
+  {
+    "id": 16838,
+    "source": "tatoeba",
+    "runKey": "f34772a25bcfa76c75e58e4770fb28d2f18355612604f4cb614d51c39a3a45a4",
+    "sourceRowSha": "25a1d659a892a3513488a5af9c2310337c460162f685eb4e00a5a6d0ea14a43c",
+    "runStart": 0,
+    "runEnd": 34,
+    "cuts": [
+      3,
+      7,
+      9,
+      13,
+      16,
+      27,
+      34
+    ]
+  },
+  {
+    "id": 17224,
+    "source": "tatoeba",
+    "runKey": "d7be580914b29bf0a9728d271e2d4a9bb5c4fdbbfff0db5332ced3628c434c63",
+    "sourceRowSha": "be495fcbcb7207c3d820c7047e4783afd3c2a5e4d88507ebaba8dc401616f032",
+    "runStart": 0,
+    "runEnd": 21,
+    "cuts": [
+      2,
+      5,
+      8,
+      10,
+      13,
+      18,
+      21
+    ]
+  },
+  {
+    "id": 17361,
+    "source": "tatoeba",
+    "runKey": "e53269d96729ebfdcc61ef623162cdeb70f265b1a1d9022a2f487c893e515669",
+    "sourceRowSha": "482a8bf0059f0f9bb397e80bac443623ed848e3df19bf8674471ce920cd0bee2",
+    "runStart": 0,
+    "runEnd": 18,
+    "cuts": [
+      7,
+      10,
+      14,
+      18
+    ]
+  },
+  {
+    "id": 17367,
+    "source": "tatoeba",
+    "runKey": "3deadae0485c5e39e3804b4c9a5f37925a1105f6143bd6757948bf6f258f76b8",
+    "sourceRowSha": "d58b8e5a7ac529408760e8764cff36cc6cd816274338aedce023e9cb3aa26629",
+    "runStart": 0,
+    "runEnd": 29,
+    "cuts": [
+      6,
+      8,
+      17,
+      20,
+      29
+    ]
+  },
+  {
+    "id": 17395,
+    "source": "tatoeba",
+    "runKey": "db8265c1f17b6923c4117ac52e97695dc29652aeff0a2a0a4301fe4892fff9b9",
+    "sourceRowSha": "9ef4989c94d454e1cf10d76336b0de203bedfc3348f527ea738f656d208d18b5",
+    "runStart": 0,
+    "runEnd": 26,
+    "cuts": [
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      26
+    ]
+  },
+  {
+    "id": 18077,
+    "source": "tatoeba",
+    "runKey": "f05142d0c876d4390a91cf87b3fe11edb6b39e0afd37a093e7cea78350c91bff",
+    "sourceRowSha": "f6228254302d27d57c07ff38afa289c876034198dba96e5290252a402d41a85c",
+    "runStart": 0,
+    "runEnd": 24,
+    "cuts": [
+      3,
+      5,
+      8,
+      15,
+      24
+    ]
+  },
+  {
+    "id": 18113,
+    "source": "tatoeba",
+    "runKey": "65a523a8d224e66a19121052dc1c05361ac4e1dca46e4fdfe85c328f805e0ba6",
+    "sourceRowSha": "2672ae7da9acfa9c297644695fd8f14d12df78e056571ee741fdc489400c8c27",
+    "runStart": 0,
+    "runEnd": 39,
+    "cuts": [
+      3,
+      8,
+      12,
+      15,
+      18,
+      21,
+      23,
+      30,
+      33,
+      36,
+      39
+    ]
+  },
+  {
+    "id": 18241,
+    "source": "tatoeba",
+    "runKey": "b9f68abd0d823f6e3ceaee544bcaea67f773df401690800028d3ec9118ffcbb0",
+    "sourceRowSha": "ad5149fc43f207ba22181953e45b508308b19b6bdc007b64384d87421a0b53dd",
+    "runStart": 0,
+    "runEnd": 26,
+    "cuts": [
+      4,
+      8,
+      12,
+      14,
+      16,
+      23,
+      26
+    ]
+  },
+  {
+    "id": 18441,
+    "source": "tatoeba",
+    "runKey": "a1883d1605541b0330910ed0d6879ae256d0ac91e620e82b5bd8bd3e9aca6db9",
+    "sourceRowSha": "6e5a29f3805ef810e56380d9642cfe7d1f26ffd9b0d95243e44fe63a85d3fcb5",
+    "runStart": 0,
+    "runEnd": 36,
+    "cuts": [
+      4,
+      7,
+      10,
+      13,
+      15,
+      18,
+      21,
+      24,
+      28,
+      30,
+      32,
+      36
+    ]
+  },
+  {
+    "id": 18543,
+    "source": "tatoeba",
+    "runKey": "ae6bdc808d869a950cda39d3637dd4f9a9927ac5348df481bdef5ecde6da3dee",
+    "sourceRowSha": "74144b9c07ffeea6a6b9d94f8a58958b57793a979e6924209a2190fc1f1a1534",
+    "runStart": 0,
+    "runEnd": 21,
+    "cuts": [
+      3,
+      6,
+      8,
+      14,
+      21
+    ]
+  },
+  {
+    "id": 18779,
+    "source": "tatoeba",
+    "runKey": "9a6e7ab895324ea384d4cc91436f1a07246190dd1722239e6821b9a640d6fdc1",
+    "sourceRowSha": "e8951193be823becff008e26f78f8f2f35083e41b5b4e1994ac3c3d9cd5392e6",
+    "runStart": 0,
+    "runEnd": 19,
+    "cuts": [
+      3,
+      8,
+      11,
+      16,
+      19
+    ]
+  },
+  {
+    "id": 18920,
+    "source": "tatoeba",
+    "runKey": "459e680ea3b3af9dcb38bfac753b3cdf304e9a8caa3491169122c49c8afb2cdf",
+    "sourceRowSha": "7b74c68197eda2e599d4db973f3f20064f807fcb35ffdf21a1db77c9f0580760",
+    "runStart": 0,
+    "runEnd": 28,
+    "cuts": [
+      2,
+      8,
+      11,
+      18,
+      21,
+      28
+    ]
+  },
+  {
+    "id": 18987,
+    "source": "tatoeba",
+    "runKey": "43dc37371b1d2605b670b6d059407b24f367ee2d7e4a6569a995bed479c0f1ae",
+    "sourceRowSha": "87b25e28996d62cbbebc211b82786a749c5520161a625ff05655fcc809a5db47",
+    "runStart": 0,
+    "runEnd": 40,
+    "cuts": [
+      11,
+      19,
+      21,
+      26,
+      29,
+      34,
+      40
+    ]
+  },
+  {
+    "id": 19235,
+    "source": "tatoeba",
+    "runKey": "d62b0307d4fe6c47c87c3a5d3931d6869649aa03c002c1f8c23c1ac021a13bd9",
+    "sourceRowSha": "9661eeb1597af4c4cc2bc58e22052530a3463c9c227682ef1f59594af45e72dd",
+    "runStart": 0,
+    "runEnd": 19,
+    "cuts": [
+      6,
+      10,
+      19
+    ]
+  },
+  {
+    "id": 19700,
+    "source": "tatoeba",
+    "runKey": "374a3924dd57c8ac68df16f05cc31d32e36ab0cacfcc6ab0cbcb4117f7f8a1b2",
+    "sourceRowSha": "ea51ea4d4d826f59f595c10b52f0add7fadace8ef9e32daf6da76d199deb9626",
+    "runStart": 12,
+    "runEnd": 50,
+    "cuts": [
+      3,
+      6,
+      13,
+      18,
+      22,
+      26,
+      29,
+      31,
+      38
+    ]
+  },
+  {
+    "id": 19734,
+    "source": "tatoeba",
+    "runKey": "a6069ccd8052a9f7407df464069c18c21c8002e9e96fb79ed62e5f702cdedf62",
+    "sourceRowSha": "7f4f83f4c489ab607be6195c9717a57758926a0cfce4033debd72c952eb824ff",
+    "runStart": 0,
+    "runEnd": 20,
+    "cuts": [
+      3,
+      11,
+      13,
+      20
+    ]
+  },
+  {
+    "id": 22212,
+    "source": "wiki",
+    "runKey": "fe8ecd15208304269fdc11e3285457b896b200769c6d6cc9d5a0c800f8ae0e2f",
+    "sourceRowSha": "25a629979bb6b113be166a3e1ef64d9eba32b42a8724de547889ab6a50376dfb",
+    "runStart": 22,
+    "runEnd": 65,
+    "cuts": [
+      3,
+      7,
+      11,
+      14,
+      17,
+      24,
+      27,
+      35,
+      43
+    ]
+  },
+  {
+    "id": 22523,
+    "source": "wiki",
+    "runKey": "561f4d8853feb86f2a552f2bbf43070f4b29e713de1a46b78a831d26a134bda7",
+    "sourceRowSha": "d2a1c3366d01837700fc8b9a5cc201e107b26ee1412161694a8eb202c83bf79a",
+    "runStart": 5,
+    "runEnd": 35,
+    "cuts": [
+      7,
+      10,
+      15,
+      17,
+      20,
+      23,
+      26,
+      30
+    ]
+  },
+  {
+    "id": 23116,
+    "source": "wiki",
+    "runKey": "927af3c5a08502f8a1f5e13b56fbc981860bdae5490f49049a4b3df369feca48",
+    "sourceRowSha": "778d26d10381678b56513165256ab6fd3833b20d5bec4382252b05c0d6999d90",
+    "runStart": 102,
+    "runEnd": 156,
+    "cuts": [
+      3,
+      9,
+      13,
+      17,
+      19,
+      23,
+      28,
+      31,
+      34,
+      38,
+      43,
+      46,
+      50,
+      54
+    ]
+  },
+  {
+    "id": 26951,
+    "source": "wiki",
+    "runKey": "fdb4ffb33840a8c92e401708511ec293f26a683f1ac2d52c7b2f92d01b7f33cb",
+    "sourceRowSha": "25e8ab2edf4fe672437ed7d23c0d74898cd3c7a107a48fe991c3f834a6a77980",
+    "runStart": 0,
+    "runEnd": 18,
+    "cuts": [
+      7,
+      12,
+      18
+    ]
+  },
+  {
+    "id": 30757,
+    "source": "wiki",
+    "runKey": "b946ee72caadd452618949c3c97bc930b749b64c028fb44c964a24cfd37ee083",
+    "sourceRowSha": "d591b48edca7ae3d496fdb4c31d5084b749e237c109a53e729301bc4a4d39ad9",
+    "runStart": 30,
+    "runEnd": 55,
+    "cuts": [
+      4,
+      9,
+      13,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": 32743,
+    "source": "wiki",
+    "runKey": "5a7a1e23ec5e54b58bd5226c0d7e4b35f0fe3cea8723feb1d17acf3a36b9b794",
+    "sourceRowSha": "2a1db53d7c7efb3149740b604e5eb35ea88a7353eb771165a02416d052a287b2",
+    "runStart": 45,
+    "runEnd": 65,
+    "cuts": [
+      3,
+      20
+    ]
+  },
+  {
+    "id": 34487,
+    "source": "wiki",
+    "runKey": "3bda2f5aa329761ee8252abe1452779d43c22b14108e8bc9917fd756a4b3c9cf",
+    "sourceRowSha": "27f0bd5a6188c5f294e22926697c4ca8e20847ed22f3cbcbd1c29f7fcb190493",
+    "runStart": 0,
+    "runEnd": 30,
+    "cuts": [
+      13,
+      16,
+      19,
+      23,
+      26,
+      30
+    ]
+  },
+  {
+    "id": 35031,
+    "source": "wiki",
+    "runKey": "fc234378881360e35c164e11247cfadd2916aff5dfecf1b53fdbcea47ab17421",
+    "sourceRowSha": "f7f38c204b393ceaf3e45a29cf81932466529e1a80dae36540a5e692dd27cd7e",
+    "runStart": 77,
+    "runEnd": 98,
+    "cuts": [
+      3,
+      8,
+      21
+    ]
+  },
+  {
+    "id": 35416,
+    "source": "wiki",
+    "runKey": "0de36f7e8db9ec20e8576e979645e7ef3d2254e522c0536be158e26b2f9ea0b2",
+    "sourceRowSha": "602ff549d88c2bbb4efaaaf6b1adf78723806a74e5eae60045f46862601c4e4a",
+    "runStart": 18,
+    "runEnd": 41,
+    "cuts": [
+      11,
+      23
+    ]
+  },
+  {
+    "id": 40935,
+    "source": "wiki",
+    "runKey": "1b9bb2496d477335f294bf93721e984cc779256927394900b3664aa56700e836",
+    "sourceRowSha": "c301b3c69cc0d744b8479d49493296c1f2c6334ffb5a77bbab74150c29d71ddf",
+    "runStart": 0,
+    "runEnd": 25,
+    "cuts": [
+      8,
+      14,
+      17,
+      25
+    ]
+  },
+  {
+    "id": 46210,
+    "source": "wiki",
+    "runKey": "3e96e038ac9c158739e01a1a6c6f5bf4707d0af41eb1107388e034af44f8eb47",
+    "sourceRowSha": "417100143c11e3648c1be5f095d231ff59da460f52823da1936327124b85bb2e",
+    "runStart": 0,
+    "runEnd": 19,
+    "cuts": [
+      11,
+      19
+    ]
+  },
+  {
+    "id": 59576,
+    "source": "wiki",
+    "runKey": "38f2b56b0032fb028aeaef39b044f8122f6215e63058f68465eb0653829b51d3",
+    "sourceRowSha": "3ec75d7620e0eeac1c95632c381f85a0d5b5659f550572016444cbbff6a491c4",
+    "runStart": 0,
+    "runEnd": 48,
+    "cuts": [
+      7,
+      15,
+      20,
+      23,
+      37,
+      39,
+      48
+    ]
+  },
+  {
+    "id": 103067,
+    "source": "wiki",
+    "runKey": "d666a4621529fcc03f42adfec49f318c95dbe2560a4c2023ad77ce54837ff4f4",
+    "sourceRowSha": "d9f6105788955b1f97a10b6f442368e39e4e67a38631fd09167d1e001411c8ca",
+    "runStart": 24,
+    "runEnd": 45,
+    "cuts": [
+      13,
+      16,
+      21
+    ]
+  },
+  {
+    "id": 103557,
+    "source": "wiki",
+    "runKey": "095bf91be56a3fb38370499b1671f55eb2108eb1430987f8fe8d6daaea57168d",
+    "sourceRowSha": "3f8012e981a37c693b0ac6911475fa843de0c90375d187e3e73c6bd2d60b3e74",
+    "runStart": 0,
+    "runEnd": 18,
+    "cuts": [
+      6,
+      18
+    ]
+  },
+  {
+    "id": 104544,
+    "source": "wiki",
+    "runKey": "f816468c807606e61d0dc0ab3094ed4866c07914d057cff9d187772490656275",
+    "sourceRowSha": "456a0cf70017e084ed50bd3c799e5c764e2e939830665fd40e7a5bbcffff30fa",
+    "runStart": 70,
+    "runEnd": 91,
+    "cuts": [
+      9,
+      13,
+      21
+    ]
+  },
+  {
+    "id": 105947,
+    "source": "wiki",
+    "runKey": "5caf2ffd567a6ff585e00b5880ee22f99816fe4df23ab85f060f021a5117edf7",
+    "sourceRowSha": "0c1a959ceebdb53d5ddbe38932b7a8ad8d943ac50067a9025d119caea360e4c4",
+    "runStart": 91,
+    "runEnd": 138,
+    "cuts": [
+      3,
+      7,
+      10,
+      17,
+      26,
+      30,
+      38,
+      45,
+      47
+    ]
+  },
+  {
+    "id": 110154,
+    "source": "wiki",
+    "runKey": "f301ea7056896bd5ef5e1d8f5b8bb0061516f43b66cc346d5aed79ac5a9f886d",
+    "sourceRowSha": "c0b229a27be35b1c6838924a3f25319ac155496d49254d4e59b3ca163abc7f30",
+    "runStart": 78,
+    "runEnd": 116,
+    "cuts": [
+      4,
+      8,
+      15,
+      19,
+      22,
+      28,
+      31,
+      38
+    ]
+  },
+  {
+    "id": 116023,
+    "source": "wiki",
+    "runKey": "331e20fb366f9fa65fb37f5f2945c49cf8b4b06a65244357881e760c0a1dfed3",
+    "sourceRowSha": "5d722ed0db627d1ebe655293fd203de3d373229d232495c751b1606e2fc3d551",
+    "runStart": 0,
+    "runEnd": 45,
+    "cuts": [
+      9,
+      15,
+      18,
+      20,
+      23,
+      29,
+      36,
+      45
+    ]
+  },
+  {
+    "id": 119047,
+    "source": "wiki",
+    "runKey": "cfaf13a8e1a75a90721c770f1a19b174a88d4d843cb66eb7544a8f763038baa1",
+    "sourceRowSha": "9b7abc7ffa1207386d33f53ed78f20bef61126fb654f3a9f89a79eba125b7384",
+    "runStart": 72,
+    "runEnd": 124,
+    "cuts": [
+      4,
+      13,
+      17,
+      21,
+      27,
+      34,
+      37,
+      41,
+      45,
+      52
+    ]
+  },
+  {
+    "id": 120603,
+    "source": "wiki",
+    "runKey": "21d3eab8a7820e150fb73a11ad85b661add38574300d05aa372bba8a5df87748",
+    "sourceRowSha": "3df0758ab61d0964948cc9c210261d7941824405a9f7f5dbb5e92f9c2fa05d87",
+    "runStart": 0,
+    "runEnd": 29,
+    "cuts": [
+      3,
+      11,
+      19,
+      29
+    ]
+  },
+  {
+    "id": 124749,
+    "source": "wiki",
+    "runKey": "05eb8bdba8319858e842caed428c24c80f148165e880083fbd5e10850dbd650c",
+    "sourceRowSha": "23d2d38fff9c29887d78111eafcd6452d83309417e91b5442b868e94a78fcf16",
+    "runStart": 0,
+    "runEnd": 18,
+    "cuts": [
+      9,
+      12,
+      18
+    ]
+  },
+  {
+    "id": 130072,
+    "source": "wiki",
+    "runKey": "ed29647c1bdd03eef0041f6a78f2bf65287b00406113b6cd45788ec10ca6e6c9",
+    "sourceRowSha": "28d80fc6996db0d9034835e203a5350898a6a3c9898a495dad8693f03530969b",
+    "runStart": 5,
+    "runEnd": 29,
+    "cuts": [
+      2,
+      8,
+      11,
+      15,
+      18,
+      24
+    ]
+  },
+  {
+    "id": 131342,
+    "source": "wiki",
+    "runKey": "4f64c99f376bfebeb5a4f350b9fa086694ff83f82d83c2df8a30416f5a4c30be",
+    "sourceRowSha": "8ab60a94d894bb34f9daa6bcb824be8c10cb45bf8461b563b6824637b8458ae1",
+    "runStart": 22,
+    "runEnd": 63,
+    "cuts": [
+      3,
+      15,
+      19,
+      26,
+      30,
+      41
+    ]
+  },
+  {
+    "id": 131622,
+    "source": "wiki",
+    "runKey": "5a4b55df7e9fe43e7734758e20d706a87a2e0b46951f42b6785e66b1890608a5",
+    "sourceRowSha": "2edf144e743b528fc8ddfce47bdd3b270b6903cabf902808f04fb66ff6def0e2",
+    "runStart": 0,
+    "runEnd": 25,
+    "cuts": [
+      8,
+      13,
+      16,
+      20,
+      23,
+      25
+    ]
+  }
+]
