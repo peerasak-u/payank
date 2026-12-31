@@ -1,0 +1,5 @@
+# Recovery after cloud executor reset
+
+Prior verified results (V39, S1, S2, E1) retained in this branch. Incomplete S3/T1 optimizer state was lost; do not claim continuation from the lost epochs. Independent train/dev reconstructed bit-for-bit, including source V3 wiki via publisher's bulk parquet with exactly matching pinned sample SHA256 and document list, then pinned V4/V5/V6/V8. S5 authored augmentation regenerated exactly. No official benchmark contents used for recovery. Restarted from deterministic initialization.
+
+Training now checkpoints atomically by immutable epoch, retains best state separate from latest optimizer state, fingerprints exact prepared data, trainer, checkpoint code and config, refuses mismatched resume, verifies prior best export identity and run completion before freeze. Test-checkpoint passed identical resumed model/AdamW step and LR, retained previous best, rejected changed fingerprint. Distillation checks ordered raw-run keys and target/teacher content hashes. Keep off-machine private checkpoint generations for recovery, not runtime payload.
