@@ -1,0 +1,89 @@
+[
+  {
+    "arm": "base",
+    "groups": [
+      {
+        "fold": "fit",
+        "positions": 3864,
+        "exactDecisions": 3864,
+        "maxScoreDifference": 4.76837158203125e-7
+      },
+      {
+        "fold": "held",
+        "positions": 4775,
+        "exactDecisions": 4775,
+        "maxScoreDifference": 4.76837158203125e-7
+      },
+      {
+        "fold": "familyFit",
+        "positions": 11563,
+        "exactDecisions": 11563,
+        "maxScoreDifference": 9.5367431640625e-7
+      },
+      {
+        "fold": "familyHeld",
+        "positions": 10877,
+        "exactDecisions": 10877,
+        "maxScoreDifference": 9.5367431640625e-7
+      }
+    ]
+  },
+  {
+    "arm": "geometry",
+    "groups": [
+      {
+        "fold": "fit",
+        "positions": 3864,
+        "exactDecisions": 3864,
+        "maxScoreDifference": 9.5367431640625e-7
+      },
+      {
+        "fold": "held",
+        "positions": 4775,
+        "exactDecisions": 4775,
+        "maxScoreDifference": 9.5367431640625e-7
+      },
+      {
+        "fold": "familyFit",
+        "positions": 11563,
+        "exactDecisions": 11563,
+        "maxScoreDifference": 9.5367431640625e-7
+      },
+      {
+        "fold": "familyHeld",
+        "positions": 10877,
+        "exactDecisions": 10877,
+        "maxScoreDifference": 9.5367431640625e-7
+      }
+    ]
+  },
+  {
+    "arm": "grammar",
+    "groups": [
+      {
+        "fold": "fit",
+        "positions": 3864,
+        "exactDecisions": 3864,
+        "maxScoreDifference": 9.5367431640625e-7
+      },
+      {
+        "fold": "held",
+        "positions": 4775,
+        "exactDecisions": 4775,
+        "maxScoreDifference": 9.5367431640625e-7
+      },
+      {
+        "fold": "familyFit",
+        "positions": 11563,
+        "exactDecisions": 11563,
+        "maxScoreDifference": 9.5367431640625e-7
+      },
+      {
+        "fold": "familyHeld",
+        "positions": 10877,
+        "exactDecisions": 10877,
+        "maxScoreDifference": 9.5367431640625e-7
+      }
+    ]
+  }
+]

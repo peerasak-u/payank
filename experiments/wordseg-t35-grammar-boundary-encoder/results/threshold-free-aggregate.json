@@ -1,0 +1,116 @@
+{
+  "arms": [
+    {
+      "arm": "base",
+      "held": {
+        "all": {
+          "positions": 4775,
+          "cutPositive": 1216,
+          "AUC": 0.9936122607991601
+        },
+        "junction": {
+          "positions": 2138,
+          "cutPositive": 1196,
+          "AUC": 0.9788875160655831
+        },
+        "interior": {
+          "positions": 2637,
+          "cutPositive": 20,
+          "AUC": 0.9977646159724876
+        }
+      },
+      "familyHeld": {
+        "all": {
+          "positions": 10877,
+          "cutPositive": 2853,
+          "AUC": 0.9904049243786341
+        },
+        "junction": {
+          "positions": 4841,
+          "cutPositive": 2793,
+          "AUC": 0.9679625088110902
+        },
+        "interior": {
+          "positions": 6036,
+          "cutPositive": 60,
+          "AUC": 0.9955628067826863
+        }
+      }
+    },
+    {
+      "arm": "geometry",
+      "held": {
+        "all": {
+          "positions": 4775,
+          "cutPositive": 1216,
+          "AUC": 0.9938332766448291
+        },
+        "junction": {
+          "positions": 2138,
+          "cutPositive": 1196,
+          "AUC": 0.9789341151325366
+        },
+        "interior": {
+          "positions": 2637,
+          "cutPositive": 20,
+          "AUC": 0.9974971341230416
+        }
+      },
+      "familyHeld": {
+        "all": {
+          "positions": 10877,
+          "cutPositive": 2853,
+          "AUC": 0.9903780596520988
+        },
+        "junction": {
+          "positions": 4841,
+          "cutPositive": 2793,
+          "AUC": 0.9681316502752417
+        },
+        "interior": {
+          "positions": 6036,
+          "cutPositive": 60,
+          "AUC": 0.9956673917893797
+        }
+      }
+    },
+    {
+      "arm": "grammar",
+      "held": {
+        "all": {
+          "positions": 4775,
+          "cutPositive": 1216,
+          "AUC": 0.9932730540438621
+        },
+        "junction": {
+          "positions": 2138,
+          "cutPositive": 1196,
+          "AUC": 0.9770200029823404
+        },
+        "interior": {
+          "positions": 2637,
+          "cutPositive": 20,
+          "AUC": 0.9965609476499808
+        }
+      },
+      "familyHeld": {
+        "all": {
+          "positions": 10877,
+          "cutPositive": 2853,
+          "AUC": 0.989470250307612
+        },
+        "junction": {
+          "positions": 4841,
+          "cutPositive": 2793,
+          "AUC": 0.9648843089867527
+        },
+        "interior": {
+          "positions": 6036,
+          "cutPositive": 60,
+          "AUC": 0.9950384872824631
+        }
+      }
+    }
+  ],
+  "scope": "Threshold-free ROC AUC of frozen cut scores on held partitions, not calibration or selection; junction vs within-syllable separately."
+}

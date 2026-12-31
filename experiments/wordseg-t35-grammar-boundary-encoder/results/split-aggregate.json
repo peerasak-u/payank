@@ -1,0 +1,24 @@
+{
+  "sourceHardSha256": "38e14d3ec25dd44a57d5eff349536979425752e33c1de85dedb75b1bcbe7b9d2",
+  "seed": 3501,
+  "trainingRows": 14658,
+  "reviewedRows": 4658,
+  "weakRows": 10000,
+  "weakSourceQuotas": {
+    "dual-original": 2,
+    "talpco-weakword": 293,
+    "syntheticNER": 1485,
+    "tatoeba": 1405,
+    "wiki": 6815
+  },
+  "removedExternalOverlapRows": 2,
+  "removedGrammarSourceReviewedRows": 0,
+  "reservedSignatureOverlapTrain": 0,
+  "familyFitRows": 238,
+  "familyHeldRows": 241,
+  "independentFitRows": 165,
+  "independentHeldRows": 174,
+  "grammarPenaltyFromT34Fit": 0.5207185538517654,
+  "partitionSHA256": "ee47020bc9ce57756310b3c2e6b25225129148e8d982a6d50c71048698329dd9",
+  "scope": "T26 family-held partition; deterministic reviewed+source-proportional weak cap, independent normalized exact/contained min32 rows excluded. T34 direct grammar trained on same reviewed train pool; in-sample stacked feature scores may be optimistic, held families/independent inputs excluded."
+}

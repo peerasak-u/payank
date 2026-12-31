@@ -1,0 +1,60 @@
+{
+  "folds": {
+    "train": {
+      "junctionPositions": 236797,
+      "eligibleGrammarPositions": 236797,
+      "positionsUsingAtLeastOneSpanWithParserFrameAoShort": 1606,
+      "eligibleVariantScores": 645821,
+      "affectedVariantScores": 3098,
+      "spanScoringUses": 1937463,
+      "affectedSpanScoringUses": 6204,
+      "distinctScoredSpellingSpans": 200875,
+      "distinctAffectedSpellingSpans": 1302
+    },
+    "fit": {
+      "junctionPositions": 1719,
+      "eligibleGrammarPositions": 1719,
+      "positionsUsingAtLeastOneSpanWithParserFrameAoShort": 2,
+      "eligibleVariantScores": 4667,
+      "affectedVariantScores": 3,
+      "spanScoringUses": 14001,
+      "affectedSpanScoringUses": 6,
+      "distinctScoredSpellingSpans": 3606,
+      "distinctAffectedSpellingSpans": 3
+    },
+    "held": {
+      "junctionPositions": 2138,
+      "eligibleGrammarPositions": 2138,
+      "positionsUsingAtLeastOneSpanWithParserFrameAoShort": 12,
+      "eligibleVariantScores": 5836,
+      "affectedVariantScores": 24,
+      "spanScoringUses": 17508,
+      "affectedSpanScoringUses": 48,
+      "distinctScoredSpellingSpans": 4433,
+      "distinctAffectedSpellingSpans": 16
+    },
+    "familyFit": {
+      "junctionPositions": 5195,
+      "eligibleGrammarPositions": 5195,
+      "positionsUsingAtLeastOneSpanWithParserFrameAoShort": 59,
+      "eligibleVariantScores": 14309,
+      "affectedVariantScores": 109,
+      "spanScoringUses": 42927,
+      "affectedSpanScoringUses": 218,
+      "distinctScoredSpellingSpans": 9239,
+      "distinctAffectedSpellingSpans": 73
+    },
+    "familyHeld": {
+      "junctionPositions": 4841,
+      "eligibleGrammarPositions": 4841,
+      "positionsUsingAtLeastOneSpanWithParserFrameAoShort": 12,
+      "eligibleVariantScores": 13174,
+      "affectedVariantScores": 22,
+      "spanScoringUses": 39522,
+      "affectedSpanScoringUses": 44,
+      "distinctScoredSpellingSpans": 8716,
+      "distinctAffectedSpellingSpans": 17
+    }
+  },
+  "scope": "Frozen T34/T35 sequence frame defect: parser emits เอาะ, unanchored /เอา/ maps it to V_AU; counts only positions/spans that invoked affected frame, not performance impact. No changes to mapping, feature extraction or weights."
+}
