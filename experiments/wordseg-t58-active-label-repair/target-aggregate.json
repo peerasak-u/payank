@@ -1,0 +1,48 @@
+{
+  "scope": "Exact T55 raw-sum anchors on prior train. Correct only selected independently agreed old weak-label/model disagreements in-place. If model currently predicts correct, keep original margin; no duplicated features. Group controls by active versus random, same scale.",
+  "basePositions": 1272941,
+  "variants": [
+    {
+      "id": "active-3",
+      "positions": 1269,
+      "modelWrong": 339,
+      "oldLabelWrong": 1172,
+      "weightMass": 2857.922119140625
+    },
+    {
+      "id": "active-10",
+      "positions": 1269,
+      "modelWrong": 339,
+      "oldLabelWrong": 1172,
+      "weightMass": 9526.4072265625
+    },
+    {
+      "id": "random-3",
+      "positions": 491,
+      "modelWrong": 300,
+      "oldLabelWrong": 449,
+      "weightMass": 1205.505126953125
+    },
+    {
+      "id": "random-10",
+      "positions": 491,
+      "modelWrong": 300,
+      "oldLabelWrong": 449,
+      "weightMass": 4018.35009765625
+    },
+    {
+      "id": "all-3",
+      "positions": 1760,
+      "modelWrong": 639,
+      "oldLabelWrong": 1621,
+      "weightMass": 4063.42724609375
+    },
+    {
+      "id": "all-10",
+      "positions": 1760,
+      "modelWrong": 639,
+      "oldLabelWrong": 1621,
+      "weightMass": 13544.7568359375
+    }
+  ]
+}

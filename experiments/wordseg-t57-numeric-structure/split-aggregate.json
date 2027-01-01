@@ -1,0 +1,8 @@
+{
+  "scope": "Balanced deterministic family split before reviewer/score, test-only numeric contrasts; previous generic hash held only 2 rows. No training rows.",
+  "families": 22,
+  "by_partition": {
+    "held": 22,
+    "fit": 22
+  }
+}

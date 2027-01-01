@@ -1,0 +1,59 @@
+{
+  "scope": "T57 wider numeric/version/code/file structural recognizer selected on fresh numeric contrast fit; same T55 weights. No external teacher, no official tuning.",
+  "baseline": {
+    "wordF1": 80.2000282769283,
+    "boundaryF1": 90.42303107363979,
+    "rawBytes": 291344
+  },
+  "arms": {
+    "file-combo": {
+      "wordF1": 80.23043665709936,
+      "boundaryF1": 90.45384999499659,
+      "rawBytes": 291709,
+      "sets": {
+        "tud": {
+          "rows": 363,
+          "wordF1": 82.49671484888304,
+          "boundaryF1": 92.37091021863854,
+          "predictionSha256": "b9f49a1314c3afc45f487011b172c13a2d2cc996183d631d6c7c3e0412c8961f"
+        },
+        "ws160": {
+          "rows": 160,
+          "wordF1": 81.41302727679236,
+          "boundaryF1": 90.05381702212478,
+          "predictionSha256": "6f8b1c7ff9e907b41c6c9aa8a6b0fdbf1f19063a3d1c96db0326da33eb47861e"
+        },
+        "pud": {
+          "rows": 1000,
+          "wordF1": 78.80732130693679,
+          "boundaryF1": 90.90027806831807,
+          "predictionSha256": "3678fa511103e086386e1cd3bba5a8cc7fde65ca8a58c173f836785b4279316b"
+        },
+        "orchidndd": {
+          "rows": 1747,
+          "wordF1": 80.61455567702639,
+          "boundaryF1": 89.57041987818681,
+          "predictionSha256": "36f88abc87857e2a34aa5aa2f430e23c894d3451d760cd18337c86a0b4417795"
+        },
+        "bestdd": {
+          "rows": 13072,
+          "wordF1": 80.84793994965216,
+          "boundaryF1": 90.95068109706162,
+          "predictionSha256": "069e38f535078620eda016bdfe2a202608f0bf8a7b41852240a4ac877d207198"
+        },
+        "khm": {
+          "rows": 13731,
+          "wordF1": 76.12636275949673,
+          "boundaryF1": 88.92039628262994,
+          "predictionSha256": "3562819bdad6f00006c174befba72b0af894472cde92654ce2e56d0f8c8c75d7"
+        },
+        "vistec": {
+          "rows": 10000,
+          "wordF1": 81.30713478090809,
+          "boundaryF1": 90.41044739801639,
+          "predictionSha256": "236e6c44c6e0bbb2fe7633b1e88344a64084a2137fe194b7fbc06ac277a585f5"
+        }
+      }
+    }
+  }
+}

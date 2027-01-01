@@ -1,0 +1,13 @@
+{
+  "rows": 44,
+  "legal": 44,
+  "rejected": 0,
+  "byPartition": {
+    "fit": 10,
+    "train": 32,
+    "held": 2
+  },
+  "shortCuts": 144,
+  "longCuts": 144,
+  "criterionDiff": 0
+}

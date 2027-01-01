@@ -1,0 +1,169 @@
+{
+  "scope": "Matched existing train label repair from T55. Active-only / random-only / combined, 2 strengths. Old fit guard <=0.3pp loss, T54 and T55 fit guards <=0.5pp, mixed F1 <=0.3pp loss; select best equal-weight fresh fit across three sets. T54/T55 held repeatedly diagnostic; T56 held repeated diagnostics.",
+  "arms": [
+    {
+      "id": "T55",
+      "scores": {
+        "old": {
+          "rows": 174,
+          "macro": 0.8991282913606259,
+          "micro": 0.8785714285714286,
+          "objective": 0.8888498599660273,
+          "exact": 99,
+          "mixed": 0.9806451612903225,
+          "thai": 0.8719898605830165,
+          "by": {
+            "talpco-weakword": 0.9289256198347108,
+            "syntheticNER": 0.9228650137741047,
+            "tatoeba": 0.9389671361502347,
+            "wiki": 0.8057553956834532
+          }
+        },
+        "T54": {
+          "rows": 65,
+          "macro": 0.8341934184941269,
+          "micro": 0.8620949510173324,
+          "objective": 0.8481441847557296,
+          "exact": 29,
+          "mixed": 1,
+          "thai": 0.8618867924528302,
+          "by": {
+            "chat": 0.9080962800875274,
+            "news": 0.7602905569007264
+          }
+        },
+        "T55": {
+          "rows": 42,
+          "macro": 0.9297968678602584,
+          "micro": 0.9556213017751479,
+          "objective": 0.9427090848177031,
+          "exact": 33,
+          "mixed": 0.9523809523809523,
+          "thai": 0.9609375,
+          "by": {
+            "chat": 0.9723756906077348,
+            "news": 0.8872180451127819
+          }
+        },
+        "T56": {
+          "rows": 21,
+          "macro": 0.9168326558265583,
+          "micro": 0.9208211143695014,
+          "objective": 0.9188268850980299,
+          "exact": 15,
+          "mixed": 0,
+          "thai": 0.9198813056379822,
+          "by": {
+            "pseudo-lotusdis-fresh": 0.9027777777777778,
+            "pseudo-tatoeba-fresh": 0.9512195121951219,
+            "pseudo-massive-fresh": 0.9333333333333333,
+            "pseudo-oasst2-fresh": 0.88
+          }
+        }
+      },
+      "fresh": 0.903226718223821,
+      "rawBytes": 291344,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "b8ad360941f2126abca75769959f28cf4818b449ce5f0a1db4d326bece74c11a",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "8c0e5a746e811c8ab58c5be017cfe84cb47be929e3624737c0b161363d2a1df3",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "f3ee9eed7f3b91bf819d60b8f7e669135a6f2f6ba17250677c47929443e54846"
+      }
+    },
+    {
+      "id": "random-3-ep4",
+      "scores": {
+        "old": {
+          "rows": 174,
+          "macro": 0.8996332869322032,
+          "micro": 0.8794284013099136,
+          "objective": 0.8895308441210584,
+          "exact": 100,
+          "mixed": 0.9806451612903225,
+          "thai": 0.8729001584786054,
+          "by": {
+            "talpco-weakword": 0.9289256198347108,
+            "syntheticNER": 0.9228650137741047,
+            "tatoeba": 0.9389671361502347,
+            "wiki": 0.8077753779697624
+          }
+        },
+        "T54": {
+          "rows": 65,
+          "macro": 0.8326042948438058,
+          "micro": 0.8599397590361446,
+          "objective": 0.8462720269399753,
+          "exact": 28,
+          "mixed": 1,
+          "thai": 0.8597285067873304,
+          "by": {
+            "chat": 0.9049180327868852,
+            "news": 0.7602905569007264
+          }
+        },
+        "T55": {
+          "rows": 42,
+          "macro": 0.9297968678602584,
+          "micro": 0.9556213017751479,
+          "objective": 0.9427090848177031,
+          "exact": 33,
+          "mixed": 0.9523809523809523,
+          "thai": 0.9609375,
+          "by": {
+            "chat": 0.9723756906077348,
+            "news": 0.8872180451127819
+          }
+        },
+        "T56": {
+          "rows": 21,
+          "macro": 0.9168326558265583,
+          "micro": 0.9208211143695014,
+          "objective": 0.9188268850980299,
+          "exact": 15,
+          "mixed": 0,
+          "thai": 0.9198813056379822,
+          "by": {
+            "pseudo-lotusdis-fresh": 0.9027777777777778,
+            "pseudo-tatoeba-fresh": 0.9512195121951219,
+            "pseudo-massive-fresh": 0.9333333333333333,
+            "pseudo-oasst2-fresh": 0.88
+          }
+        }
+      },
+      "fresh": 0.9026026656185694,
+      "rawBytes": 291343,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "b8ad360941f2126abca75769959f28cf4818b449ce5f0a1db4d326bece74c11a",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "2b645edd13785d8811537d1d3269c299d05926d6a4c421a976eb764e8c0cb9bf",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "abf0294da9159079e57b9cf7a633db8ecacf36e92a8f60c18bf8176e94906aa4"
+      }
+    }
+  ],
+  "selected": [
+    "T55",
+    "random-3-ep4"
+  ]
+}

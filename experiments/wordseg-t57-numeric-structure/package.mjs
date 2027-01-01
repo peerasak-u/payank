@@ -1,0 +1,5 @@
+import fs from 'node:fs';import path from'node:path';const P=path.dirname(new URL(import.meta.url).pathname),T=path.resolve(P,'../payank-t55-mixed-teacher/packages/web-trim');
+const src=fs.readFileSync(P+'/mixed-rules.mjs','utf8').split('\n'),ordinary=src.find(x=>x.startsWith('const ordinary=')),web=src.find(x=>x.startsWith('const web=')),versions=src.find(x=>x.startsWith('const versions=')),file=src.find(x=>x.startsWith('const file='));
+const syntax="const syntax=String.raw`[A-Za-z]{1,8}(?:\\+\\+|#)(?=$|\\s|[.,!?;:)])`;";
+const opts={numbers:['web','versions'],syntax:['web','syntax'],'numbers-syntax':['web','versions','syntax'],'file-combo':['web','versions','syntax','file']},lines={ordinary,web,versions,file,syntax};
+for(const[v,a]of Object.entries(opts)){const d=P+'/packages/'+v;fs.cpSync(T,d,{recursive:true});fs.writeFileSync(d+'/base/rules.mjs',[...a,'ordinary'].map(k=>lines[k]).join('\n')+"\nconst pattern=new RegExp(["+[...a,'ordinary'].join(',')+"].join('|'),'gsu');\nexport const other=s=>s.match(pattern)||[];\n")}

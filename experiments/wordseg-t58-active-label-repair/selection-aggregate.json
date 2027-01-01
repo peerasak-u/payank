@@ -1,0 +1,28 @@
+{
+  "scope": "Only existing weak train rows. Active high T55-vs-original disagreement, length/source-matched random control. No evaluation rows or labels. Selection before independent blind annotation. Near duplicate reduction across selected rows.",
+  "rows": 600,
+  "groups": {
+    "active": {
+      "rows": 300,
+      "sources": {
+        "wiki": 180,
+        "talpco-weakword": 20,
+        "tatoeba": 40,
+        "syntheticNER": 60
+      },
+      "legalPositions": 8367,
+      "originalModelDisagreement": 1494
+    },
+    "random": {
+      "rows": 300,
+      "sources": {
+        "tatoeba": 40,
+        "wiki": 180,
+        "syntheticNER": 60,
+        "talpco-weakword": 20
+      },
+      "legalPositions": 8690,
+      "originalModelDisagreement": 297
+    }
+  }
+}

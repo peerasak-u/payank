@@ -1,0 +1,7 @@
+{
+  "scope": "Raw-text-only leakage guard for declared focal families. Singleton families may lack extractable anchors; no claim all words are unseen. Actual OOV metric planned separately.",
+  "groups": 22,
+  "derivedOrLiteralAnchors": 8,
+  "reservedAnchorCount": 8,
+  "blockedTrainRows": 0
+}

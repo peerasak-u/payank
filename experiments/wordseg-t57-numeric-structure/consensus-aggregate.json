@@ -1,0 +1,81 @@
+{
+  "scope": "Two independent AI annotators, second sees only original text in fresh-context task. Reviewer-uncertain rows quarantined. Fit/held require exact both-criterion agreement; train partial agreement permitted only with masked differing positions and >=85% stable legal positions (allow up to two for short texts). Cross-family overlap blocked raw-text-only. Not human gold.",
+  "overall": {
+    "rows": 44,
+    "shortExact": 25,
+    "longExact": 28,
+    "bothExact": 19,
+    "reviewerUncertain": 2,
+    "shortTP": 380,
+    "shortTotal": 789,
+    "longTP": 371,
+    "longTotal": 762,
+    "quarantinedNonTrainDisagreement": 24,
+    "accepted": 18,
+    "acceptedPartial": 0,
+    "acceptedExact": 18,
+    "quarantinedReviewerUncertain": 2,
+    "shortBoundaryAgreementF1": 0.9632446134347274,
+    "longBoundaryAgreementF1": 0.973753280839895
+  },
+  "by_author": {
+    "root": {
+      "rows": 44,
+      "shortExact": 25,
+      "longExact": 28,
+      "bothExact": 19,
+      "reviewerUncertain": 2,
+      "shortTP": 380,
+      "shortTotal": 789,
+      "longTP": 371,
+      "longTotal": 762,
+      "shortBoundaryAgreementF1": 0.9632446134347274,
+      "longBoundaryAgreementF1": 0.973753280839895
+    }
+  },
+  "by_domain": {
+    "news": {
+      "rows": 22,
+      "shortExact": 12,
+      "longExact": 14,
+      "bothExact": 8,
+      "reviewerUncertain": 1,
+      "shortTP": 194,
+      "shortTotal": 404,
+      "longTP": 187,
+      "longTotal": 384,
+      "shortBoundaryAgreementF1": 0.9603960396039604,
+      "longBoundaryAgreementF1": 0.9739583333333334
+    },
+    "chat": {
+      "rows": 22,
+      "shortExact": 13,
+      "longExact": 14,
+      "bothExact": 11,
+      "reviewerUncertain": 1,
+      "shortTP": 186,
+      "shortTotal": 385,
+      "longTP": 184,
+      "longTotal": 378,
+      "shortBoundaryAgreementF1": 0.9662337662337662,
+      "longBoundaryAgreementF1": 0.9735449735449735
+    }
+  },
+  "by_partition": {
+    "fit": 11,
+    "held": 7
+  },
+  "by_partition_review": {
+    "train": {},
+    "fit": {
+      "exact_consensus": 11
+    },
+    "held": {
+      "exact_consensus": 7
+    }
+  },
+  "chars": 595,
+  "maskedPositions": 0,
+  "distinctFamilies": 14,
+  "datasetSha256": "cbc7a4acd4dff2e80a4f2635459a57a077010f7e083689745c6ac0d35bfaa2a6"
+}
