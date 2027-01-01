@@ -1,0 +1,11 @@
+T88 vs clean v7 coverage (own training material only)
+
+T88 adds 1,100 unique passages to 6,719 v7 rows, with zero exact or whitespace-normalized matches. Normalized character 5-gram Jaccard across corpora flags 6 rows at >=0.5, 1 at >=0.7/0.8, 0 at >=0.9. This is not a paraphrase/family leakage certificate.
+
+S: 1,334 stable distinct lexical types; 176 are absent even from all potential v7 types (+1.5% relative to 11,498 stable v7 types). L: 1,353 stable types, 227 completely new (+1.9%). Yet stable contiguous pairs add 2,833 S / 2,834 L genuinely new contexts, and triples add 4,566 S / 4,448 L. Thus T88 primarily improves context coverage for familiar words rather than introducing a wide new vocabulary.
+
+Stable lexical occurrences: S 8,808/8,914 (98.81%), L 8,518/8,700 (97.91%); masked token boundaries and spans are treated conservatively. New stable coarse Thai spelling shapes absent from any v7 potential shape: S 103, L 151. Relative to more than 7,000 existing stable shapes, the spelling pattern expansion is modest.
+
+Length shift: lexical S mean 4.37 vs 4.74 Unicode code points; L 4.48 vs 5.01, S p90=7 vs 8, L p90=8 vs 9. T88 has 173 S and 276 L occurrences >=11 chars, but the corpus is less long-term-heavy than v7. Numeric and mixed script are sparse: 45 rows contain numeric tokens, 2 contain Latin tokens, 1 mixed Thai/Latin/numeric.
+
+Next coverage gap: target naturally occurring longer lexical/technical terms, loanword/orthographic patterns and mixed Thai/Latin/numeric structured identifiers in diverse non-Wiki sources; seek new spelling-shape/context families rather than merely more common-word passages. Keep matched contextual contrasts and separate criterion masks. The audit is descriptive and does not establish model performance.

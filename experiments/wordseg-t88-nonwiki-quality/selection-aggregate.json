@@ -1,0 +1,17 @@
+{
+  "scope": "Stratified non-Wiki raw train only, own annotations to follow. Old labels not accessed; no benchmark labels. Exact normalized and new within-wave 5gram near-duplicates excluded.",
+  "rows": 1200,
+  "source": {
+    "authored-multiregister-v8": 300,
+    "talpco-weakword": 300,
+    "tatoeba": 600
+  },
+  "lengthBand": {
+    "2": 67,
+    "0": 783,
+    "1": 350
+  },
+  "chars": 43908,
+  "mixedLatin": 3,
+  "decimal": 50
+}

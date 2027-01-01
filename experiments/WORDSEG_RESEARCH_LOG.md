@@ -122,6 +122,10 @@ All official scores are frozen JS predictions across 40,073 texts / seven sets. 
 - [T86 clean v7](wordseg-t86-context-growth/): 6719 / 209141 supervised positions, zero final raw overlap including new T84 evaluation partitions.
 - [T87 exact-zero compact](wordseg-t87-context-distill/): 45,946 B75.2951 /95,102 B77.6945 /291,710 B79.0364. Best clean-only 291KB so far, retains old practical champions.
 
+- [T88 non-Wiki reannotation](wordseg-t88-nonwiki-quality/): 1200 original raw /2400 A/B+326 C/audit, 1100 strict accepted, 127 high random audit99.80% S boundary agreement; 176 new stable types, 2833 pairs, 4566 triples.
+- [T90 clean v8](wordseg-t90-nonwiki-growth/): 7819 train /234719 supervised legal positions, zero final raw overlap.
+- [T91 exact-zero compact](wordseg-t91-nonwiki-distill/): **45,949 B76.7379**, 95,100 B75.9398, 291,710 B78.8471. Tiny improves; 95/291 retained prior champions.
+
 ## Current direction
 Payank's structure should provide **probabilistic** priors rather than hard rules or mandatory etymology classes: native Thai-like syllable structure, Indic consonant sequences and silent/implicit vowel marks, Khmer-like weak presyllables and clusters, modern transliteration and adapted codas, plus mixed/unknown forms. Royal register is context, not one etymology. Common cues can cross word boundaries (45.3% of Pali-compatible grapheme-pair occurrences in one held diagnostic). A span-level type estimate should combine contextual evidence and phonology, with no forced origin label.
 

@@ -1,0 +1,12 @@
+{
+  "scope": "Strict v8: preserve v7 control; add non-Wiki reannotation train from T88. No old weak labels.",
+  "rows": 7819,
+  "by_source": {
+    "T86-clean-v7": 6719,
+    "T88-nonwiki": 1100
+  },
+  "chars": 386780,
+  "shortMasked": 1527,
+  "longMasked": 2373,
+  "quarantined": {}
+}

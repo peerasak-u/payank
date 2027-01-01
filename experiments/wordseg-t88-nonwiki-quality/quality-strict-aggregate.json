@@ -1,0 +1,23 @@
+{
+  "scope": "Independent strict T88 gate: exact nested pair C endorsement only, legal cuts and task-specific mask budgets, conservative handling of disagreements. Training only.",
+  "counts": {
+    "candidateRows": 1129,
+    "accepted": 1100,
+    "exact": 1041,
+    "shortMaskLegal": 82,
+    "longMaskLegal": 122,
+    "shortMaskAll": 82,
+    "longMaskAll": 122,
+    "thirdRows": 326,
+    "thirdNonExactPair": 59,
+    "partial": 59,
+    "thirdExactPair": 239,
+    "shortResolved": 111,
+    "longResolved": 130,
+    "quarantined": 29,
+    "reject:third uncertain": 28,
+    "reject:insufficient legal supervision": 1
+  },
+  "accepted": 1100,
+  "quarantined": 29
+}

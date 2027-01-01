@@ -1,0 +1,392 @@
+{
+  "scope": "Own train only, stable = no criterion-specific masked UTF-16 boundary at either endpoint or inside token; pair/triple stable only if every participating lexical token stable. Lexical types include tokens with alphanumeric character; punctuation excluded; within-run contexts do not cross whitespace or punctuation; AcrossWhitespace allows crossing whitespace only. Shapes are coarse Thai consonant class, vowel position, tone/diacritic, Latin/digit categories; types are Unicode exact, no normalization.",
+  "rows": {
+    "v7": 6719,
+    "t88": 1100,
+    "v7Unique": 6719,
+    "t88Unique": 1100,
+    "exactOverlap": 0,
+    "whitespaceNormalizedOverlap": 0,
+    "normalizedChar5gramJaccardNearDuplicateT88Rows": {
+      "0.5": 6,
+      "0.7": 1,
+      "0.8": 1,
+      "0.9": 0
+    },
+    "nearDuplicateMethod": "Maximum cross-set normalized character 5-gram Jaccard, exact indexed scan for >=0.5; no paraphrase claims."
+  },
+  "short": {
+    "v7": {
+      "lengths": {
+        "count": 70840,
+        "mean": 4.744,
+        "median": 4.0,
+        "p90": 8,
+        "max": 42,
+        "bins": {
+          "7-10": 12601,
+          "2-3": 29175,
+          "4-6": 25821,
+          "1": 700,
+          "11+": 2543
+        }
+      },
+      "stableLengths": {
+        "count": 68950,
+        "mean": 4.696,
+        "median": 4.0,
+        "p90": 8,
+        "max": 42,
+        "bins": {
+          "7-10": 12179,
+          "2-3": 28663,
+          "4-6": 25167,
+          "1": 684,
+          "11+": 2257
+        }
+      },
+      "tokenOccurrences": 70840,
+      "maskedPotentialTokenOccurrences": 1890,
+      "tokenKindOccurrences": {
+        "thai": 68253,
+        "numeric": 1830,
+        "latin": 562,
+        "latin+numeric": 161,
+        "other": 11,
+        "mixedThaiLatinNumeric": 23
+      },
+      "stableTokenKindOccurrences": {
+        "thai": 66378,
+        "numeric": 1818,
+        "latin": 562,
+        "latin+numeric": 159,
+        "other": 11,
+        "mixedThaiLatinNumeric": 22
+      },
+      "rowsWithKind": {
+        "thai": 6719,
+        "numeric": 1371,
+        "latin": 452,
+        "latin+numeric": 153,
+        "other": 8,
+        "mixedThaiLatinNumeric": 19
+      }
+    },
+    "t88": {
+      "lengths": {
+        "count": 8914,
+        "mean": 4.374,
+        "median": 4.0,
+        "p90": 7,
+        "max": 16,
+        "bins": {
+          "2-3": 4162,
+          "4-6": 3234,
+          "7-10": 1296,
+          "11+": 173,
+          "1": 49
+        }
+      },
+      "stableLengths": {
+        "count": 8808,
+        "mean": 4.355,
+        "median": 4.0,
+        "p90": 7,
+        "max": 16,
+        "bins": {
+          "2-3": 4130,
+          "4-6": 3195,
+          "7-10": 1278,
+          "11+": 157,
+          "1": 48
+        }
+      },
+      "tokenOccurrences": 8914,
+      "maskedPotentialTokenOccurrences": 106,
+      "tokenKindOccurrences": {
+        "thai": 8861,
+        "numeric": 50,
+        "mixedThaiLatinNumeric": 1,
+        "latin": 2
+      },
+      "stableTokenKindOccurrences": {
+        "thai": 8755,
+        "numeric": 50,
+        "mixedThaiLatinNumeric": 1,
+        "latin": 2
+      },
+      "rowsWithKind": {
+        "thai": 1100,
+        "numeric": 45,
+        "mixedThaiLatinNumeric": 1,
+        "latin": 2
+      }
+    },
+    "types": {
+      "token": {
+        "v7Potential": 11860,
+        "v7Stable": 11498,
+        "t88Potential": 1341,
+        "t88Stable": 1334,
+        "potentialNew": 177,
+        "stableNewVsStable": 181,
+        "stableNewVsAllPotential": 176,
+        "potentialOverlap": 1164,
+        "stableOverlap": 1153
+      },
+      "pair": {
+        "v7Potential": 36138,
+        "v7Stable": 34646,
+        "t88Potential": 4524,
+        "t88Stable": 4461,
+        "potentialNew": 2881,
+        "stableNewVsStable": 2846,
+        "stableNewVsAllPotential": 2833,
+        "potentialOverlap": 1643,
+        "stableOverlap": 1615
+      },
+      "triple": {
+        "v7Potential": 40670,
+        "v7Stable": 38343,
+        "t88Potential": 5120,
+        "t88Stable": 5006,
+        "potentialNew": 4675,
+        "stableNewVsStable": 4568,
+        "stableNewVsAllPotential": 4566,
+        "potentialOverlap": 445,
+        "stableOverlap": 438
+      },
+      "shape": {
+        "v7Potential": 7747,
+        "v7Stable": 7455,
+        "t88Potential": 892,
+        "t88Stable": 885,
+        "potentialNew": 105,
+        "stableNewVsStable": 107,
+        "stableNewVsAllPotential": 104,
+        "potentialOverlap": 787,
+        "stableOverlap": 778
+      },
+      "thaiShape": {
+        "v7Potential": 7538,
+        "v7Stable": 7249,
+        "t88Potential": 883,
+        "t88Stable": 876,
+        "potentialNew": 104,
+        "stableNewVsStable": 106,
+        "stableNewVsAllPotential": 103,
+        "potentialOverlap": 779,
+        "stableOverlap": 770
+      },
+      "pairAcrossWhitespace": {
+        "v7Potential": 43202,
+        "v7Stable": 41429,
+        "t88Potential": 4603,
+        "t88Stable": 4540,
+        "potentialNew": 2932,
+        "stableNewVsStable": 2898,
+        "stableNewVsAllPotential": 2885,
+        "potentialOverlap": 1671,
+        "stableOverlap": 1642
+      },
+      "tripleAcrossWhitespace": {
+        "v7Potential": 51356,
+        "v7Stable": 48300,
+        "t88Potential": 5245,
+        "t88Stable": 5128,
+        "potentialNew": 4793,
+        "stableNewVsStable": 4683,
+        "stableNewVsAllPotential": 4681,
+        "potentialOverlap": 452,
+        "stableOverlap": 445
+      }
+    }
+  },
+  "long": {
+    "v7": {
+      "lengths": {
+        "count": 67136,
+        "mean": 5.006,
+        "median": 4.0,
+        "p90": 9,
+        "max": 56,
+        "bins": {
+          "7-10": 11075,
+          "2-3": 27892,
+          "4-6": 23423,
+          "11+": 4048,
+          "1": 698
+        }
+      },
+      "stableLengths": {
+        "count": 63757,
+        "mean": 4.909,
+        "median": 4,
+        "p90": 9,
+        "max": 56,
+        "bins": {
+          "7-10": 10202,
+          "2-3": 27119,
+          "4-6": 22230,
+          "11+": 3526,
+          "1": 680
+        }
+      },
+      "tokenOccurrences": 67136,
+      "maskedPotentialTokenOccurrences": 3379,
+      "tokenKindOccurrences": {
+        "thai": 64550,
+        "numeric": 1827,
+        "latin": 558,
+        "latin+numeric": 161,
+        "mixedThaiLatinNumeric": 29,
+        "other": 11
+      },
+      "stableTokenKindOccurrences": {
+        "thai": 61193,
+        "numeric": 1814,
+        "latin": 554,
+        "latin+numeric": 158,
+        "mixedThaiLatinNumeric": 27,
+        "other": 11
+      },
+      "rowsWithKind": {
+        "thai": 6719,
+        "numeric": 1368,
+        "latin": 449,
+        "latin+numeric": 153,
+        "mixedThaiLatinNumeric": 25,
+        "other": 8
+      }
+    },
+    "t88": {
+      "lengths": {
+        "count": 8700,
+        "mean": 4.482,
+        "median": 4.0,
+        "p90": 8,
+        "max": 21,
+        "bins": {
+          "2-3": 4093,
+          "4-6": 3042,
+          "7-10": 1240,
+          "11+": 276,
+          "1": 49
+        }
+      },
+      "stableLengths": {
+        "count": 8518,
+        "mean": 4.441,
+        "median": 4.0,
+        "p90": 8,
+        "max": 21,
+        "bins": {
+          "2-3": 4044,
+          "4-6": 2988,
+          "7-10": 1188,
+          "11+": 250,
+          "1": 48
+        }
+      },
+      "tokenOccurrences": 8700,
+      "maskedPotentialTokenOccurrences": 182,
+      "tokenKindOccurrences": {
+        "thai": 8647,
+        "numeric": 50,
+        "mixedThaiLatinNumeric": 1,
+        "latin": 2
+      },
+      "stableTokenKindOccurrences": {
+        "thai": 8465,
+        "numeric": 50,
+        "mixedThaiLatinNumeric": 1,
+        "latin": 2
+      },
+      "rowsWithKind": {
+        "thai": 1100,
+        "numeric": 45,
+        "mixedThaiLatinNumeric": 1,
+        "latin": 2
+      }
+    },
+    "types": {
+      "token": {
+        "v7Potential": 12748,
+        "v7Stable": 11860,
+        "t88Potential": 1370,
+        "t88Stable": 1353,
+        "potentialNew": 232,
+        "stableNewVsStable": 232,
+        "stableNewVsAllPotential": 227,
+        "potentialOverlap": 1138,
+        "stableOverlap": 1121
+      },
+      "pair": {
+        "v7Potential": 34511,
+        "v7Stable": 31818,
+        "t88Potential": 4487,
+        "t88Stable": 4380,
+        "potentialNew": 2921,
+        "stableNewVsStable": 2851,
+        "stableNewVsAllPotential": 2834,
+        "potentialOverlap": 1566,
+        "stableOverlap": 1529
+      },
+      "triple": {
+        "v7Potential": 38154,
+        "v7Stable": 34523,
+        "t88Potential": 5029,
+        "t88Stable": 4852,
+        "potentialNew": 4622,
+        "stableNewVsStable": 4450,
+        "stableNewVsAllPotential": 4448,
+        "potentialOverlap": 407,
+        "stableOverlap": 402
+      },
+      "shape": {
+        "v7Potential": 8931,
+        "v7Stable": 8213,
+        "t88Potential": 930,
+        "t88Stable": 913,
+        "potentialNew": 157,
+        "stableNewVsStable": 155,
+        "stableNewVsAllPotential": 152,
+        "potentialOverlap": 773,
+        "stableOverlap": 758
+      },
+      "thaiShape": {
+        "v7Potential": 8715,
+        "v7Stable": 8001,
+        "t88Potential": 921,
+        "t88Stable": 904,
+        "potentialNew": 156,
+        "stableNewVsStable": 154,
+        "stableNewVsAllPotential": 151,
+        "potentialOverlap": 765,
+        "stableOverlap": 750
+      },
+      "pairAcrossWhitespace": {
+        "v7Potential": 41641,
+        "v7Stable": 38463,
+        "t88Potential": 4567,
+        "t88Stable": 4458,
+        "potentialNew": 2976,
+        "stableNewVsStable": 2906,
+        "stableNewVsAllPotential": 2889,
+        "potentialOverlap": 1591,
+        "stableOverlap": 1552
+      },
+      "tripleAcrossWhitespace": {
+        "v7Potential": 48561,
+        "v7Stable": 43723,
+        "t88Potential": 5153,
+        "t88Stable": 4971,
+        "potentialNew": 4739,
+        "stableNewVsStable": 4563,
+        "stableNewVsAllPotential": 4561,
+        "potentialOverlap": 414,
+        "stableOverlap": 408
+      }
+    }
+  }
+}

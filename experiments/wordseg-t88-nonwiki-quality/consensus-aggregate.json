@@ -1,0 +1,62 @@
+{
+  "scope": "Targeted non-Wiki old raw training rows reannotated independently in fresh AI contexts; never old weak labels. Separate S/L masks, uncertain rows quarantined. All train-only, no held/model data.",
+  "overall": {
+    "rows": 1200,
+    "shortExact": 1025,
+    "longExact": 997,
+    "bothExact": 981,
+    "shortTP": 10059,
+    "shortTotal": 20325,
+    "longTP": 9809,
+    "longTotal": 19864,
+    "uncertainRows": 71,
+    "accepted": 1129,
+    "acceptedPartial": 183,
+    "shortBoundaryAgreementF1": 0.9898154981549816,
+    "longBoundaryAgreementF1": 0.9876157873540072
+  },
+  "by_arm": {
+    "authored-multiregister-v8": {
+      "rows": 300,
+      "shortExact": 212,
+      "longExact": 186,
+      "bothExact": 178,
+      "shortTP": 3749,
+      "shortTotal": 7608,
+      "longTP": 3562,
+      "longTotal": 7266,
+      "uncertainRows": 22,
+      "shortBoundaryAgreementF1": 0.9855415352260778,
+      "longBoundaryAgreementF1": 0.9804569226534544
+    },
+    "talpco-weakword": {
+      "rows": 300,
+      "shortExact": 278,
+      "longExact": 277,
+      "bothExact": 273,
+      "shortTP": 2085,
+      "shortTotal": 4196,
+      "longTP": 2068,
+      "longTotal": 4163,
+      "uncertainRows": 17,
+      "shortBoundaryAgreementF1": 0.9938036224976168,
+      "longBoundaryAgreementF1": 0.9935142925774681
+    },
+    "tatoeba": {
+      "rows": 600,
+      "shortExact": 535,
+      "longExact": 534,
+      "bothExact": 530,
+      "shortTP": 4225,
+      "shortTotal": 8521,
+      "longTP": 4179,
+      "longTotal": 8435,
+      "uncertainRows": 32,
+      "shortBoundaryAgreementF1": 0.9916676446426476,
+      "longBoundaryAgreementF1": 0.9908713692946058
+    }
+  },
+  "shortMasked": 172,
+  "longMasked": 208,
+  "quarantined": 71
+}
