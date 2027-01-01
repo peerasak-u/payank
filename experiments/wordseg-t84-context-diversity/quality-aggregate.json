@@ -1,0 +1,38 @@
+{
+  "scope": "Strict nested annotation gate; evaluation requires three identical high labels, training masks unresolved disputes; subjective uncertainty quarantined. AI agreement is not human gold; report acceptance to avoid obscuring evaluation selection bias.",
+  "stats": {
+    "bothLegal": 330,
+    "bothExact": 207,
+    "uncertainAB": 68,
+    "reject:review uncertainty": 87,
+    "reject:evaluation not unanimous": 37
+  },
+  "byPartition": {
+    "held": {
+      "rows": 27,
+      "long80plus": 4,
+      "partial": 0
+    },
+    "train": {
+      "rows": 148,
+      "long80plus": 40,
+      "partial": 11
+    },
+    "fit": {
+      "rows": 31,
+      "long80plus": 3,
+      "partial": 0
+    }
+  },
+  "accepted": 206,
+  "quarantined": 124,
+  "third": 212,
+  "partialDiagnostic": {
+    "rows": 36,
+    "fit": 22,
+    "held": 14,
+    "long80plus": 17,
+    "scope": "Separate stable-position boundary diagnostic only; never train or whole-sentence Word F1."
+  },
+  "sha256": "5c79886cb67348989337bff53eb33fce40d24e303070df54b86c9ed7ad84086a"
+}

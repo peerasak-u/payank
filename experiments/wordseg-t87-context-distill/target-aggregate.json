@@ -1,0 +1,54 @@
+{
+  "scope": "Clean-only teacher weights from T86 context clean-v7 consensus, no old-label or external model targets. Zero level exact, quantizer fits observed training features only, unobserved features remain zero. Teacher-only vs hard-short/teacher mixture distillation.",
+  "positions": 209141,
+  "arms": [
+    {
+      "bits": 16,
+      "teacherId": "expanded-b16-ep8-float",
+      "observedCoefficients": 65536,
+      "unobservedCoefficients": 0,
+      "levels": [
+        -127,
+        -31,
+        0,
+        37
+      ],
+      "scale": 0.016077089019042846,
+      "bias": -0.19555523395538332,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 16389
+    },
+    {
+      "bits": 18,
+      "teacherId": "expanded-b18-ep2-float",
+      "observedCoefficients": 262061,
+      "unobservedCoefficients": 83,
+      "levels": [
+        -127,
+        -30,
+        0,
+        37
+      ],
+      "scale": 0.011646864258565676,
+      "bias": -0.5147251605987548,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 65541
+    },
+    {
+      "bits": 20,
+      "teacherId": "expanded-b20-ep8-packed",
+      "observedCoefficients": 907182,
+      "unobservedCoefficients": 141394,
+      "levels": [
+        -127,
+        -33,
+        0,
+        35
+      ],
+      "scale": 0.010873178476397334,
+      "bias": -0.9788320064544678,
+      "teacherFitFrozenThresholdIncluded": false,
+      "rawPackedBytes": 262149
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# T87 compact strict clean v7
+Per-size fit-frozen exact-zero 2-bit student, OpenThai 40,073 evaluation once: 45,946 B 75.2951/87.8460 boundary; 95,102 B 77.6945/89.1688; 291,710 B 79.0364/89.9773 (best clean-only 291 KB so far; below T57 80.2304; T74 95 KB78.1171 remains). More original contexts benefit same-size 291 KB clean-only model, mixed 95 KB. Retain existing best; no runtime dictionary added.

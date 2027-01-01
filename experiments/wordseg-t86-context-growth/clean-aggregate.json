@@ -1,0 +1,12 @@
+{
+  "scope": "Strict v7: preserve v6 control; add original contextual train families from T84. No old weak labels.",
+  "rows": 6719,
+  "by_source": {
+    "T81-clean-v6": 6571,
+    "T84-context": 148
+  },
+  "chars": 347601,
+  "shortMasked": 1445,
+  "longMasked": 2251,
+  "quarantined": {}
+}

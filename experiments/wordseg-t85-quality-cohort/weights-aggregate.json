@@ -1,0 +1,52 @@
+{
+  "scope": "Training-only weighting: fixed clean v6 rows, equal positions and epochs, no extra labels. Group mass based on historical corpus cohort, partial reviews downweighted .65; normalize to equal total weight.",
+  "n": 203254,
+  "mass": {
+    "T73-coverage": 112434,
+    "T72-broad": 29832,
+    "T77-Wiki": 60988
+  },
+  "groupCount": {
+    "T73-coverage": 4129,
+    "T72-broad": 1183,
+    "T77-Wiki": 1259
+  },
+  "stats": {
+    "uniform": {
+      "weightedGroupMass": {
+        "T73-coverage": 112434,
+        "T72-broad": 29832,
+        "T77-Wiki": 60988
+      },
+      "min": 1,
+      "max": 1
+    },
+    "cohort": {
+      "weightedGroupMass": {
+        "T73-coverage": 90270.83846754795,
+        "T72-broad": 46498.59503032165,
+        "T77-Wiki": 66484.56650213097
+      },
+      "min": 0.8028784750835887,
+      "max": 1.558681785677183
+    },
+    "quality": {
+      "weightedGroupMass": {
+        "T73-coverage": 111992.2507024278,
+        "T72-broad": 31552.792585955092,
+        "T77-Wiki": 59708.95671161709
+      },
+      "min": 0.7233854292002401,
+      "max": 1.1129006603080616
+    },
+    "both": {
+      "weightedGroupMass": {
+        "T73-coverage": 89505.23115956296,
+        "T72-broad": 48955.99638149746,
+        "T77-Wiki": 64792.7724589404
+      },
+      "min": 0.578136251856073,
+      "max": 1.7267302268281437
+    }
+  }
+}

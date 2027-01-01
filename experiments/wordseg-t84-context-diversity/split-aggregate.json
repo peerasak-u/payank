@@ -1,0 +1,30 @@
+{
+  "scope": "Original raw generation by 3 independent contextual teams, no labels. Frozen family split before annotation, raw normalized exact overlap removed against clean-v6. No official benchmark data used to construct examples.",
+  "rows": 330,
+  "families": 110,
+  "partitions": {
+    "held": 62,
+    "train": 198,
+    "fit": 70
+  },
+  "long80plus": {
+    "fit": 23,
+    "train": 66,
+    "held": 21
+  },
+  "by_source": {
+    "compound": 110,
+    "everyday": 110,
+    "formal": 110
+  },
+  "groups": [
+    55,
+    55,
+    55,
+    55,
+    55,
+    55
+  ],
+  "dropped": 0,
+  "rawMapSha256": "f1e81313101385b18fc21ef98fd53910fbff6a0984df0b68d5cf54858249d849"
+}

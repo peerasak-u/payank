@@ -1,0 +1,22 @@
+{
+  "scope": "Clean-only teacher weights from T85 fit-best quality-weighted strict v6 consensus, no old-label or external model targets. Zero level exact, quantizer fits observed training features only, unobserved features remain zero. Teacher-only vs hard-short/teacher mixture distillation.",
+  "positions": 203254,
+  "arms": [
+    {
+      "bits": 18,
+      "teacherId": "quality-b18-ep2-float",
+      "observedCoefficients": 262037,
+      "unobservedCoefficients": 107,
+      "levels": [
+        -127,
+        -30,
+        0,
+        39
+      ],
+      "scale": 0.011474190232188068,
+      "bias": -0.5030533194541931,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 65541
+    }
+  ]
+}

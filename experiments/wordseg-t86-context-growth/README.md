@@ -1,0 +1,2 @@
+# T86 clean v7
+6,719 clean train rows (6,571 prior + 148 T84), 209,141 legal supervised positions, no normalized exact/full-row containment in any official/prior/T84 evaluation text (incl partial). Same zero-init clean scalar trainer, family fit includes T84 unanimous fit, objective old / equal fresh family cohorts. T86 float T84 Word F1 95.99% (27 unanimous held, not official), 10/12 exact unseen spans. No release promotion.

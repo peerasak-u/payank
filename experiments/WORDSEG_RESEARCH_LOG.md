@@ -117,6 +117,11 @@ All official scores are frozen JS predictions across 40,073 texts / seven sets. 
 - [T82 clean distill](wordseg-t82-strict-wiki-distill/): 45,947 B75.0146 /95,101 B77.8801 /291,710 B78.6300. Recover 95/291 from T76; T74 and T57 remain best at respective budgets.
 - [T83 codebook calibration](wordseg-t83-balanced-codebook/): row-frequency reweighting and tempered/uniform train-only calibration, same 2-bit; no fit gain vs count baseline.
 
+- [T84 original context corpus](wordseg-t84-context-diversity/): 330 raw / 110 frozen families, 872 blind reviews, 206 strict accepted (148 train, 31 fit, 27 held), 36 separate partial stable-boundary diagnostics. Explicit selection bias, no public raw.
+- [T85 quality/cohort weighting](wordseg-t85-quality-cohort/): same v6 positions, quality weighting float slight fit gain, no held improvement. T89 95 KB failed fit.
+- [T86 clean v7](wordseg-t86-context-growth/): 6719 / 209141 supervised positions, zero final raw overlap including new T84 evaluation partitions.
+- [T87 exact-zero compact](wordseg-t87-context-distill/): 45,946 B75.2951 /95,102 B77.6945 /291,710 B79.0364. Best clean-only 291KB so far, retains old practical champions.
+
 ## Current direction
 Payank's structure should provide **probabilistic** priors rather than hard rules or mandatory etymology classes: native Thai-like syllable structure, Indic consonant sequences and silent/implicit vowel marks, Khmer-like weak presyllables and clusters, modern transliteration and adapted codas, plus mixed/unknown forms. Royal register is context, not one etymology. Common cues can cross word boundaries (45.3% of Pali-compatible grapheme-pair occurrences in one held diagnostic). A span-level type estimate should combine contextual evidence and phonology, with no forced origin label.
 

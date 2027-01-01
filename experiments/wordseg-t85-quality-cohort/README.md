@@ -1,0 +1,2 @@
+# T85 weight by quality and cohort, matched v6
+Same 203,254 training positions, same optimizer and seed and clean labels. Prior cohort balancing, partial consensus weight .65, both or uniform; normalized total weight. Best float fit quality 90.87 vs uniform90.694; held89.795 vs89.859. Both had higher held90.179, lower fit90.612; no post-hoc switching. Packed results did not beat uniform. T89 tests fit-selected quality teacher, no promotion.
