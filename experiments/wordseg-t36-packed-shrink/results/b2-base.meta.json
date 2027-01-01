@@ -1,0 +1,32 @@
+{
+  "id": "b2-base",
+  "bits": [
+    2,
+    8,
+    8
+  ],
+  "rawBytes": 449995,
+  "quantization": {
+    "base/weights.bin": {
+      "bits": 2,
+      "levels": [
+        -27,
+        -8,
+        1,
+        14
+      ],
+      "mse": 13.49532413482666,
+      "bytes": 262149
+    },
+    "experts.bin": {
+      "bits": 8,
+      "bytes": 131072,
+      "mse": 0
+    },
+    "router.bin": {
+      "bits": 8,
+      "bytes": 16384,
+      "mse": 0
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "b2-all",
+  "bits": [
+    2,
+    2,
+    2
+  ],
+  "rawBytes": 339413,
+  "quantization": {
+    "base/weights.bin": {
+      "bits": 2,
+      "levels": [
+        -27,
+        -8,
+        1,
+        14
+      ],
+      "mse": 13.49532413482666,
+      "bytes": 262149
+    },
+    "experts.bin": {
+      "bits": 2,
+      "levels": [
+        -25,
+        -6,
+        1,
+        20
+      ],
+      "mse": 16.755104064941406,
+      "bytes": 32773
+    },
+    "router.bin": {
+      "bits": 2,
+      "levels": [
+        -22,
+        -5,
+        10,
+        33
+      ],
+      "mse": 39.16668701171875,
+      "bytes": 4101
+    }
+  }
+}

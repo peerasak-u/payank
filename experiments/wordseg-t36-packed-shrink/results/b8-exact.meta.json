@@ -1,0 +1,26 @@
+{
+  "id": "b8-exact",
+  "bits": [
+    8,
+    8,
+    8
+  ],
+  "rawBytes": 1236422,
+  "quantization": {
+    "base/weights.bin": {
+      "bits": 8,
+      "bytes": 1048576,
+      "mse": 0
+    },
+    "experts.bin": {
+      "bits": 8,
+      "bytes": 131072,
+      "mse": 0
+    },
+    "router.bin": {
+      "bits": 8,
+      "bytes": 16384,
+      "mse": 0
+    }
+  }
+}
