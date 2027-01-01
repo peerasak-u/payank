@@ -1,0 +1,1799 @@
+{
+  "definitions": {
+    "labels": "tokens, not inferred syllables or gold; whitespace tokens excluded; Thai-pure token means only selected Thai letters/marks, no punctuation or digits; Unicode code-point length (NFC).",
+    "coda": "last written character proxy only, not a phonetic analysis; overlapping consonant groups are orthographic classes.",
+    "indic": "orthographic clue only, not etymology.",
+    "shape": "token type + Thai code-point length capped at 12 + presence of tone; collision is not proof of copying. Long row shape considers >=8 tokens.",
+    "families": "provided training-family identifiers only, aggregated.",
+    "template": "exact text and token sequence repeated counts, abstract structural collisions reported separately. Raw texts and word inventories excluded."
+  },
+  "datasets": {
+    "T61": {
+      "rows": 2329,
+      "source_profiles": {
+        "payank-t54-own-teacher": {
+          "rows": 456,
+          "Thai_tokens": 4616,
+          "Thai_types": 1544,
+          "Thai_types_length9plus": 191,
+          "row_mix": {
+            "Thai": 448,
+            "Thai+digit": 5,
+            "Thai+Latin": 2,
+            "Thai+Latin+digit": 1
+          },
+          "row_nonspace_token_lengths": {
+            "4-8": 111,
+            "9-16": 338,
+            "17-32": 7
+          },
+          "rows_masks": 227
+        },
+        "payank-t55-mixed-teacher": {
+          "rows": 243,
+          "Thai_tokens": 1507,
+          "Thai_types": 557,
+          "Thai_types_length9plus": 25,
+          "row_mix": {
+            "Thai+Latin+digit": 115,
+            "Thai+Latin": 57,
+            "Thai+digit": 70,
+            "Thai": 1
+          },
+          "row_nonspace_token_lengths": {
+            "4-8": 149,
+            "9-16": 94
+          },
+          "rows_masks": 110
+        },
+        "payank-t56-real-teacher": {
+          "rows": 283,
+          "Thai_tokens": 2286,
+          "Thai_types": 641,
+          "Thai_types_length9plus": 64,
+          "row_mix": {
+            "Thai": 268,
+            "Thai+digit": 3,
+            "Thai+Latin": 12
+          },
+          "row_nonspace_token_lengths": {
+            "4-8": 191,
+            "9-16": 83,
+            "17-32": 9
+          },
+          "rows_masks": 88
+        },
+        "payank-t58-label-repair": {
+          "rows": 492,
+          "Thai_tokens": 4057,
+          "Thai_types": 1811,
+          "Thai_types_length9plus": 380,
+          "row_mix": {
+            "Thai": 358,
+            "Thai+Latin": 16,
+            "Thai+digit": 97,
+            "Thai+Latin+digit": 21
+          },
+          "row_nonspace_token_lengths": {
+            "9-16": 196,
+            "4-8": 244,
+            "17-32": 35,
+            "0-3": 17
+          },
+          "rows_masks": 242
+        },
+        "payank-t59-scaled-repair": {
+          "rows": 855,
+          "Thai_tokens": 6560,
+          "Thai_types": 2356,
+          "Thai_types_length9plus": 510,
+          "row_mix": {
+            "Thai": 615,
+            "Thai+digit": 171,
+            "Thai+Latin+digit": 46,
+            "Thai+Latin": 23
+          },
+          "row_nonspace_token_lengths": {
+            "9-16": 312,
+            "4-8": 493,
+            "17-32": 39,
+            "0-3": 11
+          },
+          "rows_masks": 377
+        }
+      },
+      "contextual_same_surface_contrast": {
+        "merged_types_len4plus": 3934,
+        "adjacent_split_surface_types_len4plus": 11590,
+        "both_seen": 187,
+        "both_seen_merged_occurrences": 661,
+        "both_seen_split_occurrences": 538,
+        "both_seen_one_or_both_classes_singletons": 146,
+        "both_seen_each_class_at_least_two": 41
+      },
+      "sources": {
+        "payank-t54-own-teacher": 456,
+        "payank-t55-mixed-teacher": 243,
+        "payank-t56-real-teacher": 283,
+        "payank-t58-label-repair": 492,
+        "payank-t59-scaled-repair": 855
+      },
+      "domains": {},
+      "rows_with_masks": 1044,
+      "masked_positions_total": 1623,
+      "all_non_space_tokens": 20529,
+      "token_kinds": {
+        "Thai": 19026,
+        "other": 230,
+        "digit-containing": 525,
+        "punctuation": 342,
+        "Latin-containing": 298,
+        "Latin+digit": 71,
+        "Thai+digit": 37
+      },
+      "thai_token_count": 19026,
+      "thai_type_count": 4501,
+      "thai_type_frequency": {
+        "unique": 4501,
+        "singletons": 2761,
+        "doubletons": 663,
+        "frequency_le_5": 3947,
+        "max_frequency": 456,
+        "occurrences": 19026,
+        "top10_share_pct": 13.46,
+        "top50_share_pct": 29.55,
+        "top100_share_pct": 39.54,
+        "excess_repeated_occurrences": 14525,
+        "occurrences_from_repeated_types": 16265
+      },
+      "thai_short_word_frequency": {
+        "unique": 567,
+        "singletons": 210,
+        "doubletons": 88,
+        "frequency_le_5": 380,
+        "max_frequency": 456,
+        "occurrences": 7836,
+        "top10_share_pct": 31.29,
+        "top50_share_pct": 64.99,
+        "top100_share_pct": 80.41,
+        "excess_repeated_occurrences": 7269,
+        "occurrences_from_repeated_types": 7626
+      },
+      "thai_long_label_token_count": 17530,
+      "thai_long_label_type_count": 4710,
+      "token_char_length_occurrences": {
+        "6-8": 4422,
+        "2-3": 7829,
+        "4-5": 5200,
+        "9-12": 1315,
+        "13-18": 231,
+        "19+": 22,
+        "1": 7
+      },
+      "token_char_length_types": {
+        "6-8": 1875,
+        "2-3": 565,
+        "4-5": 1064,
+        "9-12": 839,
+        "13-18": 141,
+        "19+": 15,
+        "1": 2
+      },
+      "thai_character_class_counts": {
+        "consonant": 55673,
+        "preposed_vowel": 7599,
+        "vowel_marks": 19827,
+        "tone": 6907,
+        "indic_compatible_letter": 2159,
+        "cancellation": 998
+      },
+      "consonant_inventory_coverage": 42,
+      "vowel_inventory_coverage": 16,
+      "coda_written_proxy_tokens": {
+        "sonorant-compatible": 8617,
+        "vowel-or-tone-final": 5293,
+        "stop-compatible": 3733,
+        "other-final-consonant": 672,
+        "cancellation-mark": 696,
+        "other": 15
+      },
+      "orthographic_clues": {
+        "preposed_vowel": {
+          "token_count": 6927,
+          "token_pct": 36.41,
+          "type_count": 1893,
+          "type_pct": 42.06,
+          "rows_with_clue": 2227,
+          "singleton_types": 1280
+        },
+        "above_or_below_vowel": {
+          "token_count": 9646,
+          "token_pct": 50.7,
+          "type_count": 2838,
+          "type_pct": 63.05,
+          "rows_with_clue": 2312,
+          "singleton_types": 1840
+        },
+        "tone_mark": {
+          "token_count": 6415,
+          "token_pct": 33.72,
+          "type_count": 1318,
+          "type_pct": 29.28,
+          "rows_with_clue": 2118,
+          "singleton_types": 736
+        },
+        "cancellation_mark": {
+          "token_count": 921,
+          "token_pct": 4.84,
+          "type_count": 657,
+          "type_pct": 14.6,
+          "rows_with_clue": 682,
+          "singleton_types": 527
+        },
+        "mai_taikhu": {
+          "token_count": 639,
+          "token_pct": 3.36,
+          "type_count": 164,
+          "type_pct": 3.64,
+          "rows_with_clue": 546,
+          "singleton_types": 121
+        },
+        "double_ro_rua": {
+          "token_count": 136,
+          "token_pct": 0.71,
+          "type_count": 80,
+          "type_pct": 1.78,
+          "rows_with_clue": 129,
+          "singleton_types": 52
+        },
+        "rare_indic_compatible_consonant": {
+          "token_count": 1697,
+          "token_pct": 8.92,
+          "type_count": 687,
+          "type_pct": 15.26,
+          "rows_with_clue": 1127,
+          "singleton_types": 442
+        },
+        "consecutive_consonants": {
+          "token_count": 10003,
+          "token_pct": 52.58,
+          "type_count": 3403,
+          "type_pct": 75.61,
+          "rows_with_clue": 2307,
+          "singleton_types": 2202
+        },
+        "three_consecutive_consonants": {
+          "token_count": 3661,
+          "token_pct": 19.24,
+          "type_count": 1524,
+          "type_pct": 33.86,
+          "rows_with_clue": 1781,
+          "singleton_types": 1046
+        },
+        "final_written_stop_compatible": {
+          "token_count": 3733,
+          "token_pct": 19.62,
+          "type_count": 984,
+          "type_pct": 21.86,
+          "rows_with_clue": 1858,
+          "singleton_types": 628
+        },
+        "final_written_sonorant_compatible": {
+          "token_count": 8617,
+          "token_pct": 45.29,
+          "type_count": 1932,
+          "type_pct": 42.92,
+          "rows_with_clue": 2247,
+          "singleton_types": 1092
+        },
+        "final_cancelled": {
+          "token_count": 696,
+          "token_pct": 3.66,
+          "type_count": 489,
+          "type_pct": 10.86,
+          "rows_with_clue": 562,
+          "singleton_types": 391
+        },
+        "repetition_mark": {
+          "token_count": 15,
+          "token_pct": 0.08,
+          "type_count": 13,
+          "type_pct": 0.29,
+          "rows_with_clue": 14,
+          "singleton_types": 11
+        },
+        "nikhahit": {
+          "token_count": 5,
+          "token_pct": 0.03,
+          "type_count": 4,
+          "type_pct": 0.09,
+          "rows_with_clue": 4,
+          "singleton_types": 3
+        },
+        "phinthu": {
+          "token_count": 1,
+          "token_pct": 0.01,
+          "type_count": 1,
+          "type_pct": 0.02,
+          "rows_with_clue": 1,
+          "singleton_types": 1
+        },
+        "rare_ancient_vowel": {
+          "token_count": 49,
+          "token_pct": 0.26,
+          "type_count": 26,
+          "type_pct": 0.58,
+          "rows_with_clue": 45,
+          "singleton_types": 16
+        },
+        "long_no_tone_mark": {
+          "token_count": 955,
+          "token_pct": 5.02,
+          "type_count": 687,
+          "type_pct": 15.26,
+          "rows_with_clue": 727,
+          "singleton_types": 546
+        },
+        "long_with_cancellation_or_consonant_cluster": {
+          "token_count": 1027,
+          "token_pct": 5.4,
+          "type_count": 659,
+          "type_pct": 14.64,
+          "rows_with_clue": 768,
+          "singleton_types": 516
+        },
+        "long_multi_mark": {
+          "token_count": 1103,
+          "token_pct": 5.8,
+          "type_count": 681,
+          "type_pct": 15.13,
+          "rows_with_clue": 814,
+          "singleton_types": 534
+        },
+        "loan_like_marks_combo": {
+          "token_count": 292,
+          "token_pct": 1.53,
+          "type_count": 187,
+          "type_pct": 4.15,
+          "rows_with_clue": 259,
+          "singleton_types": 141
+        },
+        "vowel_lead_cluster": {
+          "token_count": 2636,
+          "token_pct": 13.85,
+          "type_count": 1066,
+          "type_pct": 23.68,
+          "rows_with_clue": 1592,
+          "singleton_types": 772
+        }
+      },
+      "orthographic_clue_context_support": {
+        "preposed_vowel": {
+          "types_in_multiple_neighbor_pairs": 599,
+          "types_in_multiple_sources": 447
+        },
+        "above_or_below_vowel": {
+          "types_in_multiple_neighbor_pairs": 968,
+          "types_in_multiple_sources": 734
+        },
+        "tone_mark": {
+          "types_in_multiple_neighbor_pairs": 566,
+          "types_in_multiple_sources": 435
+        },
+        "cancellation_mark": {
+          "types_in_multiple_neighbor_pairs": 123,
+          "types_in_multiple_sources": 77
+        },
+        "mai_taikhu": {
+          "types_in_multiple_neighbor_pairs": 42,
+          "types_in_multiple_sources": 30
+        },
+        "double_ro_rua": {
+          "types_in_multiple_neighbor_pairs": 27,
+          "types_in_multiple_sources": 19
+        },
+        "rare_indic_compatible_consonant": {
+          "types_in_multiple_neighbor_pairs": 237,
+          "types_in_multiple_sources": 180
+        },
+        "consecutive_consonants": {
+          "types_in_multiple_neighbor_pairs": 1168,
+          "types_in_multiple_sources": 879
+        },
+        "three_consecutive_consonants": {
+          "types_in_multiple_neighbor_pairs": 462,
+          "types_in_multiple_sources": 319
+        },
+        "final_written_stop_compatible": {
+          "types_in_multiple_neighbor_pairs": 347,
+          "types_in_multiple_sources": 273
+        },
+        "final_written_sonorant_compatible": {
+          "types_in_multiple_neighbor_pairs": 822,
+          "types_in_multiple_sources": 643
+        },
+        "final_cancelled": {
+          "types_in_multiple_neighbor_pairs": 94,
+          "types_in_multiple_sources": 59
+        },
+        "repetition_mark": {
+          "types_in_multiple_neighbor_pairs": 2,
+          "types_in_multiple_sources": 1
+        },
+        "nikhahit": {
+          "types_in_multiple_neighbor_pairs": 1,
+          "types_in_multiple_sources": 0
+        },
+        "phinthu": {
+          "types_in_multiple_neighbor_pairs": 0,
+          "types_in_multiple_sources": 0
+        },
+        "rare_ancient_vowel": {
+          "types_in_multiple_neighbor_pairs": 9,
+          "types_in_multiple_sources": 7
+        },
+        "long_no_tone_mark": {
+          "types_in_multiple_neighbor_pairs": 131,
+          "types_in_multiple_sources": 88
+        },
+        "long_with_cancellation_or_consonant_cluster": {
+          "types_in_multiple_neighbor_pairs": 130,
+          "types_in_multiple_sources": 89
+        },
+        "long_multi_mark": {
+          "types_in_multiple_neighbor_pairs": 137,
+          "types_in_multiple_sources": 89
+        },
+        "loan_like_marks_combo": {
+          "types_in_multiple_neighbor_pairs": 42,
+          "types_in_multiple_sources": 33
+        },
+        "vowel_lead_cluster": {
+          "types_in_multiple_neighbor_pairs": 286,
+          "types_in_multiple_sources": 203
+        }
+      },
+      "row_char_lengths": {
+        "21-40": 1209,
+        "41-80": 950,
+        "81-160": 110,
+        "0-20": 60
+      },
+      "row_nonspace_token_lengths": {
+        "4-8": 1188,
+        "9-16": 1023,
+        "17-32": 90,
+        "0-3": 28
+      },
+      "row_script_mix": {
+        "Thai": 1690,
+        "Thai+digit": 346,
+        "Thai+Latin": 110,
+        "Thai+Latin+digit": 183
+      },
+      "rows_with_mixed_or_special_patterns": {
+        "repeat_mark": 29,
+        "decimal_or_time": 94,
+        "Latin_digit_adjacent": 47,
+        "dotted_abbreviation_shape": 99,
+        "Thai_digit_adjacent": 274,
+        "Thai_Latin_adjacent": 136,
+        "digit_range_or_hyphen": 81,
+        "url_or_email_like": 2
+      },
+      "exact_text_frequency": {
+        "unique": 2329,
+        "singletons": 2329,
+        "doubletons": 0,
+        "frequency_le_5": 2329,
+        "max_frequency": 1,
+        "occurrences": 2329,
+        "top10_share_pct": 0.43,
+        "top50_share_pct": 2.15,
+        "top100_share_pct": 4.29,
+        "excess_repeated_occurrences": 0,
+        "occurrences_from_repeated_types": 0
+      },
+      "exact_token_sequence_frequency": {
+        "unique": 2329,
+        "singletons": 2329,
+        "doubletons": 0,
+        "frequency_le_5": 2329,
+        "max_frequency": 1,
+        "occurrences": 2329,
+        "top10_share_pct": 0.43,
+        "top50_share_pct": 2.15,
+        "top100_share_pct": 4.29,
+        "excess_repeated_occurrences": 0,
+        "occurrences_from_repeated_types": 0
+      },
+      "abstract_token_shape_frequency": {
+        "unique": 2317,
+        "singletons": 2308,
+        "doubletons": 8,
+        "frequency_le_5": 2317,
+        "max_frequency": 5,
+        "occurrences": 2329,
+        "top10_share_pct": 0.94,
+        "top50_share_pct": 2.66,
+        "top100_share_pct": 4.81,
+        "excess_repeated_occurrences": 12,
+        "occurrences_from_repeated_types": 21
+      },
+      "abstract_long_row_shape_frequency": {
+        "unique": 1408,
+        "singletons": 1406,
+        "doubletons": 2,
+        "frequency_le_5": 1408,
+        "max_frequency": 2,
+        "occurrences": 1410,
+        "top10_share_pct": 0.85,
+        "top50_share_pct": 3.69,
+        "top100_share_pct": 7.23,
+        "excess_repeated_occurrences": 2,
+        "occurrences_from_repeated_types": 4
+      },
+      "abstract_thai_spelling_shape_frequency": {
+        "unique": 1515,
+        "singletons": 777,
+        "doubletons": 247,
+        "frequency_le_5": 1246,
+        "max_frequency": 2330,
+        "occurrences": 19026,
+        "top10_share_pct": 42.86,
+        "top50_share_pct": 71.65,
+        "top100_share_pct": 79.87,
+        "excess_repeated_occurrences": 17511,
+        "occurrences_from_repeated_types": 18249
+      },
+      "short_token_top10_context_support": {
+        "occurrences": 2452,
+        "distinct_local_context_pairs_summed": 2188,
+        "min_distinct_per_type": 108,
+        "median_distinct_per_type": 197
+      },
+      "short_token_top50_context_support": {
+        "occurrences": 5093,
+        "distinct_local_context_pairs_summed": 4555,
+        "min_distinct_per_type": 22,
+        "median_distinct_per_type": 57
+      },
+      "family_multiplicity": {
+        "unique": 0,
+        "singletons": 0,
+        "doubletons": 0,
+        "frequency_le_5": 0,
+        "max_frequency": 0,
+        "occurrences": 0,
+        "top10_share_pct": null,
+        "top50_share_pct": null,
+        "top100_share_pct": null,
+        "excess_repeated_occurrences": 0,
+        "occurrences_from_repeated_types": 0
+      }
+    },
+    "T63": {
+      "rows": 636,
+      "source_profiles": {
+        "pseudo-massive-fresh": {
+          "rows": 156,
+          "Thai_tokens": 1187,
+          "Thai_types": 414,
+          "Thai_types_length9plus": 35,
+          "row_mix": {
+            "Thai": 156
+          },
+          "row_nonspace_token_lengths": {
+            "9-16": 34,
+            "4-8": 118,
+            "0-3": 1,
+            "17-32": 3
+          },
+          "rows_masks": 44
+        },
+        "pseudo-wiki-repaired": {
+          "rows": 151,
+          "Thai_tokens": 3439,
+          "Thai_types": 1114,
+          "Thai_types_length9plus": 189,
+          "row_mix": {
+            "Thai+digit": 114,
+            "Thai": 23,
+            "Thai+Latin+digit": 9,
+            "Thai+Latin": 5
+          },
+          "row_nonspace_token_lengths": {
+            "17-32": 124,
+            "9-16": 13,
+            "33-64": 14
+          },
+          "rows_masks": 122
+        },
+        "pseudo-tatoeba-fresh": {
+          "rows": 141,
+          "Thai_tokens": 985,
+          "Thai_types": 384,
+          "Thai_types_length9plus": 16,
+          "row_mix": {
+            "Thai": 139,
+            "Thai+Latin+digit": 1,
+            "Thai+digit": 1
+          },
+          "row_nonspace_token_lengths": {
+            "4-8": 111,
+            "9-16": 29,
+            "17-32": 1
+          },
+          "rows_masks": 32
+        },
+        "pseudo-lotusdis-fresh": {
+          "rows": 178,
+          "Thai_tokens": 2038,
+          "Thai_types": 470,
+          "Thai_types_length9plus": 35,
+          "row_mix": {
+            "Thai": 138,
+            "Thai+Latin": 40
+          },
+          "row_nonspace_token_lengths": {
+            "9-16": 91,
+            "17-32": 31,
+            "4-8": 56
+          },
+          "rows_masks": 59
+        },
+        "pseudo-oasst2-fresh": {
+          "rows": 10,
+          "Thai_tokens": 93,
+          "Thai_types": 79,
+          "Thai_types_length9plus": 1,
+          "row_mix": {
+            "Thai": 8,
+            "Thai+digit": 2
+          },
+          "row_nonspace_token_lengths": {
+            "4-8": 4,
+            "9-16": 6
+          },
+          "rows_masks": 2
+        }
+      },
+      "contextual_same_surface_contrast": {
+        "merged_types_len4plus": 1429,
+        "adjacent_split_surface_types_len4plus": 4826,
+        "both_seen": 51,
+        "both_seen_merged_occurrences": 145,
+        "both_seen_split_occurrences": 148,
+        "both_seen_one_or_both_classes_singletons": 37,
+        "both_seen_each_class_at_least_two": 14
+      },
+      "sources": {
+        "pseudo-massive-fresh": 156,
+        "pseudo-wiki-repaired": 151,
+        "pseudo-tatoeba-fresh": 141,
+        "pseudo-lotusdis-fresh": 178,
+        "pseudo-oasst2-fresh": 10
+      },
+      "domains": {
+        "pseudo-massive-fresh": 156,
+        "pseudo-wiki-repaired": 151,
+        "pseudo-tatoeba-fresh": 141,
+        "pseudo-lotusdis-fresh": 178,
+        "pseudo-oasst2-fresh": 10
+      },
+      "rows_with_masks": 259,
+      "masked_positions_total": 439,
+      "all_non_space_tokens": 8333,
+      "token_kinds": {
+        "Thai": 7742,
+        "other": 151,
+        "digit-containing": 289,
+        "punctuation": 64,
+        "Latin-containing": 86,
+        "Latin+digit": 1
+      },
+      "thai_token_count": 7742,
+      "thai_type_count": 1754,
+      "thai_type_frequency": {
+        "unique": 1754,
+        "singletons": 988,
+        "doubletons": 271,
+        "frequency_le_5": 1508,
+        "max_frequency": 213,
+        "occurrences": 7742,
+        "top10_share_pct": 17.51,
+        "top50_share_pct": 41.28,
+        "top100_share_pct": 52.56,
+        "excess_repeated_occurrences": 5988,
+        "occurrences_from_repeated_types": 6754
+      },
+      "thai_short_word_frequency": {
+        "unique": 325,
+        "singletons": 125,
+        "doubletons": 39,
+        "frequency_le_5": 221,
+        "max_frequency": 213,
+        "occurrences": 3828,
+        "top10_share_pct": 33.83,
+        "top50_share_pct": 73.98,
+        "top100_share_pct": 88.14,
+        "excess_repeated_occurrences": 3503,
+        "occurrences_from_repeated_types": 3703
+      },
+      "thai_long_label_token_count": 7461,
+      "thai_long_label_type_count": 1776,
+      "token_char_length_occurrences": {
+        "4-5": 2094,
+        "2-3": 3827,
+        "6-8": 1405,
+        "13-18": 26,
+        "9-12": 386,
+        "19+": 3,
+        "1": 1
+      },
+      "token_char_length_types": {
+        "4-5": 489,
+        "2-3": 324,
+        "6-8": 682,
+        "13-18": 23,
+        "9-12": 232,
+        "19+": 3,
+        "1": 1
+      },
+      "thai_character_class_counts": {
+        "consonant": 19625,
+        "preposed_vowel": 2979,
+        "vowel_marks": 7328,
+        "tone": 2857,
+        "indic_compatible_letter": 638,
+        "cancellation": 236
+      },
+      "consonant_inventory_coverage": 41,
+      "vowel_inventory_coverage": 16,
+      "coda_written_proxy_tokens": {
+        "sonorant-compatible": 3501,
+        "stop-compatible": 1348,
+        "vowel-or-tone-final": 2492,
+        "other-final-consonant": 236,
+        "cancellation-mark": 165
+      },
+      "orthographic_clues": {
+        "preposed_vowel": {
+          "token_count": 2800,
+          "token_pct": 36.17,
+          "type_count": 658,
+          "type_pct": 37.51,
+          "rows_with_clue": 619,
+          "singleton_types": 399
+        },
+        "above_or_below_vowel": {
+          "token_count": 3750,
+          "token_pct": 48.44,
+          "type_count": 1042,
+          "type_pct": 59.41,
+          "rows_with_clue": 631,
+          "singleton_types": 621
+        },
+        "tone_mark": {
+          "token_count": 2668,
+          "token_pct": 34.46,
+          "type_count": 565,
+          "type_pct": 32.21,
+          "rows_with_clue": 613,
+          "singleton_types": 295
+        },
+        "cancellation_mark": {
+          "token_count": 222,
+          "token_pct": 2.87,
+          "type_count": 160,
+          "type_pct": 9.12,
+          "rows_with_clue": 142,
+          "singleton_types": 121
+        },
+        "mai_taikhu": {
+          "token_count": 286,
+          "token_pct": 3.69,
+          "type_count": 46,
+          "type_pct": 2.62,
+          "rows_with_clue": 211,
+          "singleton_types": 34
+        },
+        "double_ro_rua": {
+          "token_count": 41,
+          "token_pct": 0.53,
+          "type_count": 17,
+          "type_pct": 0.97,
+          "rows_with_clue": 32,
+          "singleton_types": 11
+        },
+        "rare_indic_compatible_consonant": {
+          "token_count": 532,
+          "token_pct": 6.87,
+          "type_count": 232,
+          "type_pct": 13.23,
+          "rows_with_clue": 289,
+          "singleton_types": 139
+        },
+        "consecutive_consonants": {
+          "token_count": 3418,
+          "token_pct": 44.15,
+          "type_count": 1226,
+          "type_pct": 69.9,
+          "rows_with_clue": 626,
+          "singleton_types": 747
+        },
+        "three_consecutive_consonants": {
+          "token_count": 1024,
+          "token_pct": 13.23,
+          "type_count": 471,
+          "type_pct": 26.85,
+          "rows_with_clue": 451,
+          "singleton_types": 321
+        },
+        "final_written_stop_compatible": {
+          "token_count": 1348,
+          "token_pct": 17.41,
+          "type_count": 391,
+          "type_pct": 22.29,
+          "rows_with_clue": 528,
+          "singleton_types": 225
+        },
+        "final_written_sonorant_compatible": {
+          "token_count": 3501,
+          "token_pct": 45.22,
+          "type_count": 801,
+          "type_pct": 45.67,
+          "rows_with_clue": 629,
+          "singleton_types": 445
+        },
+        "final_cancelled": {
+          "token_count": 165,
+          "token_pct": 2.13,
+          "type_count": 113,
+          "type_pct": 6.44,
+          "rows_with_clue": 122,
+          "singleton_types": 82
+        },
+        "repetition_mark": {
+          "token_count": 0,
+          "token_pct": 0.0,
+          "type_count": 0,
+          "type_pct": 0.0,
+          "rows_with_clue": 0,
+          "singleton_types": 0
+        },
+        "nikhahit": {
+          "token_count": 0,
+          "token_pct": 0.0,
+          "type_count": 0,
+          "type_pct": 0.0,
+          "rows_with_clue": 0,
+          "singleton_types": 0
+        },
+        "phinthu": {
+          "token_count": 0,
+          "token_pct": 0.0,
+          "type_count": 0,
+          "type_pct": 0.0,
+          "rows_with_clue": 0,
+          "singleton_types": 0
+        },
+        "rare_ancient_vowel": {
+          "token_count": 34,
+          "token_pct": 0.44,
+          "type_count": 13,
+          "type_pct": 0.74,
+          "rows_with_clue": 31,
+          "singleton_types": 7
+        },
+        "long_no_tone_mark": {
+          "token_count": 235,
+          "token_pct": 3.04,
+          "type_count": 159,
+          "type_pct": 9.06,
+          "rows_with_clue": 143,
+          "singleton_types": 117
+        },
+        "long_with_cancellation_or_consonant_cluster": {
+          "token_count": 229,
+          "token_pct": 2.96,
+          "type_count": 151,
+          "type_pct": 8.61,
+          "rows_with_clue": 145,
+          "singleton_types": 118
+        },
+        "long_multi_mark": {
+          "token_count": 294,
+          "token_pct": 3.8,
+          "type_count": 184,
+          "type_pct": 10.49,
+          "rows_with_clue": 192,
+          "singleton_types": 141
+        },
+        "loan_like_marks_combo": {
+          "token_count": 72,
+          "token_pct": 0.93,
+          "type_count": 48,
+          "type_pct": 2.74,
+          "rows_with_clue": 55,
+          "singleton_types": 32
+        },
+        "vowel_lead_cluster": {
+          "token_count": 891,
+          "token_pct": 11.51,
+          "type_count": 327,
+          "type_pct": 18.64,
+          "rows_with_clue": 442,
+          "singleton_types": 212
+        }
+      },
+      "orthographic_clue_context_support": {
+        "preposed_vowel": {
+          "types_in_multiple_neighbor_pairs": 257,
+          "types_in_multiple_sources": 139
+        },
+        "above_or_below_vowel": {
+          "types_in_multiple_neighbor_pairs": 414,
+          "types_in_multiple_sources": 206
+        },
+        "tone_mark": {
+          "types_in_multiple_neighbor_pairs": 270,
+          "types_in_multiple_sources": 165
+        },
+        "cancellation_mark": {
+          "types_in_multiple_neighbor_pairs": 35,
+          "types_in_multiple_sources": 12
+        },
+        "mai_taikhu": {
+          "types_in_multiple_neighbor_pairs": 12,
+          "types_in_multiple_sources": 6
+        },
+        "double_ro_rua": {
+          "types_in_multiple_neighbor_pairs": 5,
+          "types_in_multiple_sources": 2
+        },
+        "rare_indic_compatible_consonant": {
+          "types_in_multiple_neighbor_pairs": 89,
+          "types_in_multiple_sources": 37
+        },
+        "consecutive_consonants": {
+          "types_in_multiple_neighbor_pairs": 473,
+          "types_in_multiple_sources": 234
+        },
+        "three_consecutive_consonants": {
+          "types_in_multiple_neighbor_pairs": 147,
+          "types_in_multiple_sources": 59
+        },
+        "final_written_stop_compatible": {
+          "types_in_multiple_neighbor_pairs": 163,
+          "types_in_multiple_sources": 88
+        },
+        "final_written_sonorant_compatible": {
+          "types_in_multiple_neighbor_pairs": 356,
+          "types_in_multiple_sources": 198
+        },
+        "final_cancelled": {
+          "types_in_multiple_neighbor_pairs": 28,
+          "types_in_multiple_sources": 11
+        },
+        "repetition_mark": {
+          "types_in_multiple_neighbor_pairs": 0,
+          "types_in_multiple_sources": 0
+        },
+        "nikhahit": {
+          "types_in_multiple_neighbor_pairs": 0,
+          "types_in_multiple_sources": 0
+        },
+        "phinthu": {
+          "types_in_multiple_neighbor_pairs": 0,
+          "types_in_multiple_sources": 0
+        },
+        "rare_ancient_vowel": {
+          "types_in_multiple_neighbor_pairs": 6,
+          "types_in_multiple_sources": 3
+        },
+        "long_no_tone_mark": {
+          "types_in_multiple_neighbor_pairs": 39,
+          "types_in_multiple_sources": 9
+        },
+        "long_with_cancellation_or_consonant_cluster": {
+          "types_in_multiple_neighbor_pairs": 31,
+          "types_in_multiple_sources": 6
+        },
+        "long_multi_mark": {
+          "types_in_multiple_neighbor_pairs": 42,
+          "types_in_multiple_sources": 11
+        },
+        "loan_like_marks_combo": {
+          "types_in_multiple_neighbor_pairs": 14,
+          "types_in_multiple_sources": 4
+        },
+        "vowel_lead_cluster": {
+          "types_in_multiple_neighbor_pairs": 114,
+          "types_in_multiple_sources": 59
+        }
+      },
+      "row_char_lengths": {
+        "21-40": 340,
+        "81-160": 148,
+        "0-20": 22,
+        "41-80": 126
+      },
+      "row_nonspace_token_lengths": {
+        "9-16": 173,
+        "17-32": 159,
+        "4-8": 289,
+        "33-64": 14,
+        "0-3": 1
+      },
+      "row_script_mix": {
+        "Thai": 464,
+        "Thai+digit": 117,
+        "Thai+Latin": 45,
+        "Thai+Latin+digit": 10
+      },
+      "rows_with_mixed_or_special_patterns": {
+        "dotted_abbreviation_shape": 104,
+        "decimal_or_time": 10,
+        "Latin_digit_adjacent": 1,
+        "digit_range_or_hyphen": 7,
+        "repeat_mark": 9,
+        "Thai_digit_adjacent": 1
+      },
+      "exact_text_frequency": {
+        "unique": 636,
+        "singletons": 636,
+        "doubletons": 0,
+        "frequency_le_5": 636,
+        "max_frequency": 1,
+        "occurrences": 636,
+        "top10_share_pct": 1.57,
+        "top50_share_pct": 7.86,
+        "top100_share_pct": 15.72,
+        "excess_repeated_occurrences": 0,
+        "occurrences_from_repeated_types": 0
+      },
+      "exact_token_sequence_frequency": {
+        "unique": 636,
+        "singletons": 636,
+        "doubletons": 0,
+        "frequency_le_5": 636,
+        "max_frequency": 1,
+        "occurrences": 636,
+        "top10_share_pct": 1.57,
+        "top50_share_pct": 7.86,
+        "top100_share_pct": 15.72,
+        "excess_repeated_occurrences": 0,
+        "occurrences_from_repeated_types": 0
+      },
+      "abstract_token_shape_frequency": {
+        "unique": 636,
+        "singletons": 636,
+        "doubletons": 0,
+        "frequency_le_5": 636,
+        "max_frequency": 1,
+        "occurrences": 636,
+        "top10_share_pct": 1.57,
+        "top50_share_pct": 7.86,
+        "top100_share_pct": 15.72,
+        "excess_repeated_occurrences": 0,
+        "occurrences_from_repeated_types": 0
+      },
+      "abstract_long_row_shape_frequency": {
+        "unique": 419,
+        "singletons": 419,
+        "doubletons": 0,
+        "frequency_le_5": 419,
+        "max_frequency": 1,
+        "occurrences": 419,
+        "top10_share_pct": 2.39,
+        "top50_share_pct": 11.93,
+        "top100_share_pct": 23.87,
+        "excess_repeated_occurrences": 0,
+        "occurrences_from_repeated_types": 0
+      },
+      "abstract_thai_spelling_shape_frequency": {
+        "unique": 637,
+        "singletons": 308,
+        "doubletons": 104,
+        "frequency_le_5": 519,
+        "max_frequency": 954,
+        "occurrences": 7742,
+        "top10_share_pct": 50.66,
+        "top50_share_pct": 78.91,
+        "top100_share_pct": 86.49,
+        "excess_repeated_occurrences": 7105,
+        "occurrences_from_repeated_types": 7434
+      },
+      "short_token_top10_context_support": {
+        "occurrences": 1295,
+        "distinct_local_context_pairs_summed": 1204,
+        "min_distinct_per_type": 82,
+        "median_distinct_per_type": 101
+      },
+      "short_token_top50_context_support": {
+        "occurrences": 2832,
+        "distinct_local_context_pairs_summed": 2588,
+        "min_distinct_per_type": 17,
+        "median_distinct_per_type": 35
+      },
+      "family_multiplicity": {
+        "unique": 636,
+        "singletons": 636,
+        "doubletons": 0,
+        "frequency_le_5": 636,
+        "max_frequency": 1,
+        "occurrences": 636,
+        "top10_share_pct": 1.57,
+        "top50_share_pct": 7.86,
+        "top100_share_pct": 15.72,
+        "excess_repeated_occurrences": 0,
+        "occurrences_from_repeated_types": 0
+      }
+    },
+    "combined": {
+      "rows": 2965,
+      "source_profiles": {
+        "payank-t54-own-teacher": {
+          "rows": 456,
+          "Thai_tokens": 4616,
+          "Thai_types": 1544,
+          "Thai_types_length9plus": 191,
+          "row_mix": {
+            "Thai": 448,
+            "Thai+digit": 5,
+            "Thai+Latin": 2,
+            "Thai+Latin+digit": 1
+          },
+          "row_nonspace_token_lengths": {
+            "4-8": 111,
+            "9-16": 338,
+            "17-32": 7
+          },
+          "rows_masks": 227
+        },
+        "payank-t55-mixed-teacher": {
+          "rows": 243,
+          "Thai_tokens": 1507,
+          "Thai_types": 557,
+          "Thai_types_length9plus": 25,
+          "row_mix": {
+            "Thai+Latin+digit": 115,
+            "Thai+Latin": 57,
+            "Thai+digit": 70,
+            "Thai": 1
+          },
+          "row_nonspace_token_lengths": {
+            "4-8": 149,
+            "9-16": 94
+          },
+          "rows_masks": 110
+        },
+        "payank-t56-real-teacher": {
+          "rows": 283,
+          "Thai_tokens": 2286,
+          "Thai_types": 641,
+          "Thai_types_length9plus": 64,
+          "row_mix": {
+            "Thai": 268,
+            "Thai+digit": 3,
+            "Thai+Latin": 12
+          },
+          "row_nonspace_token_lengths": {
+            "4-8": 191,
+            "9-16": 83,
+            "17-32": 9
+          },
+          "rows_masks": 88
+        },
+        "payank-t58-label-repair": {
+          "rows": 492,
+          "Thai_tokens": 4057,
+          "Thai_types": 1811,
+          "Thai_types_length9plus": 380,
+          "row_mix": {
+            "Thai": 358,
+            "Thai+Latin": 16,
+            "Thai+digit": 97,
+            "Thai+Latin+digit": 21
+          },
+          "row_nonspace_token_lengths": {
+            "9-16": 196,
+            "4-8": 244,
+            "17-32": 35,
+            "0-3": 17
+          },
+          "rows_masks": 242
+        },
+        "payank-t59-scaled-repair": {
+          "rows": 855,
+          "Thai_tokens": 6560,
+          "Thai_types": 2356,
+          "Thai_types_length9plus": 510,
+          "row_mix": {
+            "Thai": 615,
+            "Thai+digit": 171,
+            "Thai+Latin+digit": 46,
+            "Thai+Latin": 23
+          },
+          "row_nonspace_token_lengths": {
+            "9-16": 312,
+            "4-8": 493,
+            "17-32": 39,
+            "0-3": 11
+          },
+          "rows_masks": 377
+        },
+        "pseudo-massive-fresh": {
+          "rows": 156,
+          "Thai_tokens": 1187,
+          "Thai_types": 414,
+          "Thai_types_length9plus": 35,
+          "row_mix": {
+            "Thai": 156
+          },
+          "row_nonspace_token_lengths": {
+            "9-16": 34,
+            "4-8": 118,
+            "0-3": 1,
+            "17-32": 3
+          },
+          "rows_masks": 44
+        },
+        "pseudo-wiki-repaired": {
+          "rows": 151,
+          "Thai_tokens": 3439,
+          "Thai_types": 1114,
+          "Thai_types_length9plus": 189,
+          "row_mix": {
+            "Thai+digit": 114,
+            "Thai": 23,
+            "Thai+Latin+digit": 9,
+            "Thai+Latin": 5
+          },
+          "row_nonspace_token_lengths": {
+            "17-32": 124,
+            "9-16": 13,
+            "33-64": 14
+          },
+          "rows_masks": 122
+        },
+        "pseudo-tatoeba-fresh": {
+          "rows": 141,
+          "Thai_tokens": 985,
+          "Thai_types": 384,
+          "Thai_types_length9plus": 16,
+          "row_mix": {
+            "Thai": 139,
+            "Thai+Latin+digit": 1,
+            "Thai+digit": 1
+          },
+          "row_nonspace_token_lengths": {
+            "4-8": 111,
+            "9-16": 29,
+            "17-32": 1
+          },
+          "rows_masks": 32
+        },
+        "pseudo-lotusdis-fresh": {
+          "rows": 178,
+          "Thai_tokens": 2038,
+          "Thai_types": 470,
+          "Thai_types_length9plus": 35,
+          "row_mix": {
+            "Thai": 138,
+            "Thai+Latin": 40
+          },
+          "row_nonspace_token_lengths": {
+            "9-16": 91,
+            "17-32": 31,
+            "4-8": 56
+          },
+          "rows_masks": 59
+        },
+        "pseudo-oasst2-fresh": {
+          "rows": 10,
+          "Thai_tokens": 93,
+          "Thai_types": 79,
+          "Thai_types_length9plus": 1,
+          "row_mix": {
+            "Thai": 8,
+            "Thai+digit": 2
+          },
+          "row_nonspace_token_lengths": {
+            "4-8": 4,
+            "9-16": 6
+          },
+          "rows_masks": 2
+        }
+      },
+      "contextual_same_surface_contrast": {
+        "merged_types_len4plus": 4548,
+        "adjacent_split_surface_types_len4plus": 15365,
+        "both_seen": 247,
+        "both_seen_merged_occurrences": 972,
+        "both_seen_split_occurrences": 810,
+        "both_seen_one_or_both_classes_singletons": 183,
+        "both_seen_each_class_at_least_two": 64
+      },
+      "sources": {
+        "payank-t54-own-teacher": 456,
+        "payank-t55-mixed-teacher": 243,
+        "payank-t56-real-teacher": 283,
+        "payank-t58-label-repair": 492,
+        "payank-t59-scaled-repair": 855,
+        "pseudo-massive-fresh": 156,
+        "pseudo-wiki-repaired": 151,
+        "pseudo-tatoeba-fresh": 141,
+        "pseudo-lotusdis-fresh": 178,
+        "pseudo-oasst2-fresh": 10
+      },
+      "domains": {
+        "pseudo-massive-fresh": 156,
+        "pseudo-wiki-repaired": 151,
+        "pseudo-tatoeba-fresh": 141,
+        "pseudo-lotusdis-fresh": 178,
+        "pseudo-oasst2-fresh": 10
+      },
+      "rows_with_masks": 1303,
+      "masked_positions_total": 2062,
+      "all_non_space_tokens": 28862,
+      "token_kinds": {
+        "Thai": 26768,
+        "other": 381,
+        "digit-containing": 814,
+        "punctuation": 406,
+        "Latin-containing": 384,
+        "Latin+digit": 72,
+        "Thai+digit": 37
+      },
+      "thai_token_count": 26768,
+      "thai_type_count": 5167,
+      "thai_type_frequency": {
+        "unique": 5167,
+        "singletons": 3072,
+        "doubletons": 737,
+        "frequency_le_5": 4472,
+        "max_frequency": 669,
+        "occurrences": 26768,
+        "top10_share_pct": 14.51,
+        "top50_share_pct": 32.35,
+        "top100_share_pct": 42.31,
+        "excess_repeated_occurrences": 21601,
+        "occurrences_from_repeated_types": 23696
+      },
+      "thai_short_word_frequency": {
+        "unique": 619,
+        "singletons": 219,
+        "doubletons": 85,
+        "frequency_le_5": 410,
+        "max_frequency": 669,
+        "occurrences": 11664,
+        "top10_share_pct": 31.92,
+        "top50_share_pct": 67.15,
+        "top100_share_pct": 82.22,
+        "excess_repeated_occurrences": 11045,
+        "occurrences_from_repeated_types": 11445
+      },
+      "thai_long_label_token_count": 24991,
+      "thai_long_label_type_count": 5462,
+      "token_char_length_occurrences": {
+        "6-8": 5827,
+        "2-3": 11656,
+        "4-5": 7294,
+        "9-12": 1701,
+        "13-18": 257,
+        "19+": 25,
+        "1": 8
+      },
+      "token_char_length_types": {
+        "6-8": 2197,
+        "2-3": 617,
+        "4-5": 1206,
+        "9-12": 972,
+        "13-18": 155,
+        "19+": 18,
+        "1": 2
+      },
+      "thai_character_class_counts": {
+        "consonant": 75298,
+        "preposed_vowel": 10578,
+        "vowel_marks": 27155,
+        "tone": 9764,
+        "indic_compatible_letter": 2797,
+        "cancellation": 1234
+      },
+      "consonant_inventory_coverage": 42,
+      "vowel_inventory_coverage": 16,
+      "coda_written_proxy_tokens": {
+        "sonorant-compatible": 12118,
+        "vowel-or-tone-final": 7785,
+        "stop-compatible": 5081,
+        "other-final-consonant": 908,
+        "cancellation-mark": 861,
+        "other": 15
+      },
+      "orthographic_clues": {
+        "preposed_vowel": {
+          "token_count": 9727,
+          "token_pct": 36.34,
+          "type_count": 2189,
+          "type_pct": 42.37,
+          "rows_with_clue": 2846,
+          "singleton_types": 1445
+        },
+        "above_or_below_vowel": {
+          "token_count": 13396,
+          "token_pct": 50.04,
+          "type_count": 3282,
+          "type_pct": 63.52,
+          "rows_with_clue": 2943,
+          "singleton_types": 2060
+        },
+        "tone_mark": {
+          "token_count": 9083,
+          "token_pct": 33.93,
+          "type_count": 1513,
+          "type_pct": 29.28,
+          "rows_with_clue": 2731,
+          "singleton_types": 808
+        },
+        "cancellation_mark": {
+          "token_count": 1143,
+          "token_pct": 4.27,
+          "type_count": 750,
+          "type_pct": 14.52,
+          "rows_with_clue": 824,
+          "singleton_types": 575
+        },
+        "mai_taikhu": {
+          "token_count": 925,
+          "token_pct": 3.46,
+          "type_count": 187,
+          "type_pct": 3.62,
+          "rows_with_clue": 757,
+          "singleton_types": 131
+        },
+        "double_ro_rua": {
+          "token_count": 177,
+          "token_pct": 0.66,
+          "type_count": 88,
+          "type_pct": 1.7,
+          "rows_with_clue": 161,
+          "singleton_types": 57
+        },
+        "rare_indic_compatible_consonant": {
+          "token_count": 2229,
+          "token_pct": 8.33,
+          "type_count": 780,
+          "type_pct": 15.1,
+          "rows_with_clue": 1416,
+          "singleton_types": 475
+        },
+        "consecutive_consonants": {
+          "token_count": 13421,
+          "token_pct": 50.14,
+          "type_count": 3935,
+          "type_pct": 76.16,
+          "rows_with_clue": 2933,
+          "singleton_types": 2481
+        },
+        "three_consecutive_consonants": {
+          "token_count": 4685,
+          "token_pct": 17.5,
+          "type_count": 1752,
+          "type_pct": 33.91,
+          "rows_with_clue": 2232,
+          "singleton_types": 1179
+        },
+        "final_written_stop_compatible": {
+          "token_count": 5081,
+          "token_pct": 18.98,
+          "type_count": 1129,
+          "type_pct": 21.85,
+          "rows_with_clue": 2386,
+          "singleton_types": 692
+        },
+        "final_written_sonorant_compatible": {
+          "token_count": 12118,
+          "token_pct": 45.27,
+          "type_count": 2223,
+          "type_pct": 43.02,
+          "rows_with_clue": 2876,
+          "singleton_types": 1246
+        },
+        "final_cancelled": {
+          "token_count": 861,
+          "token_pct": 3.22,
+          "type_count": 549,
+          "type_pct": 10.63,
+          "rows_with_clue": 684,
+          "singleton_types": 416
+        },
+        "repetition_mark": {
+          "token_count": 15,
+          "token_pct": 0.06,
+          "type_count": 13,
+          "type_pct": 0.25,
+          "rows_with_clue": 14,
+          "singleton_types": 11
+        },
+        "nikhahit": {
+          "token_count": 5,
+          "token_pct": 0.02,
+          "type_count": 4,
+          "type_pct": 0.08,
+          "rows_with_clue": 4,
+          "singleton_types": 3
+        },
+        "phinthu": {
+          "token_count": 1,
+          "token_pct": 0.0,
+          "type_count": 1,
+          "type_pct": 0.02,
+          "rows_with_clue": 1,
+          "singleton_types": 1
+        },
+        "rare_ancient_vowel": {
+          "token_count": 83,
+          "token_pct": 0.31,
+          "type_count": 32,
+          "type_pct": 0.62,
+          "rows_with_clue": 76,
+          "singleton_types": 21
+        },
+        "long_no_tone_mark": {
+          "token_count": 1190,
+          "token_pct": 4.45,
+          "type_count": 787,
+          "type_pct": 15.23,
+          "rows_with_clue": 870,
+          "singleton_types": 600
+        },
+        "long_with_cancellation_or_consonant_cluster": {
+          "token_count": 1256,
+          "token_pct": 4.69,
+          "type_count": 747,
+          "type_pct": 14.46,
+          "rows_with_clue": 913,
+          "singleton_types": 564
+        },
+        "long_multi_mark": {
+          "token_count": 1397,
+          "token_pct": 5.22,
+          "type_count": 790,
+          "type_pct": 15.29,
+          "rows_with_clue": 1006,
+          "singleton_types": 596
+        },
+        "loan_like_marks_combo": {
+          "token_count": 364,
+          "token_pct": 1.36,
+          "type_count": 207,
+          "type_pct": 4.01,
+          "rows_with_clue": 314,
+          "singleton_types": 144
+        },
+        "vowel_lead_cluster": {
+          "token_count": 3527,
+          "token_pct": 13.18,
+          "type_count": 1246,
+          "type_pct": 24.11,
+          "rows_with_clue": 2034,
+          "singleton_types": 897
+        }
+      },
+      "orthographic_clue_context_support": {
+        "preposed_vowel": {
+          "types_in_multiple_neighbor_pairs": 728,
+          "types_in_multiple_sources": 582
+        },
+        "above_or_below_vowel": {
+          "types_in_multiple_neighbor_pairs": 1185,
+          "types_in_multiple_sources": 961
+        },
+        "tone_mark": {
+          "types_in_multiple_neighbor_pairs": 689,
+          "types_in_multiple_sources": 568
+        },
+        "cancellation_mark": {
+          "types_in_multiple_neighbor_pairs": 165,
+          "types_in_multiple_sources": 118
+        },
+        "mai_taikhu": {
+          "types_in_multiple_neighbor_pairs": 55,
+          "types_in_multiple_sources": 40
+        },
+        "double_ro_rua": {
+          "types_in_multiple_neighbor_pairs": 30,
+          "types_in_multiple_sources": 23
+        },
+        "rare_indic_compatible_consonant": {
+          "types_in_multiple_neighbor_pairs": 292,
+          "types_in_multiple_sources": 239
+        },
+        "consecutive_consonants": {
+          "types_in_multiple_neighbor_pairs": 1415,
+          "types_in_multiple_sources": 1141
+        },
+        "three_consecutive_consonants": {
+          "types_in_multiple_neighbor_pairs": 554,
+          "types_in_multiple_sources": 423
+        },
+        "final_written_stop_compatible": {
+          "types_in_multiple_neighbor_pairs": 426,
+          "types_in_multiple_sources": 357
+        },
+        "final_written_sonorant_compatible": {
+          "types_in_multiple_neighbor_pairs": 960,
+          "types_in_multiple_sources": 796
+        },
+        "final_cancelled": {
+          "types_in_multiple_neighbor_pairs": 126,
+          "types_in_multiple_sources": 91
+        },
+        "repetition_mark": {
+          "types_in_multiple_neighbor_pairs": 2,
+          "types_in_multiple_sources": 1
+        },
+        "nikhahit": {
+          "types_in_multiple_neighbor_pairs": 1,
+          "types_in_multiple_sources": 0
+        },
+        "phinthu": {
+          "types_in_multiple_neighbor_pairs": 0,
+          "types_in_multiple_sources": 0
+        },
+        "rare_ancient_vowel": {
+          "types_in_multiple_neighbor_pairs": 10,
+          "types_in_multiple_sources": 9
+        },
+        "long_no_tone_mark": {
+          "types_in_multiple_neighbor_pairs": 174,
+          "types_in_multiple_sources": 128
+        },
+        "long_with_cancellation_or_consonant_cluster": {
+          "types_in_multiple_neighbor_pairs": 168,
+          "types_in_multiple_sources": 127
+        },
+        "long_multi_mark": {
+          "types_in_multiple_neighbor_pairs": 182,
+          "types_in_multiple_sources": 137
+        },
+        "loan_like_marks_combo": {
+          "types_in_multiple_neighbor_pairs": 57,
+          "types_in_multiple_sources": 50
+        },
+        "vowel_lead_cluster": {
+          "types_in_multiple_neighbor_pairs": 338,
+          "types_in_multiple_sources": 255
+        }
+      },
+      "row_char_lengths": {
+        "21-40": 1549,
+        "41-80": 1076,
+        "81-160": 258,
+        "0-20": 82
+      },
+      "row_nonspace_token_lengths": {
+        "4-8": 1477,
+        "9-16": 1196,
+        "17-32": 249,
+        "0-3": 29,
+        "33-64": 14
+      },
+      "row_script_mix": {
+        "Thai": 2154,
+        "Thai+digit": 463,
+        "Thai+Latin": 155,
+        "Thai+Latin+digit": 193
+      },
+      "rows_with_mixed_or_special_patterns": {
+        "repeat_mark": 38,
+        "decimal_or_time": 104,
+        "Latin_digit_adjacent": 48,
+        "dotted_abbreviation_shape": 203,
+        "Thai_digit_adjacent": 275,
+        "Thai_Latin_adjacent": 136,
+        "digit_range_or_hyphen": 88,
+        "url_or_email_like": 2
+      },
+      "exact_text_frequency": {
+        "unique": 2965,
+        "singletons": 2965,
+        "doubletons": 0,
+        "frequency_le_5": 2965,
+        "max_frequency": 1,
+        "occurrences": 2965,
+        "top10_share_pct": 0.34,
+        "top50_share_pct": 1.69,
+        "top100_share_pct": 3.37,
+        "excess_repeated_occurrences": 0,
+        "occurrences_from_repeated_types": 0
+      },
+      "exact_token_sequence_frequency": {
+        "unique": 2965,
+        "singletons": 2965,
+        "doubletons": 0,
+        "frequency_le_5": 2965,
+        "max_frequency": 1,
+        "occurrences": 2965,
+        "top10_share_pct": 0.34,
+        "top50_share_pct": 1.69,
+        "top100_share_pct": 3.37,
+        "excess_repeated_occurrences": 0,
+        "occurrences_from_repeated_types": 0
+      },
+      "abstract_token_shape_frequency": {
+        "unique": 2952,
+        "singletons": 2942,
+        "doubletons": 9,
+        "frequency_le_5": 2952,
+        "max_frequency": 5,
+        "occurrences": 2965,
+        "top10_share_pct": 0.78,
+        "top50_share_pct": 2.12,
+        "top100_share_pct": 3.81,
+        "excess_repeated_occurrences": 13,
+        "occurrences_from_repeated_types": 23
+      },
+      "abstract_long_row_shape_frequency": {
+        "unique": 1827,
+        "singletons": 1825,
+        "doubletons": 2,
+        "frequency_le_5": 1827,
+        "max_frequency": 2,
+        "occurrences": 1829,
+        "top10_share_pct": 0.66,
+        "top50_share_pct": 2.84,
+        "top100_share_pct": 5.58,
+        "excess_repeated_occurrences": 2,
+        "occurrences_from_repeated_types": 4
+      },
+      "abstract_thai_spelling_shape_frequency": {
+        "unique": 1662,
+        "singletons": 816,
+        "doubletons": 254,
+        "frequency_le_5": 1336,
+        "max_frequency": 3284,
+        "occurrences": 26768,
+        "top10_share_pct": 45.06,
+        "top50_share_pct": 73.6,
+        "top100_share_pct": 81.46,
+        "excess_repeated_occurrences": 25106,
+        "occurrences_from_repeated_types": 25952
+      },
+      "short_token_top10_context_support": {
+        "occurrences": 3723,
+        "distinct_local_context_pairs_summed": 3267,
+        "min_distinct_per_type": 169,
+        "median_distinct_per_type": 313
+      },
+      "short_token_top50_context_support": {
+        "occurrences": 7832,
+        "distinct_local_context_pairs_summed": 6872,
+        "min_distinct_per_type": 46,
+        "median_distinct_per_type": 86
+      },
+      "family_multiplicity": {
+        "unique": 636,
+        "singletons": 636,
+        "doubletons": 0,
+        "frequency_le_5": 636,
+        "max_frequency": 1,
+        "occurrences": 636,
+        "top10_share_pct": 1.57,
+        "top50_share_pct": 7.86,
+        "top100_share_pct": 15.72,
+        "excess_repeated_occurrences": 0,
+        "occurrences_from_repeated_types": 0
+      }
+    }
+  },
+  "cross_dataset_overlap": {
+    "exact_normalized_texts": 0,
+    "Thai_word_types_shared": 1088,
+    "T63_new_Thai_word_types": 666,
+    "T63_unique_types": 1754
+  }
+}

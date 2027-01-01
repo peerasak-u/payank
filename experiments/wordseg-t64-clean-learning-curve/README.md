@@ -1,0 +1,2 @@
+# T64 — clean-only volume learning curve
+Same zero-init architecture and optimization as T61, exact original 2,329 dual-consensus train seed plus 636 new T63 clean train passages = 2,965. New T63 held is an independent source-cluster test. At 291 KB float prior old held objective 82.44→84.48 and T63 held 89.40→92.93. Official75.4980→75.7390 for 291 KB float; 76.0208→76.5987 at 1.078 MB float; packed b20 65.6865→66.6565. No old weak labels or pretrained weights. Improvement from coverage but current T57 still stronger on official. Fit-frozen diagnostic, no promotion.

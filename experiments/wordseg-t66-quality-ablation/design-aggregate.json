@@ -1,0 +1,20 @@
+{
+  "scope": "Factorial clean-only dataset quality ablation. Mask-only exact same 2329 seed examples with separated criterion masks; quality-only same examples plus third-review adjudication; quality-expanded adds same 636 T63 clean train. Same zero initialization, architecture, optimizer and threshold selection. No benchmark training.",
+  "arms": {
+    "maskonly": {
+      "rows": 2329,
+      "shortMask": 836,
+      "longMask": 1193
+    },
+    "quality": {
+      "rows": 2329,
+      "shortMask": 324,
+      "longMask": 725
+    },
+    "expanded": {
+      "rows": 2965,
+      "shortMask": 625,
+      "longMask": 1113
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "scope": "Three independent AI annotations on 747 training rows and separate raw-context review 49 groups from 2329 seed rows. Short and long mask separately. Majority only at previously contested positions; conflict with separate context reviewer remains masked. Confirmed context-dependent cases not forcibly unified. New T63 rows derive separate masks from dual review. No held/test raw used; not human-gold.",
+  "seed": {
+    "oldUnionMask": 1623,
+    "newShortMask": 324,
+    "newLongMask": 725,
+    "shortBoundaryChanges": 346,
+    "longBoundaryChanges": 340,
+    "rows": 2329,
+    "thirdReviewedRows": 747,
+    "thirdUncertainRows": 133,
+    "thirdHighRows": 614,
+    "shortThirdDisagreeStable": 222,
+    "shortResolvedThird": 652,
+    "shortChangedByThird": 346,
+    "longThirdDisagreeStable": 237,
+    "longResolvedThird": 560,
+    "longChangedByThird": 338,
+    "shortContextConfirmed": 79,
+    "longContextConfirmed": 123,
+    "longContextMasked": 94,
+    "shortContextMasked": 140,
+    "longResolvedContext": 2
+  },
+  "new": {
+    "rows": 636,
+    "oldUnionMask": 439,
+    "newShortMask": 301,
+    "newLongMask": 388
+  },
+  "combinedRows": 2965,
+  "combinedShortMask": 625,
+  "combinedLongMask": 1113,
+  "qualitySha256": "8e9e16eab747ff70eef6122be79018a128a529f61299eb13da5c5c5c51e128fe"
+}

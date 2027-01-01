@@ -1,0 +1,12 @@
+{
+  "scope": "Random accepted-label blind audit of 150 training-only examples excluded from prior targeted third review. Third reviewer disagreement vs dual consensus, not human-gold defect rate. No model/held rows accessed.",
+  "rows": 150,
+  "uncertain": 12,
+  "highRows": 138,
+  "shortExact": 118,
+  "shortTP": 1268,
+  "shortTotal": 2558,
+  "shortDisagreeCuts": 22,
+  "shortBoundaryAgreementF1": 0.9913995308835027,
+  "shortExactHighRate": 0.855072463768116
+}

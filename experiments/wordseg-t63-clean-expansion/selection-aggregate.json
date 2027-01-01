@@ -1,0 +1,17 @@
+{
+  "scope": "New raw text from prior licensed pool only, excludes previous raw rows and pinned official text using exact+contained full row min32. Wikipedia excerpt units at natural whitespace boundaries, one per original paragraph. No external logits/labels.",
+  "rows": 1195,
+  "by_source": {
+    "pseudo-tatoeba-fresh": 200,
+    "pseudo-massive-fresh": 220,
+    "pseudo-lotusdis-fresh": 280,
+    "pseudo-oasst2-fresh": 15,
+    "pseudo-wiki-repaired": 480
+  },
+  "by_partition": {
+    "train": 856,
+    "held": 165,
+    "fit": 174
+  },
+  "chars": 89230
+}

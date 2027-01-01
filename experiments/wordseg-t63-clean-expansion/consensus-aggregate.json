@@ -1,0 +1,89 @@
+{
+  "scope": "Two fresh-context independent AI annotations of natural licensed raw text, no external teacher. Original source preserved. Source-similarity clusters guard split; previously frozen fit/held groups stay evaluation-only, no train migration; masks for train disagreement, exact consensus for fit/held. Not human gold.",
+  "overall": {
+    "rows": 1195,
+    "shortExact": 733,
+    "longExact": 686,
+    "bothExact": 619,
+    "shortTP": 22376,
+    "shortTotal": 45477,
+    "longTP": 21331,
+    "longTotal": 43589,
+    "accepted": 775,
+    "acceptedPartial": 259,
+    "uncertain": 325,
+    "held_disagreement": 94,
+    "near_family_overlap": 1,
+    "shortBoundaryAgreementF1": 0.9840578754095477,
+    "longBoundaryAgreementF1": 0.9787331666246071
+  },
+  "by_source": {
+    "pseudo-massive-fresh": {
+      "rows": 220,
+      "shortExact": 166,
+      "longExact": 170,
+      "bothExact": 154,
+      "shortTP": 1852,
+      "shortTotal": 3766,
+      "longTP": 1811,
+      "longTotal": 3676,
+      "shortBoundaryAgreementF1": 0.9835369091874668,
+      "longBoundaryAgreementF1": 0.985310119695321
+    },
+    "pseudo-wiki-repaired": {
+      "rows": 480,
+      "shortExact": 198,
+      "longExact": 148,
+      "bothExact": 109,
+      "shortTP": 15534,
+      "shortTotal": 31570,
+      "longTP": 14575,
+      "longTotal": 29854,
+      "shortBoundaryAgreementF1": 0.984098828001267,
+      "longBoundaryAgreementF1": 0.976418570375829
+    },
+    "pseudo-lotusdis-fresh": {
+      "rows": 280,
+      "shortExact": 189,
+      "longExact": 190,
+      "bothExact": 183,
+      "shortTP": 3434,
+      "shortTotal": 6986,
+      "longTP": 3416,
+      "longTotal": 6957,
+      "shortBoundaryAgreementF1": 0.983109075293444,
+      "longBoundaryAgreementF1": 0.9820324852666379
+    },
+    "pseudo-tatoeba-fresh": {
+      "rows": 200,
+      "shortExact": 166,
+      "longExact": 165,
+      "bothExact": 160,
+      "shortTP": 1403,
+      "shortTotal": 2848,
+      "longTP": 1382,
+      "longTotal": 2805,
+      "shortBoundaryAgreementF1": 0.985252808988764,
+      "longBoundaryAgreementF1": 0.9853832442067736
+    },
+    "pseudo-oasst2-fresh": {
+      "rows": 15,
+      "shortExact": 14,
+      "longExact": 13,
+      "bothExact": 13,
+      "shortTP": 153,
+      "shortTotal": 307,
+      "longTP": 147,
+      "longTotal": 297,
+      "shortBoundaryAgreementF1": 0.996742671009772,
+      "longBoundaryAgreementF1": 0.98989898989899
+    }
+  },
+  "by_partition": {
+    "train": 636,
+    "held": 70,
+    "fit": 69
+  },
+  "maskedPositions": 439,
+  "rawClusters": 1193
+}

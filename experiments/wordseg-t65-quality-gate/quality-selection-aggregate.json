@@ -1,0 +1,18 @@
+{
+  "scope": "Training-only global consistency analysis; same local 4+4 char context opposite boundary labels is a flag, not necessarily an error. Separate short vs long task disagreement masks, third independent annotation on every short-mask row and conflicting-context row. No benchmarks, held, original weak labels or model outputs.",
+  "seed_rows": 2329,
+  "old_masked_positions": 1623,
+  "rows_short_mask": 647,
+  "short_mask_positions": 836,
+  "long_only_mask_positions": 787,
+  "context_conflict_groups": 49,
+  "third_review_rows": 747,
+  "lanes": {
+    "general-repair": 176,
+    "mixed-numeric": 159,
+    "names-orthography": 298,
+    "compound": 38,
+    "natural-source": 51,
+    "grammar": 25
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "scope": "Clean-only learning curve, T61 exact 2329 dual-reviewed seed + newly dual-reviewed T63 natural licensed train, no legacy labels or pretrained weights. Same zero-init recipe.",
+  "rows": 2965,
+  "by_source": {
+    "T61-seed": 2329,
+    "T63-new": 636
+  },
+  "maskedPositions": 2062,
+  "chars": 135239
+}

@@ -1,0 +1,2 @@
+# T63 — licensed natural-text clean expansion
+1,195 new raw passages (200 Tatoeba,220 MASSIVE,280 LOTUSDIS,15 OASST,480 Wiki natural whitespace clauses); one per parent Wiki paragraph, prior train/held and pinned official raw text exclusions, no external teacher logits/labels. Two independent fresh-context AI annotations, 98.4058% short boundary agreement and 97.8733% long. Retained 775 (636 train/69 fit/70 held), 439 masked positions, no illegal cuts. Source provenance and raw/labels private, not independently human gold.

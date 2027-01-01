@@ -91,6 +91,12 @@ All official scores are frozen JS predictions across 40,073 texts / seven sets. 
 - [T61 clean-room](wordseg-t61-clean-room/): 2,329 own dual-consensus train texts, 58,285 legal positions, no old weak labels or weights; mixed control includes remaining weak 33k pool. 291KB float clean75.4980/mixed78.2501 OpenThai; 1.078 MB clean76.0208/mixed79.7420. Clean corpus data efficient but coverage not enough, keep original as control.
 - [T62 matched label quality](wordseg-t62-matched-label-quality/): same 1,347 texts and 35,178 legal positions, only 4,126 label differences. 1.078MB held old73.41→80.83 with clean labels, official73.5572→74.1118; 291KB held72.76→77.74 but official71.5045→71.3338. Strong reason to clean labels; not yet reason to delete old corpus.
 
+- [T63 clean expansion](wordseg-t63-clean-expansion/): 1195 new licensed natural raw texts; 775 consensus accepted, 636 train.
+- [T64 clean learning curve](wordseg-t64-clean-learning-curve/): 2965 clean train rows, 291KB float OpenThai75.7390, 1.078MB float76.5987; new held T63 F1 rises89.40→92.93 at 291KB float.
+- [T65 quality teams](wordseg-t65-quality-gate/): 747 third reviews across seven lanes, 49 local-context groups (7 legitimately context-dependent), random150 accepted audit99.14% short boundary agreement, separate short/long masks, 1623 old union masks→324 short seed, 346 short decisions changed; 2965 combined rows.
+- [T66 quality ablation](wordseg-t66-quality-ablation/): 291KB clean packed original65.6865/mask-only66.4850/quality-only67.2034/volume66.6565/quality+volume68.8819; float quality+volume76.0614 at291KB and76.8689 at1.078MB.
+- [T68 exact-zero clean distill](wordseg-t68-clean-distill/): 45,948 B 74.6147; **95,101 B 77.3291**, 291,708 B 77.2867 Word F1. Own clean teacher only, no legacy labels or inference dictionary. Compact clean-room candidate; T57 remains higher overall.
+
 ## Current direction
 Payank's structure should provide **probabilistic** priors rather than hard rules or mandatory etymology classes: native Thai-like syllable structure, Indic consonant sequences and silent/implicit vowel marks, Khmer-like weak presyllables and clusters, modern transliteration and adapted codas, plus mixed/unknown forms. Royal register is context, not one etymology. Common cues can cross word boundaries (45.3% of Pali-compatible grapheme-pair occurrences in one held diagnostic). A span-level type estimate should combine contextual evidence and phonology, with no forced origin label.
 
