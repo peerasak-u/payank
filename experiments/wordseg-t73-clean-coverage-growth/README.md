@@ -1,0 +1,3 @@
+# T73 — clean corpus v4
+3,573 prior quality train +560 new T71 adjudicated =4,133 train-only passages,112,508 supervised legal positions, separate short/long masks; no old weak labels or external teacher. Exact normalized and full-row containment audit vs pinned official and prior independent references zero (see dataset gate). Same zero-init recipe.
+T71 independent held improves with expansion: 291KB float82.33→84.00, 1.078MB84.88→86.81; previous broader old held 83.60→83.84 at 291KB, 85.52→84.96 at 1.078MB. New coverage gains but no universal improvement. Public small representative model and aggregate/source. Large training-only models/private corpus not published.

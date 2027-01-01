@@ -1,0 +1,11 @@
+{
+  "scope": "T73 clean-only coverage growth from pristine T69 seed + stratified T71 targeted new data and third reviews. Separate task masks, original quality seed preserved. No legacy weak labels or external teacher, no benchmark training.",
+  "rows": 4133,
+  "by_source": {
+    "T69-targeted": 3573,
+    "T71-coverage": 560
+  },
+  "shortMasked": 694,
+  "longMasked": 1233,
+  "chars": 185947
+}

@@ -1,0 +1,261 @@
+{
+  "scope": "Post-freeze aggregate category diagnostics and strict OOV, no use for model selection and no exact examples published.",
+  "models": {
+    "T57": {
+      "byCategory": {
+        "indic": {
+          "rows": 19,
+          "tp": 112,
+          "pred": 127,
+          "gold": 126,
+          "extraCuts": 6,
+          "missingCuts": 5,
+          "wordF1": 0.8853754940711462
+        },
+        "names": {
+          "rows": 21,
+          "tp": 96,
+          "pred": 147,
+          "gold": 125,
+          "extraCuts": 29,
+          "missingCuts": 7,
+          "wordF1": 0.7058823529411765
+        },
+        "punctuation": {
+          "rows": 17,
+          "tp": 122,
+          "pred": 137,
+          "gold": 132,
+          "extraCuts": 7,
+          "missingCuts": 2,
+          "wordF1": 0.9070631970260223
+        },
+        "conversation": {
+          "rows": 20,
+          "tp": 132,
+          "pred": 153,
+          "gold": 149,
+          "extraCuts": 9,
+          "missingCuts": 5,
+          "wordF1": 0.8741721854304636
+        },
+        "compound": {
+          "rows": 28,
+          "tp": 179,
+          "pred": 227,
+          "gold": 216,
+          "extraCuts": 21,
+          "missingCuts": 10,
+          "wordF1": 0.8081264108352144
+        },
+        "long": {
+          "rows": 2,
+          "tp": 91,
+          "pred": 98,
+          "gold": 96,
+          "extraCuts": 3,
+          "missingCuts": 1,
+          "wordF1": 0.9381443298969072
+        }
+      },
+      "oov": {
+        "matched": 14,
+        "total": 37,
+        "longMatched": 4,
+        "longTotal": 20
+      }
+    },
+    "T70-95K": {
+      "byCategory": {
+        "indic": {
+          "rows": 19,
+          "tp": 107,
+          "pred": 129,
+          "gold": 126,
+          "extraCuts": 9,
+          "missingCuts": 6,
+          "wordF1": 0.8392156862745098
+        },
+        "names": {
+          "rows": 21,
+          "tp": 97,
+          "pred": 139,
+          "gold": 125,
+          "extraCuts": 21,
+          "missingCuts": 7,
+          "wordF1": 0.7348484848484849
+        },
+        "punctuation": {
+          "rows": 17,
+          "tp": 117,
+          "pred": 136,
+          "gold": 132,
+          "extraCuts": 8,
+          "missingCuts": 4,
+          "wordF1": 0.8731343283582089
+        },
+        "conversation": {
+          "rows": 20,
+          "tp": 128,
+          "pred": 156,
+          "gold": 149,
+          "extraCuts": 12,
+          "missingCuts": 5,
+          "wordF1": 0.839344262295082
+        },
+        "compound": {
+          "rows": 28,
+          "tp": 189,
+          "pred": 225,
+          "gold": 216,
+          "extraCuts": 17,
+          "missingCuts": 8,
+          "wordF1": 0.8571428571428571
+        },
+        "long": {
+          "rows": 2,
+          "tp": 93,
+          "pred": 99,
+          "gold": 96,
+          "extraCuts": 3,
+          "missingCuts": 0,
+          "wordF1": 0.9538461538461539
+        }
+      },
+      "oov": {
+        "matched": 13,
+        "total": 37,
+        "longMatched": 4,
+        "longTotal": 20
+      }
+    },
+    "T74-95K": {
+      "byCategory": {
+        "indic": {
+          "rows": 19,
+          "tp": 107,
+          "pred": 128,
+          "gold": 126,
+          "extraCuts": 8,
+          "missingCuts": 6,
+          "wordF1": 0.84251968503937
+        },
+        "names": {
+          "rows": 21,
+          "tp": 102,
+          "pred": 141,
+          "gold": 125,
+          "extraCuts": 22,
+          "missingCuts": 6,
+          "wordF1": 0.7669172932330827
+        },
+        "punctuation": {
+          "rows": 17,
+          "tp": 119,
+          "pred": 137,
+          "gold": 132,
+          "extraCuts": 8,
+          "missingCuts": 3,
+          "wordF1": 0.8847583643122676
+        },
+        "conversation": {
+          "rows": 20,
+          "tp": 128,
+          "pred": 154,
+          "gold": 149,
+          "extraCuts": 11,
+          "missingCuts": 6,
+          "wordF1": 0.8448844884488449
+        },
+        "compound": {
+          "rows": 28,
+          "tp": 183,
+          "pred": 223,
+          "gold": 216,
+          "extraCuts": 17,
+          "missingCuts": 10,
+          "wordF1": 0.8337129840546698
+        },
+        "long": {
+          "rows": 2,
+          "tp": 95,
+          "pred": 97,
+          "gold": 96,
+          "extraCuts": 1,
+          "missingCuts": 0,
+          "wordF1": 0.9844559585492227
+        }
+      },
+      "oov": {
+        "matched": 13,
+        "total": 37,
+        "longMatched": 5,
+        "longTotal": 20
+      }
+    },
+    "T74-291K": {
+      "byCategory": {
+        "indic": {
+          "rows": 19,
+          "tp": 109,
+          "pred": 129,
+          "gold": 126,
+          "extraCuts": 8,
+          "missingCuts": 5,
+          "wordF1": 0.8549019607843137
+        },
+        "names": {
+          "rows": 21,
+          "tp": 100,
+          "pred": 142,
+          "gold": 125,
+          "extraCuts": 23,
+          "missingCuts": 6,
+          "wordF1": 0.7490636704119851
+        },
+        "punctuation": {
+          "rows": 17,
+          "tp": 122,
+          "pred": 137,
+          "gold": 132,
+          "extraCuts": 7,
+          "missingCuts": 2,
+          "wordF1": 0.9070631970260223
+        },
+        "conversation": {
+          "rows": 20,
+          "tp": 132,
+          "pred": 153,
+          "gold": 149,
+          "extraCuts": 9,
+          "missingCuts": 5,
+          "wordF1": 0.8741721854304636
+        },
+        "compound": {
+          "rows": 28,
+          "tp": 183,
+          "pred": 223,
+          "gold": 216,
+          "extraCuts": 16,
+          "missingCuts": 9,
+          "wordF1": 0.8337129840546698
+        },
+        "long": {
+          "rows": 2,
+          "tp": 94,
+          "pred": 98,
+          "gold": 96,
+          "extraCuts": 2,
+          "missingCuts": 0,
+          "wordF1": 0.9690721649484536
+        }
+      },
+      "oov": {
+        "matched": 14,
+        "total": 37,
+        "longMatched": 5,
+        "longTotal": 20
+      }
+    }
+  }
+}

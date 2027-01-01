@@ -1,0 +1,41 @@
+{
+  "scope": "Family clusters assigned before fit scoring; stratified by author/pattern lane, no training/test family overlap, previous reviewer input contained raw text only.",
+  "families": 597,
+  "by_partition": {
+    "train": 607,
+    "held": 156,
+    "fit": 171
+  },
+  "by_source": {
+    "compound": {
+      "train": 127,
+      "held": 34,
+      "fit": 36
+    },
+    "indic": {
+      "train": 104,
+      "fit": 30,
+      "held": 28
+    },
+    "names": {
+      "train": 111,
+      "fit": 32,
+      "held": 27
+    },
+    "punctuation": {
+      "fit": 27,
+      "train": 100,
+      "held": 24
+    },
+    "conversation": {
+      "train": 109,
+      "fit": 30,
+      "held": 28
+    },
+    "long": {
+      "train": 56,
+      "held": 15,
+      "fit": 16
+    }
+  }
+}

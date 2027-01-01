@@ -1,0 +1,54 @@
+{
+  "scope": "Clean-only teacher weights from T73 expanded targeted consensus, no old-label or external model targets. Zero level exact, quantizer fits observed training features only, unobserved features remain zero. Teacher-only vs hard-short/teacher mixture distillation.",
+  "positions": 112508,
+  "arms": [
+    {
+      "bits": 16,
+      "teacherId": "expanded-b16-ep4-float",
+      "observedCoefficients": 65536,
+      "unobservedCoefficients": 0,
+      "levels": [
+        -127,
+        -28,
+        0,
+        36
+      ],
+      "scale": 0.013529962276254795,
+      "bias": -0.22891786098480227,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 16389
+    },
+    {
+      "bits": 18,
+      "teacherId": "expanded-b18-ep2-float",
+      "observedCoefficients": 260657,
+      "unobservedCoefficients": 1487,
+      "levels": [
+        -127,
+        -28,
+        0,
+        36
+      ],
+      "scale": 0.010426521007209784,
+      "bias": -0.8896555304527283,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 65541
+    },
+    {
+      "bits": 20,
+      "teacherId": "expanded-b20-ep8-packed",
+      "observedCoefficients": 760599,
+      "unobservedCoefficients": 287977,
+      "levels": [
+        -127,
+        -31,
+        0,
+        30
+      ],
+      "scale": 0.011785685348313974,
+      "bias": -1.0012152194976807,
+      "teacherFitFrozenThresholdIncluded": false,
+      "rawPackedBytes": 262149
+    }
+  ]
+}

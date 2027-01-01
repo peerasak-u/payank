@@ -1,0 +1,12 @@
+{
+  "scope": "Strict unseen spans >=4 Thai-containing chars on T71 held only, absent as token and normalized substring from both original 33k and current clean training. Descriptive diagnostic, no fit selection.",
+  "spans": 37,
+  "longSpans": 20,
+  "byCategory": {
+    "indic": 2,
+    "names": 20,
+    "punctuation": 2,
+    "conversation": 7,
+    "compound": 6
+  }
+}

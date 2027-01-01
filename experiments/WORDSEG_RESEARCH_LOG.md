@@ -101,6 +101,11 @@ All official scores are frozen JS predictions across 40,073 texts / seven sets. 
 - [T69 targeted clean growth](wordseg-t69-clean-targeted-growth/): 3573 clean-only train, 96251 legal positions, no old labels; new family held gains on 291KB/1.078MB float, broad older reference mixed result.
 - [T70 targeted clean 2bit](wordseg-t70-targeted-clean-distill/): **45,948 B 75.5394**, **95,102 B 77.9492**, 291,708 B 76.8322. No external teacher/old weak labels, official frozen. 95KB warm18.934ms/100 vs T57 21.394. Strict OOV small sample reported. T57 remains highest practical overall, tiny clean candidate improves with quality and coverage.
 
+- [T71 stratified coverage](wordseg-t71-coverage-repair/): 987 original rows, 783 dual consensus; 560 train, 149 third-review target rows, random100 audit81 high exact, 19 uncertain, 39 remaining short masks.
+- [Clean dataset manifest gate](wordseg-clean-dataset-gate/): 3573 and 4133 clean versions zero exact/contained raw overlap with pinned official/prior independent fit/held; zero reconstruction/whitespace/nesting failures. No human-gold claim.
+- [T73 clean growth](wordseg-t73-clean-coverage-growth/): 4133 train-only, 112508 legal positions; T71 held291KB float82.33→84.00, 1.078MB84.88→86.81. No weak labels.
+- [T74 clean distill](wordseg-t74-clean-coverage-distill/): 45,949 B74.6918, **95,103 B78.1171**, 291,710 B77.8821 Word F1. Same clean-room constraints, no fixed dictionary. OOV small-sample counts and speed diagnostics retained. T57 still best compact overall.
+
 ## Current direction
 Payank's structure should provide **probabilistic** priors rather than hard rules or mandatory etymology classes: native Thai-like syllable structure, Indic consonant sequences and silent/implicit vowel marks, Khmer-like weak presyllables and clusters, modern transliteration and adapted codas, plus mixed/unknown forms. Royal register is context, not one etymology. Common cues can cross word boundaries (45.3% of Pali-compatible grapheme-pair occurrences in one held diagnostic). A span-level type estimate should combine contextual evidence and phonology, with no forced origin label.
 
