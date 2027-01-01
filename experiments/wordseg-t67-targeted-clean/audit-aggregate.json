@@ -1,0 +1,69 @@
+{
+  "scope": "Teacher authored private rows; complete test text only used for exclusion, no official labels. Family-hash split frozen, no human-gold claim. Mechanical validation only, separate blind review and Thai legal-boundary audit still required.",
+  "counts": {
+    "authored": 981,
+    "uncertain": 52,
+    "existing_exact": 1,
+    "too_short": 2
+  },
+  "accepted": 926,
+  "by_author": {
+    "compound": {
+      "authored": 180,
+      "uncertain": 5,
+      "train": 127,
+      "held": 31,
+      "fit": 17
+    },
+    "longloan": {
+      "authored": 176,
+      "uncertain": 1,
+      "train": 126,
+      "held": 26,
+      "fit": 23
+    },
+    "formal-long": {
+      "authored": 121,
+      "uncertain": 14,
+      "train": 81,
+      "fit": 18,
+      "held": 8
+    },
+    "mixed": {
+      "authored": 168,
+      "uncertain": 22,
+      "held": 24,
+      "fit": 24,
+      "train": 98
+    },
+    "terse": {
+      "authored": 163,
+      "uncertain": 4,
+      "existing_exact": 1,
+      "held": 32,
+      "train": 107,
+      "fit": 19
+    },
+    "punctuation": {
+      "authored": 173,
+      "uncertain": 6,
+      "too_short": 2,
+      "fit": 31,
+      "train": 117,
+      "held": 17
+    }
+  },
+  "by_partition": {
+    "train": 656,
+    "held": 138,
+    "fit": 132
+  },
+  "by_domain": {
+    "chat": 571,
+    "news": 355
+  },
+  "multiCriterionRows": 33,
+  "distinctFamilies": 517,
+  "chars": 38678,
+  "quarantined": 55
+}

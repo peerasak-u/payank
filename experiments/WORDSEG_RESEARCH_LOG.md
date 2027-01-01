@@ -97,6 +97,10 @@ All official scores are frozen JS predictions across 40,073 texts / seven sets. 
 - [T66 quality ablation](wordseg-t66-quality-ablation/): 291KB clean packed original65.6865/mask-only66.4850/quality-only67.2034/volume66.6565/quality+volume68.8819; float quality+volume76.0614 at291KB and76.8689 at1.078MB.
 - [T68 exact-zero clean distill](wordseg-t68-clean-distill/): 45,948 B 74.6147; **95,101 B 77.3291**, 291,708 B 77.2867 Word F1. Own clean teacher only, no legacy labels or inference dictionary. Compact clean-room candidate; T57 remains higher overall.
 
+- [T67 targeted clean](wordseg-t67-targeted-clean/): 981 authored across six specialist teams, 926 legal, 802 consensus, 608 train. Third review135 (189 short masks resolved), random accepted audit99.90% boundary agreement among 80 high. Coverage gaps improved, zero exact overlap.
+- [T69 targeted clean growth](wordseg-t69-clean-targeted-growth/): 3573 clean-only train, 96251 legal positions, no old labels; new family held gains on 291KB/1.078MB float, broad older reference mixed result.
+- [T70 targeted clean 2bit](wordseg-t70-targeted-clean-distill/): **45,948 B 75.5394**, **95,102 B 77.9492**, 291,708 B 76.8322. No external teacher/old weak labels, official frozen. 95KB warm18.934ms/100 vs T57 21.394. Strict OOV small sample reported. T57 remains highest practical overall, tiny clean candidate improves with quality and coverage.
+
 ## Current direction
 Payank's structure should provide **probabilistic** priors rather than hard rules or mandatory etymology classes: native Thai-like syllable structure, Indic consonant sequences and silent/implicit vowel marks, Khmer-like weak presyllables and clusters, modern transliteration and adapted codas, plus mixed/unknown forms. Royal register is context, not one etymology. Common cues can cross word boundaries (45.3% of Pali-compatible grapheme-pair occurrences in one held diagnostic). A span-level type estimate should combine contextual evidence and phonology, with no forced origin label.
 

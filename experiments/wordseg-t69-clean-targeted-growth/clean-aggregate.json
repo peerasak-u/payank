@@ -1,0 +1,11 @@
+{
+  "scope": "Own clean-room quality v2 plus targeted new independent specialist corpus after blind second and selected third. Separate task masks, original quality seed preserved. No legacy weak labels or external teacher, no benchmark training.",
+  "rows": 3573,
+  "by_source": {
+    "T65-quality": 2965,
+    "T67-targeted": 608
+  },
+  "shortMasked": 655,
+  "longMasked": 1165,
+  "chars": 160429
+}

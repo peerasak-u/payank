@@ -1,0 +1,582 @@
+{
+  "tokens": {
+    "seed_T65": {
+      "rows": 2965,
+      "unique_normalized_texts": 2965,
+      "rows_and_unique_texts": {
+        "le3_nonspace_tokens": {
+          "rows": 30,
+          "unique_texts": 30
+        },
+        "le20_codepoints": {
+          "rows": 82,
+          "unique_texts": 82
+        },
+        "le3_and_le20": {
+          "rows": 2,
+          "unique_texts": 2
+        },
+        "gt160_codepoints": {
+          "rows": 0,
+          "unique_texts": 0
+        },
+        "direct_Thai_Latin": {
+          "rows": 136,
+          "unique_texts": 136,
+          "occurrences": 220
+        },
+        "direct_Thai_digit": {
+          "rows": 300,
+          "unique_texts": 300,
+          "occurrences": 524
+        },
+        "has_period": {
+          "rows": 344,
+          "unique_texts": 344,
+          "occurrences": 673
+        },
+        "dotted_abbrev_shape": {
+          "rows": 213,
+          "unique_texts": 213,
+          "occurrences": 238
+        },
+        "has_redup_mark": {
+          "rows": 38,
+          "unique_texts": 38,
+          "occurrences": 40
+        },
+        "has_plain_punctuation": {
+          "rows": 468,
+          "unique_texts": 468,
+          "occurrences": 775
+        },
+        "has_Thai_abbrev_mark": {
+          "rows": 15,
+          "unique_texts": 15,
+          "occurrences": 17
+        }
+      },
+      "Thai_long_word": {
+        "Thai_word_ge13": {
+          "unique_types": 170,
+          "occurrences": 272,
+          "unique_context_texts": 246
+        },
+        "Thai_word_ge13_translit_cue_proxy": {
+          "unique_types": 105,
+          "occurrences": 137,
+          "unique_context_texts": 126
+        },
+        "Thai_word_ge13_indic_cue_proxy": {
+          "unique_types": 67,
+          "occurrences": 134,
+          "unique_context_texts": 125
+        }
+      },
+      "Thai_token_context_diversity": {
+        "unique_surface_types": 5147,
+        "unique_surface_neighbor_pairs": 24014,
+        "surfaces_ge2_neighbor_pairs": 2030,
+        "surfaces_ge5_neighbor_pairs": 785
+      },
+      "same_surface_compound_contrast": {
+        "eligible_distinct_surfaces": 140,
+        "positive_surface_neighbor_pairs": 499,
+        "negative_surface_neighbor_pairs": 403,
+        "positive_surface_sentence_pairs": 571,
+        "negative_surface_sentence_pairs": 463
+      }
+    },
+    "T67_added_only": {
+      "rows": 608,
+      "unique_normalized_texts": 608,
+      "rows_and_unique_texts": {
+        "le3_nonspace_tokens": {
+          "rows": 70,
+          "unique_texts": 70
+        },
+        "le20_codepoints": {
+          "rows": 176,
+          "unique_texts": 176
+        },
+        "le3_and_le20": {
+          "rows": 70,
+          "unique_texts": 70
+        },
+        "gt160_codepoints": {
+          "rows": 22,
+          "unique_texts": 22
+        },
+        "direct_Thai_Latin": {
+          "rows": 72,
+          "unique_texts": 72,
+          "occurrences": 103
+        },
+        "direct_Thai_digit": {
+          "rows": 71,
+          "unique_texts": 71,
+          "occurrences": 98
+        },
+        "has_period": {
+          "rows": 83,
+          "unique_texts": 83,
+          "occurrences": 125
+        },
+        "dotted_abbrev_shape": {
+          "rows": 5,
+          "unique_texts": 5,
+          "occurrences": 5
+        },
+        "has_redup_mark": {
+          "rows": 19,
+          "unique_texts": 19,
+          "occurrences": 20
+        },
+        "has_plain_punctuation": {
+          "rows": 81,
+          "unique_texts": 81,
+          "occurrences": 128
+        },
+        "has_Thai_abbrev_mark": {
+          "rows": 0,
+          "unique_texts": 0
+        }
+      },
+      "Thai_long_word": {
+        "Thai_word_ge13": {
+          "unique_types": 60,
+          "occurrences": 63,
+          "unique_context_texts": 60
+        },
+        "Thai_word_ge13_translit_cue_proxy": {
+          "unique_types": 37,
+          "occurrences": 38,
+          "unique_context_texts": 37
+        },
+        "Thai_word_ge13_indic_cue_proxy": {
+          "unique_types": 10,
+          "occurrences": 11,
+          "unique_context_texts": 10
+        }
+      },
+      "Thai_token_context_diversity": {
+        "unique_surface_types": 1558,
+        "unique_surface_neighbor_pairs": 5419,
+        "surfaces_ge2_neighbor_pairs": 694,
+        "surfaces_ge5_neighbor_pairs": 254
+      },
+      "same_surface_compound_contrast": {
+        "eligible_distinct_surfaces": 7,
+        "positive_surface_neighbor_pairs": 9,
+        "negative_surface_neighbor_pairs": 9,
+        "positive_surface_sentence_pairs": 9,
+        "negative_surface_sentence_pairs": 9
+      }
+    },
+    "union": {
+      "rows": 3573,
+      "unique_normalized_texts": 3573,
+      "rows_and_unique_texts": {
+        "le3_nonspace_tokens": {
+          "rows": 100,
+          "unique_texts": 100
+        },
+        "le20_codepoints": {
+          "rows": 258,
+          "unique_texts": 258
+        },
+        "le3_and_le20": {
+          "rows": 72,
+          "unique_texts": 72
+        },
+        "gt160_codepoints": {
+          "rows": 22,
+          "unique_texts": 22
+        },
+        "direct_Thai_Latin": {
+          "rows": 208,
+          "unique_texts": 208,
+          "occurrences": 323
+        },
+        "direct_Thai_digit": {
+          "rows": 371,
+          "unique_texts": 371,
+          "occurrences": 622
+        },
+        "has_period": {
+          "rows": 427,
+          "unique_texts": 427,
+          "occurrences": 798
+        },
+        "dotted_abbrev_shape": {
+          "rows": 218,
+          "unique_texts": 218,
+          "occurrences": 243
+        },
+        "has_redup_mark": {
+          "rows": 57,
+          "unique_texts": 57,
+          "occurrences": 60
+        },
+        "has_plain_punctuation": {
+          "rows": 549,
+          "unique_texts": 549,
+          "occurrences": 903
+        },
+        "has_Thai_abbrev_mark": {
+          "rows": 15,
+          "unique_texts": 15,
+          "occurrences": 17
+        }
+      },
+      "Thai_long_word": {
+        "Thai_word_ge13": {
+          "unique_types": 222,
+          "occurrences": 335,
+          "unique_context_texts": 306
+        },
+        "Thai_word_ge13_translit_cue_proxy": {
+          "unique_types": 139,
+          "occurrences": 175,
+          "unique_context_texts": 163
+        },
+        "Thai_word_ge13_indic_cue_proxy": {
+          "unique_types": 72,
+          "occurrences": 145,
+          "unique_context_texts": 135
+        }
+      },
+      "Thai_token_context_diversity": {
+        "unique_surface_types": 5599,
+        "unique_surface_neighbor_pairs": 29220,
+        "surfaces_ge2_neighbor_pairs": 2330,
+        "surfaces_ge5_neighbor_pairs": 924
+      },
+      "same_surface_compound_contrast": {
+        "eligible_distinct_surfaces": 176,
+        "positive_surface_neighbor_pairs": 608,
+        "negative_surface_neighbor_pairs": 493,
+        "positive_surface_sentence_pairs": 681,
+        "negative_surface_sentence_pairs": 554
+      }
+    },
+    "net_new": {
+      "unique_long_word_types": {
+        "Thai_word_ge13": 52,
+        "Thai_word_ge13_translit_cue_proxy": 34,
+        "Thai_word_ge13_indic_cue_proxy": 5
+      },
+      "new_contrast_surfaces": 36,
+      "cross_corpus_only_new_contrasts": 29,
+      "new_word_neighbor_pairs": 5206,
+      "new_word_types": 452
+    }
+  },
+  "longTokens": {
+    "seed_T65": {
+      "rows": 2965,
+      "unique_normalized_texts": 2965,
+      "rows_and_unique_texts": {
+        "le3_nonspace_tokens": {
+          "rows": 131,
+          "unique_texts": 131
+        },
+        "le20_codepoints": {
+          "rows": 82,
+          "unique_texts": 82
+        },
+        "le3_and_le20": {
+          "rows": 2,
+          "unique_texts": 2
+        },
+        "gt160_codepoints": {
+          "rows": 0,
+          "unique_texts": 0
+        },
+        "direct_Thai_Latin": {
+          "rows": 136,
+          "unique_texts": 136,
+          "occurrences": 220
+        },
+        "direct_Thai_digit": {
+          "rows": 300,
+          "unique_texts": 300,
+          "occurrences": 524
+        },
+        "has_period": {
+          "rows": 344,
+          "unique_texts": 344,
+          "occurrences": 673
+        },
+        "dotted_abbrev_shape": {
+          "rows": 213,
+          "unique_texts": 213,
+          "occurrences": 238
+        },
+        "has_redup_mark": {
+          "rows": 38,
+          "unique_texts": 38,
+          "occurrences": 40
+        },
+        "has_plain_punctuation": {
+          "rows": 468,
+          "unique_texts": 468,
+          "occurrences": 775
+        },
+        "has_Thai_abbrev_mark": {
+          "rows": 15,
+          "unique_texts": 15,
+          "occurrences": 17
+        }
+      },
+      "Thai_long_word": {
+        "Thai_word_ge13": {
+          "unique_types": 713,
+          "occurrences": 882,
+          "unique_context_texts": 719
+        },
+        "Thai_word_ge13_translit_cue_proxy": {
+          "unique_types": 322,
+          "occurrences": 365,
+          "unique_context_texts": 324
+        },
+        "Thai_word_ge13_indic_cue_proxy": {
+          "unique_types": 329,
+          "occurrences": 439,
+          "unique_context_texts": 387
+        }
+      },
+      "Thai_token_context_diversity": {
+        "unique_surface_types": 5458,
+        "unique_surface_neighbor_pairs": 22615,
+        "surfaces_ge2_neighbor_pairs": 1866,
+        "surfaces_ge5_neighbor_pairs": 698
+      },
+      "same_surface_compound_contrast": {
+        "eligible_distinct_surfaces": 134,
+        "positive_surface_neighbor_pairs": 539,
+        "negative_surface_neighbor_pairs": 298,
+        "positive_surface_sentence_pairs": 628,
+        "negative_surface_sentence_pairs": 313
+      }
+    },
+    "T67_added_only": {
+      "rows": 608,
+      "unique_normalized_texts": 608,
+      "rows_and_unique_texts": {
+        "le3_nonspace_tokens": {
+          "rows": 72,
+          "unique_texts": 72
+        },
+        "le20_codepoints": {
+          "rows": 176,
+          "unique_texts": 176
+        },
+        "le3_and_le20": {
+          "rows": 71,
+          "unique_texts": 71
+        },
+        "gt160_codepoints": {
+          "rows": 22,
+          "unique_texts": 22
+        },
+        "direct_Thai_Latin": {
+          "rows": 72,
+          "unique_texts": 72,
+          "occurrences": 103
+        },
+        "direct_Thai_digit": {
+          "rows": 71,
+          "unique_texts": 71,
+          "occurrences": 98
+        },
+        "has_period": {
+          "rows": 83,
+          "unique_texts": 83,
+          "occurrences": 125
+        },
+        "dotted_abbrev_shape": {
+          "rows": 5,
+          "unique_texts": 5,
+          "occurrences": 5
+        },
+        "has_redup_mark": {
+          "rows": 19,
+          "unique_texts": 19,
+          "occurrences": 20
+        },
+        "has_plain_punctuation": {
+          "rows": 81,
+          "unique_texts": 81,
+          "occurrences": 128
+        },
+        "has_Thai_abbrev_mark": {
+          "rows": 0,
+          "unique_texts": 0
+        }
+      },
+      "Thai_long_word": {
+        "Thai_word_ge13": {
+          "unique_types": 81,
+          "occurrences": 84,
+          "unique_context_texts": 76
+        },
+        "Thai_word_ge13_translit_cue_proxy": {
+          "unique_types": 38,
+          "occurrences": 39,
+          "unique_context_texts": 38
+        },
+        "Thai_word_ge13_indic_cue_proxy": {
+          "unique_types": 21,
+          "occurrences": 22,
+          "unique_context_texts": 18
+        }
+      },
+      "Thai_token_context_diversity": {
+        "unique_surface_types": 1556,
+        "unique_surface_neighbor_pairs": 5380,
+        "surfaces_ge2_neighbor_pairs": 685,
+        "surfaces_ge5_neighbor_pairs": 252
+      },
+      "same_surface_compound_contrast": {
+        "eligible_distinct_surfaces": 7,
+        "positive_surface_neighbor_pairs": 9,
+        "negative_surface_neighbor_pairs": 9,
+        "positive_surface_sentence_pairs": 9,
+        "negative_surface_sentence_pairs": 9
+      }
+    },
+    "union": {
+      "rows": 3573,
+      "unique_normalized_texts": 3573,
+      "rows_and_unique_texts": {
+        "le3_nonspace_tokens": {
+          "rows": 203,
+          "unique_texts": 203
+        },
+        "le20_codepoints": {
+          "rows": 258,
+          "unique_texts": 258
+        },
+        "le3_and_le20": {
+          "rows": 73,
+          "unique_texts": 73
+        },
+        "gt160_codepoints": {
+          "rows": 22,
+          "unique_texts": 22
+        },
+        "direct_Thai_Latin": {
+          "rows": 208,
+          "unique_texts": 208,
+          "occurrences": 323
+        },
+        "direct_Thai_digit": {
+          "rows": 371,
+          "unique_texts": 371,
+          "occurrences": 622
+        },
+        "has_period": {
+          "rows": 427,
+          "unique_texts": 427,
+          "occurrences": 798
+        },
+        "dotted_abbrev_shape": {
+          "rows": 218,
+          "unique_texts": 218,
+          "occurrences": 243
+        },
+        "has_redup_mark": {
+          "rows": 57,
+          "unique_texts": 57,
+          "occurrences": 60
+        },
+        "has_plain_punctuation": {
+          "rows": 549,
+          "unique_texts": 549,
+          "occurrences": 903
+        },
+        "has_Thai_abbrev_mark": {
+          "rows": 15,
+          "unique_texts": 15,
+          "occurrences": 17
+        }
+      },
+      "Thai_long_word": {
+        "Thai_word_ge13": {
+          "unique_types": 786,
+          "occurrences": 966,
+          "unique_context_texts": 795
+        },
+        "Thai_word_ge13_translit_cue_proxy": {
+          "unique_types": 357,
+          "occurrences": 404,
+          "unique_context_texts": 362
+        },
+        "Thai_word_ge13_indic_cue_proxy": {
+          "unique_types": 345,
+          "occurrences": 461,
+          "unique_context_texts": 405
+        }
+      },
+      "Thai_token_context_diversity": {
+        "unique_surface_types": 5952,
+        "unique_surface_neighbor_pairs": 27795,
+        "surfaces_ge2_neighbor_pairs": 2177,
+        "surfaces_ge5_neighbor_pairs": 837
+      },
+      "same_surface_compound_contrast": {
+        "eligible_distinct_surfaces": 174,
+        "positive_surface_neighbor_pairs": 647,
+        "negative_surface_neighbor_pairs": 390,
+        "positive_surface_sentence_pairs": 741,
+        "negative_surface_sentence_pairs": 406
+      }
+    },
+    "net_new": {
+      "unique_long_word_types": {
+        "Thai_word_ge13": 73,
+        "Thai_word_ge13_indic_cue_proxy": 16,
+        "Thai_word_ge13_translit_cue_proxy": 35
+      },
+      "new_contrast_surfaces": 40,
+      "cross_corpus_only_new_contrasts": 33,
+      "new_word_neighbor_pairs": 5180,
+      "new_word_types": 494
+    }
+  },
+  "T67_metadata_only": {
+    "unique_annotated_families": 352,
+    "families_ge2_rows": 188,
+    "families_ge3_rows": 68,
+    "chat_rows": 365,
+    "chat_le3_nonspace_tokens": {
+      "rows": 57,
+      "unique_texts": 57
+    },
+    "chat_le20_codepoints": {
+      "rows": 153,
+      "unique_texts": 153
+    },
+    "chat_le3_and_le20": {
+      "rows": 57,
+      "unique_texts": 57
+    },
+    "compound_rows": 123,
+    "compound_annotated_families": 43,
+    "tagged_long_transliteration_rows": 44,
+    "tagged_indic_rows": 6
+  },
+  "normalization_overlap": {
+    "base_added_exact_normalized_text_overlap": 0
+  },
+  "method": {
+    "scope": "Only partition=train from the two specified training artifacts; no test, held, model outputs, benchmarks, or other corpora.",
+    "length": "Unicode codepoints including whitespace; <=3 counts all non-whitespace annotation tokens, including punctuation. T65 lacks chat domain; all-seed counts are comparable text-length proxies, not verified chat counts.",
+    "Thai_long_word": "Pure Thai-script tokens >=13 codepoints, requiring consonant and excluding Thai digits and standalone punctuation. Indic proxy: any ฆฌญฎฏฐฑฒณธภศษฬฤฦ or รร. Transliteration proxy: any ฟซฮ or cancellation mark. Proxies overlap and do not identify etymology.",
+    "punctuation": "Direct Thai-letter/mark transitions to Latin letters or Unicode decimal digits, no intervening characters. Dotted abbreviation shape: >=2 repeated 1-3 Thai consonant segments plus literal dots. Plain punctuation: Unicode punctuation excluding dot, ๆ, ฯ.",
+    "compound": "Surface of >=4 codepoints annotated as one Thai token and also as 2–3 contiguous pure Thai tokens, with distinct normalized rows and global neighbor contexts. Internal annotation masked boundaries excluded. This is observable segmentation contrast, not verified linguistic ambiguity; inconsistent labels may contribute. Neighbor contexts are immediate token neighbors, including whitespace/punctuation and sentence sentinels.",
+    "families": "Only T67 has explicit family metadata; count is not comparable to T65. Context pairs are shared proxy.",
+    "secondary": "Long-token annotation policy included as a sensitivity check; tokens is primary."
+  }
+}

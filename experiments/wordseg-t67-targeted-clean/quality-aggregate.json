@@ -1,0 +1,26 @@
+{
+  "scope": "Third blind annotation on T67 training short-disagreement rows; only resolve if complete resulting short/long segmentation endorsed by at least one of three, legal/nested audit follows. Prior dual exact random audit, not human gold. No held labels changed.",
+  "third": {
+    "rows": 608,
+    "remainingShortMasks": 30,
+    "remainingLongMasks": 52,
+    "thirdRows": 135,
+    "thirdHigh": 133,
+    "shortResolved": 189,
+    "shortChanged": 139,
+    "longResolved": 183,
+    "thirdUncertain": 2,
+    "shortIncoherentSkipped": 27,
+    "longIncoherentSkipped": 29
+  },
+  "random": {
+    "rows": 100,
+    "uncertain": 20,
+    "highRows": 80,
+    "shortExact": 79,
+    "shortTP": 514,
+    "shortTotal": 1029,
+    "shortBoundaryAgreementF1": 0.9990281827016521
+  },
+  "trainRows": 608
+}
