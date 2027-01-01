@@ -1,0 +1,23 @@
+{
+  "scope": "Independent strict T77 gate: exact nested pair C endorsement only, legal cuts and task-specific mask budgets, conservative handling of disagreements. Training only.",
+  "counts": {
+    "candidateRows": 1387,
+    "accepted": 1260,
+    "exact": 913,
+    "shortMaskLegal": 641,
+    "longMaskLegal": 822,
+    "shortMaskAll": 677,
+    "longMaskAll": 856,
+    "thirdRows": 788,
+    "thirdNonExactPair": 351,
+    "partial": 347,
+    "quarantined": 127,
+    "reject:third uncertain": 123,
+    "thirdExactPair": 314,
+    "shortResolved": 236,
+    "longResolved": 329,
+    "reject:insufficient legal supervision": 4
+  },
+  "accepted": 1260,
+  "quarantined": 127
+}

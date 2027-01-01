@@ -1,0 +1,2 @@
+# T81 strict clean v6
+6,571 training rows, 203,254 legal supervised positions. Six v5 rows fail strict per-task mask budget; one T77 raw row found contained in evaluation raw text, excluded before training. v5 preserved. Zero normalized exact/containment overlap and reconstruction/nesting/whitespace failures after exclusion. Clean-only zero initialization: old cached feature file no longer opened, same scalar S-focused objective and grammar. 291 KB float old independent held 85.28→85.95; 1.078 MB 86.61→86.73, overall held mixed. No official float evaluation.

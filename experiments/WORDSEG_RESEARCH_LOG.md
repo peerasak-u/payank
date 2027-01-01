@@ -112,6 +112,11 @@ All official scores are frozen JS predictions across 40,073 texts / seven sets. 
 - [T78 own soft raw transfer](wordseg-t78-own-soft-transfer/): add own clean float teacher soft logits on prior raw without weak labels; no selected fit gain, no official.
 - [T79 balanced teacher](wordseg-t79-balanced-clean/) / [T80 packed](wordseg-t80-balanced-clean-distill/): row-length balance and hard-short improve float teacher held, packed gain on repeated held not fit, no official/no promotion.
 
+- [T77 focused Wiki](wordseg-t77-wiki-focus/): strict gate 1260/1500, 913 exact, 347 masked; 788 third/audit reviews, independently audited 110 high (99.46% S boundary agreement). No human-gold claim.
+- [T81 strict clean growth](wordseg-t81-strict-wiki-growth/): 6571, 203254 legal positions; zero final normalized overlap, strict mask budgets; retained existing grammar but removed legacy cache reads.
+- [T82 clean distill](wordseg-t82-strict-wiki-distill/): 45,947 B75.0146 /95,101 B77.8801 /291,710 B78.6300. Recover 95/291 from T76; T74 and T57 remain best at respective budgets.
+- [T83 codebook calibration](wordseg-t83-balanced-codebook/): row-frequency reweighting and tempered/uniform train-only calibration, same 2-bit; no fit gain vs count baseline.
+
 ## Current direction
 Payank's structure should provide **probabilistic** priors rather than hard rules or mandatory etymology classes: native Thai-like syllable structure, Indic consonant sequences and silent/implicit vowel marks, Khmer-like weak presyllables and clusters, modern transliteration and adapted codas, plus mixed/unknown forms. Royal register is context, not one etymology. Common cues can cross word boundaries (45.3% of Pali-compatible grapheme-pair occurrences in one held diagnostic). A span-level type estimate should combine contextual evidence and phonology, with no forced origin label.
 

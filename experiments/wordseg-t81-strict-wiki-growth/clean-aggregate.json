@@ -1,0 +1,15 @@
+{
+  "scope": "Strict v6: preserve v5 control; recheck legal and per-task mask budgets, then combine strict T77 own-label Wiki. No old weak labels.",
+  "rows": 6571,
+  "by_source": {
+    "T75-clean-v5": 5312,
+    "T77-Wiki": 1259
+  },
+  "chars": 338562,
+  "shortMasked": 1424,
+  "longMasked": 2231,
+  "quarantined": {
+    "mask budget": 6,
+    "raw-text overlap": 1
+  }
+}

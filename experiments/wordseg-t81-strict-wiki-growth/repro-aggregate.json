@@ -1,0 +1,12 @@
+{
+  "scope": "Reproducibility hashes for the compiled and executed T81 clean-only trainer and source. Fresh output directory; 3 widths, epochs 2/4/8; explicit clean-only binary opens one feature file. Legacy cache not mapped. Retains existing Payank grammar.",
+  "files": {
+    "train.cpp": "870a737305e8a99d608a7df54ad73bde82814c5a5ce3ffe2be47819edb75edc4",
+    "train": "2994e370caacd9fcf9af823ad61252daf584b1a7230b8c0c9f24b047b5010ccc",
+    "extract.mjs": "1ffd10811f84c019677114540aaf313d541f7f1ed0cd41ec28014d9254b932f9",
+    "make-train.mjs": "debc210be691ae39cd1ee377d833d9bfa833174066380439a9ad8d02b104d8d6",
+    "package.py": "a95bf89007db684c4fd186d79e20cdbf6bb5fb1d846c569292523af0e1be382d",
+    "evaluate.mjs": "a956a3c415ff03e52a72c5e16995164843f8b3b9815d652abb7a02fd8bc34fb1"
+  },
+  "expectedCandidateCount": 15
+}

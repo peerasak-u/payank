@@ -1,0 +1,62 @@
+{
+  "scope": "Targeted Wiki old raw training rows reannotated independently in fresh AI contexts; never old weak labels. Separate S/L masks, uncertain rows quarantined. All train-only, no held/model data.",
+  "overall": {
+    "rows": 1500,
+    "shortExact": 954,
+    "longExact": 877,
+    "bothExact": 760,
+    "shortTP": 29183,
+    "shortTotal": 59240,
+    "longTP": 27634,
+    "longTotal": 56388,
+    "uncertainRows": 113,
+    "accepted": 1387,
+    "acceptedPartial": 676,
+    "shortBoundaryAgreementF1": 0.9852464550979069,
+    "longBoundaryAgreementF1": 0.9801376179328936
+  },
+  "by_arm": {
+    "both_vs_old": {
+      "rows": 800,
+      "shortExact": 511,
+      "longExact": 453,
+      "bothExact": 400,
+      "shortTP": 16237,
+      "shortTotal": 32944,
+      "longTP": 15387,
+      "longTotal": 31381,
+      "uncertainRows": 68,
+      "shortBoundaryAgreementF1": 0.9857333657115105,
+      "longBoundaryAgreementF1": 0.9806570854975941
+    },
+    "model_disagree": {
+      "rows": 500,
+      "shortExact": 318,
+      "longExact": 312,
+      "bothExact": 258,
+      "shortTP": 9008,
+      "shortTotal": 18319,
+      "longTP": 8532,
+      "longTotal": 17421,
+      "uncertainRows": 37,
+      "shortBoundaryAgreementF1": 0.9834597958403843,
+      "longBoundaryAgreementF1": 0.9795074909591872
+    },
+    "random": {
+      "rows": 200,
+      "shortExact": 125,
+      "longExact": 112,
+      "bothExact": 102,
+      "shortTP": 3938,
+      "shortTotal": 7977,
+      "longTP": 3715,
+      "longTotal": 7586,
+      "uncertainRows": 8,
+      "shortBoundaryAgreementF1": 0.987338598470603,
+      "longBoundaryAgreementF1": 0.9794358027946217
+    }
+  },
+  "shortMasked": 771,
+  "longMasked": 1020,
+  "quarantined": 113
+}

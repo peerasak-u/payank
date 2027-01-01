@@ -1,0 +1,67 @@
+{
+  "scope": "Train-only fixed teacher packing sensitivity; no benchmark or held use in calibration. Exact zero; unseen feature buckets stay zero.",
+  "teacher": "expanded-b18-ep2-float",
+  "positions": 142375,
+  "arms": [
+    {
+      "mode": "count",
+      "levels": [
+        -127,
+        -28,
+        0,
+        32
+      ],
+      "scale": 0.011924422507166492,
+      "teacherMarginMAE": 1.0703613916027521,
+      "signDisagreement": 0.005604916593503073
+    },
+    {
+      "mode": "rows",
+      "levels": [
+        -127,
+        -29,
+        0,
+        32
+      ],
+      "scale": 0.011914821378584973,
+      "teacherMarginMAE": 1.0611489302208084,
+      "signDisagreement": 0.005801580333625988
+    },
+    {
+      "mode": "sqrtcount",
+      "levels": [
+        -127,
+        -44,
+        0,
+        48
+      ],
+      "scale": 0.004236866342211261,
+      "teacherMarginMAE": 1.8704844412353108,
+      "signDisagreement": 0.0087585601404741
+    },
+    {
+      "mode": "sqrtrows",
+      "levels": [
+        -127,
+        -44,
+        0,
+        48
+      ],
+      "scale": 0.004262296877817432,
+      "teacherMarginMAE": 1.8616726997496154,
+      "signDisagreement": 0.008842844600526778
+    },
+    {
+      "mode": "uniform",
+      "levels": [
+        -127,
+        -56,
+        0,
+        75
+      ],
+      "scale": 0.002241229555156136,
+      "teacherMarginMAE": 2.629096847010595,
+      "signDisagreement": 0.011771729587357331
+    }
+  ]
+}

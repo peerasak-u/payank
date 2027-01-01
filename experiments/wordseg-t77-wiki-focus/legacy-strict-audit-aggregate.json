@@ -1,0 +1,29 @@
+{
+  "scope": "Post-annotation comparison of targeted Wiki raw old train against own newly reviewed short consensus; not a population estimate across all 33k or human gold. Old weak labels excluded from all clean training.",
+  "by_arm": {
+    "both_vs_old": {
+      "rows": 677,
+      "positions": 33975,
+      "disagreements": 5199,
+      "extraOldCuts": 4827,
+      "missingOldCuts": 372,
+      "disagreementRate": 0.1530242825607064
+    },
+    "model_disagree": {
+      "rows": 404,
+      "positions": 18371,
+      "disagreements": 3545,
+      "extraOldCuts": 3446,
+      "missingOldCuts": 99,
+      "disagreementRate": 0.19296717652822384
+    },
+    "random": {
+      "rows": 179,
+      "positions": 8670,
+      "disagreements": 637,
+      "extraOldCuts": 606,
+      "missingOldCuts": 31,
+      "disagreementRate": 0.0734717416378316
+    }
+  }
+}

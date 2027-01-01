@@ -1,0 +1,2 @@
+# T83 train-only frequency calibration
+Fixed T75 b18 float teacher; compare frequency/row-length weighted/tempered and uniform codebooks, all same 4 levels, exact zero and 95 KB runtime. Fit count baseline 90.0323%, row balance 89.5975%, sqrt-count 89.5293%, sqrt-rows 89.5487%, uniform 87.3809%. Count baseline replicated; no new arm beats it. No new official or held evaluation, no promotion. Quantizer balancing alone does not address broad data shift.

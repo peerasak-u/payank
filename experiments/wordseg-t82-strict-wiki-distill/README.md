@@ -1,0 +1,2 @@
+# T82 exact-zero 2-bit clean v6
+Frozen independent fit-selected per-size students scored once on pinned OpenThai 40,073. 45,947 B 75.0146 / 87.6966 boundary; 95,101 B 77.8801 / 89.3136; 291,710 B 78.6300 / 89.7448. 95 KB and 291 KB recover from T76 but T74 95 KB 78.1171 and T57 291 KB 80.2304 remain better. Warm dedicated CPU 100 sentences 17.95 ms (95 KB) and 18.27 ms (291 KB), T57 17.64 ms, same workload. No promotion. No runtime dictionary or old weak training labels; same grammar and learned abbreviation structural handling. Raw datasets/benchmark texts never published.

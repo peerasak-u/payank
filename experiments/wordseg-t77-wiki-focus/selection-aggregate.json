@@ -1,0 +1,25 @@
+{
+  "scope": "Only legacy Wiki raw training. Select by independent T57/T74 clean-model agreement against old labels, model disagreement, and matched random. All labels blind own teacher later. Prior reannotated rows and current clean exact strings excluded. No official labels used.",
+  "rows": 1500,
+  "by_arm": {
+    "both_vs_old": {
+      "rows": 800,
+      "positions": 41700,
+      "bothDisagreeOld": 3950,
+      "modelDisagreement": 2757
+    },
+    "model_disagree": {
+      "rows": 500,
+      "positions": 23796,
+      "bothDisagreeOld": 940,
+      "modelDisagreement": 4028
+    },
+    "random": {
+      "rows": 200,
+      "positions": 9985,
+      "bothDisagreeOld": 278,
+      "modelDisagreement": 482
+    }
+  },
+  "chars": 127502
+}
