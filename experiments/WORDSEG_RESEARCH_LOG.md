@@ -136,6 +136,8 @@ All official scores are frozen JS predictions across 40,073 texts / seven sets. 
 - [T97 localized uncertainty](wordseg-t97-localized-uncertainty/): two post-blind localization experts, 2/29 stable enough, no model training.
 - [T100 lossless new compact champion](wordseg-t100-compact-champion/): **76,702 B78.6738**, exact weight SHA and prediction parity, 17.90 ms/100 warmed.
 
+- [T104 conservative source trim](wordseg-t104-trim-package/): 73,403 B78.6738%, 38,143 B76.7379%, 60,082 B78.1171%, 135,781 B79.0364%, 227,229 B80.2304%; T100 tokenizer output identical on all pinned 40,073 raw texts, no labels read/tuning.
+
 ## Current direction
 Payank's structure should provide **probabilistic** priors rather than hard rules or mandatory etymology classes: native Thai-like syllable structure, Indic consonant sequences and silent/implicit vowel marks, Khmer-like weak presyllables and clusters, modern transliteration and adapted codas, plus mixed/unknown forms. Royal register is context, not one etymology. Common cues can cross word boundaries (45.3% of Pali-compatible grapheme-pair occurrences in one held diagnostic). A span-level type estimate should combine contextual evidence and phonology, with no forced origin label.
 

@@ -1,0 +1,90 @@
+{
+  "scope": "Conservative source formatting trim: only leading space/tab, whole-line // comments; preserve line breaks (ASI) and skip possible multiline templates/escaped newlines. No grammar/parameter changes, weights remain lossless.",
+  "models": {
+    "T100-95K": {
+      "rawPackageBytes": 76702,
+      "trimmedPackageBytes": 73403,
+      "savedBytes": 3299,
+      "source": "payank-t100-compact-champion/packages/T94-95K",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "T96-46K": {
+      "rawPackageBytes": 41442,
+      "trimmedPackageBytes": 38143,
+      "savedBytes": 3299,
+      "source": "payank-t96-rans-pack/packages/T91-46K",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "T96-95K": {
+      "rawPackageBytes": 63381,
+      "trimmedPackageBytes": 60082,
+      "savedBytes": 3299,
+      "source": "payank-t96-rans-pack/packages/T74-95K",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "T96-291K": {
+      "rawPackageBytes": 139080,
+      "trimmedPackageBytes": 135781,
+      "savedBytes": 3299,
+      "source": "payank-t96-rans-pack/packages/T87-291K",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "T96-T57": {
+      "rawPackageBytes": 230528,
+      "trimmedPackageBytes": 227229,
+      "savedBytes": 3299,
+      "source": "payank-t96-rans-pack/packages/T57-291K",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    }
+  }
+}
