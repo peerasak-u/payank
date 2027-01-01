@@ -1,0 +1,3 @@
+# T301 active label audit (final same-margin cohort)
+
+298 new targets (49+49 fold0, 50+50 folds1/2), disjoint roots from T298/T300 and no previously selected T289 rows. Six independent blind target-only reviewers produce 191 high-consensus labels, of which 172 agree with original and 19 propose corrections (18 missing cuts, 1 extra). Diminishing yield; end same-margin audit. Cumulative T298/T300/T301: 898 targets reviewed, 584 high-consensus, 114 proposed corrections (110 missing cuts/4 extra). v16 private candidate retains all 10,698 raw texts; 114 S changes, one nested LONG position masked. Original v13 immutable. No new model training, no held labels or official results, no raw data public.
