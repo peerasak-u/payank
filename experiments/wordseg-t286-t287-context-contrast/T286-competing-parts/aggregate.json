@@ -1,0 +1,44 @@
+{
+  "scope": "Descriptive only. Strict grouped own-source OOF baseline exactly-one-extra-cut long raw OOV spans; known means exact gold token seen in each fold training complement. Orthographic tags overlap; no etymology claim. No official/retired data, no raw rows exported.",
+  "rows": 8445,
+  "metrics": [
+    {
+      "seed": 6101,
+      "bothKnown": 460,
+      "leftKnown": 218,
+      "rightKnown": 165,
+      "neitherKnown": 330,
+      "total": 1173,
+      "shape": {
+        "tone": 454,
+        "thanthakhat": 205,
+        "indic": 147,
+        "other": 449
+      },
+      "length": {
+        "7-8": 513,
+        "9-12": 497,
+        "13+": 163
+      }
+    },
+    {
+      "seed": 7103,
+      "bothKnown": 489,
+      "leftKnown": 205,
+      "rightKnown": 175,
+      "neitherKnown": 327,
+      "total": 1196,
+      "shape": {
+        "tone": 475,
+        "thanthakhat": 216,
+        "indic": 138,
+        "other": 451
+      },
+      "length": {
+        "7-8": 544,
+        "9-12": 495,
+        "13+": 157
+      }
+    }
+  ]
+}

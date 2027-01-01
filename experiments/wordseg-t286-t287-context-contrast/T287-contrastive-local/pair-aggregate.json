@@ -1,0 +1,29 @@
+[
+  {
+    "fold": 0,
+    "pairs": 1578,
+    "trainPositions": 216135,
+    "negKeys": 20991,
+    "posKeys": 20835,
+    "skippedIdentical": 199,
+    "skippedSameGroup": 32
+  },
+  {
+    "fold": 1,
+    "pairs": 1580,
+    "trainPositions": 215683,
+    "negKeys": 21015,
+    "posKeys": 21127,
+    "skippedIdentical": 96,
+    "skippedSameGroup": 25
+  },
+  {
+    "fold": 2,
+    "pairs": 1615,
+    "trainPositions": 218014,
+    "negKeys": 20888,
+    "posKeys": 21060,
+    "skippedIdentical": 105,
+    "skippedSameGroup": 27
+  }
+]
