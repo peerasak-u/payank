@@ -1,0 +1,15 @@
+{
+  "scope": "Only raw source text from previously audited T52 pseudo pool, no LATTE logits or labels read. New authored and benchmark normalized text excluded. Source license preserved, private data. Split before second annotation.",
+  "rows": 400,
+  "sources": {
+    "pseudo-tatoeba-fresh": 120,
+    "pseudo-lotusdis-fresh": 120,
+    "pseudo-massive-fresh": 120,
+    "pseudo-oasst2-fresh": 40
+  },
+  "partition": {
+    "train": 305,
+    "held": 95
+  },
+  "chars": 13837
+}

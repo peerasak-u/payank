@@ -1,0 +1,9 @@
+{
+  "own_train_rows": 456,
+  "basePositions": 1272941,
+  "ownPositions": 13913,
+  "disputed": 95,
+  "ownShortPositive": 3817,
+  "ownLongPositive": 3722,
+  "source": "Own T25 preservation on existing train cache and independently authored new labels only; no LATTE. Equal base anchors, matched warm start. Criterion-aware labels lower margin on disputed positive short cuts; this is not a separate neural head."
+}

@@ -1,0 +1,151 @@
+{
+  "scope": "Two independent AI annotators, second sees only original text in fresh-context task. Reviewer-uncertain rows quarantined. Fit/held require exact both-criterion agreement; train partial agreement permitted only with masked differing positions and >=85% stable legal positions (allow up to two for short texts). Cross-family overlap blocked raw-text-only. Not human gold.",
+  "overall": {
+    "rows": 856,
+    "shortExact": 597,
+    "longExact": 471,
+    "bothExact": 427,
+    "reviewerUncertain": 79,
+    "shortTP": 8601,
+    "shortTotal": 17531,
+    "longTP": 8096,
+    "longTotal": 16746,
+    "accepted": 576,
+    "acceptedPartial": 227,
+    "acceptedExact": 349,
+    "quarantinedNonTrainDisagreement": 101,
+    "quarantinedReviewerUncertain": 79,
+    "quarantinedFamilyLeak": 100,
+    "shortBoundaryAgreementF1": 0.9812332439678284,
+    "longBoundaryAgreementF1": 0.9669174728293324
+  },
+  "by_author": {
+    "context-grammar": {
+      "rows": 160,
+      "shortExact": 120,
+      "longExact": 100,
+      "bothExact": 96,
+      "reviewerUncertain": 10,
+      "shortTP": 1466,
+      "shortTotal": 2980,
+      "longTP": 1380,
+      "longTotal": 2852,
+      "shortBoundaryAgreementF1": 0.9838926174496644,
+      "longBoundaryAgreementF1": 0.967741935483871
+    },
+    "loan-names": {
+      "rows": 156,
+      "shortExact": 120,
+      "longExact": 83,
+      "bothExact": 82,
+      "reviewerUncertain": 15,
+      "shortTP": 1351,
+      "shortTotal": 2749,
+      "longTP": 1279,
+      "longTotal": 2659,
+      "shortBoundaryAgreementF1": 0.9829028737722808,
+      "longBoundaryAgreementF1": 0.9620157954118089
+    },
+    "indic-royal": {
+      "rows": 159,
+      "shortExact": 102,
+      "longExact": 75,
+      "bothExact": 65,
+      "reviewerUncertain": 17,
+      "shortTP": 1465,
+      "shortTotal": 3000,
+      "longTP": 1355,
+      "longTotal": 2837,
+      "shortBoundaryAgreementF1": 0.9766666666666667,
+      "longBoundaryAgreementF1": 0.9552344025378922
+    },
+    "compounds": {
+      "rows": 171,
+      "shortExact": 126,
+      "longExact": 106,
+      "bothExact": 98,
+      "reviewerUncertain": 22,
+      "shortTP": 1677,
+      "shortTotal": 3409,
+      "longTP": 1601,
+      "longTotal": 3281,
+      "shortBoundaryAgreementF1": 0.9838662364329716,
+      "longBoundaryAgreementF1": 0.9759219750076197
+    },
+    "everyday-domains": {
+      "rows": 150,
+      "shortExact": 92,
+      "longExact": 67,
+      "bothExact": 56,
+      "reviewerUncertain": 10,
+      "shortTP": 2101,
+      "shortTotal": 4281,
+      "longTP": 1977,
+      "longTotal": 4081,
+      "shortBoundaryAgreementF1": 0.9815463676711049,
+      "longBoundaryAgreementF1": 0.9688801764273463
+    },
+    "root-crossed": {
+      "rows": 60,
+      "shortExact": 37,
+      "longExact": 40,
+      "bothExact": 30,
+      "reviewerUncertain": 5,
+      "shortTP": 541,
+      "shortTotal": 1112,
+      "longTP": 504,
+      "longTotal": 1036,
+      "shortBoundaryAgreementF1": 0.9730215827338129,
+      "longBoundaryAgreementF1": 0.972972972972973
+    }
+  },
+  "by_domain": {
+    "chat": {
+      "rows": 425,
+      "shortExact": 326,
+      "longExact": 299,
+      "bothExact": 286,
+      "reviewerUncertain": 28,
+      "shortTP": 4383,
+      "shortTotal": 8886,
+      "longTP": 4301,
+      "longTotal": 8760,
+      "shortBoundaryAgreementF1": 0.986495611073599,
+      "longBoundaryAgreementF1": 0.9819634703196347
+    },
+    "news": {
+      "rows": 431,
+      "shortExact": 271,
+      "longExact": 172,
+      "bothExact": 141,
+      "reviewerUncertain": 51,
+      "shortTP": 4218,
+      "shortTotal": 8645,
+      "longTP": 3795,
+      "longTotal": 7986,
+      "shortBoundaryAgreementF1": 0.9758241758241758,
+      "longBoundaryAgreementF1": 0.9504132231404959
+    }
+  },
+  "by_partition": {
+    "train": 456,
+    "fit": 55,
+    "held": 65
+  },
+  "by_partition_review": {
+    "train": {
+      "exact_consensus": 229,
+      "partial_consensus": 227
+    },
+    "fit": {
+      "exact_consensus": 55
+    },
+    "held": {
+      "exact_consensus": 65
+    }
+  },
+  "chars": 26008,
+  "maskedPositions": 347,
+  "distinctFamilies": 391,
+  "datasetSha256": "f31378610ae5858ea279316a3668149aa0080f46e8e0211d3906b11704178a0b"
+}

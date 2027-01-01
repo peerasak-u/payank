@@ -1,0 +1,59 @@
+{
+  "scope": "T55 non-Thai structural recognizer selected on fresh consensus fit before official scoring; same T48 weights. No external teacher, no official tuning.",
+  "baseline": {
+    "wordF1": 79.921010878,
+    "boundaryF1": 90.24354,
+    "rawBytes": 291050
+  },
+  "arms": {
+    "web": {
+      "wordF1": 80.2000282769283,
+      "boundaryF1": 90.42303107363979,
+      "rawBytes": 291707,
+      "sets": {
+        "ws160": {
+          "rows": 160,
+          "wordF1": 81.29282097110516,
+          "boundaryF1": 89.96415770609319,
+          "predictionSha256": "95d1ef1d8119df56345aca1b01ecfd315bdd4ea1a1433f5796523fb56ccc0864"
+        },
+        "tud": {
+          "rows": 363,
+          "wordF1": 82.51757440378425,
+          "boundaryF1": 92.37925420575239,
+          "predictionSha256": "092434f7b612efb26034a31360efb410b5f795d839b0dc2b95be9e97376f02aa"
+        },
+        "pud": {
+          "rows": 1000,
+          "wordF1": 78.80732130693679,
+          "boundaryF1": 90.90027806831807,
+          "predictionSha256": "3678fa511103e086386e1cd3bba5a8cc7fde65ca8a58c173f836785b4279316b"
+        },
+        "orchidndd": {
+          "rows": 1747,
+          "wordF1": 80.50235968641523,
+          "boundaryF1": 89.45640473627556,
+          "predictionSha256": "8cc50b568ce5ae7b9b61cd482dd0494bf2ad1f02a603f70d1007631a15ee91c9"
+        },
+        "vistec": {
+          "rows": 10000,
+          "wordF1": 81.31202895040533,
+          "boundaryF1": 90.40844058643887,
+          "predictionSha256": "7606b63ba2fcaad428b508e41a32eb5a458d5c18413189b82ab3b7b940e4a8ba"
+        },
+        "bestdd": {
+          "rows": 13072,
+          "wordF1": 80.84659536941695,
+          "boundaryF1": 90.94722378787915,
+          "predictionSha256": "41c33be1123591699dcf6f9a3d427816aeb05716723e597520ca19f35fca165a"
+        },
+        "khm": {
+          "rows": 13731,
+          "wordF1": 76.12149725043436,
+          "boundaryF1": 88.90545842472132,
+          "predictionSha256": "6577c58b06bcb92d9597d0d18b337992c1e88baa72b3aaff47a1b2c01f81fcf4"
+        }
+      }
+    }
+  }
+}

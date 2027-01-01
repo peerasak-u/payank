@@ -1,0 +1,25 @@
+{
+  "scope": "Local error correction around frozen T48 anchors, exact raw sum target on previous train; reg=0 so control is exact. Fresh consensus labels only. Disputed short-vs-long cuts get lower target margin and weight. No official training or external teacher.",
+  "oldPositions": 1272941,
+  "freshPositions": 17489,
+  "freshWrongBefore": 469,
+  "freshCriterionDiff": 128,
+  "variants": [
+    {
+      "id": "short-3",
+      "mass": 30065.83984375
+    },
+    {
+      "id": "short-10",
+      "mass": 100219.4609375
+    },
+    {
+      "id": "criterion-3",
+      "mass": 29924.8984375
+    },
+    {
+      "id": "criterion-10",
+      "mass": 99749.65625
+    }
+  ]
+}

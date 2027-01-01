@@ -1,0 +1,19 @@
+{
+  "scope": "Dead unused regex declarations removed, no training or threshold change. Exact whole-output parity against frozen web on pinned all official rows and independent teacher datasets.",
+  "counts": {
+    "tud": 363,
+    "pud": 1000,
+    "ws160": 160,
+    "vistec": 10000,
+    "bestdd": 13072,
+    "orchidndd": 1747,
+    "khm": 13731,
+    "old": 339,
+    "T54": 576,
+    "T55": 321,
+    "T56": 327
+  },
+  "webBytes": 291707,
+  "trimBytes": 291344,
+  "oldBytes": 291050
+}

@@ -1,0 +1,76 @@
+{
+  "scope": "Two fresh-context independent AI annotations of natural licensed raw text, no external teacher. Original source preserved. Source-similarity clusters guard split; masks for train disagreement, exact consensus for fit/held. Not human gold.",
+  "overall": {
+    "rows": 400,
+    "shortExact": 321,
+    "longExact": 303,
+    "bothExact": 256,
+    "shortTP": 3638,
+    "shortTotal": 7361,
+    "longTP": 3433,
+    "longTotal": 6981,
+    "accepted": 327,
+    "acceptedPartial": 88,
+    "held_disagreement": 39,
+    "uncertain": 34,
+    "shortBoundaryAgreementF1": 0.9884526558891455,
+    "longBoundaryAgreementF1": 0.9835267153702908
+  },
+  "by_source": {
+    "pseudo-tatoeba-fresh": {
+      "rows": 120,
+      "shortExact": 104,
+      "longExact": 99,
+      "bothExact": 89,
+      "shortTP": 790,
+      "shortTotal": 1599,
+      "longTP": 751,
+      "longTotal": 1528,
+      "shortBoundaryAgreementF1": 0.9881175734834271,
+      "longBoundaryAgreementF1": 0.9829842931937173
+    },
+    "pseudo-lotusdis-fresh": {
+      "rows": 120,
+      "shortExact": 97,
+      "longExact": 74,
+      "bothExact": 62,
+      "shortTP": 1448,
+      "shortTotal": 2919,
+      "longTP": 1354,
+      "longTotal": 2760,
+      "shortBoundaryAgreementF1": 0.9921205892428914,
+      "longBoundaryAgreementF1": 0.981159420289855
+    },
+    "pseudo-massive-fresh": {
+      "rows": 120,
+      "shortExact": 89,
+      "longExact": 101,
+      "bothExact": 82,
+      "shortTP": 1009,
+      "shortTotal": 2052,
+      "longTP": 961,
+      "longTotal": 1946,
+      "shortBoundaryAgreementF1": 0.9834307992202729,
+      "longBoundaryAgreementF1": 0.987667009249743
+    },
+    "pseudo-oasst2-fresh": {
+      "rows": 40,
+      "shortExact": 31,
+      "longExact": 29,
+      "bothExact": 23,
+      "shortTP": 391,
+      "shortTotal": 791,
+      "longTP": 367,
+      "longTotal": 747,
+      "shortBoundaryAgreementF1": 0.988621997471555,
+      "longBoundaryAgreementF1": 0.9825970548862115
+    }
+  },
+  "by_partition": {
+    "train": 283,
+    "held": 21,
+    "fit": 23
+  },
+  "maskedPositions": 101,
+  "rawClusters": 400
+}

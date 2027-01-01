@@ -1,0 +1,8 @@
+{
+  "scope": "Gold spans >=4 Thai-containing chars whose surface is absent as a token and a normalized substring in original T23 training+new T54 train. Descriptive OOV recall only; not fit selection.",
+  "spans": 22,
+  "byPartition": {
+    "held": 14,
+    "fit": 8
+  }
+}

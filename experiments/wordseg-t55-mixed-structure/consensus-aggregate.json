@@ -1,0 +1,126 @@
+{
+  "scope": "Two independent AI annotators, second sees only original text in fresh-context task. Reviewer-uncertain rows quarantined. Fit/held require exact both-criterion agreement; train partial agreement permitted only with masked differing positions and >=85% stable legal positions (allow up to two for short texts). Cross-family overlap blocked raw-text-only. Not human gold.",
+  "overall": {
+    "rows": 419,
+    "shortExact": 298,
+    "longExact": 272,
+    "bothExact": 230,
+    "reviewerUncertain": 28,
+    "shortTP": 3949,
+    "shortTotal": 8058,
+    "longTP": 3753,
+    "longTotal": 7707,
+    "accepted": 321,
+    "acceptedPartial": 110,
+    "acceptedExact": 211,
+    "quarantinedReviewerUncertain": 28,
+    "quarantinedNonTrainDisagreement": 52,
+    "quarantinedFamilyLeak": 13,
+    "quarantinedManyDisagreements": 5,
+    "shortBoundaryAgreementF1": 0.9801439563167039,
+    "longBoundaryAgreementF1": 0.9739198131568704
+  },
+  "by_author": {
+    "mixed-work": {
+      "rows": 129,
+      "shortExact": 97,
+      "longExact": 82,
+      "bothExact": 68,
+      "reviewerUncertain": 2,
+      "shortTP": 1517,
+      "shortTotal": 3073,
+      "longTP": 1434,
+      "longTotal": 2938,
+      "shortBoundaryAgreementF1": 0.9873088187438984,
+      "longBoundaryAgreementF1": 0.9761742682096665
+    },
+    "numbers": {
+      "rows": 104,
+      "shortExact": 73,
+      "longExact": 67,
+      "bothExact": 60,
+      "reviewerUncertain": 10,
+      "shortTP": 619,
+      "shortTotal": 1278,
+      "longTP": 578,
+      "longTotal": 1205,
+      "shortBoundaryAgreementF1": 0.9687010954616588,
+      "longBoundaryAgreementF1": 0.9593360995850623
+    },
+    "english": {
+      "rows": 138,
+      "shortExact": 107,
+      "longExact": 97,
+      "bothExact": 85,
+      "reviewerUncertain": 9,
+      "shortTP": 1311,
+      "shortTotal": 2661,
+      "longTP": 1255,
+      "longTotal": 2560,
+      "shortBoundaryAgreementF1": 0.9853438556933484,
+      "longBoundaryAgreementF1": 0.98046875
+    },
+    "root": {
+      "rows": 48,
+      "shortExact": 21,
+      "longExact": 26,
+      "bothExact": 17,
+      "reviewerUncertain": 7,
+      "shortTP": 502,
+      "shortTotal": 1046,
+      "longTP": 486,
+      "longTotal": 1004,
+      "shortBoundaryAgreementF1": 0.9598470363288719,
+      "longBoundaryAgreementF1": 0.9681274900398407
+    }
+  },
+  "by_domain": {
+    "chat": {
+      "rows": 228,
+      "shortExact": 194,
+      "longExact": 178,
+      "bothExact": 171,
+      "reviewerUncertain": 18,
+      "shortTP": 2105,
+      "shortTotal": 4255,
+      "longTP": 2060,
+      "longTotal": 4183,
+      "shortBoundaryAgreementF1": 0.9894242068155111,
+      "longBoundaryAgreementF1": 0.9849390389672484
+    },
+    "news": {
+      "rows": 191,
+      "shortExact": 104,
+      "longExact": 94,
+      "bothExact": 59,
+      "reviewerUncertain": 10,
+      "shortTP": 1844,
+      "shortTotal": 3803,
+      "longTP": 1693,
+      "longTotal": 3524,
+      "shortBoundaryAgreementF1": 0.9697607152248225,
+      "longBoundaryAgreementF1": 0.9608399545970489
+    }
+  },
+  "by_partition": {
+    "train": 243,
+    "fit": 36,
+    "held": 42
+  },
+  "by_partition_review": {
+    "train": {
+      "exact_consensus": 133,
+      "partial_consensus": 110
+    },
+    "fit": {
+      "exact_consensus": 36
+    },
+    "held": {
+      "exact_consensus": 42
+    }
+  },
+  "chars": 11363,
+  "maskedPositions": 164,
+  "distinctFamilies": 131,
+  "datasetSha256": "b9f4fd465a696febf3bfd12122276ba376cc87ba94cbffe5c1b3c1bdabbeefec"
+}

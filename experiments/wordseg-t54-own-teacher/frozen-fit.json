@@ -1,0 +1,2174 @@
+{
+  "scope": "Independent previous reviewed reference and fresh family-disjoint teacher-authored data (held is repeated diagnostic in round 2). Selection fit only. Old-fit guard <=0.3pp loss; optimize new short fit. Evaluation does not use official benchmark.",
+  "arms": [
+    {
+      "id": "T48",
+      "old": {
+        "rows": 165,
+        "micro": {
+          "word": 0.8780146801817547,
+          "boundary": 0.9506859473489062
+        },
+        "macro": {
+          "word": 0.8826637183773456,
+          "boundary": 0.953556590964922
+        },
+        "objective": 0.8803391992795502,
+        "exact": 94,
+        "by": {
+          "talpco-weakword": {
+            "word": 0.9297658862876255,
+            "boundary": 0.9679075738125802
+          },
+          "syntheticNER": {
+            "word": 0.8976377952755905,
+            "boundary": 0.9525862068965517
+          },
+          "tatoeba": {
+            "word": 0.9119170984455959,
+            "boundary": 0.9652351738241309
+          },
+          "wiki": {
+            "word": 0.7913340935005702,
+            "boundary": 0.9284974093264249
+          }
+        }
+      },
+      "newShort": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8918918918918919,
+          "boundary": 0.9571984435797666
+        },
+        "macro": {
+          "word": 0.8800316793498846,
+          "boundary": 0.9517183426926952
+        },
+        "objective": 0.8859617856208882,
+        "exact": 28,
+        "by": {
+          "chat": {
+            "word": 0.9105058365758755,
+            "boundary": 0.9653259361997226
+          },
+          "news": {
+            "word": 0.8495575221238938,
+            "boundary": 0.9381107491856677
+          }
+        }
+      },
+      "newLong": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8776065276518585,
+          "boundary": 0.9520078354554359
+        },
+        "macro": {
+          "word": 0.8590951492537313,
+          "boundary": 0.9439403550382893
+        },
+        "objective": 0.8683508384527949,
+        "exact": 25,
+        "by": {
+          "chat": {
+            "word": 0.90625,
+            "boundary": 0.9637883008356546
+          },
+          "news": {
+            "word": 0.8119402985074626,
+            "boundary": 0.9240924092409241
+          }
+        }
+      },
+      "oov": {
+        "matched": 1,
+        "total": 8,
+        "recall": 0.125
+      },
+      "rawBytes": 291050,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "8c0e5a746e811c8ab58c5be017cfe84cb47be929e3624737c0b161363d2a1df3",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "f3ee9eed7f3b91bf819d60b8f7e669135a6f2f6ba17250677c47929443e54846"
+      }
+    },
+    {
+      "id": "local-control-ep0",
+      "old": {
+        "rows": 165,
+        "micro": {
+          "word": 0.8780146801817547,
+          "boundary": 0.9506859473489062
+        },
+        "macro": {
+          "word": 0.8826637183773456,
+          "boundary": 0.953556590964922
+        },
+        "objective": 0.8803391992795502,
+        "exact": 94,
+        "by": {
+          "talpco-weakword": {
+            "word": 0.9297658862876255,
+            "boundary": 0.9679075738125802
+          },
+          "syntheticNER": {
+            "word": 0.8976377952755905,
+            "boundary": 0.9525862068965517
+          },
+          "tatoeba": {
+            "word": 0.9119170984455959,
+            "boundary": 0.9652351738241309
+          },
+          "wiki": {
+            "word": 0.7913340935005702,
+            "boundary": 0.9284974093264249
+          }
+        }
+      },
+      "newShort": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8918918918918919,
+          "boundary": 0.9571984435797666
+        },
+        "macro": {
+          "word": 0.8800316793498846,
+          "boundary": 0.9517183426926952
+        },
+        "objective": 0.8859617856208882,
+        "exact": 28,
+        "by": {
+          "chat": {
+            "word": 0.9105058365758755,
+            "boundary": 0.9653259361997226
+          },
+          "news": {
+            "word": 0.8495575221238938,
+            "boundary": 0.9381107491856677
+          }
+        }
+      },
+      "newLong": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8776065276518585,
+          "boundary": 0.9520078354554359
+        },
+        "macro": {
+          "word": 0.8590951492537313,
+          "boundary": 0.9439403550382893
+        },
+        "objective": 0.8683508384527949,
+        "exact": 25,
+        "by": {
+          "chat": {
+            "word": 0.90625,
+            "boundary": 0.9637883008356546
+          },
+          "news": {
+            "word": 0.8119402985074626,
+            "boundary": 0.9240924092409241
+          }
+        }
+      },
+      "oov": {
+        "matched": 1,
+        "total": 8,
+        "recall": 0.125
+      },
+      "rawBytes": 291050,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "8c0e5a746e811c8ab58c5be017cfe84cb47be929e3624737c0b161363d2a1df3",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "f3ee9eed7f3b91bf819d60b8f7e669135a6f2f6ba17250677c47929443e54846"
+      }
+    },
+    {
+      "id": "local-control-ep1",
+      "old": {
+        "rows": 165,
+        "micro": {
+          "word": 0.8780146801817547,
+          "boundary": 0.9506859473489062
+        },
+        "macro": {
+          "word": 0.8826637183773456,
+          "boundary": 0.953556590964922
+        },
+        "objective": 0.8803391992795502,
+        "exact": 94,
+        "by": {
+          "talpco-weakword": {
+            "word": 0.9297658862876255,
+            "boundary": 0.9679075738125802
+          },
+          "syntheticNER": {
+            "word": 0.8976377952755905,
+            "boundary": 0.9525862068965517
+          },
+          "tatoeba": {
+            "word": 0.9119170984455959,
+            "boundary": 0.9652351738241309
+          },
+          "wiki": {
+            "word": 0.7913340935005702,
+            "boundary": 0.9284974093264249
+          }
+        }
+      },
+      "newShort": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8918918918918919,
+          "boundary": 0.9571984435797666
+        },
+        "macro": {
+          "word": 0.8800316793498846,
+          "boundary": 0.9517183426926952
+        },
+        "objective": 0.8859617856208882,
+        "exact": 28,
+        "by": {
+          "chat": {
+            "word": 0.9105058365758755,
+            "boundary": 0.9653259361997226
+          },
+          "news": {
+            "word": 0.8495575221238938,
+            "boundary": 0.9381107491856677
+          }
+        }
+      },
+      "newLong": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8776065276518585,
+          "boundary": 0.9520078354554359
+        },
+        "macro": {
+          "word": 0.8590951492537313,
+          "boundary": 0.9439403550382893
+        },
+        "objective": 0.8683508384527949,
+        "exact": 25,
+        "by": {
+          "chat": {
+            "word": 0.90625,
+            "boundary": 0.9637883008356546
+          },
+          "news": {
+            "word": 0.8119402985074626,
+            "boundary": 0.9240924092409241
+          }
+        }
+      },
+      "oov": {
+        "matched": 1,
+        "total": 8,
+        "recall": 0.125
+      },
+      "rawBytes": 291050,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "8c0e5a746e811c8ab58c5be017cfe84cb47be929e3624737c0b161363d2a1df3",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "f3ee9eed7f3b91bf819d60b8f7e669135a6f2f6ba17250677c47929443e54846"
+      }
+    },
+    {
+      "id": "local-control-ep2",
+      "old": {
+        "rows": 165,
+        "micro": {
+          "word": 0.8780146801817547,
+          "boundary": 0.9506859473489062
+        },
+        "macro": {
+          "word": 0.8826637183773456,
+          "boundary": 0.953556590964922
+        },
+        "objective": 0.8803391992795502,
+        "exact": 94,
+        "by": {
+          "talpco-weakword": {
+            "word": 0.9297658862876255,
+            "boundary": 0.9679075738125802
+          },
+          "syntheticNER": {
+            "word": 0.8976377952755905,
+            "boundary": 0.9525862068965517
+          },
+          "tatoeba": {
+            "word": 0.9119170984455959,
+            "boundary": 0.9652351738241309
+          },
+          "wiki": {
+            "word": 0.7913340935005702,
+            "boundary": 0.9284974093264249
+          }
+        }
+      },
+      "newShort": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8918918918918919,
+          "boundary": 0.9571984435797666
+        },
+        "macro": {
+          "word": 0.8800316793498846,
+          "boundary": 0.9517183426926952
+        },
+        "objective": 0.8859617856208882,
+        "exact": 28,
+        "by": {
+          "chat": {
+            "word": 0.9105058365758755,
+            "boundary": 0.9653259361997226
+          },
+          "news": {
+            "word": 0.8495575221238938,
+            "boundary": 0.9381107491856677
+          }
+        }
+      },
+      "newLong": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8776065276518585,
+          "boundary": 0.9520078354554359
+        },
+        "macro": {
+          "word": 0.8590951492537313,
+          "boundary": 0.9439403550382893
+        },
+        "objective": 0.8683508384527949,
+        "exact": 25,
+        "by": {
+          "chat": {
+            "word": 0.90625,
+            "boundary": 0.9637883008356546
+          },
+          "news": {
+            "word": 0.8119402985074626,
+            "boundary": 0.9240924092409241
+          }
+        }
+      },
+      "oov": {
+        "matched": 1,
+        "total": 8,
+        "recall": 0.125
+      },
+      "rawBytes": 291050,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "8c0e5a746e811c8ab58c5be017cfe84cb47be929e3624737c0b161363d2a1df3",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "f3ee9eed7f3b91bf819d60b8f7e669135a6f2f6ba17250677c47929443e54846"
+      }
+    },
+    {
+      "id": "local-control-ep4",
+      "old": {
+        "rows": 165,
+        "micro": {
+          "word": 0.8780146801817547,
+          "boundary": 0.9506859473489062
+        },
+        "macro": {
+          "word": 0.8826637183773456,
+          "boundary": 0.953556590964922
+        },
+        "objective": 0.8803391992795502,
+        "exact": 94,
+        "by": {
+          "talpco-weakword": {
+            "word": 0.9297658862876255,
+            "boundary": 0.9679075738125802
+          },
+          "syntheticNER": {
+            "word": 0.8976377952755905,
+            "boundary": 0.9525862068965517
+          },
+          "tatoeba": {
+            "word": 0.9119170984455959,
+            "boundary": 0.9652351738241309
+          },
+          "wiki": {
+            "word": 0.7913340935005702,
+            "boundary": 0.9284974093264249
+          }
+        }
+      },
+      "newShort": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8918918918918919,
+          "boundary": 0.9571984435797666
+        },
+        "macro": {
+          "word": 0.8800316793498846,
+          "boundary": 0.9517183426926952
+        },
+        "objective": 0.8859617856208882,
+        "exact": 28,
+        "by": {
+          "chat": {
+            "word": 0.9105058365758755,
+            "boundary": 0.9653259361997226
+          },
+          "news": {
+            "word": 0.8495575221238938,
+            "boundary": 0.9381107491856677
+          }
+        }
+      },
+      "newLong": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8776065276518585,
+          "boundary": 0.9520078354554359
+        },
+        "macro": {
+          "word": 0.8590951492537313,
+          "boundary": 0.9439403550382893
+        },
+        "objective": 0.8683508384527949,
+        "exact": 25,
+        "by": {
+          "chat": {
+            "word": 0.90625,
+            "boundary": 0.9637883008356546
+          },
+          "news": {
+            "word": 0.8119402985074626,
+            "boundary": 0.9240924092409241
+          }
+        }
+      },
+      "oov": {
+        "matched": 1,
+        "total": 8,
+        "recall": 0.125
+      },
+      "rawBytes": 291050,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "8c0e5a746e811c8ab58c5be017cfe84cb47be929e3624737c0b161363d2a1df3",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "f3ee9eed7f3b91bf819d60b8f7e669135a6f2f6ba17250677c47929443e54846"
+      }
+    },
+    {
+      "id": "local-criterion-10-ep0",
+      "old": {
+        "rows": 165,
+        "micro": {
+          "word": 0.8780146801817547,
+          "boundary": 0.9506859473489062
+        },
+        "macro": {
+          "word": 0.8826637183773456,
+          "boundary": 0.953556590964922
+        },
+        "objective": 0.8803391992795502,
+        "exact": 94,
+        "by": {
+          "talpco-weakword": {
+            "word": 0.9297658862876255,
+            "boundary": 0.9679075738125802
+          },
+          "syntheticNER": {
+            "word": 0.8976377952755905,
+            "boundary": 0.9525862068965517
+          },
+          "tatoeba": {
+            "word": 0.9119170984455959,
+            "boundary": 0.9652351738241309
+          },
+          "wiki": {
+            "word": 0.7913340935005702,
+            "boundary": 0.9284974093264249
+          }
+        }
+      },
+      "newShort": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8918918918918919,
+          "boundary": 0.9571984435797666
+        },
+        "macro": {
+          "word": 0.8800316793498846,
+          "boundary": 0.9517183426926952
+        },
+        "objective": 0.8859617856208882,
+        "exact": 28,
+        "by": {
+          "chat": {
+            "word": 0.9105058365758755,
+            "boundary": 0.9653259361997226
+          },
+          "news": {
+            "word": 0.8495575221238938,
+            "boundary": 0.9381107491856677
+          }
+        }
+      },
+      "newLong": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8776065276518585,
+          "boundary": 0.9520078354554359
+        },
+        "macro": {
+          "word": 0.8590951492537313,
+          "boundary": 0.9439403550382893
+        },
+        "objective": 0.8683508384527949,
+        "exact": 25,
+        "by": {
+          "chat": {
+            "word": 0.90625,
+            "boundary": 0.9637883008356546
+          },
+          "news": {
+            "word": 0.8119402985074626,
+            "boundary": 0.9240924092409241
+          }
+        }
+      },
+      "oov": {
+        "matched": 1,
+        "total": 8,
+        "recall": 0.125
+      },
+      "rawBytes": 291050,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "7902431c45b456ed30639199cadbd94c26f35628697d4fcfcc80c85cf9cb7eb0",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "f3ee9eed7f3b91bf819d60b8f7e669135a6f2f6ba17250677c47929443e54846"
+      }
+    },
+    {
+      "id": "local-criterion-10-ep1",
+      "old": {
+        "rows": 165,
+        "micro": {
+          "word": 0.879020979020979,
+          "boundary": 0.9502967359050445
+        },
+        "macro": {
+          "word": 0.8829192185992559,
+          "boundary": 0.9524670345416087
+        },
+        "objective": 0.8809700988101175,
+        "exact": 96,
+        "by": {
+          "talpco-weakword": {
+            "word": 0.9297658862876255,
+            "boundary": 0.9679075738125802
+          },
+          "syntheticNER": {
+            "word": 0.8937007874015748,
+            "boundary": 0.9482758620689655
+          },
+          "tatoeba": {
+            "word": 0.9100346020761245,
+            "boundary": 0.9631147540983607
+          },
+          "wiki": {
+            "word": 0.798175598631699,
+            "boundary": 0.9305699481865285
+          }
+        }
+      },
+      "newShort": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8981064021641119,
+          "boundary": 0.9600778967867576
+        },
+        "macro": {
+          "word": 0.8851794718301752,
+          "boundary": 0.95463816594599
+        },
+        "objective": 0.8916429369971435,
+        "exact": 28,
+        "by": {
+          "chat": {
+            "word": 0.9182879377431906,
+            "boundary": 0.9680998613037448
+          },
+          "news": {
+            "word": 0.8520710059171598,
+            "boundary": 0.9411764705882353
+          }
+        }
+      },
+      "newLong": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8838475499092558,
+          "boundary": 0.9549019607843138
+        },
+        "macro": {
+          "word": 0.864216878742515,
+          "boundary": 0.9468630670183917
+        },
+        "objective": 0.8740322143258854,
+        "exact": 25,
+        "by": {
+          "chat": {
+            "word": 0.9140625,
+            "boundary": 0.9665738161559888
+          },
+          "news": {
+            "word": 0.8143712574850299,
+            "boundary": 0.9271523178807947
+          }
+        }
+      },
+      "oov": {
+        "matched": 1,
+        "total": 8,
+        "recall": 0.125
+      },
+      "rawBytes": 291050,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "9acf30ed4b81f391323cc6547e28f51b1daa1847630dba418451323696395f5e",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "349b9fbb4b98584926965de8a4feea45d1b6f1ae1ecd52167114d16640d29fe5"
+      }
+    },
+    {
+      "id": "local-criterion-10-ep2",
+      "old": {
+        "rows": 165,
+        "micro": {
+          "word": 0.8786288912207065,
+          "boundary": 0.9499072356215214
+        },
+        "macro": {
+          "word": 0.8825762321833404,
+          "boundary": 0.9521896927231923
+        },
+        "objective": 0.8806025617020234,
+        "exact": 96,
+        "by": {
+          "talpco-weakword": {
+            "word": 0.9297658862876255,
+            "boundary": 0.9679075738125802
+          },
+          "syntheticNER": {
+            "word": 0.8937007874015748,
+            "boundary": 0.9482758620689655
+          },
+          "tatoeba": {
+            "word": 0.9100346020761245,
+            "boundary": 0.9631147540983607
+          },
+          "wiki": {
+            "word": 0.7968036529680366,
+            "boundary": 0.9294605809128631
+          }
+        }
+      },
+      "newShort": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8981064021641119,
+          "boundary": 0.9600778967867576
+        },
+        "macro": {
+          "word": 0.8851794718301752,
+          "boundary": 0.95463816594599
+        },
+        "objective": 0.8916429369971435,
+        "exact": 28,
+        "by": {
+          "chat": {
+            "word": 0.9182879377431906,
+            "boundary": 0.9680998613037448
+          },
+          "news": {
+            "word": 0.8520710059171598,
+            "boundary": 0.9411764705882353
+          }
+        }
+      },
+      "newLong": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8838475499092558,
+          "boundary": 0.9549019607843138
+        },
+        "macro": {
+          "word": 0.864216878742515,
+          "boundary": 0.9468630670183917
+        },
+        "objective": 0.8740322143258854,
+        "exact": 25,
+        "by": {
+          "chat": {
+            "word": 0.9140625,
+            "boundary": 0.9665738161559888
+          },
+          "news": {
+            "word": 0.8143712574850299,
+            "boundary": 0.9271523178807947
+          }
+        }
+      },
+      "oov": {
+        "matched": 1,
+        "total": 8,
+        "recall": 0.125
+      },
+      "rawBytes": 291049,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "114c916d52b8e05f7b6ad80f44ab4d3618dbfec561fdbd8e016d58751829941a",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "e16000b66e717ed3ba006693047105af78a393b5f5119d8029f1ffcb4e46df21"
+      }
+    },
+    {
+      "id": "local-criterion-10-ep4",
+      "old": {
+        "rows": 165,
+        "micro": {
+          "word": 0.8775367389783065,
+          "boundary": 0.949517446176689
+        },
+        "macro": {
+          "word": 0.8817195820400054,
+          "boundary": 0.9518580434859856
+        },
+        "objective": 0.879628160509156,
+        "exact": 95,
+        "by": {
+          "talpco-weakword": {
+            "word": 0.9263392857142857,
+            "boundary": 0.9665809768637532
+          },
+          "syntheticNER": {
+            "word": 0.8937007874015748,
+            "boundary": 0.9482758620689655
+          },
+          "tatoeba": {
+            "word": 0.9100346020761245,
+            "boundary": 0.9631147540983607
+          },
+          "wiki": {
+            "word": 0.7968036529680366,
+            "boundary": 0.9294605809128631
+          }
+        }
+      },
+      "newShort": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8981064021641119,
+          "boundary": 0.9600778967867576
+        },
+        "macro": {
+          "word": 0.8851794718301752,
+          "boundary": 0.95463816594599
+        },
+        "objective": 0.8916429369971435,
+        "exact": 28,
+        "by": {
+          "chat": {
+            "word": 0.9182879377431906,
+            "boundary": 0.9680998613037448
+          },
+          "news": {
+            "word": 0.8520710059171598,
+            "boundary": 0.9411764705882353
+          }
+        }
+      },
+      "newLong": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8838475499092558,
+          "boundary": 0.9549019607843138
+        },
+        "macro": {
+          "word": 0.864216878742515,
+          "boundary": 0.9468630670183917
+        },
+        "objective": 0.8740322143258854,
+        "exact": 25,
+        "by": {
+          "chat": {
+            "word": 0.9140625,
+            "boundary": 0.9665738161559888
+          },
+          "news": {
+            "word": 0.8143712574850299,
+            "boundary": 0.9271523178807947
+          }
+        }
+      },
+      "oov": {
+        "matched": 1,
+        "total": 8,
+        "recall": 0.125
+      },
+      "rawBytes": 291049,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "c2a447e38d25bb9018b8526e4c0b3b4d2bc40513d2f835ac6ba400b061e8f72c",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "dab18292ee6291047f7d35b6181653fc0cdca6fb8e567c7ee58d32dae97886e3"
+      }
+    },
+    {
+      "id": "local-criterion-3-ep0",
+      "old": {
+        "rows": 165,
+        "micro": {
+          "word": 0.8780146801817547,
+          "boundary": 0.9506859473489062
+        },
+        "macro": {
+          "word": 0.8826637183773456,
+          "boundary": 0.953556590964922
+        },
+        "objective": 0.8803391992795502,
+        "exact": 94,
+        "by": {
+          "talpco-weakword": {
+            "word": 0.9297658862876255,
+            "boundary": 0.9679075738125802
+          },
+          "syntheticNER": {
+            "word": 0.8976377952755905,
+            "boundary": 0.9525862068965517
+          },
+          "tatoeba": {
+            "word": 0.9119170984455959,
+            "boundary": 0.9652351738241309
+          },
+          "wiki": {
+            "word": 0.7913340935005702,
+            "boundary": 0.9284974093264249
+          }
+        }
+      },
+      "newShort": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8918918918918919,
+          "boundary": 0.9571984435797666
+        },
+        "macro": {
+          "word": 0.8800316793498846,
+          "boundary": 0.9517183426926952
+        },
+        "objective": 0.8859617856208882,
+        "exact": 28,
+        "by": {
+          "chat": {
+            "word": 0.9105058365758755,
+            "boundary": 0.9653259361997226
+          },
+          "news": {
+            "word": 0.8495575221238938,
+            "boundary": 0.9381107491856677
+          }
+        }
+      },
+      "newLong": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8776065276518585,
+          "boundary": 0.9520078354554359
+        },
+        "macro": {
+          "word": 0.8590951492537313,
+          "boundary": 0.9439403550382893
+        },
+        "objective": 0.8683508384527949,
+        "exact": 25,
+        "by": {
+          "chat": {
+            "word": 0.90625,
+            "boundary": 0.9637883008356546
+          },
+          "news": {
+            "word": 0.8119402985074626,
+            "boundary": 0.9240924092409241
+          }
+        }
+      },
+      "oov": {
+        "matched": 1,
+        "total": 8,
+        "recall": 0.125
+      },
+      "rawBytes": 291050,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "aaf269deecb939737b60b3d247eb67e713b8a349a81671e617432c14c3c0d8e9",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "f3ee9eed7f3b91bf819d60b8f7e669135a6f2f6ba17250677c47929443e54846"
+      }
+    },
+    {
+      "id": "local-criterion-3-ep1",
+      "old": {
+        "rows": 165,
+        "micro": {
+          "word": 0.8797202797202798,
+          "boundary": 0.9510385756676558
+        },
+        "macro": {
+          "word": 0.8839034705677599,
+          "boundary": 0.9535446207485053
+        },
+        "objective": 0.8818118751440198,
+        "exact": 96,
+        "by": {
+          "talpco-weakword": {
+            "word": 0.9297658862876255,
+            "boundary": 0.9679075738125802
+          },
+          "syntheticNER": {
+            "word": 0.8976377952755905,
+            "boundary": 0.9525862068965517
+          },
+          "tatoeba": {
+            "word": 0.9100346020761245,
+            "boundary": 0.9631147540983607
+          },
+          "wiki": {
+            "word": 0.798175598631699,
+            "boundary": 0.9305699481865285
+          }
+        }
+      },
+      "newShort": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8953068592057761,
+          "boundary": 0.9590643274853801
+        },
+        "macro": {
+          "word": 0.883178360101437,
+          "boundary": 0.9539215686274509
+        },
+        "objective": 0.8892426096536066,
+        "exact": 28,
+        "by": {
+          "chat": {
+            "word": 0.9142857142857143,
+            "boundary": 0.9666666666666667
+          },
+          "news": {
+            "word": 0.8520710059171598,
+            "boundary": 0.9411764705882353
+          }
+        }
+      },
+      "newLong": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8810172570390554,
+          "boundary": 0.9538763493621197
+        },
+        "macro": {
+          "word": 0.862205185456987,
+          "boundary": 0.9461424071970221
+        },
+        "objective": 0.8716112212480212,
+        "exact": 25,
+        "by": {
+          "chat": {
+            "word": 0.910039113428944,
+            "boundary": 0.9651324965132496
+          },
+          "news": {
+            "word": 0.8143712574850299,
+            "boundary": 0.9271523178807947
+          }
+        }
+      },
+      "oov": {
+        "matched": 1,
+        "total": 8,
+        "recall": 0.125
+      },
+      "rawBytes": 291050,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "679c886e2ef18810d26818cd586d6c6273d631926152f67dda8b4b89ba19334f",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "f149ca753d601ada90eff426a834da8ef80066d3f00994cbed435b4a3a665ba3"
+      }
+    },
+    {
+      "id": "local-criterion-3-ep2",
+      "old": {
+        "rows": 165,
+        "micro": {
+          "word": 0.8797202797202798,
+          "boundary": 0.9510385756676558
+        },
+        "macro": {
+          "word": 0.8839034705677599,
+          "boundary": 0.9535446207485053
+        },
+        "objective": 0.8818118751440198,
+        "exact": 96,
+        "by": {
+          "talpco-weakword": {
+            "word": 0.9297658862876255,
+            "boundary": 0.9679075738125802
+          },
+          "syntheticNER": {
+            "word": 0.8976377952755905,
+            "boundary": 0.9525862068965517
+          },
+          "tatoeba": {
+            "word": 0.9100346020761245,
+            "boundary": 0.9631147540983607
+          },
+          "wiki": {
+            "word": 0.798175598631699,
+            "boundary": 0.9305699481865285
+          }
+        }
+      },
+      "newShort": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8953068592057761,
+          "boundary": 0.9590643274853801
+        },
+        "macro": {
+          "word": 0.883178360101437,
+          "boundary": 0.9539215686274509
+        },
+        "objective": 0.8892426096536066,
+        "exact": 28,
+        "by": {
+          "chat": {
+            "word": 0.9142857142857143,
+            "boundary": 0.9666666666666667
+          },
+          "news": {
+            "word": 0.8520710059171598,
+            "boundary": 0.9411764705882353
+          }
+        }
+      },
+      "newLong": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8810172570390554,
+          "boundary": 0.9538763493621197
+        },
+        "macro": {
+          "word": 0.862205185456987,
+          "boundary": 0.9461424071970221
+        },
+        "objective": 0.8716112212480212,
+        "exact": 25,
+        "by": {
+          "chat": {
+            "word": 0.910039113428944,
+            "boundary": 0.9651324965132496
+          },
+          "news": {
+            "word": 0.8143712574850299,
+            "boundary": 0.9271523178807947
+          }
+        }
+      },
+      "oov": {
+        "matched": 1,
+        "total": 8,
+        "recall": 0.125
+      },
+      "rawBytes": 291050,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "e1ee001f301afb4264efacd74faa7129ba8a41a850c9b744179f176bae6cd55f",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "df119d2705fe7309e211a82dd29c0c7f66a4e368769c078617c0d97cc34c1814"
+      }
+    },
+    {
+      "id": "local-criterion-3-ep4",
+      "old": {
+        "rows": 165,
+        "micro": {
+          "word": 0.8797202797202798,
+          "boundary": 0.9510385756676558
+        },
+        "macro": {
+          "word": 0.8839034705677599,
+          "boundary": 0.9535446207485053
+        },
+        "objective": 0.8818118751440198,
+        "exact": 96,
+        "by": {
+          "talpco-weakword": {
+            "word": 0.9297658862876255,
+            "boundary": 0.9679075738125802
+          },
+          "syntheticNER": {
+            "word": 0.8976377952755905,
+            "boundary": 0.9525862068965517
+          },
+          "tatoeba": {
+            "word": 0.9100346020761245,
+            "boundary": 0.9631147540983607
+          },
+          "wiki": {
+            "word": 0.798175598631699,
+            "boundary": 0.9305699481865285
+          }
+        }
+      },
+      "newShort": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8953068592057761,
+          "boundary": 0.9590643274853801
+        },
+        "macro": {
+          "word": 0.883178360101437,
+          "boundary": 0.9539215686274509
+        },
+        "objective": 0.8892426096536066,
+        "exact": 28,
+        "by": {
+          "chat": {
+            "word": 0.9142857142857143,
+            "boundary": 0.9666666666666667
+          },
+          "news": {
+            "word": 0.8520710059171598,
+            "boundary": 0.9411764705882353
+          }
+        }
+      },
+      "newLong": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8810172570390554,
+          "boundary": 0.9538763493621197
+        },
+        "macro": {
+          "word": 0.862205185456987,
+          "boundary": 0.9461424071970221
+        },
+        "objective": 0.8716112212480212,
+        "exact": 25,
+        "by": {
+          "chat": {
+            "word": 0.910039113428944,
+            "boundary": 0.9651324965132496
+          },
+          "news": {
+            "word": 0.8143712574850299,
+            "boundary": 0.9271523178807947
+          }
+        }
+      },
+      "oov": {
+        "matched": 1,
+        "total": 8,
+        "recall": 0.125
+      },
+      "rawBytes": 291049,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "d42f7b5546cb4fdf2d6bf0ccbc832a77d8abfc7d18a1a795117294c79abd2e95",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "87409abb288bd45c86c51e57e197dc8c607895b1b64b86748f0f2182d1129757"
+      }
+    },
+    {
+      "id": "local-short-10-ep0",
+      "old": {
+        "rows": 165,
+        "micro": {
+          "word": 0.8780146801817547,
+          "boundary": 0.9506859473489062
+        },
+        "macro": {
+          "word": 0.8826637183773456,
+          "boundary": 0.953556590964922
+        },
+        "objective": 0.8803391992795502,
+        "exact": 94,
+        "by": {
+          "talpco-weakword": {
+            "word": 0.9297658862876255,
+            "boundary": 0.9679075738125802
+          },
+          "syntheticNER": {
+            "word": 0.8976377952755905,
+            "boundary": 0.9525862068965517
+          },
+          "tatoeba": {
+            "word": 0.9119170984455959,
+            "boundary": 0.9652351738241309
+          },
+          "wiki": {
+            "word": 0.7913340935005702,
+            "boundary": 0.9284974093264249
+          }
+        }
+      },
+      "newShort": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8918918918918919,
+          "boundary": 0.9571984435797666
+        },
+        "macro": {
+          "word": 0.8800316793498846,
+          "boundary": 0.9517183426926952
+        },
+        "objective": 0.8859617856208882,
+        "exact": 28,
+        "by": {
+          "chat": {
+            "word": 0.9105058365758755,
+            "boundary": 0.9653259361997226
+          },
+          "news": {
+            "word": 0.8495575221238938,
+            "boundary": 0.9381107491856677
+          }
+        }
+      },
+      "newLong": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8776065276518585,
+          "boundary": 0.9520078354554359
+        },
+        "macro": {
+          "word": 0.8590951492537313,
+          "boundary": 0.9439403550382893
+        },
+        "objective": 0.8683508384527949,
+        "exact": 25,
+        "by": {
+          "chat": {
+            "word": 0.90625,
+            "boundary": 0.9637883008356546
+          },
+          "news": {
+            "word": 0.8119402985074626,
+            "boundary": 0.9240924092409241
+          }
+        }
+      },
+      "oov": {
+        "matched": 1,
+        "total": 8,
+        "recall": 0.125
+      },
+      "rawBytes": 291050,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "be8f432b3939c131a9cdd401088680b99c310ce2411b0311899f51e161ba7752",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "f3ee9eed7f3b91bf819d60b8f7e669135a6f2f6ba17250677c47929443e54846"
+      }
+    },
+    {
+      "id": "local-short-10-ep1",
+      "old": {
+        "rows": 165,
+        "micro": {
+          "word": 0.879020979020979,
+          "boundary": 0.9502967359050445
+        },
+        "macro": {
+          "word": 0.8829192185992559,
+          "boundary": 0.9524670345416087
+        },
+        "objective": 0.8809700988101175,
+        "exact": 96,
+        "by": {
+          "talpco-weakword": {
+            "word": 0.9297658862876255,
+            "boundary": 0.9679075738125802
+          },
+          "syntheticNER": {
+            "word": 0.8937007874015748,
+            "boundary": 0.9482758620689655
+          },
+          "tatoeba": {
+            "word": 0.9100346020761245,
+            "boundary": 0.9631147540983607
+          },
+          "wiki": {
+            "word": 0.798175598631699,
+            "boundary": 0.9305699481865285
+          }
+        }
+      },
+      "newShort": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8981064021641119,
+          "boundary": 0.9600778967867576
+        },
+        "macro": {
+          "word": 0.8851794718301752,
+          "boundary": 0.95463816594599
+        },
+        "objective": 0.8916429369971435,
+        "exact": 28,
+        "by": {
+          "chat": {
+            "word": 0.9182879377431906,
+            "boundary": 0.9680998613037448
+          },
+          "news": {
+            "word": 0.8520710059171598,
+            "boundary": 0.9411764705882353
+          }
+        }
+      },
+      "newLong": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8838475499092558,
+          "boundary": 0.9549019607843138
+        },
+        "macro": {
+          "word": 0.864216878742515,
+          "boundary": 0.9468630670183917
+        },
+        "objective": 0.8740322143258854,
+        "exact": 25,
+        "by": {
+          "chat": {
+            "word": 0.9140625,
+            "boundary": 0.9665738161559888
+          },
+          "news": {
+            "word": 0.8143712574850299,
+            "boundary": 0.9271523178807947
+          }
+        }
+      },
+      "oov": {
+        "matched": 1,
+        "total": 8,
+        "recall": 0.125
+      },
+      "rawBytes": 291050,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "da07ffd2001ada4cb648b5a1c8c9b0e4070b15fd1864e96f9a83ec8ea51cf8d3",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "9c68bdd455e4e4e14c503365849ffe053033875492aa0903152504ed53ec55ea"
+      }
+    },
+    {
+      "id": "local-short-10-ep2",
+      "old": {
+        "rows": 165,
+        "micro": {
+          "word": 0.8786288912207065,
+          "boundary": 0.9499072356215214
+        },
+        "macro": {
+          "word": 0.8825762321833404,
+          "boundary": 0.9521896927231923
+        },
+        "objective": 0.8806025617020234,
+        "exact": 96,
+        "by": {
+          "talpco-weakword": {
+            "word": 0.9297658862876255,
+            "boundary": 0.9679075738125802
+          },
+          "syntheticNER": {
+            "word": 0.8937007874015748,
+            "boundary": 0.9482758620689655
+          },
+          "tatoeba": {
+            "word": 0.9100346020761245,
+            "boundary": 0.9631147540983607
+          },
+          "wiki": {
+            "word": 0.7968036529680366,
+            "boundary": 0.9294605809128631
+          }
+        }
+      },
+      "newShort": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8981064021641119,
+          "boundary": 0.9600778967867576
+        },
+        "macro": {
+          "word": 0.8851794718301752,
+          "boundary": 0.95463816594599
+        },
+        "objective": 0.8916429369971435,
+        "exact": 28,
+        "by": {
+          "chat": {
+            "word": 0.9182879377431906,
+            "boundary": 0.9680998613037448
+          },
+          "news": {
+            "word": 0.8520710059171598,
+            "boundary": 0.9411764705882353
+          }
+        }
+      },
+      "newLong": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8838475499092558,
+          "boundary": 0.9549019607843138
+        },
+        "macro": {
+          "word": 0.864216878742515,
+          "boundary": 0.9468630670183917
+        },
+        "objective": 0.8740322143258854,
+        "exact": 25,
+        "by": {
+          "chat": {
+            "word": 0.9140625,
+            "boundary": 0.9665738161559888
+          },
+          "news": {
+            "word": 0.8143712574850299,
+            "boundary": 0.9271523178807947
+          }
+        }
+      },
+      "oov": {
+        "matched": 1,
+        "total": 8,
+        "recall": 0.125
+      },
+      "rawBytes": 291049,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "7d2cf6fcbee6bcb3045f6f21709072b6f64f5a4e0779de3959a220ca9ed10f05",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "80099217a2ba797aabd2b10e04b6e39819cad82122913d4297408119890cce80"
+      }
+    },
+    {
+      "id": "local-short-10-ep4",
+      "old": {
+        "rows": 165,
+        "micro": {
+          "word": 0.8775367389783065,
+          "boundary": 0.949517446176689
+        },
+        "macro": {
+          "word": 0.8817195820400054,
+          "boundary": 0.9518580434859856
+        },
+        "objective": 0.879628160509156,
+        "exact": 95,
+        "by": {
+          "talpco-weakword": {
+            "word": 0.9263392857142857,
+            "boundary": 0.9665809768637532
+          },
+          "syntheticNER": {
+            "word": 0.8937007874015748,
+            "boundary": 0.9482758620689655
+          },
+          "tatoeba": {
+            "word": 0.9100346020761245,
+            "boundary": 0.9631147540983607
+          },
+          "wiki": {
+            "word": 0.7968036529680366,
+            "boundary": 0.9294605809128631
+          }
+        }
+      },
+      "newShort": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8981064021641119,
+          "boundary": 0.9600778967867576
+        },
+        "macro": {
+          "word": 0.8851794718301752,
+          "boundary": 0.95463816594599
+        },
+        "objective": 0.8916429369971435,
+        "exact": 28,
+        "by": {
+          "chat": {
+            "word": 0.9182879377431906,
+            "boundary": 0.9680998613037448
+          },
+          "news": {
+            "word": 0.8520710059171598,
+            "boundary": 0.9411764705882353
+          }
+        }
+      },
+      "newLong": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8838475499092558,
+          "boundary": 0.9549019607843138
+        },
+        "macro": {
+          "word": 0.864216878742515,
+          "boundary": 0.9468630670183917
+        },
+        "objective": 0.8740322143258854,
+        "exact": 25,
+        "by": {
+          "chat": {
+            "word": 0.9140625,
+            "boundary": 0.9665738161559888
+          },
+          "news": {
+            "word": 0.8143712574850299,
+            "boundary": 0.9271523178807947
+          }
+        }
+      },
+      "oov": {
+        "matched": 1,
+        "total": 8,
+        "recall": 0.125
+      },
+      "rawBytes": 291050,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "bc53d4aef72dc94f6c480665b8408f918c8e4c712f39204b0efde15609d59ab0",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "aba2a37d3ba38b7a007063957d193b70055e5ddfdf8a4e9ab56ae76a1b8f2890"
+      }
+    },
+    {
+      "id": "local-short-3-ep0",
+      "old": {
+        "rows": 165,
+        "micro": {
+          "word": 0.8780146801817547,
+          "boundary": 0.9506859473489062
+        },
+        "macro": {
+          "word": 0.8826637183773456,
+          "boundary": 0.953556590964922
+        },
+        "objective": 0.8803391992795502,
+        "exact": 94,
+        "by": {
+          "talpco-weakword": {
+            "word": 0.9297658862876255,
+            "boundary": 0.9679075738125802
+          },
+          "syntheticNER": {
+            "word": 0.8976377952755905,
+            "boundary": 0.9525862068965517
+          },
+          "tatoeba": {
+            "word": 0.9119170984455959,
+            "boundary": 0.9652351738241309
+          },
+          "wiki": {
+            "word": 0.7913340935005702,
+            "boundary": 0.9284974093264249
+          }
+        }
+      },
+      "newShort": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8918918918918919,
+          "boundary": 0.9571984435797666
+        },
+        "macro": {
+          "word": 0.8800316793498846,
+          "boundary": 0.9517183426926952
+        },
+        "objective": 0.8859617856208882,
+        "exact": 28,
+        "by": {
+          "chat": {
+            "word": 0.9105058365758755,
+            "boundary": 0.9653259361997226
+          },
+          "news": {
+            "word": 0.8495575221238938,
+            "boundary": 0.9381107491856677
+          }
+        }
+      },
+      "newLong": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8776065276518585,
+          "boundary": 0.9520078354554359
+        },
+        "macro": {
+          "word": 0.8590951492537313,
+          "boundary": 0.9439403550382893
+        },
+        "objective": 0.8683508384527949,
+        "exact": 25,
+        "by": {
+          "chat": {
+            "word": 0.90625,
+            "boundary": 0.9637883008356546
+          },
+          "news": {
+            "word": 0.8119402985074626,
+            "boundary": 0.9240924092409241
+          }
+        }
+      },
+      "oov": {
+        "matched": 1,
+        "total": 8,
+        "recall": 0.125
+      },
+      "rawBytes": 291050,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "d66822e842ed87d2dc46451e05c61de10df1b40976106831903b3bb20a923e08",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "f3ee9eed7f3b91bf819d60b8f7e669135a6f2f6ba17250677c47929443e54846"
+      }
+    },
+    {
+      "id": "local-short-3-ep1",
+      "old": {
+        "rows": 165,
+        "micro": {
+          "word": 0.8797202797202798,
+          "boundary": 0.9510385756676558
+        },
+        "macro": {
+          "word": 0.8839034705677599,
+          "boundary": 0.9535446207485053
+        },
+        "objective": 0.8818118751440198,
+        "exact": 96,
+        "by": {
+          "talpco-weakword": {
+            "word": 0.9297658862876255,
+            "boundary": 0.9679075738125802
+          },
+          "syntheticNER": {
+            "word": 0.8976377952755905,
+            "boundary": 0.9525862068965517
+          },
+          "tatoeba": {
+            "word": 0.9100346020761245,
+            "boundary": 0.9631147540983607
+          },
+          "wiki": {
+            "word": 0.798175598631699,
+            "boundary": 0.9305699481865285
+          }
+        }
+      },
+      "newShort": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8953068592057761,
+          "boundary": 0.9590643274853801
+        },
+        "macro": {
+          "word": 0.883178360101437,
+          "boundary": 0.9539215686274509
+        },
+        "objective": 0.8892426096536066,
+        "exact": 28,
+        "by": {
+          "chat": {
+            "word": 0.9142857142857143,
+            "boundary": 0.9666666666666667
+          },
+          "news": {
+            "word": 0.8520710059171598,
+            "boundary": 0.9411764705882353
+          }
+        }
+      },
+      "newLong": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8810172570390554,
+          "boundary": 0.9538763493621197
+        },
+        "macro": {
+          "word": 0.862205185456987,
+          "boundary": 0.9461424071970221
+        },
+        "objective": 0.8716112212480212,
+        "exact": 25,
+        "by": {
+          "chat": {
+            "word": 0.910039113428944,
+            "boundary": 0.9651324965132496
+          },
+          "news": {
+            "word": 0.8143712574850299,
+            "boundary": 0.9271523178807947
+          }
+        }
+      },
+      "oov": {
+        "matched": 1,
+        "total": 8,
+        "recall": 0.125
+      },
+      "rawBytes": 291050,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "79ba32f28140a0779fa8d7162ebd79609e2708ecff5197112f94a93505817fd7",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "5880d392d15d05986f8154031fbc1478d5842336b1d846009298bb9df6ac8c6e"
+      }
+    },
+    {
+      "id": "local-short-3-ep2",
+      "old": {
+        "rows": 165,
+        "micro": {
+          "word": 0.8797202797202798,
+          "boundary": 0.9510385756676558
+        },
+        "macro": {
+          "word": 0.8839034705677599,
+          "boundary": 0.9535446207485053
+        },
+        "objective": 0.8818118751440198,
+        "exact": 96,
+        "by": {
+          "talpco-weakword": {
+            "word": 0.9297658862876255,
+            "boundary": 0.9679075738125802
+          },
+          "syntheticNER": {
+            "word": 0.8976377952755905,
+            "boundary": 0.9525862068965517
+          },
+          "tatoeba": {
+            "word": 0.9100346020761245,
+            "boundary": 0.9631147540983607
+          },
+          "wiki": {
+            "word": 0.798175598631699,
+            "boundary": 0.9305699481865285
+          }
+        }
+      },
+      "newShort": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8953068592057761,
+          "boundary": 0.9590643274853801
+        },
+        "macro": {
+          "word": 0.883178360101437,
+          "boundary": 0.9539215686274509
+        },
+        "objective": 0.8892426096536066,
+        "exact": 28,
+        "by": {
+          "chat": {
+            "word": 0.9142857142857143,
+            "boundary": 0.9666666666666667
+          },
+          "news": {
+            "word": 0.8520710059171598,
+            "boundary": 0.9411764705882353
+          }
+        }
+      },
+      "newLong": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8810172570390554,
+          "boundary": 0.9538763493621197
+        },
+        "macro": {
+          "word": 0.862205185456987,
+          "boundary": 0.9461424071970221
+        },
+        "objective": 0.8716112212480212,
+        "exact": 25,
+        "by": {
+          "chat": {
+            "word": 0.910039113428944,
+            "boundary": 0.9651324965132496
+          },
+          "news": {
+            "word": 0.8143712574850299,
+            "boundary": 0.9271523178807947
+          }
+        }
+      },
+      "oov": {
+        "matched": 1,
+        "total": 8,
+        "recall": 0.125
+      },
+      "rawBytes": 291050,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "ba8228409f5e161f0f0d6753dc163007cf06a9945a43172f8c45d86b08f2a415",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "08b991873701d86a82fc7384fa1532c8e38997c588efd36e8ac5a64b0f7389b9"
+      }
+    },
+    {
+      "id": "local-short-3-ep4",
+      "old": {
+        "rows": 165,
+        "micro": {
+          "word": 0.8797202797202798,
+          "boundary": 0.9510385756676558
+        },
+        "macro": {
+          "word": 0.8839034705677599,
+          "boundary": 0.9535446207485053
+        },
+        "objective": 0.8818118751440198,
+        "exact": 96,
+        "by": {
+          "talpco-weakword": {
+            "word": 0.9297658862876255,
+            "boundary": 0.9679075738125802
+          },
+          "syntheticNER": {
+            "word": 0.8976377952755905,
+            "boundary": 0.9525862068965517
+          },
+          "tatoeba": {
+            "word": 0.9100346020761245,
+            "boundary": 0.9631147540983607
+          },
+          "wiki": {
+            "word": 0.798175598631699,
+            "boundary": 0.9305699481865285
+          }
+        }
+      },
+      "newShort": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8953068592057761,
+          "boundary": 0.9590643274853801
+        },
+        "macro": {
+          "word": 0.883178360101437,
+          "boundary": 0.9539215686274509
+        },
+        "objective": 0.8892426096536066,
+        "exact": 28,
+        "by": {
+          "chat": {
+            "word": 0.9142857142857143,
+            "boundary": 0.9666666666666667
+          },
+          "news": {
+            "word": 0.8520710059171598,
+            "boundary": 0.9411764705882353
+          }
+        }
+      },
+      "newLong": {
+        "rows": 55,
+        "micro": {
+          "word": 0.8810172570390554,
+          "boundary": 0.9538763493621197
+        },
+        "macro": {
+          "word": 0.862205185456987,
+          "boundary": 0.9461424071970221
+        },
+        "objective": 0.8716112212480212,
+        "exact": 25,
+        "by": {
+          "chat": {
+            "word": 0.910039113428944,
+            "boundary": 0.9651324965132496
+          },
+          "news": {
+            "word": 0.8143712574850299,
+            "boundary": 0.9271523178807947
+          }
+        }
+      },
+      "oov": {
+        "matched": 1,
+        "total": 8,
+        "recall": 0.125
+      },
+      "rawBytes": 291049,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "a8482f85428f224377cbccbad940b8241a63d790e07c315d6229a48c0dcb2001",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "c417122a8f54b4d40d5160961b56261016fd4644ccce84a60d27f5bf345eb98a"
+      }
+    }
+  ],
+  "selected": [
+    "T48",
+    "local-control-ep0",
+    "local-criterion-10-ep1"
+  ],
+  "promotable": true
+}
