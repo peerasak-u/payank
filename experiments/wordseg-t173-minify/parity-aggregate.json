@@ -1,0 +1,32 @@
+{
+  "scope": "Lossless prediction parity only, raw text read without gold scoring. No held reserves opened. Exact JSON token-array comparison on all inputs and exception types for invalid Unicode fuzz.",
+  "results": {
+    "official-raw-only": {
+      "rows": 40073,
+      "mangleMismatch": 0,
+      "compressMismatch": 0
+    },
+    "own-train-raw-only": {
+      "rows": 12391,
+      "mangleMismatch": 0,
+      "compressMismatch": 0
+    },
+    "historical-fit-raw-only": {
+      "rows": 785,
+      "mangleMismatch": 0,
+      "compressMismatch": 0
+    },
+    "unicode-fuzz": {
+      "rows": 5000,
+      "mangleMismatch": 0,
+      "compressMismatch": 0
+    }
+  },
+  "failures": {
+    "mangle": 0,
+    "compress": 0
+  },
+  "selected": "compress",
+  "selectedBytes": 54850,
+  "originalBytes": 60219
+}

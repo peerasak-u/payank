@@ -1,0 +1,31 @@
+{
+  "scope": "Stored package only, lossless original abbr float bytes and exact bundled JS compressed. Model parameter count and expanded RAM unchanged; builtin node:zlib only, no external runtime dependency.",
+  "base": 60219,
+  "abbrOriginalBytes": 5252,
+  "abbrBrotliBytes": 3761,
+  "codeExpandedBytes": 14508,
+  "codeBrotliBytes": 5174,
+  "arms": {
+    "abbr-br": {
+      "bytes": 51553,
+      "files": {
+        "abbr-model.br": "287af005ba5e3272d580c3c475458ab473756e8f23c1185202191a1df89b6e07",
+        "node-loader.mjs": "f493034a9ffb5a433166128e0f1aa21782ba533569b0b72cc60004efef3fa14c",
+        "result.json": "bf453841583e264c93eba3c408cffb6973e7f75dc36191e5af8a3dab77cfc6ff",
+        "runtime.mjs": "35773466ff8e387827dafb8b9b8d7ac71b93d46da7ceeb860fda48af86a221bb",
+        "weights.rans": "04f7d7007c3094eb9890b5dfe95f3399067dfa17c8e9fe6390721ea1e5230714"
+      }
+    },
+    "full-br": {
+      "bytes": 42587,
+      "files": {
+        "abbr-model.br": "287af005ba5e3272d580c3c475458ab473756e8f23c1185202191a1df89b6e07",
+        "node-loader.mjs": "f493034a9ffb5a433166128e0f1aa21782ba533569b0b72cc60004efef3fa14c",
+        "result.json": "bf453841583e264c93eba3c408cffb6973e7f75dc36191e5af8a3dab77cfc6ff",
+        "runtime.br": "f936a51c093724a84c8bf0c505463ebefdb217113972dfb2943dbea004f24ab4",
+        "runtime.mjs": "dab5403a26aecfcf7642e6bc1d3deefd9e7f776142be74cc1a1adca718cfe755",
+        "weights.rans": "04f7d7007c3094eb9890b5dfe95f3399067dfa17c8e9fe6390721ea1e5230714"
+      }
+    }
+  }
+}

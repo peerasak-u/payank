@@ -1,0 +1,162 @@
+{
+  "scope": "Terser@5.44.1 build-time packaging only. All non-JS files byte-identical. Raw JS minify per module; no runtime dependency added.",
+  "base": 60219,
+  "arms": {
+    "mangle": {
+      "bytes": 55252,
+      "jsBefore": 21720,
+      "jsAfter": 16753,
+      "unchanged": 38499,
+      "changes": {
+        "abbr-candidates.mjs": {
+          "before": 1600,
+          "after": 1357
+        },
+        "learned-abbr.mjs": {
+          "before": 794,
+          "after": 732
+        },
+        "node-loader.mjs": {
+          "before": 38,
+          "after": 37
+        },
+        "runtime.mjs": {
+          "before": 878,
+          "after": 784
+        },
+        "unpack.mjs": {
+          "before": 869,
+          "after": 761
+        },
+        "base/features.mjs": {
+          "before": 628,
+          "after": 577
+        },
+        "base/rules.mjs": {
+          "before": 973,
+          "after": 907
+        },
+        "base/runtime.mjs": {
+          "before": 1623,
+          "after": 1410
+        },
+        "base/syllable-features.mjs": {
+          "before": 1430,
+          "after": 1375
+        },
+        "base/payank/dist/context.js": {
+          "before": 45,
+          "after": 44
+        },
+        "base/payank/dist/index.js": {
+          "before": 5561,
+          "after": 3244
+        },
+        "base/payank/dist/lexicon.js": {
+          "before": 44,
+          "after": 42
+        },
+        "base/payank/dist/phonology.js": {
+          "before": 7237,
+          "after": 5483
+        }
+      },
+      "files": {
+        "abbr-candidates.mjs": "602aa1be01dcd8751cb38591e3a06e47346974772bf4c57abf5a3a0cecee589f",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a64e372fc6c774bee928f92782ffefb16b0373cd288b6075a3950c61b9ec8e66",
+        "base/payank/dist/context.js": "945a7011bbfa46d9e37a7e3d4e473f71aa351817557b16c3c956818cfc3b58be",
+        "base/payank/dist/index.js": "7ff117ca59e0948f5e3ae9496ca3dcf58d53e93b0236be03c618515c0cb6e8d3",
+        "base/payank/dist/lexicon.js": "7114fa4fe84a7db34c86de3225b97e6c484da8b75892273221acb4540a85ba20",
+        "base/payank/dist/phonology.js": "6f5494a2b35123a3fe72d86de38f7f17cafde77b839d1576199ffc69f2b83140",
+        "base/rules.mjs": "39ff610136a089510abba28f24fa9ba36cdf16ca02c2b6d5830e3158410ecc7e",
+        "base/runtime.mjs": "6a31bc126d7562465f3df65205d041c1a5bfbc860aea46cc84ab890826ed0a6c",
+        "base/syllable-features.mjs": "851d09cfec0c01c2b81d000a7a01193e4c131e2be4c8816682d7c04769070cb2",
+        "learned-abbr.mjs": "12742e2884a4ad66694c82ccccc40cc8533d2a883bdc7c85e5c3ea03e52d4def",
+        "node-loader.mjs": "7f3eaa98525919a2a057e28c6ee0dcd0bd765452c5a977529f1dba0f052dca12",
+        "result.json": "bf453841583e264c93eba3c408cffb6973e7f75dc36191e5af8a3dab77cfc6ff",
+        "runtime.mjs": "69e4ccf3502e8929d86316e2d86bb91bd4f71bee68a15d9b7e399c409e78d178",
+        "unpack.mjs": "c255035ecd63e5d585950f0ab420c00b517a22a85217b7f44f60696c13a18e31",
+        "weights.rans": "04f7d7007c3094eb9890b5dfe95f3399067dfa17c8e9fe6390721ea1e5230714"
+      }
+    },
+    "compress": {
+      "bytes": 54850,
+      "jsBefore": 21720,
+      "jsAfter": 16351,
+      "unchanged": 38499,
+      "changes": {
+        "abbr-candidates.mjs": {
+          "before": 1600,
+          "after": 1340
+        },
+        "learned-abbr.mjs": {
+          "before": 794,
+          "after": 721
+        },
+        "node-loader.mjs": {
+          "before": 38,
+          "after": 37
+        },
+        "runtime.mjs": {
+          "before": 878,
+          "after": 780
+        },
+        "unpack.mjs": {
+          "before": 869,
+          "after": 754
+        },
+        "base/features.mjs": {
+          "before": 628,
+          "after": 571
+        },
+        "base/rules.mjs": {
+          "before": 973,
+          "after": 877
+        },
+        "base/runtime.mjs": {
+          "before": 1623,
+          "after": 1381
+        },
+        "base/syllable-features.mjs": {
+          "before": 1430,
+          "after": 1354
+        },
+        "base/payank/dist/context.js": {
+          "before": 45,
+          "after": 44
+        },
+        "base/payank/dist/index.js": {
+          "before": 5561,
+          "after": 3119
+        },
+        "base/payank/dist/lexicon.js": {
+          "before": 44,
+          "after": 42
+        },
+        "base/payank/dist/phonology.js": {
+          "before": 7237,
+          "after": 5331
+        }
+      },
+      "files": {
+        "abbr-candidates.mjs": "e0e27e0a9ec21ecd8fa790a2061349480a42a3a76b2d797c3209a4e8e3f24572",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "d11c6b1f10ba77123812453ed73e20b57c85b0e394d34eaf35ca44d1ed221cf9",
+        "base/payank/dist/context.js": "945a7011bbfa46d9e37a7e3d4e473f71aa351817557b16c3c956818cfc3b58be",
+        "base/payank/dist/index.js": "d919ad13769b5dbfab3eb5a75aee7d10cbc6569f1529bd920102179a1c748ea7",
+        "base/payank/dist/lexicon.js": "7114fa4fe84a7db34c86de3225b97e6c484da8b75892273221acb4540a85ba20",
+        "base/payank/dist/phonology.js": "63b916f2567d902b541a44410547ed5e288460425dbbc8d6f27da92f3134b799",
+        "base/rules.mjs": "7174f937eb40e53f5bd728e6a7b6c34d1b88a97684a8048c845a056fa00dcc6b",
+        "base/runtime.mjs": "9e81f56a1ab6587c43e83b4e79ae9ac9cfe1d8ef1c67e3b4d95a7b1ec278dc58",
+        "base/syllable-features.mjs": "9957f875c0031cb383c5467e70f9e83b3de0a40bcb53e058ddf197e52568c4f6",
+        "learned-abbr.mjs": "c044180f661e66593eef5a156329fdd80e3b5f49f925861d39f4b785e0f6bdca",
+        "node-loader.mjs": "7f3eaa98525919a2a057e28c6ee0dcd0bd765452c5a977529f1dba0f052dca12",
+        "result.json": "bf453841583e264c93eba3c408cffb6973e7f75dc36191e5af8a3dab77cfc6ff",
+        "runtime.mjs": "904233fa57bc0e088542b1d6a04950dfd140cf273641139a59c36c1766e32450",
+        "unpack.mjs": "d1ac928903a032cac4fc1d9a54dc50e41186e8117eb45896c55b1f4e2e414b48",
+        "weights.rans": "04f7d7007c3094eb9890b5dfe95f3399067dfa17c8e9fe6390721ea1e5230714"
+      }
+    }
+  }
+}
