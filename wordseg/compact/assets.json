@@ -1,0 +1,42 @@
+{
+  "scope": "Raw browser model assets (uncompressed; excludes page HTML/CSS/examples/playground UI, HTTP compression and headers); shared runtime and abbreviation model fetched once. Stored Node package includes separately Brotli-compressed runtime and abbreviation model, not directly browser compatible.",
+  "sharedBytes": 19947,
+  "models": {
+    "t131": {
+      "storedNodePackageBytes": 42587,
+      "browserStandaloneBytes": 53194,
+      "browserAdditionalBytes": 33247
+    },
+    "t171": {
+      "storedNodePackageBytes": 36777,
+      "browserStandaloneBytes": 47384,
+      "browserAdditionalBytes": 27437
+    }
+  },
+  "files": {
+    "abbr-model.bin": {
+      "bytes": 5252,
+      "sha256": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b"
+    },
+    "browser-loader.mjs": {
+      "bytes": 14695,
+      "sha256": "75f0f507971ea29ea0b5e45fce66234f2e3d2ab9140524232b5156b9a9f1e5e0"
+    },
+    "t131/result.json": {
+      "bytes": 64,
+      "sha256": "bf453841583e264c93eba3c408cffb6973e7f75dc36191e5af8a3dab77cfc6ff"
+    },
+    "t131/weights.rans": {
+      "bytes": 33183,
+      "sha256": "04f7d7007c3094eb9890b5dfe95f3399067dfa17c8e9fe6390721ea1e5230714"
+    },
+    "t171/result.json": {
+      "bytes": 64,
+      "sha256": "f797b6d03d695cfbe6a0c1ed5b30d9aa672ba79543173ddfe23d248a8b35e130"
+    },
+    "t171/weights.rans": {
+      "bytes": 27373,
+      "sha256": "4164631eb47acf53beab37711f0b60f8354bd66d2b69d7150d737ab493bdbef3"
+    }
+  }
+}

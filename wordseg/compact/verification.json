@@ -1,0 +1,79 @@
+{
+  "scope": "Exact browser-compatible ESM adapter executed in Node JavaScript engine with real HTTP fetch. Official raw text only; no scoring labels/predictions/model selection. Chromium UI test separately attempted; local executable missing.",
+  "samples": {
+    "t131": 80,
+    "t171": 80,
+    "t23": 80,
+    "t25": 80
+  },
+  "official": {
+    "t131": {
+      "rows": 40073,
+      "mismatches": 0,
+      "sets": {
+        "tud": {
+          "rows": 363,
+          "mismatches": 0
+        },
+        "pud": {
+          "rows": 1000,
+          "mismatches": 0
+        },
+        "ws160": {
+          "rows": 160,
+          "mismatches": 0
+        },
+        "vistec": {
+          "rows": 10000,
+          "mismatches": 0
+        },
+        "bestdd": {
+          "rows": 13072,
+          "mismatches": 0
+        },
+        "orchidndd": {
+          "rows": 1747,
+          "mismatches": 0
+        },
+        "khm": {
+          "rows": 13731,
+          "mismatches": 0
+        }
+      }
+    },
+    "t171": {
+      "rows": 40073,
+      "mismatches": 0,
+      "sets": {
+        "tud": {
+          "rows": 363,
+          "mismatches": 0
+        },
+        "pud": {
+          "rows": 1000,
+          "mismatches": 0
+        },
+        "ws160": {
+          "rows": 160,
+          "mismatches": 0
+        },
+        "vistec": {
+          "rows": 10000,
+          "mismatches": 0
+        },
+        "bestdd": {
+          "rows": 13072,
+          "mismatches": 0
+        },
+        "orchidndd": {
+          "rows": 1747,
+          "mismatches": 0
+        },
+        "khm": {
+          "rows": 13731,
+          "mismatches": 0
+        }
+      }
+    }
+  }
+}

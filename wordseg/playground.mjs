@@ -1,9 +1,9 @@
 import{groups}from'./examples.mjs';
 const $=id=>document.getElementById(id), max=12000;
-const models=new Map,loaders={t23:()=>import('./t23/browser-loader.mjs'),t25:()=>import('./t25/browser-loader.mjs')};
-const notes={t23:'T23 ใช้ตัวย่อที่กำหนดไว้ 30 รายการ ไม่ใช่ dictionary คำทั่วไป',t25:'T25 ไม่ใช้รายการตัวย่อคงที่ ใช้ classifier จากรูปสะกดแทน'};
+const models=new Map,loaders={t23:()=>import('./t23/browser-loader.mjs'),t25:()=>import('./t25/browser-loader.mjs'),t131:()=>import('./compact/browser-loader.mjs'),t171:()=>import('./compact/browser-loader.mjs')};
+const notes={t131:"T131 · ค่าเริ่มต้น · 42,587 B (Node) / 53,194 B (browser assets) · ไม่ใช้รายการตัวย่อคงที่",t171:"T171 · รุ่นเล็ก · 36,777 B (Node) / 47,384 B (browser assets) · ไม่ใช้รายการตัวย่อคงที่",t23:'T23 ใช้ตัวย่อที่กำหนดไว้ 30 รายการ ไม่ใช่ dictionary คำทั่วไป',t25:'T25 ไม่ใช้รายการตัวย่อคงที่ ใช้ classifier จากรูปสะกดแทน'};
 let model=null,version=0,timer,composition=false,output=[],lastInput=null,copyTimer;
-export async function getModel(id){if(!models.has(id)){const p=loaders[id]().then(m=>m.load()).catch(e=>{models.delete(id);throw e});models.set(id,p)}return models.get(id)}
+export async function getModel(id){if(!models.has(id)){const p=loaders[id]().then(m=>m.load(id)).catch(e=>{models.delete(id);throw e});models.set(id,p)}return models.get(id)}
 function status(message,kind=''){$('status').textContent=message;$('status').className='status '+kind}
 function setButtons(ready){for(const id of ['copy-pipe','copy-json'])$(id).disabled=!ready}
 function resetDetails(){$('detail').textContent='แตะคำเพื่อดูตำแหน่งในข้อความต้นฉบับ'}
