@@ -1,0 +1,628 @@
+{
+  "scope": "Independent original T92 family held: 76 unanimous triple high strict rows, 48 extra stable-boundary partial high rows. Partial has NO whole-word F1; selection bias acknowledged. OOV exact spans relative to full v9 train. Not official or selection.",
+  "arms": {
+    "T57": {
+      "unanimousHeld": {
+        "overall": {
+          "rows": 76,
+          "tp": 870,
+          "pred": 976,
+          "gold": 947,
+          "oovCorrect": 22,
+          "oovTotal": 43,
+          "wordF1": 0.9048361934477379
+        },
+        "bySource": {
+          "orthography": {
+            "rows": 17,
+            "tp": 161,
+            "pred": 175,
+            "gold": 175,
+            "oovCorrect": 8,
+            "oovTotal": 9,
+            "wordF1": 0.92
+          },
+          "long": {
+            "rows": 5,
+            "tp": 133,
+            "pred": 149,
+            "gold": 141,
+            "oovCorrect": 0,
+            "oovTotal": 3,
+            "wordF1": 0.9172413793103448
+          },
+          "mixed": {
+            "rows": 12,
+            "tp": 152,
+            "pred": 166,
+            "gold": 163,
+            "oovCorrect": 2,
+            "oovTotal": 3,
+            "wordF1": 0.9240121580547113
+          },
+          "names": {
+            "rows": 12,
+            "tp": 96,
+            "pred": 131,
+            "gold": 115,
+            "oovCorrect": 2,
+            "oovTotal": 14,
+            "wordF1": 0.7804878048780488
+          },
+          "chat": {
+            "rows": 18,
+            "tp": 219,
+            "pred": 228,
+            "gold": 226,
+            "oovCorrect": 5,
+            "oovTotal": 6,
+            "wordF1": 0.9647577092511013
+          },
+          "compound": {
+            "rows": 12,
+            "tp": 109,
+            "pred": 127,
+            "gold": 127,
+            "oovCorrect": 5,
+            "oovTotal": 8,
+            "wordF1": 0.8582677165354331
+          }
+        }
+      },
+      "partialHeld": {
+        "rows": 48,
+        "long80plus": 17,
+        "positions": 2137,
+        "excluded": 56,
+        "tp": 682,
+        "pred": 716,
+        "gold": 700,
+        "boundaryF1": 0.963276836158192
+      },
+      "strictAndPartialStable": {
+        "rows": 124,
+        "long80plus": 28,
+        "positions": 4576,
+        "excluded": 56,
+        "tp": 1479,
+        "pred": 1560,
+        "gold": 1514,
+        "boundaryF1": 0.9622641509433962
+      }
+    },
+    "T74-95K": {
+      "unanimousHeld": {
+        "overall": {
+          "rows": 76,
+          "tp": 866,
+          "pred": 968,
+          "gold": 947,
+          "oovCorrect": 20,
+          "oovTotal": 43,
+          "wordF1": 0.9044386422976501
+        },
+        "bySource": {
+          "orthography": {
+            "rows": 17,
+            "tp": 157,
+            "pred": 166,
+            "gold": 175,
+            "oovCorrect": 6,
+            "oovTotal": 9,
+            "wordF1": 0.9208211143695014
+          },
+          "long": {
+            "rows": 5,
+            "tp": 129,
+            "pred": 147,
+            "gold": 141,
+            "oovCorrect": 0,
+            "oovTotal": 3,
+            "wordF1": 0.8958333333333334
+          },
+          "mixed": {
+            "rows": 12,
+            "tp": 153,
+            "pred": 167,
+            "gold": 163,
+            "oovCorrect": 2,
+            "oovTotal": 3,
+            "wordF1": 0.9272727272727272
+          },
+          "names": {
+            "rows": 12,
+            "tp": 102,
+            "pred": 124,
+            "gold": 115,
+            "oovCorrect": 4,
+            "oovTotal": 14,
+            "wordF1": 0.8535564853556485
+          },
+          "chat": {
+            "rows": 18,
+            "tp": 216,
+            "pred": 234,
+            "gold": 226,
+            "oovCorrect": 3,
+            "oovTotal": 6,
+            "wordF1": 0.9391304347826087
+          },
+          "compound": {
+            "rows": 12,
+            "tp": 109,
+            "pred": 130,
+            "gold": 127,
+            "oovCorrect": 5,
+            "oovTotal": 8,
+            "wordF1": 0.8482490272373541
+          }
+        }
+      },
+      "partialHeld": {
+        "rows": 48,
+        "long80plus": 17,
+        "positions": 2137,
+        "excluded": 56,
+        "tp": 682,
+        "pred": 715,
+        "gold": 700,
+        "boundaryF1": 0.9639575971731449
+      },
+      "strictAndPartialStable": {
+        "rows": 124,
+        "long80plus": 28,
+        "positions": 4576,
+        "excluded": 56,
+        "tp": 1476,
+        "pred": 1551,
+        "gold": 1514,
+        "boundaryF1": 0.9631321370309951
+      }
+    },
+    "T91-95K": {
+      "unanimousHeld": {
+        "overall": {
+          "rows": 76,
+          "tp": 836,
+          "pred": 928,
+          "gold": 947,
+          "oovCorrect": 22,
+          "oovTotal": 43,
+          "wordF1": 0.8917333333333334
+        },
+        "bySource": {
+          "orthography": {
+            "rows": 17,
+            "tp": 151,
+            "pred": 164,
+            "gold": 175,
+            "oovCorrect": 6,
+            "oovTotal": 9,
+            "wordF1": 0.8908554572271387
+          },
+          "long": {
+            "rows": 5,
+            "tp": 125,
+            "pred": 138,
+            "gold": 141,
+            "oovCorrect": 0,
+            "oovTotal": 3,
+            "wordF1": 0.8960573476702509
+          },
+          "mixed": {
+            "rows": 12,
+            "tp": 146,
+            "pred": 164,
+            "gold": 163,
+            "oovCorrect": 2,
+            "oovTotal": 3,
+            "wordF1": 0.8929663608562691
+          },
+          "names": {
+            "rows": 12,
+            "tp": 97,
+            "pred": 117,
+            "gold": 115,
+            "oovCorrect": 5,
+            "oovTotal": 14,
+            "wordF1": 0.8362068965517241
+          },
+          "chat": {
+            "rows": 18,
+            "tp": 210,
+            "pred": 227,
+            "gold": 226,
+            "oovCorrect": 3,
+            "oovTotal": 6,
+            "wordF1": 0.9271523178807947
+          },
+          "compound": {
+            "rows": 12,
+            "tp": 107,
+            "pred": 118,
+            "gold": 127,
+            "oovCorrect": 6,
+            "oovTotal": 8,
+            "wordF1": 0.8734693877551021
+          }
+        }
+      },
+      "partialHeld": {
+        "rows": 48,
+        "long80plus": 17,
+        "positions": 2137,
+        "excluded": 56,
+        "tp": 666,
+        "pred": 687,
+        "gold": 700,
+        "boundaryF1": 0.9603460706560922
+      },
+      "strictAndPartialStable": {
+        "rows": 124,
+        "long80plus": 28,
+        "positions": 4576,
+        "excluded": 56,
+        "tp": 1434,
+        "pred": 1483,
+        "gold": 1514,
+        "boundaryF1": 0.9569569569569569
+      }
+    },
+    "T91-291K": {
+      "unanimousHeld": {
+        "overall": {
+          "rows": 76,
+          "tp": 871,
+          "pred": 967,
+          "gold": 947,
+          "oovCorrect": 17,
+          "oovTotal": 43,
+          "wordF1": 0.910135841170324
+        },
+        "bySource": {
+          "orthography": {
+            "rows": 17,
+            "tp": 159,
+            "pred": 178,
+            "gold": 175,
+            "oovCorrect": 5,
+            "oovTotal": 9,
+            "wordF1": 0.9008498583569405
+          },
+          "long": {
+            "rows": 5,
+            "tp": 133,
+            "pred": 143,
+            "gold": 141,
+            "oovCorrect": 0,
+            "oovTotal": 3,
+            "wordF1": 0.9366197183098591
+          },
+          "mixed": {
+            "rows": 12,
+            "tp": 149,
+            "pred": 166,
+            "gold": 163,
+            "oovCorrect": 1,
+            "oovTotal": 3,
+            "wordF1": 0.9057750759878419
+          },
+          "names": {
+            "rows": 12,
+            "tp": 97,
+            "pred": 122,
+            "gold": 115,
+            "oovCorrect": 3,
+            "oovTotal": 14,
+            "wordF1": 0.8185654008438819
+          },
+          "chat": {
+            "rows": 18,
+            "tp": 215,
+            "pred": 231,
+            "gold": 226,
+            "oovCorrect": 3,
+            "oovTotal": 6,
+            "wordF1": 0.9409190371991247
+          },
+          "compound": {
+            "rows": 12,
+            "tp": 118,
+            "pred": 127,
+            "gold": 127,
+            "oovCorrect": 5,
+            "oovTotal": 8,
+            "wordF1": 0.9291338582677166
+          }
+        }
+      },
+      "partialHeld": {
+        "rows": 48,
+        "long80plus": 17,
+        "positions": 2137,
+        "excluded": 56,
+        "tp": 690,
+        "pred": 718,
+        "gold": 700,
+        "boundaryF1": 0.9732016925246827
+      },
+      "strictAndPartialStable": {
+        "rows": 124,
+        "long80plus": 28,
+        "positions": 4576,
+        "excluded": 56,
+        "tp": 1485,
+        "pred": 1553,
+        "gold": 1514,
+        "boundaryF1": 0.9683730029344636
+      }
+    },
+    "T94-95K": {
+      "unanimousHeld": {
+        "overall": {
+          "rows": 76,
+          "tp": 861,
+          "pred": 973,
+          "gold": 947,
+          "oovCorrect": 17,
+          "oovTotal": 43,
+          "wordF1": 0.896875
+        },
+        "bySource": {
+          "orthography": {
+            "rows": 17,
+            "tp": 159,
+            "pred": 176,
+            "gold": 175,
+            "oovCorrect": 3,
+            "oovTotal": 9,
+            "wordF1": 0.905982905982906
+          },
+          "long": {
+            "rows": 5,
+            "tp": 129,
+            "pred": 144,
+            "gold": 141,
+            "oovCorrect": 0,
+            "oovTotal": 3,
+            "wordF1": 0.9052631578947369
+          },
+          "mixed": {
+            "rows": 12,
+            "tp": 151,
+            "pred": 170,
+            "gold": 163,
+            "oovCorrect": 2,
+            "oovTotal": 3,
+            "wordF1": 0.9069069069069069
+          },
+          "names": {
+            "rows": 12,
+            "tp": 98,
+            "pred": 124,
+            "gold": 115,
+            "oovCorrect": 3,
+            "oovTotal": 14,
+            "wordF1": 0.8200836820083682
+          },
+          "chat": {
+            "rows": 18,
+            "tp": 214,
+            "pred": 233,
+            "gold": 226,
+            "oovCorrect": 3,
+            "oovTotal": 6,
+            "wordF1": 0.9324618736383442
+          },
+          "compound": {
+            "rows": 12,
+            "tp": 110,
+            "pred": 126,
+            "gold": 127,
+            "oovCorrect": 6,
+            "oovTotal": 8,
+            "wordF1": 0.8695652173913043
+          }
+        }
+      },
+      "partialHeld": {
+        "rows": 48,
+        "long80plus": 17,
+        "positions": 2137,
+        "excluded": 56,
+        "tp": 684,
+        "pred": 721,
+        "gold": 700,
+        "boundaryF1": 0.9627023223082336
+      },
+      "strictAndPartialStable": {
+        "rows": 124,
+        "long80plus": 28,
+        "positions": 4576,
+        "excluded": 56,
+        "tp": 1477,
+        "pred": 1562,
+        "gold": 1514,
+        "boundaryF1": 0.9603381014304291
+      }
+    },
+    "T94-291K": {
+      "unanimousHeld": {
+        "overall": {
+          "rows": 76,
+          "tp": 873,
+          "pred": 962,
+          "gold": 947,
+          "oovCorrect": 18,
+          "oovTotal": 43,
+          "wordF1": 0.9146149816657936
+        },
+        "bySource": {
+          "orthography": {
+            "rows": 17,
+            "tp": 158,
+            "pred": 175,
+            "gold": 175,
+            "oovCorrect": 5,
+            "oovTotal": 9,
+            "wordF1": 0.9028571428571428
+          },
+          "long": {
+            "rows": 5,
+            "tp": 134,
+            "pred": 142,
+            "gold": 141,
+            "oovCorrect": 0,
+            "oovTotal": 3,
+            "wordF1": 0.9469964664310954
+          },
+          "mixed": {
+            "rows": 12,
+            "tp": 150,
+            "pred": 167,
+            "gold": 163,
+            "oovCorrect": 1,
+            "oovTotal": 3,
+            "wordF1": 0.9090909090909091
+          },
+          "names": {
+            "rows": 12,
+            "tp": 98,
+            "pred": 123,
+            "gold": 115,
+            "oovCorrect": 3,
+            "oovTotal": 14,
+            "wordF1": 0.8235294117647058
+          },
+          "chat": {
+            "rows": 18,
+            "tp": 215,
+            "pred": 228,
+            "gold": 226,
+            "oovCorrect": 4,
+            "oovTotal": 6,
+            "wordF1": 0.947136563876652
+          },
+          "compound": {
+            "rows": 12,
+            "tp": 118,
+            "pred": 127,
+            "gold": 127,
+            "oovCorrect": 5,
+            "oovTotal": 8,
+            "wordF1": 0.9291338582677166
+          }
+        }
+      },
+      "partialHeld": {
+        "rows": 48,
+        "long80plus": 17,
+        "positions": 2137,
+        "excluded": 56,
+        "tp": 691,
+        "pred": 715,
+        "gold": 700,
+        "boundaryF1": 0.976678445229682
+      },
+      "strictAndPartialStable": {
+        "rows": 124,
+        "long80plus": 28,
+        "positions": 4576,
+        "excluded": 56,
+        "tp": 1486,
+        "pred": 1545,
+        "gold": 1514,
+        "boundaryF1": 0.9715593331153972
+      }
+    },
+    "T100-rANS": {
+      "unanimousHeld": {
+        "overall": {
+          "rows": 76,
+          "tp": 861,
+          "pred": 973,
+          "gold": 947,
+          "oovCorrect": 17,
+          "oovTotal": 43,
+          "wordF1": 0.896875
+        },
+        "bySource": {
+          "orthography": {
+            "rows": 17,
+            "tp": 159,
+            "pred": 176,
+            "gold": 175,
+            "oovCorrect": 3,
+            "oovTotal": 9,
+            "wordF1": 0.905982905982906
+          },
+          "long": {
+            "rows": 5,
+            "tp": 129,
+            "pred": 144,
+            "gold": 141,
+            "oovCorrect": 0,
+            "oovTotal": 3,
+            "wordF1": 0.9052631578947369
+          },
+          "mixed": {
+            "rows": 12,
+            "tp": 151,
+            "pred": 170,
+            "gold": 163,
+            "oovCorrect": 2,
+            "oovTotal": 3,
+            "wordF1": 0.9069069069069069
+          },
+          "names": {
+            "rows": 12,
+            "tp": 98,
+            "pred": 124,
+            "gold": 115,
+            "oovCorrect": 3,
+            "oovTotal": 14,
+            "wordF1": 0.8200836820083682
+          },
+          "chat": {
+            "rows": 18,
+            "tp": 214,
+            "pred": 233,
+            "gold": 226,
+            "oovCorrect": 3,
+            "oovTotal": 6,
+            "wordF1": 0.9324618736383442
+          },
+          "compound": {
+            "rows": 12,
+            "tp": 110,
+            "pred": 126,
+            "gold": 127,
+            "oovCorrect": 6,
+            "oovTotal": 8,
+            "wordF1": 0.8695652173913043
+          }
+        }
+      },
+      "partialHeld": {
+        "rows": 48,
+        "long80plus": 17,
+        "positions": 2137,
+        "excluded": 56,
+        "tp": 684,
+        "pred": 721,
+        "gold": 700,
+        "boundaryF1": 0.9627023223082336
+      },
+      "strictAndPartialStable": {
+        "rows": 124,
+        "long80plus": 28,
+        "positions": 4576,
+        "excluded": 56,
+        "tp": 1477,
+        "pred": 1562,
+        "gold": 1514,
+        "boundaryF1": 0.9603381014304291
+      }
+    }
+  }
+}

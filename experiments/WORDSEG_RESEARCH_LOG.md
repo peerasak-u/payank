@@ -130,6 +130,12 @@ All official scores are frozen JS predictions across 40,073 texts / seven sets. 
 
 - [T96 lossless rANS pack](wordseg-t96-rans-pack/): 41,442 B76.7379%, 63,381 B78.1171%, 139,080 B79.0364%, 230,528 B80.2304%; all byte SHA and 100/100 predictions exact. More compression, one-time decode up to12ms; same packed RAM.
 
+- [T92 targeted original contrasts](wordseg-t92-contrast-coverage/): 720 raw /190 families, 1871 blind reviews; 403 train, 84 fit,76 held strict; 97 separate partial diagnostics. S313 new stable types in403 rows (vs T88 176 in1100), improved shape/mixed breadth. 
+- [T93 strict clean v9](wordseg-t93-contrast-growth/): 8222 train,250481 legal supervised positions, zero final raw overlap.
+- [T94 exact-zero compact](wordseg-t94-contrast-distill/): 45,949 B76.5502 / **95,101 B78.6738** /291,710 B78.9265. Best clean95KB new; old tiny and291 retained.
+- [T97 localized uncertainty](wordseg-t97-localized-uncertainty/): two post-blind localization experts, 2/29 stable enough, no model training.
+- [T100 lossless new compact champion](wordseg-t100-compact-champion/): **76,702 B78.6738**, exact weight SHA and prediction parity, 17.90 ms/100 warmed.
+
 ## Current direction
 Payank's structure should provide **probabilistic** priors rather than hard rules or mandatory etymology classes: native Thai-like syllable structure, Indic consonant sequences and silent/implicit vowel marks, Khmer-like weak presyllables and clusters, modern transliteration and adapted codas, plus mixed/unknown forms. Royal register is context, not one etymology. Common cues can cross word boundaries (45.3% of Pali-compatible grapheme-pair occurrences in one held diagnostic). A span-level type estimate should combine contextual evidence and phonology, with no forced origin label.
 

@@ -1,0 +1,12 @@
+{
+  "scope": "Pilot: prior strict T92 train-only uncertainty quarantine reviewed by two independent post-blind localization reviewers. Union of all reviewer disagreements and both localized regions, omit both criteria, no majority label. Require >=85% legal stable per task. Prior v9 unchanged.",
+  "rows": 29,
+  "accepted": 2,
+  "quarantined": 27,
+  "reason": {
+    "localized mask budget": 26,
+    "no legal positions masked": 1
+  },
+  "supervisedShort": 136,
+  "supervisedLong": 136
+}

@@ -1,0 +1,12 @@
+{
+  "scope": "Strict v9: preserve v8 control; add T92 orthographic, compound, mixed, chat and long contextual contrast train families. No old weak labels.",
+  "rows": 8222,
+  "by_source": {
+    "T90-clean-v8": 7819,
+    "T92-contrast": 403
+  },
+  "chars": 411725,
+  "shortMasked": 1686,
+  "longMasked": 2550,
+  "quarantined": {}
+}

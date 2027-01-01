@@ -1,0 +1,2 @@
+# T100 lossless smaller T94 95KB champion
+Static four-symbol rANS storage converts 95,101 B to 76,702 B full package, unchanged weight SHA and tokenization (100/100 exact). Inherited official Word F1 78.6738%; no new score tuning. Dedicated CPU warm 100 sentences 17.90 ms vs17.31 raw; cold first tokenize16.26 vs9.72 ms, one-time standalone decode median3.49 ms. RAM after decode unchanged. No Pages release.

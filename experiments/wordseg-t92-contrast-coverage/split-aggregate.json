@@ -1,0 +1,33 @@
+{
+  "scope": "Six independent original raw generators; freeze family split before annotation. Exact normalized and Jaccard 5gram >=.82 across prior corpora and different new families removed; within-family meaningful contrast permitted. No official examples used to construct data.",
+  "rows": 720,
+  "families": 190,
+  "partitions": {
+    "held": 144,
+    "train": 432,
+    "fit": 144
+  },
+  "long80plus": {
+    "held": 36,
+    "train": 104,
+    "fit": 36
+  },
+  "by_source": {
+    "long": 120,
+    "names": 120,
+    "mixed": 120,
+    "orthography": 120,
+    "compound": 120,
+    "chat": 120
+  },
+  "groups": [
+    120,
+    120,
+    120,
+    120,
+    120,
+    120
+  ],
+  "dropped": 0,
+  "rawMapSha256": "cbb24c7b2a3c7e2ef8d963afdffc7251aeaaa7a59f71a04ae60b45b8255c946b"
+}

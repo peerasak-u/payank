@@ -1,0 +1,15 @@
+{
+  "scope": "Dedicated CPU0 warm 100 sentences 3 fresh runs, 7 repeats; first tokenize includes decode; byte SHA identical and 100 predictions exact.",
+  "models": {
+    "raw": {
+      "wall": 17.309630000000027,
+      "cpu": 17.332,
+      "firstTokenMs": 9.723275999999998
+    },
+    "compressed": {
+      "wall": 17.90086299999996,
+      "cpu": 17.91,
+      "firstTokenMs": 16.26442800000001
+    }
+  }
+}

@@ -1,0 +1,2956 @@
+{
+  "scope": "Own train only, stable = no criterion-specific masked UTF-16 boundary at either endpoint or inside token; pair/triple stable only if every participating lexical token stable. Lexical types include tokens with alphanumeric character; punctuation excluded; within-run contexts do not cross whitespace or punctuation; AcrossWhitespace allows crossing whitespace only. Shapes are coarse Thai consonant class, vowel position, tone/diacritic, Latin/digit categories; types are Unicode exact, no normalization.",
+  "rows": {
+    "v8": 7819,
+    "t92": 403,
+    "v8Unique": 7819,
+    "t92Unique": 403,
+    "exactOverlap": 0,
+    "whitespaceNormalizedOverlap": 0,
+    "normalizedChar5gramJaccardNearDuplicateT92Rows": {
+      "0.5": 0,
+      "0.7": 0,
+      "0.8": 0,
+      "0.9": 0
+    },
+    "nearDuplicateMethod": "Maximum cross-set normalized character 5-gram Jaccard, exact indexed scan for >=0.5; no paraphrase claims."
+  },
+  "short": {
+    "v8": {
+      "lengths": {
+        "count": 79754,
+        "mean": 4.703,
+        "median": 4.0,
+        "p90": 8,
+        "max": 42,
+        "bins": {
+          "7-10": 13897,
+          "2-3": 33337,
+          "4-6": 29055,
+          "1": 749,
+          "11+": 2716
+        }
+      },
+      "stableLengths": {
+        "count": 77758,
+        "mean": 4.657,
+        "median": 4.0,
+        "p90": 8,
+        "max": 42,
+        "bins": {
+          "7-10": 13457,
+          "2-3": 32793,
+          "4-6": 28362,
+          "1": 732,
+          "11+": 2414
+        }
+      },
+      "tokenOccurrences": 79754,
+      "maskedPotentialTokenOccurrences": 1996,
+      "tokenKindOccurrences": {
+        "thai": 77114,
+        "numeric": 1880,
+        "latin": 564,
+        "latin+numeric": 161,
+        "other": 11,
+        "mixedThaiLatinNumeric": 24
+      },
+      "stableTokenKindOccurrences": {
+        "thai": 75133,
+        "numeric": 1868,
+        "latin": 564,
+        "latin+numeric": 159,
+        "other": 11,
+        "mixedThaiLatinNumeric": 23
+      },
+      "rowsWithKind": {
+        "thai": 7819,
+        "numeric": 1416,
+        "latin": 454,
+        "latin+numeric": 153,
+        "other": 8,
+        "mixedThaiLatinNumeric": 20
+      }
+    },
+    "t92": {
+      "lengths": {
+        "count": 5912,
+        "mean": 4.154,
+        "median": 4.0,
+        "p90": 7,
+        "max": 35,
+        "bins": {
+          "7-10": 696,
+          "2-3": 2827,
+          "4-6": 2280,
+          "11+": 79,
+          "1": 30
+        }
+      },
+      "stableLengths": {
+        "count": 5680,
+        "mean": 4.123,
+        "median": 4.0,
+        "p90": 7,
+        "max": 35,
+        "bins": {
+          "7-10": 644,
+          "2-3": 2742,
+          "4-6": 2190,
+          "11+": 74,
+          "1": 30
+        }
+      },
+      "tokenOccurrences": 5912,
+      "maskedPotentialTokenOccurrences": 232,
+      "tokenKindOccurrences": {
+        "thai": 5785,
+        "numeric": 48,
+        "latin": 59,
+        "latin+numeric": 19,
+        "mixedThaiLatinNumeric": 1
+      },
+      "stableTokenKindOccurrences": {
+        "thai": 5553,
+        "numeric": 48,
+        "latin": 59,
+        "latin+numeric": 19,
+        "mixedThaiLatinNumeric": 1
+      },
+      "rowsWithKind": {
+        "thai": 403,
+        "numeric": 39,
+        "latin": 39,
+        "latin+numeric": 18,
+        "mixedThaiLatinNumeric": 1
+      }
+    },
+    "types": {
+      "token": {
+        "v8Potential": 12037,
+        "v8Stable": 11679,
+        "t92Potential": 1582,
+        "t92Stable": 1502,
+        "potentialNew": 347,
+        "stableNewVsStable": 315,
+        "stableNewVsAllPotential": 313,
+        "potentialOverlap": 1235,
+        "stableOverlap": 1187
+      },
+      "pair": {
+        "v8Potential": 39019,
+        "v8Stable": 37492,
+        "t92Potential": 4504,
+        "t92Stable": 4192,
+        "potentialNew": 3014,
+        "stableNewVsStable": 2775,
+        "stableNewVsAllPotential": 2765,
+        "potentialOverlap": 1490,
+        "stableOverlap": 1417
+      },
+      "triple": {
+        "v8Potential": 45345,
+        "v8Stable": 42911,
+        "t92Potential": 4463,
+        "t92Stable": 4047,
+        "potentialNew": 4220,
+        "stableNewVsStable": 3818,
+        "stableNewVsAllPotential": 3813,
+        "potentialOverlap": 243,
+        "stableOverlap": 229
+      },
+      "shape": {
+        "v8Potential": 7852,
+        "v8Stable": 7562,
+        "t92Potential": 962,
+        "t92Stable": 895,
+        "potentialNew": 174,
+        "stableNewVsStable": 150,
+        "stableNewVsAllPotential": 149,
+        "potentialOverlap": 788,
+        "stableOverlap": 745
+      },
+      "thaiShape": {
+        "v8Potential": 7642,
+        "v8Stable": 7355,
+        "t92Potential": 914,
+        "t92Stable": 847,
+        "potentialNew": 156,
+        "stableNewVsStable": 132,
+        "stableNewVsAllPotential": 131,
+        "potentialOverlap": 758,
+        "stableOverlap": 715
+      },
+      "pairAcrossWhitespace": {
+        "v8Potential": 46134,
+        "v8Stable": 44327,
+        "t92Potential": 4877,
+        "t92Stable": 4556,
+        "potentialNew": 3349,
+        "stableNewVsStable": 3105,
+        "stableNewVsAllPotential": 3093,
+        "potentialOverlap": 1528,
+        "stableOverlap": 1451
+      },
+      "tripleAcrossWhitespace": {
+        "v8Potential": 56149,
+        "v8Stable": 52983,
+        "t92Potential": 5053,
+        "t92Stable": 4601,
+        "potentialNew": 4800,
+        "stableNewVsStable": 4363,
+        "stableNewVsAllPotential": 4358,
+        "potentialOverlap": 253,
+        "stableOverlap": 238
+      }
+    }
+  },
+  "long": {
+    "v8": {
+      "lengths": {
+        "count": 75836,
+        "mean": 4.946,
+        "median": 4.0,
+        "p90": 9,
+        "max": 56,
+        "bins": {
+          "7-10": 12315,
+          "2-3": 31985,
+          "4-6": 26465,
+          "11+": 4324,
+          "1": 747
+        }
+      },
+      "stableLengths": {
+        "count": 72275,
+        "mean": 4.854,
+        "median": 4,
+        "p90": 8,
+        "max": 56,
+        "bins": {
+          "7-10": 11390,
+          "2-3": 31163,
+          "4-6": 25218,
+          "11+": 3776,
+          "1": 728
+        }
+      },
+      "tokenOccurrences": 75836,
+      "maskedPotentialTokenOccurrences": 3561,
+      "tokenKindOccurrences": {
+        "thai": 73197,
+        "numeric": 1877,
+        "latin": 560,
+        "latin+numeric": 161,
+        "mixedThaiLatinNumeric": 30,
+        "other": 11
+      },
+      "stableTokenKindOccurrences": {
+        "thai": 69658,
+        "numeric": 1864,
+        "latin": 556,
+        "latin+numeric": 158,
+        "mixedThaiLatinNumeric": 28,
+        "other": 11
+      },
+      "rowsWithKind": {
+        "thai": 7819,
+        "numeric": 1413,
+        "latin": 451,
+        "latin+numeric": 153,
+        "mixedThaiLatinNumeric": 26,
+        "other": 8
+      }
+    },
+    "t92": {
+      "lengths": {
+        "count": 5792,
+        "mean": 4.24,
+        "median": 4.0,
+        "p90": 7,
+        "max": 35,
+        "bins": {
+          "7-10": 687,
+          "2-3": 2769,
+          "4-6": 2177,
+          "11+": 129,
+          "1": 30
+        }
+      },
+      "stableLengths": {
+        "count": 5541,
+        "mean": 4.203,
+        "median": 4,
+        "p90": 7,
+        "max": 35,
+        "bins": {
+          "7-10": 629,
+          "2-3": 2683,
+          "4-6": 2078,
+          "11+": 121,
+          "1": 30
+        }
+      },
+      "tokenOccurrences": 5792,
+      "maskedPotentialTokenOccurrences": 251,
+      "tokenKindOccurrences": {
+        "thai": 5665,
+        "numeric": 48,
+        "latin": 59,
+        "latin+numeric": 19,
+        "mixedThaiLatinNumeric": 1
+      },
+      "stableTokenKindOccurrences": {
+        "thai": 5414,
+        "numeric": 48,
+        "latin": 59,
+        "latin+numeric": 19,
+        "mixedThaiLatinNumeric": 1
+      },
+      "rowsWithKind": {
+        "thai": 403,
+        "numeric": 39,
+        "latin": 39,
+        "latin+numeric": 18,
+        "mixedThaiLatinNumeric": 1
+      }
+    },
+    "types": {
+      "token": {
+        "v8Potential": 12980,
+        "v8Stable": 12092,
+        "t92Potential": 1609,
+        "t92Stable": 1522,
+        "potentialNew": 414,
+        "stableNewVsStable": 376,
+        "stableNewVsAllPotential": 370,
+        "potentialOverlap": 1195,
+        "stableOverlap": 1146
+      },
+      "pair": {
+        "v8Potential": 37432,
+        "v8Stable": 34669,
+        "t92Potential": 4407,
+        "t92Stable": 4075,
+        "potentialNew": 2978,
+        "stableNewVsStable": 2733,
+        "stableNewVsAllPotential": 2715,
+        "potentialOverlap": 1429,
+        "stableOverlap": 1342
+      },
+      "triple": {
+        "v8Potential": 42776,
+        "v8Stable": 38973,
+        "t92Potential": 4349,
+        "t92Stable": 3906,
+        "potentialNew": 4117,
+        "stableNewVsStable": 3691,
+        "stableNewVsAllPotential": 3684,
+        "potentialOverlap": 232,
+        "stableOverlap": 215
+      },
+      "shape": {
+        "v8Potential": 9088,
+        "v8Stable": 8368,
+        "t92Potential": 1003,
+        "t92Stable": 928,
+        "potentialNew": 246,
+        "stableNewVsStable": 216,
+        "stableNewVsAllPotential": 211,
+        "potentialOverlap": 757,
+        "stableOverlap": 712
+      },
+      "thaiShape": {
+        "v8Potential": 8871,
+        "v8Stable": 8155,
+        "t92Potential": 955,
+        "t92Stable": 880,
+        "potentialNew": 228,
+        "stableNewVsStable": 198,
+        "stableNewVsAllPotential": 193,
+        "potentialOverlap": 727,
+        "stableOverlap": 682
+      },
+      "pairAcrossWhitespace": {
+        "v8Potential": 44617,
+        "v8Stable": 41369,
+        "t92Potential": 4781,
+        "t92Stable": 4438,
+        "potentialNew": 3317,
+        "stableNewVsStable": 3065,
+        "stableNewVsAllPotential": 3045,
+        "potentialOverlap": 1464,
+        "stableOverlap": 1373
+      },
+      "tripleAcrossWhitespace": {
+        "v8Potential": 53300,
+        "v8Stable": 48286,
+        "t92Potential": 4938,
+        "t92Stable": 4457,
+        "potentialNew": 4698,
+        "stableNewVsStable": 4235,
+        "stableNewVsAllPotential": 4228,
+        "potentialOverlap": 240,
+        "stableOverlap": 222
+      }
+    }
+  },
+  "masks": {
+    "v8": {
+      "S_rows": 870,
+      "L_rows": 1342,
+      "S_positions": 1527,
+      "L_positions": 2373
+    },
+    "t92": {
+      "S_rows": 106,
+      "L_rows": 106,
+      "S_positions": 159,
+      "L_positions": 177
+    }
+  },
+  "cohortCoverage": {
+    "category": {
+      "person-thai": {
+        "rows": 18,
+        "masks": {
+          "S_rows": 0,
+          "L_rows": 1,
+          "S_positions": 0,
+          "L_positions": 1
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 12,
+          "newStableShapesVsStable": 9,
+          "kindOccurrences": {
+            "thai": 172
+          },
+          "lengths": {
+            "count": 172,
+            "mean": 4.349,
+            "median": 4.0,
+            "p90": 8,
+            "max": 11,
+            "bins": {
+              "7-10": 28,
+              "2-3": 81,
+              "4-6": 62,
+              "11+": 1
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 11,
+          "newStableShapesVsStable": 10,
+          "kindOccurrences": {
+            "thai": 169
+          },
+          "lengths": {
+            "count": 169,
+            "mean": 4.355,
+            "median": 4,
+            "p90": 9,
+            "max": 11,
+            "bins": {
+              "7-10": 26,
+              "2-3": 81,
+              "4-6": 60,
+              "11+": 2
+            }
+          }
+        }
+      },
+      "long-prose": {
+        "rows": 65,
+        "masks": {
+          "S_rows": 33,
+          "L_rows": 32,
+          "S_positions": 59,
+          "L_positions": 77
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 53,
+          "newStableShapesVsStable": 39,
+          "kindOccurrences": {
+            "thai": 1774
+          },
+          "lengths": {
+            "count": 1774,
+            "mean": 4.328,
+            "median": 4.0,
+            "p90": 7,
+            "max": 15,
+            "bins": {
+              "7-10": 247,
+              "2-3": 805,
+              "4-6": 694,
+              "11+": 27,
+              "1": 1
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 79,
+          "newStableShapesVsStable": 68,
+          "kindOccurrences": {
+            "thai": 1702
+          },
+          "lengths": {
+            "count": 1702,
+            "mean": 4.445,
+            "median": 4.0,
+            "p90": 7,
+            "max": 16,
+            "bins": {
+              "7-10": 241,
+              "2-3": 775,
+              "4-6": 638,
+              "11+": 47,
+              "1": 1
+            }
+          }
+        }
+      },
+      "mixed_thai_structured": {
+        "rows": 68,
+        "masks": {
+          "S_rows": 16,
+          "L_rows": 17,
+          "S_positions": 21,
+          "L_positions": 25
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 122,
+          "newStableShapesVsStable": 21,
+          "kindOccurrences": {
+            "thai": 903,
+            "numeric": 43,
+            "latin": 57,
+            "latin+numeric": 19,
+            "mixedThaiLatinNumeric": 1
+          },
+          "lengths": {
+            "count": 1023,
+            "mean": 4.179,
+            "median": 4,
+            "p90": 7,
+            "max": 35,
+            "bins": {
+              "7-10": 104,
+              "2-3": 468,
+              "4-6": 417,
+              "11+": 17,
+              "1": 17
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 131,
+          "newStableShapesVsStable": 30,
+          "kindOccurrences": {
+            "thai": 882,
+            "numeric": 43,
+            "latin": 57,
+            "latin+numeric": 19,
+            "mixedThaiLatinNumeric": 1
+          },
+          "lengths": {
+            "count": 1002,
+            "mean": 4.234,
+            "median": 4.0,
+            "p90": 7,
+            "max": 35,
+            "bins": {
+              "7-10": 107,
+              "2-3": 460,
+              "4-6": 396,
+              "11+": 22,
+              "1": 17
+            }
+          }
+        }
+      },
+      "related_productive": {
+        "rows": 16,
+        "masks": {
+          "S_rows": 3,
+          "L_rows": 3,
+          "S_positions": 3,
+          "L_positions": 3
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 14,
+          "newStableShapesVsStable": 8,
+          "kindOccurrences": {
+            "thai": 161
+          },
+          "lengths": {
+            "count": 161,
+            "mean": 4.081,
+            "median": 3,
+            "p90": 7,
+            "max": 16,
+            "bins": {
+              "4-6": 63,
+              "2-3": 81,
+              "7-10": 13,
+              "11+": 4
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 16,
+          "newStableShapesVsStable": 10,
+          "kindOccurrences": {
+            "thai": 158
+          },
+          "lengths": {
+            "count": 158,
+            "mean": 4.158,
+            "median": 4.0,
+            "p90": 7,
+            "max": 16,
+            "bins": {
+              "4-6": 62,
+              "2-3": 78,
+              "7-10": 14,
+              "11+": 4
+            }
+          }
+        }
+      },
+      "org-thai": {
+        "rows": 7,
+        "masks": {
+          "S_rows": 2,
+          "L_rows": 2,
+          "S_positions": 3,
+          "L_positions": 3
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 4,
+          "newStableShapesVsStable": 3,
+          "kindOccurrences": {
+            "thai": 58
+          },
+          "lengths": {
+            "count": 58,
+            "mean": 4.638,
+            "median": 4.0,
+            "p90": 8,
+            "max": 10,
+            "bins": {
+              "2-3": 24,
+              "4-6": 20,
+              "7-10": 14
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 6,
+          "newStableShapesVsStable": 5,
+          "kindOccurrences": {
+            "thai": 56
+          },
+          "lengths": {
+            "count": 56,
+            "mean": 4.804,
+            "median": 4.0,
+            "p90": 8,
+            "max": 15,
+            "bins": {
+              "2-3": 23,
+              "4-6": 19,
+              "7-10": 13,
+              "11+": 1
+            }
+          }
+        }
+      },
+      "orthography-leading_cluster": {
+        "rows": 4,
+        "masks": {
+          "S_rows": 0,
+          "L_rows": 0,
+          "S_positions": 0,
+          "L_positions": 0
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 4,
+          "newStableShapesVsStable": 1,
+          "kindOccurrences": {
+            "thai": 44
+          },
+          "lengths": {
+            "count": 44,
+            "mean": 3.682,
+            "median": 3.5,
+            "p90": 5,
+            "max": 8,
+            "bins": {
+              "4-6": 18,
+              "2-3": 22,
+              "7-10": 4
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 4,
+          "newStableShapesVsStable": 1,
+          "kindOccurrences": {
+            "thai": 44
+          },
+          "lengths": {
+            "count": 44,
+            "mean": 3.682,
+            "median": 3.5,
+            "p90": 5,
+            "max": 8,
+            "bins": {
+              "4-6": 18,
+              "2-3": 22,
+              "7-10": 4
+            }
+          }
+        }
+      },
+      "place-thai": {
+        "rows": 20,
+        "masks": {
+          "S_rows": 4,
+          "L_rows": 3,
+          "S_positions": 4,
+          "L_positions": 3
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 13,
+          "newStableShapesVsStable": 8,
+          "kindOccurrences": {
+            "thai": 169
+          },
+          "lengths": {
+            "count": 169,
+            "mean": 4.408,
+            "median": 4,
+            "p90": 8,
+            "max": 16,
+            "bins": {
+              "2-3": 78,
+              "7-10": 30,
+              "4-6": 57,
+              "11+": 4
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 15,
+          "newStableShapesVsStable": 10,
+          "kindOccurrences": {
+            "thai": 164
+          },
+          "lengths": {
+            "count": 164,
+            "mean": 4.591,
+            "median": 4.0,
+            "p90": 8,
+            "max": 18,
+            "bins": {
+              "2-3": 78,
+              "7-10": 25,
+              "4-6": 52,
+              "11+": 9
+            }
+          }
+        }
+      },
+      "predicate_location": {
+        "rows": 6,
+        "masks": {
+          "S_rows": 3,
+          "L_rows": 3,
+          "S_positions": 5,
+          "L_positions": 5
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 3,
+          "newStableShapesVsStable": 0,
+          "kindOccurrences": {
+            "thai": 55
+          },
+          "lengths": {
+            "count": 55,
+            "mean": 3.909,
+            "median": 3,
+            "p90": 6,
+            "max": 11,
+            "bins": {
+              "4-6": 21,
+              "2-3": 29,
+              "11+": 1,
+              "7-10": 4
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 3,
+          "newStableShapesVsStable": 0,
+          "kindOccurrences": {
+            "thai": 55
+          },
+          "lengths": {
+            "count": 55,
+            "mean": 3.909,
+            "median": 3,
+            "p90": 6,
+            "max": 11,
+            "bins": {
+              "4-6": 21,
+              "2-3": 29,
+              "11+": 1,
+              "7-10": 4
+            }
+          }
+        }
+      },
+      "lexicalized": {
+        "rows": 24,
+        "masks": {
+          "S_rows": 5,
+          "L_rows": 5,
+          "S_positions": 5,
+          "L_positions": 5
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 11,
+          "newStableShapesVsStable": 5,
+          "kindOccurrences": {
+            "thai": 224
+          },
+          "lengths": {
+            "count": 224,
+            "mean": 4.406,
+            "median": 4.0,
+            "p90": 7,
+            "max": 13,
+            "bins": {
+              "7-10": 35,
+              "4-6": 90,
+              "2-3": 96,
+              "11+": 3
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 14,
+          "newStableShapesVsStable": 8,
+          "kindOccurrences": {
+            "thai": 222
+          },
+          "lengths": {
+            "count": 222,
+            "mean": 4.446,
+            "median": 4.0,
+            "p90": 7,
+            "max": 21,
+            "bins": {
+              "7-10": 33,
+              "4-6": 89,
+              "2-3": 96,
+              "11+": 4
+            }
+          }
+        }
+      },
+      "orthography-native_short": {
+        "rows": 7,
+        "masks": {
+          "S_rows": 2,
+          "L_rows": 2,
+          "S_positions": 3,
+          "L_positions": 2
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 2,
+          "newStableShapesVsStable": 1,
+          "kindOccurrences": {
+            "thai": 66
+          },
+          "lengths": {
+            "count": 66,
+            "mean": 4.303,
+            "median": 4.0,
+            "p90": 7,
+            "max": 9,
+            "bins": {
+              "7-10": 11,
+              "2-3": 27,
+              "4-6": 28
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 3,
+          "newStableShapesVsStable": 2,
+          "kindOccurrences": {
+            "thai": 66
+          },
+          "lengths": {
+            "count": 66,
+            "mean": 4.424,
+            "median": 4.0,
+            "p90": 7,
+            "max": 15,
+            "bins": {
+              "7-10": 10,
+              "2-3": 27,
+              "4-6": 28,
+              "11+": 1
+            }
+          }
+        }
+      },
+      "colloquial-chat": {
+        "rows": 70,
+        "masks": {
+          "S_rows": 17,
+          "L_rows": 17,
+          "S_positions": 26,
+          "L_positions": 26
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 24,
+          "newStableShapesVsStable": 10,
+          "kindOccurrences": {
+            "thai": 957,
+            "numeric": 5,
+            "latin": 2
+          },
+          "lengths": {
+            "count": 964,
+            "mean": 3.437,
+            "median": 3.0,
+            "p90": 5,
+            "max": 9,
+            "bins": {
+              "2-3": 589,
+              "4-6": 326,
+              "7-10": 37,
+              "1": 12
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 27,
+          "newStableShapesVsStable": 11,
+          "kindOccurrences": {
+            "thai": 953,
+            "numeric": 5,
+            "latin": 2
+          },
+          "lengths": {
+            "count": 960,
+            "mean": 3.455,
+            "median": 3.0,
+            "p90": 5,
+            "max": 11,
+            "bins": {
+              "2-3": 586,
+              "4-6": 322,
+              "7-10": 39,
+              "1": 12,
+              "11+": 1
+            }
+          }
+        }
+      },
+      "idiom": {
+        "rows": 7,
+        "masks": {
+          "S_rows": 0,
+          "L_rows": 1,
+          "S_positions": 0,
+          "L_positions": 1
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 6,
+          "newStableShapesVsStable": 5,
+          "kindOccurrences": {
+            "thai": 77
+          },
+          "lengths": {
+            "count": 77,
+            "mean": 4.065,
+            "median": 4,
+            "p90": 6,
+            "max": 9,
+            "bins": {
+              "2-3": 36,
+              "4-6": 33,
+              "7-10": 8
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 6,
+          "newStableShapesVsStable": 5,
+          "kindOccurrences": {
+            "thai": 75
+          },
+          "lengths": {
+            "count": 75,
+            "mean": 4.08,
+            "median": 4,
+            "p90": 6,
+            "max": 9,
+            "bins": {
+              "2-3": 35,
+              "4-6": 32,
+              "7-10": 8
+            }
+          }
+        }
+      },
+      "foreign-place": {
+        "rows": 8,
+        "masks": {
+          "S_rows": 3,
+          "L_rows": 2,
+          "S_positions": 5,
+          "L_positions": 3
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 4,
+          "newStableShapesVsStable": 4,
+          "kindOccurrences": {
+            "thai": 68
+          },
+          "lengths": {
+            "count": 68,
+            "mean": 4.721,
+            "median": 4.0,
+            "p90": 9,
+            "max": 11,
+            "bins": {
+              "11+": 5,
+              "4-6": 22,
+              "2-3": 30,
+              "7-10": 11
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 7,
+          "newStableShapesVsStable": 7,
+          "kindOccurrences": {
+            "thai": 67
+          },
+          "lengths": {
+            "count": 67,
+            "mean": 5.045,
+            "median": 4,
+            "p90": 9,
+            "max": 25,
+            "bins": {
+              "11+": 6,
+              "4-6": 21,
+              "2-3": 30,
+              "7-10": 10
+            }
+          }
+        }
+      },
+      "orthography-implicit_vowel": {
+        "rows": 15,
+        "masks": {
+          "S_rows": 5,
+          "L_rows": 5,
+          "S_positions": 6,
+          "L_positions": 7
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 5,
+          "newStableShapesVsStable": 1,
+          "kindOccurrences": {
+            "thai": 151
+          },
+          "lengths": {
+            "count": 151,
+            "mean": 3.874,
+            "median": 4,
+            "p90": 7,
+            "max": 12,
+            "bins": {
+              "2-3": 73,
+              "4-6": 62,
+              "7-10": 15,
+              "11+": 1
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 8,
+          "newStableShapesVsStable": 4,
+          "kindOccurrences": {
+            "thai": 147
+          },
+          "lengths": {
+            "count": 147,
+            "mean": 3.946,
+            "median": 4,
+            "p90": 7,
+            "max": 12,
+            "bins": {
+              "2-3": 69,
+              "4-6": 62,
+              "7-10": 13,
+              "11+": 3
+            }
+          }
+        }
+      },
+      "orthography-khmerlike_cluster": {
+        "rows": 13,
+        "masks": {
+          "S_rows": 4,
+          "L_rows": 2,
+          "S_positions": 7,
+          "L_positions": 2
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 12,
+          "newStableShapesVsStable": 5,
+          "kindOccurrences": {
+            "thai": 125
+          },
+          "lengths": {
+            "count": 125,
+            "mean": 4.408,
+            "median": 4,
+            "p90": 7,
+            "max": 13,
+            "bins": {
+              "4-6": 54,
+              "2-3": 52,
+              "7-10": 16,
+              "11+": 3
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 15,
+          "newStableShapesVsStable": 9,
+          "kindOccurrences": {
+            "thai": 123
+          },
+          "lengths": {
+            "count": 123,
+            "mean": 4.683,
+            "median": 4,
+            "p90": 7,
+            "max": 16,
+            "bins": {
+              "7-10": 15,
+              "4-6": 50,
+              "2-3": 51,
+              "11+": 7
+            }
+          }
+        }
+      },
+      "orthography-transliteration": {
+        "rows": 12,
+        "masks": {
+          "S_rows": 3,
+          "L_rows": 3,
+          "S_positions": 4,
+          "L_positions": 4
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 5,
+          "newStableShapesVsStable": 2,
+          "kindOccurrences": {
+            "thai": 126
+          },
+          "lengths": {
+            "count": 126,
+            "mean": 3.778,
+            "median": 3.0,
+            "p90": 6,
+            "max": 9,
+            "bins": {
+              "2-3": 66,
+              "4-6": 50,
+              "7-10": 10
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 6,
+          "newStableShapesVsStable": 3,
+          "kindOccurrences": {
+            "thai": 121
+          },
+          "lengths": {
+            "count": 121,
+            "mean": 3.917,
+            "median": 3,
+            "p90": 6,
+            "max": 14,
+            "bins": {
+              "2-3": 63,
+              "4-6": 46,
+              "7-10": 10,
+              "11+": 2
+            }
+          }
+        }
+      },
+      "orthography-unusual_coda": {
+        "rows": 12,
+        "masks": {
+          "S_rows": 2,
+          "L_rows": 2,
+          "S_positions": 3,
+          "L_positions": 3
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 8,
+          "newStableShapesVsStable": 1,
+          "kindOccurrences": {
+            "thai": 121
+          },
+          "lengths": {
+            "count": 121,
+            "mean": 4.05,
+            "median": 4,
+            "p90": 7,
+            "max": 11,
+            "bins": {
+              "7-10": 13,
+              "2-3": 57,
+              "4-6": 50,
+              "11+": 1
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 9,
+          "newStableShapesVsStable": 3,
+          "kindOccurrences": {
+            "thai": 118
+          },
+          "lengths": {
+            "count": 118,
+            "mean": 4.153,
+            "median": 4.0,
+            "p90": 7,
+            "max": 16,
+            "bins": {
+              "7-10": 15,
+              "2-3": 55,
+              "4-6": 47,
+              "11+": 1
+            }
+          }
+        }
+      },
+      "free_modifier": {
+        "rows": 4,
+        "masks": {
+          "S_rows": 0,
+          "L_rows": 0,
+          "S_positions": 0,
+          "L_positions": 0
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 1,
+          "newStableShapesVsStable": 1,
+          "kindOccurrences": {
+            "thai": 48
+          },
+          "lengths": {
+            "count": 48,
+            "mean": 3.646,
+            "median": 3.0,
+            "p90": 5,
+            "max": 9,
+            "bins": {
+              "2-3": 27,
+              "4-6": 17,
+              "7-10": 4
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 1,
+          "newStableShapesVsStable": 1,
+          "kindOccurrences": {
+            "thai": 48
+          },
+          "lengths": {
+            "count": 48,
+            "mean": 3.646,
+            "median": 3.0,
+            "p90": 5,
+            "max": 9,
+            "bins": {
+              "2-3": 27,
+              "4-6": 17,
+              "7-10": 4
+            }
+          }
+        }
+      },
+      "foreign-person": {
+        "rows": 8,
+        "masks": {
+          "S_rows": 0,
+          "L_rows": 2,
+          "S_positions": 0,
+          "L_positions": 2
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 6,
+          "newStableShapesVsStable": 5,
+          "kindOccurrences": {
+            "thai": 82
+          },
+          "lengths": {
+            "count": 82,
+            "mean": 4.646,
+            "median": 4.0,
+            "p90": 9,
+            "max": 10,
+            "bins": {
+              "2-3": 29,
+              "7-10": 15,
+              "4-6": 38
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 6,
+          "newStableShapesVsStable": 5,
+          "kindOccurrences": {
+            "thai": 76
+          },
+          "lengths": {
+            "count": 76,
+            "mean": 4.711,
+            "median": 4.0,
+            "p90": 9,
+            "max": 11,
+            "bins": {
+              "2-3": 27,
+              "7-10": 13,
+              "4-6": 35,
+              "11+": 1
+            }
+          }
+        }
+      },
+      "orthography-indic_style": {
+        "rows": 4,
+        "masks": {
+          "S_rows": 2,
+          "L_rows": 2,
+          "S_positions": 3,
+          "L_positions": 3
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 1,
+          "newStableShapesVsStable": 0,
+          "kindOccurrences": {
+            "thai": 34
+          },
+          "lengths": {
+            "count": 34,
+            "mean": 4.647,
+            "median": 4.0,
+            "p90": 6,
+            "max": 9,
+            "bins": {
+              "2-3": 7,
+              "4-6": 23,
+              "7-10": 4
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 2,
+          "newStableShapesVsStable": 2,
+          "kindOccurrences": {
+            "thai": 32
+          },
+          "lengths": {
+            "count": 32,
+            "mean": 4.938,
+            "median": 4.0,
+            "p90": 7,
+            "max": 13,
+            "bins": {
+              "2-3": 7,
+              "4-6": 20,
+              "7-10": 4,
+              "11+": 1
+            }
+          }
+        }
+      },
+      "foreign-org": {
+        "rows": 8,
+        "masks": {
+          "S_rows": 1,
+          "L_rows": 1,
+          "S_positions": 1,
+          "L_positions": 1
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 4,
+          "newStableShapesVsStable": 2,
+          "kindOccurrences": {
+            "thai": 69
+          },
+          "lengths": {
+            "count": 69,
+            "mean": 5.203,
+            "median": 4,
+            "p90": 10,
+            "max": 13,
+            "bins": {
+              "7-10": 11,
+              "2-3": 29,
+              "11+": 7,
+              "4-6": 22
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 7,
+          "newStableShapesVsStable": 5,
+          "kindOccurrences": {
+            "thai": 67
+          },
+          "lengths": {
+            "count": 67,
+            "mean": 5.358,
+            "median": 4,
+            "p90": 11,
+            "max": 13,
+            "bins": {
+              "7-10": 11,
+              "2-3": 28,
+              "11+": 8,
+              "4-6": 20
+            }
+          }
+        }
+      },
+      "predicate_object": {
+        "rows": 5,
+        "masks": {
+          "S_rows": 1,
+          "L_rows": 1,
+          "S_positions": 1,
+          "L_positions": 1
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 7,
+          "newStableShapesVsStable": 3,
+          "kindOccurrences": {
+            "thai": 55
+          },
+          "lengths": {
+            "count": 55,
+            "mean": 3.691,
+            "median": 3,
+            "p90": 5,
+            "max": 9,
+            "bins": {
+              "2-3": 34,
+              "7-10": 4,
+              "4-6": 17
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 7,
+          "newStableShapesVsStable": 3,
+          "kindOccurrences": {
+            "thai": 55
+          },
+          "lengths": {
+            "count": 55,
+            "mean": 3.691,
+            "median": 3,
+            "p90": 5,
+            "max": 9,
+            "bins": {
+              "2-3": 34,
+              "7-10": 4,
+              "4-6": 17
+            }
+          }
+        }
+      }
+    },
+    "source": {
+      "names": {
+        "rows": 69,
+        "masks": {
+          "S_rows": 10,
+          "L_rows": 11,
+          "S_positions": 13,
+          "L_positions": 13
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 43,
+          "newStableShapesVsStable": 31,
+          "kindOccurrences": {
+            "thai": 618
+          },
+          "lengths": {
+            "count": 618,
+            "mean": 4.568,
+            "median": 4.0,
+            "p90": 9,
+            "max": 16,
+            "bins": {
+              "7-10": 109,
+              "2-3": 271,
+              "4-6": 221,
+              "11+": 17
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 52,
+          "newStableShapesVsStable": 42,
+          "kindOccurrences": {
+            "thai": 599
+          },
+          "lengths": {
+            "count": 599,
+            "mean": 4.696,
+            "median": 4,
+            "p90": 9,
+            "max": 25,
+            "bins": {
+              "7-10": 98,
+              "2-3": 267,
+              "4-6": 207,
+              "11+": 27
+            }
+          }
+        }
+      },
+      "long": {
+        "rows": 65,
+        "masks": {
+          "S_rows": 33,
+          "L_rows": 32,
+          "S_positions": 59,
+          "L_positions": 77
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 53,
+          "newStableShapesVsStable": 39,
+          "kindOccurrences": {
+            "thai": 1774
+          },
+          "lengths": {
+            "count": 1774,
+            "mean": 4.328,
+            "median": 4.0,
+            "p90": 7,
+            "max": 15,
+            "bins": {
+              "7-10": 247,
+              "2-3": 805,
+              "4-6": 694,
+              "11+": 27,
+              "1": 1
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 79,
+          "newStableShapesVsStable": 68,
+          "kindOccurrences": {
+            "thai": 1702
+          },
+          "lengths": {
+            "count": 1702,
+            "mean": 4.445,
+            "median": 4.0,
+            "p90": 7,
+            "max": 16,
+            "bins": {
+              "7-10": 241,
+              "2-3": 775,
+              "4-6": 638,
+              "11+": 47,
+              "1": 1
+            }
+          }
+        }
+      },
+      "mixed": {
+        "rows": 68,
+        "masks": {
+          "S_rows": 16,
+          "L_rows": 17,
+          "S_positions": 21,
+          "L_positions": 25
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 122,
+          "newStableShapesVsStable": 21,
+          "kindOccurrences": {
+            "thai": 903,
+            "numeric": 43,
+            "latin": 57,
+            "latin+numeric": 19,
+            "mixedThaiLatinNumeric": 1
+          },
+          "lengths": {
+            "count": 1023,
+            "mean": 4.179,
+            "median": 4,
+            "p90": 7,
+            "max": 35,
+            "bins": {
+              "7-10": 104,
+              "2-3": 468,
+              "4-6": 417,
+              "11+": 17,
+              "1": 17
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 131,
+          "newStableShapesVsStable": 30,
+          "kindOccurrences": {
+            "thai": 882,
+            "numeric": 43,
+            "latin": 57,
+            "latin+numeric": 19,
+            "mixedThaiLatinNumeric": 1
+          },
+          "lengths": {
+            "count": 1002,
+            "mean": 4.234,
+            "median": 4.0,
+            "p90": 7,
+            "max": 35,
+            "bins": {
+              "7-10": 107,
+              "2-3": 460,
+              "4-6": 396,
+              "11+": 22,
+              "1": 17
+            }
+          }
+        }
+      },
+      "compound": {
+        "rows": 64,
+        "masks": {
+          "S_rows": 12,
+          "L_rows": 13,
+          "S_positions": 14,
+          "L_positions": 15
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 43,
+          "newStableShapesVsStable": 23,
+          "kindOccurrences": {
+            "thai": 634
+          },
+          "lengths": {
+            "count": 634,
+            "mean": 4.142,
+            "median": 4.0,
+            "p90": 7,
+            "max": 16,
+            "bins": {
+              "4-6": 247,
+              "2-3": 305,
+              "7-10": 74,
+              "11+": 8
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 48,
+          "newStableShapesVsStable": 28,
+          "kindOccurrences": {
+            "thai": 627
+          },
+          "lengths": {
+            "count": 627,
+            "mean": 4.177,
+            "median": 4,
+            "p90": 7,
+            "max": 21,
+            "bins": {
+              "4-6": 244,
+              "2-3": 301,
+              "7-10": 73,
+              "11+": 9
+            }
+          }
+        }
+      },
+      "orthography": {
+        "rows": 67,
+        "masks": {
+          "S_rows": 18,
+          "L_rows": 16,
+          "S_positions": 26,
+          "L_positions": 21
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 37,
+          "newStableShapesVsStable": 11,
+          "kindOccurrences": {
+            "thai": 667
+          },
+          "lengths": {
+            "count": 667,
+            "mean": 4.057,
+            "median": 4,
+            "p90": 7,
+            "max": 13,
+            "bins": {
+              "4-6": 285,
+              "2-3": 304,
+              "7-10": 73,
+              "11+": 5
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 47,
+          "newStableShapesVsStable": 24,
+          "kindOccurrences": {
+            "thai": 651
+          },
+          "lengths": {
+            "count": 651,
+            "mean": 4.197,
+            "median": 4,
+            "p90": 7,
+            "max": 16,
+            "bins": {
+              "4-6": 271,
+              "2-3": 294,
+              "7-10": 71,
+              "11+": 15
+            }
+          }
+        }
+      },
+      "chat": {
+        "rows": 70,
+        "masks": {
+          "S_rows": 17,
+          "L_rows": 17,
+          "S_positions": 26,
+          "L_positions": 26
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 24,
+          "newStableShapesVsStable": 10,
+          "kindOccurrences": {
+            "thai": 957,
+            "numeric": 5,
+            "latin": 2
+          },
+          "lengths": {
+            "count": 964,
+            "mean": 3.437,
+            "median": 3.0,
+            "p90": 5,
+            "max": 9,
+            "bins": {
+              "2-3": 589,
+              "4-6": 326,
+              "7-10": 37,
+              "1": 12
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 27,
+          "newStableShapesVsStable": 11,
+          "kindOccurrences": {
+            "thai": 953,
+            "numeric": 5,
+            "latin": 2
+          },
+          "lengths": {
+            "count": 960,
+            "mean": 3.455,
+            "median": 3.0,
+            "p90": 5,
+            "max": 11,
+            "bins": {
+              "2-3": 586,
+              "4-6": 322,
+              "7-10": 39,
+              "1": 12,
+              "11+": 1
+            }
+          }
+        }
+      }
+    },
+    "domain": {
+      "person-thai": {
+        "rows": 18,
+        "masks": {
+          "S_rows": 0,
+          "L_rows": 1,
+          "S_positions": 0,
+          "L_positions": 1
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 12,
+          "newStableShapesVsStable": 9,
+          "kindOccurrences": {
+            "thai": 172
+          },
+          "lengths": {
+            "count": 172,
+            "mean": 4.349,
+            "median": 4.0,
+            "p90": 8,
+            "max": 11,
+            "bins": {
+              "7-10": 28,
+              "2-3": 81,
+              "4-6": 62,
+              "11+": 1
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 11,
+          "newStableShapesVsStable": 10,
+          "kindOccurrences": {
+            "thai": 169
+          },
+          "lengths": {
+            "count": 169,
+            "mean": 4.355,
+            "median": 4,
+            "p90": 9,
+            "max": 11,
+            "bins": {
+              "7-10": 26,
+              "2-3": 81,
+              "4-6": 60,
+              "11+": 2
+            }
+          }
+        }
+      },
+      "long-prose": {
+        "rows": 65,
+        "masks": {
+          "S_rows": 33,
+          "L_rows": 32,
+          "S_positions": 59,
+          "L_positions": 77
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 53,
+          "newStableShapesVsStable": 39,
+          "kindOccurrences": {
+            "thai": 1774
+          },
+          "lengths": {
+            "count": 1774,
+            "mean": 4.328,
+            "median": 4.0,
+            "p90": 7,
+            "max": 15,
+            "bins": {
+              "7-10": 247,
+              "2-3": 805,
+              "4-6": 694,
+              "11+": 27,
+              "1": 1
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 79,
+          "newStableShapesVsStable": 68,
+          "kindOccurrences": {
+            "thai": 1702
+          },
+          "lengths": {
+            "count": 1702,
+            "mean": 4.445,
+            "median": 4.0,
+            "p90": 7,
+            "max": 16,
+            "bins": {
+              "7-10": 241,
+              "2-3": 775,
+              "4-6": 638,
+              "11+": 47,
+              "1": 1
+            }
+          }
+        }
+      },
+      "mixed_thai_structured": {
+        "rows": 68,
+        "masks": {
+          "S_rows": 16,
+          "L_rows": 17,
+          "S_positions": 21,
+          "L_positions": 25
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 122,
+          "newStableShapesVsStable": 21,
+          "kindOccurrences": {
+            "thai": 903,
+            "numeric": 43,
+            "latin": 57,
+            "latin+numeric": 19,
+            "mixedThaiLatinNumeric": 1
+          },
+          "lengths": {
+            "count": 1023,
+            "mean": 4.179,
+            "median": 4,
+            "p90": 7,
+            "max": 35,
+            "bins": {
+              "7-10": 104,
+              "2-3": 468,
+              "4-6": 417,
+              "11+": 17,
+              "1": 17
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 131,
+          "newStableShapesVsStable": 30,
+          "kindOccurrences": {
+            "thai": 882,
+            "numeric": 43,
+            "latin": 57,
+            "latin+numeric": 19,
+            "mixedThaiLatinNumeric": 1
+          },
+          "lengths": {
+            "count": 1002,
+            "mean": 4.234,
+            "median": 4.0,
+            "p90": 7,
+            "max": 35,
+            "bins": {
+              "7-10": 107,
+              "2-3": 460,
+              "4-6": 396,
+              "11+": 22,
+              "1": 17
+            }
+          }
+        }
+      },
+      "related_productive": {
+        "rows": 16,
+        "masks": {
+          "S_rows": 3,
+          "L_rows": 3,
+          "S_positions": 3,
+          "L_positions": 3
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 14,
+          "newStableShapesVsStable": 8,
+          "kindOccurrences": {
+            "thai": 161
+          },
+          "lengths": {
+            "count": 161,
+            "mean": 4.081,
+            "median": 3,
+            "p90": 7,
+            "max": 16,
+            "bins": {
+              "4-6": 63,
+              "2-3": 81,
+              "7-10": 13,
+              "11+": 4
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 16,
+          "newStableShapesVsStable": 10,
+          "kindOccurrences": {
+            "thai": 158
+          },
+          "lengths": {
+            "count": 158,
+            "mean": 4.158,
+            "median": 4.0,
+            "p90": 7,
+            "max": 16,
+            "bins": {
+              "4-6": 62,
+              "2-3": 78,
+              "7-10": 14,
+              "11+": 4
+            }
+          }
+        }
+      },
+      "org-thai": {
+        "rows": 7,
+        "masks": {
+          "S_rows": 2,
+          "L_rows": 2,
+          "S_positions": 3,
+          "L_positions": 3
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 4,
+          "newStableShapesVsStable": 3,
+          "kindOccurrences": {
+            "thai": 58
+          },
+          "lengths": {
+            "count": 58,
+            "mean": 4.638,
+            "median": 4.0,
+            "p90": 8,
+            "max": 10,
+            "bins": {
+              "2-3": 24,
+              "4-6": 20,
+              "7-10": 14
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 6,
+          "newStableShapesVsStable": 5,
+          "kindOccurrences": {
+            "thai": 56
+          },
+          "lengths": {
+            "count": 56,
+            "mean": 4.804,
+            "median": 4.0,
+            "p90": 8,
+            "max": 15,
+            "bins": {
+              "2-3": 23,
+              "4-6": 19,
+              "7-10": 13,
+              "11+": 1
+            }
+          }
+        }
+      },
+      "orthography-leading_cluster": {
+        "rows": 4,
+        "masks": {
+          "S_rows": 0,
+          "L_rows": 0,
+          "S_positions": 0,
+          "L_positions": 0
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 4,
+          "newStableShapesVsStable": 1,
+          "kindOccurrences": {
+            "thai": 44
+          },
+          "lengths": {
+            "count": 44,
+            "mean": 3.682,
+            "median": 3.5,
+            "p90": 5,
+            "max": 8,
+            "bins": {
+              "4-6": 18,
+              "2-3": 22,
+              "7-10": 4
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 4,
+          "newStableShapesVsStable": 1,
+          "kindOccurrences": {
+            "thai": 44
+          },
+          "lengths": {
+            "count": 44,
+            "mean": 3.682,
+            "median": 3.5,
+            "p90": 5,
+            "max": 8,
+            "bins": {
+              "4-6": 18,
+              "2-3": 22,
+              "7-10": 4
+            }
+          }
+        }
+      },
+      "place-thai": {
+        "rows": 20,
+        "masks": {
+          "S_rows": 4,
+          "L_rows": 3,
+          "S_positions": 4,
+          "L_positions": 3
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 13,
+          "newStableShapesVsStable": 8,
+          "kindOccurrences": {
+            "thai": 169
+          },
+          "lengths": {
+            "count": 169,
+            "mean": 4.408,
+            "median": 4,
+            "p90": 8,
+            "max": 16,
+            "bins": {
+              "2-3": 78,
+              "7-10": 30,
+              "4-6": 57,
+              "11+": 4
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 15,
+          "newStableShapesVsStable": 10,
+          "kindOccurrences": {
+            "thai": 164
+          },
+          "lengths": {
+            "count": 164,
+            "mean": 4.591,
+            "median": 4.0,
+            "p90": 8,
+            "max": 18,
+            "bins": {
+              "2-3": 78,
+              "7-10": 25,
+              "4-6": 52,
+              "11+": 9
+            }
+          }
+        }
+      },
+      "predicate_location": {
+        "rows": 6,
+        "masks": {
+          "S_rows": 3,
+          "L_rows": 3,
+          "S_positions": 5,
+          "L_positions": 5
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 3,
+          "newStableShapesVsStable": 0,
+          "kindOccurrences": {
+            "thai": 55
+          },
+          "lengths": {
+            "count": 55,
+            "mean": 3.909,
+            "median": 3,
+            "p90": 6,
+            "max": 11,
+            "bins": {
+              "4-6": 21,
+              "2-3": 29,
+              "11+": 1,
+              "7-10": 4
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 3,
+          "newStableShapesVsStable": 0,
+          "kindOccurrences": {
+            "thai": 55
+          },
+          "lengths": {
+            "count": 55,
+            "mean": 3.909,
+            "median": 3,
+            "p90": 6,
+            "max": 11,
+            "bins": {
+              "4-6": 21,
+              "2-3": 29,
+              "11+": 1,
+              "7-10": 4
+            }
+          }
+        }
+      },
+      "lexicalized": {
+        "rows": 24,
+        "masks": {
+          "S_rows": 5,
+          "L_rows": 5,
+          "S_positions": 5,
+          "L_positions": 5
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 11,
+          "newStableShapesVsStable": 5,
+          "kindOccurrences": {
+            "thai": 224
+          },
+          "lengths": {
+            "count": 224,
+            "mean": 4.406,
+            "median": 4.0,
+            "p90": 7,
+            "max": 13,
+            "bins": {
+              "7-10": 35,
+              "4-6": 90,
+              "2-3": 96,
+              "11+": 3
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 14,
+          "newStableShapesVsStable": 8,
+          "kindOccurrences": {
+            "thai": 222
+          },
+          "lengths": {
+            "count": 222,
+            "mean": 4.446,
+            "median": 4.0,
+            "p90": 7,
+            "max": 21,
+            "bins": {
+              "7-10": 33,
+              "4-6": 89,
+              "2-3": 96,
+              "11+": 4
+            }
+          }
+        }
+      },
+      "orthography-native_short": {
+        "rows": 7,
+        "masks": {
+          "S_rows": 2,
+          "L_rows": 2,
+          "S_positions": 3,
+          "L_positions": 2
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 2,
+          "newStableShapesVsStable": 1,
+          "kindOccurrences": {
+            "thai": 66
+          },
+          "lengths": {
+            "count": 66,
+            "mean": 4.303,
+            "median": 4.0,
+            "p90": 7,
+            "max": 9,
+            "bins": {
+              "7-10": 11,
+              "2-3": 27,
+              "4-6": 28
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 3,
+          "newStableShapesVsStable": 2,
+          "kindOccurrences": {
+            "thai": 66
+          },
+          "lengths": {
+            "count": 66,
+            "mean": 4.424,
+            "median": 4.0,
+            "p90": 7,
+            "max": 15,
+            "bins": {
+              "7-10": 10,
+              "2-3": 27,
+              "4-6": 28,
+              "11+": 1
+            }
+          }
+        }
+      },
+      "colloquial-chat": {
+        "rows": 70,
+        "masks": {
+          "S_rows": 17,
+          "L_rows": 17,
+          "S_positions": 26,
+          "L_positions": 26
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 24,
+          "newStableShapesVsStable": 10,
+          "kindOccurrences": {
+            "thai": 957,
+            "numeric": 5,
+            "latin": 2
+          },
+          "lengths": {
+            "count": 964,
+            "mean": 3.437,
+            "median": 3.0,
+            "p90": 5,
+            "max": 9,
+            "bins": {
+              "2-3": 589,
+              "4-6": 326,
+              "7-10": 37,
+              "1": 12
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 27,
+          "newStableShapesVsStable": 11,
+          "kindOccurrences": {
+            "thai": 953,
+            "numeric": 5,
+            "latin": 2
+          },
+          "lengths": {
+            "count": 960,
+            "mean": 3.455,
+            "median": 3.0,
+            "p90": 5,
+            "max": 11,
+            "bins": {
+              "2-3": 586,
+              "4-6": 322,
+              "7-10": 39,
+              "1": 12,
+              "11+": 1
+            }
+          }
+        }
+      },
+      "idiom": {
+        "rows": 7,
+        "masks": {
+          "S_rows": 0,
+          "L_rows": 1,
+          "S_positions": 0,
+          "L_positions": 1
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 6,
+          "newStableShapesVsStable": 5,
+          "kindOccurrences": {
+            "thai": 77
+          },
+          "lengths": {
+            "count": 77,
+            "mean": 4.065,
+            "median": 4,
+            "p90": 6,
+            "max": 9,
+            "bins": {
+              "2-3": 36,
+              "4-6": 33,
+              "7-10": 8
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 6,
+          "newStableShapesVsStable": 5,
+          "kindOccurrences": {
+            "thai": 75
+          },
+          "lengths": {
+            "count": 75,
+            "mean": 4.08,
+            "median": 4,
+            "p90": 6,
+            "max": 9,
+            "bins": {
+              "2-3": 35,
+              "4-6": 32,
+              "7-10": 8
+            }
+          }
+        }
+      },
+      "foreign-place": {
+        "rows": 8,
+        "masks": {
+          "S_rows": 3,
+          "L_rows": 2,
+          "S_positions": 5,
+          "L_positions": 3
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 4,
+          "newStableShapesVsStable": 4,
+          "kindOccurrences": {
+            "thai": 68
+          },
+          "lengths": {
+            "count": 68,
+            "mean": 4.721,
+            "median": 4.0,
+            "p90": 9,
+            "max": 11,
+            "bins": {
+              "11+": 5,
+              "4-6": 22,
+              "2-3": 30,
+              "7-10": 11
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 7,
+          "newStableShapesVsStable": 7,
+          "kindOccurrences": {
+            "thai": 67
+          },
+          "lengths": {
+            "count": 67,
+            "mean": 5.045,
+            "median": 4,
+            "p90": 9,
+            "max": 25,
+            "bins": {
+              "11+": 6,
+              "4-6": 21,
+              "2-3": 30,
+              "7-10": 10
+            }
+          }
+        }
+      },
+      "orthography-implicit_vowel": {
+        "rows": 15,
+        "masks": {
+          "S_rows": 5,
+          "L_rows": 5,
+          "S_positions": 6,
+          "L_positions": 7
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 5,
+          "newStableShapesVsStable": 1,
+          "kindOccurrences": {
+            "thai": 151
+          },
+          "lengths": {
+            "count": 151,
+            "mean": 3.874,
+            "median": 4,
+            "p90": 7,
+            "max": 12,
+            "bins": {
+              "2-3": 73,
+              "4-6": 62,
+              "7-10": 15,
+              "11+": 1
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 8,
+          "newStableShapesVsStable": 4,
+          "kindOccurrences": {
+            "thai": 147
+          },
+          "lengths": {
+            "count": 147,
+            "mean": 3.946,
+            "median": 4,
+            "p90": 7,
+            "max": 12,
+            "bins": {
+              "2-3": 69,
+              "4-6": 62,
+              "7-10": 13,
+              "11+": 3
+            }
+          }
+        }
+      },
+      "orthography-khmerlike_cluster": {
+        "rows": 13,
+        "masks": {
+          "S_rows": 4,
+          "L_rows": 2,
+          "S_positions": 7,
+          "L_positions": 2
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 12,
+          "newStableShapesVsStable": 5,
+          "kindOccurrences": {
+            "thai": 125
+          },
+          "lengths": {
+            "count": 125,
+            "mean": 4.408,
+            "median": 4,
+            "p90": 7,
+            "max": 13,
+            "bins": {
+              "4-6": 54,
+              "2-3": 52,
+              "7-10": 16,
+              "11+": 3
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 15,
+          "newStableShapesVsStable": 9,
+          "kindOccurrences": {
+            "thai": 123
+          },
+          "lengths": {
+            "count": 123,
+            "mean": 4.683,
+            "median": 4,
+            "p90": 7,
+            "max": 16,
+            "bins": {
+              "7-10": 15,
+              "4-6": 50,
+              "2-3": 51,
+              "11+": 7
+            }
+          }
+        }
+      },
+      "orthography-transliteration": {
+        "rows": 12,
+        "masks": {
+          "S_rows": 3,
+          "L_rows": 3,
+          "S_positions": 4,
+          "L_positions": 4
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 5,
+          "newStableShapesVsStable": 2,
+          "kindOccurrences": {
+            "thai": 126
+          },
+          "lengths": {
+            "count": 126,
+            "mean": 3.778,
+            "median": 3.0,
+            "p90": 6,
+            "max": 9,
+            "bins": {
+              "2-3": 66,
+              "4-6": 50,
+              "7-10": 10
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 6,
+          "newStableShapesVsStable": 3,
+          "kindOccurrences": {
+            "thai": 121
+          },
+          "lengths": {
+            "count": 121,
+            "mean": 3.917,
+            "median": 3,
+            "p90": 6,
+            "max": 14,
+            "bins": {
+              "2-3": 63,
+              "4-6": 46,
+              "7-10": 10,
+              "11+": 2
+            }
+          }
+        }
+      },
+      "orthography-unusual_coda": {
+        "rows": 12,
+        "masks": {
+          "S_rows": 2,
+          "L_rows": 2,
+          "S_positions": 3,
+          "L_positions": 3
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 8,
+          "newStableShapesVsStable": 1,
+          "kindOccurrences": {
+            "thai": 121
+          },
+          "lengths": {
+            "count": 121,
+            "mean": 4.05,
+            "median": 4,
+            "p90": 7,
+            "max": 11,
+            "bins": {
+              "7-10": 13,
+              "2-3": 57,
+              "4-6": 50,
+              "11+": 1
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 9,
+          "newStableShapesVsStable": 3,
+          "kindOccurrences": {
+            "thai": 118
+          },
+          "lengths": {
+            "count": 118,
+            "mean": 4.153,
+            "median": 4.0,
+            "p90": 7,
+            "max": 16,
+            "bins": {
+              "7-10": 15,
+              "2-3": 55,
+              "4-6": 47,
+              "11+": 1
+            }
+          }
+        }
+      },
+      "free_modifier": {
+        "rows": 4,
+        "masks": {
+          "S_rows": 0,
+          "L_rows": 0,
+          "S_positions": 0,
+          "L_positions": 0
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 1,
+          "newStableShapesVsStable": 1,
+          "kindOccurrences": {
+            "thai": 48
+          },
+          "lengths": {
+            "count": 48,
+            "mean": 3.646,
+            "median": 3.0,
+            "p90": 5,
+            "max": 9,
+            "bins": {
+              "2-3": 27,
+              "4-6": 17,
+              "7-10": 4
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 1,
+          "newStableShapesVsStable": 1,
+          "kindOccurrences": {
+            "thai": 48
+          },
+          "lengths": {
+            "count": 48,
+            "mean": 3.646,
+            "median": 3.0,
+            "p90": 5,
+            "max": 9,
+            "bins": {
+              "2-3": 27,
+              "4-6": 17,
+              "7-10": 4
+            }
+          }
+        }
+      },
+      "foreign-person": {
+        "rows": 8,
+        "masks": {
+          "S_rows": 0,
+          "L_rows": 2,
+          "S_positions": 0,
+          "L_positions": 2
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 6,
+          "newStableShapesVsStable": 5,
+          "kindOccurrences": {
+            "thai": 82
+          },
+          "lengths": {
+            "count": 82,
+            "mean": 4.646,
+            "median": 4.0,
+            "p90": 9,
+            "max": 10,
+            "bins": {
+              "2-3": 29,
+              "7-10": 15,
+              "4-6": 38
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 6,
+          "newStableShapesVsStable": 5,
+          "kindOccurrences": {
+            "thai": 76
+          },
+          "lengths": {
+            "count": 76,
+            "mean": 4.711,
+            "median": 4.0,
+            "p90": 9,
+            "max": 11,
+            "bins": {
+              "2-3": 27,
+              "7-10": 13,
+              "4-6": 35,
+              "11+": 1
+            }
+          }
+        }
+      },
+      "orthography-indic_style": {
+        "rows": 4,
+        "masks": {
+          "S_rows": 2,
+          "L_rows": 2,
+          "S_positions": 3,
+          "L_positions": 3
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 1,
+          "newStableShapesVsStable": 0,
+          "kindOccurrences": {
+            "thai": 34
+          },
+          "lengths": {
+            "count": 34,
+            "mean": 4.647,
+            "median": 4.0,
+            "p90": 6,
+            "max": 9,
+            "bins": {
+              "2-3": 7,
+              "4-6": 23,
+              "7-10": 4
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 2,
+          "newStableShapesVsStable": 2,
+          "kindOccurrences": {
+            "thai": 32
+          },
+          "lengths": {
+            "count": 32,
+            "mean": 4.938,
+            "median": 4.0,
+            "p90": 7,
+            "max": 13,
+            "bins": {
+              "2-3": 7,
+              "4-6": 20,
+              "7-10": 4,
+              "11+": 1
+            }
+          }
+        }
+      },
+      "foreign-org": {
+        "rows": 8,
+        "masks": {
+          "S_rows": 1,
+          "L_rows": 1,
+          "S_positions": 1,
+          "L_positions": 1
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 4,
+          "newStableShapesVsStable": 2,
+          "kindOccurrences": {
+            "thai": 69
+          },
+          "lengths": {
+            "count": 69,
+            "mean": 5.203,
+            "median": 4,
+            "p90": 10,
+            "max": 13,
+            "bins": {
+              "7-10": 11,
+              "2-3": 29,
+              "11+": 7,
+              "4-6": 22
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 7,
+          "newStableShapesVsStable": 5,
+          "kindOccurrences": {
+            "thai": 67
+          },
+          "lengths": {
+            "count": 67,
+            "mean": 5.358,
+            "median": 4,
+            "p90": 11,
+            "max": 13,
+            "bins": {
+              "7-10": 11,
+              "2-3": 28,
+              "11+": 8,
+              "4-6": 20
+            }
+          }
+        }
+      },
+      "predicate_object": {
+        "rows": 5,
+        "masks": {
+          "S_rows": 1,
+          "L_rows": 1,
+          "S_positions": 1,
+          "L_positions": 1
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 7,
+          "newStableShapesVsStable": 3,
+          "kindOccurrences": {
+            "thai": 55
+          },
+          "lengths": {
+            "count": 55,
+            "mean": 3.691,
+            "median": 3,
+            "p90": 5,
+            "max": 9,
+            "bins": {
+              "2-3": 34,
+              "7-10": 4,
+              "4-6": 17
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 7,
+          "newStableShapesVsStable": 3,
+          "kindOccurrences": {
+            "thai": 55
+          },
+          "lengths": {
+            "count": 55,
+            "mean": 3.691,
+            "median": 3,
+            "p90": 5,
+            "max": 9,
+            "bins": {
+              "2-3": 34,
+              "7-10": 4,
+              "4-6": 17
+            }
+          }
+        }
+      }
+    },
+    "arm": {
+      "missing": {
+        "rows": 403,
+        "masks": {
+          "S_rows": 106,
+          "L_rows": 106,
+          "S_positions": 159,
+          "L_positions": 177
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 315,
+          "newStableShapesVsStable": 132,
+          "kindOccurrences": {
+            "thai": 5553,
+            "numeric": 48,
+            "latin": 59,
+            "latin+numeric": 19,
+            "mixedThaiLatinNumeric": 1
+          },
+          "lengths": {
+            "count": 5680,
+            "mean": 4.123,
+            "median": 4.0,
+            "p90": 7,
+            "max": 35,
+            "bins": {
+              "7-10": 644,
+              "2-3": 2742,
+              "4-6": 2190,
+              "11+": 74,
+              "1": 30
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 376,
+          "newStableShapesVsStable": 198,
+          "kindOccurrences": {
+            "thai": 5414,
+            "numeric": 48,
+            "latin": 59,
+            "latin+numeric": 19,
+            "mixedThaiLatinNumeric": 1
+          },
+          "lengths": {
+            "count": 5541,
+            "mean": 4.203,
+            "median": 4,
+            "p90": 7,
+            "max": 35,
+            "bins": {
+              "7-10": 629,
+              "2-3": 2683,
+              "4-6": 2078,
+              "11+": 121,
+              "1": 30
+            }
+          }
+        }
+      }
+    }
+  }
+}

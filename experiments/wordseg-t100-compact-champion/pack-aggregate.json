@@ -1,0 +1,23 @@
+{
+  "scope": "Exact lossless static four-symbol rANS, disk package only, decode once; after load the original 2-bit array and runtime are unchanged. No lexical dictionary or training.",
+  "models": {
+    "T94-95K": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 46120,
+      "rawPackageBytes": 95101,
+      "packedPackageBytes": 76702,
+      "weightSha256": "991d103ddac34912824c8dffe7df57f981a1e494bf52b5970abbfc639bb18193",
+      "source": "payank-t94-contrast-distill/final/clean-b18-mix-ep4",
+      "symbols": 262144,
+      "frequency": [
+        5,
+        1095,
+        2336,
+        660
+      ],
+      "decodeFirstMs": 6.694172999999992,
+      "decodeMedianMs": 3.4896169999999813,
+      "predictionParity100": true
+    }
+  }
+}

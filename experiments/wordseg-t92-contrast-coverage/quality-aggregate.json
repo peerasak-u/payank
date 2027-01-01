@@ -1,0 +1,137 @@
+{
+  "scope": "Strict nested annotation gate; evaluation requires three identical high labels, training masks all A/B/C disagreements without majority override; non-Thai disputed positions counted separately (only legal Thai positions trained); subjective uncertainty quarantined. AI agreement is not human gold; report acceptance to avoid obscuring evaluation selection bias.",
+  "stats": {
+    "bothLegal": 720,
+    "bothExact": 503,
+    "uncertainAB": 54,
+    "reject:evaluation not unanimous": 97,
+    "reject:review uncertainty": 60
+  },
+  "byPartition": {
+    "train": {
+      "rows": 403,
+      "long80plus": 95,
+      "partial": 114
+    },
+    "held": {
+      "rows": 76,
+      "long80plus": 11,
+      "partial": 0
+    },
+    "fit": {
+      "rows": 84,
+      "long80plus": 9,
+      "partial": 0
+    }
+  },
+  "acceptance": {
+    "held:long:long": {
+      "total": 24,
+      "accepted": 5
+    },
+    "train:names:short": {
+      "total": 72,
+      "accepted": 69
+    },
+    "train:long:long": {
+      "total": 72,
+      "accepted": 65
+    },
+    "train:mixed:short": {
+      "total": 63,
+      "accepted": 59
+    },
+    "fit:long:long": {
+      "total": 24,
+      "accepted": 7
+    },
+    "held:orthography:short": {
+      "total": 24,
+      "accepted": 17
+    },
+    "train:compound:short": {
+      "total": 72,
+      "accepted": 64
+    },
+    "held:chat:long": {
+      "total": 7,
+      "accepted": 4
+    },
+    "fit:names:short": {
+      "total": 24,
+      "accepted": 19
+    },
+    "train:orthography:short": {
+      "total": 72,
+      "accepted": 67
+    },
+    "fit:compound:short": {
+      "total": 24,
+      "accepted": 13
+    },
+    "fit:chat:short": {
+      "total": 16,
+      "accepted": 14
+    },
+    "held:names:short": {
+      "total": 24,
+      "accepted": 12
+    },
+    "held:compound:short": {
+      "total": 24,
+      "accepted": 12
+    },
+    "fit:orthography:short": {
+      "total": 24,
+      "accepted": 16
+    },
+    "held:mixed:short": {
+      "total": 19,
+      "accepted": 10
+    },
+    "train:chat:long": {
+      "total": 23,
+      "accepted": 21
+    },
+    "train:chat:short": {
+      "total": 49,
+      "accepted": 49
+    },
+    "held:chat:short": {
+      "total": 17,
+      "accepted": 14
+    },
+    "fit:mixed:short": {
+      "total": 20,
+      "accepted": 13
+    },
+    "fit:chat:long": {
+      "total": 8,
+      "accepted": 1
+    },
+    "train:mixed:long": {
+      "total": 9,
+      "accepted": 9
+    },
+    "held:mixed:long": {
+      "total": 5,
+      "accepted": 2
+    },
+    "fit:mixed:long": {
+      "total": 4,
+      "accepted": 1
+    }
+  },
+  "nonThaiDisputes": 0,
+  "accepted": 563,
+  "quarantined": 157,
+  "third": 431,
+  "partialDiagnostic": {
+    "rows": 97,
+    "fit": 49,
+    "held": 48,
+    "long80plus": 38,
+    "scope": "Separate stable-position boundary diagnostic only; never train or whole-sentence Word F1."
+  },
+  "sha256": "26038798ba2e4b2a167cf4e019034681bdc703c6612cdc4a63df0dc72a8d0822"
+}

@@ -1,0 +1,9 @@
+T92 vs v8 own train coverage audit
+
+403 independently annotated training rows, v8 7,819. No exact or whitespace-normalized raw matches; no normalized character 5-gram Jaccard >=0.5 cross-set matches (not a paraphrase/family guarantee). Source proportions: names 69, long 65, mixed 68, compound 64, orthography 67, chat 70.
+
+T92 is noticeably more vocabulary-/shape-diverse than T88 despite fewer passages: 313 new stable S lexical types and 370 L absent even from all v8 potential types, vs T88's 176/227 relative to v7. Coarse new stable Thai shape types 131/193 vs T88 103/151. New stable contiguous pairs 2,765/2,715 and triples 3,813/3,684, compared with T88 2,833/2,834 and 4,566/4,448: similar order of contextual coverage at 37% of the passages. Controlled targeted data is efficient for novelty but not comparable to natural provenance.
+
+Mixed-text coverage clearly improves: T92 has 39 rows with Latin tokens, 39 with numeric tokens, 18 with combined Latin/digit tokens and 1 Thai+mixed token row, versus T88 2 Latin, 45 numeric, no Latin+numeric. T92 includes multiple orthographic classes and proper names. Length is still an unfilled gap: stable S mean 4.123, L 4.203, both p90=7; only 74 S and 121 L stable tokens >=11 code points. Long prose source therefore does not by itself imply long lexical terms. T92 has 159 S masks and 177 L masks, each over 106 rows; these are separate criteria, not a union or a claim of ambiguity in all words.
+
+Next: prioritize source-diverse naturally occurring longer conventional technical/administrative terms and uncommon spelling families, long loanword/name combinations, and contexts in which the same longer spelling is lexicalized or productively combined. T92 addressed the lexical-shape and mixed identifier gaps much more strongly than T88, but long lexical coverage and natural domain diversity remain important. Novelty is not a performance or generalization claim.

@@ -1,0 +1,2 @@
+# T97 localized uncertainty pilot
+29 T92 train-only uncertainty-quarantined texts, two independent post-blind reviewers localize every ambiguous region (no winning segmentation). Union of exact spans and all observed disputes, mask both criteria; require ≥85% stable legal supervision. Only 2 rows pass (136 stable boundaries per criterion); 26 mask budget, 1 no legal mask. No model training on two recovered rows yet; prior v9 preserved. No raw/individual spans published.
