@@ -1,13 +1,13 @@
 import{groups}from'./examples.mjs';
 const $=id=>document.getElementById(id), max=12000;
 const models=new Map,loaders={t23:()=>import('./t23/browser-loader.mjs'),t25:()=>import('./t25/browser-loader.mjs'),t131:()=>import('./compact/browser-loader.mjs'),t171:()=>import('./compact/browser-loader.mjs')};
-const notes={t131:"T131 · ค่าเริ่มต้น · 42,587 B (Node) / 53,194 B (browser assets) · ไม่ใช้รายการตัวย่อคงที่",t171:"T171 · รุ่นเล็ก · 36,777 B (Node) / 47,384 B (browser assets) · ไม่ใช้รายการตัวย่อคงที่",t23:'T23 ใช้ตัวย่อที่กำหนดไว้ 30 รายการ ไม่ใช่ dictionary คำทั่วไป',t25:'T25 ไม่ใช้รายการตัวย่อคงที่ ใช้ classifier จากรูปสะกดแทน'};
+const notes={t131:'ขนาดเล็ก เหมาะกับการใช้งานทั่วไป',t171:'เล็กลงอีก เหมาะกับพื้นที่จำกัด',t23:'คะแนนทดสอบสูงสุด ขนาดใหญ่กว่า',t25:'ไม่ใช้รายการตัวย่อที่กำหนดไว้'};
 let model=null,version=0,timer,composition=false,output=[],lastInput=null,copyTimer;
 export async function getModel(id){if(!models.has(id)){const p=loaders[id]().then(m=>m.load(id)).catch(e=>{models.delete(id);throw e});models.set(id,p)}return models.get(id)}
 function status(message,kind=''){$('status').textContent=message;$('status').className='status '+kind}
 function setButtons(ready){for(const id of ['copy-pipe','copy-json'])$(id).disabled=!ready}
 function resetDetails(){$('detail').textContent='แตะคำเพื่อดูตำแหน่งในข้อความต้นฉบับ'}
-function render(){const text=$('input').value;$('chars').textContent=text.length.toLocaleString()+' UTF-16 units';
+function render(){const text=$('input').value;$('chars').textContent=text.length.toLocaleString()+' หน่วยอักขระ UTF-16';
  output=[];lastInput=null;setButtons(false);resetDetails();$('elapsed').textContent='—';$('counts').textContent='';
  if(text.length>max){$('tokens').textContent='ข้อความยาวเกิน 12,000 UTF-16 units กรุณาแบ่งเป็นช่วงสั้นลง (ข้อความต้นฉบับยังอยู่ครบ)';return}
  if(!model){$('tokens').textContent='กำลังเตรียมโมเดล…';return}
@@ -25,7 +25,7 @@ function render(){const text=$('input').value;$('chars').textContent=text.length
  }catch(e){status('Runtime error','error');$('tokens').textContent='ไม่สามารถตัดคำข้อความนี้ได้: '+String(e.message)}
 }
 function schedule(){clearTimeout(timer);if(!composition)timer=setTimeout(render,95)}
-async function switchModel(){const v=++version,id=$('model').value;model=null;setButtons(false);$('model-note').textContent=notes[id];$('speed-test').disabled=true;$('speed-result').textContent='ใช้ตัวอย่างที่เขียนขึ้นบนหน้านี้ ไม่ใช่ชุด 100 ประโยคด้านบน';status('กำลังโหลด '+id.toUpperCase()+'…');render();
+async function switchModel(){const v=++version,id=$('model').value;model=null;setButtons(false);$('model-note').textContent=notes[id];$('speed-test').disabled=true;$('speed-result').textContent='ทดสอบด้วย 100 ข้อความตัวอย่างบนเครื่องนี้';status('กำลังโหลด '+id.toUpperCase()+'…');render();
  try{const m=await getModel(id);if(v!==version)return;model=m;status('ประมวลผลบนเครื่อง','ready');$('speed-test').disabled=false;render()}
  catch(e){if(v!==version)return;status('โหลดโมเดลไม่สำเร็จ','error');$('tokens').textContent='ลองโหลดหน้าใหม่: '+e.message}
 }

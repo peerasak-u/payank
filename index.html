@@ -6,29 +6,29 @@
 <meta name="description" content="Payank WordSeg — Thai word segmentation using a grammar-first syllable encoder and tiny quantized sparse boundary models. ทดลองตัดคำไทยบนเครื่องคุณ">
 <meta name="theme-color" content="#f8f7f2">
 <title>Payank · พยางค์ — Thai Word Segmentation</title>
-<link rel="stylesheet" href="./wordseg/playground.css">
+<link rel="stylesheet" href="./wordseg/playground.css?v=marketing1">
 </head>
 <body>
-<header><nav class="wrap"><a class="brand" href="./">Payank <span>พยางค์</span></a><div class="nav-links"><a href="#playground">ทดลอง</a><a href="#architecture">วิธีทำงาน</a><a href="#benchmark">Benchmark</a><a href="https://github.com/peerasak-u/payank">GitHub ↗</a></div></nav></header>
+<header><nav class="wrap"><a class="brand" href="./">Payank <span>พยางค์</span></a><div class="nav-links"><a href="./syllables.html">แบ่งพยางค์</a><a href="https://github.com/peerasak-u/payank">GitHub ↗</a></div></nav></header>
 <main class="wrap">
-<section class="hero"><div class="eyebrow">THAI NLP / OPEN SOURCE / EXPERIMENTAL</div><h1>Thai word segmentation.<br><span>79.51% · 42.6 KB.</span></h1><p class="subtle">T131 · Word F1 / stored Node model package</p><p>Payank WordSeg ต่อจากระบบแบ่งพยางค์เดิมด้วยโมเดลขนาดเล็กที่เรียนรู้ขอบเขตคำจากรูปสะกดและบริบท ไม่ต้องใช้ dictionary คำไทยทั้งเล่ม และประมวลผลในเบราว์เซอร์ของคุณ</p><div class="hero-links"><a class="primary" href="#playground">ทดลองตัดคำ ↓</a><a href="./syllables.html">ตัวทดลองแบ่งพยางค์เดิม ↗</a></div></section>
-<div class="stats" aria-label="T131 compact model metrics">
- <div><strong>79.514%</strong><span>Word F1 · OpenThai</span></div>
- <div><strong>90.195%</strong><span>Boundary F1 · OpenThai</span></div>
- <div><strong>42,587 B</strong><span>T131 · stored Node package</span></div>
- <div><strong>53,194 B</strong><span>T131 · browser model assets</span></div>
-</div>
+<section class="hero hero-compact">
+ <div class="hero-copy"><div class="eyebrow">THAI WORD SEGMENTATION · OPEN SOURCE</div><h1>ตัดคำไทย <span>เบาและเป็นส่วนตัว</span></h1><p>แยกคำจากข้อความภาษาไทยด้วยโมเดลขนาดเล็ก ทำงานบนอุปกรณ์ของคุณ ไม่ส่งข้อความไปที่เซิร์ฟเวอร์</p></div>
+ <div class="trust"><div><strong>42.6 KB</strong><span>ขนาดโมเดล¹</span></div><div><strong>79.51%</strong><span>คะแนน Word F1²</span></div></div>
+</section>
 <section class="card" id="playground" aria-labelledby="playtitle">
- <div class="card-head"><div><div class="eyebrow">LIVE PLAYGROUND</div><h2 id="playtitle">ทดลองตัดคำ</h2></div><div class="status" id="status" role="status">กำลังโหลดโมเดล…</div></div>
- <div class="model-bar"><label for="model">Model</label><select id="model"><option value="t131" selected>T131 Universal — 79.514% · 42,587 B</option><option value="t171">T171 Compact — 79.485% · 36,777 B</option><option value="t23">T23 Multi-Expert — 80.68% (best)</option><option value="t25">T25 Strict — 80.63% (no fixed dict)</option></select><span id="model-note" class="subtle">T131 · ค่าเริ่มต้น · 42,587 B (Node) / 53,194 B (browser assets) · ไม่ใช้รายการตัวย่อคงที่</span></div>
+ <div class="card-head"><div><h2 id="playtitle">ลองตัดคำได้เลย</h2></div><div class="status" id="status" role="status">กำลังโหลดโมเดล…</div></div>
+ <div class="model-bar"><label for="model">Model</label><select id="model" aria-label="เลือกโมเดล"><option value="t131" selected>ทั่วไป · T131 (แนะนำ)</option><option value="t171">เล็กพิเศษ · T171</option><option value="t23">ความแม่นยำสูงสุด · T23</option><option value="t25">รุ่นไม่ใช้รายการตัวย่อ · T25</option></select><span id="model-note" class="subtle">ขนาดเล็ก เหมาะกับการใช้งานทั่วไป</span></div>
  <div class="grid">
-  <div class="pane"><div class="pane-top"><label for="input">INPUT · ข้อความ</label><button id="clear" type="button">ล้าง</button></div><textarea id="input" lang="th" spellcheck="false" placeholder="พิมพ์หรือวางข้อความภาษาไทย…">สามารถวางไว้ที่หน้าประตูได้เลยจ้า</textarea><div class="meta"><span id="chars"></span><span>ไม่เกิน 12,000 UTF-16 units</span></div></div>
-  <div class="pane"><div class="pane-top"><strong>OUTPUT · คำ</strong><span class="subtle" id="elapsed">—</span></div><div id="tokens" lang="th" aria-label="ผลการตัดคำ" aria-live="polite"></div><div class="meta" id="counts"></div><div class="detail" id="detail">แตะคำเพื่อดูตำแหน่งในข้อความต้นฉบับ</div></div>
+  <div class="pane"><div class="pane-top"><label for="input">ข้อความของคุณ</label><button id="clear" type="button">ล้าง</button></div><textarea id="input" lang="th" spellcheck="false" placeholder="พิมพ์หรือวางข้อความภาษาไทย…">สามารถวางไว้ที่หน้าประตูได้เลยจ้า</textarea><div class="meta"><span id="chars"></span><span>ไม่เกิน 12,000 หน่วยอักขระ UTF-16</span></div></div>
+  <div class="pane"><div class="pane-top"><strong>ผลการตัดคำ</strong><span class="subtle" id="elapsed">—</span></div><div id="tokens" lang="th" aria-label="ผลการตัดคำ" aria-live="polite"></div><div class="meta" id="counts"></div><div class="detail" id="detail">แตะคำเพื่อดูตำแหน่งในข้อความต้นฉบับ</div></div>
  </div>
- <div class="actions"><div class="copy-actions"><button id="copy-pipe" class="primary" type="button" disabled>Copy | tokens</button><button id="copy-json" type="button" disabled>Copy JSON</button><button id="copy-input" type="button">Copy input</button></div><span id="copy-status" role="status" class="subtle"></span></div>
- <div class="example-panel"><div class="pane-top"><div><h3>ตัวอย่าง <span id="example-count"></span></h3><p class="subtle">เลือกตัวอย่างเพื่อทดสอบทันที หรือคัดลอกทั้งกลุ่มไปใช้ที่อื่น</p></div></div><div class="example-controls"><label for="group" class="visually-hidden">ประเภทตัวอย่าง</label><select id="group"></select><button id="load-group" type="button">ใส่ทั้งกลุ่ม</button><button id="copy-group" type="button">Copy กลุ่ม</button><button id="copy-all" type="button">Copy ทั้งหมด</button></div><div class="examples" id="examples"></div><p class="subtle">ตัวอย่างเขียนขึ้นเพื่อทดลองทั่วไป ไม่ใช่ชุด benchmark และไม่ได้รับประกันว่าทุกตัวอย่างจะตัดถูก</p></div>
+ <div class="actions"><div class="copy-actions"><button id="copy-pipe" class="primary" type="button" disabled>คัดลอก |</button><button id="copy-json" type="button" disabled>คัดลอก JSON</button><button id="copy-input" type="button">คัดลอกข้อความ</button></div><span id="copy-status" role="status" class="subtle"></span></div>
+ <div class="browser-bench"><button id="speed-test" type="button">ทดสอบความเร็ว</button><span id="speed-result" role="status" class="subtle">ทดสอบด้วย 100 ข้อความตัวอย่างบนเครื่องนี้</span></div>
+ <div class="example-panel"><div class="pane-top"><div><h3>ตัวอย่าง <span id="example-count"></span></h3><p class="subtle">เลือกข้อความตัวอย่างแล้วลองได้ทันที</p></div></div><div class="example-controls"><label for="group" class="visually-hidden">ประเภทตัวอย่าง</label><select id="group"></select><button id="load-group" type="button">ใส่ทั้งกลุ่ม</button><button id="copy-group" type="button">คัดลอกกลุ่ม</button><button id="copy-all" type="button">คัดลอกทั้งหมด</button></div><div class="examples" id="examples"></div><p class="subtle">ตัวอย่างเพื่อทดลองทั่วไป ไม่ใช่ชุดทดสอบมาตรฐาน</p></div>
  <noscript>กรุณาเปิด JavaScript เพื่อทดลอง โปรแกรมไม่ส่งข้อความไปประมวลผลที่เซิร์ฟเวอร์</noscript>
 </section>
+<div class="footnotes subtle">¹ ขนาดแพ็กเกจ Node ของ T131 · ² คะแนน Word F1 บน OpenThai (ไม่ใช่อัตราความถูกต้องทั้งประโยค)</div>
+<details class="technical" id="technical"><summary>รายละเอียดโมเดล ผลทดสอบ และวิธีทำงาน <span>ข้อมูลสำหรับนักพัฒนา</span></summary>
 <section class="section" id="architecture">
  <div class="eyebrow">01 / ARCHITECTURE</div><h2>จากพยางค์สู่คำ</h2>
  <p class="intro">T131 และ T171 รุ่นขนาดเล็กใช้ grammar ของ Payank กับ sparse boundary classifier ที่ฝึกแบบ quantization-aware (QAT) เก็บน้ำหนัก 4 ระดับใน 2 บิต และบีบอัดแบบ lossless rANS ใช้ classifier รูปสะกดสำหรับตัวย่อ ไม่ใช้รายการคำหรือตัวย่อคงที่</p>
@@ -55,12 +55,13 @@
  <div class="bar-row"><span>LATTE-Lite (batch)</span><div class="bar-track"><i class="alt" style="width:84.08%"></i></div><b>162.39 ms</b></div>
  <div class="bar-row"><span>LATTE-Lite (serial)</span><div class="bar-track"><i class="alt" style="width:100%"></i></div><b>193.14 ms</b></div>
  <p><strong>~6.25×</strong> เร็วกว่า LATTE-Lite serial ในการทดสอบนี้ · <strong>~3,234</strong> ประโยค/วินาที · p95 ต่อประโยค ~0.53 ms. ไม่ใช่การรับประกันความเร็วบน Mac หรือโทรศัพท์ของคุณ</p>
- <div class="browser-bench"><button id="speed-test" type="button">ทดสอบความเร็วบนเครื่องนี้ (100 ประโยค)</button><span id="speed-result" role="status" class="subtle">ใช้ตัวอย่างที่เขียนขึ้นบนหน้านี้ ไม่ใช่ชุด 100 ประโยคด้านบน</span></div></div>
+ </div>
  <p class="subtle">ขนาดในตาราง Node คือ stored inference package รวม weights ไม่ใช่ขนาดเว็บหรือ network transfer. Browser adapter เปลี่ยนเฉพาะวิธีโหลดไฟล์ ไม่เปลี่ยน weights หรือการคำนวณ; ตรวจ <a href="./wordseg/compact/verification.json">T131/T171 browser parity กับรุ่นที่ freeze ครบ 40,073 ข้อต่อโมเดล</a> และ <a href="./wordseg/adapter-verification.json">ผลตรวจ T23/T25 รุ่นเดิม</a></p>
  <a href="https://github.com/peerasak-u/payank/blob/experiment/wordseg-clean-night/experiments/WORDSEG_RESEARCH_LOG.md">Research log และประวัติการทดลอง ↗</a> · <a href="https://github.com/peerasak-u/payank/blob/92baf6a81322f7da28483a209bd34e04b4988935/experiments/wordseg-t35-grammar-boundary-encoder/OFFICIAL_DIAGNOSTIC.md">ผล T35 ทั้ง 7 ชุด ↗</a>
 </section>
+</details>
 </main>
-<footer><div class="wrap foot"><span>Payank WordSeg · T131 / T171 / T23 / T25 · ไม่มี analytics หรือ remote inference</span><div><a href="./syllables.html">Syllable playground</a> · <a href="./legacy.html">Legacy 2015</a></div></div></footer>
-<script type="module" src="./wordseg/playground.mjs?v=t131-t171"></script>
+<footer><div class="wrap foot"><span>Payank · Open source · ประมวลผลบนเครื่องคุณ</span><div><a href="./syllables.html">Syllable playground</a> · <a href="./legacy.html">Legacy 2015</a></div></div></footer>
+<script type="module" src="./wordseg/playground.mjs?v=marketing1"></script>
 </body>
 </html>
