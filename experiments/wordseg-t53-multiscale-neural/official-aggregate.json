@@ -1,0 +1,108 @@
+{
+  "scope": "Own and external neural fit winners frozen before scoring; own arm is benchmark-excluded. The external teacher has documented official-near-duplicate lineage; these are transfer diagnostics, not strictly independent OpenThai results. Only nonbenchmark training rows received external labels; no official tuning.",
+  "baseline": {
+    "wordF1": 80.6304283654789,
+    "boundaryF1": 90.61688412051602,
+    "rawBytes": 1252981
+  },
+  "arms": {
+    "own-standalone": {
+      "wordF1": 74.51771863077472,
+      "boundaryF1": 87.27168231412558,
+      "rawBytes": 72362,
+      "sets": {
+        "tud": {
+          "rows": 363,
+          "wordF1": 76.00536193029491,
+          "boundaryF1": 89.31576440704873,
+          "predictionSha256": "43fa92efe3ceb716a371e35265b19e1e659481cfb9c2a6ae0724babad07f639b"
+        },
+        "pud": {
+          "rows": 1000,
+          "wordF1": 72.89593674894994,
+          "boundaryF1": 87.81700646444556,
+          "predictionSha256": "42b1ecec935a9ed46194f114b35d5e1a3a5f5e3c75584c3cfb3767e372871110"
+        },
+        "ws160": {
+          "rows": 160,
+          "wordF1": 75.05651846269781,
+          "boundaryF1": 85.57556139995954,
+          "predictionSha256": "42b9316d46cbdf9d5cf9c7258df2b8fa3f1796893b7837be6e55d7e1fd909ab9"
+        },
+        "bestdd": {
+          "rows": 13072,
+          "wordF1": 74.71691214278368,
+          "boundaryF1": 87.8275914522917,
+          "predictionSha256": "6aa35405129c5cd8dc016e23114204101d439cba5db328ac493804bc71fd66da"
+        },
+        "vistec": {
+          "rows": 10000,
+          "wordF1": 74.4383899766883,
+          "boundaryF1": 87.06671294389724,
+          "predictionSha256": "171972ad277bc035a160791f4bfed7589aa79a9803fa9f9571314ae071e5d18b"
+        },
+        "orchidndd": {
+          "rows": 1747,
+          "wordF1": 75.434439178515,
+          "boundaryF1": 86.39176386835332,
+          "predictionSha256": "6bd8d7cd71e9341b3844e20ec00e4a80a69fa7609d3116b6eadf420a86b84968"
+        },
+        "khm": {
+          "rows": 13731,
+          "wordF1": 73.07647197549345,
+          "boundaryF1": 86.90737566288297,
+          "predictionSha256": "abe6cb40bd6e5448e0d08c60e4e3c7d10137541d68f259f1bb020020e951efa0"
+        }
+      }
+    },
+    "external-standalone": {
+      "wordF1": 73.18452879467851,
+      "boundaryF1": 86.46156901240384,
+      "rawBytes": 72368,
+      "sets": {
+        "tud": {
+          "rows": 363,
+          "wordF1": 75.1231527093596,
+          "boundaryF1": 88.46591833414674,
+          "predictionSha256": "827578883a3f207e19ce0b92184387eea2ced614197e53081f6f9d2bf999de70"
+        },
+        "ws160": {
+          "rows": 160,
+          "wordF1": 73.02125038497074,
+          "boundaryF1": 84.58975426905457,
+          "predictionSha256": "97837554b84756b5a3034e5466a9a281dfb62936c8b8fc60d88d4aaa6bee3ec0"
+        },
+        "pud": {
+          "rows": 1000,
+          "wordF1": 73.16723675695664,
+          "boundaryF1": 87.85041671176535,
+          "predictionSha256": "39413e779543919ecf22acdd93a408defb784d9fe55fdff33c840eb04259f207"
+        },
+        "vistec": {
+          "rows": 10000,
+          "wordF1": 72.53792987560858,
+          "boundaryF1": 86.00424214566176,
+          "predictionSha256": "dfacd2cded951b1485369c8a00cea3bf35b28b9b17d39a42ca2f9d09800dd9a6"
+        },
+        "bestdd": {
+          "rows": 13072,
+          "wordF1": 73.05785474315631,
+          "boundaryF1": 86.93712522514991,
+          "predictionSha256": "4128635210289df92c18d3855daf596880613fd378c6f1d5436ed58b41d91169"
+        },
+        "orchidndd": {
+          "rows": 1747,
+          "wordF1": 74.79818822345244,
+          "boundaryF1": 86.0027561380319,
+          "predictionSha256": "2c887af436b0e3a2cdba13619581390390711e6945c4de146b8c56b08b215fe1"
+        },
+        "khm": {
+          "rows": 13731,
+          "wordF1": 70.58608886924524,
+          "boundaryF1": 85.38077026301664,
+          "predictionSha256": "778f50067cd210ef82dc30d0560cba724fde7ce39766f59ab876b5f1985c57e4"
+        }
+      }
+    }
+  }
+}

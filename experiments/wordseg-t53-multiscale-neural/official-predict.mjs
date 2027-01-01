@@ -1,0 +1,5 @@
+import fs from'node:fs';import crypto from'node:crypto';import path from'node:path';import{pathToFileURL}from'node:url';
+const root=process.env.PAYANK_WORKDIR||process.cwd(),here=path.dirname(new URL(import.meta.url).pathname),[id,name]=process.argv.slice(2),p=here+'/final/'+id,freeze=JSON.parse(fs.readFileSync(here+'/release-frozen.json')).arms.find(x=>x.id===id);
+const sha=b=>crypto.createHash('sha256').update(b).digest('hex');let size=0;for(const[f,h]of Object.entries(freeze.files)){const b=fs.readFileSync(p+'/'+f);if(sha(b)!==h)throw Error('freeze');size+=b.length}if(size!==freeze.rawBytes)throw Error('size');
+const dir=root+'/verification/benchmark',checks=JSON.parse(fs.readFileSync(dir+'/checksums.json')),raw=fs.readFileSync(dir+'/data/'+name+'.jsonl');if(sha(raw)!==checks[name+'.jsonl'])throw Error('benchmark pin');
+const{tokenize}=await import(pathToFileURL(p+'/node-loader.mjs'));for(const line of raw.toString().trim().split('\n')){const r=JSON.parse(line),tokens=tokenize(r.text);if(tokens.join('')!==r.text)throw Error('lossless');process.stdout.write(JSON.stringify({id:r.id,tokens})+'\n')}

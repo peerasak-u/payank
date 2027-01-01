@@ -1,0 +1,75 @@
+{
+  "scope": "Previously pinned reserve conversation 91 and fresh VOA 47, AI-reviewed labels; no training or fit selections. External teacher exposure on historical sources cannot be proven absent.",
+  "arms": {
+    "T48": {
+      "conversation": {
+        "rows": 91,
+        "wordF1": 0.9091988130563798,
+        "boundaryF1": 0.9618430525557955,
+        "exact": 50
+      },
+      "voa": {
+        "rows": 47,
+        "wordF1": 0.8359187240550578,
+        "boundaryF1": 0.9220246238030095,
+        "exact": 0
+      }
+    },
+    "T50-2-short": {
+      "conversation": {
+        "rows": 91,
+        "wordF1": 0.8992248062015504,
+        "boundaryF1": 0.9587255611875453,
+        "exact": 44
+      },
+      "voa": {
+        "rows": 47,
+        "wordF1": 0.8741870374523436,
+        "boundaryF1": 0.9420412779191405,
+        "exact": 0
+      }
+    },
+    "T50-3-source": {
+      "conversation": {
+        "rows": 91,
+        "wordF1": 0.9062686567164179,
+        "boundaryF1": 0.9615663524292966,
+        "exact": 48
+      },
+      "voa": {
+        "rows": 47,
+        "wordF1": 0.8806437192668752,
+        "boundaryF1": 0.9459459459459459,
+        "exact": 0
+      }
+    },
+    "T52-2-broad": {
+      "conversation": {
+        "rows": 91,
+        "wordF1": 0.9034564958283671,
+        "boundaryF1": 0.9609261939218524,
+        "exact": 46
+      },
+      "voa": {
+        "rows": 47,
+        "wordF1": 0.8714958510876878,
+        "boundaryF1": 0.9409103760248798,
+        "exact": 0
+      }
+    },
+    "T52-3-continuation": {
+      "conversation": {
+        "rows": 91,
+        "wordF1": 0.9082240762812872,
+        "boundaryF1": 0.9623733719247467,
+        "exact": 48
+      },
+      "voa": {
+        "rows": 47,
+        "wordF1": 0.8784085829235584,
+        "boundaryF1": 0.9453828828828829,
+        "exact": 0
+      }
+    }
+  }
+}

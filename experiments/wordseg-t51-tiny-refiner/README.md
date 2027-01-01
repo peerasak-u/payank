@@ -1,0 +1,2 @@
+# T51 — tiny learned residual
+Inspired by [SEFR stacking](https://aclanthology.org/2020.emnlp-main.315/) and [domain stacking](https://aclanthology.org/2021.findings-acl.86/). 49 local margin, syllable-geometry and character features. 16/32 hidden width, 2/4/8 epochs, with or without a training-only length task. For all 12 arms independent fit chose zero residual strength: no evidence of benefit. No official benchmark use and no promotion. The source is retained for reproduction with the private original feature data and `PAYANK_WORKDIR`, `T48_PACKAGE`.

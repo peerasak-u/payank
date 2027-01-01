@@ -1,0 +1,87 @@
+{
+  "scope": "Fixed legality masks; no weights or thresholds changed. Select fit only before held.",
+  "arms": [
+    {
+      "id": "control",
+      "macro": 0.8826637183773456,
+      "micro": 0.8780146801817547,
+      "exact": 94,
+      "invalid": 0,
+      "goldInvalid": 0,
+      "rows": 165,
+      "rawBytes": 291050,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "8c0e5a746e811c8ab58c5be017cfe84cb47be929e3624737c0b161363d2a1df3",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "f3ee9eed7f3b91bf819d60b8f7e669135a6f2f6ba17250677c47929443e54846",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4"
+      }
+    },
+    {
+      "id": "no-dependent-and-repetition",
+      "macro": 0.8821454993813858,
+      "micro": 0.8779293459251487,
+      "exact": 95,
+      "invalid": 0,
+      "goldInvalid": 0,
+      "rows": 165,
+      "rawBytes": 291089,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "8c0e5a746e811c8ab58c5be017cfe84cb47be929e3624737c0b161363d2a1df3",
+        "runtime.mjs": "e542777605a7065375237abc85cee585c69d57d4435507149bf7ffce0954dfcd",
+        "weights.bin": "f3ee9eed7f3b91bf819d60b8f7e669135a6f2f6ba17250677c47929443e54846",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4"
+      }
+    },
+    {
+      "id": "no-dependent-vowels",
+      "macro": 0.8826637183773456,
+      "micro": 0.8780146801817547,
+      "exact": 94,
+      "invalid": 0,
+      "goldInvalid": 0,
+      "rows": 165,
+      "rawBytes": 291086,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "8c0e5a746e811c8ab58c5be017cfe84cb47be929e3624737c0b161363d2a1df3",
+        "runtime.mjs": "e9dfa192b6b151797e2ab1bee71bfbc20c92d3cdfe784d953ce73b89a488d859",
+        "weights.bin": "f3ee9eed7f3b91bf819d60b8f7e669135a6f2f6ba17250677c47929443e54846",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4"
+      }
+    }
+  ],
+  "selected": "control"
+}

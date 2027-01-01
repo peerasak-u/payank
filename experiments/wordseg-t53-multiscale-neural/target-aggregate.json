@@ -1,0 +1,9 @@
+{
+  "hardPositions": 539709,
+  "pseudoPositions": 201677,
+  "trainHardRows": 14658,
+  "pseudoRowOffset": 40000,
+  "pseudoRows": 2724,
+  "teacherScale": 0.4894924461841583,
+  "scope": "T35 family-excluded hard subset plus audited T52 nonbenchmark raw text; both teacher streams aligned."
+}

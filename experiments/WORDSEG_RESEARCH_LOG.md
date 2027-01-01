@@ -73,6 +73,12 @@ All official scores are frozen JS predictions across 40,073 texts / seven sets. 
 - [T47 factorized hash backbone](wordseg-t47-factorized-hash/): 2×262,144 coefficients rather than 1,196,032 total, 231,449 B / 79.3162 / 19.972ms; no expert/router.
 - [T48 runtime trim](wordseg-t48-runtime-trim/): 296,302 B exact F64 abbreviation serialization or **291,050 B F32**; both output digests identical to frozen T45 on all 40,073 official rows and 339 independent rows. Word F1 79.9210, boundary90.2435, warm 19.158 ms/100 for F32. New practical compact reference.
 
+- [T49 spelling guard](wordseg-t49-spelling-guard/): no fit benefit or promotion.
+- [T50 teacher transfer](wordseg-t50-teacher-transfer/): LATTE-inspired mixed criteria, same compact inference. 291,141 B / 79.7966 official diagnostic; 422,253 B / 80.6970 diagnostic. Independent held 2-bit combined objective 90.781 vs T48 88.885; VOA gain with dialogue tradeoff. External teacher's disclosed ORCHID/khammoon near-duplicates mean these are not clean independent benchmark upgrades.
+- [T51 tiny stacked residual](wordseg-t51-tiny-refiner/): all 12 arms select zero residual strength. No promotion.
+- [T52 broad teacher](wordseg-t52-broad-teacher/): 2,724 audited fresh pseudo rows. 291,141 B / 79.9087 diagnostic; 422,248 B / 80.7049 matched continuation; broad 422,252 B / 79.6820. Same external lineage; no robust gain from quantity.
+- [T53 ultra-small CNN](wordseg-t53-multiscale-neural/): own 72,362 B / 74.5177; external 72,368 B / 73.1845 diagnostic. 38,337 trainable parameters with dilated depthwise blocks and syllable features. Both hybrid fit gains below 0.3-point gate. No promotion. External-derived weights are privately archived pending separate treatment of LATTE's CC BY-SA model-license terms; public own package and source/aggregate only.
+
 ## Current direction
 Payank's structure should provide **probabilistic** priors rather than hard rules or mandatory etymology classes: native Thai-like syllable structure, Indic consonant sequences and silent/implicit vowel marks, Khmer-like weak presyllables and clusters, modern transliteration and adapted codas, plus mixed/unknown forms. Royal register is context, not one etymology. Common cues can cross word boundaries (45.3% of Pali-compatible grapheme-pair occurrences in one held diagnostic). A span-level type estimate should combine contextual evidence and phonology, with no forced origin label.
 

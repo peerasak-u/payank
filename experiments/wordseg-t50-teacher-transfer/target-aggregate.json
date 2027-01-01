@@ -1,0 +1,41 @@
+{
+  "scaleTeacherToT25": 0.4894924461841583,
+  "trainPositions": 1272941,
+  "reviewedPositions": 156503,
+  "teacherUnitsSignDisagreement": {
+    "shortLong": 31696,
+    "shortMinimal": 61364
+  },
+  "trainReviewedBoundaryAccuracy": {
+    "T25": 0.9907605605004377,
+    "LATTE-short": 0.9553618780470662,
+    "LATTE-long": 0.9689782304492566,
+    "LATTE-minimal": 0.9122892212928826
+  },
+  "targets": {
+    "control": {
+      "meanMargin": -2.281759738922119,
+      "meanProbability": 0.27889785170555115
+    },
+    "short-mix": {
+      "meanMargin": -2.417829751968384,
+      "meanProbability": 0.27210161089897156
+    },
+    "long-short": {
+      "meanMargin": -2.455946207046509,
+      "meanProbability": 0.2696889042854309
+    },
+    "source-aware": {
+      "meanMargin": -2.5129644782800376,
+      "meanProbability": 0.2659753297612585
+    },
+    "agreement": {
+      "meanMargin": -2.5435059930760464,
+      "meanProbability": 0.264841600012845
+    },
+    "teacher-short": {
+      "meanMargin": -2.553969621658325,
+      "meanProbability": 0.27026936411857605
+    }
+  }
+}

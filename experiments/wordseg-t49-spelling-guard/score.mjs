@@ -1,0 +1,10 @@
+import fs from'node:fs';import crypto from'node:crypto';import path from'node:path';import{pathToFileURL}from'node:url';
+const root=process.env.PAYANK_WORKDIR||process.cwd(),here=path.dirname(new URL(import.meta.url).pathname),mode=process.argv[2],rows=fs.readFileSync(root+'/t18-repair-data/dev.jsonl','utf8').trim().split('\n').map(JSON.parse).filter(r=>(parseInt(r.textSha256.slice(0,2),16)&1)===(mode==='fit'?0:1));
+const spans=a=>{let i=0,s=new Set;for(const v of a){if(v.trim())s.add(i+':'+(i+v.length));i+=v.length}return s};
+const gold=rows.map(r=>spans(r.tokens)),arms=[];
+for(const id of fs.readdirSync(here+'/packages').sort()){const d=here+'/packages/'+id,{tokenize}=await import(pathToFileURL(d+'/node-loader.mjs'));const counts={},sum=[0,0,0];let exact=0,invalid=0,goldInvalid=0,changed=0;
+for(let i=0;i<rows.length;i++){const r=rows[i],p=tokenize(r.text);if(p.join('')!==r.text)throw Error('roundtrip');const s=spans(p),g=gold[i],n=[...s].filter(x=>g.has(x)).length,c=counts[r.source]??=[0,0,0];c[0]+=n;c[1]+=s.size;c[2]+=g.size;sum[0]+=n;sum[1]+=s.size;sum[2]+=g.size;exact+=+(n===s.size&&n===g.size);invalid+=p.filter(w=>/^[ะาำๅ]/u.test(w)).length;goldInvalid+=r.tokens.filter(w=>/^[ะาำๅ]/u.test(w)).length}
+const macro=Object.values(counts).reduce((s,[a,b,c])=>s+2*a/(b+c),0)/Object.keys(counts).length,micro=2*sum[0]/(sum[1]+sum[2]),rec={id,macro,micro,exact,invalid,goldInvalid,rows:rows.length,rawBytes:0,files:{}};
+for(const f of fs.readdirSync(d,{recursive:true})){const p=d+'/'+f;if(fs.statSync(p).isFile()){const b=fs.readFileSync(p);rec.rawBytes+=b.length;rec.files[f]=crypto.createHash('sha256').update(b).digest('hex')}}arms.push(rec);console.log(rec.id,rec.rawBytes,rec.macro,rec.micro,rec.invalid,rec.goldInvalid)}
+const result={scope:'Fixed legality masks; no weights or thresholds changed. Select fit only before held.',arms,selected:arms.slice().sort((a,b)=>(b.macro+b.micro)-(a.macro+a.micro)||a.rawBytes-b.rawBytes)[0].id};
+fs.writeFileSync(here+'/'+(mode==='fit'?'frozen-fit.json':'held-aggregate.json'),JSON.stringify(result,null,2)+'\n');console.log('selected',result.selected);

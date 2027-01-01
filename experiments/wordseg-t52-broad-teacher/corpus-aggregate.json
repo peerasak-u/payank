@@ -1,0 +1,17 @@
+{
+  "sourceSha256": "34127d482766d9779faaaf67c287a31f5d3e8f4807dcc19cbe8e59e49007d123",
+  "inputRows": 3177,
+  "acceptedRows": 2724,
+  "characters": 347927,
+  "bySource": {
+    "pseudo-tatoeba-fresh": 607,
+    "pseudo-massive-fresh": 658,
+    "pseudo-lotusdis-fresh": 711,
+    "pseudo-oasst2-fresh": 58,
+    "pseudo-wiki-repaired": 690
+  },
+  "excluded": {
+    "reserved_signature": 453
+  },
+  "scope": "Source-licensed prior pseudo pool, exact normalized and contained full-row min32 checks against hard/independent/official, reserved family signatures excluded. No benchmark labels or scores read or used beyond exclusion."
+}

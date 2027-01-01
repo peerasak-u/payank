@@ -1,0 +1,1 @@
+export function fillFeatures(text,sf,out){for(let i=0;i<sf.sy.length;i++){const s=sf.sy[i],k=i*6,id=(sf.x[k]&4095)+1,shape=(sf.x[k+5]&255)+1,len=Math.min(12,s.end-s.start);for(let t=s.start;t<s.end;t++){const a=t*5;out[a]=text.charCodeAt(t)-0xe00+1;out[a+1]=id;out[a+2]=shape;out[a+3]=Math.min(12,t-s.start+1);out[a+4]=len}}return out}

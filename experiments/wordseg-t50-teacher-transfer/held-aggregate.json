@@ -1,0 +1,552 @@
+{
+  "baseline": {
+    "macro": 0.8991282913606259,
+    "micro": 0.8785714285714286,
+    "objective": 0.8888498599660273,
+    "exact": 99,
+    "rows": 174
+  },
+  "arms": [
+    {
+      "id": "latte-2-agreement-ep0",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "agreement",
+      "rawBytes": 291141,
+      "threshold": 0.3,
+      "macro": 0.896870945472185,
+      "micro": 0.8758169934640523,
+      "objective": 0.8863439694681187,
+      "exact": 98,
+      "rows": 174
+    },
+    {
+      "id": "latte-2-agreement-ep1",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "agreement",
+      "rawBytes": 291142,
+      "threshold": 1.25,
+      "macro": 0.8896723491039478,
+      "micro": 0.8797814207650273,
+      "objective": 0.8847268849344876,
+      "exact": 90,
+      "rows": 174
+    },
+    {
+      "id": "latte-2-agreement-ep2",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "agreement",
+      "rawBytes": 291141,
+      "threshold": 1.25,
+      "macro": 0.8944370746026602,
+      "micro": 0.8817988453357642,
+      "objective": 0.8881179599692122,
+      "exact": 91,
+      "rows": 174
+    },
+    {
+      "id": "latte-2-agreement-ep4",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "agreement",
+      "rawBytes": 291142,
+      "threshold": 1.25,
+      "macro": 0.8990200669487739,
+      "micro": 0.8874695863746959,
+      "objective": 0.8932448266617349,
+      "exact": 95,
+      "rows": 174
+    },
+    {
+      "id": "latte-2-control-ep0",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "control",
+      "rawBytes": 291138,
+      "threshold": 0.6,
+      "macro": 0.896877228940819,
+      "micro": 0.8768911302284189,
+      "objective": 0.886884179584619,
+      "exact": 98,
+      "rows": 174
+    },
+    {
+      "id": "latte-2-control-ep1",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "control",
+      "rawBytes": 291139,
+      "threshold": 0.75,
+      "macro": 0.9017703512664204,
+      "micro": 0.8813357185450209,
+      "objective": 0.8915530349057206,
+      "exact": 100,
+      "rows": 174
+    },
+    {
+      "id": "latte-2-control-ep2",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "control",
+      "rawBytes": 291139,
+      "threshold": 0.75,
+      "macro": 0.9029664412979979,
+      "micro": 0.8826682549136391,
+      "objective": 0.8928173481058185,
+      "exact": 101,
+      "rows": 174
+    },
+    {
+      "id": "latte-2-control-ep4",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "control",
+      "rawBytes": 291138,
+      "threshold": 0.6,
+      "macro": 0.8972862096996874,
+      "micro": 0.8781500148235992,
+      "objective": 0.8877181122616433,
+      "exact": 98,
+      "rows": 174
+    },
+    {
+      "id": "latte-2-long-short-ep0",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "long-short",
+      "rawBytes": 291141,
+      "threshold": 0.4,
+      "macro": 0.8980855315892656,
+      "micro": 0.8777448071216617,
+      "objective": 0.8879151693554637,
+      "exact": 99,
+      "rows": 174
+    },
+    {
+      "id": "latte-2-long-short-ep1",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "long-short",
+      "rawBytes": 291142,
+      "threshold": 1.25,
+      "macro": 0.9113391531784527,
+      "micro": 0.9012121212121212,
+      "objective": 0.9062756371952869,
+      "exact": 104,
+      "rows": 174
+    },
+    {
+      "id": "latte-2-long-short-ep2",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "long-short",
+      "rawBytes": 291140,
+      "threshold": 1,
+      "macro": 0.9087672584793032,
+      "micro": 0.8957018334836189,
+      "objective": 0.902234545981461,
+      "exact": 103,
+      "rows": 174
+    },
+    {
+      "id": "latte-2-long-short-ep4",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "long-short",
+      "rawBytes": 291142,
+      "threshold": 1.25,
+      "macro": 0.9087406104075353,
+      "micro": 0.899878640776699,
+      "objective": 0.9043096255921171,
+      "exact": 101,
+      "rows": 174
+    },
+    {
+      "id": "latte-2-short-mix-ep0",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "short-mix",
+      "rawBytes": 291140,
+      "threshold": 0.5,
+      "macro": 0.8986972710050631,
+      "micro": 0.8786436644854253,
+      "objective": 0.8886704677452442,
+      "exact": 99,
+      "rows": 174
+    },
+    {
+      "id": "latte-2-short-mix-ep1",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "short-mix",
+      "rawBytes": 291141,
+      "threshold": 1.25,
+      "macro": 0.9125835374448779,
+      "micro": 0.9026602176541717,
+      "objective": 0.9076218775495248,
+      "exact": 106,
+      "rows": 174
+    },
+    {
+      "id": "latte-2-short-mix-ep2",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "short-mix",
+      "rawBytes": 291141,
+      "threshold": 1.25,
+      "macro": 0.9097127276616717,
+      "micro": 0.8996372430471584,
+      "objective": 0.904674985354415,
+      "exact": 103,
+      "rows": 174
+    },
+    {
+      "id": "latte-2-short-mix-ep4",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "short-mix",
+      "rawBytes": 291141,
+      "threshold": 1.25,
+      "macro": 0.9128322669408839,
+      "micro": 0.9027777777777778,
+      "objective": 0.9078050223593308,
+      "exact": 105,
+      "rows": 174
+    },
+    {
+      "id": "latte-2-source-aware-ep0",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "source-aware",
+      "rawBytes": 291144,
+      "threshold": 0.4,
+      "macro": 0.8991282913606259,
+      "micro": 0.8785714285714286,
+      "objective": 0.8888498599660273,
+      "exact": 99,
+      "rows": 174
+    },
+    {
+      "id": "latte-2-source-aware-ep1",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "source-aware",
+      "rawBytes": 291146,
+      "threshold": 1.25,
+      "macro": 0.9033399041094728,
+      "micro": 0.8950410708853057,
+      "objective": 0.8991904874973893,
+      "exact": 98,
+      "rows": 174
+    },
+    {
+      "id": "latte-2-source-aware-ep2",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "source-aware",
+      "rawBytes": 291145,
+      "threshold": 1.25,
+      "macro": 0.9123403562840284,
+      "micro": 0.9019131491041603,
+      "objective": 0.9071267526940944,
+      "exact": 103,
+      "rows": 174
+    },
+    {
+      "id": "latte-2-source-aware-ep4",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "source-aware",
+      "rawBytes": 291143,
+      "threshold": 1,
+      "macro": 0.908461123771769,
+      "micro": 0.8991545893719807,
+      "objective": 0.9038078565718748,
+      "exact": 102,
+      "rows": 174
+    },
+    {
+      "id": "latte-2-teacher-short-ep0",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "teacher-short",
+      "rawBytes": 291146,
+      "threshold": 0.4,
+      "macro": 0.8991282913606259,
+      "micro": 0.8785714285714286,
+      "objective": 0.8888498599660273,
+      "exact": 99,
+      "rows": 174
+    },
+    {
+      "id": "latte-2-teacher-short-ep1",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "teacher-short",
+      "rawBytes": 291145,
+      "threshold": 1.5,
+      "macro": 0.8520401970033236,
+      "micro": 0.8422330097087378,
+      "objective": 0.8471366033560307,
+      "exact": 70,
+      "rows": 174
+    },
+    {
+      "id": "latte-2-teacher-short-ep2",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "teacher-short",
+      "rawBytes": 291146,
+      "threshold": 1.25,
+      "macro": 0.8558804779531121,
+      "micro": 0.8460846084608461,
+      "objective": 0.8509825432069791,
+      "exact": 76,
+      "rows": 174
+    },
+    {
+      "id": "latte-2-teacher-short-ep4",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "teacher-short",
+      "rawBytes": 291145,
+      "threshold": 1.5,
+      "macro": 0.8584952961684855,
+      "micro": 0.8468797564687975,
+      "objective": 0.8526875263186415,
+      "exact": 81,
+      "rows": 174
+    },
+    {
+      "id": "latte-3-control-ep0",
+      "bits": [
+        20,
+        3
+      ],
+      "method": "control",
+      "rawBytes": 422251,
+      "threshold": 0.4,
+      "macro": 0.895829836133681,
+      "micro": 0.8777676675765848,
+      "objective": 0.8867987518551328,
+      "exact": 98,
+      "rows": 174
+    },
+    {
+      "id": "latte-3-control-ep1",
+      "bits": [
+        20,
+        3
+      ],
+      "method": "control",
+      "rawBytes": 422251,
+      "threshold": 0.75,
+      "macro": 0.9017471526511919,
+      "micro": 0.8818100625186067,
+      "objective": 0.8917786075848992,
+      "exact": 102,
+      "rows": 174
+    },
+    {
+      "id": "latte-3-control-ep2",
+      "bits": [
+        20,
+        3
+      ],
+      "method": "control",
+      "rawBytes": 422251,
+      "threshold": 1.5,
+      "macro": 0.9011079498633712,
+      "micro": 0.8873282442748092,
+      "objective": 0.8942180970690902,
+      "exact": 100,
+      "rows": 174
+    },
+    {
+      "id": "latte-3-control-ep4",
+      "bits": [
+        20,
+        3
+      ],
+      "method": "control",
+      "rawBytes": 422249,
+      "threshold": 1,
+      "macro": 0.9051808183496115,
+      "micro": 0.8856199339537676,
+      "objective": 0.8954003761516895,
+      "exact": 103,
+      "rows": 174
+    },
+    {
+      "id": "latte-3-short-mix-ep0",
+      "bits": [
+        20,
+        3
+      ],
+      "method": "short-mix",
+      "rawBytes": 422252,
+      "threshold": 0.3,
+      "macro": 0.8983220466889021,
+      "micro": 0.8809234507897934,
+      "objective": 0.8896227487393478,
+      "exact": 99,
+      "rows": 174
+    },
+    {
+      "id": "latte-3-short-mix-ep1",
+      "bits": [
+        20,
+        3
+      ],
+      "method": "short-mix",
+      "rawBytes": 422253,
+      "threshold": 1.25,
+      "macro": 0.911803141681429,
+      "micro": 0.8988221081244337,
+      "objective": 0.9053126249029313,
+      "exact": 101,
+      "rows": 174
+    },
+    {
+      "id": "latte-3-short-mix-ep2",
+      "bits": [
+        20,
+        3
+      ],
+      "method": "short-mix",
+      "rawBytes": 422250,
+      "threshold": 1,
+      "macro": 0.906901624346397,
+      "micro": 0.892547141574379,
+      "objective": 0.899724382960388,
+      "exact": 99,
+      "rows": 174
+    },
+    {
+      "id": "latte-3-short-mix-ep4",
+      "bits": [
+        20,
+        3
+      ],
+      "method": "short-mix",
+      "rawBytes": 422253,
+      "threshold": 1.25,
+      "macro": 0.9091197451794666,
+      "micro": 0.9001814882032668,
+      "objective": 0.9046506166913667,
+      "exact": 103,
+      "rows": 174
+    },
+    {
+      "id": "latte-3-source-aware-ep0",
+      "bits": [
+        20,
+        3
+      ],
+      "method": "source-aware",
+      "rawBytes": 422255,
+      "threshold": 0.2,
+      "macro": 0.9011026866516711,
+      "micro": 0.882943143812709,
+      "objective": 0.8920229152321901,
+      "exact": 101,
+      "rows": 174
+    },
+    {
+      "id": "latte-3-source-aware-ep1",
+      "bits": [
+        20,
+        3
+      ],
+      "method": "source-aware",
+      "rawBytes": 422256,
+      "threshold": 1.25,
+      "macro": 0.9127206907686798,
+      "micro": 0.9034608378870674,
+      "objective": 0.9080907643278736,
+      "exact": 102,
+      "rows": 174
+    },
+    {
+      "id": "latte-3-source-aware-ep2",
+      "bits": [
+        20,
+        3
+      ],
+      "method": "source-aware",
+      "rawBytes": 422256,
+      "threshold": 1.25,
+      "macro": 0.9116431973485573,
+      "micro": 0.9040511727078892,
+      "objective": 0.9078471850282233,
+      "exact": 101,
+      "rows": 174
+    },
+    {
+      "id": "latte-3-source-aware-ep4",
+      "bits": [
+        20,
+        3
+      ],
+      "method": "source-aware",
+      "rawBytes": 422253,
+      "threshold": 1,
+      "macro": 0.9104439934977459,
+      "micro": 0.9017236165709102,
+      "objective": 0.9060838050343281,
+      "exact": 100,
+      "rows": 174
+    }
+  ],
+  "scope": "Post-freeze audit; no tuning"
+}

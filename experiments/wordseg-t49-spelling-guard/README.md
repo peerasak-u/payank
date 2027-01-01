@@ -1,0 +1,2 @@
+# T49 — spelling guard
+A lightweight deterministic following-vowel guard, inspired by character-cluster boundary constraints discussed in [khammoon](https://arxiv.org/html/2611.13012v1). Tested on 165 fit and 174 independent held rows; no actual dependent-vowel errors to repair. Control selected, no promotion or official score. Reproduce with `T48_PACKAGE` and private `PAYANK_WORKDIR` (original pinned data and evaluator); run prepare.py and score.mjs fit/held. No fixed word dictionary.

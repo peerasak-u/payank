@@ -1,0 +1,44 @@
+{
+  "teacher": "OpenThai2.0-LATTE-WordSeg-Lite 0.1.2",
+  "modelSha256": "2f8d349528b3d8342f5cb9150a4e07e774f07e40e892367dbe18bd41ea1d29f3",
+  "units": [
+    "long",
+    "short",
+    "minimal"
+  ],
+  "positions": 1272941,
+  "trainRows": 33992,
+  "meanLogit": [
+    -5.840422630310059,
+    -5.217410087585449,
+    -4.7098917961120605
+  ],
+  "quantiles": [
+    [
+      -13.699335861206055,
+      -13.687661361694335,
+      -17.121866989135743
+    ],
+    [
+      -11.87057113647461,
+      -11.866669654846191,
+      -15.17013168334961
+    ],
+    [
+      -9.069737434387207,
+      -9.060135841369629,
+      -10.942567825317383
+    ],
+    [
+      5.453138828277588,
+      7.48657751083374,
+      13.655229568481445
+    ],
+    [
+      7.6772937774658265,
+      10.079968452453613,
+      16.155215072631837
+    ]
+  ],
+  "scope": "Teacher inference on pinned nonbenchmark train rows only. Teacher training lineage includes disclosed near-duplicates in official ORCHID/khammoon; any external-teacher result is separate from strictly independent comparison. Derived weights private pending licensing decision."
+}

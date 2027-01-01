@@ -1,0 +1,312 @@
+{
+  "baseline": {
+    "macro": 0.8991282913606259,
+    "micro": 0.8785714285714286,
+    "objective": 0.8888498599660273,
+    "exact": 99,
+    "rows": 174
+  },
+  "arms": [
+    {
+      "id": "broad-2-control-ep0",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "control",
+      "rawBytes": 291139,
+      "threshold": 1.25,
+      "macro": 0.9128322669408839,
+      "micro": 0.9027777777777778,
+      "objective": 0.9078050223593308,
+      "exact": 105,
+      "rows": 174
+    },
+    {
+      "id": "broad-2-control-ep1",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "control",
+      "rawBytes": 291139,
+      "threshold": 1.25,
+      "macro": 0.9151031259149183,
+      "micro": 0.9054094892716833,
+      "objective": 0.9102563075933008,
+      "exact": 107,
+      "rows": 174
+    },
+    {
+      "id": "broad-2-control-ep2",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "control",
+      "rawBytes": 291139,
+      "threshold": 1.25,
+      "macro": 0.914648362112788,
+      "micro": 0.9040847201210287,
+      "objective": 0.9093665411169083,
+      "exact": 108,
+      "rows": 174
+    },
+    {
+      "id": "broad-2-control-ep4",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "control",
+      "rawBytes": 291139,
+      "threshold": 1.25,
+      "macro": 0.9123585992558331,
+      "micro": 0.9022692889561271,
+      "objective": 0.9073139441059801,
+      "exact": 106,
+      "rows": 174
+    },
+    {
+      "id": "broad-2-pseudo0.5-ep0",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "pseudo0.5",
+      "rawBytes": 291141,
+      "threshold": 1.25,
+      "macro": 0.9128322669408839,
+      "micro": 0.9027777777777778,
+      "objective": 0.9078050223593308,
+      "exact": 105,
+      "rows": 174
+    },
+    {
+      "id": "broad-2-pseudo0.5-ep1",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "pseudo0.5",
+      "rawBytes": 291141,
+      "threshold": 1.25,
+      "macro": 0.9143260698100188,
+      "micro": 0.902874432677761,
+      "objective": 0.90860025124389,
+      "exact": 104,
+      "rows": 174
+    },
+    {
+      "id": "broad-2-pseudo0.5-ep2",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "pseudo0.5",
+      "rawBytes": 291141,
+      "threshold": 1.25,
+      "macro": 0.9131613258927417,
+      "micro": 0.9026013309134906,
+      "objective": 0.9078813284031162,
+      "exact": 102,
+      "rows": 174
+    },
+    {
+      "id": "broad-2-pseudo0.5-ep4",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "pseudo0.5",
+      "rawBytes": 291141,
+      "threshold": 1.25,
+      "macro": 0.9083109112904424,
+      "micro": 0.8985156013329294,
+      "objective": 0.9034132563116859,
+      "exact": 101,
+      "rows": 174
+    },
+    {
+      "id": "broad-2-pseudo1.5-ep0",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "pseudo1.5",
+      "rawBytes": 291141,
+      "threshold": 1.25,
+      "macro": 0.9128322669408839,
+      "micro": 0.9027777777777778,
+      "objective": 0.9078050223593308,
+      "exact": 105,
+      "rows": 174
+    },
+    {
+      "id": "broad-2-pseudo1.5-ep1",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "pseudo1.5",
+      "rawBytes": 291141,
+      "threshold": 1.25,
+      "macro": 0.9109383302491876,
+      "micro": 0.9013914095583787,
+      "objective": 0.9061648699037832,
+      "exact": 102,
+      "rows": 174
+    },
+    {
+      "id": "broad-2-pseudo1.5-ep2",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "pseudo1.5",
+      "rawBytes": 291141,
+      "threshold": 1.25,
+      "macro": 0.912863038846001,
+      "micro": 0.902874432677761,
+      "objective": 0.907868735761881,
+      "exact": 103,
+      "rows": 174
+    },
+    {
+      "id": "broad-2-pseudo1.5-ep4",
+      "bits": [
+        20,
+        2
+      ],
+      "method": "pseudo1.5",
+      "rawBytes": 291141,
+      "threshold": 1.25,
+      "macro": 0.9127522335074123,
+      "micro": 0.902542372881356,
+      "objective": 0.9076473031943841,
+      "exact": 103,
+      "rows": 174
+    },
+    {
+      "id": "broad-3-control-ep0",
+      "bits": [
+        20,
+        3
+      ],
+      "method": "control",
+      "rawBytes": 422248,
+      "threshold": 1,
+      "macro": 0.9104439934977459,
+      "micro": 0.9017236165709102,
+      "objective": 0.9060838050343281,
+      "exact": 100,
+      "rows": 174
+    },
+    {
+      "id": "broad-3-control-ep1",
+      "bits": [
+        20,
+        3
+      ],
+      "method": "control",
+      "rawBytes": 422250,
+      "threshold": 1.5,
+      "macro": 0.9057790189477412,
+      "micro": 0.8964033200122964,
+      "objective": 0.9010911694800188,
+      "exact": 100,
+      "rows": 174
+    },
+    {
+      "id": "broad-3-control-ep2",
+      "bits": [
+        20,
+        3
+      ],
+      "method": "control",
+      "rawBytes": 422248,
+      "threshold": 1,
+      "macro": 0.9125287923900718,
+      "micro": 0.9044740024183797,
+      "objective": 0.9085013974042258,
+      "exact": 101,
+      "rows": 174
+    },
+    {
+      "id": "broad-3-control-ep4",
+      "bits": [
+        20,
+        3
+      ],
+      "method": "control",
+      "rawBytes": 422250,
+      "threshold": 1.5,
+      "macro": 0.9042879308228574,
+      "micro": 0.8942189421894219,
+      "objective": 0.8992534365061396,
+      "exact": 99,
+      "rows": 174
+    },
+    {
+      "id": "broad-3-pseudo0.5-ep0",
+      "bits": [
+        20,
+        3
+      ],
+      "method": "pseudo0.5",
+      "rawBytes": 422250,
+      "threshold": 1,
+      "macro": 0.9104439934977459,
+      "micro": 0.9017236165709102,
+      "objective": 0.9060838050343281,
+      "exact": 100,
+      "rows": 174
+    },
+    {
+      "id": "broad-3-pseudo0.5-ep1",
+      "bits": [
+        20,
+        3
+      ],
+      "method": "pseudo0.5",
+      "rawBytes": 422252,
+      "threshold": 1.25,
+      "macro": 0.9129253320313553,
+      "micro": 0.906544901065449,
+      "objective": 0.9097351165484022,
+      "exact": 103,
+      "rows": 174
+    },
+    {
+      "id": "broad-3-pseudo0.5-ep2",
+      "bits": [
+        20,
+        3
+      ],
+      "method": "pseudo0.5",
+      "rawBytes": 422252,
+      "threshold": 1.5,
+      "macro": 0.9038880185807694,
+      "micro": 0.8963395878191326,
+      "objective": 0.9001138031999509,
+      "exact": 101,
+      "rows": 174
+    },
+    {
+      "id": "broad-3-pseudo0.5-ep4",
+      "bits": [
+        20,
+        3
+      ],
+      "method": "pseudo0.5",
+      "rawBytes": 422253,
+      "threshold": 1.25,
+      "macro": 0.9136261588013068,
+      "micro": 0.906487968321657,
+      "objective": 0.910057063561482,
+      "exact": 105,
+      "rows": 174
+    }
+  ],
+  "scope": "Post-freeze audit; no tuning"
+}

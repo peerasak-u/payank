@@ -1,0 +1,23 @@
+{
+  "scope": "Dedicated CPU 0, 100 sentences / 7146 characters, 3 fresh processes, 7 warm repeats; median of all 21 samples per model.",
+  "models": {
+    "T48": {
+      "wall": 21.162226000000032,
+      "cpu": 21.201,
+      "p50": 0.15125699999998687,
+      "p95": 0.3778970000000186
+    },
+    "T53-external-standalone": {
+      "wall": 56.223209,
+      "cpu": 56.243,
+      "p50": 0.5065089999999373,
+      "p95": 0.8535769999998593
+    },
+    "T53-own-standalone": {
+      "wall": 55.171681000000035,
+      "cpu": 55.273,
+      "p50": 0.4997050000000627,
+      "p95": 0.8521589999999151
+    }
+  }
+}

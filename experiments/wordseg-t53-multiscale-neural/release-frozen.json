@@ -1,0 +1,89 @@
+{
+  "scope": "Selected only on independent fit, before official scoring. External teacher lineage kept separate.",
+  "comparison": {
+    "own-standalone": "own-standalone",
+    "external-standalone": "external-standalone"
+  },
+  "arms": [
+    {
+      "id": "own-standalone",
+      "source": "own-ep18",
+      "config": {
+        "threshold": 0.5,
+        "mix": 1,
+        "gate": 8
+      },
+      "rawBytes": 72362,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "neural-features.mjs": "1b8593ffc5f55c8fb3dd8b3d8d69cb11577e457139d57afe0e95e61db6c2f04e",
+        "neural-runtime.mjs": "85d44d104fee75bb7fcaeb2aacf4bb98992fb72b3fb979ce4f6d1f0a91cf9c9f",
+        "neural.bin": "3d9ebd12d32de2e9853f471d37ed8dfe2a17e2892a7349d29d9f1cc6ec7b7196",
+        "neural.json": "b85aa482f218fa9eddc87eb473a9f5054f47e12e2734b06659d21b0bdbbf92b6",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "2bcd043cfb0d8595194770a34ba1c20d122867d0c4a61fc8aa5d38d80fbf1d30",
+        "runtime.mjs": "54b7aebbfd744285d8c1db4b8f08f4e0d68966a95d7c6a1084e0344a3bd07e80"
+      },
+      "fit": {
+        "mix": 1,
+        "gate": 8,
+        "threshold": 0.5,
+        "macro": 0.7970789735209239,
+        "micro": 0.8005637773079634,
+        "objective": 0.7988213754144436,
+        "exact": 59,
+        "rows": 165
+      }
+    },
+    {
+      "id": "external-standalone",
+      "source": "external-ep18",
+      "config": {
+        "threshold": 1,
+        "mix": 1,
+        "gate": 8
+      },
+      "rawBytes": 72368,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "763f0c5c8f880062afe4df4893f2fab4c268de9553704e838e97206e3596132e",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "neural-features.mjs": "1b8593ffc5f55c8fb3dd8b3d8d69cb11577e457139d57afe0e95e61db6c2f04e",
+        "neural-runtime.mjs": "85d44d104fee75bb7fcaeb2aacf4bb98992fb72b3fb979ce4f6d1f0a91cf9c9f",
+        "neural.bin": "5e5134b8cb17bb40f57942549e146d7151cb62c4d835e3249db6accfe40e5695",
+        "neural.json": "2c148616d30df2b8a01d3e9e4c4497b84a4c468b4df89da0ea3b88e11faea0d0",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "037e3f1c2ceae6094147bfc55faf04e43ed5e8e1e547ffb134e690ba18d67f8a",
+        "runtime.mjs": "54b7aebbfd744285d8c1db4b8f08f4e0d68966a95d7c6a1084e0344a3bd07e80"
+      },
+      "fit": {
+        "mix": 1,
+        "gate": 8,
+        "threshold": 1,
+        "macro": 0.7991765607094498,
+        "micro": 0.8072072072072072,
+        "objective": 0.8031918839583285,
+        "exact": 60,
+        "rows": 165
+      }
+    }
+  ]
+}

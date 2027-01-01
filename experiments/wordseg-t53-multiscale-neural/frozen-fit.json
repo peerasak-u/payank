@@ -1,0 +1,342 @@
+{
+  "baseline": {
+    "macro": 0.8826637183773456,
+    "micro": 0.8780146801817547,
+    "objective": 0.8803391992795502,
+    "exact": 94,
+    "rows": 165
+  },
+  "arms": [
+    {
+      "id": "external-ep10",
+      "mode": "external",
+      "epoch": 10,
+      "standaloneBytes": 72375,
+      "hybridBytes": 334598,
+      "standalone": {
+        "mix": 1,
+        "gate": 8,
+        "threshold": 0.25,
+        "macro": 0.7906338510419029,
+        "micro": 0.794168691426588,
+        "objective": 0.7924012712342454,
+        "exact": 61,
+        "rows": 165
+      },
+      "hybrid": {
+        "mix": 0.2,
+        "gate": 2,
+        "threshold": 0.5,
+        "macro": 0.8804462734016163,
+        "micro": 0.8814524741901032,
+        "objective": 0.8809493737958598,
+        "exact": 89,
+        "rows": 165
+      }
+    },
+    {
+      "id": "external-ep14",
+      "mode": "external",
+      "epoch": 14,
+      "standaloneBytes": 72376,
+      "hybridBytes": 334599,
+      "standalone": {
+        "mix": 1,
+        "gate": 8,
+        "threshold": 0.5,
+        "macro": 0.7905006529125403,
+        "micro": 0.7948809100604337,
+        "objective": 0.792690781486487,
+        "exact": 60,
+        "rows": 165
+      },
+      "hybrid": {
+        "mix": 0.2,
+        "gate": 2,
+        "threshold": 0.5,
+        "macro": 0.880304577586096,
+        "micro": 0.8813680085500535,
+        "objective": 0.8808362930680748,
+        "exact": 90,
+        "rows": 165
+      }
+    },
+    {
+      "id": "external-ep18",
+      "mode": "external",
+      "epoch": 18,
+      "standaloneBytes": 72374,
+      "hybridBytes": 334597,
+      "standalone": {
+        "mix": 1,
+        "gate": 8,
+        "threshold": 1,
+        "macro": 0.7991765607094498,
+        "micro": 0.8072072072072072,
+        "objective": 0.8031918839583285,
+        "exact": 60,
+        "rows": 165
+      },
+      "hybrid": {
+        "mix": 0.2,
+        "gate": 2,
+        "threshold": 0.5,
+        "macro": 0.8797329594673582,
+        "micro": 0.8814524741901032,
+        "objective": 0.8805927168287306,
+        "exact": 90,
+        "rows": 165
+      }
+    },
+    {
+      "id": "external-ep2",
+      "mode": "external",
+      "epoch": 2,
+      "standaloneBytes": 72374,
+      "hybridBytes": 334597,
+      "standalone": {
+        "mix": 1,
+        "gate": 8,
+        "threshold": 0.25,
+        "macro": 0.7063568194758395,
+        "micro": 0.7092983062564812,
+        "objective": 0.7078275628661603,
+        "exact": 40,
+        "rows": 165
+      },
+      "hybrid": {
+        "mix": 0.2,
+        "gate": 2,
+        "threshold": 0.25,
+        "macro": 0.8828118827561823,
+        "micro": 0.8803388633956936,
+        "objective": 0.8815753730759379,
+        "exact": 90,
+        "rows": 165
+      }
+    },
+    {
+      "id": "external-ep4",
+      "mode": "external",
+      "epoch": 4,
+      "standaloneBytes": 72376,
+      "hybridBytes": 334599,
+      "standalone": {
+        "mix": 1,
+        "gate": 8,
+        "threshold": 0.5,
+        "macro": 0.7664865928168402,
+        "micro": 0.7697666318355973,
+        "objective": 0.7681266123262187,
+        "exact": 53,
+        "rows": 165
+      },
+      "hybrid": {
+        "mix": 0.2,
+        "gate": 2,
+        "threshold": 0.5,
+        "macro": 0.8794078346036567,
+        "micro": 0.8808253290643899,
+        "objective": 0.8801165818340233,
+        "exact": 88,
+        "rows": 165
+      }
+    },
+    {
+      "id": "external-ep6",
+      "mode": "external",
+      "epoch": 6,
+      "standaloneBytes": 72374,
+      "hybridBytes": 334597,
+      "standalone": {
+        "mix": 1,
+        "gate": 8,
+        "threshold": 0,
+        "macro": 0.7863388308728015,
+        "micro": 0.7894918769443484,
+        "objective": 0.787915353908575,
+        "exact": 61,
+        "rows": 165
+      },
+      "hybrid": {
+        "mix": 0.2,
+        "gate": 2,
+        "threshold": 0.25,
+        "macro": 0.877982709220438,
+        "micro": 0.8786167960479887,
+        "objective": 0.8782997526342133,
+        "exact": 89,
+        "rows": 165
+      }
+    },
+    {
+      "id": "own-ep10",
+      "mode": "own",
+      "epoch": 10,
+      "standaloneBytes": 72366,
+      "hybridBytes": 334589,
+      "standalone": {
+        "mix": 1,
+        "gate": 8,
+        "threshold": 0.5,
+        "macro": 0.7965891346480203,
+        "micro": 0.7985964912280702,
+        "objective": 0.7975928129380452,
+        "exact": 60,
+        "rows": 165
+      },
+      "hybrid": {
+        "mix": 0.2,
+        "gate": 2,
+        "threshold": 0.5,
+        "macro": 0.8805977128212262,
+        "micro": 0.8809946714031972,
+        "objective": 0.8807961921122117,
+        "exact": 89,
+        "rows": 165
+      }
+    },
+    {
+      "id": "own-ep14",
+      "mode": "own",
+      "epoch": 14,
+      "standaloneBytes": 72367,
+      "hybridBytes": 334590,
+      "standalone": {
+        "mix": 1,
+        "gate": 8,
+        "threshold": 0.25,
+        "macro": 0.796773884501042,
+        "micro": 0.8007005253940456,
+        "objective": 0.7987372049475439,
+        "exact": 63,
+        "rows": 165
+      },
+      "hybrid": {
+        "mix": 0.2,
+        "gate": 2,
+        "threshold": 0.5,
+        "macro": 0.8779955381343623,
+        "micro": 0.8785511363636364,
+        "objective": 0.8782733372489993,
+        "exact": 89,
+        "rows": 165
+      }
+    },
+    {
+      "id": "own-ep18",
+      "mode": "own",
+      "epoch": 18,
+      "standaloneBytes": 72366,
+      "hybridBytes": 334589,
+      "standalone": {
+        "mix": 1,
+        "gate": 8,
+        "threshold": 0.5,
+        "macro": 0.7970789735209239,
+        "micro": 0.8005637773079634,
+        "objective": 0.7988213754144436,
+        "exact": 59,
+        "rows": 165
+      },
+      "hybrid": {
+        "mix": 0.2,
+        "gate": 2,
+        "threshold": 0.5,
+        "macro": 0.8783364410146158,
+        "micro": 0.8789492367767128,
+        "objective": 0.8786428388956643,
+        "exact": 89,
+        "rows": 165
+      }
+    },
+    {
+      "id": "own-ep2",
+      "mode": "own",
+      "epoch": 2,
+      "standaloneBytes": 72361,
+      "hybridBytes": 334584,
+      "standalone": {
+        "mix": 1,
+        "gate": 8,
+        "threshold": 0.25,
+        "macro": 0.7257912076876867,
+        "micro": 0.7229166666666667,
+        "objective": 0.7243539371771767,
+        "exact": 40,
+        "rows": 165
+      },
+      "hybrid": {
+        "mix": 0.2,
+        "gate": 2,
+        "threshold": 0.5,
+        "macro": 0.880511703523274,
+        "micro": 0.8807404770380919,
+        "objective": 0.880626090280683,
+        "exact": 88,
+        "rows": 165
+      }
+    },
+    {
+      "id": "own-ep4",
+      "mode": "own",
+      "epoch": 4,
+      "standaloneBytes": 72366,
+      "hybridBytes": 334589,
+      "standalone": {
+        "mix": 1,
+        "gate": 8,
+        "threshold": 0.5,
+        "macro": 0.7626518201084613,
+        "micro": 0.7613439556633184,
+        "objective": 0.7619978878858898,
+        "exact": 49,
+        "rows": 165
+      },
+      "hybrid": {
+        "mix": 0.2,
+        "gate": 2,
+        "threshold": 0.5,
+        "macro": 0.8802820732579831,
+        "micro": 0.8803691870784522,
+        "objective": 0.8803256301682176,
+        "exact": 89,
+        "rows": 165
+      }
+    },
+    {
+      "id": "own-ep6",
+      "mode": "own",
+      "epoch": 6,
+      "standaloneBytes": 72362,
+      "hybridBytes": 334585,
+      "standalone": {
+        "mix": 1,
+        "gate": 8,
+        "threshold": 0.5,
+        "macro": 0.7803642638411048,
+        "micro": 0.7811400422237861,
+        "objective": 0.7807521530324455,
+        "exact": 58,
+        "rows": 165
+      },
+      "hybrid": {
+        "mix": 0.2,
+        "gate": 2,
+        "threshold": 0.5,
+        "macro": 0.8763736273277198,
+        "micro": 0.8777540867093105,
+        "objective": 0.8770638570185152,
+        "exact": 86,
+        "rows": 165
+      }
+    }
+  ],
+  "scope": "Actual JS quantized neural logits, fit-only selection of standalone/hybrid mix, threshold and gate. No benchmark tuning.",
+  "selected": {
+    "own-standalone": "own-ep18",
+    "own-hybrid": "own-ep10",
+    "external-standalone": "external-ep18",
+    "external-hybrid": "external-ep2"
+  }
+}
