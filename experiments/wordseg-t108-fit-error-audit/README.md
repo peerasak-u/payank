@@ -1,0 +1,2 @@
+# T108 category error counts on T92 FIT only
+Unanimous 84 fit rows, no held/official labels. Current T100 names false cuts24 vs missing9, OOV exact9/25; compounds9/4; orthography9/3 OOV1/7; mixed8/6. T102 95 names21/9, T102 larger16/5 and OOV14/25. Names/orthography remain hard; use aggregate categories for future original data, never train on exact fit texts. Not human gold or overall population estimate.

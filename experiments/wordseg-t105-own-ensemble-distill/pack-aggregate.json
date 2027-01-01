@@ -1,0 +1,69 @@
+{
+  "scope": "Exact lossless static four-symbol rANS, disk package only, decode once; after load the original 2-bit array and runtime are unchanged. No lexical dictionary or training.",
+  "models": {
+    "latest-mix-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 35281,
+      "rawPackageBytes": 95099,
+      "packedPackageBytes": 65861,
+      "weightSha256": "b3fe03db16ffd968cd1882d4895c26527e18d8c9e9a4841cd827f900675b1f08",
+      "source": "payank-t105-own-ensemble-distill/final/latest-mix-ep0",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        711,
+        3020,
+        364
+      ],
+      "byteExactVerified": true
+    },
+    "latest-teacher-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 35281,
+      "rawPackageBytes": 95102,
+      "packedPackageBytes": 65864,
+      "weightSha256": "b3fe03db16ffd968cd1882d4895c26527e18d8c9e9a4841cd827f900675b1f08",
+      "source": "payank-t105-own-ensemble-distill/final/latest-teacher-ep0",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        711,
+        3020,
+        364
+      ],
+      "byteExactVerified": true
+    },
+    "uniform-mix-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 46251,
+      "rawPackageBytes": 95102,
+      "packedPackageBytes": 76834,
+      "weightSha256": "d210d2c802b130a9c194f81143e770fc853ffbaf89eff3ca9a839191f08ff085",
+      "source": "payank-t105-own-ensemble-distill/final/uniform-mix-ep4",
+      "symbols": 262144,
+      "frequency": [
+        5,
+        1082,
+        2332,
+        677
+      ],
+      "byteExactVerified": true
+    },
+    "uniform-teacher-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 50822,
+      "rawPackageBytes": 95103,
+      "packedPackageBytes": 81406,
+      "weightSha256": "85bdf084d0c7594df15ef4ff47afb54a780153ae08d4990640ce11aeb90a91bb",
+      "source": "payank-t105-own-ensemble-distill/final/uniform-teacher-ep4",
+      "symbols": 262144,
+      "frequency": [
+        20,
+        1214,
+        1951,
+        911
+      ],
+      "byteExactVerified": true
+    }
+  }
+}

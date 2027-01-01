@@ -1,0 +1,53 @@
+{
+  "scope": "Training-only raw text from legacy train and current v9 own train; selection by raw shape/length/character motif rarity; no label, model, benchmark, or evaluation access; 5gram Jaccard >=0.80 against v9 and selected rows excluded; NFC + whitespace-stripped exact duplicates excluded; no dictionary; syntheticNER and reviewed rows excluded. Near paraphrases not guaranteed absent.",
+  "rows": 1195,
+  "source": {
+    "wiki": 360,
+    "tatoeba": 480,
+    "talpco-weakword": 175,
+    "authored-multiregister-v8": 180
+  },
+  "sourceTargets": {
+    "wiki": 360,
+    "tatoeba": 480,
+    "talpco-weakword": 180,
+    "authored-multiregister-v8": 180
+  },
+  "eligibleSource": {
+    "talpco-weakword": 176,
+    "tatoeba": 2779,
+    "wiki": 16586,
+    "authored-multiregister-v8": 834
+  },
+  "lengthBand": {
+    "2": 334,
+    "0": 658,
+    "1": 203
+  },
+  "chars": 66636,
+  "mixedLatin": 90,
+  "asciiDigit": 222,
+  "thaiDigit": 38,
+  "roro": 120,
+  "ru": 68,
+  "karan": 356,
+  "rareConsonant": 837,
+  "featureCoverage": 5671,
+  "newToV9Features": 1305,
+  "exclusions": {
+    "source_or_reviewed": 8384,
+    "previous_row": 6000,
+    "format": 2040
+  },
+  "priorRowIndices": 6000,
+  "nearRejected": 4,
+  "groups": [
+    200,
+    199,
+    199,
+    199,
+    199,
+    199
+  ],
+  "rawMapSha256": "75bd28ab5f2c5d505250886ed841c1ddbf5691d68dc50d9c1ebe6469a5ee3749"
+}

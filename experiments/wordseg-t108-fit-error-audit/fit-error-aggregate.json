@@ -1,0 +1,227 @@
+{
+  "scope": "T92 fit-only unanimous labels (84 rows). Training v10 lexical types for OOV determination. No held or official benchmark labels; aggregate category error counts only. Do not train on fit sentences. Use categories only to guide new data.",
+  "arms": {
+    "T100": {
+      "total": {
+        "rows": 84,
+        "eligiblePositions": 2623,
+        "falseCut": 56,
+        "missingCut": 25,
+        "goldWords": 1033,
+        "matchedWords": 936,
+        "oovWords": 53,
+        "oovMatched": 20
+      },
+      "byCategory": {
+        "names": {
+          "rows": 19,
+          "eligiblePositions": 524,
+          "falseCut": 24,
+          "missingCut": 9,
+          "goldWords": 172,
+          "matchedWords": 141,
+          "oovWords": 25,
+          "oovMatched": 9
+        },
+        "compound": {
+          "rows": 13,
+          "eligiblePositions": 357,
+          "falseCut": 9,
+          "missingCut": 4,
+          "goldWords": 139,
+          "matchedWords": 122,
+          "oovWords": 10,
+          "oovMatched": 5
+        },
+        "chat": {
+          "rows": 15,
+          "eligiblePositions": 275,
+          "falseCut": 1,
+          "missingCut": 1,
+          "goldWords": 142,
+          "matchedWords": 139,
+          "oovWords": 1,
+          "oovMatched": 1
+        },
+        "orthography": {
+          "rows": 16,
+          "eligiblePositions": 461,
+          "falseCut": 9,
+          "missingCut": 3,
+          "goldWords": 179,
+          "matchedWords": 164,
+          "oovWords": 7,
+          "oovMatched": 1
+        },
+        "long": {
+          "rows": 7,
+          "eligiblePositions": 584,
+          "falseCut": 5,
+          "missingCut": 2,
+          "goldWords": 207,
+          "matchedWords": 198,
+          "oovWords": 5,
+          "oovMatched": 2
+        },
+        "mixed": {
+          "rows": 14,
+          "eligiblePositions": 422,
+          "falseCut": 8,
+          "missingCut": 6,
+          "goldWords": 194,
+          "matchedWords": 172,
+          "oovWords": 5,
+          "oovMatched": 2
+        }
+      }
+    },
+    "T102-95K": {
+      "total": {
+        "rows": 84,
+        "eligiblePositions": 2623,
+        "falseCut": 51,
+        "missingCut": 31,
+        "goldWords": 1033,
+        "matchedWords": 931,
+        "oovWords": 53,
+        "oovMatched": 20
+      },
+      "byCategory": {
+        "names": {
+          "rows": 19,
+          "eligiblePositions": 524,
+          "falseCut": 21,
+          "missingCut": 9,
+          "goldWords": 172,
+          "matchedWords": 143,
+          "oovWords": 25,
+          "oovMatched": 9
+        },
+        "compound": {
+          "rows": 13,
+          "eligiblePositions": 357,
+          "falseCut": 8,
+          "missingCut": 5,
+          "goldWords": 139,
+          "matchedWords": 121,
+          "oovWords": 10,
+          "oovMatched": 5
+        },
+        "chat": {
+          "rows": 15,
+          "eligiblePositions": 275,
+          "falseCut": 1,
+          "missingCut": 2,
+          "goldWords": 142,
+          "matchedWords": 137,
+          "oovWords": 1,
+          "oovMatched": 1
+        },
+        "orthography": {
+          "rows": 16,
+          "eligiblePositions": 461,
+          "falseCut": 11,
+          "missingCut": 6,
+          "goldWords": 179,
+          "matchedWords": 159,
+          "oovWords": 7,
+          "oovMatched": 1
+        },
+        "long": {
+          "rows": 7,
+          "eligiblePositions": 584,
+          "falseCut": 5,
+          "missingCut": 4,
+          "goldWords": 207,
+          "matchedWords": 194,
+          "oovWords": 5,
+          "oovMatched": 1
+        },
+        "mixed": {
+          "rows": 14,
+          "eligiblePositions": 422,
+          "falseCut": 5,
+          "missingCut": 5,
+          "goldWords": 194,
+          "matchedWords": 177,
+          "oovWords": 5,
+          "oovMatched": 3
+        }
+      }
+    },
+    "T102-291K": {
+      "total": {
+        "rows": 84,
+        "eligiblePositions": 2623,
+        "falseCut": 44,
+        "missingCut": 16,
+        "goldWords": 1033,
+        "matchedWords": 959,
+        "oovWords": 53,
+        "oovMatched": 26
+      },
+      "byCategory": {
+        "names": {
+          "rows": 19,
+          "eligiblePositions": 524,
+          "falseCut": 16,
+          "missingCut": 5,
+          "goldWords": 172,
+          "matchedWords": 154,
+          "oovWords": 25,
+          "oovMatched": 14
+        },
+        "compound": {
+          "rows": 13,
+          "eligiblePositions": 357,
+          "falseCut": 10,
+          "missingCut": 2,
+          "goldWords": 139,
+          "matchedWords": 125,
+          "oovWords": 10,
+          "oovMatched": 4
+        },
+        "chat": {
+          "rows": 15,
+          "eligiblePositions": 275,
+          "falseCut": 1,
+          "missingCut": 2,
+          "goldWords": 142,
+          "matchedWords": 137,
+          "oovWords": 1,
+          "oovMatched": 1
+        },
+        "orthography": {
+          "rows": 16,
+          "eligiblePositions": 461,
+          "falseCut": 7,
+          "missingCut": 4,
+          "goldWords": 179,
+          "matchedWords": 164,
+          "oovWords": 7,
+          "oovMatched": 1
+        },
+        "long": {
+          "rows": 7,
+          "eligiblePositions": 584,
+          "falseCut": 6,
+          "missingCut": 2,
+          "goldWords": 207,
+          "matchedWords": 197,
+          "oovWords": 5,
+          "oovMatched": 2
+        },
+        "mixed": {
+          "rows": 14,
+          "eligiblePositions": 422,
+          "falseCut": 4,
+          "missingCut": 1,
+          "goldWords": 194,
+          "matchedWords": 182,
+          "oovWords": 5,
+          "oovMatched": 4
+        }
+      }
+    }
+  }
+}

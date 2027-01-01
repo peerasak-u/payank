@@ -1,0 +1,59 @@
+{
+  "scope": "T105 frozen clean-teacher ensemble 95KB; single fit-selected size-Pareto candidate, 65,861 B lossless vs 68,824 B T102, fit -0.04424pp, selected for evaluation before seeing official score. No external teacher or old weak labels. No external teacher, no official tuning.",
+  "baseline": {
+    "wordF1": 80.23043665709936,
+    "boundaryF1": 90.45384999499659,
+    "rawBytes": 291709
+  },
+  "arms": {
+    "latest-mix-ep0": {
+      "wordF1": 77.84544442920937,
+      "boundaryF1": 89.3338892188972,
+      "rawBytes": 95099,
+      "sets": {
+        "tud": {
+          "rows": 363,
+          "wordF1": 80.205031361705,
+          "boundaryF1": 91.3234706117553,
+          "predictionSha256": "0578f533094a16a2c8a2c1d92587bd021bf4ffc02471e9f20def1e94763fc55f"
+        },
+        "ws160": {
+          "rows": 160,
+          "wordF1": 79.79290391350693,
+          "boundaryF1": 89.31282051282051,
+          "predictionSha256": "f884e90f5e63ee3263b5f609ee21d6f4a9ae5d644516f2146a30501a1adedea4"
+        },
+        "pud": {
+          "rows": 1000,
+          "wordF1": 77.11057856898323,
+          "boundaryF1": 90.11545743007225,
+          "predictionSha256": "05d65f5d017f5064ea749014022d45fe0800ec4be7890e768ea576ce66b33cb3"
+        },
+        "orchidndd": {
+          "rows": 1747,
+          "wordF1": 81.3883782271601,
+          "boundaryF1": 90.0072370984802,
+          "predictionSha256": "1c75b26b3a9fe7a53953a0a06d6d26b8909639d91e543f78e4f65f2778cd6032"
+        },
+        "vistec": {
+          "rows": 10000,
+          "wordF1": 78.76173802323731,
+          "boundaryF1": 89.29572485543294,
+          "predictionSha256": "2363a20223745ad699179de07a27ba02e534cd48e9849865357425c8326612d6"
+        },
+        "khm": {
+          "rows": 13731,
+          "wordF1": 71.07547612489927,
+          "boundaryF1": 86.32078605405118,
+          "predictionSha256": "478214bf8acb1d87742cab474d89292dbe4950b64591f899e7dd562407ae8627"
+        },
+        "bestdd": {
+          "rows": 13072,
+          "wordF1": 76.58400478497369,
+          "boundaryF1": 88.96172796966798,
+          "predictionSha256": "6c24c272ff628c2ed18cbab9f0e16136a2d554cefef2325358c853193d798908"
+        }
+      }
+    }
+  }
+}

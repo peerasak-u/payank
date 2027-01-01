@@ -1,0 +1,11 @@
+{
+  "rows": 1088,
+  "legal": 1088,
+  "rejected": 0,
+  "byPartition": {
+    "train": 1088
+  },
+  "shortCuts": 9140,
+  "longCuts": 8459,
+  "criterionDiff": 681
+}

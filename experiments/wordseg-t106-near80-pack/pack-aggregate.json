@@ -1,0 +1,39 @@
+{
+  "scope": "Exact lossless static four-symbol rANS, disk package only, decode once; after load the original 2-bit array and runtime are unchanged. No lexical dictionary or training.",
+  "models": {
+    "T102-291K": {
+      "rawWeightBytes": 262149,
+      "packedWeightBytes": 114446,
+      "rawPackageBytes": 291709,
+      "packedPackageBytes": 145028,
+      "weightSha256": "431ca56572fa26c49169fb7cbd8036fc357a38bdb01b55f19a0ba6d9aaa365cd",
+      "source": "payank-t102-diverse-distill/final/clean-b20-mix-ep0",
+      "symbols": 1048576,
+      "frequency": [
+        2,
+        427,
+        3343,
+        324
+      ],
+      "predictionParity100": true,
+      "decodeMedianMs": 18.598882000000003
+    },
+    "T102-95K": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 38245,
+      "rawPackageBytes": 95098,
+      "packedPackageBytes": 68824,
+      "weightSha256": "f23af8caaa9e115ed94d6913c1afc723220ba3d9d4d713c3cc1ed4d033a3891d",
+      "source": "payank-t102-diverse-distill/final/clean-b18-mix-ep0",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        765,
+        2874,
+        456
+      ],
+      "predictionParity100": true,
+      "decodeMedianMs": 5.471572000000037
+    }
+  }
+}

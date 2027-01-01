@@ -1,0 +1,986 @@
+{
+  "scope": "Own train only, stable = no criterion-specific masked UTF-16 boundary at either endpoint or inside token; pair/triple stable only if every participating lexical token stable. Lexical types include tokens with alphanumeric character; punctuation excluded; within-run contexts do not cross whitespace or punctuation; AcrossWhitespace allows crossing whitespace only. Shapes are coarse Thai consonant class, vowel position, tone/diacritic, Latin/digit categories; types are Unicode exact, no normalization.",
+  "rows": {
+    "v9": 8222,
+    "t98": 1048,
+    "v9Unique": 8222,
+    "t98Unique": 1048,
+    "exactOverlap": 0,
+    "whitespaceNormalizedOverlap": 0,
+    "normalizedChar5gramJaccardNearDuplicateT98Rows": {
+      "0.5": 60,
+      "0.7": 7,
+      "0.8": 0,
+      "0.9": 0
+    },
+    "nearDuplicateMethod": "Maximum cross-set normalized character 5-gram Jaccard, exact indexed scan for >=0.5; no paraphrase claims."
+  },
+  "short": {
+    "v9": {
+      "lengths": {
+        "count": 85666,
+        "mean": 4.665,
+        "median": 4.0,
+        "p90": 8,
+        "max": 42,
+        "bins": {
+          "7-10": 14593,
+          "2-3": 36164,
+          "4-6": 31335,
+          "1": 779,
+          "11+": 2795
+        }
+      },
+      "stableLengths": {
+        "count": 83438,
+        "mean": 4.621,
+        "median": 4.0,
+        "p90": 8,
+        "max": 42,
+        "bins": {
+          "7-10": 14101,
+          "2-3": 35535,
+          "4-6": 30552,
+          "1": 762,
+          "11+": 2488
+        }
+      },
+      "tokenOccurrences": 85666,
+      "maskedPotentialTokenOccurrences": 2228,
+      "tokenKindOccurrences": {
+        "thai": 82899,
+        "numeric": 1928,
+        "latin": 623,
+        "latin+numeric": 180,
+        "other": 11,
+        "mixedThaiLatinNumeric": 25
+      },
+      "stableTokenKindOccurrences": {
+        "thai": 80686,
+        "numeric": 1916,
+        "latin": 623,
+        "latin+numeric": 178,
+        "other": 11,
+        "mixedThaiLatinNumeric": 24
+      },
+      "rowsWithKind": {
+        "thai": 8222,
+        "numeric": 1455,
+        "latin": 493,
+        "latin+numeric": 171,
+        "other": 8,
+        "mixedThaiLatinNumeric": 21
+      }
+    },
+    "t98": {
+      "lengths": {
+        "count": 11060,
+        "mean": 4.547,
+        "median": 4.0,
+        "p90": 8,
+        "max": 28,
+        "bins": {
+          "7-10": 1859,
+          "2-3": 4631,
+          "4-6": 4049,
+          "11+": 275,
+          "1": 246
+        }
+      },
+      "stableLengths": {
+        "count": 10540,
+        "mean": 4.5,
+        "median": 4.0,
+        "p90": 8,
+        "max": 22,
+        "bins": {
+          "7-10": 1731,
+          "2-3": 4480,
+          "4-6": 3852,
+          "11+": 241,
+          "1": 236
+        }
+      },
+      "tokenOccurrences": 11060,
+      "maskedPotentialTokenOccurrences": 520,
+      "tokenKindOccurrences": {
+        "thai": 10707,
+        "numeric": 251,
+        "latin": 86,
+        "mixedThaiLatinNumeric": 5,
+        "latin+numeric": 7,
+        "other": 4
+      },
+      "stableTokenKindOccurrences": {
+        "thai": 10201,
+        "numeric": 241,
+        "latin": 84,
+        "mixedThaiLatinNumeric": 3,
+        "latin+numeric": 7,
+        "other": 4
+      },
+      "rowsWithKind": {
+        "thai": 1048,
+        "numeric": 176,
+        "latin": 60,
+        "mixedThaiLatinNumeric": 5,
+        "latin+numeric": 7,
+        "other": 2
+      }
+    },
+    "types": {
+      "token": {
+        "v9Potential": 12384,
+        "v9Stable": 11994,
+        "t98Potential": 2615,
+        "t98Stable": 2466,
+        "potentialNew": 749,
+        "stableNewVsStable": 689,
+        "stableNewVsAllPotential": 682,
+        "potentialOverlap": 1866,
+        "stableOverlap": 1777
+      },
+      "pair": {
+        "v9Potential": 42033,
+        "v9Stable": 40267,
+        "t98Potential": 5908,
+        "t98Stable": 5461,
+        "potentialNew": 3339,
+        "stableNewVsStable": 3073,
+        "stableNewVsAllPotential": 3049,
+        "potentialOverlap": 2569,
+        "stableOverlap": 2388
+      },
+      "triple": {
+        "v9Potential": 49565,
+        "v9Stable": 46729,
+        "t98Potential": 5864,
+        "t98Stable": 5244,
+        "potentialNew": 4864,
+        "stableNewVsStable": 4363,
+        "stableNewVsAllPotential": 4342,
+        "potentialOverlap": 1000,
+        "stableOverlap": 881
+      },
+      "shape": {
+        "v9Potential": 8026,
+        "v9Stable": 7712,
+        "t98Potential": 1849,
+        "t98Stable": 1733,
+        "potentialNew": 459,
+        "stableNewVsStable": 413,
+        "stableNewVsAllPotential": 408,
+        "potentialOverlap": 1390,
+        "stableOverlap": 1320
+      },
+      "thaiShape": {
+        "v9Potential": 7798,
+        "v9Stable": 7487,
+        "t98Potential": 1815,
+        "t98Stable": 1702,
+        "potentialNew": 451,
+        "stableNewVsStable": 407,
+        "stableNewVsAllPotential": 402,
+        "potentialOverlap": 1364,
+        "stableOverlap": 1295
+      },
+      "pairAcrossWhitespace": {
+        "v9Potential": 49483,
+        "v9Stable": 47432,
+        "t98Potential": 6924,
+        "t98Stable": 6412,
+        "potentialNew": 4213,
+        "stableNewVsStable": 3894,
+        "stableNewVsAllPotential": 3866,
+        "potentialOverlap": 2711,
+        "stableOverlap": 2518
+      },
+      "tripleAcrossWhitespace": {
+        "v9Potential": 60949,
+        "v9Stable": 57346,
+        "t98Potential": 7329,
+        "t98Stable": 6570,
+        "potentialNew": 6281,
+        "stableNewVsStable": 5643,
+        "stableNewVsAllPotential": 5621,
+        "potentialOverlap": 1048,
+        "stableOverlap": 927
+      }
+    }
+  },
+  "long": {
+    "v9": {
+      "lengths": {
+        "count": 81628,
+        "mean": 4.896,
+        "median": 4.0,
+        "p90": 9,
+        "max": 56,
+        "bins": {
+          "7-10": 13002,
+          "2-3": 34754,
+          "4-6": 28642,
+          "11+": 4453,
+          "1": 777
+        }
+      },
+      "stableLengths": {
+        "count": 77816,
+        "mean": 4.807,
+        "median": 4.0,
+        "p90": 8,
+        "max": 56,
+        "bins": {
+          "7-10": 12019,
+          "2-3": 33846,
+          "4-6": 27296,
+          "11+": 3897,
+          "1": 758
+        }
+      },
+      "tokenOccurrences": 81628,
+      "maskedPotentialTokenOccurrences": 3812,
+      "tokenKindOccurrences": {
+        "thai": 78862,
+        "numeric": 1925,
+        "latin": 619,
+        "latin+numeric": 180,
+        "mixedThaiLatinNumeric": 31,
+        "other": 11
+      },
+      "stableTokenKindOccurrences": {
+        "thai": 75072,
+        "numeric": 1912,
+        "latin": 615,
+        "latin+numeric": 177,
+        "mixedThaiLatinNumeric": 29,
+        "other": 11
+      },
+      "rowsWithKind": {
+        "thai": 8222,
+        "numeric": 1452,
+        "latin": 490,
+        "latin+numeric": 171,
+        "mixedThaiLatinNumeric": 27,
+        "other": 8
+      }
+    },
+    "t98": {
+      "lengths": {
+        "count": 10457,
+        "mean": 4.809,
+        "median": 4,
+        "p90": 8,
+        "max": 46,
+        "bins": {
+          "7-10": 1617,
+          "2-3": 4463,
+          "4-6": 3582,
+          "11+": 552,
+          "1": 243
+        }
+      },
+      "stableLengths": {
+        "count": 9779,
+        "mean": 4.672,
+        "median": 4,
+        "p90": 8,
+        "max": 46,
+        "bins": {
+          "7-10": 1450,
+          "2-3": 4295,
+          "4-6": 3387,
+          "11+": 414,
+          "1": 233
+        }
+      },
+      "tokenOccurrences": 10457,
+      "maskedPotentialTokenOccurrences": 678,
+      "tokenKindOccurrences": {
+        "thai": 10104,
+        "numeric": 251,
+        "latin": 83,
+        "mixedThaiLatinNumeric": 8,
+        "latin+numeric": 7,
+        "other": 4
+      },
+      "stableTokenKindOccurrences": {
+        "thai": 9442,
+        "numeric": 241,
+        "latin": 81,
+        "mixedThaiLatinNumeric": 4,
+        "latin+numeric": 7,
+        "other": 4
+      },
+      "rowsWithKind": {
+        "thai": 1048,
+        "numeric": 176,
+        "latin": 58,
+        "mixedThaiLatinNumeric": 7,
+        "latin+numeric": 7,
+        "other": 2
+      }
+    },
+    "types": {
+      "token": {
+        "v9Potential": 13394,
+        "v9Stable": 12468,
+        "t98Potential": 2615,
+        "t98Stable": 2423,
+        "potentialNew": 865,
+        "stableNewVsStable": 783,
+        "stableNewVsAllPotential": 770,
+        "potentialOverlap": 1750,
+        "stableOverlap": 1640
+      },
+      "pair": {
+        "v9Potential": 40410,
+        "v9Stable": 37402,
+        "t98Potential": 5605,
+        "t98Stable": 5045,
+        "potentialNew": 3217,
+        "stableNewVsStable": 2878,
+        "stableNewVsAllPotential": 2843,
+        "potentialOverlap": 2388,
+        "stableOverlap": 2167
+      },
+      "triple": {
+        "v9Potential": 46893,
+        "v9Stable": 42664,
+        "t98Potential": 5528,
+        "t98Stable": 4760,
+        "potentialNew": 4625,
+        "stableNewVsStable": 4007,
+        "stableNewVsAllPotential": 3980,
+        "potentialOverlap": 903,
+        "stableOverlap": 753
+      },
+      "shape": {
+        "v9Potential": 9334,
+        "v9Stable": 8584,
+        "t98Potential": 1905,
+        "t98Stable": 1739,
+        "potentialNew": 606,
+        "stableNewVsStable": 537,
+        "stableNewVsAllPotential": 521,
+        "potentialOverlap": 1299,
+        "stableOverlap": 1202
+      },
+      "thaiShape": {
+        "v9Potential": 9099,
+        "v9Stable": 8353,
+        "t98Potential": 1868,
+        "t98Stable": 1707,
+        "potentialNew": 595,
+        "stableNewVsStable": 530,
+        "stableNewVsAllPotential": 514,
+        "potentialOverlap": 1273,
+        "stableOverlap": 1177
+      },
+      "pairAcrossWhitespace": {
+        "v9Potential": 47934,
+        "v9Stable": 44434,
+        "t98Potential": 6623,
+        "t98Stable": 5978,
+        "potentialNew": 4106,
+        "stableNewVsStable": 3695,
+        "stableNewVsAllPotential": 3654,
+        "potentialOverlap": 2517,
+        "stableOverlap": 2283
+      },
+      "tripleAcrossWhitespace": {
+        "v9Potential": 57998,
+        "v9Stable": 52521,
+        "t98Potential": 6935,
+        "t98Stable": 5997,
+        "potentialNew": 5994,
+        "stableNewVsStable": 5208,
+        "stableNewVsAllPotential": 5180,
+        "potentialOverlap": 941,
+        "stableOverlap": 789
+      }
+    }
+  },
+  "masks": {
+    "v9": {
+      "S_rows": 976,
+      "L_rows": 1448,
+      "S_positions": 1686,
+      "L_positions": 2550
+    },
+    "t98": {
+      "S_rows": 232,
+      "L_rows": 291,
+      "S_positions": 374,
+      "L_positions": 528
+    }
+  },
+  "cohortCoverage": {
+    "category": {
+      "broad-reannotation": {
+        "rows": 1048,
+        "masks": {
+          "S_rows": 232,
+          "L_rows": 291,
+          "S_positions": 374,
+          "L_positions": 528
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 689,
+          "newStableShapesVsStable": 407,
+          "kindOccurrences": {
+            "thai": 10201,
+            "numeric": 241,
+            "latin": 84,
+            "mixedThaiLatinNumeric": 3,
+            "latin+numeric": 7,
+            "other": 4
+          },
+          "lengths": {
+            "count": 10540,
+            "mean": 4.5,
+            "median": 4.0,
+            "p90": 8,
+            "max": 22,
+            "bins": {
+              "7-10": 1731,
+              "2-3": 4480,
+              "4-6": 3852,
+              "11+": 241,
+              "1": 236
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 783,
+          "newStableShapesVsStable": 530,
+          "kindOccurrences": {
+            "thai": 9442,
+            "numeric": 241,
+            "latin": 81,
+            "mixedThaiLatinNumeric": 4,
+            "latin+numeric": 7,
+            "other": 4
+          },
+          "lengths": {
+            "count": 9779,
+            "mean": 4.672,
+            "median": 4,
+            "p90": 8,
+            "max": 46,
+            "bins": {
+              "7-10": 1450,
+              "2-3": 4295,
+              "4-6": 3387,
+              "11+": 414,
+              "1": 233
+            }
+          }
+        }
+      }
+    },
+    "source": {
+      "talpco-weakword": {
+        "rows": 172,
+        "masks": {
+          "S_rows": 23,
+          "L_rows": 19,
+          "S_positions": 24,
+          "L_positions": 21
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 15,
+          "newStableShapesVsStable": 10,
+          "kindOccurrences": {
+            "thai": 1140,
+            "numeric": 23
+          },
+          "lengths": {
+            "count": 1163,
+            "mean": 3.891,
+            "median": 3,
+            "p90": 6,
+            "max": 14,
+            "bins": {
+              "7-10": 108,
+              "2-3": 562,
+              "4-6": 458,
+              "1": 26,
+              "11+": 9
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 17,
+          "newStableShapesVsStable": 11,
+          "kindOccurrences": {
+            "thai": 1134,
+            "numeric": 23
+          },
+          "lengths": {
+            "count": 1157,
+            "mean": 3.929,
+            "median": 3,
+            "p90": 7,
+            "max": 17,
+            "bins": {
+              "7-10": 109,
+              "2-3": 561,
+              "4-6": 449,
+              "1": 26,
+              "11+": 12
+            }
+          }
+        }
+      },
+      "tatoeba": {
+        "rows": 463,
+        "masks": {
+          "S_rows": 47,
+          "L_rows": 57,
+          "S_positions": 52,
+          "L_positions": 61
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 100,
+          "newStableShapesVsStable": 60,
+          "kindOccurrences": {
+            "thai": 2820,
+            "numeric": 46,
+            "latin": 1
+          },
+          "lengths": {
+            "count": 2867,
+            "mean": 3.793,
+            "median": 3,
+            "p90": 6,
+            "max": 16,
+            "bins": {
+              "2-3": 1638,
+              "4-6": 912,
+              "7-10": 255,
+              "11+": 6,
+              "1": 56
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 106,
+          "newStableShapesVsStable": 68,
+          "kindOccurrences": {
+            "thai": 2773,
+            "numeric": 46,
+            "latin": 1
+          },
+          "lengths": {
+            "count": 2820,
+            "mean": 3.819,
+            "median": 3.0,
+            "p90": 6,
+            "max": 16,
+            "bins": {
+              "2-3": 1632,
+              "4-6": 865,
+              "7-10": 244,
+              "11+": 23,
+              "1": 56
+            }
+          }
+        }
+      },
+      "authored-multiregister-v8": {
+        "rows": 174,
+        "masks": {
+          "S_rows": 57,
+          "L_rows": 98,
+          "S_positions": 86,
+          "L_positions": 176
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 2,
+          "newStableShapesVsStable": 2,
+          "kindOccurrences": {
+            "thai": 2317
+          },
+          "lengths": {
+            "count": 2317,
+            "mean": 5.145,
+            "median": 5,
+            "p90": 8,
+            "max": 14,
+            "bins": {
+              "2-3": 723,
+              "4-6": 982,
+              "7-10": 524,
+              "11+": 88
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 3,
+          "newStableShapesVsStable": 3,
+          "kindOccurrences": {
+            "thai": 2064
+          },
+          "lengths": {
+            "count": 2064,
+            "mean": 5.268,
+            "median": 5.0,
+            "p90": 9,
+            "max": 21,
+            "bins": {
+              "2-3": 674,
+              "4-6": 854,
+              "7-10": 431,
+              "11+": 105
+            }
+          }
+        }
+      },
+      "wiki": {
+        "rows": 239,
+        "masks": {
+          "S_rows": 105,
+          "L_rows": 117,
+          "S_positions": 212,
+          "L_positions": 270
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 578,
+          "newStableShapesVsStable": 340,
+          "kindOccurrences": {
+            "numeric": 172,
+            "thai": 3924,
+            "latin": 83,
+            "mixedThaiLatinNumeric": 3,
+            "latin+numeric": 7,
+            "other": 4
+          },
+          "lengths": {
+            "count": 4193,
+            "mean": 4.798,
+            "median": 4,
+            "p90": 8,
+            "max": 22,
+            "bins": {
+              "4-6": 1500,
+              "7-10": 844,
+              "2-3": 1557,
+              "1": 154,
+              "11+": 138
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 662,
+          "newStableShapesVsStable": 451,
+          "kindOccurrences": {
+            "numeric": 172,
+            "thai": 3471,
+            "latin": 80,
+            "mixedThaiLatinNumeric": 4,
+            "latin+numeric": 7,
+            "other": 4
+          },
+          "lengths": {
+            "count": 3738,
+            "mean": 5.217,
+            "median": 4.0,
+            "p90": 10,
+            "max": 46,
+            "bins": {
+              "4-6": 1219,
+              "7-10": 666,
+              "2-3": 1428,
+              "1": 151,
+              "11+": 274
+            }
+          }
+        }
+      }
+    },
+    "domain": {
+      "talpco-weakword": {
+        "rows": 172,
+        "masks": {
+          "S_rows": 23,
+          "L_rows": 19,
+          "S_positions": 24,
+          "L_positions": 21
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 15,
+          "newStableShapesVsStable": 10,
+          "kindOccurrences": {
+            "thai": 1140,
+            "numeric": 23
+          },
+          "lengths": {
+            "count": 1163,
+            "mean": 3.891,
+            "median": 3,
+            "p90": 6,
+            "max": 14,
+            "bins": {
+              "7-10": 108,
+              "2-3": 562,
+              "4-6": 458,
+              "1": 26,
+              "11+": 9
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 17,
+          "newStableShapesVsStable": 11,
+          "kindOccurrences": {
+            "thai": 1134,
+            "numeric": 23
+          },
+          "lengths": {
+            "count": 1157,
+            "mean": 3.929,
+            "median": 3,
+            "p90": 7,
+            "max": 17,
+            "bins": {
+              "7-10": 109,
+              "2-3": 561,
+              "4-6": 449,
+              "1": 26,
+              "11+": 12
+            }
+          }
+        }
+      },
+      "tatoeba": {
+        "rows": 463,
+        "masks": {
+          "S_rows": 47,
+          "L_rows": 57,
+          "S_positions": 52,
+          "L_positions": 61
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 100,
+          "newStableShapesVsStable": 60,
+          "kindOccurrences": {
+            "thai": 2820,
+            "numeric": 46,
+            "latin": 1
+          },
+          "lengths": {
+            "count": 2867,
+            "mean": 3.793,
+            "median": 3,
+            "p90": 6,
+            "max": 16,
+            "bins": {
+              "2-3": 1638,
+              "4-6": 912,
+              "7-10": 255,
+              "11+": 6,
+              "1": 56
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 106,
+          "newStableShapesVsStable": 68,
+          "kindOccurrences": {
+            "thai": 2773,
+            "numeric": 46,
+            "latin": 1
+          },
+          "lengths": {
+            "count": 2820,
+            "mean": 3.819,
+            "median": 3.0,
+            "p90": 6,
+            "max": 16,
+            "bins": {
+              "2-3": 1632,
+              "4-6": 865,
+              "7-10": 244,
+              "11+": 23,
+              "1": 56
+            }
+          }
+        }
+      },
+      "authored-multiregister-v8": {
+        "rows": 174,
+        "masks": {
+          "S_rows": 57,
+          "L_rows": 98,
+          "S_positions": 86,
+          "L_positions": 176
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 2,
+          "newStableShapesVsStable": 2,
+          "kindOccurrences": {
+            "thai": 2317
+          },
+          "lengths": {
+            "count": 2317,
+            "mean": 5.145,
+            "median": 5,
+            "p90": 8,
+            "max": 14,
+            "bins": {
+              "2-3": 723,
+              "4-6": 982,
+              "7-10": 524,
+              "11+": 88
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 3,
+          "newStableShapesVsStable": 3,
+          "kindOccurrences": {
+            "thai": 2064
+          },
+          "lengths": {
+            "count": 2064,
+            "mean": 5.268,
+            "median": 5.0,
+            "p90": 9,
+            "max": 21,
+            "bins": {
+              "2-3": 674,
+              "4-6": 854,
+              "7-10": 431,
+              "11+": 105
+            }
+          }
+        }
+      },
+      "wiki": {
+        "rows": 239,
+        "masks": {
+          "S_rows": 105,
+          "L_rows": 117,
+          "S_positions": 212,
+          "L_positions": 270
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 578,
+          "newStableShapesVsStable": 340,
+          "kindOccurrences": {
+            "numeric": 172,
+            "thai": 3924,
+            "latin": 83,
+            "mixedThaiLatinNumeric": 3,
+            "latin+numeric": 7,
+            "other": 4
+          },
+          "lengths": {
+            "count": 4193,
+            "mean": 4.798,
+            "median": 4,
+            "p90": 8,
+            "max": 22,
+            "bins": {
+              "4-6": 1500,
+              "7-10": 844,
+              "2-3": 1557,
+              "1": 154,
+              "11+": 138
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 662,
+          "newStableShapesVsStable": 451,
+          "kindOccurrences": {
+            "numeric": 172,
+            "thai": 3471,
+            "latin": 80,
+            "mixedThaiLatinNumeric": 4,
+            "latin+numeric": 7,
+            "other": 4
+          },
+          "lengths": {
+            "count": 3738,
+            "mean": 5.217,
+            "median": 4.0,
+            "p90": 10,
+            "max": 46,
+            "bins": {
+              "4-6": 1219,
+              "7-10": 666,
+              "2-3": 1428,
+              "1": 151,
+              "11+": 274
+            }
+          }
+        }
+      }
+    },
+    "arm": {
+      "structural-diversity": {
+        "rows": 1048,
+        "masks": {
+          "S_rows": 232,
+          "L_rows": 291,
+          "S_positions": 374,
+          "L_positions": 528
+        },
+        "S": {
+          "newStableTokenTypesVsStable": 689,
+          "newStableShapesVsStable": 407,
+          "kindOccurrences": {
+            "thai": 10201,
+            "numeric": 241,
+            "latin": 84,
+            "mixedThaiLatinNumeric": 3,
+            "latin+numeric": 7,
+            "other": 4
+          },
+          "lengths": {
+            "count": 10540,
+            "mean": 4.5,
+            "median": 4.0,
+            "p90": 8,
+            "max": 22,
+            "bins": {
+              "7-10": 1731,
+              "2-3": 4480,
+              "4-6": 3852,
+              "11+": 241,
+              "1": 236
+            }
+          }
+        },
+        "L": {
+          "newStableTokenTypesVsStable": 783,
+          "newStableShapesVsStable": 530,
+          "kindOccurrences": {
+            "thai": 9442,
+            "numeric": 241,
+            "latin": 81,
+            "mixedThaiLatinNumeric": 4,
+            "latin+numeric": 7,
+            "other": 4
+          },
+          "lengths": {
+            "count": 9779,
+            "mean": 4.672,
+            "median": 4,
+            "p90": 8,
+            "max": 46,
+            "bins": {
+              "7-10": 1450,
+              "2-3": 4295,
+              "4-6": 3387,
+              "11+": 414,
+              "1": 233
+            }
+          }
+        }
+      }
+    }
+  }
+}

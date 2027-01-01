@@ -1,0 +1,13 @@
+T98 vs v9 post-strict own-train coverage (no evaluation/legacy labels used)
+
+T98 adds 1,048 unique training passages to 8,222 v9 rows: zero exact or whitespace-normalized raw overlap. 60 T98 rows have normalized character 5-gram Jaccard >=.5 to v9, 7 >=.7, none >=.8; moderate overlap merits family-aware dedupe/adjudication, but this is not a paraphrase guarantee.
+
+Stable lexical types wholly absent from all v9 potential types: S 682 / L 770 (potential new 749/865); coarse Thai spelling shapes S 402 / L 514 (potential new 451/595). Stable contiguous pairs S 3,049 / L 2,843; triples S 4,342 / L 3,980. Contexts allowing whitespace but not punctuation: new stable S/L pairs 3,866/3,654, triples 5,621/5,180. Strongly vocabulary- and spelling-diverse, not just repeated familiar words. Compared with T92 (313/370 novel stable lexical types, 131/193 Thai shapes), T98 grows vocabulary/shape further with 2.6x rows, while T92 remains context-efficient.
+
+Mask discipline: 374 S masks across 232 rows; 528 L across 291 rows. Fully stable lexical occurrences: 10,540/11,060 S (95.3%), 9,779/10,457 L (93.5%); conservative stability excludes masked endpoint/interior spans. Stable mean lengths S 4.50, L 4.67 vs v9 4.62/4.81, p90=8 both. Stable >=11-code-point occurrences 241 S and 414 L, still a lower proportion than v9. New longer terms are better represented in absolute count versus T92, not proportionally sufficient.
+
+Numeric/mixed: 176 rows include numeric tokens, 60 include Latin (58 L), 7 Latin+digits, 5 mixed Thai/Latin/numeric S (7 L). Source provenance: Tatoeba 463, Wiki 239, authored multiregister 174, TALPCo-origin 172. All rows are strict own-review training labels; source names identify raw origin only.
+
+Next: prioritize high-quality naturally occurring longer technical/administrative terms and long unusual transliteration/spelling-family contrasts, with genuinely independent sources and low near-duplicate similarity. T98 strongly expands novel lexical and spelling types, but long lexical proportions and mixed identifier variety are still growth opportunities. Coverage does not prove segmentation performance.
+
+Source-specific caveat: Wiki is only 239/1,048 rows (23%), yet contributes 578 S / 662 L new stable lexical types relative to v9 stable set and 340/451 Thai shapes. Other sources: Tatoeba 100/106 types and 60/68 shapes, TALPCo-origin 15/17 and 10/11, authored multiregister 2/3 and 2/3. Sets overlap, so these are not additive, but the novelty gain is strongly Wiki-driven. Long stable terms are also concentrated in Wiki (138 S / 274 L >=11) and authored multiregister (88/105), while Tatoeba and TALPCo contribute only 15/35 combined. A non-Wiki natural technical/admin source is therefore the strongest remaining coverage gap.

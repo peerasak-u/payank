@@ -1,0 +1,22 @@
+{
+  "scope": "Independent strict T98 gate: no majority-clearing of A/B/C disagreement; EGC/Thai legal cuts, exact raw hash and per-task legal mask budgets. Training only.",
+  "counts": {
+    "candidateRows": 1088,
+    "accepted": 1048,
+    "exact": 732,
+    "shortMaskLegal": 339,
+    "longMaskLegal": 485,
+    "shortMaskAll": 374,
+    "longMaskAll": 528,
+    "nonThaiMaskPositions": 43,
+    "thirdRows": 473,
+    "thirdExactPair": 291,
+    "partial": 316,
+    "quarantined": 40,
+    "reject:third uncertain": 37,
+    "thirdNonExactPair": 145,
+    "reject:insufficient legal supervision": 3
+  },
+  "accepted": 1048,
+  "quarantined": 40
+}

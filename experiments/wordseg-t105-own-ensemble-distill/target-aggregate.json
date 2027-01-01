@@ -1,0 +1,75 @@
+{
+  "scope": "Own clean v8/v9/v10 float teachers; threshold absorbed before predeclared weighted average; teacher-only and 80/20 own training hard-label mixtures; v10 clean training features only. No held or official evaluation.",
+  "positions": 282579,
+  "sources": [
+    {
+      "id": "payank-t90-nonwiki-growth/expanded-b18-ep2-float",
+      "bias": -0.8142886161804199,
+      "weightsSha256": "2e1f0b270e412ee83a984748e55b1c95581b26aaa71a899c272e80b68c94bbf4"
+    },
+    {
+      "id": "payank-t93-contrast-growth/expanded-b18-ep2-float",
+      "bias": -0.5358820676803588,
+      "weightsSha256": "bd5218ea14c967e43ef5326fb38381b3ed5d9b7956adacf353490bff135039da"
+    },
+    {
+      "id": "payank-t101-diverse-growth/expanded-b18-ep4-float",
+      "bias": -0.3014077186584473,
+      "weightsSha256": "6a6a722b8b52b591bb5c7f99df892e47ac3cd7f51bf2219ea47fe2f68d16f4d4"
+    }
+  ],
+  "arms": [
+    {
+      "bits": 18,
+      "variant": "uniform",
+      "teacherIds": [
+        "payank-t90-nonwiki-growth/expanded-b18-ep2-float",
+        "payank-t93-contrast-growth/expanded-b18-ep2-float",
+        "payank-t101-diverse-growth/expanded-b18-ep4-float"
+      ],
+      "mixture": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "observedCoefficients": 262132,
+      "unobservedCoefficients": 12,
+      "levels": [
+        -127,
+        -30,
+        0,
+        34
+      ],
+      "scale": 0.012481646288287913,
+      "bias": -0.5505261341730754,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 65541
+    },
+    {
+      "bits": 18,
+      "variant": "latest",
+      "teacherIds": [
+        "payank-t90-nonwiki-growth/expanded-b18-ep2-float",
+        "payank-t93-contrast-growth/expanded-b18-ep2-float",
+        "payank-t101-diverse-growth/expanded-b18-ep4-float"
+      ],
+      "mixture": [
+        0.2,
+        0.3,
+        0.5
+      ],
+      "observedCoefficients": 262132,
+      "unobservedCoefficients": 12,
+      "levels": [
+        -127,
+        -30,
+        0,
+        34
+      ],
+      "scale": 0.012715984724179204,
+      "bias": -0.4743262028694153,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 65541
+    }
+  ]
+}

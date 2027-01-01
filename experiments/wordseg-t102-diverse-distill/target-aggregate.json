@@ -1,0 +1,54 @@
+{
+  "scope": "Clean-only teacher weights from T101 raw diversity clean-v10 consensus, no old-label or external model targets. Zero level exact, quantizer fits observed training features only, unobserved features remain zero. Teacher-only vs hard-short/teacher mixture distillation.",
+  "positions": 282579,
+  "arms": [
+    {
+      "bits": 16,
+      "teacherId": "expanded-b16-ep8-float",
+      "observedCoefficients": 65536,
+      "unobservedCoefficients": 0,
+      "levels": [
+        -127,
+        -30,
+        0,
+        36
+      ],
+      "scale": 0.0168932629431833,
+      "bias": -0.5590422868728637,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 16389
+    },
+    {
+      "bits": 18,
+      "teacherId": "expanded-b18-ep4-float",
+      "observedCoefficients": 262132,
+      "unobservedCoefficients": 12,
+      "levels": [
+        -127,
+        -30,
+        0,
+        33
+      ],
+      "scale": 0.013394516230153591,
+      "bias": -0.3014077186584473,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 65541
+    },
+    {
+      "bits": 20,
+      "teacherId": "expanded-b20-ep8-packed",
+      "observedCoefficients": 950775,
+      "unobservedCoefficients": 97801,
+      "levels": [
+        -127,
+        -35,
+        0,
+        37
+      ],
+      "scale": 0.01065752570212457,
+      "bias": -0.9967840909957886,
+      "teacherFitFrozenThresholdIncluded": false,
+      "rawPackedBytes": 262149
+    }
+  ]
+}

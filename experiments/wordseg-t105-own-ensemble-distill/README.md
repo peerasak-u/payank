@@ -1,0 +1,2 @@
+# T105 own clean ensemble distilled into a single 2-bit student
+Predeclared uniform or latest-weighted calibrated average of three own clean float b18 teachers (T90/T93/T101), same v10 features and exact-zero student, no external or old weak labels. Best latest mix ep0 fit89.99046 vs T10290.03470 (−.04424 pp) but rANS package65,861 vs68,824 B. Freeze and evaluate only this size-Pareto candidate (not all arms): official77.8454 /89.3339, below T94 and T102, no promotion. Retain as failed/diagnostic arm.

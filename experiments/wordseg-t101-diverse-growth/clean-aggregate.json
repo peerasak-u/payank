@@ -1,0 +1,12 @@
+{
+  "scope": "Strict v10: preserve v9 control; add T98 raw structural diversity independently reannotated. No old weak labels.",
+  "rows": 9270,
+  "by_source": {
+    "T93-clean-v9": 8222,
+    "T98-diverse": 1048
+  },
+  "chars": 463794,
+  "shortMasked": 2060,
+  "longMasked": 3078,
+  "quarantined": {}
+}

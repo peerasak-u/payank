@@ -1,0 +1,75 @@
+{
+  "scope": "Targeted diverse raw training rows reannotated independently in fresh AI contexts; never old weak labels. Separate S/L masks, uncertain rows quarantined. All train-only, no held/model data.",
+  "overall": {
+    "rows": 1195,
+    "shortExact": 909,
+    "longExact": 843,
+    "bothExact": 799,
+    "shortTP": 16299,
+    "shortTotal": 33038,
+    "longTP": 15438,
+    "longTotal": 31465,
+    "uncertainRows": 107,
+    "accepted": 1088,
+    "acceptedPartial": 331,
+    "shortBoundaryAgreementF1": 0.9866820025425268,
+    "longBoundaryAgreementF1": 0.9812807881773399
+  },
+  "by_arm": {
+    "talpco-weakword": {
+      "rows": 175,
+      "shortExact": 152,
+      "longExact": 156,
+      "bothExact": 149,
+      "shortTP": 1214,
+      "shortTotal": 2453,
+      "longTP": 1206,
+      "longTotal": 2431,
+      "uncertainRows": 3,
+      "shortBoundaryAgreementF1": 0.9898083978801467,
+      "longBoundaryAgreementF1": 0.9921842863019333
+    },
+    "tatoeba": {
+      "rows": 480,
+      "shortExact": 433,
+      "longExact": 421,
+      "bothExact": 414,
+      "shortTP": 3301,
+      "shortTotal": 6653,
+      "longTP": 3263,
+      "longTotal": 6587,
+      "uncertainRows": 11,
+      "shortBoundaryAgreementF1": 0.9923342852848339,
+      "longBoundaryAgreementF1": 0.990739335053894
+    },
+    "authored-multiregister-v8": {
+      "rows": 180,
+      "shortExact": 133,
+      "longExact": 88,
+      "bothExact": 84,
+      "shortTP": 2474,
+      "shortTotal": 5012,
+      "longTP": 2305,
+      "longTotal": 4756,
+      "uncertainRows": 1,
+      "shortBoundaryAgreementF1": 0.9872306464485235,
+      "longBoundaryAgreementF1": 0.9693019343986543
+    },
+    "wiki": {
+      "rows": 360,
+      "shortExact": 191,
+      "longExact": 178,
+      "bothExact": 152,
+      "shortTP": 9310,
+      "shortTotal": 18920,
+      "longTP": 8664,
+      "longTotal": 17691,
+      "uncertainRows": 92,
+      "shortBoundaryAgreementF1": 0.9841437632135307,
+      "longBoundaryAgreementF1": 0.979481092080719
+    }
+  },
+  "shortMasked": 340,
+  "longMasked": 472,
+  "quarantined": 107
+}
