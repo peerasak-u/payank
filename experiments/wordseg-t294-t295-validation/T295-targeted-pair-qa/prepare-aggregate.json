@@ -1,0 +1,23 @@
+[
+  {
+    "fold": 0,
+    "basePositions": 216135,
+    "appendedPositions": 92,
+    "total": 216227,
+    "eachLabel": 46
+  },
+  {
+    "fold": 1,
+    "basePositions": 215683,
+    "appendedPositions": 92,
+    "total": 215775,
+    "eachLabel": 46
+  },
+  {
+    "fold": 2,
+    "basePositions": 218014,
+    "appendedPositions": 92,
+    "total": 218106,
+    "eachLabel": 46
+  }
+]

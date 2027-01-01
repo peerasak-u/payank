@@ -1,0 +1,5 @@
+# T295 target-only contextual pair supervision
+
+A new author produced 59 novel matched contextual pairs (118 raw sentences), exact 2-left/2-right character key, one internal no-cut in a novel lexical word, one genuine cut in a separate context. Raw exact/near guard against recovered train, older authored data, already frozen T294 raw and all 40,073 official raw only kept all 59. Four independent blind target-only reviewers (two per batch) saw only raw text and target offsets. 105/118 both-high agreed with author; 46/59 full pairs passed (92 trusted short-only gaps). This is substantially stronger label agreement than full-row T293 but does not imply better model transfer.
+
+Fixed equal-budget matched-repeat comparison on reused own-source grouped OOF, baseline T289 balanced span. New vs repeat OOV recall +0.051/0 pp; Word F1 -0.056/-0.012 pp. Vs original baseline OOV −0.153/+0.686 pp, overall Word F1 −0.071/−0.041 pp. Gate fails; no full model change. All twelve experimental fold checkpoints retained privately, no official or supplement label training. No runtime dictionary or extra architecture.

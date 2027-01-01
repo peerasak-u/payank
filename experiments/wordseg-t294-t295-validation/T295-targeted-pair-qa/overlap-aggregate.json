@@ -1,0 +1,20 @@
+{
+  "pairsSubmitted": 59,
+  "pairsRetained": 59,
+  "rowsRetained": 118,
+  "excluded": {},
+  "refRows": 11250,
+  "officialRawCounts": {
+    "tud": 363,
+    "pud": 1000,
+    "ws160": 160,
+    "vistec": 10000,
+    "bestdd": 13072,
+    "orchidndd": 1747,
+    "khm": 13731
+  },
+  "batchCounts": [
+    59,
+    59
+  ]
+}

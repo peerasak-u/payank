@@ -1,0 +1,32 @@
+{
+  "register": "scholarly",
+  "docs": 20,
+  "shortTokens": {
+    "wordF1": 94.3620178041543,
+    "boundaryF1": 97.8441127694859,
+    "wordCounts": [
+      636,
+      663,
+      685
+    ],
+    "boundaryCounts": [
+      590,
+      592,
+      614
+    ]
+  },
+  "longTokens": {
+    "wordF1": 80.60548722800378,
+    "boundaryF1": 91.80327868852459,
+    "wordCounts": [
+      426,
+      493,
+      564
+    ],
+    "boundaryCounts": [
+      420,
+      422,
+      493
+    ]
+  }
+}

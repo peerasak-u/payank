@@ -1,0 +1,32 @@
+{
+  "register": "legal",
+  "docs": 20,
+  "shortTokens": {
+    "wordF1": 93.8722294654498,
+    "boundaryF1": 97.43178170144462,
+    "wordCounts": [
+      720,
+      763,
+      771
+    ],
+    "boundaryCounts": [
+      607,
+      619,
+      627
+    ]
+  },
+  "longTokens": {
+    "wordF1": 90.70958302852962,
+    "boundaryF1": 95.64411492122335,
+    "wordCounts": [
+      620,
+      687,
+      680
+    ],
+    "boundaryCounts": [
+      516,
+      543,
+      536
+    ]
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "scope": "Pre-freeze natural supplemental source-specific, no external historical independence beyond provenance and raw overlap checks; both SHORT independent references reported, no official accuracy.",
+  "register": "tourism",
+  "docsSubmitted": 20,
+  "docsValid": 20,
+  "strictAgreedDocs": 0,
+  "reviewerA": {
+    "docs": 20,
+    "models": {
+      "T131": {
+        "wordF1": 79.97705106138841,
+        "boundaryF1": 90.95928226363009,
+        "wordCounts": [
+          697,
+          863,
+          880
+        ],
+        "boundaryCounts": [
+          659,
+          716,
+          733
+        ]
+      },
+      "T280": {
+        "wordF1": 80.88836937463472,
+        "boundaryF1": 91.3196894848271,
+        "wordCounts": [
+          692,
+          831,
+          880
+        ],
+        "boundaryCounts": [
+          647,
+          684,
+          733
+        ]
+      },
+      "T292": {
+        "wordF1": 80.09395184967704,
+        "boundaryF1": 90.98651525904897,
+        "wordCounts": [
+          682,
+          823,
+          880
+        ],
+        "boundaryCounts": [
+          641,
+          676,
+          733
+        ]
+      }
+    },
+    "T292Deltas": {
+      "T131": {
+        "wordPP": 0.11690078828863193,
+        "paired95CI": [
+          -2.1914946389195817,
+          2.2753640137794124
+        ]
+      },
+      "T280": {
+        "wordPP": -0.7944175249576801,
+        "paired95CI": [
+          -1.5783792511932961,
+          0.024542414928852216
+        ]
+      }
+    }
+  },
+  "reviewerB": {
+    "docs": 20,
+    "models": {
+      "T131": {
+        "wordF1": 78.08450704225352,
+        "boundaryF1": 90.20931802835922,
+        "wordCounts": [
+          693,
+          863,
+          912
+        ],
+        "boundaryCounts": [
+          668,
+          716,
+          765
+        ]
+      },
+      "T280": {
+        "wordF1": 78.14113597246127,
+        "boundaryF1": 90.13112491373361,
+        "wordCounts": [
+          681,
+          831,
+          912
+        ],
+        "boundaryCounts": [
+          653,
+          684,
+          765
+        ]
+      },
+      "T292": {
+        "wordF1": 77.46397694524495,
+        "boundaryF1": 89.79875086745315,
+        "wordCounts": [
+          672,
+          823,
+          912
+        ],
+        "boundaryCounts": [
+          647,
+          676,
+          765
+        ]
+      }
+    },
+    "T292Deltas": {
+      "T131": {
+        "wordPP": -0.6205300970085688,
+        "paired95CI": [
+          -2.6972251927249715,
+          1.520594608090908
+        ]
+      },
+      "T280": {
+        "wordPP": -0.6771590272163195,
+        "paired95CI": [
+          -1.4987308433636926,
+          0.1451194083726653
+        ]
+      }
+    }
+  },
+  "strictAgreedSensitivity": null
+}

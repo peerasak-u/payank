@@ -1,0 +1,26 @@
+{
+  "rows": 118,
+  "reviewerAgree": 108,
+  "allHigh": 105,
+  "reviewerBothHighAuthorExact": 105,
+  "totalPairs": 59,
+  "acceptedPairs": 46,
+  "acceptedPositions": 92,
+  "gate": true,
+  "batches": [
+    {
+      "batch": 0,
+      "rows": 59,
+      "bothHigh": 56,
+      "reviewerAgree": 56,
+      "pass": 56
+    },
+    {
+      "batch": 1,
+      "rows": 59,
+      "bothHigh": 49,
+      "reviewerAgree": 52,
+      "pass": 49
+    }
+  ]
+}

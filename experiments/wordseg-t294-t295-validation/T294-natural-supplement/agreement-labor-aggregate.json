@@ -1,0 +1,32 @@
+{
+  "register": "labor",
+  "docs": 20,
+  "shortTokens": {
+    "wordF1": 94.95192307692308,
+    "boundaryF1": 97.98850574712644,
+    "wordCounts": [
+      395,
+      422,
+      410
+    ],
+    "boundaryCounts": [
+      341,
+      354,
+      342
+    ]
+  },
+  "longTokens": {
+    "wordF1": 78.68852459016394,
+    "boundaryF1": 90.60402684563758,
+    "wordCounts": [
+      288,
+      347,
+      385
+    ],
+    "boundaryCounts": [
+      270,
+      279,
+      317
+    ]
+  }
+}

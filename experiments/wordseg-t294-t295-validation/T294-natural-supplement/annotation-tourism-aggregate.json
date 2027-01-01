@@ -1,0 +1,9 @@
+{
+  "register": "tourism",
+  "rows": 20,
+  "valid": 20,
+  "invalid": 0,
+  "strict": 0,
+  "exactS": 6,
+  "exactL": 4
+}

@@ -1,0 +1,32 @@
+{
+  "register": "tech",
+  "docs": 9,
+  "shortTokens": {
+    "wordF1": 95.11111111111111,
+    "boundaryF1": 98.05996472663139,
+    "wordCounts": [
+      321,
+      343,
+      332
+    ],
+    "boundaryCounts": [
+      278,
+      289,
+      278
+    ]
+  },
+  "longTokens": {
+    "wordF1": 96.45868465430017,
+    "boundaryF1": 98.55670103092784,
+    "wordCounts": [
+      286,
+      299,
+      294
+    ],
+    "boundaryCounts": [
+      239,
+      245,
+      240
+    ]
+  }
+}

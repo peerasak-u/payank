@@ -1,0 +1,32 @@
+{
+  "register": "tourism",
+  "docs": 20,
+  "shortTokens": {
+    "wordF1": 93.41517857142857,
+    "boundaryF1": 97.32977303070761,
+    "wordCounts": [
+      837,
+      912,
+      880
+    ],
+    "boundaryCounts": [
+      729,
+      765,
+      733
+    ]
+  },
+  "longTokens": {
+    "wordF1": 91.46260754467241,
+    "boundaryF1": 96.30238290879211,
+    "wordCounts": [
+      691,
+      767,
+      744
+    ],
+    "boundaryCounts": [
+      586,
+      620,
+      597
+    ]
+  }
+}
