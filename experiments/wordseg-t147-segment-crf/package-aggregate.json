@@ -1,0 +1,22 @@
+{
+  "bytes": 57401,
+  "files": {
+    "abbr-candidates.mjs": "4ee08714f6b5f016e663f7187d80b50cee0054bb5b5500e1493bb7123f37dcd3",
+    "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+    "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+    "base/payank/dist/context.js": "19ac0973245032d0354d9f22391a26a05b21cf306904ef8da4cb3488cc9aff5c",
+    "base/payank/dist/index.js": "5dcc15b1f6f875d0f20d42f54101a2db1f5d531172fc2ba8b48d01983891f6bd",
+    "base/payank/dist/lexicon.js": "eb616eb07f5cfaec8c262e3726033dd5b5ace027b030e19172fc13ed8289fca1",
+    "base/payank/dist/phonology.js": "3bb73a9504f8b4c8c16e6a9c68182ed30144e99212e62a1f73c9d8f5ce37a6d3",
+    "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+    "base/runtime.mjs": "d96aab0c90be509c0a05c51738d50fb27e3e590103352ebce5fe599309a0ccd2",
+    "base/syllable-features.mjs": "ff05a234078d28bc018bff7aac0e4075caa5b6de96af5f01785bb1f1dc391af8",
+    "decoder.mjs": "1e7b6c2980538c41c0c3ce49ac960a557e520e8fd577a5a187d5a897fb61bd3e",
+    "learned-abbr.mjs": "948b71e126da92095b479b6c2d69e9d4ffd9666bd1831189de58e1d471ce7f42",
+    "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+    "result.json": "b11fd09542c72e5ecd948a83f2607588e5404a4d4582cb3a8e1d4f9a834a2f7d",
+    "runtime.mjs": "fef085e61e44d4f684382dbd0345fdbafdfbad5ac4bd5bb3cf1d174a49c6e42d",
+    "unpack.mjs": "137f520053edbb33ad3fbc8a9a968ac6abe7b5a67148a042f8aea635cca4819a",
+    "weights.rans": "a3dac5d95a8b224c85f113963567041f3d20b07242077a1199b1d9f4fe0431f6"
+  }
+}

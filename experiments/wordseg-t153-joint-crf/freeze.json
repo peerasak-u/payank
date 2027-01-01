@@ -1,0 +1,12 @@
+{
+ "scope":"v13 joint-trusted train only; existing pre-T143 fit evaluation only; no held/reserves/official, no retuning or promotion",
+ "base":"T135 distill-ep2 exact packed warm init, threshold fixed -0.3 and scale fixed 0.014324869961",
+ "arms":["BCE sequence batch","CRF joint sequence batch"],
+ "seeds":[6101,2718],
+ "epochs":2,
+ "optimizer":"same shuffled sequence ordering per seed; one update per run/stable stretch, aggregate duplicate feature gradient then divide by stretch length, AdaGrad lr .035, accumulator .001, weight decay .00002, nearest four-level projection each run; bias same optimizer; pair 1/16 STE clamp +/-2 (CRF only)",
+ "context":"gap class and same-syllable bit from T149 raw extraction; signs from CURRENT unary margins, recalculated each run; pair feature selection treated as discrete stop-gradient",
+ "capBytes":60219,
+ "budget":"actual full rANS package bytes; if oversize mark ineligible, no post-fit repair",
+ "fixedEvaluation":"epoch2 only and original threshold, same sources as T149; all seeds and controls retained"
+}

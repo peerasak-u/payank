@@ -1,0 +1,31 @@
+{
+  "scope": "T121 train-only; frozen T131 sparse 2-bit unary backbone, no fit/held/reserve/official selection. Exact conditional segment likelihood, ridge regularization, 8 length buckets including unrestricted 8+ tail.",
+  "base": "T131 zeroSparse ep2",
+  "sha": "d6e4ceb4caa4fde463a0b9a7b8dad8c0e1e72e9c2e31c35215163a4e05236161",
+  "stats": {
+    "rows": 10698,
+    "runs": 17937,
+    "masked": 2940,
+    "unrepresentable": 0,
+    "positions": 255432,
+    "empty": 1577
+  },
+  "params": {
+    "K": 8,
+    "RIDGE": 0.02,
+    "EPOCHS": 32,
+    "LR": 0.08
+  },
+  "baselineNLLRegularized": 0.03903125080437992,
+  "finalNLLRegularized": 0.03849467234545844,
+  "weights": [
+    -0.1384,
+    -0.1139,
+    -0.0488,
+    -0.0385,
+    0.0368,
+    0.0508,
+    0.0062,
+    -0.0028
+  ]
+}

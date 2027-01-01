@@ -1,0 +1,150 @@
+{
+  "matrixSHA256": "c154a90d9afd7fe293b4bb008b320442f6a437ee16cf17fcb204d0cfad90e8e5",
+  "positions": 324916,
+  "groups": [
+    {
+      "i": 0,
+      "key": "T73-coverage",
+      "count": 111686,
+      "positive": 29766
+    },
+    {
+      "i": 1,
+      "key": "T72-broad",
+      "count": 29721,
+      "positive": 7817
+    },
+    {
+      "i": 2,
+      "key": "wiki",
+      "count": 91912,
+      "positive": 17964
+    },
+    {
+      "i": 3,
+      "key": "compound",
+      "count": 3854,
+      "positive": 1304
+    },
+    {
+      "i": 4,
+      "key": "everyday",
+      "count": 1892,
+      "positive": 660
+    },
+    {
+      "i": 5,
+      "key": "formal",
+      "count": 4597,
+      "positive": 1030
+    },
+    {
+      "i": 6,
+      "key": "authored-multiregister-v8",
+      "count": 22694,
+      "positive": 5591
+    },
+    {
+      "i": 7,
+      "key": "talpco-weakword",
+      "count": 7646,
+      "positive": 2540
+    },
+    {
+      "i": 8,
+      "key": "tatoeba",
+      "count": 20712,
+      "positive": 6806
+    },
+    {
+      "i": 9,
+      "key": "names",
+      "count": 2013,
+      "positive": 559
+    },
+    {
+      "i": 10,
+      "key": "long",
+      "count": 5527,
+      "positive": 1683
+    },
+    {
+      "i": 11,
+      "key": "mixed",
+      "count": 2315,
+      "positive": 722
+    },
+    {
+      "i": 12,
+      "key": "orthography",
+      "count": 1934,
+      "positive": 618
+    },
+    {
+      "i": 13,
+      "key": "chat",
+      "count": 2115,
+      "positive": 840
+    },
+    {
+      "i": 14,
+      "key": "technical",
+      "count": 2516,
+      "positive": 607
+    },
+    {
+      "i": 15,
+      "key": "admin",
+      "count": 2865,
+      "positive": 621
+    },
+    {
+      "i": 16,
+      "key": "loans",
+      "count": 2766,
+      "positive": 751
+    },
+    {
+      "i": 17,
+      "key": "T97-localized",
+      "count": 137,
+      "positive": 49
+    },
+    {
+      "i": 18,
+      "key": "foreign",
+      "count": 1218,
+      "positive": 337
+    },
+    {
+      "i": 19,
+      "key": "homograph",
+      "count": 1074,
+      "positive": 328
+    },
+    {
+      "i": 20,
+      "key": "logistics",
+      "count": 1664,
+      "positive": 554
+    },
+    {
+      "i": 21,
+      "key": "person",
+      "count": 1258,
+      "positive": 305
+    },
+    {
+      "i": 22,
+      "key": "org",
+      "count": 1322,
+      "positive": 395
+    },
+    {
+      "i": 23,
+      "key": "places",
+      "count": 1478,
+      "positive": 395
+    }
+  ]
+}

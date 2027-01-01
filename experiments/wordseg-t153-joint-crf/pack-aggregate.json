@@ -1,0 +1,30 @@
+{
+  "bce-6101": {
+    "bytes": 58973,
+    "eligible": true,
+    "weightsSha256": "783df86b5cee9fd95ee60828613bf5f9b6ba291adfc3ff9be4ed2e3a18c95bb3",
+    "rawWeightBytes": 65541,
+    "packedWeightBytes": 30275
+  },
+  "bce-2718": {
+    "bytes": 58983,
+    "eligible": true,
+    "weightsSha256": "a4593c0be70cc5a0eb945d19f0930b782fbef0f2e32e2b8a1148cda281acbbfa",
+    "rawWeightBytes": 65541,
+    "packedWeightBytes": 30285
+  },
+  "crf-6101": {
+    "bytes": 58969,
+    "eligible": true,
+    "weightsSha256": "e69f5c9f8b56821db9c74fbd6e502b8880b1d52c87792f179a24a1d7f074b839",
+    "rawWeightBytes": 65541,
+    "packedWeightBytes": 30271
+  },
+  "crf-2718": {
+    "bytes": 58979,
+    "eligible": true,
+    "weightsSha256": "c38ed5214c093ab7f8cc0d65310704847f5228069564be19f29adf3147d239cd",
+    "rawWeightBytes": 65541,
+    "packedWeightBytes": 30281
+  }
+}

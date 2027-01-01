@@ -1,0 +1,143 @@
+{
+  "train_rows": 10698,
+  "source_counts": {
+    "T73-coverage": 4129,
+    "T72-broad": 1183,
+    "wiki": 1973,
+    "compound": 115,
+    "everyday": 53,
+    "formal": 106,
+    "authored-multiregister-v8": 490,
+    "talpco-weakword": 450,
+    "tatoeba": 1371,
+    "names": 69,
+    "long": 65,
+    "mixed": 68,
+    "orthography": 67,
+    "chat": 70,
+    "technical": 56,
+    "admin": 57,
+    "loans": 66,
+    "T97-localized": 2,
+    "foreign": 58,
+    "homograph": 42,
+    "logistics": 52,
+    "person": 60,
+    "org": 43,
+    "places": 53
+  },
+  "tasks": {
+    "tokens": {
+      "3": {
+        "observations": 314383,
+        "groups": 158979,
+        "conflict_groups": 784,
+        "minority_observations": 1603,
+        "affected_rows": 5047,
+        "cross_source_groups": 636,
+        "balanced_groups": 237
+      },
+      "5": {
+        "observations": 257614,
+        "groups": 208759,
+        "conflict_groups": 199,
+        "minority_observations": 252,
+        "affected_rows": 690,
+        "cross_source_groups": 118,
+        "balanced_groups": 27
+      },
+      "8": {
+        "observations": 192957,
+        "groups": 176201,
+        "conflict_groups": 52,
+        "minority_observations": 63,
+        "affected_rows": 153,
+        "cross_source_groups": 22,
+        "balanced_groups": 6
+      }
+    },
+    "longTokens": {
+      "3": {
+        "observations": 313262,
+        "groups": 158380,
+        "conflict_groups": 1097,
+        "minority_observations": 2049,
+        "affected_rows": 5399,
+        "cross_source_groups": 891,
+        "balanced_groups": 291
+      },
+      "5": {
+        "observations": 256672,
+        "groups": 208057,
+        "conflict_groups": 272,
+        "minority_observations": 343,
+        "affected_rows": 878,
+        "cross_source_groups": 162,
+        "balanced_groups": 48
+      },
+      "8": {
+        "observations": 192347,
+        "groups": 175655,
+        "conflict_groups": 69,
+        "minority_observations": 85,
+        "affected_rows": 209,
+        "cross_source_groups": 22,
+        "balanced_groups": 10
+      }
+    }
+  },
+  "productive_prefix_variation": {
+    "การ": {
+      "join": 54,
+      "split": 763,
+      "variable_suffixes": 10,
+      "affected_occurrences": 141,
+      "minority_occurrences": 23
+    },
+    "ความ": {
+      "join": 180,
+      "split": 87,
+      "variable_suffixes": 22,
+      "affected_occurrences": 124,
+      "minority_occurrences": 25
+    },
+    "ผู้": {
+      "join": 367,
+      "split": 114,
+      "variable_suffixes": 12,
+      "affected_occurrences": 91,
+      "minority_occurrences": 15
+    },
+    "คน": {
+      "join": 43,
+      "split": 266,
+      "variable_suffixes": 3,
+      "affected_occurrences": 21,
+      "minority_occurrences": 5
+    },
+    "นัก": {
+      "join": 389,
+      "split": 0,
+      "variable_suffixes": 0,
+      "affected_occurrences": 0,
+      "minority_occurrences": 0
+    },
+    "ที่": {
+      "join": 304,
+      "split": 1699,
+      "variable_suffixes": 8,
+      "affected_occurrences": 204,
+      "minority_occurrences": 33
+    }
+  },
+  "structural": {
+    "duplicate_text_rows": 0,
+    "reconstruction_errors": 0,
+    "nesting_errors": 0,
+    "whitespace_mixed_rows": 0,
+    "short_mask_rows": 1481,
+    "long_mask_rows": 2046,
+    "short_mask_count": 2448,
+    "long_mask_count": 3592
+  }
+}

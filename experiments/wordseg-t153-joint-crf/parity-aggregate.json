@@ -1,0 +1,30 @@
+{
+  "rows": 10698,
+  "idx": 324916,
+  "models": {
+    "bce-6101": {
+      "rANSExact": true,
+      "checked": 324916,
+      "exact": 324916,
+      "zeroChecked": 329189
+    },
+    "bce-2718": {
+      "rANSExact": true,
+      "checked": 324916,
+      "exact": 324916,
+      "zeroChecked": 329189
+    },
+    "crf-6101": {
+      "rANSExact": true,
+      "checked": 324916,
+      "exact": 324916,
+      "zeroChecked": 329189
+    },
+    "crf-2718": {
+      "rANSExact": true,
+      "checked": 324916,
+      "exact": 324916,
+      "zeroChecked": 329189
+    }
+  }
+}

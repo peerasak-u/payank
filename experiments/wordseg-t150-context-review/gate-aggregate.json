@@ -1,0 +1,18 @@
+{
+  "rows": 295,
+  "invalidRows": 0,
+  "uncertainRows": 13,
+  "reviewerDisagree": 196,
+  "coherentOpposite": 0,
+  "candidatePositions": 371,
+  "nonlegalOrMasked": 4,
+  "agreedPositions": 171,
+  "shortChanges": 27,
+  "longChanges": 41,
+  "changedRows": 60,
+  "oldOpposingGroups": 119,
+  "oldOpposingAmongAgreedGroups": 40,
+  "newOpposingAmongAgreedGroups": 0,
+  "note": "Candidate positions only; strict unanimous high S/L joint agreement; all other labels unchanged. Groups remaining opposing among agreed positions may reflect legitimate context differences. No overall accuracy claim. Control has identical training positions and rows. Reviewer disagreement is unresolved, not counted as corrected.",
+  "correctedSha256": "66b23f5449569457cf02b72ab032db2c5c8a31912b14cb3c7d73447424dcd4a4"
+}

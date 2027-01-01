@@ -1,0 +1,27 @@
+{
+  "scope": "same-process warmed interleaved rotating 24 rounds; first 100 permitted frozen pre-T143 fit text only; timing descriptive",
+  "rows": 100,
+  "chars": 4328,
+  "models": {
+    "base": {
+      "medianMs100": 10.063244999999824,
+      "p95Ms": 0.26035000000001673
+    },
+    "bce-6101": {
+      "medianMs100": 10.929627999999866,
+      "p95Ms": 0.30950099999972736
+    },
+    "bce-2718": {
+      "medianMs100": 10.718989999999849,
+      "p95Ms": 0.2894169999999576
+    },
+    "crf-6101": {
+      "medianMs100": 10.69079899999997,
+      "p95Ms": 0.3021410000001197
+    },
+    "crf-2718": {
+      "medianMs100": 10.450419999999667,
+      "p95Ms": 0.29248799999959374
+    }
+  }
+}

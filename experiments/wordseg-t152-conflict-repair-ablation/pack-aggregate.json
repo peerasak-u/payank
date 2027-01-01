@@ -1,0 +1,65 @@
+{
+  "scope": "Exact lossless static four-symbol rANS, disk package only, decode once; after load the original 2-bit array and runtime are unchanged. No lexical dictionary or training.",
+  "models": {
+    "control6101-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 33183,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 63518,
+      "weightSha256": "57c45dfe180936051dd943679894ead37d4f77f7937d8ef17b43b966cd202ef1",
+      "source": "payank-t152-conflict-repair-ablation/final/control6101-ep2",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        614,
+        3134,
+        346
+      ]
+    },
+    "control7103-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 33193,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 63528,
+      "weightSha256": "5cffd41b373a9a0df680a4b6c9c606af0baa225a3df4a18bbe8145fa4cdab992",
+      "source": "payank-t152-conflict-repair-ablation/final/control7103-ep2",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        616,
+        3133,
+        345
+      ]
+    },
+    "repair6101-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 33212,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 63547,
+      "weightSha256": "328e443a9247e210209786da1f7eb7a4c8e7d92f95873dc2749f166610ab519f",
+      "source": "payank-t152-conflict-repair-ablation/final/repair6101-ep2",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        614,
+        3132,
+        348
+      ]
+    },
+    "repair7103-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 33207,
+      "rawPackageBytes": 94853,
+      "packedPackageBytes": 63541,
+      "weightSha256": "ce33eebf3eb1813f07572bdab444aa1ca3fc4240a374271fa67c96e4eec877ed",
+      "source": "payank-t152-conflict-repair-ablation/final/repair7103-ep2",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        616,
+        3132,
+        346
+      ]
+    }
+  }
+}

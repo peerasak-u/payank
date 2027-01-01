@@ -1,0 +1,40 @@
+{
+  "2718": {
+    "BCEvsBase": {
+      "texts": 177,
+      "delta": 208
+    },
+    "CRFvsBase": {
+      "texts": 185,
+      "delta": 221
+    },
+    "CRFvsBCE": {
+      "texts": 24,
+      "delta": 25
+    },
+    "CRFvsOwnUnary": {
+      "texts": 0,
+      "delta": 0
+    },
+    "CRFOwnUnaryObjective": 0.8887163188290681
+  },
+  "6101": {
+    "BCEvsBase": {
+      "texts": 163,
+      "delta": 188
+    },
+    "CRFvsBase": {
+      "texts": 153,
+      "delta": 176
+    },
+    "CRFvsBCE": {
+      "texts": 40,
+      "delta": 44
+    },
+    "CRFvsOwnUnary": {
+      "texts": 0,
+      "delta": 0
+    },
+    "CRFOwnUnaryObjective": 0.891148097870536
+  }
+}

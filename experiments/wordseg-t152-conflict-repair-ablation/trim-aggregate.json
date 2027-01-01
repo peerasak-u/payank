@@ -1,0 +1,73 @@
+{
+  "scope": "Conservative source formatting trim: only leading space/tab, whole-line // comments; preserve line breaks (ASI) and skip possible multiline templates/escaped newlines. No grammar/parameter changes, weights remain lossless.",
+  "models": {
+    "control6101-ep2": {
+      "rawPackageBytes": 63518,
+      "trimmedPackageBytes": 60219,
+      "savedBytes": 3299,
+      "source": "payank-t152-conflict-repair-ablation/packed/control6101-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "control7103-ep2": {
+      "rawPackageBytes": 63528,
+      "trimmedPackageBytes": 60229,
+      "savedBytes": 3299,
+      "source": "payank-t152-conflict-repair-ablation/packed/control7103-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "repair6101-ep2": {
+      "rawPackageBytes": 63547,
+      "trimmedPackageBytes": 60248,
+      "savedBytes": 3299,
+      "source": "payank-t152-conflict-repair-ablation/packed/repair6101-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "repair7103-ep2": {
+      "rawPackageBytes": 63541,
+      "trimmedPackageBytes": 60242,
+      "savedBytes": 3299,
+      "source": "payank-t152-conflict-repair-ablation/packed/repair7103-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    }
+  }
+}

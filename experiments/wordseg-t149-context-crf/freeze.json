@@ -1,0 +1,12 @@
+{
+  "base":"frozen T135 strict distill-ep2, threshold -0.3",
+  "train":"v13 train only, split sequences at every S mask or L mask to match trusted matrix",
+  "scope":"prototype in-sample frozen base scores; no OOF because this is a value-of-structure screen, no promotion",
+  "arms":["zero","unary","pair"],
+  "seeds":[6101,2718],
+  "initialization":"uniform[-0.01,0.01] with seed, quantized initial 0",
+  "optimizer":"full batch Adam 200 updates lr .03, mean trusted-token NLL + 0.001 * sum(theta^2), straight-through rounded 1/16, clamp +/-2",
+  "rareBin":"freeze any bin with fewer than 100 training occurrences",
+  "freeze":"all arms, fixed original threshold, no fit tuning",
+  "evaluation":"same frozen 785 pre-T143 fit only; never T143/T144/official/held"
+}

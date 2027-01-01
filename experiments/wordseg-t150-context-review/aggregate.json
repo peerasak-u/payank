@@ -1,0 +1,39 @@
+{
+  "scope": "v13 TRAIN-only, union of exact plus/minus 8-char opposing unmasked S and L context groups, raw blind review. Reserve maps read raw text only for registered exact and conservative near/containment exclusions. Original row IDs, labels and conflict positions private. Freeze before independent review.",
+  "trainRows": 10698,
+  "candidateRows": 295,
+  "excludeCount": 0,
+  "exclusions": {},
+  "keptRows": 295,
+  "candidateGroups": 121,
+  "retainedGroups": 121,
+  "retainedOpposingGroups": 121,
+  "familyComponents": 80,
+  "largestFamily": 60,
+  "batches": [
+    59,
+    59,
+    59,
+    59,
+    59
+  ],
+  "reserveRefs": 1160,
+  "sources": {
+    "T73-coverage": 94,
+    "T72-broad": 25,
+    "wiki": 96,
+    "authored-multiregister-v8": 65,
+    "tatoeba": 11,
+    "compound": 1,
+    "orthography": 1,
+    "formal": 2
+  },
+  "batchSha256": [
+    "902f1faa64ccdaba6709b08f35da877478cd562e28c14aff1a6d13b1dd66017a",
+    "8982ea3f659c13f1c3dc04ba1170a0a672e816720f7c6c73d0e379ee0e7f77eb",
+    "5c851ca7763ec1e88a291864a0cefa7e98686d8d3fc2539af13e09f4c42a2608",
+    "fd96e03d27f3e020c9aac3d8bb575a9ecf7d69f52278e172917e6ca804b044a0",
+    "3ef3f3b8143f0d60d2ec27a79a60a67ae750768f375937a36d1618bf6543f292"
+  ],
+  "rawMapSha256": "81b87754b9eddace2cd617ab699fd761430c8c7a66820419de2561eb34cfe0f8"
+}

@@ -1,0 +1,9 @@
+{
+ "scope":"T147 architectural exploration only, no model promotion. Train strictly T121 train-only; evaluate existing old-dev half and T54..T109 fit only, no T143/T144, held, official, or reserve.",
+ "base":"T131 zeroSparse-ep2 frozen (56,736 B). T131 zeroBase-ep2 incumbent comparator (60,219 B).",
+ "decoder":"Exact semi-Markov CRF over finite unary positions; 8 span-length buckets (legal intervals, not lexical tokens), unrestricted 8+ tail. Non-Thai rules and abbreviation postprocessor unchanged.",
+ "train":"8 coefficients; exact NLL regularized by ridge .02 normalized by legal positions; fixed 32 full-batch Adam updates, .08 learning rate, zero initialize. Deterministic, no seeds; baseline T131 sparse and same backbone threshold controls.",
+ "fit":"Report fixed original threshold (-.3) matched sparse baseline and structured. Predeclared baseline threshold grid [-.6,-.3,0,.3,.6] as sensitivity control. Existing historical 50% old fit + 50% equal fresh cohort mean objective, micro/macro averaged. Also all-cohort equal objective. No retuning structured decoder.",
+ "size":"Raw package all files <=60,219 bytes; sum file sizes. Report exact synthetic brute-force parity and zero-length-score parity on fit. Latency on same fit set, serial warmed medians.",
+ "decision":"Research signal only. Never promote or access untouched reserves based on this experiment."
+}

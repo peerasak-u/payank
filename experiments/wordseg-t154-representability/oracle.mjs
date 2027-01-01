@@ -1,0 +1,22 @@
+import fs from'node:fs';import path from'node:path';import crypto from'node:crypto';import readline from'node:readline';import{pathToFileURL}from'node:url';
+const P=path.dirname(new URL(import.meta.url).pathname),W=path.dirname(P),R=process.env.PAYANK_WORKDIR||'./payank-workdir';
+
+async function fitRows(file,fn){const out=[];for await(const l of readline.createInterface({input:fs.createReadStream(file),crlfDelay:Infinity})){if(!l.trim())continue;const r=JSON.parse(l);if(fn(r))out.push({text:r.text,tokens:r.tokens,source:r.source,domain:r.domain,category:r.category})}return out}
+const data={old:await fitRows(R+'/t18-repair-data/dev.jsonl',r=>(parseInt(r.textSha256.slice(0,2),16)&1)===0)};
+for(const[k,d]of [['T54','payank-t54-own-teacher'],['T55','payank-t55-mixed-teacher'],['T56','payank-t56-real-teacher'],['T57','payank-t57-numeric-structure'],['T63','payank-t63-clean-expansion'],['T67','payank-t67-targeted-clean'],['T71','payank-t71-coverage-repair'],['T84','payank-t84-context-diversity'],['T92','payank-t92-contrast-coverage'],['T99','payank-t99-long-lexical-coverage'],['T109','payank-t109-name-context']])data[k]=await fitRows(W+'/'+d+'/dataset-final-private.jsonl',r=>r.partition==='fit');
+const D=W+'/payank-t131-corrected-qat-dropPairs/trimmed/zeroBase-ep2';
+const {runs}=await import(pathToFileURL(D+'/base/syllable-features.mjs')),{other}=await import(pathToFileURL(D+'/base/rules.mjs')),{createModel}=await import(pathToFileURL(D+'/base/runtime.mjs')),{learnedPost}=await import(pathToFileURL(D+'/learned-abbr.mjs')),{unpackWeights}=await import(pathToFileURL(D+'/unpack.mjs')),{tokenize}=await import(pathToFileURL(D+'/node-loader.mjs'));
+const model=createModel(JSON.parse(fs.readFileSync(D+'/result.json')),unpackWeights(fs.readFileSync(D+'/weights.rans')));
+function cuts(a){let i=0,s=new Set;for(const t of a){i+=t.length;s.add(i)}s.delete(i);return s}
+function spans(a){let i=0,s=new Set;for(const t of a){if(t.trim())s.add(i+':'+(i+t.length));i+=t.length}return s}
+function make(t,cs){let p=0,a=[];for(const k of [...cs].sort((a,b)=>a-b)){if(k>p)a.push(t.slice(p,k));p=k}if(p<t.length)a.push(t.slice(p));return a}
+const stat=()=>({rows:0,goldCuts:0,unreachableThai:0,unreachableOther:0,forcedRun:0,forcedOther:0,baseTp:0,basePred:0,postTp:0,postPred:0,actualTp:0,actualPred:0,gold:0,baseExact:0,postExact:0});
+function add(t,x){if(x.join('')!==t.text)throw Error('roundtrip');const a=spans(x),b=spans(t.tokens);return[[...a].filter(k=>b.has(k)).length,a.size,b.size,+(a.size===b.size&&[...a].every(k=>b.has(k)))]}
+function scoreRow(r){const gc=cuts(r.tokens),available=new Set,forced=new Set,thai=new Set,runEdges=new Set;for(const q of runs(r.text)){if(q.start)forced.add(q.start),runEdges.add(q.start);if(q.thai){const z=model.boundary(q.text);for(let j=1;j<q.text.length;j++){thai.add(q.start+j);if(Number.isFinite(z[j]))available.add(q.start+j)}}else{let i=q.start;for(const tok of other(q.text)){i+=tok.length;if(i!==r.text.length&&i!==q.start+q.text.length)forced.add(i)}}}
+ const out=new Set(forced);for(const p of gc)if(available.has(p))out.add(p);
+ let ut=0,uo=0,fr=0,fo=0;for(const p of gc)if(!available.has(p)&&!forced.has(p)){if(thai.has(p))ut++;else uo++}for(const p of forced)if(!gc.has(p)){if(runEdges.has(p))fr++;else fo++}
+ const base=make(r.text,out),post=learnedPost(base),actual=tokenize(r.text);const b=add(r,base),a=add(r,actual),p=add(r,post);
+ return {rows:1,goldCuts:gc.size,unreachableThai:ut,unreachableOther:uo,forcedRun:fr,forcedOther:fo,baseTp:b[0],basePred:b[1],postTp:p[0],postPred:p[1],actualTp:a[0],actualPred:a[1],gold:b[2],baseExact:b[3],postExact:p[3]};}
+const all=stat(),cohorts={};for(const[k,rs]of Object.entries(data)){const st=stat();for(const r of rs){const c=scoreRow(r);for(const key of Object.keys(c)){st[key]+=c[key];all[key]+=c[key]}}cohorts[k]=st}
+function result(z){return{...z,baseOracleWordF1:2*z.baseTp/(z.basePred+z.gold),oracleWithPostWordF1:2*z.postTp/(z.postPred+z.gold),actualWordF1:2*z.actualTp/(z.actualPred+z.gold)}}
+const out={scope:'Existing pre-T143 fit only. Gold boundary projection onto finite Thai score positions plus fixed run/non-Thai boundaries, then optional fixed learned postprocess. Base representability diagnostic, not exact global upper bound after postprocessing and not unseen accuracy. No official or reserve access.',all:result(all),cohorts:Object.fromEntries(Object.entries(cohorts).map(([k,v])=>[k,result(v)]))};fs.writeFileSync(P+'/aggregate.json',JSON.stringify(out,null,2)+'\n');console.log(JSON.stringify(out.all,null,2));

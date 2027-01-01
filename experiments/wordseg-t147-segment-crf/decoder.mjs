@@ -1,0 +1,3 @@
+// A span-length bucket CRF with unrestricted tail; p indexes finite legal boundary logits.
+// DP length is counted in legal intervals (not dictionary entries, bytes or syllables).
+export function decode(z,t,w){const p=[0],u=[0];for(let i=1;i<z.length;i++)if(Number.isFinite(z[i])){p.push(i);u.push(z[i]-t)}p.push(z.length);u.push(0);const n=p.length,k=w.length,d=new Float64Array(n),prev=new Int32Array(n);let tail=-Infinity,at=0;for(let j=1;j<n;j++){let best=-Infinity,b=0;if(j>=k){const i=j-k;if(d[i]>tail){tail=d[i];at=i}best=tail+w[k-1];b=at}for(let i=Math.max(0,j-k+1);i<j;i++){const q=d[i]+w[j-i-1];if(q>best){best=q;b=i}}d[j]=best+u[j];prev[j]=b}const a=[];for(let j=n-1;prev[j]>0;j=prev[j])a.push(p[prev[j]]);return a.reverse()}
