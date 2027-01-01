@@ -1,0 +1,25 @@
+{
+  "scope": "T186 technical data train only; legal positions with both criteria trusted, identical feature bytes across all arms; exclude either mask.",
+  "rows": 97,
+  "legal": 5568,
+  "shortMasked": 110,
+  "longMasked": 105,
+  "eitherMasked": 143,
+  "positions": 5425,
+  "Spositive": 1635,
+  "Lpositive": 1609,
+  "disagree": 26,
+  "bySource": {
+    "reactjs-th-human-docs": {
+      "rows": 97,
+      "legal": 5568,
+      "shortMasked": 110,
+      "longMasked": 105,
+      "eitherMasked": 143,
+      "positions": 5425,
+      "Spositive": 1635,
+      "Lpositive": 1609,
+      "disagree": 26
+    }
+  }
+}

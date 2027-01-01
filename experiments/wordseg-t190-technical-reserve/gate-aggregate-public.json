@@ -1,0 +1,87 @@
+{
+  "raw": 131,
+  "heldRaw": 131,
+  "heldStrict": 23,
+  "heldRejected": 3,
+  "invalid": 2,
+  "unlocalizedUncertainty": 0,
+  "localizedUncertainty": 5,
+  "nonThaiDisagree": 0,
+  "tooMuchMask": 1,
+  "accepted": 0,
+  "strict": 23,
+  "partial": 105,
+  "legal": 8464,
+  "masked": 250,
+  "trusted": 8214,
+  "bySourceBand": {
+    "coreutils.tex": {
+      "raw": 24,
+      "strict": 2,
+      "partial": 21,
+      "legal": 1526,
+      "masked": 48,
+      "trusted": 1478
+    },
+    "applications.tex": {
+      "raw": 21,
+      "strict": 6,
+      "partial": 15,
+      "legal": 1351,
+      "masked": 33,
+      "trusted": 1318
+    },
+    "introduction.tex": {
+      "raw": 24,
+      "strict": 2,
+      "partial": 22,
+      "legal": 1617,
+      "masked": 54,
+      "trusted": 1563
+    },
+    "install.tex": {
+      "raw": 8,
+      "strict": 1,
+      "partial": 7,
+      "legal": 578,
+      "masked": 17,
+      "trusted": 561
+    },
+    "basic.tex": {
+      "raw": 24,
+      "strict": 3,
+      "partial": 20,
+      "legal": 1483,
+      "masked": 48,
+      "trusted": 1435
+    },
+    "file.tex": {
+      "raw": 24,
+      "strict": 8,
+      "partial": 15,
+      "legal": 1536,
+      "masked": 34,
+      "trusted": 1502
+    },
+    "debian.tex": {
+      "raw": 6,
+      "strict": 1,
+      "partial": 5,
+      "legal": 373,
+      "masked": 16,
+      "trusted": 357
+    }
+  },
+  "strictFamilies": 20,
+  "strictChapters": {
+    "coreutils.tex": 2,
+    "applications.tex": 6,
+    "introduction.tex": 2,
+    "install.tex": 1,
+    "basic.tex": 3,
+    "file.tex": 8,
+    "debian.tex": 1
+  },
+  "eligiblePrimary": false,
+  "scope": "Three independent blind reviews on evaluation-only Thai Linuxbook original excerpts. Strict word score only three unanimous high; stable partial diagnostics use trusted legal EGC positions, mask disagreements/local uncertainty. Invalid/unlocalized/non-Thai or >10% masked rows quarantined. Never train on any rows. AI consensus is not human gold."
+}

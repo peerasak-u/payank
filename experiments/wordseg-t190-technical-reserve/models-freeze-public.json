@@ -1,0 +1,29 @@
+{
+  "scope": "One-shot independent historical technical-prose transfer diagnostic T190, single author/7 chapters, not general or contemporary text. Compare T189 both fixed seeds novel React data vs matched repeats, fixed T184 two controls and T131/T171 for reference. No reranking, tuning, training or official evaluation based on reserve. Primary mean across both fixed seeds paired micro Word F1 delta new vs repeat; separately report each seed, T131 etc. Require >=50 original triple-agreed rows, at least 5 chapters each >=4 and >=20 subsection families; otherwise permit independent D/E adjudication on all nonstrict raw exactly before predictions with original stable-boundary preservation; same coverage. If still inadequate leave unopened. Require >=.5pp mean, positive paired cluster bootstrap lower 95%, both seed deltas positive for domain transfer claim. Partial stable masked boundary F1 diagnostic only. AI consensus not human annotation. No broad promotion/official trigger regardless of result.",
+  "models": {
+    "T131": {
+      "bytes": 42587
+    },
+    "T171": {
+      "bytes": 36777
+    },
+    "crossfit6101": {
+      "bytes": 52127
+    },
+    "crossfit7103": {
+      "bytes": 52012
+    },
+    "new6101": {
+      "bytes": 52376
+    },
+    "new7103": {
+      "bytes": 52179
+    },
+    "repeat6101": {
+      "bytes": 52428
+    },
+    "repeat7103": {
+      "bytes": 52280
+    }
+  }
+}

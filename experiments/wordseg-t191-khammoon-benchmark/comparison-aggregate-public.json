@@ -1,0 +1,156 @@
+{
+  "reproduction": {
+    "tud": {
+      "wordF1DeltaFromPublished": -4.802084632160586e-06,
+      "boundaryF1DeltaFromPublished": -2.4412873287360526e-05
+    },
+    "pud": {
+      "wordF1DeltaFromPublished": 4.005338226420463e-05,
+      "boundaryF1DeltaFromPublished": -4.7853232160832704e-05
+    },
+    "ws160": {
+      "wordF1DeltaFromPublished": -2.1085358966388412e-05,
+      "boundaryF1DeltaFromPublished": -2.7786032688936757e-05
+    },
+    "vistec": {
+      "wordF1DeltaFromPublished": -3.0193377114073883e-05,
+      "boundaryF1DeltaFromPublished": 2.9483884446790398e-05
+    },
+    "bestdd": {
+      "wordF1DeltaFromPublished": -9.276864403773288e-06,
+      "boundaryF1DeltaFromPublished": 4.851814550477229e-05
+    },
+    "orchidndd": {
+      "wordF1DeltaFromPublished": 2.062553917880905e-05,
+      "boundaryF1DeltaFromPublished": 6.243341772460553e-07
+    },
+    "khm": {
+      "wordF1DeltaFromPublished": -1.898636359953798e-05,
+      "boundaryF1DeltaFromPublished": -3.0787353551886554e-05
+    }
+  },
+  "publishedAggregate": {
+    "wordF1": 81.777,
+    "boundaryF1": 91.3163
+  },
+  "models": {
+    "T131": {
+      "rawBytes": 60219,
+      "wordF1": 79.5136147820046,
+      "boundaryF1": 90.19543341046142,
+      "sets": {
+        "pud": {
+          "wordF1": 78.78924170189799,
+          "boundaryF1": 90.97389663486739
+        },
+        "ws160": {
+          "wordF1": 82.10210210210211,
+          "boundaryF1": 90.61996779388083
+        },
+        "tud": {
+          "wordF1": 81.16269788479447,
+          "boundaryF1": 91.83448709880427
+        },
+        "orchidndd": {
+          "wordF1": 81.24839506172839,
+          "boundaryF1": 89.84578300052044
+        },
+        "khm": {
+          "wordF1": 74.69059234676804,
+          "boundaryF1": 88.24291640691044
+        },
+        "bestdd": {
+          "wordF1": 78.68660820314189,
+          "boundaryF1": 89.98921335782545
+        },
+        "vistec": {
+          "wordF1": 79.91566617359928,
+          "boundaryF1": 89.86176958042114
+        }
+      },
+      "wordF1NoKhm": 80.31745185454402,
+      "wordF1NoKhmNoBest": 80.64362058482445,
+      "wordF1FourCommercial": 80.49242696559847,
+      "packageSizeRatioKhammoonToPayank": 70.57936863780535,
+      "wordDeltaKhammoon": 2.263424694405799
+    },
+    "T171": {
+      "rawBytes": 54409,
+      "wordF1": 79.48515915970201,
+      "boundaryF1": 90.18863357762842,
+      "sets": {
+        "tud": {
+          "wordF1": 80.39294306335205,
+          "boundaryF1": 91.42540737225123
+        },
+        "pud": {
+          "wordF1": 78.63575830079228,
+          "boundaryF1": 90.87415440499066
+        },
+        "ws160": {
+          "wordF1": 83.20048127537976,
+          "boundaryF1": 91.2648779503732
+        },
+        "vistec": {
+          "wordF1": 80.86225335103072,
+          "boundaryF1": 90.35007941166776
+        },
+        "bestdd": {
+          "wordF1": 78.51324418421945,
+          "boundaryF1": 89.8926804316391
+        },
+        "orchidndd": {
+          "wordF1": 81.48338913211434,
+          "boundaryF1": 90.0030252193284
+        },
+        "khm": {
+          "wordF1": 73.30804481102543,
+          "boundaryF1": 87.51021025314854
+        }
+      },
+      "wordF1NoKhm": 80.51467821781476,
+      "wordF1NoKhmNoBest": 80.91496502453383,
+      "wordF1FourCommercial": 80.7728589976387,
+      "packageSizeRatioKhammoonToPayank": 78.11610211545884,
+      "wordDeltaKhammoon": 2.2918803167083865
+    },
+    "Khammoon": {
+      "rawBytes": 4250219,
+      "wordF1": 81.7770394764104,
+      "boundaryF1": 91.31630682669606,
+      "sets": {
+        "tud": {
+          "wordF1": 85.51929519791537,
+          "boundaryF1": 93.92577558712671
+        },
+        "pud": {
+          "wordF1": 79.89824005338227,
+          "boundaryF1": 91.45615214676783
+        },
+        "ws160": {
+          "wordF1": 82.87167891464104,
+          "boundaryF1": 91.38187221396731
+        },
+        "vistec": {
+          "wordF1": 75.68146980662289,
+          "boundaryF1": 88.07342948388445
+        },
+        "bestdd": {
+          "wordF1": 82.1708907231356,
+          "boundaryF1": 91.9125485181455
+        },
+        "orchidndd": {
+          "wordF1": 67.97232062553918,
+          "boundaryF1": 83.23960062433417
+        },
+        "khm": {
+          "wordF1": 98.3253810136364,
+          "boundaryF1": 99.22476921264645
+        }
+      },
+      "wordF1NoKhm": 79.01898255353939,
+      "wordF1NoKhmNoBest": 78.38860091962015,
+      "wordF1FourCommercial": 80.9926709931404
+    }
+  }
+}

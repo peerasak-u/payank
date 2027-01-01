@@ -1,0 +1,58 @@
+{
+  "nonstrict": 108,
+  "deHighExact": 31,
+  "insufficientOriginal": 0,
+  "conflictOriginalStable": 3,
+  "accepted": 28,
+  "bySource": {
+    "coreutils.tex": {
+      "nonstrict": 22,
+      "deHighExact": 6,
+      "accepted": 6
+    },
+    "applications.tex": {
+      "nonstrict": 15,
+      "deHighExact": 2,
+      "accepted": 1
+    },
+    "install.tex": {
+      "nonstrict": 7,
+      "deHighExact": 3,
+      "accepted": 3
+    },
+    "introduction.tex": {
+      "nonstrict": 22,
+      "deHighExact": 9,
+      "accepted": 8
+    },
+    "file.tex": {
+      "nonstrict": 16,
+      "deHighExact": 5,
+      "accepted": 4
+    },
+    "basic.tex": {
+      "nonstrict": 21,
+      "deHighExact": 6,
+      "accepted": 6
+    },
+    "debian.tex": {
+      "nonstrict": 5,
+      "deHighExact": 0,
+      "accepted": 0
+    }
+  },
+  "strictRows": 23,
+  "combinedRows": 51,
+  "combinedBySource": {
+    "introduction.tex": 10,
+    "basic.tex": 9,
+    "file.tex": 12,
+    "applications.tex": 7,
+    "coreutils.tex": 8,
+    "install.tex": 4,
+    "debian.tex": 1
+  },
+  "combinedFamilies": 37,
+  "eligiblePrimary": true,
+  "scope": "Strict T190 coverage failed. Before any model prediction, two additional independent blind S/L reviewers on all nonstrict rows, neither previously annotated those rows, no previous labels or model results. D/E must both be high and exact full S/L agreement, preserve stable original unanimous unknown-mask-excluded boundaries with >=2 valid original reviewers. At least 2 original valid. Combined >=50, at least 5 chapters each >=4, >=20 families; original strict separately. If still insufficient leave all prediction unopened. E source selection researcher saw raw but never annotated or accessed previous labels; prefer new reviewer if available. AI consensus not human gold, eval-only forever."
+}

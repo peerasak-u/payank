@@ -1,0 +1,29 @@
+{
+  "scope": "Same frozen 100 input texts, same process interleaved warm paired serial CPU, no label access. Cold import/first token separately; contention possible.",
+  "rows": 100,
+  "chars": 7146,
+  "cold": {
+    "incumbent": {
+      "importMs": 46.17296300000001,
+      "firstTokenMs": 36.302491
+    },
+    "candidate": {
+      "importMs": 39.68934999999999,
+      "firstTokenMs": 37.52092399999992
+    }
+  },
+  "summary": {
+    "incumbent": {
+      "cpuMs": 31.597,
+      "wallMs": 31.630687999999964,
+      "p50": 0.14759000000003653,
+      "p95": 1.2840590000000702
+    },
+    "candidate": {
+      "cpuMs": 29.618,
+      "wallMs": 29.64165399999979,
+      "p50": 0.1495399999998881,
+      "p95": 1.1051190000000588
+    }
+  }
+}

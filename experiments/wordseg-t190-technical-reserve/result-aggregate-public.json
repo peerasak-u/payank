@@ -1,0 +1,114 @@
+{
+  "scope": "One-shot independent historical technical-prose transfer diagnostic T190, single author/7 chapters, not general or contemporary text. Compare T189 both fixed seeds novel React data vs matched repeats, fixed T184 two controls and T131/T171 for reference. No reranking, tuning, training or official evaluation based on reserve. Primary mean across both fixed seeds paired micro Word F1 delta new vs repeat; separately report each seed, T131 etc. Require >=50 original triple-agreed rows, at least 5 chapters each >=4 and >=20 subsection families; otherwise permit independent D/E adjudication on all nonstrict raw exactly before predictions with original stable-boundary preservation; same coverage. If still inadequate leave unopened. Require >=.5pp mean, positive paired cluster bootstrap lower 95%, both seed deltas positive for domain transfer claim. Partial stable masked boundary F1 diagnostic only. AI consensus not human annotation. No broad promotion/official trigger regardless of result.",
+  "originalStrictRows": 23,
+  "adjudicatedRows": 28,
+  "combinedRows": 51,
+  "partialRows": 78,
+  "chapterCounts": {
+    "introduction.tex": 10,
+    "basic.tex": 9,
+    "file.tex": 12,
+    "applications.tex": 7,
+    "coreutils.tex": 8,
+    "install.tex": 4,
+    "debian.tex": 1
+  },
+  "familyCount": 37,
+  "metrics": {
+    "T131": {
+      "wordF1": 0.9098848749503772,
+      "originalStrictWordF1": 0.918918918918919
+    },
+    "T171": {
+      "wordF1": 0.9088738559490649,
+      "originalStrictWordF1": 0.928377153218495
+    },
+    "crossfit6101": {
+      "wordF1": 0.9153354632587859,
+      "originalStrictWordF1": 0.9264305177111717
+    },
+    "crossfit7103": {
+      "wordF1": 0.9269076305220884,
+      "originalStrictWordF1": 0.9294225481209899
+    },
+    "new6101": {
+      "wordF1": 0.9224620303756994,
+      "originalStrictWordF1": 0.9345454545454546
+    },
+    "new7103": {
+      "wordF1": 0.9408,
+      "originalStrictWordF1": 0.9516864175022789
+    },
+    "repeat6101": {
+      "wordF1": 0.9193290734824281,
+      "originalStrictWordF1": 0.9218181818181819
+    },
+    "repeat7103": {
+      "wordF1": 0.9292848581701958,
+      "originalStrictWordF1": 0.9480401093892434
+    }
+  },
+  "stable": {
+    "T131": {
+      "rows": 129,
+      "eligible": 8309,
+      "masked": 197,
+      "boundaryF1": 0.9661049043741715
+    },
+    "T171": {
+      "rows": 129,
+      "eligible": 8309,
+      "masked": 197,
+      "boundaryF1": 0.9676683149486497
+    },
+    "crossfit6101": {
+      "rows": 129,
+      "eligible": 8309,
+      "masked": 197,
+      "boundaryF1": 0.9713849675696299
+    },
+    "crossfit7103": {
+      "rows": 129,
+      "eligible": 8309,
+      "masked": 197,
+      "boundaryF1": 0.9738762965808683
+    },
+    "new6101": {
+      "rows": 129,
+      "eligible": 8309,
+      "masked": 197,
+      "boundaryF1": 0.9721374045801526
+    },
+    "new7103": {
+      "rows": 129,
+      "eligible": 8309,
+      "masked": 197,
+      "boundaryF1": 0.9770202987361164
+    },
+    "repeat6101": {
+      "rows": 129,
+      "eligible": 8309,
+      "masked": 197,
+      "boundaryF1": 0.9717233473442873
+    },
+    "repeat7103": {
+      "rows": 129,
+      "eligible": 8309,
+      "masked": 197,
+      "boundaryF1": 0.973221117061974
+    }
+  },
+  "comparison": {
+    "meanDeltaPP": 0.7324049361537743,
+    "seedDeltaPP": {
+      "6101": 0.31329568932713103,
+      "7103": 1.1515141829804176
+    },
+    "clusterBootstrap95PP": [
+      -0.0026308113025008684,
+      1.4593107516868875
+    ],
+    "eligibleTechnicalTransfer": false
+  },
+  "officialPromotionAllowed": false
+}

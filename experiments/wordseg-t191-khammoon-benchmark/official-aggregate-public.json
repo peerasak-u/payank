@@ -1,0 +1,132 @@
+{
+  "revision": "52e6550d3cd41d3a22d0649cb06bcdb67b3bef46",
+  "version": "0.1.0",
+  "backend": "onnx",
+  "threshold": 0.5,
+  "sessionInitSec": 0.05687724499148317,
+  "sets": {
+    "tud": {
+      "rows": 363,
+      "chars": 31353,
+      "wordCounts": [
+        6892,
+        8435,
+        7683
+      ],
+      "boundaryCounts": [
+        6479,
+        7274,
+        6522
+      ],
+      "wordF1": 85.51929519791537,
+      "boundaryF1": 93.92577558712671,
+      "inferenceAndScoreSec": 1.3239067700051237
+    },
+    "pud": {
+      "rows": 1000,
+      "chars": 98318,
+      "wordCounts": [
+        19158,
+        25626,
+        22330
+      ],
+      "boundaryCounts": [
+        19043,
+        22470,
+        19174
+      ],
+      "wordF1": 79.89824005338227,
+      "boundaryF1": 91.45615214676783,
+      "inferenceAndScoreSec": 2.1831690300023183
+    },
+    "ws160": {
+      "rows": 160,
+      "chars": 13529,
+      "wordCounts": [
+        2932,
+        3702,
+        3374
+      ],
+      "boundaryCounts": [
+        2460,
+        2856,
+        2528
+      ],
+      "wordF1": 82.87167891464104,
+      "boundaryF1": 91.38187221396731,
+      "inferenceAndScoreSec": 0.5786690579989227
+    },
+    "vistec": {
+      "rows": 10000,
+      "chars": 2785171,
+      "wordCounts": [
+        559890,
+        802148,
+        677448
+      ],
+      "boundaryCounts": [
+        531155,
+        665432,
+        540732
+      ],
+      "wordF1": 75.68146980662289,
+      "boundaryF1": 88.07342948388445,
+      "inferenceAndScoreSec": 88.40675693500089
+    },
+    "bestdd": {
+      "rows": 13072,
+      "chars": 2010241,
+      "wordCounts": [
+        426379,
+        550390,
+        487396
+      ],
+      "boundaryCounts": [
+        406111,
+        473342,
+        410348
+      ],
+      "wordF1": 82.1708907231356,
+      "boundaryF1": 91.9125485181455,
+      "inferenceAndScoreSec": 59.399955961998785
+    },
+    "orchidndd": {
+      "rows": 1747,
+      "chars": 118003,
+      "wordCounts": [
+        18516,
+        30361,
+        24120
+      ],
+      "boundaryCounts": [
+        16799,
+        23302,
+        17061
+      ],
+      "wordF1": 67.97232062553918,
+      "boundaryF1": 83.23960062433417,
+      "inferenceAndScoreSec": 2.8764087349991314
+    },
+    "khm": {
+      "rows": 13731,
+      "chars": 1649462,
+      "wordCounts": [
+        419255,
+        426595,
+        426196
+      ],
+      "boundaryCounts": [
+        332720,
+        335519,
+        335120
+      ],
+      "wordF1": 98.3253810136364,
+      "boundaryF1": 99.22476921264645,
+      "inferenceAndScoreSec": 48.5297429409984
+    }
+  },
+  "wordF1": 81.7770394764104,
+  "wordF1Pooled": 83.12948895304199,
+  "boundaryF1": 91.31630682669606,
+  "boundaryF1Pooled": 91.88777221771826
+}

@@ -1,0 +1,75 @@
+{
+  "scope": "Reserve-only raw evaluation candidates. No labels, held predictions, model selection or training access; prior raw fields only for exclusion. Exact unchanged prose excerpts from original human-authored 2002–2005 Thai Linux book (old technical terminology). No code examples.",
+  "source": {
+    "repository": "https://github.com/poonlap/linuxbook",
+    "revision": "034bfc232cb4e02515b738566af364be47ff3e6d",
+    "masterLicenseRevision": "b9d1cddc74e2fb8e8e8d8ed637bcb691be813b8f",
+    "license": "MIT",
+    "encoding": "TIS-620 strict decoding"
+  },
+  "referenceCounts": {
+    "legacy-train-all": 36799,
+    "legacy-dev-raw": 339,
+    "v13-train": 10698,
+    "historic-final": 5136,
+    "historic-reviewed-raw": 3725,
+    "historic-raw-map": 2130,
+    "recent-raw": 2600,
+    "recent-train": 1985,
+    "T186-full-raw-including-final-train": 102,
+    "reserve-T143": 800,
+    "reserve-T144": 360,
+    "reserve-T155": 80,
+    "reserve-T159": 824,
+    "reserve-T164": 241,
+    "reserve-T172": 600,
+    "reserve-T177": 600,
+    "reserve-T178": 234,
+    "reserve-T187": 9932,
+    "official-raw": 40073
+  },
+  "candidateRows": 241,
+  "candidateByChapter": {
+    "introduction.tex": 46,
+    "basic.tex": 67,
+    "file.tex": 28,
+    "coreutils.tex": 51,
+    "applications.tex": 27,
+    "debian.tex": 9,
+    "install.tex": 13
+  },
+  "candidateFamilies": 88,
+  "exclusions": {
+    "legacy-train-all": 3,
+    "official-raw": 4,
+    "within-near": 6
+  },
+  "rows": 131,
+  "chapterCount": 7,
+  "maxPerChapter": 24,
+  "byChapter": {
+    "introduction.tex": 24,
+    "applications.tex": 21,
+    "debian.tex": 6,
+    "coreutils.tex": 24,
+    "basic.tex": 24,
+    "file.tex": 24,
+    "install.tex": 8
+  },
+  "sectionCount": 40,
+  "subsectionFamilyCount": 69,
+  "maxPerSection": 10,
+  "maxPerSubsectionFamily": 4,
+  "latinRows": 51,
+  "digitRows": 12,
+  "lengthRange": [
+    31,
+    180
+  ],
+  "batchSizes": [
+    33,
+    33,
+    33,
+    32
+  ]
+}
