@@ -1,0 +1,141 @@
+{
+  "scope": "Conservative source formatting trim: only leading space/tab, whole-line // comments; preserve line breaks (ASI) and skip possible multiline templates/escaped newlines. No grammar/parameter changes, weights remain lossless.",
+  "models": {
+    "zeroBase-ep1": {
+      "rawPackageBytes": 53856,
+      "trimmedPackageBytes": 50557,
+      "savedBytes": 3299,
+      "source": "payank-t130-qat-dropPairs/packed/zeroBase-ep1",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "zeroBase-ep2": {
+      "rawPackageBytes": 62536,
+      "trimmedPackageBytes": 59237,
+      "savedBytes": 3299,
+      "source": "payank-t130-qat-dropPairs/packed/zeroBase-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "zeroBase-ep4": {
+      "rawPackageBytes": 71024,
+      "trimmedPackageBytes": 67725,
+      "savedBytes": 3299,
+      "source": "payank-t130-qat-dropPairs/packed/zeroBase-ep4",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "zeroBase-ep8": {
+      "rawPackageBytes": 77517,
+      "trimmedPackageBytes": 74218,
+      "savedBytes": 3299,
+      "source": "payank-t130-qat-dropPairs/packed/zeroBase-ep8",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "zeroSparse-ep1": {
+      "rawPackageBytes": 50481,
+      "trimmedPackageBytes": 47182,
+      "savedBytes": 3299,
+      "source": "payank-t130-qat-dropPairs/packed/zeroSparse-ep1",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "zeroSparse-ep2": {
+      "rawPackageBytes": 59057,
+      "trimmedPackageBytes": 55758,
+      "savedBytes": 3299,
+      "source": "payank-t130-qat-dropPairs/packed/zeroSparse-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "zeroSparse-ep4": {
+      "rawPackageBytes": 67966,
+      "trimmedPackageBytes": 64667,
+      "savedBytes": 3299,
+      "source": "payank-t130-qat-dropPairs/packed/zeroSparse-ep4",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "zeroSparse-ep8": {
+      "rawPackageBytes": 75481,
+      "trimmedPackageBytes": 72182,
+      "savedBytes": 3299,
+      "source": "payank-t130-qat-dropPairs/packed/zeroSparse-ep8",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    }
+  }
+}

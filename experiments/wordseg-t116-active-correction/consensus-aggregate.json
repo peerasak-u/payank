@@ -1,0 +1,49 @@
+{
+  "scope": "Targeted active-correction raw training rows reannotated independently in fresh AI contexts; never old weak labels. Separate S/L masks, uncertain rows quarantined. All train-only, no held/model data.",
+  "overall": {
+    "rows": 1200,
+    "shortExact": 895,
+    "longExact": 902,
+    "bothExact": 812,
+    "shortTP": 15428,
+    "shortTotal": 31285,
+    "longTP": 14361,
+    "longTotal": 29155,
+    "uncertainRows": 268,
+    "accepted": 932,
+    "acceptedPartial": 240,
+    "shortBoundaryAgreementF1": 0.986287358158862,
+    "longBoundaryAgreementF1": 0.9851483450523066
+  },
+  "by_arm": {
+    "random": {
+      "rows": 200,
+      "shortExact": 143,
+      "longExact": 139,
+      "bothExact": 126,
+      "shortTP": 2631,
+      "shortTotal": 5340,
+      "longTP": 2436,
+      "longTotal": 4957,
+      "uncertainRows": 39,
+      "shortBoundaryAgreementF1": 0.9853932584269663,
+      "longBoundaryAgreementF1": 0.9828525317732499
+    },
+    "active-extra": {
+      "rows": 1000,
+      "shortExact": 752,
+      "longExact": 763,
+      "bothExact": 686,
+      "shortTP": 12797,
+      "shortTotal": 25945,
+      "longTP": 11925,
+      "longTotal": 24198,
+      "uncertainRows": 229,
+      "shortBoundaryAgreementF1": 0.986471381769127,
+      "longBoundaryAgreementF1": 0.9856186461691049
+    }
+  },
+  "shortMasked": 243,
+  "longMasked": 277,
+  "quarantined": 268
+}

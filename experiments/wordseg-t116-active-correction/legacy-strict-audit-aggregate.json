@@ -1,0 +1,21 @@
+{
+  "scope": "Post-annotation comparison of targeted active-correction raw old train against own newly reviewed short consensus; not a population estimate across all 33k or human gold. Old weak labels excluded from all clean training.",
+  "by_arm": {
+    "random": {
+      "rows": 148,
+      "positions": 4356,
+      "disagreements": 260,
+      "extraOldCuts": 238,
+      "missingOldCuts": 22,
+      "disagreementRate": 0.05968778696051423
+    },
+    "active-extra": {
+      "rows": 729,
+      "positions": 20885,
+      "disagreements": 3221,
+      "extraOldCuts": 3089,
+      "missingOldCuts": 132,
+      "disagreementRate": 0.15422552070864257
+    }
+  }
+}

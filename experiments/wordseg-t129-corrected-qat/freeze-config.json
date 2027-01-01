@@ -1,0 +1,26 @@
+{
+  "scope": "T129 predeclared: T123 unchanged true QAT recipe applied to T122 corrected v13 strict trusted hard-S matrix; identical 41-feature b18 runtime, 4 levels, seed, step schedule, and sparse penalty. Three arms selected before any fit evaluation: zeroBase, zeroSparse, warmSparse (same frozen T114 warm start). 8 epochs; checkpoints 1,2,4,8; compare with T117, T123 from-zero checkpoints and T122 conventional. Cap 69034 exact trimmed package bytes. No held/official.",
+  "sourceMatrix": "../payank-t122-active-distill/trusted-features-private.u32",
+  "matrixSHA256": "c154a90d9afd7fe293b4bb008b320442f6a437ee16cf17fcb204d0cfad90e8e5",
+  "variants": {
+    "zeroBase": {
+      "scale": 0.01432486979788792,
+      "penalty": 0,
+      "learnScale": false,
+      "warm": false
+    },
+    "zeroSparse": {
+      "scale": 0.01432486979788792,
+      "penalty": 0.03,
+      "learnScale": false,
+      "warm": false
+    },
+    "warmSparse": {
+      "scale": 0.01432486979788792,
+      "penalty": 0.03,
+      "learnScale": false,
+      "warm": true
+    }
+  },
+  "positions": 324916
+}

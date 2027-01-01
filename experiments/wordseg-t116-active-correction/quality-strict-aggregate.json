@@ -1,0 +1,22 @@
+{
+  "scope": "Independent strict T116 gate: no majority-clearing of A/B/C disagreement; EGC/Thai legal cuts, exact raw hash and per-task legal mask budgets. Training only.",
+  "counts": {
+    "candidateRows": 932,
+    "accepted": 877,
+    "exact": 667,
+    "shortMaskLegal": 227,
+    "longMaskLegal": 308,
+    "shortMaskAll": 235,
+    "longMaskAll": 316,
+    "nonThaiMaskPositions": 8,
+    "thirdRows": 377,
+    "thirdNonExactPair": 94,
+    "partial": 210,
+    "thirdExactPair": 233,
+    "quarantined": 55,
+    "reject:third uncertain": 50,
+    "reject:insufficient legal supervision": 5
+  },
+  "accepted": 877,
+  "quarantined": 55
+}

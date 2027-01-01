@@ -1,0 +1,15 @@
+{
+  "scope": "Dedicated CPU0, 100 fixed sentences 3 fresh runs 7 repeats; warm medians and lazy-first token. No raw examples published.",
+  "models": {
+    "T117": {
+      "wall": 24.198271999999974,
+      "cpu": 17.508,
+      "firstTokenMs": 20.986098
+    },
+    "T131": {
+      "wall": 17.88074899999998,
+      "cpu": 17.764,
+      "firstTokenMs": 15.409837999999993
+    }
+  }
+}

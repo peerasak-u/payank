@@ -1,0 +1,14 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")"; X=../payank-t114-granularity-ablation/trusted-features-private.u32
+pids=()
+while read -r variant mask;do
+ ./teacher "$X" 18 8 "$variant" 1 "$mask" >"$variant-teacher.log" & pids+=("$!")
+done < <(python - <<'PY'
+import json
+for k,v in json.load(open('feature-config.json'))['groups'].items():print(k,sum(1<<i for i in range(41) if i not in v))
+PY
+)
+for p in "${pids[@]}";do wait "$p";done
+python teacher-package.py
+node evaluate.mjs teacher >teacher-fit.log

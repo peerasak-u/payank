@@ -1,0 +1,135 @@
+{
+  "scope": "Same fit-only old+eleven fresh cohorts and threshold grid. T123 unchanged QAT protocol, but v13 train matrix is larger by 33096 legal trusted positions and update counts per epoch differ proportionally; data version effect is not isolated from count. T122 conventional scores published preexisting fit-only; no held/official read.",
+  "matchedQAT": {
+    "warmSparse-ep1": {
+      "oldV11Fit": 0.9001617496765334,
+      "correctedV13Fit": 0.8991019413081296,
+      "deltaPP": -0.10598083684038029,
+      "oldV11Bytes": 69552,
+      "correctedV13Bytes": 69749,
+      "deltaBytes": 197
+    },
+    "warmSparse-ep2": {
+      "oldV11Fit": 0.8980508977944857,
+      "correctedV13Fit": 0.898499290295381,
+      "deltaPP": 0.04483925008953449,
+      "oldV11Bytes": 70782,
+      "correctedV13Bytes": 71227,
+      "deltaBytes": 445
+    },
+    "warmSparse-ep4": {
+      "oldV11Fit": 0.8966558914602565,
+      "correctedV13Fit": 0.9017241786868899,
+      "deltaPP": 0.5068287226633439,
+      "oldV11Bytes": 73997,
+      "correctedV13Bytes": 74747,
+      "deltaBytes": 750
+    },
+    "warmSparse-ep8": {
+      "oldV11Fit": 0.8982533129115069,
+      "correctedV13Fit": 0.8989954728136006,
+      "deltaPP": 0.07421599020936975,
+      "oldV11Bytes": 78445,
+      "correctedV13Bytes": 78998,
+      "deltaBytes": 553
+    },
+    "zeroBase-ep1": {
+      "oldV11Fit": 0.8989039818984639,
+      "correctedV13Fit": 0.8923357455581479,
+      "deltaPP": -0.6568236340316003,
+      "oldV11Bytes": 51919,
+      "correctedV13Bytes": 52920,
+      "deltaBytes": 1001
+    },
+    "zeroBase-ep2": {
+      "oldV11Fit": 0.8965566813320065,
+      "correctedV13Fit": 0.8997773659249555,
+      "deltaPP": 0.3220684592948997,
+      "oldV11Bytes": 59695,
+      "correctedV13Bytes": 60468,
+      "deltaBytes": 773
+    },
+    "zeroBase-ep4": {
+      "oldV11Fit": 0.8951983615857633,
+      "correctedV13Fit": 0.8976783294779556,
+      "deltaPP": 0.24799678921922919,
+      "oldV11Bytes": 66803,
+      "correctedV13Bytes": 67459,
+      "deltaBytes": 656
+    },
+    "zeroBase-ep8": {
+      "oldV11Fit": 0.8933400237865776,
+      "correctedV13Fit": 0.8959960948931106,
+      "deltaPP": 0.2656071106532987,
+      "oldV11Bytes": 72453,
+      "correctedV13Bytes": 72973,
+      "deltaBytes": 520
+    },
+    "zeroSparse-ep1": {
+      "oldV11Fit": 0.8933285787555603,
+      "correctedV13Fit": 0.8946473443536613,
+      "deltaPP": 0.13187655981010682,
+      "oldV11Bytes": 48260,
+      "correctedV13Bytes": 49286,
+      "deltaBytes": 1026
+    },
+    "zeroSparse-ep2": {
+      "oldV11Fit": 0.8972100710314477,
+      "correctedV13Fit": 0.8998196867074381,
+      "deltaPP": 0.26096156759903844,
+      "oldV11Bytes": 56195,
+      "correctedV13Bytes": 57161,
+      "deltaBytes": 966
+    },
+    "zeroSparse-ep4": {
+      "oldV11Fit": 0.8997529860578716,
+      "correctedV13Fit": 0.8999485118035222,
+      "deltaPP": 0.019552574565062653,
+      "oldV11Bytes": 64075,
+      "correctedV13Bytes": 64817,
+      "deltaBytes": 742
+    },
+    "zeroSparse-ep8": {
+      "oldV11Fit": 0.8947080083661152,
+      "correctedV13Fit": 0.90022045257652,
+      "deltaPP": 0.5512444210404754,
+      "oldV11Bytes": 70448,
+      "correctedV13Bytes": 71107,
+      "deltaBytes": 659
+    }
+  },
+  "T122Conventional": {
+    "hardS-mix-ep4": {
+      "fit": 0.8967609789217462,
+      "equivalentConservativeTrimBytes": 75475,
+      "fitsCap": false,
+      "note": "Calculated from actual rANS package minus measured identical source formatting trim; not claimed as a separate verified deployment."
+    },
+    "hardS-teacher-ep0": {
+      "fit": 0.8950462777633409,
+      "equivalentConservativeTrimBytes": 68725,
+      "fitsCap": true,
+      "note": "Calculated from actual rANS package minus measured identical source formatting trim; not claimed as a separate verified deployment."
+    },
+    "soft85-mix-ep2": {
+      "fit": 0.9041123235226618,
+      "equivalentConservativeTrimBytes": 75441,
+      "fitsCap": false,
+      "note": "Calculated from actual rANS package minus measured identical source formatting trim; not claimed as a separate verified deployment."
+    },
+    "soft85-teacher-ep0": {
+      "fit": 0.8946043378014421,
+      "equivalentConservativeTrimBytes": 68952,
+      "fitsCap": true,
+      "note": "Calculated from actual rANS package minus measured identical source formatting trim; not claimed as a separate verified deployment."
+    }
+  },
+  "selectedWithinCap": "zeroSparse-ep4",
+  "T129Pareto": [
+    "warmSparse-ep4",
+    "zeroSparse-ep1",
+    "zeroSparse-ep2",
+    "zeroSparse-ep4",
+    "zeroSparse-ep8"
+  ]
+}

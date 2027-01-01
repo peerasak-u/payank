@@ -153,6 +153,14 @@ All official scores are frozen JS predictions across 40,073 texts / seven sets. 
 - [T110 label quality](wordseg-t110-label-quality-ablation/), [T111 matched cohort](wordseg-t111-cohort-ablation/), [T112 selection](wordseg-t112-selection-ablation/), [T113 quantity](wordseg-t113-quantity-ablation/), [T114 granularity](wordseg-t114-granularity-ablation/), [T115 paired held](wordseg-t115-paired-held/): fit-frozen, causal controls and aggregate diagnostics.
 - [T117 compact champion](wordseg-t117-hardS-champion/): **69,034 B78.8359%**, full raw parity, hard S fit-selected candidate evaluated once. Prior champions retained.
 
+- [T116 active correction](wordseg-t116-active-correction/): 1200 raw, 877 strict, old label disagreement15.42% active vs5.97% random. Clean dataset v13 10,698 rows, zero overlap.
+- [T123 true QAT](wordseg-t123-qat/): from-zero 2-bit forward/STE, **64,075 B78.8947%**, full 40,073 raw parity.
+- [T124 feature ablation](wordseg-t124-feature-ablation/): drop 10 paired literal features improves float fit +.446pp; conventional compact no win at 69KB cap.
+- [T125 compression diagnosis](wordseg-t125-compression-error/): 150 float-only correct vs381 both wrong, fit only.
+- [T129 corrected QAT](wordseg-t129-corrected-qat/): 64,817 B79.0003%, decay from zero, fit-frozen cap winner.
+- [T130 QAT with fewer literal features](wordseg-t130-qat-dropPairs/): **67,725B79.2897%**, exact all pinned raw prediction parity.
+- [T131 corrected QAT/dropPairs](wordseg-t131-corrected-qat-dropPairs/): **60,219B79.5136%**, current small champion; 31 active features, full40,073 parity. Warm CPU17.76ms/100, similar to previous17.51, no speedup claim.
+ 
 ## Current direction
 Payank's structure should provide **probabilistic** priors rather than hard rules or mandatory etymology classes: native Thai-like syllable structure, Indic consonant sequences and silent/implicit vowel marks, Khmer-like weak presyllables and clusters, modern transliteration and adapted codas, plus mixed/unknown forms. Royal register is context, not one etymology. Common cues can cross word boundaries (45.3% of Pali-compatible grapheme-pair occurrences in one held diagnostic). A span-level type estimate should combine contextual evidence and phonology, with no forced origin label.
 

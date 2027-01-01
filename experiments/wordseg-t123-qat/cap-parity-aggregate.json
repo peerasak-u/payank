@@ -1,0 +1,36 @@
+{
+  "scope": "Frozen QAT winner raw vs trimmed lossless package, raw benchmark texts only for parity, no labels/scoring/training.",
+  "id": "zeroSparse-ep4",
+  "rows": 40073,
+  "exact": 40073,
+  "by": {
+    "tud": {
+      "rows": 363,
+      "predictionSha256": "85af42f68f5b368e54e8131e0ac914ef920905d530ee3f02c847b71b88170970"
+    },
+    "pud": {
+      "rows": 1000,
+      "predictionSha256": "460dad0f6024828ebdf7994d1cbcbe9c27788d5537d55fa3acc267b459c709f0"
+    },
+    "ws160": {
+      "rows": 160,
+      "predictionSha256": "7a31f42de2498c62821580af5086c935a7d059f9230315bf02745841406ae96d"
+    },
+    "vistec": {
+      "rows": 10000,
+      "predictionSha256": "310c5399f81b0b55ee13793f28f834dbebe47fca7b8a4c5717edac11cdff2825"
+    },
+    "bestdd": {
+      "rows": 13072,
+      "predictionSha256": "0a2753c1ccf00cb5a2efe86352e223b988cbf0e6d8727c6dc59af1a060402aab"
+    },
+    "orchidndd": {
+      "rows": 1747,
+      "predictionSha256": "44744cce1094bce8ba60c99699efbc4df45bb20b469668d61c71d6272935e91c"
+    },
+    "khm": {
+      "rows": 13731,
+      "predictionSha256": "06f6b626b2a5afe1641075029c829e0df8d69c95495ca6724df21b008d785054"
+    }
+  }
+}

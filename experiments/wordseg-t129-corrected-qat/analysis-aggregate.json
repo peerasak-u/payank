@@ -1,0 +1,122 @@
+{
+  "scope": "Predeclared best per arm, best unrestricted fit, and best fit among all checkpoints within 69034 bytes trimmed rANS package. Candidate thresholds selected on same frozen fit only. No held/official.",
+  "control": {
+    "id": "T117-hardS-frozen",
+    "objective": 0.8990586791595938,
+    "fitDeltaPP": null,
+    "rawBytes": 95100,
+    "packedBytes": null,
+    "trimmedBytes": 69034,
+    "threshold": -0.3,
+    "fitsCap": null
+  },
+  "controlFixedThreshold": -0.3,
+  "controlSameGrid": {
+    "threshold": -0.3,
+    "objective": 0.8990586791595938
+  },
+  "best": {
+    "id": "warmSparse-ep4",
+    "objective": 0.9017241786868899,
+    "fitDeltaPP": 0.26654995272961113,
+    "rawBytes": 95090,
+    "packedBytes": 78046,
+    "trimmedBytes": 74747,
+    "threshold": -0.6,
+    "fitsCap": false
+  },
+  "bestWithin69034Bytes": {
+    "id": "zeroSparse-ep4",
+    "objective": 0.8999485118035222,
+    "fitDeltaPP": 0.08898326439283899,
+    "rawBytes": 95091,
+    "packedBytes": 68116,
+    "trimmedBytes": 64817,
+    "threshold": -0.3,
+    "fitsCap": true
+  },
+  "bestByArm": {
+    "warmSparse": {
+      "id": "warmSparse-ep4",
+      "objective": 0.9017241786868899,
+      "fitDeltaPP": 0.26654995272961113,
+      "rawBytes": 95090,
+      "packedBytes": 78046,
+      "trimmedBytes": 74747,
+      "threshold": -0.6,
+      "fitsCap": false
+    },
+    "zeroBase": {
+      "id": "zeroBase-ep2",
+      "objective": 0.8997773659249555,
+      "fitDeltaPP": 0.07186867653616869,
+      "rawBytes": 95091,
+      "packedBytes": 63767,
+      "trimmedBytes": 60468,
+      "threshold": -0.6,
+      "fitsCap": true
+    },
+    "zeroSparse": {
+      "id": "zeroSparse-ep8",
+      "objective": 0.90022045257652,
+      "fitDeltaPP": 0.11617734169261373,
+      "rawBytes": 95091,
+      "packedBytes": 74406,
+      "trimmedBytes": 71107,
+      "threshold": -0.6,
+      "fitsCap": false
+    }
+  },
+  "pareto": [
+    {
+      "id": "warmSparse-ep4",
+      "objective": 0.9017241786868899,
+      "fitDeltaPP": 0.26654995272961113,
+      "rawBytes": 95090,
+      "packedBytes": 78046,
+      "trimmedBytes": 74747,
+      "threshold": -0.6,
+      "fitsCap": false
+    },
+    {
+      "id": "zeroSparse-ep1",
+      "objective": 0.8946473443536613,
+      "fitDeltaPP": -0.44113348059324764,
+      "rawBytes": 95091,
+      "packedBytes": 52585,
+      "trimmedBytes": 49286,
+      "threshold": -0.6,
+      "fitsCap": true
+    },
+    {
+      "id": "zeroSparse-ep2",
+      "objective": 0.8998196867074381,
+      "fitDeltaPP": 0.07610075478442502,
+      "rawBytes": 95091,
+      "packedBytes": 60460,
+      "trimmedBytes": 57161,
+      "threshold": -0.3,
+      "fitsCap": true
+    },
+    {
+      "id": "zeroSparse-ep4",
+      "objective": 0.8999485118035222,
+      "fitDeltaPP": 0.08898326439283899,
+      "rawBytes": 95091,
+      "packedBytes": 68116,
+      "trimmedBytes": 64817,
+      "threshold": -0.3,
+      "fitsCap": true
+    },
+    {
+      "id": "zeroSparse-ep8",
+      "objective": 0.90022045257652,
+      "fitDeltaPP": 0.11617734169261373,
+      "rawBytes": 95091,
+      "packedBytes": 74406,
+      "trimmedBytes": 71107,
+      "threshold": -0.6,
+      "fitsCap": false
+    }
+  ]
+}

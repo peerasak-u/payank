@@ -1,0 +1,59 @@
+{
+  "scope": "T131 corrected v13 + dropPairs true QAT, fit-frozen best within 67,725B cap (60,219B), selected before official.; no official/held used in training or selection.",
+  "baseline": {
+    "wordF1": 80.23043665709936,
+    "boundaryF1": 90.45384999499659,
+    "rawBytes": 291709
+  },
+  "arms": {
+    "zeroBase-ep2": {
+      "wordF1": 79.5136147820046,
+      "boundaryF1": 90.19543341046142,
+      "rawBytes": 94854,
+      "sets": {
+        "pud": {
+          "rows": 1000,
+          "wordF1": 78.78924170189799,
+          "boundaryF1": 90.97389663486739,
+          "predictionSha256": "24d147b5920deee7cfdc93b80dbc9de88b46e9081f193b2ac05de1326f782ec2"
+        },
+        "ws160": {
+          "rows": 160,
+          "wordF1": 82.10210210210211,
+          "boundaryF1": 90.61996779388083,
+          "predictionSha256": "22dca0a5d9ab80b517e6f5ff03c1daeed253ac41d6061d98073cb07e5981b701"
+        },
+        "tud": {
+          "rows": 363,
+          "wordF1": 81.16269788479447,
+          "boundaryF1": 91.83448709880427,
+          "predictionSha256": "1f2f11cb78e6528d7250019271badbfcfb580fd58e0bf989bbdcb4cb9f38fac6"
+        },
+        "orchidndd": {
+          "rows": 1747,
+          "wordF1": 81.24839506172839,
+          "boundaryF1": 89.84578300052044,
+          "predictionSha256": "9f7f77f94be14b653bb43cf0ec9b96c3016ebc7a4c989f1a1ecb9d00ce5b3128"
+        },
+        "khm": {
+          "rows": 13731,
+          "wordF1": 74.69059234676804,
+          "boundaryF1": 88.24291640691044,
+          "predictionSha256": "df8667950bcee781e9d4112462ae56c0652e8c4831d544f07ad49f926c1e3d08"
+        },
+        "bestdd": {
+          "rows": 13072,
+          "wordF1": 78.68660820314189,
+          "boundaryF1": 89.98921335782545,
+          "predictionSha256": "c5383318a9c83b156157e0b8d0ebd694da3ec407b0660f69c75cdb14cd314edb"
+        },
+        "vistec": {
+          "rows": 10000,
+          "wordF1": 79.91566617359928,
+          "boundaryF1": 89.86176958042114,
+          "predictionSha256": "60162ad9ec3d060a1b91f967e45fcfb52ad1898b97777ec4cd7f90eb1ff106ee"
+        }
+      }
+    }
+  }
+}

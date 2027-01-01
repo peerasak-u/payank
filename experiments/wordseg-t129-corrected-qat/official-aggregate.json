@@ -1,0 +1,59 @@
+{
+  "scope": "T129 corrected-data QAT v13, fit-frozen single best under 69,034B cap (64,817B); no official/held used in training or selection.",
+  "baseline": {
+    "wordF1": 80.23043665709936,
+    "boundaryF1": 90.45384999499659,
+    "rawBytes": 291709
+  },
+  "arms": {
+    "zeroSparse-ep4": {
+      "wordF1": 79.00032794671466,
+      "boundaryF1": 89.9092672206213,
+      "rawBytes": 95091,
+      "sets": {
+        "ws160": {
+          "rows": 160,
+          "wordF1": 81.08597285067873,
+          "boundaryF1": 89.95544754961523,
+          "predictionSha256": "2de252c7b69a7f685b00be59df518fd08eca4f963d30a10e1745e65d7191ae51"
+        },
+        "tud": {
+          "rows": 363,
+          "wordF1": 81.17166029894766,
+          "boundaryF1": 91.83138842581567,
+          "predictionSha256": "29d84dce45d3e31ea1fb1cd6deacac6d9e90add1c0a1feca0068de90d0eb1fad"
+        },
+        "pud": {
+          "rows": 1000,
+          "wordF1": 78.03186546699,
+          "boundaryF1": 90.5662373383407,
+          "predictionSha256": "6291627ed6f3fcc78d38f2be384fc3e6e5072db93bead42c1af4ef0de90448cb"
+        },
+        "orchidndd": {
+          "rows": 1747,
+          "wordF1": 82.08527409530635,
+          "boundaryF1": 90.36544850498339,
+          "predictionSha256": "d9cf7234964e37e45b9129e0ec604354af1f77baba592dbfc2aff45a8556ab95"
+        },
+        "vistec": {
+          "rows": 10000,
+          "wordF1": 79.66927671899954,
+          "boundaryF1": 89.73726679776624,
+          "predictionSha256": "8a27906ae39ef5e259de6c44437eddb8e54d6e8d1c09325c42be26cc30432b6d"
+        },
+        "khm": {
+          "rows": 13731,
+          "wordF1": 72.94714628443168,
+          "boundaryF1": 87.27569116266815,
+          "predictionSha256": "3be50c01757a55f120a65591f63ddff5e32e37b94ef29d3e99852f5897b5cebe"
+        },
+        "bestdd": {
+          "rows": 13072,
+          "wordF1": 78.01109991164869,
+          "boundaryF1": 89.63339076515977,
+          "predictionSha256": "004c7b4e67e266f4c63365d9cfb3c0526389299f964019a5947ea108c43c8b37"
+        }
+      }
+    }
+  }
+}

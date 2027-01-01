@@ -1,0 +1,16 @@
+T116 active-extra vs matched-random strict own-train coverage; common v11 = 9,513 rows. The accepted arms are unequal: active-extra 729, random 148. All rates use recomputed legal Thai stable positions (S 20,885 vs 4,356; L 20,809 vs 4,351). Stored legalPositions differs from current retained grammar for 169 active and 41 random rows (totals stored 20,865/4,341 vs recomputed 21,072/4,396); use consistent recomputed denominator, flag for trainer/legal gate review. Masks outside legal are excluded from denominators.
+
+Novelty absent even from all v11 potential types / per 1,000 legal-stable:
+                            active S          random S        active L        random L
+lexical types               781 / 37.40      128 / 29.39     797 / 38.30     137 / 31.49
+long types (>=11 cp)        114 / 5.46        16 / 3.67      249 / 11.97      36 / 8.27
+Thai spelling shapes        451 / 21.59       77 / 17.68     526 / 25.28      90 / 20.69
+contiguous pairs           1745 / 83.55      447 / 102.62   1492 / 71.70     425 / 97.68
+contiguous triples         2278 / 109.07     620 / 142.33   1995 / 95.87     591 / 135.83
+Interpretation: active adds more novel lexical and orthographic types per supervised position, including long lexical terms; random adds more distinct local contexts per position in this unequal-size comparison. Type/context novelty is a saturating set statistic, so per-position normalization alone is not equal-size causal evidence.
+
+Stable length means active 5.264 S / 5.583 L vs random 4.668 / 4.882; p90 active 9/10 vs random 8/9; stable >=11 occurrences 344/479 vs 43/67. Active masks 187 S/263 L legal positions, 0.89%/1.25%; random 40/45, 0.91%/1.02%. Active exact 555/729 (76.13%), random exact 112/148 (75.68%). Rejected uncertainty excluded by strict gate and cannot be measured from accepted rows alone.
+
+Sources active Wiki395, Tatoeba287, authored47; random Wiki80, Tatoeba59, authored9; similar proportions. Length-bin counts and source/length per-arm normalized metrics included in JSON. Zero exact/normalized overlap vs v11 or between arms; vs v11 active 33 rows at normalized char5gram Jaccard >=.5 (4 >=.7), random 11 (1 >=.7), none >=.8; across arms none >=.5. These are approximate family-diversity signals, not a full leakage certificate.
+
+Next: compare equal-size bootstrapped source/length-matched active samples, then matched-update-budget model runs; coverage findings by themselves do not show improved model accuracy.

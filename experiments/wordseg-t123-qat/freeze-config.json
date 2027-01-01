@@ -1,0 +1,13 @@
+{
+  "scope":"Predeclared QAT; every training update uses actual quantized forward integer 2-bit signed level sum × scale + bias. Latent weight STE gradient only, no unquantized training score or float teacher. Hard-S y, identical T114 trusted matrix. b18, 41 features, 6101 seed, 8 epochs all arms. Each update reprojects touched weights. 1,2,4,8 ep candidate checkpoints. Warm arms initialize frozen T114 hardS-mix-ep0 packed weights exactly and absorb -0.3 threshold; fresh AdaGrad state. Epoch 0 diagnostic only. Static deployment codebook [-127,-32,0,33], exact zero. Sparse projection adds 0.03 squared-distance cost for nonzero choices; latent units determined by initial scale. Adaptive scale changes only deployable global scalar, with train-only logscale AdaGrad and constrained range [.004,.03]. All arms same update count. Fit-only prior T54..T109 and old cohorts, same threshold grid; held/official not evaluated. Selection predeclared best fit per arm plus best fit with trimmed package <=69034B; no official.",
+  "sourceMatrix":"../payank-t114-granularity-ablation/trusted-features-private.u32",
+  "matrixSHA256":"b223fb46d08a42a0a385eee9da240eea3354f2d436c1264d3768173d50c68b06",
+  "variants":{
+    "zeroBase":{"scale":0.01432486979788792,"penalty":0,"learnScale":false,"warm":false},
+    "zeroFine":{"scale":0.0085,"penalty":0,"learnScale":false,"warm":false},
+    "zeroSparse":{"scale":0.01432486979788792,"penalty":0.03,"learnScale":false,"warm":false},
+    "zeroAdaptive":{"scale":0.01432486979788792,"penalty":0,"learnScale":true,"warm":false},
+    "warmBase":{"scale":0.01432486979788792,"penalty":0,"learnScale":false,"warm":true},
+    "warmSparse":{"scale":0.01432486979788792,"penalty":0.03,"learnScale":false,"warm":true}
+  }
+}

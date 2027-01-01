@@ -1,0 +1,30 @@
+import {syllableFeatures,windows,runs,legal} from './syllable-features.mjs';
+const MASK=(1<<18)-1;
+
+function h(v,ns,p=0){let k=(v^Math.imul(ns,0x9e3779b9)^Math.imul(p,0x27d4eb2d))>>>0;k=Math.imul(k^(k>>>16),0x7feb352d)>>>0;k=Math.imul(k^(k>>>15),0x846ca68b)>>>0;return(k^(k>>>16))&MASK}
+export function createModel(model,weights){
+if(weights.length!==4+Math.ceil((MASK+1)/4)+1)throw Error('packed size');const c=new Int8Array(weights.buffer,weights.byteOffset,4),a=new Uint8Array(weights.buffer,weights.byteOffset+4,weights.length-4);const w=i=>c[(a[i>>>2]>>>((i&3)<<1))&3];
+function boundary(text,features=syllableFeatures(text)){
+const {sy,x,local}=features,out=new Float32Array(text.length).fill(-Infinity),n=sy.length;
+
+for(const win of windows(n))for(let i=win.lo;i<win.hi;i++){
+const r=sy[i],k=i*6,prev=i>win.start?x[k-6]:0,next=i+1<win.end?x[k+6]:0;
+for(let p=0;p<r.end-r.start;p++){const t=r.start+p;if(!t||!legal(text,t))continue;
+const a=local[(i*12+p)*2],b=local[(i*12+p)*2+1],u=x[k],l=x[k+1],rr=x[k+2],bl=x[k+3],shape=x[k+5];
+let z=w(h(p,0));for(let j=0;j<6;j++)z+=w(h(x[k+j],j+1,p));
+z+=w(h(a,7))+w(h(b,8))+w(h(b,9,p))+w(h(a+(shape<<13),10))+w(h(b+(shape<<14),11))+w(h(b+(u<<14),12))+w(h(a+(u<<13),13))+w(h(prev,14,p))+w(h(next,15,p))+w(h(a+(l<<13),16))+w(h(a+(rr<<13),17))+w(h(b+(l<<14),18))+w(h(b+(rr<<14),19))+w(h(b+(bl<<14),20));
+let lv=0,rv=0;
+
+for(let j=1;j<=5;j++){
+lv=(Math.imul(lv,16777619)+(text.charCodeAt(t-j)||0))>>>0;
+rv=(Math.imul(rv,16777619)+(text.charCodeAt(t+j-1)||0))>>>0;
+z+=w(h(lv,21+(j-1)*2))+w(h(rv,22+(j-1)*2));
+}
+
+out[t]=z*model.scale+model.bias;
+}
+}
+return out
+}
+return {boundary}
+}

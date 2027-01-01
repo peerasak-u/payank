@@ -1,0 +1,4661 @@
+{
+  "scope": "v11 common own training vs strict T116 own training. Stable lexical units have no criterion-specific masked UTF-16 boundary at either endpoint or inside. Contexts stable only if every constituent is stable. Novelty absent even from prior potential. Legal-stable denominator recomputed using retained grammar, excludes legal criterion masks. Uncertain/rejected rows outside strict cohort not inspected or inferred.",
+  "commonRows": 9513,
+  "strictRows": 877,
+  "arms": {
+    "random": {
+      "rows": 148,
+      "codepoints": 7104,
+      "legal": 4396,
+      "storedLegalMismatchRows": 41,
+      "storedLegalTotal": 4341,
+      "shortMaskedLegal": 40,
+      "longMaskedLegal": 45,
+      "shortStableLegal": 4356,
+      "longStableLegal": 4351,
+      "shortMaskedAll": 40,
+      "longMaskedAll": 45,
+      "shortMaskRows": 29,
+      "longMaskRows": 32,
+      "reviewStatus": {
+        "exact": 112,
+        "partial": 36
+      },
+      "exactOverlap": 0,
+      "normalizedOverlap": 0,
+      "nearOverlap": {
+        "0.5": 11,
+        "0.7": 1,
+        "0.8": 0,
+        "0.9": 0
+      },
+      "short": {
+        "occurrences": {
+          "lengths": {
+            "count": 1452,
+            "mean": 4.715,
+            "median": 4.0,
+            "p90": 8,
+            "max": 17,
+            "bins": {
+              "2-3": 593,
+              "4-6": 540,
+              "7-10": 261,
+              "11+": 46,
+              "1": 12
+            }
+          },
+          "stableLengths": {
+            "count": 1395,
+            "mean": 4.668,
+            "median": 4,
+            "p90": 8,
+            "max": 16,
+            "bins": {
+              "2-3": 576,
+              "4-6": 518,
+              "7-10": 246,
+              "11+": 43,
+              "1": 12
+            }
+          },
+          "tokenOccurrences": 1452,
+          "maskedPotentialTokenOccurrences": 57,
+          "tokenKindOccurrences": {
+            "thai": 1417,
+            "numeric": 30,
+            "latin": 4,
+            "mixedThaiLatinNumeric": 1
+          },
+          "stableTokenKindOccurrences": {
+            "thai": 1360,
+            "numeric": 30,
+            "latin": 4,
+            "mixedThaiLatinNumeric": 1
+          },
+          "rowsWithKind": {
+            "thai": 148,
+            "numeric": 22,
+            "latin": 3,
+            "mixedThaiLatinNumeric": 1
+          }
+        },
+        "types": {
+          "token": {
+            "stableNewVsAllPriorPotential": 128,
+            "potentialNew": 136,
+            "stableNewVsPriorStable": 129,
+            "stableOverlap": 576,
+            "stableNovelPer1000LegalStable": 29.385,
+            "cohortStable": 705,
+            "cohortPotential": 735
+          },
+          "longToken": {
+            "stableNewVsAllPriorPotential": 16,
+            "potentialNew": 18,
+            "stableNewVsPriorStable": 16,
+            "stableOverlap": 22,
+            "stableNovelPer1000LegalStable": 3.673,
+            "cohortStable": 38,
+            "cohortPotential": 41
+          },
+          "longShape": {
+            "stableNewVsAllPriorPotential": 16,
+            "potentialNew": 18,
+            "stableNewVsPriorStable": 16,
+            "stableOverlap": 22,
+            "stableNovelPer1000LegalStable": 3.673,
+            "cohortStable": 38,
+            "cohortPotential": 41
+          },
+          "pair": {
+            "stableNewVsAllPriorPotential": 447,
+            "potentialNew": 495,
+            "stableNewVsPriorStable": 451,
+            "stableOverlap": 498,
+            "stableNovelPer1000LegalStable": 102.617,
+            "cohortStable": 949,
+            "cohortPotential": 1016
+          },
+          "triple": {
+            "stableNewVsAllPriorPotential": 620,
+            "potentialNew": 686,
+            "stableNewVsPriorStable": 623,
+            "stableOverlap": 175,
+            "stableNovelPer1000LegalStable": 142.332,
+            "cohortStable": 798,
+            "cohortPotential": 871
+          },
+          "shape": {
+            "stableNewVsAllPriorPotential": 78,
+            "potentialNew": 85,
+            "stableNewVsPriorStable": 80,
+            "stableOverlap": 448,
+            "stableNovelPer1000LegalStable": 17.906,
+            "cohortStable": 528,
+            "cohortPotential": 552
+          },
+          "thaiShape": {
+            "stableNewVsAllPriorPotential": 77,
+            "potentialNew": 84,
+            "stableNewVsPriorStable": 79,
+            "stableOverlap": 441,
+            "stableNovelPer1000LegalStable": 17.677,
+            "cohortStable": 520,
+            "cohortPotential": 544
+          },
+          "pairAcrossWhitespace": {
+            "stableNewVsAllPriorPotential": 565,
+            "potentialNew": 619,
+            "stableNewVsPriorStable": 569,
+            "stableOverlap": 534,
+            "stableNovelPer1000LegalStable": 129.706,
+            "cohortStable": 1103,
+            "cohortPotential": 1176
+          },
+          "tripleAcrossWhitespace": {
+            "stableNewVsAllPriorPotential": 801,
+            "potentialNew": 887,
+            "stableNewVsPriorStable": 805,
+            "stableOverlap": 188,
+            "stableNovelPer1000LegalStable": 183.884,
+            "cohortStable": 993,
+            "cohortPotential": 1086
+          }
+        }
+      },
+      "long": {
+        "occurrences": {
+          "lengths": {
+            "count": 1386,
+            "mean": 4.939,
+            "median": 4.0,
+            "p90": 9,
+            "max": 30,
+            "bins": {
+              "2-3": 573,
+              "4-6": 498,
+              "7-10": 229,
+              "11+": 74,
+              "1": 12
+            }
+          },
+          "stableLengths": {
+            "count": 1321,
+            "mean": 4.882,
+            "median": 4,
+            "p90": 9,
+            "max": 30,
+            "bins": {
+              "2-3": 556,
+              "4-6": 471,
+              "7-10": 215,
+              "11+": 67,
+              "1": 12
+            }
+          },
+          "tokenOccurrences": 1386,
+          "maskedPotentialTokenOccurrences": 65,
+          "tokenKindOccurrences": {
+            "thai": 1351,
+            "numeric": 30,
+            "latin": 4,
+            "mixedThaiLatinNumeric": 1
+          },
+          "stableTokenKindOccurrences": {
+            "thai": 1286,
+            "numeric": 30,
+            "latin": 4,
+            "mixedThaiLatinNumeric": 1
+          },
+          "rowsWithKind": {
+            "thai": 148,
+            "numeric": 22,
+            "latin": 3,
+            "mixedThaiLatinNumeric": 1
+          }
+        },
+        "types": {
+          "token": {
+            "stableNewVsAllPriorPotential": 137,
+            "potentialNew": 150,
+            "stableNewVsPriorStable": 141,
+            "stableOverlap": 538,
+            "stableNovelPer1000LegalStable": 31.487,
+            "cohortStable": 679,
+            "cohortPotential": 711
+          },
+          "longToken": {
+            "stableNewVsAllPriorPotential": 36,
+            "potentialNew": 41,
+            "stableNewVsPriorStable": 36,
+            "stableOverlap": 25,
+            "stableNovelPer1000LegalStable": 8.274,
+            "cohortStable": 61,
+            "cohortPotential": 68
+          },
+          "longShape": {
+            "stableNewVsAllPriorPotential": 36,
+            "potentialNew": 41,
+            "stableNewVsPriorStable": 36,
+            "stableOverlap": 25,
+            "stableNovelPer1000LegalStable": 8.274,
+            "cohortStable": 61,
+            "cohortPotential": 68
+          },
+          "pair": {
+            "stableNewVsAllPriorPotential": 425,
+            "potentialNew": 471,
+            "stableNewVsPriorStable": 433,
+            "stableOverlap": 455,
+            "stableNovelPer1000LegalStable": 97.679,
+            "cohortStable": 888,
+            "cohortPotential": 960
+          },
+          "triple": {
+            "stableNewVsAllPriorPotential": 591,
+            "potentialNew": 656,
+            "stableNewVsPriorStable": 597,
+            "stableOverlap": 150,
+            "stableNovelPer1000LegalStable": 135.831,
+            "cohortStable": 747,
+            "cohortPotential": 824
+          },
+          "shape": {
+            "stableNewVsAllPriorPotential": 91,
+            "potentialNew": 104,
+            "stableNewVsPriorStable": 93,
+            "stableOverlap": 419,
+            "stableNovelPer1000LegalStable": 20.915,
+            "cohortStable": 512,
+            "cohortPotential": 539
+          },
+          "thaiShape": {
+            "stableNewVsAllPriorPotential": 90,
+            "potentialNew": 103,
+            "stableNewVsPriorStable": 92,
+            "stableOverlap": 412,
+            "stableNovelPer1000LegalStable": 20.685,
+            "cohortStable": 504,
+            "cohortPotential": 531
+          },
+          "pairAcrossWhitespace": {
+            "stableNewVsAllPriorPotential": 543,
+            "potentialNew": 598,
+            "stableNewVsPriorStable": 551,
+            "stableOverlap": 487,
+            "stableNovelPer1000LegalStable": 124.799,
+            "cohortStable": 1038,
+            "cohortPotential": 1120
+          },
+          "tripleAcrossWhitespace": {
+            "stableNewVsAllPriorPotential": 755,
+            "potentialNew": 845,
+            "stableNewVsPriorStable": 762,
+            "stableOverlap": 161,
+            "stableNovelPer1000LegalStable": 173.523,
+            "cohortStable": 923,
+            "cohortPotential": 1027
+          }
+        }
+      }
+    },
+    "active-extra": {
+      "rows": 729,
+      "codepoints": 35143,
+      "legal": 21072,
+      "storedLegalMismatchRows": 169,
+      "storedLegalTotal": 20865,
+      "shortMaskedLegal": 187,
+      "longMaskedLegal": 263,
+      "shortStableLegal": 20885,
+      "longStableLegal": 20809,
+      "shortMaskedAll": 195,
+      "longMaskedAll": 271,
+      "shortMaskRows": 134,
+      "longMaskRows": 149,
+      "reviewStatus": {
+        "partial": 174,
+        "exact": 555
+      },
+      "exactOverlap": 0,
+      "normalizedOverlap": 0,
+      "nearOverlap": {
+        "0.5": 33,
+        "0.7": 4,
+        "0.8": 0,
+        "0.9": 0
+      },
+      "short": {
+        "occurrences": {
+          "lengths": {
+            "count": 6365,
+            "mean": 5.287,
+            "median": 4,
+            "p90": 9,
+            "max": 28,
+            "bins": {
+              "4-6": 2219,
+              "7-10": 1446,
+              "2-3": 2274,
+              "11+": 376,
+              "1": 50
+            }
+          },
+          "stableLengths": {
+            "count": 6070,
+            "mean": 5.264,
+            "median": 4.0,
+            "p90": 9,
+            "max": 28,
+            "bins": {
+              "4-6": 2137,
+              "7-10": 1382,
+              "2-3": 2157,
+              "11+": 344,
+              "1": 50
+            }
+          },
+          "tokenOccurrences": 6365,
+          "maskedPotentialTokenOccurrences": 295,
+          "tokenKindOccurrences": {
+            "numeric": 118,
+            "thai": 6233,
+            "latin": 11,
+            "mixedThaiLatinNumeric": 3
+          },
+          "stableTokenKindOccurrences": {
+            "numeric": 117,
+            "thai": 5939,
+            "latin": 11,
+            "mixedThaiLatinNumeric": 3
+          },
+          "rowsWithKind": {
+            "thai": 729,
+            "numeric": 88,
+            "latin": 9,
+            "mixedThaiLatinNumeric": 1
+          }
+        },
+        "types": {
+          "token": {
+            "stableNewVsAllPriorPotential": 781,
+            "potentialNew": 821,
+            "stableNewVsPriorStable": 791,
+            "stableOverlap": 1477,
+            "stableNovelPer1000LegalStable": 37.395,
+            "cohortStable": 2268,
+            "cohortPotential": 2357
+          },
+          "longToken": {
+            "stableNewVsAllPriorPotential": 114,
+            "potentialNew": 123,
+            "stableNewVsPriorStable": 115,
+            "stableOverlap": 107,
+            "stableNovelPer1000LegalStable": 5.458,
+            "cohortStable": 222,
+            "cohortPotential": 242
+          },
+          "longShape": {
+            "stableNewVsAllPriorPotential": 110,
+            "potentialNew": 119,
+            "stableNewVsPriorStable": 111,
+            "stableOverlap": 108,
+            "stableNovelPer1000LegalStable": 5.267,
+            "cohortStable": 219,
+            "cohortPotential": 239
+          },
+          "pair": {
+            "stableNewVsAllPriorPotential": 1745,
+            "potentialNew": 1896,
+            "stableNewVsPriorStable": 1750,
+            "stableOverlap": 1499,
+            "stableNovelPer1000LegalStable": 83.553,
+            "cohortStable": 3249,
+            "cohortPotential": 3504
+          },
+          "triple": {
+            "stableNewVsAllPriorPotential": 2278,
+            "potentialNew": 2543,
+            "stableNewVsPriorStable": 2288,
+            "stableOverlap": 500,
+            "stableNovelPer1000LegalStable": 109.073,
+            "cohortStable": 2788,
+            "cohortPotential": 3103
+          },
+          "shape": {
+            "stableNewVsAllPriorPotential": 454,
+            "potentialNew": 486,
+            "stableNewVsPriorStable": 462,
+            "stableOverlap": 1247,
+            "stableNovelPer1000LegalStable": 21.738,
+            "cohortStable": 1709,
+            "cohortPotential": 1778
+          },
+          "thaiShape": {
+            "stableNewVsAllPriorPotential": 451,
+            "potentialNew": 483,
+            "stableNewVsPriorStable": 459,
+            "stableOverlap": 1235,
+            "stableNovelPer1000LegalStable": 21.594,
+            "cohortStable": 1694,
+            "cohortPotential": 1763
+          },
+          "pairAcrossWhitespace": {
+            "stableNewVsAllPriorPotential": 2475,
+            "potentialNew": 2668,
+            "stableNewVsPriorStable": 2484,
+            "stableOverlap": 1621,
+            "stableNovelPer1000LegalStable": 118.506,
+            "cohortStable": 4105,
+            "cohortPotential": 4407
+          },
+          "tripleAcrossWhitespace": {
+            "stableNewVsAllPriorPotential": 3286,
+            "potentialNew": 3656,
+            "stableNewVsPriorStable": 3299,
+            "stableOverlap": 554,
+            "stableNovelPer1000LegalStable": 157.338,
+            "cohortStable": 3853,
+            "cohortPotential": 4278
+          }
+        }
+      },
+      "long": {
+        "occurrences": {
+          "lengths": {
+            "count": 5923,
+            "mean": 5.681,
+            "median": 4,
+            "p90": 10,
+            "max": 47,
+            "bins": {
+              "4-6": 1940,
+              "7-10": 1212,
+              "2-3": 2178,
+              "11+": 543,
+              "1": 50
+            }
+          },
+          "stableLengths": {
+            "count": 5530,
+            "mean": 5.583,
+            "median": 4.0,
+            "p90": 10,
+            "max": 38,
+            "bins": {
+              "4-6": 1842,
+              "7-10": 1115,
+              "2-3": 2044,
+              "11+": 479,
+              "1": 50
+            }
+          },
+          "tokenOccurrences": 5923,
+          "maskedPotentialTokenOccurrences": 393,
+          "tokenKindOccurrences": {
+            "numeric": 118,
+            "thai": 5791,
+            "latin": 11,
+            "mixedThaiLatinNumeric": 3
+          },
+          "stableTokenKindOccurrences": {
+            "numeric": 117,
+            "thai": 5399,
+            "latin": 11,
+            "mixedThaiLatinNumeric": 3
+          },
+          "rowsWithKind": {
+            "thai": 729,
+            "numeric": 88,
+            "latin": 9,
+            "mixedThaiLatinNumeric": 1
+          }
+        },
+        "types": {
+          "token": {
+            "stableNewVsAllPriorPotential": 797,
+            "potentialNew": 869,
+            "stableNewVsPriorStable": 806,
+            "stableOverlap": 1311,
+            "stableNovelPer1000LegalStable": 38.301,
+            "cohortStable": 2117,
+            "cohortPotential": 2255
+          },
+          "longToken": {
+            "stableNewVsAllPriorPotential": 249,
+            "potentialNew": 287,
+            "stableNewVsPriorStable": 252,
+            "stableOverlap": 134,
+            "stableNovelPer1000LegalStable": 11.966,
+            "cohortStable": 386,
+            "cohortPotential": 439
+          },
+          "longShape": {
+            "stableNewVsAllPriorPotential": 244,
+            "potentialNew": 281,
+            "stableNewVsPriorStable": 247,
+            "stableOverlap": 136,
+            "stableNovelPer1000LegalStable": 11.726,
+            "cohortStable": 383,
+            "cohortPotential": 436
+          },
+          "pair": {
+            "stableNewVsAllPriorPotential": 1492,
+            "potentialNew": 1712,
+            "stableNewVsPriorStable": 1509,
+            "stableOverlap": 1329,
+            "stableNovelPer1000LegalStable": 71.7,
+            "cohortStable": 2838,
+            "cohortPotential": 3180
+          },
+          "triple": {
+            "stableNewVsAllPriorPotential": 1995,
+            "potentialNew": 2325,
+            "stableNewVsPriorStable": 2008,
+            "stableOverlap": 414,
+            "stableNovelPer1000LegalStable": 95.872,
+            "cohortStable": 2422,
+            "cohortPotential": 2812
+          },
+          "shape": {
+            "stableNewVsAllPriorPotential": 529,
+            "potentialNew": 589,
+            "stableNewVsPriorStable": 541,
+            "stableOverlap": 1110,
+            "stableNovelPer1000LegalStable": 25.422,
+            "cohortStable": 1651,
+            "cohortPotential": 1766
+          },
+          "thaiShape": {
+            "stableNewVsAllPriorPotential": 526,
+            "potentialNew": 586,
+            "stableNewVsPriorStable": 538,
+            "stableOverlap": 1098,
+            "stableNovelPer1000LegalStable": 25.278,
+            "cohortStable": 1636,
+            "cohortPotential": 1751
+          },
+          "pairAcrossWhitespace": {
+            "stableNewVsAllPriorPotential": 2221,
+            "potentialNew": 2507,
+            "stableNewVsPriorStable": 2244,
+            "stableOverlap": 1431,
+            "stableNovelPer1000LegalStable": 106.733,
+            "cohortStable": 3675,
+            "cohortPotential": 4087
+          },
+          "tripleAcrossWhitespace": {
+            "stableNewVsAllPriorPotential": 2913,
+            "potentialNew": 3391,
+            "stableNewVsPriorStable": 2929,
+            "stableOverlap": 459,
+            "stableNovelPer1000LegalStable": 139.988,
+            "cohortStable": 3388,
+            "cohortPotential": 3930
+          }
+        }
+      }
+    }
+  },
+  "sourceByArm": {
+    "random": {
+      "tatoeba": {
+        "rows": 59,
+        "codepoints": 1246,
+        "legal": 796,
+        "storedLegalMismatchRows": 17,
+        "storedLegalTotal": 776,
+        "shortMaskedLegal": 6,
+        "longMaskedLegal": 5,
+        "shortStableLegal": 790,
+        "longStableLegal": 791,
+        "shortMaskedAll": 6,
+        "longMaskedAll": 5,
+        "shortMaskRows": 6,
+        "longMaskRows": 5,
+        "reviewStatus": {
+          "exact": 53,
+          "partial": 6
+        },
+        "exactOverlap": 0,
+        "normalizedOverlap": 0,
+        "nearOverlap": {
+          "0.5": 3,
+          "0.7": 0,
+          "0.8": 0,
+          "0.9": 0
+        },
+        "short": {
+          "occurrences": {
+            "lengths": {
+              "count": 330,
+              "mean": 3.752,
+              "median": 3.0,
+              "p90": 6,
+              "max": 11,
+              "bins": {
+                "2-3": 201,
+                "4-6": 106,
+                "7-10": 22,
+                "11+": 1
+              }
+            },
+            "stableLengths": {
+              "count": 321,
+              "mean": 3.726,
+              "median": 3,
+              "p90": 6,
+              "max": 11,
+              "bins": {
+                "2-3": 198,
+                "4-6": 100,
+                "7-10": 22,
+                "11+": 1
+              }
+            },
+            "tokenOccurrences": 330,
+            "maskedPotentialTokenOccurrences": 9,
+            "tokenKindOccurrences": {
+              "thai": 330
+            },
+            "stableTokenKindOccurrences": {
+              "thai": 321
+            },
+            "rowsWithKind": {
+              "thai": 59
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 6,
+              "potentialNew": 7,
+              "stableNewVsPriorStable": 6,
+              "stableOverlap": 163,
+              "stableNovelPer1000LegalStable": 7.595,
+              "cohortStable": 169,
+              "cohortPotential": 176
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 0,
+              "potentialNew": 0,
+              "stableNewVsPriorStable": 0,
+              "stableOverlap": 1,
+              "stableNovelPer1000LegalStable": 0.0,
+              "cohortStable": 1,
+              "cohortPotential": 1
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 0,
+              "potentialNew": 0,
+              "stableNewVsPriorStable": 0,
+              "stableOverlap": 1,
+              "stableNovelPer1000LegalStable": 0.0,
+              "cohortStable": 1,
+              "cohortPotential": 1
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 80,
+              "potentialNew": 84,
+              "stableNewVsPriorStable": 80,
+              "stableOverlap": 168,
+              "stableNovelPer1000LegalStable": 101.266,
+              "cohortStable": 248,
+              "cohortPotential": 258
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 151,
+              "potentialNew": 159,
+              "stableNewVsPriorStable": 151,
+              "stableOverlap": 51,
+              "stableNovelPer1000LegalStable": 191.139,
+              "cohortStable": 202,
+              "cohortPotential": 212
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 4,
+              "potentialNew": 5,
+              "stableNewVsPriorStable": 4,
+              "stableOverlap": 125,
+              "stableNovelPer1000LegalStable": 5.063,
+              "cohortStable": 129,
+              "cohortPotential": 134
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 4,
+              "potentialNew": 5,
+              "stableNewVsPriorStable": 4,
+              "stableOverlap": 125,
+              "stableNovelPer1000LegalStable": 5.063,
+              "cohortStable": 129,
+              "cohortPotential": 134
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 80,
+              "potentialNew": 84,
+              "stableNewVsPriorStable": 80,
+              "stableOverlap": 168,
+              "stableNovelPer1000LegalStable": 101.266,
+              "cohortStable": 248,
+              "cohortPotential": 258
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 151,
+              "potentialNew": 159,
+              "stableNewVsPriorStable": 151,
+              "stableOverlap": 51,
+              "stableNovelPer1000LegalStable": 191.139,
+              "cohortStable": 202,
+              "cohortPotential": 212
+            }
+          }
+        },
+        "long": {
+          "occurrences": {
+            "lengths": {
+              "count": 329,
+              "mean": 3.763,
+              "median": 3,
+              "p90": 6,
+              "max": 11,
+              "bins": {
+                "2-3": 200,
+                "4-6": 105,
+                "7-10": 23,
+                "11+": 1
+              }
+            },
+            "stableLengths": {
+              "count": 322,
+              "mean": 3.742,
+              "median": 3.0,
+              "p90": 6,
+              "max": 11,
+              "bins": {
+                "2-3": 198,
+                "4-6": 100,
+                "7-10": 23,
+                "11+": 1
+              }
+            },
+            "tokenOccurrences": 329,
+            "maskedPotentialTokenOccurrences": 7,
+            "tokenKindOccurrences": {
+              "thai": 329
+            },
+            "stableTokenKindOccurrences": {
+              "thai": 322
+            },
+            "rowsWithKind": {
+              "thai": 59
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 6,
+              "potentialNew": 7,
+              "stableNewVsPriorStable": 6,
+              "stableOverlap": 164,
+              "stableNovelPer1000LegalStable": 7.585,
+              "cohortStable": 170,
+              "cohortPotential": 175
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 0,
+              "potentialNew": 0,
+              "stableNewVsPriorStable": 0,
+              "stableOverlap": 1,
+              "stableNovelPer1000LegalStable": 0.0,
+              "cohortStable": 1,
+              "cohortPotential": 1
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 0,
+              "potentialNew": 0,
+              "stableNewVsPriorStable": 0,
+              "stableOverlap": 1,
+              "stableNovelPer1000LegalStable": 0.0,
+              "cohortStable": 1,
+              "cohortPotential": 1
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 81,
+              "potentialNew": 85,
+              "stableNewVsPriorStable": 81,
+              "stableOverlap": 168,
+              "stableNovelPer1000LegalStable": 102.402,
+              "cohortStable": 249,
+              "cohortPotential": 257
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 152,
+              "potentialNew": 158,
+              "stableNewVsPriorStable": 152,
+              "stableOverlap": 51,
+              "stableNovelPer1000LegalStable": 192.162,
+              "cohortStable": 203,
+              "cohortPotential": 211
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 4,
+              "potentialNew": 5,
+              "stableNewVsPriorStable": 4,
+              "stableOverlap": 126,
+              "stableNovelPer1000LegalStable": 5.057,
+              "cohortStable": 130,
+              "cohortPotential": 134
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 4,
+              "potentialNew": 5,
+              "stableNewVsPriorStable": 4,
+              "stableOverlap": 126,
+              "stableNovelPer1000LegalStable": 5.057,
+              "cohortStable": 130,
+              "cohortPotential": 134
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 81,
+              "potentialNew": 85,
+              "stableNewVsPriorStable": 81,
+              "stableOverlap": 168,
+              "stableNovelPer1000LegalStable": 102.402,
+              "cohortStable": 249,
+              "cohortPotential": 257
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 152,
+              "potentialNew": 158,
+              "stableNewVsPriorStable": 152,
+              "stableOverlap": 51,
+              "stableNovelPer1000LegalStable": 192.162,
+              "cohortStable": 203,
+              "cohortPotential": 211
+            }
+          }
+        }
+      },
+      "wiki": {
+        "rows": 80,
+        "codepoints": 5260,
+        "legal": 3184,
+        "storedLegalMismatchRows": 20,
+        "storedLegalTotal": 3154,
+        "shortMaskedLegal": 27,
+        "longMaskedLegal": 32,
+        "shortStableLegal": 3157,
+        "longStableLegal": 3152,
+        "shortMaskedAll": 27,
+        "longMaskedAll": 32,
+        "shortMaskRows": 17,
+        "longMaskRows": 21,
+        "reviewStatus": {
+          "partial": 24,
+          "exact": 56
+        },
+        "exactOverlap": 0,
+        "normalizedOverlap": 0,
+        "nearOverlap": {
+          "0.5": 4,
+          "0.7": 0,
+          "0.8": 0,
+          "0.9": 0
+        },
+        "short": {
+          "occurrences": {
+            "lengths": {
+              "count": 1013,
+              "mean": 4.946,
+              "median": 4,
+              "p90": 8,
+              "max": 16,
+              "bins": {
+                "2-3": 362,
+                "4-6": 385,
+                "11+": 37,
+                "7-10": 217,
+                "1": 12
+              }
+            },
+            "stableLengths": {
+              "count": 974,
+              "mean": 4.915,
+              "median": 4.0,
+              "p90": 8,
+              "max": 16,
+              "bins": {
+                "2-3": 349,
+                "11+": 36,
+                "4-6": 373,
+                "7-10": 204,
+                "1": 12
+              }
+            },
+            "tokenOccurrences": 1013,
+            "maskedPotentialTokenOccurrences": 39,
+            "tokenKindOccurrences": {
+              "thai": 978,
+              "numeric": 30,
+              "latin": 4,
+              "mixedThaiLatinNumeric": 1
+            },
+            "stableTokenKindOccurrences": {
+              "thai": 939,
+              "numeric": 30,
+              "latin": 4,
+              "mixedThaiLatinNumeric": 1
+            },
+            "rowsWithKind": {
+              "thai": 80,
+              "numeric": 22,
+              "latin": 3,
+              "mixedThaiLatinNumeric": 1
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 122,
+              "potentialNew": 128,
+              "stableNewVsPriorStable": 123,
+              "stableOverlap": 422,
+              "stableNovelPer1000LegalStable": 38.644,
+              "cohortStable": 545,
+              "cohortPotential": 570
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 16,
+              "potentialNew": 17,
+              "stableNewVsPriorStable": 16,
+              "stableOverlap": 17,
+              "stableNovelPer1000LegalStable": 5.068,
+              "cohortStable": 33,
+              "cohortPotential": 34
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 16,
+              "potentialNew": 17,
+              "stableNewVsPriorStable": 16,
+              "stableOverlap": 17,
+              "stableNovelPer1000LegalStable": 5.068,
+              "cohortStable": 33,
+              "cohortPotential": 34
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 358,
+              "potentialNew": 395,
+              "stableNewVsPriorStable": 361,
+              "stableOverlap": 276,
+              "stableNovelPer1000LegalStable": 113.399,
+              "cohortStable": 637,
+              "cohortPotential": 684
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 448,
+              "potentialNew": 493,
+              "stableNewVsPriorStable": 451,
+              "stableOverlap": 79,
+              "stableNovelPer1000LegalStable": 141.907,
+              "cohortStable": 530,
+              "cohortPotential": 575
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 74,
+              "potentialNew": 79,
+              "stableNewVsPriorStable": 76,
+              "stableOverlap": 356,
+              "stableNovelPer1000LegalStable": 23.44,
+              "cohortStable": 432,
+              "cohortPotential": 453
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 73,
+              "potentialNew": 78,
+              "stableNewVsPriorStable": 75,
+              "stableOverlap": 349,
+              "stableNovelPer1000LegalStable": 23.123,
+              "cohortStable": 424,
+              "cohortPotential": 445
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 476,
+              "potentialNew": 519,
+              "stableNewVsPriorStable": 479,
+              "stableOverlap": 312,
+              "stableNovelPer1000LegalStable": 150.776,
+              "cohortStable": 791,
+              "cohortPotential": 844
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 629,
+              "potentialNew": 694,
+              "stableNewVsPriorStable": 633,
+              "stableOverlap": 92,
+              "stableNovelPer1000LegalStable": 199.24,
+              "cohortStable": 725,
+              "cohortPotential": 790
+            }
+          }
+        },
+        "long": {
+          "occurrences": {
+            "lengths": {
+              "count": 949,
+              "mean": 5.279,
+              "median": 4,
+              "p90": 9,
+              "max": 30,
+              "bins": {
+                "2-3": 343,
+                "4-6": 345,
+                "11+": 64,
+                "7-10": 185,
+                "1": 12
+              }
+            },
+            "stableLengths": {
+              "count": 902,
+              "mean": 5.217,
+              "median": 4.0,
+              "p90": 9,
+              "max": 30,
+              "bins": {
+                "2-3": 331,
+                "11+": 58,
+                "4-6": 328,
+                "7-10": 173,
+                "1": 12
+              }
+            },
+            "tokenOccurrences": 949,
+            "maskedPotentialTokenOccurrences": 47,
+            "tokenKindOccurrences": {
+              "thai": 914,
+              "numeric": 30,
+              "latin": 4,
+              "mixedThaiLatinNumeric": 1
+            },
+            "stableTokenKindOccurrences": {
+              "thai": 867,
+              "numeric": 30,
+              "latin": 4,
+              "mixedThaiLatinNumeric": 1
+            },
+            "rowsWithKind": {
+              "thai": 80,
+              "numeric": 22,
+              "latin": 3,
+              "mixedThaiLatinNumeric": 1
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 131,
+              "potentialNew": 143,
+              "stableNewVsPriorStable": 135,
+              "stableOverlap": 381,
+              "stableNovelPer1000LegalStable": 41.561,
+              "cohortStable": 516,
+              "cohortPotential": 544
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 36,
+              "potentialNew": 41,
+              "stableNewVsPriorStable": 36,
+              "stableOverlap": 18,
+              "stableNovelPer1000LegalStable": 11.421,
+              "cohortStable": 54,
+              "cohortPotential": 60
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 36,
+              "potentialNew": 41,
+              "stableNewVsPriorStable": 36,
+              "stableOverlap": 18,
+              "stableNovelPer1000LegalStable": 11.421,
+              "cohortStable": 54,
+              "cohortPotential": 60
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 331,
+              "potentialNew": 369,
+              "stableNewVsPriorStable": 338,
+              "stableOverlap": 239,
+              "stableNovelPer1000LegalStable": 105.013,
+              "cohortStable": 577,
+              "cohortPotential": 629
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 412,
+              "potentialNew": 462,
+              "stableNewVsPriorStable": 418,
+              "stableOverlap": 61,
+              "stableNovelPer1000LegalStable": 130.711,
+              "cohortStable": 479,
+              "cohortPotential": 530
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 87,
+              "potentialNew": 99,
+              "stableNewVsPriorStable": 89,
+              "stableOverlap": 322,
+              "stableNovelPer1000LegalStable": 27.602,
+              "cohortStable": 411,
+              "cohortPotential": 437
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 86,
+              "potentialNew": 98,
+              "stableNewVsPriorStable": 88,
+              "stableOverlap": 315,
+              "stableNovelPer1000LegalStable": 27.284,
+              "cohortStable": 403,
+              "cohortPotential": 429
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 449,
+              "potentialNew": 496,
+              "stableNewVsPriorStable": 456,
+              "stableOverlap": 271,
+              "stableNovelPer1000LegalStable": 142.449,
+              "cohortStable": 727,
+              "cohortPotential": 789
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 576,
+              "potentialNew": 651,
+              "stableNewVsPriorStable": 583,
+              "stableOverlap": 72,
+              "stableNovelPer1000LegalStable": 182.741,
+              "cohortStable": 655,
+              "cohortPotential": 733
+            }
+          }
+        }
+      },
+      "authored-multiregister-v8": {
+        "rows": 9,
+        "codepoints": 598,
+        "legal": 416,
+        "storedLegalMismatchRows": 4,
+        "storedLegalTotal": 411,
+        "shortMaskedLegal": 7,
+        "longMaskedLegal": 8,
+        "shortStableLegal": 409,
+        "longStableLegal": 408,
+        "shortMaskedAll": 7,
+        "longMaskedAll": 8,
+        "shortMaskRows": 6,
+        "longMaskRows": 6,
+        "reviewStatus": {
+          "partial": 6,
+          "exact": 3
+        },
+        "exactOverlap": 0,
+        "normalizedOverlap": 0,
+        "nearOverlap": {
+          "0.5": 4,
+          "0.7": 1,
+          "0.8": 0,
+          "0.9": 0
+        },
+        "short": {
+          "occurrences": {
+            "lengths": {
+              "count": 109,
+              "mean": 5.486,
+              "median": 5,
+              "p90": 8,
+              "max": 17,
+              "bins": {
+                "7-10": 22,
+                "4-6": 49,
+                "2-3": 30,
+                "11+": 8
+              }
+            },
+            "stableLengths": {
+              "count": 100,
+              "mean": 5.29,
+              "median": 5.0,
+              "p90": 8,
+              "max": 12,
+              "bins": {
+                "7-10": 20,
+                "2-3": 29,
+                "4-6": 45,
+                "11+": 6
+              }
+            },
+            "tokenOccurrences": 109,
+            "maskedPotentialTokenOccurrences": 9,
+            "tokenKindOccurrences": {
+              "thai": 109
+            },
+            "stableTokenKindOccurrences": {
+              "thai": 100
+            },
+            "rowsWithKind": {
+              "thai": 9
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 0,
+              "potentialNew": 1,
+              "stableNewVsPriorStable": 0,
+              "stableOverlap": 68,
+              "stableNovelPer1000LegalStable": 0.0,
+              "cohortStable": 68,
+              "cohortPotential": 73
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 0,
+              "potentialNew": 1,
+              "stableNewVsPriorStable": 0,
+              "stableOverlap": 4,
+              "stableNovelPer1000LegalStable": 0.0,
+              "cohortStable": 4,
+              "cohortPotential": 6
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 0,
+              "potentialNew": 1,
+              "stableNewVsPriorStable": 0,
+              "stableOverlap": 4,
+              "stableNovelPer1000LegalStable": 0.0,
+              "cohortStable": 4,
+              "cohortPotential": 6
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 9,
+              "potentialNew": 16,
+              "stableNewVsPriorStable": 10,
+              "stableOverlap": 66,
+              "stableNovelPer1000LegalStable": 22.005,
+              "cohortStable": 76,
+              "cohortPotential": 88
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 22,
+              "potentialNew": 35,
+              "stableNewVsPriorStable": 22,
+              "stableOverlap": 45,
+              "stableNovelPer1000LegalStable": 53.79,
+              "cohortStable": 67,
+              "cohortPotential": 85
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 0,
+              "potentialNew": 1,
+              "stableNewVsPriorStable": 0,
+              "stableOverlap": 63,
+              "stableNovelPer1000LegalStable": 0.0,
+              "cohortStable": 63,
+              "cohortPotential": 68
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 0,
+              "potentialNew": 1,
+              "stableNewVsPriorStable": 0,
+              "stableOverlap": 63,
+              "stableNovelPer1000LegalStable": 0.0,
+              "cohortStable": 63,
+              "cohortPotential": 68
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 9,
+              "potentialNew": 16,
+              "stableNewVsPriorStable": 10,
+              "stableOverlap": 66,
+              "stableNovelPer1000LegalStable": 22.005,
+              "cohortStable": 76,
+              "cohortPotential": 88
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 22,
+              "potentialNew": 35,
+              "stableNewVsPriorStable": 22,
+              "stableOverlap": 45,
+              "stableNovelPer1000LegalStable": 53.79,
+              "cohortStable": 67,
+              "cohortPotential": 85
+            }
+          }
+        },
+        "long": {
+          "occurrences": {
+            "lengths": {
+              "count": 108,
+              "mean": 5.537,
+              "median": 5.0,
+              "p90": 8,
+              "max": 17,
+              "bins": {
+                "7-10": 21,
+                "4-6": 48,
+                "2-3": 30,
+                "11+": 9
+              }
+            },
+            "stableLengths": {
+              "count": 97,
+              "mean": 5.546,
+              "median": 5,
+              "p90": 8,
+              "max": 17,
+              "bins": {
+                "7-10": 19,
+                "2-3": 27,
+                "4-6": 43,
+                "11+": 8
+              }
+            },
+            "tokenOccurrences": 108,
+            "maskedPotentialTokenOccurrences": 11,
+            "tokenKindOccurrences": {
+              "thai": 108
+            },
+            "stableTokenKindOccurrences": {
+              "thai": 97
+            },
+            "rowsWithKind": {
+              "thai": 9
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 0,
+              "potentialNew": 0,
+              "stableNewVsPriorStable": 0,
+              "stableOverlap": 67,
+              "stableNovelPer1000LegalStable": 0.0,
+              "cohortStable": 67,
+              "cohortPotential": 73
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 0,
+              "potentialNew": 0,
+              "stableNewVsPriorStable": 0,
+              "stableOverlap": 6,
+              "stableNovelPer1000LegalStable": 0.0,
+              "cohortStable": 6,
+              "cohortPotential": 7
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 0,
+              "potentialNew": 0,
+              "stableNewVsPriorStable": 0,
+              "stableOverlap": 6,
+              "stableNovelPer1000LegalStable": 0.0,
+              "cohortStable": 6,
+              "cohortPotential": 7
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 13,
+              "potentialNew": 17,
+              "stableNewVsPriorStable": 14,
+              "stableOverlap": 60,
+              "stableNovelPer1000LegalStable": 31.863,
+              "cohortStable": 74,
+              "cohortPotential": 87
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 28,
+              "potentialNew": 37,
+              "stableNewVsPriorStable": 28,
+              "stableOverlap": 38,
+              "stableNovelPer1000LegalStable": 68.627,
+              "cohortStable": 66,
+              "cohortPotential": 84
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 0,
+              "potentialNew": 0,
+              "stableNewVsPriorStable": 0,
+              "stableOverlap": 62,
+              "stableNovelPer1000LegalStable": 0.0,
+              "cohortStable": 62,
+              "cohortPotential": 68
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 0,
+              "potentialNew": 0,
+              "stableNewVsPriorStable": 0,
+              "stableOverlap": 62,
+              "stableNovelPer1000LegalStable": 0.0,
+              "cohortStable": 62,
+              "cohortPotential": 68
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 13,
+              "potentialNew": 17,
+              "stableNewVsPriorStable": 14,
+              "stableOverlap": 60,
+              "stableNovelPer1000LegalStable": 31.863,
+              "cohortStable": 74,
+              "cohortPotential": 87
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 28,
+              "potentialNew": 37,
+              "stableNewVsPriorStable": 28,
+              "stableOverlap": 38,
+              "stableNovelPer1000LegalStable": 68.627,
+              "cohortStable": 66,
+              "cohortPotential": 84
+            }
+          }
+        }
+      }
+    },
+    "active-extra": {
+      "wiki": {
+        "rows": 395,
+        "codepoints": 25743,
+        "legal": 15023,
+        "storedLegalMismatchRows": 85,
+        "storedLegalTotal": 14916,
+        "shortMaskedLegal": 132,
+        "longMaskedLegal": 200,
+        "shortStableLegal": 14891,
+        "longStableLegal": 14823,
+        "shortMaskedAll": 140,
+        "longMaskedAll": 208,
+        "shortMaskRows": 90,
+        "longMaskRows": 102,
+        "reviewStatus": {
+          "partial": 124,
+          "exact": 271
+        },
+        "exactOverlap": 0,
+        "normalizedOverlap": 0,
+        "nearOverlap": {
+          "0.5": 17,
+          "0.7": 2,
+          "0.8": 0,
+          "0.9": 0
+        },
+        "short": {
+          "occurrences": {
+            "lengths": {
+              "count": 4283,
+              "mean": 5.67,
+              "median": 5,
+              "p90": 10,
+              "max": 28,
+              "bins": {
+                "4-6": 1509,
+                "7-10": 1083,
+                "2-3": 1306,
+                "11+": 340,
+                "1": 45
+              }
+            },
+            "stableLengths": {
+              "count": 4078,
+              "mean": 5.638,
+              "median": 5.0,
+              "p90": 10,
+              "max": 28,
+              "bins": {
+                "4-6": 1449,
+                "7-10": 1034,
+                "2-3": 1239,
+                "11+": 311,
+                "1": 45
+              }
+            },
+            "tokenOccurrences": 4283,
+            "maskedPotentialTokenOccurrences": 205,
+            "tokenKindOccurrences": {
+              "numeric": 118,
+              "thai": 4151,
+              "latin": 11,
+              "mixedThaiLatinNumeric": 3
+            },
+            "stableTokenKindOccurrences": {
+              "numeric": 117,
+              "thai": 3947,
+              "latin": 11,
+              "mixedThaiLatinNumeric": 3
+            },
+            "rowsWithKind": {
+              "thai": 395,
+              "numeric": 88,
+              "latin": 9,
+              "mixedThaiLatinNumeric": 1
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 737,
+              "potentialNew": 772,
+              "stableNewVsPriorStable": 745,
+              "stableOverlap": 1140,
+              "stableNovelPer1000LegalStable": 49.493,
+              "cohortStable": 1885,
+              "cohortPotential": 1958
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 107,
+              "potentialNew": 116,
+              "stableNewVsPriorStable": 108,
+              "stableOverlap": 93,
+              "stableNovelPer1000LegalStable": 7.186,
+              "cohortStable": 201,
+              "cohortPotential": 219
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 103,
+              "potentialNew": 112,
+              "stableNewVsPriorStable": 104,
+              "stableOverlap": 94,
+              "stableNovelPer1000LegalStable": 6.917,
+              "cohortStable": 198,
+              "cohortPotential": 216
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 1247,
+              "potentialNew": 1357,
+              "stableNewVsPriorStable": 1249,
+              "stableOverlap": 887,
+              "stableNovelPer1000LegalStable": 83.742,
+              "cohortStable": 2136,
+              "cohortPotential": 2313
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 1457,
+              "potentialNew": 1627,
+              "stableNewVsPriorStable": 1465,
+              "stableOverlap": 237,
+              "stableNovelPer1000LegalStable": 97.844,
+              "cohortStable": 1702,
+              "cohortPotential": 1902
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 435,
+              "potentialNew": 464,
+              "stableNewVsPriorStable": 441,
+              "stableOverlap": 1027,
+              "stableNovelPer1000LegalStable": 29.212,
+              "cohortStable": 1468,
+              "cohortPotential": 1529
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 432,
+              "potentialNew": 461,
+              "stableNewVsPriorStable": 438,
+              "stableOverlap": 1015,
+              "stableNovelPer1000LegalStable": 29.011,
+              "cohortStable": 1453,
+              "cohortPotential": 1514
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 1974,
+              "potentialNew": 2127,
+              "stableNewVsPriorStable": 1980,
+              "stableOverlap": 1001,
+              "stableNovelPer1000LegalStable": 132.563,
+              "cohortStable": 2981,
+              "cohortPotential": 3205
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 2446,
+              "potentialNew": 2721,
+              "stableNewVsPriorStable": 2457,
+              "stableOverlap": 291,
+              "stableNovelPer1000LegalStable": 164.26,
+              "cohortStable": 2748,
+              "cohortPotential": 3058
+            }
+          }
+        },
+        "long": {
+          "occurrences": {
+            "lengths": {
+              "count": 3861,
+              "mean": 6.29,
+              "median": 5,
+              "p90": 12,
+              "max": 47,
+              "bins": {
+                "4-6": 1246,
+                "7-10": 858,
+                "2-3": 1218,
+                "11+": 494,
+                "1": 45
+              }
+            },
+            "stableLengths": {
+              "count": 3564,
+              "mean": 6.168,
+              "median": 5.0,
+              "p90": 12,
+              "max": 38,
+              "bins": {
+                "4-6": 1172,
+                "7-10": 775,
+                "2-3": 1134,
+                "11+": 438,
+                "1": 45
+              }
+            },
+            "tokenOccurrences": 3861,
+            "maskedPotentialTokenOccurrences": 297,
+            "tokenKindOccurrences": {
+              "numeric": 118,
+              "thai": 3729,
+              "latin": 11,
+              "mixedThaiLatinNumeric": 3
+            },
+            "stableTokenKindOccurrences": {
+              "numeric": 117,
+              "thai": 3433,
+              "latin": 11,
+              "mixedThaiLatinNumeric": 3
+            },
+            "rowsWithKind": {
+              "thai": 395,
+              "numeric": 88,
+              "latin": 9,
+              "mixedThaiLatinNumeric": 1
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 752,
+              "potentialNew": 819,
+              "stableNewVsPriorStable": 759,
+              "stableOverlap": 966,
+              "stableNovelPer1000LegalStable": 50.732,
+              "cohortStable": 1725,
+              "cohortPotential": 1843
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 239,
+              "potentialNew": 277,
+              "stableNewVsPriorStable": 241,
+              "stableOverlap": 116,
+              "stableNovelPer1000LegalStable": 16.124,
+              "cohortStable": 357,
+              "cohortPotential": 404
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 234,
+              "potentialNew": 271,
+              "stableNewVsPriorStable": 236,
+              "stableOverlap": 118,
+              "stableNovelPer1000LegalStable": 15.786,
+              "cohortStable": 354,
+              "cohortPotential": 401
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 991,
+              "potentialNew": 1162,
+              "stableNewVsPriorStable": 1000,
+              "stableOverlap": 743,
+              "stableNovelPer1000LegalStable": 66.856,
+              "cohortStable": 1743,
+              "cohortPotential": 1995
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 1178,
+              "potentialNew": 1402,
+              "stableNewVsPriorStable": 1185,
+              "stableOverlap": 178,
+              "stableNovelPer1000LegalStable": 79.471,
+              "cohortStable": 1363,
+              "cohortPotential": 1623
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 506,
+              "potentialNew": 564,
+              "stableNewVsPriorStable": 514,
+              "stableOverlap": 880,
+              "stableNovelPer1000LegalStable": 34.136,
+              "cohortStable": 1394,
+              "cohortPotential": 1499
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 503,
+              "potentialNew": 561,
+              "stableNewVsPriorStable": 511,
+              "stableOverlap": 868,
+              "stableNovelPer1000LegalStable": 33.934,
+              "cohortStable": 1379,
+              "cohortPotential": 1484
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 1716,
+              "potentialNew": 1953,
+              "stableNewVsPriorStable": 1731,
+              "stableOverlap": 838,
+              "stableNovelPer1000LegalStable": 115.766,
+              "cohortStable": 2569,
+              "cohortPotential": 2891
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 2077,
+              "potentialNew": 2449,
+              "stableNewVsPriorStable": 2087,
+              "stableOverlap": 223,
+              "stableNovelPer1000LegalStable": 140.12,
+              "cohortStable": 2310,
+              "cohortPotential": 2722
+            }
+          }
+        }
+      },
+      "tatoeba": {
+        "rows": 287,
+        "codepoints": 6401,
+        "legal": 3951,
+        "storedLegalMismatchRows": 38,
+        "storedLegalTotal": 3910,
+        "shortMaskedLegal": 34,
+        "longMaskedLegal": 33,
+        "shortStableLegal": 3917,
+        "longStableLegal": 3918,
+        "shortMaskedAll": 34,
+        "longMaskedAll": 33,
+        "shortMaskRows": 32,
+        "longMaskRows": 31,
+        "reviewStatus": {
+          "exact": 253,
+          "partial": 34
+        },
+        "exactOverlap": 0,
+        "normalizedOverlap": 0,
+        "nearOverlap": {
+          "0.5": 9,
+          "0.7": 1,
+          "0.8": 0,
+          "0.9": 0
+        },
+        "short": {
+          "occurrences": {
+            "lengths": {
+              "count": 1560,
+              "mean": 4.079,
+              "median": 3.0,
+              "p90": 7,
+              "max": 18,
+              "bins": {
+                "2-3": 859,
+                "4-6": 484,
+                "7-10": 191,
+                "11+": 21,
+                "1": 5
+              }
+            },
+            "stableLengths": {
+              "count": 1499,
+              "mean": 4.079,
+              "median": 3,
+              "p90": 7,
+              "max": 18,
+              "bins": {
+                "2-3": 819,
+                "4-6": 472,
+                "7-10": 184,
+                "11+": 19,
+                "1": 5
+              }
+            },
+            "tokenOccurrences": 1560,
+            "maskedPotentialTokenOccurrences": 61,
+            "tokenKindOccurrences": {
+              "thai": 1560
+            },
+            "stableTokenKindOccurrences": {
+              "thai": 1499
+            },
+            "rowsWithKind": {
+              "thai": 287
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 46,
+              "potentialNew": 49,
+              "stableNewVsPriorStable": 46,
+              "stableOverlap": 433,
+              "stableNovelPer1000LegalStable": 11.744,
+              "cohortStable": 479,
+              "cohortPotential": 491
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 7,
+              "potentialNew": 7,
+              "stableNewVsPriorStable": 7,
+              "stableOverlap": 10,
+              "stableNovelPer1000LegalStable": 1.787,
+              "cohortStable": 17,
+              "cohortPotential": 18
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 7,
+              "potentialNew": 7,
+              "stableNewVsPriorStable": 7,
+              "stableOverlap": 10,
+              "stableNovelPer1000LegalStable": 1.787,
+              "cohortStable": 17,
+              "cohortPotential": 18
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 431,
+              "potentialNew": 453,
+              "stableNewVsPriorStable": 433,
+              "stableOverlap": 522,
+              "stableNovelPer1000LegalStable": 110.033,
+              "cohortStable": 955,
+              "cohortPotential": 1001
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 702,
+              "potentialNew": 762,
+              "stableNewVsPriorStable": 703,
+              "stableOverlap": 156,
+              "stableNovelPer1000LegalStable": 179.219,
+              "cohortStable": 859,
+              "cohortPotential": 926
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 18,
+              "potentialNew": 20,
+              "stableNewVsPriorStable": 18,
+              "stableOverlap": 329,
+              "stableNovelPer1000LegalStable": 4.595,
+              "cohortStable": 347,
+              "cohortPotential": 354
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 18,
+              "potentialNew": 20,
+              "stableNewVsPriorStable": 18,
+              "stableOverlap": 329,
+              "stableNovelPer1000LegalStable": 4.595,
+              "cohortStable": 347,
+              "cohortPotential": 354
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 434,
+              "potentialNew": 455,
+              "stableNewVsPriorStable": 436,
+              "stableOverlap": 530,
+              "stableNovelPer1000LegalStable": 110.799,
+              "cohortStable": 966,
+              "cohortPotential": 1012
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 721,
+              "potentialNew": 781,
+              "stableNewVsPriorStable": 722,
+              "stableOverlap": 156,
+              "stableNovelPer1000LegalStable": 184.069,
+              "cohortStable": 878,
+              "cohortPotential": 945
+            }
+          }
+        },
+        "long": {
+          "occurrences": {
+            "lengths": {
+              "count": 1553,
+              "mean": 4.098,
+              "median": 3,
+              "p90": 7,
+              "max": 18,
+              "bins": {
+                "2-3": 857,
+                "4-6": 477,
+                "7-10": 189,
+                "11+": 25,
+                "1": 5
+              }
+            },
+            "stableLengths": {
+              "count": 1493,
+              "mean": 4.103,
+              "median": 3,
+              "p90": 7,
+              "max": 18,
+              "bins": {
+                "2-3": 817,
+                "4-6": 464,
+                "7-10": 184,
+                "11+": 23,
+                "1": 5
+              }
+            },
+            "tokenOccurrences": 1553,
+            "maskedPotentialTokenOccurrences": 60,
+            "tokenKindOccurrences": {
+              "thai": 1553
+            },
+            "stableTokenKindOccurrences": {
+              "thai": 1493
+            },
+            "rowsWithKind": {
+              "thai": 287
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 45,
+              "potentialNew": 48,
+              "stableNewVsPriorStable": 45,
+              "stableOverlap": 431,
+              "stableNovelPer1000LegalStable": 11.485,
+              "cohortStable": 476,
+              "cohortPotential": 487
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 10,
+              "potentialNew": 10,
+              "stableNewVsPriorStable": 10,
+              "stableOverlap": 11,
+              "stableNovelPer1000LegalStable": 2.552,
+              "cohortStable": 21,
+              "cohortPotential": 22
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 10,
+              "potentialNew": 10,
+              "stableNewVsPriorStable": 10,
+              "stableOverlap": 11,
+              "stableNovelPer1000LegalStable": 2.552,
+              "cohortStable": 21,
+              "cohortPotential": 22
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 433,
+              "potentialNew": 456,
+              "stableNewVsPriorStable": 437,
+              "stableOverlap": 514,
+              "stableNovelPer1000LegalStable": 110.516,
+              "cohortStable": 951,
+              "cohortPotential": 996
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 702,
+              "potentialNew": 763,
+              "stableNewVsPriorStable": 702,
+              "stableOverlap": 152,
+              "stableNovelPer1000LegalStable": 179.173,
+              "cohortStable": 854,
+              "cohortPotential": 921
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 22,
+              "potentialNew": 23,
+              "stableNewVsPriorStable": 24,
+              "stableOverlap": 321,
+              "stableNovelPer1000LegalStable": 5.615,
+              "cohortStable": 345,
+              "cohortPotential": 351
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 22,
+              "potentialNew": 23,
+              "stableNewVsPriorStable": 24,
+              "stableOverlap": 321,
+              "stableNovelPer1000LegalStable": 5.615,
+              "cohortStable": 345,
+              "cohortPotential": 351
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 437,
+              "potentialNew": 460,
+              "stableNewVsPriorStable": 441,
+              "stableOverlap": 521,
+              "stableNovelPer1000LegalStable": 111.536,
+              "cohortStable": 962,
+              "cohortPotential": 1007
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 721,
+              "potentialNew": 782,
+              "stableNewVsPriorStable": 721,
+              "stableOverlap": 152,
+              "stableNovelPer1000LegalStable": 184.022,
+              "cohortStable": 873,
+              "cohortPotential": 940
+            }
+          }
+        }
+      },
+      "authored-multiregister-v8": {
+        "rows": 47,
+        "codepoints": 2999,
+        "legal": 2098,
+        "storedLegalMismatchRows": 46,
+        "storedLegalTotal": 2039,
+        "shortMaskedLegal": 21,
+        "longMaskedLegal": 30,
+        "shortStableLegal": 2077,
+        "longStableLegal": 2068,
+        "shortMaskedAll": 21,
+        "longMaskedAll": 30,
+        "shortMaskRows": 12,
+        "longMaskRows": 16,
+        "reviewStatus": {
+          "partial": 16,
+          "exact": 31
+        },
+        "exactOverlap": 0,
+        "normalizedOverlap": 0,
+        "nearOverlap": {
+          "0.5": 7,
+          "0.7": 1,
+          "0.8": 0,
+          "0.9": 0
+        },
+        "short": {
+          "occurrences": {
+            "lengths": {
+              "count": 522,
+              "mean": 5.745,
+              "median": 6.0,
+              "p90": 8,
+              "max": 14,
+              "bins": {
+                "7-10": 172,
+                "4-6": 226,
+                "2-3": 109,
+                "11+": 15
+              }
+            },
+            "stableLengths": {
+              "count": 493,
+              "mean": 5.775,
+              "median": 6,
+              "p90": 8,
+              "max": 14,
+              "bins": {
+                "7-10": 164,
+                "4-6": 216,
+                "2-3": 99,
+                "11+": 14
+              }
+            },
+            "tokenOccurrences": 522,
+            "maskedPotentialTokenOccurrences": 29,
+            "tokenKindOccurrences": {
+              "thai": 522
+            },
+            "stableTokenKindOccurrences": {
+              "thai": 493
+            },
+            "rowsWithKind": {
+              "thai": 47
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 1,
+              "potentialNew": 3,
+              "stableNewVsPriorStable": 3,
+              "stableOverlap": 145,
+              "stableNovelPer1000LegalStable": 0.481,
+              "cohortStable": 148,
+              "cohortPotential": 168
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 0,
+              "potentialNew": 0,
+              "stableNewVsPriorStable": 0,
+              "stableOverlap": 8,
+              "stableNovelPer1000LegalStable": 0.0,
+              "cohortStable": 8,
+              "cohortPotential": 9
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 0,
+              "potentialNew": 0,
+              "stableNewVsPriorStable": 0,
+              "stableOverlap": 8,
+              "stableNovelPer1000LegalStable": 0.0,
+              "cohortStable": 8,
+              "cohortPotential": 9
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 68,
+              "potentialNew": 87,
+              "stableNewVsPriorStable": 69,
+              "stableOverlap": 150,
+              "stableNovelPer1000LegalStable": 32.74,
+              "cohortStable": 219,
+              "cohortPotential": 259
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 120,
+              "potentialNew": 155,
+              "stableNewVsPriorStable": 121,
+              "stableOverlap": 112,
+              "stableNovelPer1000LegalStable": 57.776,
+              "cohortStable": 233,
+              "cohortPotential": 282
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 1,
+              "potentialNew": 2,
+              "stableNewVsPriorStable": 3,
+              "stableOverlap": 140,
+              "stableNovelPer1000LegalStable": 0.481,
+              "cohortStable": 143,
+              "cohortPotential": 160
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 1,
+              "potentialNew": 2,
+              "stableNewVsPriorStable": 3,
+              "stableOverlap": 140,
+              "stableNovelPer1000LegalStable": 0.481,
+              "cohortStable": 143,
+              "cohortPotential": 160
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 68,
+              "potentialNew": 87,
+              "stableNewVsPriorStable": 69,
+              "stableOverlap": 150,
+              "stableNovelPer1000LegalStable": 32.74,
+              "cohortStable": 219,
+              "cohortPotential": 259
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 120,
+              "potentialNew": 155,
+              "stableNewVsPriorStable": 121,
+              "stableOverlap": 112,
+              "stableNovelPer1000LegalStable": 57.776,
+              "cohortStable": 233,
+              "cohortPotential": 282
+            }
+          }
+        },
+        "long": {
+          "occurrences": {
+            "lengths": {
+              "count": 509,
+              "mean": 5.892,
+              "median": 6,
+              "p90": 9,
+              "max": 15,
+              "bins": {
+                "7-10": 165,
+                "4-6": 217,
+                "2-3": 103,
+                "11+": 24
+              }
+            },
+            "stableLengths": {
+              "count": 473,
+              "mean": 5.85,
+              "median": 6,
+              "p90": 8,
+              "max": 15,
+              "bins": {
+                "7-10": 156,
+                "4-6": 206,
+                "2-3": 93,
+                "11+": 18
+              }
+            },
+            "tokenOccurrences": 509,
+            "maskedPotentialTokenOccurrences": 36,
+            "tokenKindOccurrences": {
+              "thai": 509
+            },
+            "stableTokenKindOccurrences": {
+              "thai": 473
+            },
+            "rowsWithKind": {
+              "thai": 47
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 1,
+              "potentialNew": 3,
+              "stableNewVsPriorStable": 3,
+              "stableOverlap": 136,
+              "stableNovelPer1000LegalStable": 0.484,
+              "cohortStable": 139,
+              "cohortPotential": 164
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 0,
+              "potentialNew": 0,
+              "stableNewVsPriorStable": 1,
+              "stableOverlap": 11,
+              "stableNovelPer1000LegalStable": 0.0,
+              "cohortStable": 12,
+              "cohortPotential": 17
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 0,
+              "potentialNew": 0,
+              "stableNewVsPriorStable": 1,
+              "stableOverlap": 11,
+              "stableNovelPer1000LegalStable": 0.0,
+              "cohortStable": 12,
+              "cohortPotential": 17
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 69,
+              "potentialNew": 95,
+              "stableNewVsPriorStable": 73,
+              "stableOverlap": 129,
+              "stableNovelPer1000LegalStable": 33.366,
+              "cohortStable": 202,
+              "cohortPotential": 253
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 116,
+              "potentialNew": 161,
+              "stableNewVsPriorStable": 122,
+              "stableOverlap": 89,
+              "stableNovelPer1000LegalStable": 56.093,
+              "cohortStable": 211,
+              "cohortPotential": 275
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 1,
+              "potentialNew": 2,
+              "stableNewVsPriorStable": 3,
+              "stableOverlap": 131,
+              "stableNovelPer1000LegalStable": 0.484,
+              "cohortStable": 134,
+              "cohortPotential": 156
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 1,
+              "potentialNew": 2,
+              "stableNewVsPriorStable": 3,
+              "stableOverlap": 131,
+              "stableNovelPer1000LegalStable": 0.484,
+              "cohortStable": 134,
+              "cohortPotential": 156
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 69,
+              "potentialNew": 95,
+              "stableNewVsPriorStable": 73,
+              "stableOverlap": 129,
+              "stableNovelPer1000LegalStable": 33.366,
+              "cohortStable": 202,
+              "cohortPotential": 253
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 116,
+              "potentialNew": 161,
+              "stableNewVsPriorStable": 122,
+              "stableOverlap": 89,
+              "stableNovelPer1000LegalStable": 56.093,
+              "cohortStable": 211,
+              "cohortPotential": 275
+            }
+          }
+        }
+      }
+    }
+  },
+  "lengthByArm": {
+    "random": {
+      "<=40": {
+        "rows": 93,
+        "codepoints": 2333,
+        "legal": 1467,
+        "storedLegalMismatchRows": 22,
+        "storedLegalTotal": 1441,
+        "shortMaskedLegal": 16,
+        "longMaskedLegal": 12,
+        "shortStableLegal": 1451,
+        "longStableLegal": 1455,
+        "shortMaskedAll": 16,
+        "longMaskedAll": 12,
+        "shortMaskRows": 13,
+        "longMaskRows": 11,
+        "reviewStatus": {
+          "exact": 78,
+          "partial": 15
+        },
+        "exactOverlap": 0,
+        "normalizedOverlap": 0,
+        "nearOverlap": {
+          "0.5": 6,
+          "0.7": 0,
+          "0.8": 0,
+          "0.9": 0
+        },
+        "short": {
+          "occurrences": {
+            "lengths": {
+              "count": 527,
+              "mean": 4.328,
+              "median": 3,
+              "p90": 8,
+              "max": 15,
+              "bins": {
+                "2-3": 271,
+                "4-6": 171,
+                "7-10": 71,
+                "11+": 13,
+                "1": 1
+              }
+            },
+            "stableLengths": {
+              "count": 503,
+              "mean": 4.266,
+              "median": 3,
+              "p90": 7,
+              "max": 15,
+              "bins": {
+                "2-3": 263,
+                "4-6": 162,
+                "7-10": 65,
+                "11+": 12,
+                "1": 1
+              }
+            },
+            "tokenOccurrences": 527,
+            "maskedPotentialTokenOccurrences": 24,
+            "tokenKindOccurrences": {
+              "thai": 524,
+              "numeric": 3
+            },
+            "stableTokenKindOccurrences": {
+              "thai": 500,
+              "numeric": 3
+            },
+            "rowsWithKind": {
+              "thai": 93,
+              "numeric": 3
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 38,
+              "potentialNew": 43,
+              "stableNewVsPriorStable": 38,
+              "stableOverlap": 253,
+              "stableNovelPer1000LegalStable": 26.189,
+              "cohortStable": 291,
+              "cohortPotential": 307
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 4,
+              "potentialNew": 5,
+              "stableNewVsPriorStable": 4,
+              "stableOverlap": 7,
+              "stableNovelPer1000LegalStable": 2.757,
+              "cohortStable": 11,
+              "cohortPotential": 12
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 4,
+              "potentialNew": 5,
+              "stableNewVsPriorStable": 4,
+              "stableOverlap": 7,
+              "stableNovelPer1000LegalStable": 2.757,
+              "cohortStable": 11,
+              "cohortPotential": 12
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 128,
+              "potentialNew": 145,
+              "stableNewVsPriorStable": 128,
+              "stableOverlap": 228,
+              "stableNovelPer1000LegalStable": 88.215,
+              "cohortStable": 356,
+              "cohortPotential": 379
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 205,
+              "potentialNew": 225,
+              "stableNewVsPriorStable": 205,
+              "stableOverlap": 72,
+              "stableNovelPer1000LegalStable": 141.282,
+              "cohortStable": 277,
+              "cohortPotential": 299
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 26,
+              "potentialNew": 30,
+              "stableNewVsPriorStable": 27,
+              "stableOverlap": 197,
+              "stableNovelPer1000LegalStable": 17.919,
+              "cohortStable": 224,
+              "cohortPotential": 237
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 26,
+              "potentialNew": 30,
+              "stableNewVsPriorStable": 27,
+              "stableOverlap": 195,
+              "stableNovelPer1000LegalStable": 17.919,
+              "cohortStable": 222,
+              "cohortPotential": 235
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 151,
+              "potentialNew": 171,
+              "stableNewVsPriorStable": 151,
+              "stableOverlap": 232,
+              "stableNovelPer1000LegalStable": 104.066,
+              "cohortStable": 383,
+              "cohortPotential": 409
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 233,
+              "potentialNew": 259,
+              "stableNewVsPriorStable": 233,
+              "stableOverlap": 72,
+              "stableNovelPer1000LegalStable": 160.579,
+              "cohortStable": 305,
+              "cohortPotential": 333
+            }
+          }
+        },
+        "long": {
+          "occurrences": {
+            "lengths": {
+              "count": 507,
+              "mean": 4.499,
+              "median": 3,
+              "p90": 8,
+              "max": 30,
+              "bins": {
+                "2-3": 268,
+                "4-6": 157,
+                "7-10": 62,
+                "11+": 19,
+                "1": 1
+              }
+            },
+            "stableLengths": {
+              "count": 489,
+              "mean": 4.474,
+              "median": 3,
+              "p90": 8,
+              "max": 30,
+              "bins": {
+                "2-3": 260,
+                "4-6": 151,
+                "7-10": 59,
+                "11+": 18,
+                "1": 1
+              }
+            },
+            "tokenOccurrences": 507,
+            "maskedPotentialTokenOccurrences": 18,
+            "tokenKindOccurrences": {
+              "thai": 504,
+              "numeric": 3
+            },
+            "stableTokenKindOccurrences": {
+              "thai": 486,
+              "numeric": 3
+            },
+            "rowsWithKind": {
+              "thai": 93,
+              "numeric": 3
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 41,
+              "potentialNew": 45,
+              "stableNewVsPriorStable": 41,
+              "stableOverlap": 239,
+              "stableNovelPer1000LegalStable": 28.179,
+              "cohortStable": 280,
+              "cohortPotential": 292
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 10,
+              "potentialNew": 11,
+              "stableNewVsPriorStable": 10,
+              "stableOverlap": 7,
+              "stableNovelPer1000LegalStable": 6.873,
+              "cohortStable": 17,
+              "cohortPotential": 18
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 10,
+              "potentialNew": 11,
+              "stableNewVsPriorStable": 10,
+              "stableOverlap": 7,
+              "stableNovelPer1000LegalStable": 6.873,
+              "cohortStable": 17,
+              "cohortPotential": 18
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 126,
+              "potentialNew": 138,
+              "stableNewVsPriorStable": 127,
+              "stableOverlap": 217,
+              "stableNovelPer1000LegalStable": 86.598,
+              "cohortStable": 344,
+              "cohortPotential": 361
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 203,
+              "potentialNew": 217,
+              "stableNewVsPriorStable": 204,
+              "stableOverlap": 66,
+              "stableNovelPer1000LegalStable": 139.519,
+              "cohortStable": 270,
+              "cohortPotential": 286
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 31,
+              "potentialNew": 35,
+              "stableNewVsPriorStable": 31,
+              "stableOverlap": 184,
+              "stableNovelPer1000LegalStable": 21.306,
+              "cohortStable": 215,
+              "cohortPotential": 225
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 31,
+              "potentialNew": 35,
+              "stableNewVsPriorStable": 31,
+              "stableOverlap": 182,
+              "stableNovelPer1000LegalStable": 21.306,
+              "cohortStable": 213,
+              "cohortPotential": 223
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 149,
+              "potentialNew": 164,
+              "stableNewVsPriorStable": 150,
+              "stableOverlap": 221,
+              "stableNovelPer1000LegalStable": 102.405,
+              "cohortStable": 371,
+              "cohortPotential": 391
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 227,
+              "potentialNew": 247,
+              "stableNewVsPriorStable": 228,
+              "stableOverlap": 66,
+              "stableNovelPer1000LegalStable": 156.014,
+              "cohortStable": 294,
+              "cohortPotential": 316
+            }
+          }
+        }
+      },
+      "41-80": {
+        "rows": 30,
+        "codepoints": 1817,
+        "legal": 1157,
+        "storedLegalMismatchRows": 8,
+        "storedLegalTotal": 1145,
+        "shortMaskedLegal": 11,
+        "longMaskedLegal": 14,
+        "shortStableLegal": 1146,
+        "longStableLegal": 1143,
+        "shortMaskedAll": 11,
+        "longMaskedAll": 14,
+        "shortMaskRows": 9,
+        "longMaskRows": 10,
+        "reviewStatus": {
+          "partial": 10,
+          "exact": 20
+        },
+        "exactOverlap": 0,
+        "normalizedOverlap": 0,
+        "nearOverlap": {
+          "0.5": 5,
+          "0.7": 1,
+          "0.8": 0,
+          "0.9": 0
+        },
+        "short": {
+          "occurrences": {
+            "lengths": {
+              "count": 343,
+              "mean": 5.134,
+              "median": 4,
+              "p90": 8,
+              "max": 17,
+              "bins": {
+                "4-6": 142,
+                "2-3": 113,
+                "7-10": 69,
+                "1": 1,
+                "11+": 18
+              }
+            },
+            "stableLengths": {
+              "count": 328,
+              "mean": 5.073,
+              "median": 4.0,
+              "p90": 8,
+              "max": 14,
+              "bins": {
+                "4-6": 137,
+                "2-3": 108,
+                "7-10": 66,
+                "1": 1,
+                "11+": 16
+              }
+            },
+            "tokenOccurrences": 343,
+            "maskedPotentialTokenOccurrences": 15,
+            "tokenKindOccurrences": {
+              "numeric": 8,
+              "thai": 334,
+              "latin": 1
+            },
+            "stableTokenKindOccurrences": {
+              "numeric": 8,
+              "thai": 319,
+              "latin": 1
+            },
+            "rowsWithKind": {
+              "thai": 30,
+              "numeric": 7,
+              "latin": 1
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 27,
+              "potentialNew": 28,
+              "stableNewVsPriorStable": 27,
+              "stableOverlap": 202,
+              "stableNovelPer1000LegalStable": 23.56,
+              "cohortStable": 229,
+              "cohortPotential": 238
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 5,
+              "potentialNew": 6,
+              "stableNewVsPriorStable": 5,
+              "stableOverlap": 9,
+              "stableNovelPer1000LegalStable": 4.363,
+              "cohortStable": 14,
+              "cohortPotential": 16
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 5,
+              "potentialNew": 6,
+              "stableNewVsPriorStable": 5,
+              "stableOverlap": 9,
+              "stableNovelPer1000LegalStable": 4.363,
+              "cohortStable": 14,
+              "cohortPotential": 16
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 95,
+              "potentialNew": 107,
+              "stableNewVsPriorStable": 97,
+              "stableOverlap": 133,
+              "stableNovelPer1000LegalStable": 82.897,
+              "cohortStable": 230,
+              "cohortPotential": 249
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 127,
+              "potentialNew": 146,
+              "stableNewVsPriorStable": 129,
+              "stableOverlap": 66,
+              "stableNovelPer1000LegalStable": 110.82,
+              "cohortStable": 195,
+              "cohortPotential": 219
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 14,
+              "potentialNew": 15,
+              "stableNewVsPriorStable": 14,
+              "stableOverlap": 185,
+              "stableNovelPer1000LegalStable": 12.216,
+              "cohortStable": 199,
+              "cohortPotential": 206
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 14,
+              "potentialNew": 15,
+              "stableNewVsPriorStable": 14,
+              "stableOverlap": 180,
+              "stableNovelPer1000LegalStable": 12.216,
+              "cohortStable": 194,
+              "cohortPotential": 201
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 121,
+              "potentialNew": 135,
+              "stableNewVsPriorStable": 123,
+              "stableOverlap": 141,
+              "stableNovelPer1000LegalStable": 105.585,
+              "cohortStable": 264,
+              "cohortPotential": 285
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 165,
+              "potentialNew": 189,
+              "stableNewVsPriorStable": 168,
+              "stableOverlap": 69,
+              "stableNovelPer1000LegalStable": 143.979,
+              "cohortStable": 237,
+              "cohortPotential": 266
+            }
+          }
+        },
+        "long": {
+          "occurrences": {
+            "lengths": {
+              "count": 322,
+              "mean": 5.469,
+              "median": 4.5,
+              "p90": 10,
+              "max": 20,
+              "bins": {
+                "4-6": 132,
+                "2-3": 102,
+                "7-10": 61,
+                "1": 1,
+                "11+": 26
+              }
+            },
+            "stableLengths": {
+              "count": 302,
+              "mean": 5.47,
+              "median": 4.5,
+              "p90": 10,
+              "max": 20,
+              "bins": {
+                "4-6": 124,
+                "2-3": 95,
+                "7-10": 58,
+                "1": 1,
+                "11+": 24
+              }
+            },
+            "tokenOccurrences": 322,
+            "maskedPotentialTokenOccurrences": 20,
+            "tokenKindOccurrences": {
+              "numeric": 8,
+              "thai": 313,
+              "latin": 1
+            },
+            "stableTokenKindOccurrences": {
+              "numeric": 8,
+              "thai": 293,
+              "latin": 1
+            },
+            "rowsWithKind": {
+              "thai": 30,
+              "numeric": 7,
+              "latin": 1
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 33,
+              "potentialNew": 35,
+              "stableNewVsPriorStable": 34,
+              "stableOverlap": 184,
+              "stableNovelPer1000LegalStable": 28.871,
+              "cohortStable": 218,
+              "cohortPotential": 230
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 10,
+              "potentialNew": 11,
+              "stableNewVsPriorStable": 10,
+              "stableOverlap": 11,
+              "stableNovelPer1000LegalStable": 8.749,
+              "cohortStable": 21,
+              "cohortPotential": 23
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 10,
+              "potentialNew": 11,
+              "stableNewVsPriorStable": 10,
+              "stableOverlap": 11,
+              "stableNovelPer1000LegalStable": 8.749,
+              "cohortStable": 21,
+              "cohortPotential": 23
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 90,
+              "potentialNew": 101,
+              "stableNewVsPriorStable": 93,
+              "stableOverlap": 116,
+              "stableNovelPer1000LegalStable": 78.74,
+              "cohortStable": 209,
+              "cohortPotential": 232
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 121,
+              "potentialNew": 140,
+              "stableNewVsPriorStable": 124,
+              "stableOverlap": 53,
+              "stableNovelPer1000LegalStable": 105.862,
+              "cohortStable": 177,
+              "cohortPotential": 206
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 20,
+              "potentialNew": 22,
+              "stableNewVsPriorStable": 21,
+              "stableOverlap": 173,
+              "stableNovelPer1000LegalStable": 17.498,
+              "cohortStable": 194,
+              "cohortPotential": 202
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 20,
+              "potentialNew": 22,
+              "stableNewVsPriorStable": 21,
+              "stableOverlap": 168,
+              "stableNovelPer1000LegalStable": 17.498,
+              "cohortStable": 189,
+              "cohortPotential": 197
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 115,
+              "potentialNew": 130,
+              "stableNewVsPriorStable": 118,
+              "stableOverlap": 123,
+              "stableNovelPer1000LegalStable": 100.612,
+              "cohortStable": 241,
+              "cohortPotential": 268
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 153,
+              "potentialNew": 178,
+              "stableNewVsPriorStable": 157,
+              "stableOverlap": 56,
+              "stableNovelPer1000LegalStable": 133.858,
+              "cohortStable": 213,
+              "cohortPotential": 248
+            }
+          }
+        }
+      },
+      "121+": {
+        "rows": 9,
+        "codepoints": 1264,
+        "legal": 759,
+        "storedLegalMismatchRows": 7,
+        "storedLegalTotal": 748,
+        "shortMaskedLegal": 4,
+        "longMaskedLegal": 6,
+        "shortStableLegal": 755,
+        "longStableLegal": 753,
+        "shortMaskedAll": 4,
+        "longMaskedAll": 6,
+        "shortMaskRows": 2,
+        "longMaskRows": 4,
+        "reviewStatus": {
+          "partial": 4,
+          "exact": 5
+        },
+        "exactOverlap": 0,
+        "normalizedOverlap": 0,
+        "nearOverlap": {
+          "0.5": 0,
+          "0.7": 0,
+          "0.8": 0,
+          "0.9": 0
+        },
+        "short": {
+          "occurrences": {
+            "lengths": {
+              "count": 260,
+              "mean": 4.615,
+              "median": 4.0,
+              "p90": 8,
+              "max": 16,
+              "bins": {
+                "2-3": 95,
+                "7-10": 47,
+                "4-6": 111,
+                "1": 5,
+                "11+": 2
+              }
+            },
+            "stableLengths": {
+              "count": 254,
+              "mean": 4.618,
+              "median": 4.0,
+              "p90": 8,
+              "max": 16,
+              "bins": {
+                "2-3": 93,
+                "7-10": 47,
+                "4-6": 107,
+                "1": 5,
+                "11+": 2
+              }
+            },
+            "tokenOccurrences": 260,
+            "maskedPotentialTokenOccurrences": 6,
+            "tokenKindOccurrences": {
+              "thai": 247,
+              "numeric": 12,
+              "latin": 1
+            },
+            "stableTokenKindOccurrences": {
+              "thai": 241,
+              "numeric": 12,
+              "latin": 1
+            },
+            "rowsWithKind": {
+              "thai": 9,
+              "numeric": 7,
+              "latin": 1
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 20,
+              "potentialNew": 20,
+              "stableNewVsPriorStable": 20,
+              "stableOverlap": 147,
+              "stableNovelPer1000LegalStable": 26.49,
+              "cohortStable": 167,
+              "cohortPotential": 172
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 1,
+              "potentialNew": 1,
+              "stableNewVsPriorStable": 1,
+              "stableOverlap": 1,
+              "stableNovelPer1000LegalStable": 1.325,
+              "cohortStable": 2,
+              "cohortPotential": 2
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 1,
+              "potentialNew": 1,
+              "stableNewVsPriorStable": 1,
+              "stableOverlap": 1,
+              "stableNovelPer1000LegalStable": 1.325,
+              "cohortStable": 2,
+              "cohortPotential": 2
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 95,
+              "potentialNew": 102,
+              "stableNewVsPriorStable": 97,
+              "stableOverlap": 83,
+              "stableNovelPer1000LegalStable": 125.828,
+              "cohortStable": 180,
+              "cohortPotential": 189
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 130,
+              "potentialNew": 139,
+              "stableNewVsPriorStable": 131,
+              "stableOverlap": 20,
+              "stableNovelPer1000LegalStable": 172.185,
+              "cohortStable": 151,
+              "cohortPotential": 160
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 10,
+              "potentialNew": 10,
+              "stableNewVsPriorStable": 11,
+              "stableOverlap": 138,
+              "stableNovelPer1000LegalStable": 13.245,
+              "cohortStable": 149,
+              "cohortPotential": 153
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 10,
+              "potentialNew": 10,
+              "stableNewVsPriorStable": 11,
+              "stableOverlap": 132,
+              "stableNovelPer1000LegalStable": 13.245,
+              "cohortStable": 143,
+              "cohortPotential": 147
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 129,
+              "potentialNew": 136,
+              "stableNewVsPriorStable": 131,
+              "stableOverlap": 94,
+              "stableNovelPer1000LegalStable": 170.861,
+              "cohortStable": 225,
+              "cohortPotential": 234
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 192,
+              "potentialNew": 202,
+              "stableNewVsPriorStable": 193,
+              "stableOverlap": 24,
+              "stableNovelPer1000LegalStable": 254.305,
+              "cohortStable": 217,
+              "cohortPotential": 227
+            }
+          }
+        },
+        "long": {
+          "occurrences": {
+            "lengths": {
+              "count": 244,
+              "mean": 4.918,
+              "median": 4.0,
+              "p90": 8,
+              "max": 26,
+              "bins": {
+                "2-3": 90,
+                "7-10": 39,
+                "4-6": 99,
+                "1": 5,
+                "11+": 11
+              }
+            },
+            "stableLengths": {
+              "count": 236,
+              "mean": 4.809,
+              "median": 4.0,
+              "p90": 8,
+              "max": 26,
+              "bins": {
+                "2-3": 90,
+                "7-10": 38,
+                "4-6": 94,
+                "1": 5,
+                "11+": 9
+              }
+            },
+            "tokenOccurrences": 244,
+            "maskedPotentialTokenOccurrences": 8,
+            "tokenKindOccurrences": {
+              "thai": 231,
+              "numeric": 12,
+              "latin": 1
+            },
+            "stableTokenKindOccurrences": {
+              "thai": 223,
+              "numeric": 12,
+              "latin": 1
+            },
+            "rowsWithKind": {
+              "thai": 9,
+              "numeric": 7,
+              "latin": 1
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 23,
+              "potentialNew": 24,
+              "stableNewVsPriorStable": 25,
+              "stableOverlap": 134,
+              "stableNovelPer1000LegalStable": 30.544,
+              "cohortStable": 159,
+              "cohortPotential": 163
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 6,
+              "potentialNew": 7,
+              "stableNewVsPriorStable": 6,
+              "stableOverlap": 3,
+              "stableNovelPer1000LegalStable": 7.968,
+              "cohortStable": 9,
+              "cohortPotential": 11
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 6,
+              "potentialNew": 7,
+              "stableNewVsPriorStable": 6,
+              "stableOverlap": 3,
+              "stableNovelPer1000LegalStable": 7.968,
+              "cohortStable": 9,
+              "cohortPotential": 11
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 88,
+              "potentialNew": 96,
+              "stableNewVsPriorStable": 92,
+              "stableOverlap": 71,
+              "stableNovelPer1000LegalStable": 116.866,
+              "cohortStable": 163,
+              "cohortPotential": 174
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 115,
+              "potentialNew": 128,
+              "stableNewVsPriorStable": 117,
+              "stableOverlap": 16,
+              "stableNovelPer1000LegalStable": 152.722,
+              "cohortStable": 133,
+              "cohortPotential": 146
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 15,
+              "potentialNew": 16,
+              "stableNewVsPriorStable": 16,
+              "stableOverlap": 127,
+              "stableNovelPer1000LegalStable": 19.92,
+              "cohortStable": 143,
+              "cohortPotential": 147
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 15,
+              "potentialNew": 16,
+              "stableNewVsPriorStable": 16,
+              "stableOverlap": 121,
+              "stableNovelPer1000LegalStable": 19.92,
+              "cohortStable": 137,
+              "cohortPotential": 141
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 123,
+              "potentialNew": 131,
+              "stableNewVsPriorStable": 127,
+              "stableOverlap": 81,
+              "stableNovelPer1000LegalStable": 163.347,
+              "cohortStable": 208,
+              "cohortPotential": 219
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 175,
+              "potentialNew": 190,
+              "stableNewVsPriorStable": 177,
+              "stableOverlap": 20,
+              "stableNovelPer1000LegalStable": 232.404,
+              "cohortStable": 197,
+              "cohortPotential": 212
+            }
+          }
+        }
+      },
+      "81-120": {
+        "rows": 16,
+        "codepoints": 1690,
+        "legal": 1013,
+        "storedLegalMismatchRows": 4,
+        "storedLegalTotal": 1007,
+        "shortMaskedLegal": 9,
+        "longMaskedLegal": 13,
+        "shortStableLegal": 1004,
+        "longStableLegal": 1000,
+        "shortMaskedAll": 9,
+        "longMaskedAll": 13,
+        "shortMaskRows": 5,
+        "longMaskRows": 7,
+        "reviewStatus": {
+          "exact": 9,
+          "partial": 7
+        },
+        "exactOverlap": 0,
+        "normalizedOverlap": 0,
+        "nearOverlap": {
+          "0.5": 0,
+          "0.7": 0,
+          "0.8": 0,
+          "0.9": 0
+        },
+        "short": {
+          "occurrences": {
+            "lengths": {
+              "count": 322,
+              "mean": 4.981,
+              "median": 4.0,
+              "p90": 9,
+              "max": 13,
+              "bins": {
+                "7-10": 74,
+                "2-3": 114,
+                "4-6": 116,
+                "11+": 13,
+                "1": 5
+              }
+            },
+            "stableLengths": {
+              "count": 310,
+              "mean": 4.932,
+              "median": 4.0,
+              "p90": 9,
+              "max": 13,
+              "bins": {
+                "7-10": 68,
+                "2-3": 112,
+                "4-6": 112,
+                "11+": 13,
+                "1": 5
+              }
+            },
+            "tokenOccurrences": 322,
+            "maskedPotentialTokenOccurrences": 12,
+            "tokenKindOccurrences": {
+              "thai": 312,
+              "latin": 2,
+              "numeric": 7,
+              "mixedThaiLatinNumeric": 1
+            },
+            "stableTokenKindOccurrences": {
+              "thai": 300,
+              "latin": 2,
+              "numeric": 7,
+              "mixedThaiLatinNumeric": 1
+            },
+            "rowsWithKind": {
+              "thai": 16,
+              "latin": 1,
+              "numeric": 5,
+              "mixedThaiLatinNumeric": 1
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 44,
+              "potentialNew": 46,
+              "stableNewVsPriorStable": 45,
+              "stableOverlap": 167,
+              "stableNovelPer1000LegalStable": 43.825,
+              "cohortStable": 212,
+              "cohortPotential": 222
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 6,
+              "potentialNew": 6,
+              "stableNewVsPriorStable": 6,
+              "stableOverlap": 7,
+              "stableNovelPer1000LegalStable": 5.976,
+              "cohortStable": 13,
+              "cohortPotential": 13
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 6,
+              "potentialNew": 6,
+              "stableNewVsPriorStable": 6,
+              "stableOverlap": 7,
+              "stableNovelPer1000LegalStable": 5.976,
+              "cohortStable": 13,
+              "cohortPotential": 13
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 131,
+              "potentialNew": 143,
+              "stableNewVsPriorStable": 131,
+              "stableOverlap": 85,
+              "stableNovelPer1000LegalStable": 130.478,
+              "cohortStable": 216,
+              "cohortPotential": 234
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 160,
+              "potentialNew": 178,
+              "stableNewVsPriorStable": 160,
+              "stableOverlap": 19,
+              "stableNovelPer1000LegalStable": 159.363,
+              "cohortStable": 179,
+              "cohortPotential": 197
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 28,
+              "potentialNew": 30,
+              "stableNewVsPriorStable": 28,
+              "stableOverlap": 153,
+              "stableNovelPer1000LegalStable": 27.888,
+              "cohortStable": 181,
+              "cohortPotential": 190
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 27,
+              "potentialNew": 29,
+              "stableNewVsPriorStable": 27,
+              "stableOverlap": 148,
+              "stableNovelPer1000LegalStable": 26.892,
+              "cohortStable": 175,
+              "cohortPotential": 184
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 166,
+              "potentialNew": 179,
+              "stableNewVsPriorStable": 166,
+              "stableOverlap": 100,
+              "stableNovelPer1000LegalStable": 165.339,
+              "cohortStable": 266,
+              "cohortPotential": 285
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 213,
+              "potentialNew": 239,
+              "stableNewVsPriorStable": 213,
+              "stableOverlap": 26,
+              "stableNovelPer1000LegalStable": 212.151,
+              "cohortStable": 239,
+              "cohortPotential": 265
+            }
+          }
+        },
+        "long": {
+          "occurrences": {
+            "lengths": {
+              "count": 313,
+              "mean": 5.125,
+              "median": 4,
+              "p90": 9,
+              "max": 18,
+              "bins": {
+                "7-10": 67,
+                "2-3": 113,
+                "4-6": 110,
+                "11+": 18,
+                "1": 5
+              }
+            },
+            "stableLengths": {
+              "count": 294,
+              "mean": 5.014,
+              "median": 4.0,
+              "p90": 9,
+              "max": 18,
+              "bins": {
+                "7-10": 60,
+                "2-3": 111,
+                "4-6": 102,
+                "11+": 16,
+                "1": 5
+              }
+            },
+            "tokenOccurrences": 313,
+            "maskedPotentialTokenOccurrences": 19,
+            "tokenKindOccurrences": {
+              "thai": 303,
+              "latin": 2,
+              "numeric": 7,
+              "mixedThaiLatinNumeric": 1
+            },
+            "stableTokenKindOccurrences": {
+              "thai": 284,
+              "latin": 2,
+              "numeric": 7,
+              "mixedThaiLatinNumeric": 1
+            },
+            "rowsWithKind": {
+              "thai": 16,
+              "latin": 1,
+              "numeric": 5,
+              "mixedThaiLatinNumeric": 1
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 41,
+              "potentialNew": 47,
+              "stableNewVsPriorStable": 42,
+              "stableOverlap": 159,
+              "stableNovelPer1000LegalStable": 41.0,
+              "cohortStable": 201,
+              "cohortPotential": 217
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 10,
+              "potentialNew": 12,
+              "stableNewVsPriorStable": 10,
+              "stableOverlap": 6,
+              "stableNovelPer1000LegalStable": 10.0,
+              "cohortStable": 16,
+              "cohortPotential": 18
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 10,
+              "potentialNew": 12,
+              "stableNewVsPriorStable": 10,
+              "stableOverlap": 6,
+              "stableNovelPer1000LegalStable": 10.0,
+              "cohortStable": 16,
+              "cohortPotential": 18
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 122,
+              "potentialNew": 137,
+              "stableNewVsPriorStable": 122,
+              "stableOverlap": 81,
+              "stableNovelPer1000LegalStable": 122.0,
+              "cohortStable": 203,
+              "cohortPotential": 226
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 154,
+              "potentialNew": 173,
+              "stableNewVsPriorStable": 154,
+              "stableOverlap": 17,
+              "stableNovelPer1000LegalStable": 154.0,
+              "cohortStable": 171,
+              "cohortPotential": 190
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 26,
+              "potentialNew": 32,
+              "stableNewVsPriorStable": 26,
+              "stableOverlap": 144,
+              "stableNovelPer1000LegalStable": 26.0,
+              "cohortStable": 170,
+              "cohortPotential": 185
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 25,
+              "potentialNew": 31,
+              "stableNewVsPriorStable": 25,
+              "stableOverlap": 139,
+              "stableNovelPer1000LegalStable": 25.0,
+              "cohortStable": 164,
+              "cohortPotential": 179
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 157,
+              "potentialNew": 174,
+              "stableNewVsPriorStable": 157,
+              "stableOverlap": 94,
+              "stableNovelPer1000LegalStable": 157.0,
+              "cohortStable": 251,
+              "cohortPotential": 277
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 202,
+              "potentialNew": 232,
+              "stableNewVsPriorStable": 202,
+              "stableOverlap": 22,
+              "stableNovelPer1000LegalStable": 202.0,
+              "cohortStable": 224,
+              "cohortPotential": 256
+            }
+          }
+        }
+      }
+    },
+    "active-extra": {
+      "41-80": {
+        "rows": 158,
+        "codepoints": 9544,
+        "legal": 5920,
+        "storedLegalMismatchRows": 69,
+        "storedLegalTotal": 5835,
+        "shortMaskedLegal": 59,
+        "longMaskedLegal": 81,
+        "shortStableLegal": 5861,
+        "longStableLegal": 5839,
+        "shortMaskedAll": 59,
+        "longMaskedAll": 81,
+        "shortMaskRows": 38,
+        "longMaskRows": 45,
+        "reviewStatus": {
+          "partial": 53,
+          "exact": 105
+        },
+        "exactOverlap": 0,
+        "normalizedOverlap": 0,
+        "nearOverlap": {
+          "0.5": 11,
+          "0.7": 1,
+          "0.8": 0,
+          "0.9": 0
+        },
+        "short": {
+          "occurrences": {
+            "lengths": {
+              "count": 1516,
+              "mean": 6.026,
+              "median": 6.0,
+              "p90": 10,
+              "max": 28,
+              "bins": {
+                "4-6": 560,
+                "7-10": 442,
+                "2-3": 381,
+                "11+": 127,
+                "1": 6
+              }
+            },
+            "stableLengths": {
+              "count": 1430,
+              "mean": 6.018,
+              "median": 6.0,
+              "p90": 10,
+              "max": 28,
+              "bins": {
+                "4-6": 532,
+                "7-10": 418,
+                "2-3": 355,
+                "11+": 119,
+                "1": 6
+              }
+            },
+            "tokenOccurrences": 1516,
+            "maskedPotentialTokenOccurrences": 86,
+            "tokenKindOccurrences": {
+              "numeric": 20,
+              "thai": 1494,
+              "latin": 2
+            },
+            "stableTokenKindOccurrences": {
+              "numeric": 20,
+              "thai": 1408,
+              "latin": 2
+            },
+            "rowsWithKind": {
+              "thai": 158,
+              "numeric": 19,
+              "latin": 2
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 203,
+              "potentialNew": 216,
+              "stableNewVsPriorStable": 208,
+              "stableOverlap": 540,
+              "stableNovelPer1000LegalStable": 34.636,
+              "cohortStable": 748,
+              "cohortPotential": 794
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 39,
+              "potentialNew": 39,
+              "stableNewVsPriorStable": 40,
+              "stableOverlap": 45,
+              "stableNovelPer1000LegalStable": 6.654,
+              "cohortStable": 85,
+              "cohortPotential": 91
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 38,
+              "potentialNew": 38,
+              "stableNewVsPriorStable": 39,
+              "stableOverlap": 45,
+              "stableNovelPer1000LegalStable": 6.484,
+              "cohortStable": 84,
+              "cohortPotential": 90
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 353,
+              "potentialNew": 405,
+              "stableNewVsPriorStable": 354,
+              "stableOverlap": 358,
+              "stableNovelPer1000LegalStable": 60.229,
+              "cohortStable": 712,
+              "cohortPotential": 803
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 398,
+              "potentialNew": 469,
+              "stableNewVsPriorStable": 401,
+              "stableOverlap": 167,
+              "stableNovelPer1000LegalStable": 67.907,
+              "cohortStable": 568,
+              "cohortPotential": 661
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 131,
+              "potentialNew": 139,
+              "stableNewVsPriorStable": 135,
+              "stableOverlap": 507,
+              "stableNovelPer1000LegalStable": 22.351,
+              "cohortStable": 642,
+              "cohortPotential": 679
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 131,
+              "potentialNew": 139,
+              "stableNewVsPriorStable": 135,
+              "stableOverlap": 502,
+              "stableNovelPer1000LegalStable": 22.351,
+              "cohortStable": 637,
+              "cohortPotential": 674
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 528,
+              "potentialNew": 596,
+              "stableNewVsPriorStable": 530,
+              "stableOverlap": 393,
+              "stableNovelPer1000LegalStable": 90.087,
+              "cohortStable": 923,
+              "cohortPotential": 1031
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 628,
+              "potentialNew": 735,
+              "stableNewVsPriorStable": 631,
+              "stableOverlap": 182,
+              "stableNovelPer1000LegalStable": 107.149,
+              "cohortStable": 813,
+              "cohortPotential": 944
+            }
+          }
+        },
+        "long": {
+          "occurrences": {
+            "lengths": {
+              "count": 1385,
+              "mean": 6.596,
+              "median": 6,
+              "p90": 12,
+              "max": 47,
+              "bins": {
+                "4-6": 491,
+                "7-10": 373,
+                "2-3": 347,
+                "11+": 168,
+                "1": 6
+              }
+            },
+            "stableLengths": {
+              "count": 1285,
+              "mean": 6.472,
+              "median": 6,
+              "p90": 11,
+              "max": 36,
+              "bins": {
+                "4-6": 463,
+                "7-10": 346,
+                "2-3": 323,
+                "11+": 147,
+                "1": 6
+              }
+            },
+            "tokenOccurrences": 1385,
+            "maskedPotentialTokenOccurrences": 100,
+            "tokenKindOccurrences": {
+              "numeric": 20,
+              "thai": 1363,
+              "latin": 2
+            },
+            "stableTokenKindOccurrences": {
+              "numeric": 20,
+              "thai": 1263,
+              "latin": 2
+            },
+            "rowsWithKind": {
+              "thai": 158,
+              "numeric": 19,
+              "latin": 2
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 207,
+              "potentialNew": 227,
+              "stableNewVsPriorStable": 211,
+              "stableOverlap": 456,
+              "stableNovelPer1000LegalStable": 35.451,
+              "cohortStable": 667,
+              "cohortPotential": 731
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 73,
+              "potentialNew": 85,
+              "stableNewVsPriorStable": 74,
+              "stableOverlap": 48,
+              "stableNovelPer1000LegalStable": 12.502,
+              "cohortStable": 122,
+              "cohortPotential": 142
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 72,
+              "potentialNew": 84,
+              "stableNewVsPriorStable": 73,
+              "stableOverlap": 48,
+              "stableNovelPer1000LegalStable": 12.331,
+              "cohortStable": 121,
+              "cohortPotential": 141
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 293,
+              "potentialNew": 350,
+              "stableNewVsPriorStable": 298,
+              "stableOverlap": 294,
+              "stableNovelPer1000LegalStable": 50.18,
+              "cohortStable": 592,
+              "cohortPotential": 693
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 337,
+              "potentialNew": 415,
+              "stableNewVsPriorStable": 345,
+              "stableOverlap": 133,
+              "stableNovelPer1000LegalStable": 57.715,
+              "cohortStable": 478,
+              "cohortPotential": 579
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 149,
+              "potentialNew": 166,
+              "stableNewVsPriorStable": 152,
+              "stableOverlap": 433,
+              "stableNovelPer1000LegalStable": 25.518,
+              "cohortStable": 585,
+              "cohortPotential": 640
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 149,
+              "potentialNew": 166,
+              "stableNewVsPriorStable": 152,
+              "stableOverlap": 428,
+              "stableNovelPer1000LegalStable": 25.518,
+              "cohortStable": 580,
+              "cohortPotential": 635
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 477,
+              "potentialNew": 554,
+              "stableNewVsPriorStable": 483,
+              "stableOverlap": 317,
+              "stableNovelPer1000LegalStable": 81.692,
+              "cohortStable": 800,
+              "cohortPotential": 922
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 546,
+              "potentialNew": 661,
+              "stableNewVsPriorStable": 554,
+              "stableOverlap": 142,
+              "stableNovelPer1000LegalStable": 93.509,
+              "cohortStable": 696,
+              "cohortPotential": 836
+            }
+          }
+        }
+      },
+      "<=40": {
+        "rows": 459,
+        "codepoints": 11777,
+        "legal": 6988,
+        "storedLegalMismatchRows": 52,
+        "storedLegalTotal": 6932,
+        "shortMaskedLegal": 54,
+        "longMaskedLegal": 53,
+        "shortStableLegal": 6934,
+        "longStableLegal": 6935,
+        "shortMaskedAll": 58,
+        "longMaskedAll": 57,
+        "shortMaskRows": 50,
+        "longMaskRows": 46,
+        "reviewStatus": {
+          "exact": 398,
+          "partial": 61
+        },
+        "exactOverlap": 0,
+        "normalizedOverlap": 0,
+        "nearOverlap": {
+          "0.5": 21,
+          "0.7": 3,
+          "0.8": 0,
+          "0.9": 0
+        },
+        "short": {
+          "occurrences": {
+            "lengths": {
+              "count": 2332,
+              "mean": 4.913,
+              "median": 4.0,
+              "p90": 8,
+              "max": 23,
+              "bins": {
+                "2-3": 1002,
+                "4-6": 772,
+                "7-10": 442,
+                "11+": 107,
+                "1": 9
+              }
+            },
+            "stableLengths": {
+              "count": 2236,
+              "mean": 4.906,
+              "median": 4.0,
+              "p90": 8,
+              "max": 21,
+              "bins": {
+                "2-3": 949,
+                "4-6": 752,
+                "7-10": 428,
+                "11+": 98,
+                "1": 9
+              }
+            },
+            "tokenOccurrences": 2332,
+            "maskedPotentialTokenOccurrences": 96,
+            "tokenKindOccurrences": {
+              "thai": 2326,
+              "numeric": 6
+            },
+            "stableTokenKindOccurrences": {
+              "thai": 2230,
+              "numeric": 6
+            },
+            "rowsWithKind": {
+              "thai": 459,
+              "numeric": 6
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 273,
+              "potentialNew": 286,
+              "stableNewVsPriorStable": 277,
+              "stableOverlap": 667,
+              "stableNovelPer1000LegalStable": 39.371,
+              "cohortStable": 944,
+              "cohortPotential": 972
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 33,
+              "potentialNew": 37,
+              "stableNewVsPriorStable": 34,
+              "stableOverlap": 41,
+              "stableNovelPer1000LegalStable": 4.759,
+              "cohortStable": 75,
+              "cohortPotential": 81
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 32,
+              "potentialNew": 36,
+              "stableNewVsPriorStable": 33,
+              "stableOverlap": 41,
+              "stableNovelPer1000LegalStable": 4.615,
+              "cohortStable": 74,
+              "cohortPotential": 80
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 600,
+              "potentialNew": 632,
+              "stableNewVsPriorStable": 603,
+              "stableOverlap": 633,
+              "stableNovelPer1000LegalStable": 86.53,
+              "cohortStable": 1236,
+              "cohortPotential": 1301
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 843,
+              "potentialNew": 913,
+              "stableNewVsPriorStable": 844,
+              "stableOverlap": 195,
+              "stableNovelPer1000LegalStable": 121.575,
+              "cohortStable": 1039,
+              "cohortPotential": 1120
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 141,
+              "potentialNew": 153,
+              "stableNewVsPriorStable": 145,
+              "stableOverlap": 594,
+              "stableNovelPer1000LegalStable": 20.335,
+              "cohortStable": 739,
+              "cohortPotential": 760
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 141,
+              "potentialNew": 153,
+              "stableNewVsPriorStable": 145,
+              "stableOverlap": 592,
+              "stableNovelPer1000LegalStable": 20.335,
+              "cohortStable": 737,
+              "cohortPotential": 758
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 764,
+              "potentialNew": 801,
+              "stableNewVsPriorStable": 767,
+              "stableOverlap": 650,
+              "stableNovelPer1000LegalStable": 110.182,
+              "cohortStable": 1417,
+              "cohortPotential": 1490
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 986,
+              "potentialNew": 1070,
+              "stableNewVsPriorStable": 987,
+              "stableOverlap": 198,
+              "stableNovelPer1000LegalStable": 142.198,
+              "cohortStable": 1185,
+              "cohortPotential": 1281
+            }
+          }
+        },
+        "long": {
+          "occurrences": {
+            "lengths": {
+              "count": 2190,
+              "mean": 5.232,
+              "median": 4.0,
+              "p90": 9,
+              "max": 34,
+              "bins": {
+                "2-3": 975,
+                "4-6": 680,
+                "7-10": 368,
+                "11+": 158,
+                "1": 9
+              }
+            },
+            "stableLengths": {
+              "count": 2097,
+              "mean": 5.219,
+              "median": 4,
+              "p90": 9,
+              "max": 34,
+              "bins": {
+                "2-3": 924,
+                "4-6": 661,
+                "7-10": 355,
+                "11+": 148,
+                "1": 9
+              }
+            },
+            "tokenOccurrences": 2190,
+            "maskedPotentialTokenOccurrences": 93,
+            "tokenKindOccurrences": {
+              "thai": 2184,
+              "numeric": 6
+            },
+            "stableTokenKindOccurrences": {
+              "thai": 2091,
+              "numeric": 6
+            },
+            "rowsWithKind": {
+              "thai": 459,
+              "numeric": 6
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 264,
+              "potentialNew": 274,
+              "stableNewVsPriorStable": 265,
+              "stableOverlap": 612,
+              "stableNovelPer1000LegalStable": 38.068,
+              "cohortStable": 877,
+              "cohortPotential": 902
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 80,
+              "potentialNew": 84,
+              "stableNewVsPriorStable": 80,
+              "stableOverlap": 54,
+              "stableNovelPer1000LegalStable": 11.536,
+              "cohortStable": 134,
+              "cohortPotential": 142
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 79,
+              "potentialNew": 83,
+              "stableNewVsPriorStable": 79,
+              "stableOverlap": 54,
+              "stableNovelPer1000LegalStable": 11.391,
+              "cohortStable": 133,
+              "cohortPotential": 141
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 529,
+              "potentialNew": 561,
+              "stableNewVsPriorStable": 535,
+              "stableOverlap": 594,
+              "stableNovelPer1000LegalStable": 76.28,
+              "cohortStable": 1129,
+              "cohortPotential": 1188
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 781,
+              "potentialNew": 849,
+              "stableNewVsPriorStable": 781,
+              "stableOverlap": 174,
+              "stableNovelPer1000LegalStable": 112.617,
+              "cohortStable": 955,
+              "cohortPotential": 1032
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 161,
+              "potentialNew": 169,
+              "stableNewVsPriorStable": 167,
+              "stableOverlap": 531,
+              "stableNovelPer1000LegalStable": 23.216,
+              "cohortStable": 698,
+              "cohortPotential": 716
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 161,
+              "potentialNew": 169,
+              "stableNewVsPriorStable": 167,
+              "stableOverlap": 529,
+              "stableNovelPer1000LegalStable": 23.216,
+              "cohortStable": 696,
+              "cohortPotential": 714
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 694,
+              "potentialNew": 732,
+              "stableNewVsPriorStable": 702,
+              "stableOverlap": 609,
+              "stableNovelPer1000LegalStable": 100.072,
+              "cohortStable": 1311,
+              "cohortPotential": 1377
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 914,
+              "potentialNew": 995,
+              "stableNewVsPriorStable": 914,
+              "stableOverlap": 177,
+              "stableNovelPer1000LegalStable": 131.795,
+              "cohortStable": 1091,
+              "cohortPotential": 1181
+            }
+          }
+        }
+      },
+      "121+": {
+        "rows": 45,
+        "codepoints": 6601,
+        "legal": 3936,
+        "storedLegalMismatchRows": 22,
+        "storedLegalTotal": 3901,
+        "shortMaskedLegal": 51,
+        "longMaskedLegal": 71,
+        "shortStableLegal": 3885,
+        "longStableLegal": 3865,
+        "shortMaskedAll": 55,
+        "longMaskedAll": 75,
+        "shortMaskRows": 28,
+        "longMaskRows": 27,
+        "reviewStatus": {
+          "exact": 16,
+          "partial": 29
+        },
+        "exactOverlap": 0,
+        "normalizedOverlap": 0,
+        "nearOverlap": {
+          "0.5": 1,
+          "0.7": 0,
+          "0.8": 0,
+          "0.9": 0
+        },
+        "short": {
+          "occurrences": {
+            "lengths": {
+              "count": 1201,
+              "mean": 5.226,
+              "median": 4,
+              "p90": 9,
+              "max": 21,
+              "bins": {
+                "4-6": 416,
+                "2-3": 428,
+                "7-10": 269,
+                "11+": 70,
+                "1": 18
+              }
+            },
+            "stableLengths": {
+              "count": 1126,
+              "mean": 5.179,
+              "median": 4.0,
+              "p90": 9,
+              "max": 21,
+              "bins": {
+                "4-6": 392,
+                "2-3": 403,
+                "7-10": 255,
+                "11+": 58,
+                "1": 18
+              }
+            },
+            "tokenOccurrences": 1201,
+            "maskedPotentialTokenOccurrences": 75,
+            "tokenKindOccurrences": {
+              "thai": 1151,
+              "latin": 8,
+              "numeric": 39,
+              "mixedThaiLatinNumeric": 3
+            },
+            "stableTokenKindOccurrences": {
+              "thai": 1077,
+              "latin": 8,
+              "numeric": 38,
+              "mixedThaiLatinNumeric": 3
+            },
+            "rowsWithKind": {
+              "thai": 45,
+              "latin": 6,
+              "numeric": 25,
+              "mixedThaiLatinNumeric": 1
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 162,
+              "potentialNew": 171,
+              "stableNewVsPriorStable": 163,
+              "stableOverlap": 447,
+              "stableNovelPer1000LegalStable": 41.699,
+              "cohortStable": 610,
+              "cohortPotential": 650
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 21,
+              "potentialNew": 25,
+              "stableNewVsPriorStable": 21,
+              "stableOverlap": 28,
+              "stableNovelPer1000LegalStable": 5.405,
+              "cohortStable": 49,
+              "cohortPotential": 59
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 19,
+              "potentialNew": 23,
+              "stableNewVsPriorStable": 19,
+              "stableOverlap": 29,
+              "stableNovelPer1000LegalStable": 4.891,
+              "cohortStable": 48,
+              "cohortPotential": 58
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 400,
+              "potentialNew": 455,
+              "stableNewVsPriorStable": 401,
+              "stableOverlap": 315,
+              "stableNovelPer1000LegalStable": 102.96,
+              "cohortStable": 716,
+              "cohortPotential": 805
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 498,
+              "potentialNew": 587,
+              "stableNewVsPriorStable": 501,
+              "stableOverlap": 77,
+              "stableNovelPer1000LegalStable": 128.185,
+              "cohortStable": 578,
+              "cohortPotential": 677
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 96,
+              "potentialNew": 104,
+              "stableNewVsPriorStable": 96,
+              "stableOverlap": 404,
+              "stableNovelPer1000LegalStable": 24.71,
+              "cohortStable": 500,
+              "cohortPotential": 529
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 93,
+              "potentialNew": 101,
+              "stableNewVsPriorStable": 93,
+              "stableOverlap": 394,
+              "stableNovelPer1000LegalStable": 23.938,
+              "cohortStable": 487,
+              "cohortPotential": 516
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 571,
+              "potentialNew": 643,
+              "stableNewVsPriorStable": 575,
+              "stableOverlap": 352,
+              "stableNovelPer1000LegalStable": 146.976,
+              "cohortStable": 927,
+              "cohortPotential": 1033
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 782,
+              "potentialNew": 912,
+              "stableNewVsPriorStable": 787,
+              "stableOverlap": 93,
+              "stableNovelPer1000LegalStable": 201.287,
+              "cohortStable": 880,
+              "cohortPotential": 1020
+            }
+          }
+        },
+        "long": {
+          "occurrences": {
+            "lengths": {
+              "count": 1120,
+              "mean": 5.604,
+              "median": 4.0,
+              "p90": 10,
+              "max": 38,
+              "bins": {
+                "4-6": 366,
+                "7-10": 225,
+                "2-3": 408,
+                "11+": 103,
+                "1": 18
+              }
+            },
+            "stableLengths": {
+              "count": 1009,
+              "mean": 5.432,
+              "median": 4,
+              "p90": 10,
+              "max": 38,
+              "bins": {
+                "4-6": 334,
+                "7-10": 196,
+                "2-3": 376,
+                "11+": 85,
+                "1": 18
+              }
+            },
+            "tokenOccurrences": 1120,
+            "maskedPotentialTokenOccurrences": 111,
+            "tokenKindOccurrences": {
+              "thai": 1070,
+              "latin": 8,
+              "numeric": 39,
+              "mixedThaiLatinNumeric": 3
+            },
+            "stableTokenKindOccurrences": {
+              "thai": 960,
+              "latin": 8,
+              "numeric": 38,
+              "mixedThaiLatinNumeric": 3
+            },
+            "rowsWithKind": {
+              "thai": 45,
+              "latin": 6,
+              "numeric": 25,
+              "mixedThaiLatinNumeric": 1
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 155,
+              "potentialNew": 184,
+              "stableNewVsPriorStable": 158,
+              "stableOverlap": 392,
+              "stableNovelPer1000LegalStable": 40.103,
+              "cohortStable": 550,
+              "cohortPotential": 614
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 41,
+              "potentialNew": 54,
+              "stableNewVsPriorStable": 42,
+              "stableOverlap": 34,
+              "stableNovelPer1000LegalStable": 10.608,
+              "cohortStable": 76,
+              "cohortPotential": 92
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 39,
+              "potentialNew": 51,
+              "stableNewVsPriorStable": 40,
+              "stableOverlap": 35,
+              "stableNovelPer1000LegalStable": 10.091,
+              "cohortStable": 75,
+              "cohortPotential": 91
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 338,
+              "potentialNew": 420,
+              "stableNewVsPriorStable": 339,
+              "stableOverlap": 280,
+              "stableNovelPer1000LegalStable": 87.451,
+              "cohortStable": 619,
+              "cohortPotential": 741
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 423,
+              "potentialNew": 532,
+              "stableNewVsPriorStable": 424,
+              "stableOverlap": 63,
+              "stableNovelPer1000LegalStable": 109.444,
+              "cohortStable": 487,
+              "cohortPotential": 614
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 98,
+              "potentialNew": 123,
+              "stableNewVsPriorStable": 100,
+              "stableOverlap": 356,
+              "stableNovelPer1000LegalStable": 25.356,
+              "cohortStable": 456,
+              "cohortPotential": 506
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 95,
+              "potentialNew": 120,
+              "stableNewVsPriorStable": 97,
+              "stableOverlap": 346,
+              "stableNovelPer1000LegalStable": 24.58,
+              "cohortStable": 443,
+              "cohortPotential": 493
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 504,
+              "potentialNew": 612,
+              "stableNewVsPriorStable": 508,
+              "stableOverlap": 313,
+              "stableNovelPer1000LegalStable": 130.401,
+              "cohortStable": 821,
+              "cohortPotential": 969
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 680,
+              "potentialNew": 849,
+              "stableNewVsPriorStable": 683,
+              "stableOverlap": 78,
+              "stableNovelPer1000LegalStable": 175.938,
+              "cohortStable": 761,
+              "cohortPotential": 949
+            }
+          }
+        }
+      },
+      "81-120": {
+        "rows": 67,
+        "codepoints": 7221,
+        "legal": 4228,
+        "storedLegalMismatchRows": 26,
+        "storedLegalTotal": 4197,
+        "shortMaskedLegal": 23,
+        "longMaskedLegal": 58,
+        "shortStableLegal": 4205,
+        "longStableLegal": 4170,
+        "shortMaskedAll": 23,
+        "longMaskedAll": 58,
+        "shortMaskRows": 18,
+        "longMaskRows": 31,
+        "reviewStatus": {
+          "exact": 36,
+          "partial": 31
+        },
+        "exactOverlap": 0,
+        "normalizedOverlap": 0,
+        "nearOverlap": {
+          "0.5": 0,
+          "0.7": 0,
+          "0.8": 0,
+          "0.9": 0
+        },
+        "short": {
+          "occurrences": {
+            "lengths": {
+              "count": 1316,
+              "mean": 5.15,
+              "median": 4.0,
+              "p90": 9,
+              "max": 19,
+              "bins": {
+                "7-10": 293,
+                "4-6": 471,
+                "2-3": 463,
+                "11+": 72,
+                "1": 17
+              }
+            },
+            "stableLengths": {
+              "count": 1278,
+              "mean": 5.124,
+              "median": 4.0,
+              "p90": 9,
+              "max": 19,
+              "bins": {
+                "7-10": 281,
+                "4-6": 461,
+                "2-3": 450,
+                "11+": 69,
+                "1": 17
+              }
+            },
+            "tokenOccurrences": 1316,
+            "maskedPotentialTokenOccurrences": 38,
+            "tokenKindOccurrences": {
+              "thai": 1262,
+              "numeric": 53,
+              "latin": 1
+            },
+            "stableTokenKindOccurrences": {
+              "thai": 1224,
+              "numeric": 53,
+              "latin": 1
+            },
+            "rowsWithKind": {
+              "thai": 67,
+              "numeric": 38,
+              "latin": 1
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 164,
+              "potentialNew": 169,
+              "stableNewVsPriorStable": 165,
+              "stableOverlap": 522,
+              "stableNovelPer1000LegalStable": 39.001,
+              "cohortStable": 687,
+              "cohortPotential": 701
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 24,
+              "potentialNew": 25,
+              "stableNewVsPriorStable": 24,
+              "stableOverlap": 34,
+              "stableNovelPer1000LegalStable": 5.707,
+              "cohortStable": 58,
+              "cohortPotential": 59
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 24,
+              "potentialNew": 25,
+              "stableNewVsPriorStable": 24,
+              "stableOverlap": 34,
+              "stableNovelPer1000LegalStable": 5.707,
+              "cohortStable": 58,
+              "cohortPotential": 59
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 408,
+              "potentialNew": 424,
+              "stableNewVsPriorStable": 408,
+              "stableOverlap": 381,
+              "stableNovelPer1000LegalStable": 97.027,
+              "cohortStable": 789,
+              "cohortPotential": 827
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 547,
+              "potentialNew": 583,
+              "stableNewVsPriorStable": 550,
+              "stableOverlap": 87,
+              "stableNovelPer1000LegalStable": 130.083,
+              "cohortStable": 637,
+              "cohortPotential": 682
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 103,
+              "potentialNew": 107,
+              "stableNewVsPriorStable": 104,
+              "stableOverlap": 445,
+              "stableNovelPer1000LegalStable": 24.495,
+              "cohortStable": 549,
+              "cohortPotential": 558
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 103,
+              "potentialNew": 107,
+              "stableNewVsPriorStable": 104,
+              "stableOverlap": 440,
+              "stableNovelPer1000LegalStable": 24.495,
+              "cohortStable": 544,
+              "cohortPotential": 553
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 631,
+              "potentialNew": 651,
+              "stableNewVsPriorStable": 631,
+              "stableOverlap": 434,
+              "stableNovelPer1000LegalStable": 150.059,
+              "cohortStable": 1065,
+              "cohortPotential": 1108
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 902,
+              "potentialNew": 952,
+              "stableNewVsPriorStable": 906,
+              "stableOverlap": 110,
+              "stableNovelPer1000LegalStable": 214.507,
+              "cohortStable": 1016,
+              "cohortPotential": 1077
+            }
+          }
+        },
+        "long": {
+          "occurrences": {
+            "lengths": {
+              "count": 1228,
+              "mean": 5.52,
+              "median": 4.0,
+              "p90": 10,
+              "max": 32,
+              "bins": {
+                "7-10": 246,
+                "4-6": 403,
+                "2-3": 448,
+                "11+": 114,
+                "1": 17
+              }
+            },
+            "stableLengths": {
+              "count": 1139,
+              "mean": 5.384,
+              "median": 4,
+              "p90": 10,
+              "max": 32,
+              "bins": {
+                "7-10": 218,
+                "4-6": 384,
+                "2-3": 421,
+                "11+": 99,
+                "1": 17
+              }
+            },
+            "tokenOccurrences": 1228,
+            "maskedPotentialTokenOccurrences": 89,
+            "tokenKindOccurrences": {
+              "thai": 1174,
+              "numeric": 53,
+              "latin": 1
+            },
+            "stableTokenKindOccurrences": {
+              "thai": 1085,
+              "numeric": 53,
+              "latin": 1
+            },
+            "rowsWithKind": {
+              "thai": 67,
+              "numeric": 38,
+              "latin": 1
+            }
+          },
+          "types": {
+            "token": {
+              "stableNewVsAllPriorPotential": 182,
+              "potentialNew": 196,
+              "stableNewVsPriorStable": 183,
+              "stableOverlap": 435,
+              "stableNovelPer1000LegalStable": 43.645,
+              "cohortStable": 618,
+              "cohortPotential": 665
+            },
+            "longToken": {
+              "stableNewVsAllPriorPotential": 56,
+              "potentialNew": 66,
+              "stableNewVsPriorStable": 57,
+              "stableOverlap": 33,
+              "stableNovelPer1000LegalStable": 13.429,
+              "cohortStable": 90,
+              "cohortPotential": 102
+            },
+            "longShape": {
+              "stableNewVsAllPriorPotential": 55,
+              "potentialNew": 65,
+              "stableNewVsPriorStable": 56,
+              "stableOverlap": 34,
+              "stableNovelPer1000LegalStable": 13.189,
+              "cohortStable": 90,
+              "cohortPotential": 102
+            },
+            "pair": {
+              "stableNewVsAllPriorPotential": 341,
+              "potentialNew": 393,
+              "stableNewVsPriorStable": 346,
+              "stableOverlap": 321,
+              "stableNovelPer1000LegalStable": 81.775,
+              "cohortStable": 667,
+              "cohortPotential": 752
+            },
+            "triple": {
+              "stableNewVsAllPriorPotential": 458,
+              "potentialNew": 534,
+              "stableNewVsPriorStable": 462,
+              "stableOverlap": 64,
+              "stableNovelPer1000LegalStable": 109.832,
+              "cohortStable": 526,
+              "cohortPotential": 613
+            },
+            "shape": {
+              "stableNewVsAllPriorPotential": 131,
+              "potentialNew": 142,
+              "stableNewVsPriorStable": 132,
+              "stableOverlap": 366,
+              "stableNovelPer1000LegalStable": 31.415,
+              "cohortStable": 498,
+              "cohortPotential": 539
+            },
+            "thaiShape": {
+              "stableNewVsAllPriorPotential": 131,
+              "potentialNew": 142,
+              "stableNewVsPriorStable": 132,
+              "stableOverlap": 361,
+              "stableNovelPer1000LegalStable": 31.415,
+              "cohortStable": 493,
+              "cohortPotential": 534
+            },
+            "pairAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 558,
+              "potentialNew": 625,
+              "stableNewVsPriorStable": 564,
+              "stableOverlap": 367,
+              "stableNovelPer1000LegalStable": 133.813,
+              "cohortStable": 931,
+              "cohortPotential": 1033
+            },
+            "tripleAcrossWhitespace": {
+              "stableNewVsAllPriorPotential": 781,
+              "potentialNew": 895,
+              "stableNewVsPriorStable": 786,
+              "stableOverlap": 85,
+              "stableNovelPer1000LegalStable": 187.29,
+              "cohortStable": 871,
+              "cohortPotential": 997
+            }
+          }
+        }
+      }
+    }
+  },
+  "crossArm": {
+    "random": {
+      "exact": 0,
+      "normalized": 0,
+      "near": {
+        "0.5": 0,
+        "0.7": 0,
+        "0.8": 0,
+        "0.9": 0
+      }
+    },
+    "active-extra": {
+      "exact": 0,
+      "normalized": 0,
+      "near": {
+        "0.5": 0,
+        "0.7": 0,
+        "0.8": 0,
+        "0.9": 0
+      }
+    }
+  }
+}

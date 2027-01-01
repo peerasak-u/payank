@@ -1,0 +1,33 @@
+{
+  "scope": "All v11 own training rows, all legal positions (including masked diagnostic positions); independent raw feature extractor and static runtime weighted sums, same Float32 output; exact trusted matrix check for 41 columns and 2 labels. No held/official.",
+  "rows": 9513,
+  "legalRawPositions": 295630,
+  "trustedMatrixPositions": 291820,
+  "matrixSha256": "b223fb46d08a42a0a385eee9da240eea3354f2d436c1264d3768173d50c68b06",
+  "models": {
+    "all41-ep8": {
+      "checked": 295630,
+      "exact": 295630,
+      "maxAbs": 0,
+      "features": 41
+    },
+    "dropContext-ep8": {
+      "checked": 295630,
+      "exact": 295630,
+      "maxAbs": 0,
+      "features": 30
+    },
+    "dropPairs-ep8": {
+      "checked": 295630,
+      "exact": 295630,
+      "maxAbs": 0,
+      "features": 31
+    },
+    "dropSingle-ep8": {
+      "checked": 295630,
+      "exact": 295630,
+      "maxAbs": 0,
+      "features": 31
+    }
+  }
+}

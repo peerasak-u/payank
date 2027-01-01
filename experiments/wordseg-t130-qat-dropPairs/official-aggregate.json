@@ -1,0 +1,59 @@
+{
+  "scope": "T130 true QAT with 10 paired literal feature columns removed, single fit-frozen best under 69,034B cap (67,725B); no official/held used in training or selection.",
+  "baseline": {
+    "wordF1": 80.23043665709936,
+    "boundaryF1": 90.45384999499659,
+    "rawBytes": 291709
+  },
+  "arms": {
+    "zeroBase-ep4": {
+      "wordF1": 79.28970784138143,
+      "boundaryF1": 90.06598086609098,
+      "rawBytes": 94854,
+      "sets": {
+        "ws160": {
+          "rows": 160,
+          "wordF1": 81.5959202039898,
+          "boundaryF1": 90.21105527638191,
+          "predictionSha256": "7966be2b41f5a7659a5d2759ac9022aa1871e1cb9abee603942f45a5d6a1142f"
+        },
+        "tud": {
+          "rows": 363,
+          "wordF1": 81.22712450921674,
+          "boundaryF1": 91.85360094451003,
+          "predictionSha256": "b42aacbe0fc821044907d9d5a5c3673ec7a64067bb40821e7b097e0fee260837"
+        },
+        "pud": {
+          "rows": 1000,
+          "wordF1": 78.45741687115874,
+          "boundaryF1": 90.77597291836146,
+          "predictionSha256": "8c321376e6d87ac6542265e9654b4a7b41432469886928cd270592a4b8b501c6"
+        },
+        "orchidndd": {
+          "rows": 1747,
+          "wordF1": 81.35512630014858,
+          "boundaryF1": 90.03493137497593,
+          "predictionSha256": "adb21c8f529ca133569e07295660681e960a3de7475edc1b9e2f8687929be027"
+        },
+        "khm": {
+          "rows": 13731,
+          "wordF1": 73.9766454325665,
+          "boundaryF1": 87.85323083724244,
+          "predictionSha256": "081b3c11e2594ee5559ed23f74737a96c4c92d2546e1f482b95df419cc8864f0"
+        },
+        "vistec": {
+          "rows": 10000,
+          "wordF1": 79.82360563259287,
+          "boundaryF1": 89.81109771967834,
+          "predictionSha256": "60df1e7ed7d2e5971a1ae452bc729d0c824aff8f5a119eca697a8b425e9362b6"
+        },
+        "bestdd": {
+          "rows": 13072,
+          "wordF1": 78.59211593999676,
+          "boundaryF1": 89.92197699148673,
+          "predictionSha256": "37b7f3416fa6adfb89d6c2bed06806d8cb8910ff10969b0776a77fff3d8a6789"
+        }
+      }
+    }
+  }
+}

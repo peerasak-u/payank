@@ -1,0 +1,152 @@
+{
+  "scope": "Predeclared best per arm, best unrestricted fit, and best fit among all checkpoints within 69034 bytes trimmed rANS package. Candidate thresholds selected on same frozen fit only. No held/official.",
+  "control": {
+    "id": "T117-hardS-frozen",
+    "objective": 0.8990586791595938,
+    "fitDeltaPP": null,
+    "rawBytes": 95100,
+    "packedBytes": null,
+    "trimmedBytes": 69034,
+    "threshold": -0.3,
+    "fitsCap": null
+  },
+  "controlFixedThreshold": -0.3,
+  "controlSameGrid": {
+    "threshold": -0.3,
+    "objective": 0.8990586791595938
+  },
+  "best": {
+    "id": "warmBase-ep1",
+    "objective": 0.9015420236128091,
+    "fitDeltaPP": 0.2483344453215297,
+    "rawBytes": 95091,
+    "packedBytes": 73101,
+    "trimmedBytes": 69802,
+    "threshold": -0.6,
+    "fitsCap": false
+  },
+  "bestWithin69034Bytes": {
+    "id": "zeroSparse-ep4",
+    "objective": 0.8997529860578716,
+    "fitDeltaPP": 0.06943068982777634,
+    "rawBytes": 95091,
+    "packedBytes": 67374,
+    "trimmedBytes": 64075,
+    "threshold": -0.6,
+    "fitsCap": true
+  },
+  "bestByArm": {
+    "warmBase": {
+      "id": "warmBase-ep1",
+      "objective": 0.9015420236128091,
+      "fitDeltaPP": 0.2483344453215297,
+      "rawBytes": 95091,
+      "packedBytes": 73101,
+      "trimmedBytes": 69802,
+      "threshold": -0.6,
+      "fitsCap": false
+    },
+    "warmSparse": {
+      "id": "warmSparse-ep1",
+      "objective": 0.9001617496765334,
+      "fitDeltaPP": 0.1103070516939586,
+      "rawBytes": 95090,
+      "packedBytes": 72851,
+      "trimmedBytes": 69552,
+      "threshold": -0.6,
+      "fitsCap": false
+    },
+    "zeroAdaptive": {
+      "id": "zeroAdaptive-ep8",
+      "objective": 0.896163998291474,
+      "fitDeltaPP": -0.28946808681198366,
+      "rawBytes": 95091,
+      "packedBytes": 70010,
+      "trimmedBytes": 66711,
+      "threshold": -0.6,
+      "fitsCap": true
+    },
+    "zeroBase": {
+      "id": "zeroBase-ep1",
+      "objective": 0.8989039818984639,
+      "fitDeltaPP": -0.015469726112993243,
+      "rawBytes": 95091,
+      "packedBytes": 55218,
+      "trimmedBytes": 51919,
+      "threshold": -0.6,
+      "fitsCap": true
+    },
+    "zeroFine": {
+      "id": "zeroFine-ep8",
+      "objective": 0.8983534602244325,
+      "fitDeltaPP": -0.07052189351612892,
+      "rawBytes": 95091,
+      "packedBytes": 85618,
+      "trimmedBytes": 82319,
+      "threshold": -0.6,
+      "fitsCap": false
+    },
+    "zeroSparse": {
+      "id": "zeroSparse-ep4",
+      "objective": 0.8997529860578716,
+      "fitDeltaPP": 0.06943068982777634,
+      "rawBytes": 95091,
+      "packedBytes": 67374,
+      "trimmedBytes": 64075,
+      "threshold": -0.6,
+      "fitsCap": true
+    }
+  },
+  "pareto": [
+    {
+      "id": "warmBase-ep1",
+      "objective": 0.9015420236128091,
+      "fitDeltaPP": 0.2483344453215297,
+      "rawBytes": 95091,
+      "packedBytes": 73101,
+      "trimmedBytes": 69802,
+      "threshold": -0.6,
+      "fitsCap": false
+    },
+    {
+      "id": "warmSparse-ep1",
+      "objective": 0.9001617496765334,
+      "fitDeltaPP": 0.1103070516939586,
+      "rawBytes": 95090,
+      "packedBytes": 72851,
+      "trimmedBytes": 69552,
+      "threshold": -0.6,
+      "fitsCap": false
+    },
+    {
+      "id": "zeroBase-ep1",
+      "objective": 0.8989039818984639,
+      "fitDeltaPP": -0.015469726112993243,
+      "rawBytes": 95091,
+      "packedBytes": 55218,
+      "trimmedBytes": 51919,
+      "threshold": -0.6,
+      "fitsCap": true
+    },
+    {
+      "id": "zeroSparse-ep1",
+      "objective": 0.8933285787555603,
+      "fitDeltaPP": -0.5730100404033545,
+      "rawBytes": 95091,
+      "packedBytes": 51559,
+      "trimmedBytes": 48260,
+      "threshold": -0.3,
+      "fitsCap": true
+    },
+    {
+      "id": "zeroSparse-ep4",
+      "objective": 0.8997529860578716,
+      "fitDeltaPP": 0.06943068982777634,
+      "rawBytes": 95091,
+      "packedBytes": 67374,
+      "trimmedBytes": 64075,
+      "threshold": -0.6,
+      "fitsCap": true
+    }
+  ]
+}

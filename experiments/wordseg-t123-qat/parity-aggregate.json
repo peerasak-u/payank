@@ -1,0 +1,30 @@
+{
+  "scope": "All 24 lossless restored weight SHA verified; raw/final vs trimmed output parity on same frozen fit only for selected per-arm and size winner; no held or official read.",
+  "models": {
+    "warmBase-ep1": {
+      "fitRows": 785,
+      "allExact": true
+    },
+    "warmSparse-ep1": {
+      "fitRows": 785,
+      "allExact": true
+    },
+    "zeroAdaptive-ep8": {
+      "fitRows": 785,
+      "allExact": true
+    },
+    "zeroBase-ep1": {
+      "fitRows": 785,
+      "allExact": true
+    },
+    "zeroFine-ep8": {
+      "fitRows": 785,
+      "allExact": true
+    },
+    "zeroSparse-ep4": {
+      "fitRows": 785,
+      "allExact": true
+    }
+  },
+  "allWeightParity": 24
+}

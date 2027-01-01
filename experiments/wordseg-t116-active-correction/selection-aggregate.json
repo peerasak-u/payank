@@ -1,0 +1,91 @@
+{
+  "scope": "Only legacy cached training rows; frozen T94 and T102 boundaries agree with negative margin <-0.4 on historical positive cut. Suspected extra cuts are sampling signals, not labels. Random sampled first via deterministic hash in identical planned source/length strata (1 per 5 active). Near duplicate >=.80 char5gram Jaccard against v11 and within wave; exact NFC whitespace-normalized dedup. No benchmark/evaluation rows or labels. Blind batch carries only reviewId/text. Biased enrichment, no accuracy or causal label claim.",
+  "rows": 1200,
+  "byArm": {
+    "active-extra": {
+      "rows": 1000,
+      "eligiblePositions": 34354,
+      "strongBothOldExtra": 4801,
+      "bothOldExtra": 5016,
+      "bothOldMissing": 259,
+      "rowsWithStrongExtra": 1000,
+      "source": {
+        "tatoeba": 300,
+        "wiki": 650,
+        "authored-multiregister-v8": 50
+      },
+      "lengthBand": {
+        "0": 500,
+        "2": 250,
+        "1": 250
+      },
+      "strata": {
+        "tatoeba:0": 300,
+        "wiki:2": 250,
+        "wiki:1": 200,
+        "wiki:0": 200,
+        "authored-multiregister-v8:1": 50
+      }
+    },
+    "random": {
+      "rows": 200,
+      "eligiblePositions": 7013,
+      "strongBothOldExtra": 305,
+      "bothOldExtra": 340,
+      "bothOldMissing": 48,
+      "rowsWithStrongExtra": 110,
+      "source": {
+        "tatoeba": 60,
+        "wiki": 130,
+        "authored-multiregister-v8": 10
+      },
+      "lengthBand": {
+        "0": 100,
+        "1": 50,
+        "2": 50
+      },
+      "strata": {
+        "tatoeba:0": 60,
+        "wiki:1": 40,
+        "wiki:0": 40,
+        "wiki:2": 50,
+        "authored-multiregister-v8:1": 10
+      }
+    }
+  },
+  "priorRowIndices": 7195,
+  "nearRejected": 14,
+  "excluded": {
+    "stratum_or_reviewed": 8421,
+    "previous_row": 7195,
+    "format_or_uncached": 3304
+  },
+  "groups": [
+    200,
+    200,
+    200,
+    200,
+    200,
+    200
+  ],
+  "plannedQuotas": {
+    "wiki:0": 200,
+    "wiki:1": 200,
+    "wiki:2": 250,
+    "tatoeba:0": 300,
+    "authored-multiregister-v8:1": 50
+  },
+  "activeDeficits": {},
+  "parity": {
+    "verifiedRows": 1200,
+    "checkedModelPositions": 82734,
+    "maxAbsMarginDifference": 9.5367431640625e-07,
+    "signDifferences": 0
+  },
+  "rawMapSha256": "9b5a04e5f7be1194ceb769934af0aaa4b785ad4699ceb575f2630d40a0e7b18b",
+  "chars": 69033,
+  "frozenModelWeightsSHA256": {
+    "payank-t94-contrast-distill:clean-b18-mix-ep4": "991d103ddac34912824c8dffe7df57f981a1e494bf52b5970abbfc639bb18193",
+    "payank-t102-diverse-distill:clean-b18-mix-ep0": "f23af8caaa9e115ed94d6913c1afc723220ba3d9d4d713c3cc1ed4d033a3891d"
+  }
+}

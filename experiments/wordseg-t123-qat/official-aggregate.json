@@ -1,0 +1,59 @@
+{
+  "scope": "T123 genuine QAT from-zero sparse latent STE, fit-frozen single best under 69,034B cap (64,075B); no official/held used in training or selection.",
+  "baseline": {
+    "wordF1": 80.23043665709936,
+    "boundaryF1": 90.45384999499659,
+    "rawBytes": 291709
+  },
+  "arms": {
+    "zeroSparse-ep4": {
+      "wordF1": 78.89473939457335,
+      "boundaryF1": 89.83299739346363,
+      "rawBytes": 95091,
+      "sets": {
+        "ws160": {
+          "rows": 160,
+          "wordF1": 81.55750075460308,
+          "boundaryF1": 90.0689096068099,
+          "predictionSha256": "5b340f7b0b08e6be4314af1546f7907eb1eb654b7aba7bcb2af517aeb4418303"
+        },
+        "tud": {
+          "rows": 363,
+          "wordF1": 81.02777405071784,
+          "boundaryF1": 91.73553719008264,
+          "predictionSha256": "b33624a2c8bd463b504d0a78d00583b5393f49727645a7f52988667886992525"
+        },
+        "pud": {
+          "rows": 1000,
+          "wordF1": 77.87751031325082,
+          "boundaryF1": 90.49886261439983,
+          "predictionSha256": "4600d8a9128a864e5d9ad23e613ff80aaac33471735be863f95ef93df6e70c0a"
+        },
+        "orchidndd": {
+          "rows": 1747,
+          "wordF1": 81.82107609041707,
+          "boundaryF1": 90.20421716752449,
+          "predictionSha256": "3ad524eee0a6c05c6946cdeb8897550dd022771932c02528794aa318189bcf06"
+        },
+        "khm": {
+          "rows": 13731,
+          "wordF1": 72.686736664926,
+          "boundaryF1": 87.16489238983553,
+          "predictionSha256": "83fe2220c50e4365069c7937c2c7b39776ec0f7fb162b87d193056b6a8a1e4d9"
+        },
+        "vistec": {
+          "rows": 10000,
+          "wordF1": 79.36801477143958,
+          "boundaryF1": 89.56200329347749,
+          "predictionSha256": "211ff87f10cf575e70e05641531df184ae9c5c930bf4c4362560facfa71201fc"
+        },
+        "bestdd": {
+          "rows": 13072,
+          "wordF1": 77.9245631166591,
+          "boundaryF1": 89.5965594921155,
+          "predictionSha256": "ac0b169575d7e4d5389e166af67f73ef66d86672b9330a271cd92b9e404d71de"
+        }
+      }
+    }
+  }
+}

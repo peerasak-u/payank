@@ -1,0 +1,6 @@
+{
+  "scope": "T131 T130 from-zero genuine QAT unchanged, train on T122 corrected v13 hard-S matrix as T129. Two arms zeroBase and zeroSparse identical scale, optimizer, penalty, checkpoints and seed to T130. Only dataset changes relative to T130; only 31 of 41 features are used relative to T129. T124 static dropPairs runtime, skip calls not shared bucket erasure. Both no runtime dictionary added; same abbreviation post-processing. Fit scope exactly T123 including T109. No held/official.",
+  "matrixSHA256": "c154a90d9afd7fe293b4bb008b320442f6a437ee16cf17fcb204d0cfad90e8e5",
+  "positions":324916,"features":31,"removedFeatureColumns":[31,32,33,34,35,36,37,38,39,40],
+  "bits":18,"levels":[-127,-32,0,33],"seed":6101,"epochs":8,"scale":0.01432486979788792,"penalties":[0,0.03],"checkpoints":[1,2,4,8],"thresholdGrid":[-0.6,-0.3,0,0.3,0.6],"maxTrimmedBytes":67725
+}

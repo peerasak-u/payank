@@ -1,0 +1,365 @@
+{
+  "scope": "Exact lossless static four-symbol rANS, disk package only, decode once; after load the original 2-bit array and runtime are unchanged. No lexical dictionary or training.",
+  "models": {
+    "warmBase-ep1": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 42529,
+      "rawPackageBytes": 95091,
+      "packedPackageBytes": 73101,
+      "weightSha256": "393efc981cf954bd251a5848ced7a9eea484fede5d744204f85acab8d44c208e",
+      "source": "payank-t123-qat/final/warmBase-ep1",
+      "symbols": 262144,
+      "frequency": [
+        4,
+        827,
+        2641,
+        624
+      ]
+    },
+    "warmBase-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 44184,
+      "rawPackageBytes": 95091,
+      "packedPackageBytes": 74756,
+      "weightSha256": "2b5d1b5a12d6b26c9458d9576a8bb4e0cbcaac0cdfbe16f4d4b0cd3a529699cd",
+      "source": "payank-t123-qat/final/warmBase-ep2",
+      "symbols": 262144,
+      "frequency": [
+        8,
+        867,
+        2543,
+        678
+      ]
+    },
+    "warmBase-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 47850,
+      "rawPackageBytes": 95090,
+      "packedPackageBytes": 78421,
+      "weightSha256": "4e0da02914bb36f0573a9ed6fceb77b5e8b895ad27fc950faee3700703fe9852",
+      "source": "payank-t123-qat/final/warmBase-ep4",
+      "symbols": 262144,
+      "frequency": [
+        19,
+        956,
+        2293,
+        828
+      ]
+    },
+    "warmBase-ep8": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 51960,
+      "rawPackageBytes": 95090,
+      "packedPackageBytes": 82531,
+      "weightSha256": "2d5633bbb903a9d9fdab2f6cde3906812b320dc9ec7044698054562bb9853904",
+      "source": "payank-t123-qat/final/warmBase-ep8",
+      "symbols": 262144,
+      "frequency": [
+        43,
+        1059,
+        1951,
+        1043
+      ]
+    },
+    "warmSparse-ep1": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 42280,
+      "rawPackageBytes": 95090,
+      "packedPackageBytes": 72851,
+      "weightSha256": "db6be4a5a632727dc5088ac3442512920851cf34c6076a7dca7815544712fbcb",
+      "source": "payank-t123-qat/final/warmSparse-ep1",
+      "symbols": 262144,
+      "frequency": [
+        4,
+        818,
+        2658,
+        616
+      ]
+    },
+    "warmSparse-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 43509,
+      "rawPackageBytes": 95091,
+      "packedPackageBytes": 74081,
+      "weightSha256": "8b473d54c5a18ce6743097f9faa38f1ffa6dcb4a9a3a76d8a7685e6b3b58a229",
+      "source": "payank-t123-qat/final/warmSparse-ep2",
+      "symbols": 262144,
+      "frequency": [
+        8,
+        845,
+        2591,
+        652
+      ]
+    },
+    "warmSparse-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 46725,
+      "rawPackageBytes": 95090,
+      "packedPackageBytes": 77296,
+      "weightSha256": "bae5286ce3c5da0b2605814d9101d40269b0d1adf1518685ce7bd501ee2e573c",
+      "source": "payank-t123-qat/final/warmSparse-ep4",
+      "symbols": 262144,
+      "frequency": [
+        19,
+        912,
+        2394,
+        771
+      ]
+    },
+    "warmSparse-ep8": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 51173,
+      "rawPackageBytes": 95090,
+      "packedPackageBytes": 81744,
+      "weightSha256": "2c5b8907d73d0d51eec9e80399e9c314f11cc7fdcb369c5ad5d4a4b2d8c65063",
+      "source": "payank-t123-qat/final/warmSparse-ep8",
+      "symbols": 262144,
+      "frequency": [
+        46,
+        1002,
+        2070,
+        978
+      ]
+    },
+    "zeroAdaptive-ep1": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 22774,
+      "rawPackageBytes": 95091,
+      "packedPackageBytes": 53346,
+      "weightSha256": "88c56ede8d2bcfbef96a1fb10b1de906ba5020537090fd1862c8f3e94b9c9edd",
+      "source": "payank-t123-qat/final/zeroAdaptive-ep1",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        348,
+        3549,
+        198
+      ]
+    },
+    "zeroAdaptive-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 29778,
+      "rawPackageBytes": 95091,
+      "packedPackageBytes": 60350,
+      "weightSha256": "45759261187a976211260d989c2d62872a8c360cead94af47eb9756a8ecb5312",
+      "source": "payank-t123-qat/final/zeroAdaptive-ep2",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        493,
+        3288,
+        314
+      ]
+    },
+    "zeroAdaptive-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 35514,
+      "rawPackageBytes": 95091,
+      "packedPackageBytes": 66086,
+      "weightSha256": "867320b9489f11740e40dd86fb647f97b6294d791043cdee405236634a22c911",
+      "source": "payank-t123-qat/final/zeroAdaptive-ep4",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        626,
+        3031,
+        438
+      ]
+    },
+    "zeroAdaptive-ep8": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 39438,
+      "rawPackageBytes": 95091,
+      "packedPackageBytes": 70010,
+      "weightSha256": "e50bd70243b5cc8703b8dc7167676ac87bac4353a748998457db0b4f1d389fe6",
+      "source": "payank-t123-qat/final/zeroAdaptive-ep8",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        728,
+        2823,
+        544
+      ]
+    },
+    "zeroBase-ep1": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 24646,
+      "rawPackageBytes": 95091,
+      "packedPackageBytes": 55218,
+      "weightSha256": "10b7d2163b53dc25b527d8cc0b111fe906287b45eecb6b389ee5dc56183233d4",
+      "source": "payank-t123-qat/final/zeroBase-ep1",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        392,
+        3483,
+        220
+      ]
+    },
+    "zeroBase-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 32422,
+      "rawPackageBytes": 95091,
+      "packedPackageBytes": 62994,
+      "weightSha256": "58153b06fd77020887c8261c13af0386ec1fc603f1eb509d10eb44658b40d52f",
+      "source": "payank-t123-qat/final/zeroBase-ep2",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        562,
+        3175,
+        358
+      ]
+    },
+    "zeroBase-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 39530,
+      "rawPackageBytes": 95091,
+      "packedPackageBytes": 70102,
+      "weightSha256": "a3182a7ff188d065dc0329549a0e5bb91d17e6152aea062b7e5a515f271f8d3c",
+      "source": "payank-t123-qat/final/zeroBase-ep4",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        743,
+        2818,
+        533
+      ]
+    },
+    "zeroBase-ep8": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 45181,
+      "rawPackageBytes": 95090,
+      "packedPackageBytes": 75752,
+      "weightSha256": "8dcbe748b42fc722fe6fdc70645f71f3789bd571d42af5aafcb73738b491dcad",
+      "source": "payank-t123-qat/final/zeroBase-ep8",
+      "symbols": 262144,
+      "frequency": [
+        4,
+        918,
+        2451,
+        723
+      ]
+    },
+    "zeroFine-ep1": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 44262,
+      "rawPackageBytes": 95092,
+      "packedPackageBytes": 74835,
+      "weightSha256": "6d203be8d1761b1bd4e815ef5e4af40baf64cd9b24dcb3c8d069d562243febd7",
+      "source": "payank-t123-qat/final/zeroFine-ep1",
+      "symbols": 262144,
+      "frequency": [
+        8,
+        946,
+        2518,
+        624
+      ]
+    },
+    "zeroFine-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 48907,
+      "rawPackageBytes": 95092,
+      "packedPackageBytes": 79480,
+      "weightSha256": "07e5fbdc309b4f09014e7e7e80b1443d4bd9fdd9ff3274caffdd8c6579ee2464",
+      "source": "payank-t123-qat/final/zeroFine-ep2",
+      "symbols": 262144,
+      "frequency": [
+        14,
+        1107,
+        2151,
+        824
+      ]
+    },
+    "zeroFine-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 52440,
+      "rawPackageBytes": 95091,
+      "packedPackageBytes": 83012,
+      "weightSha256": "ecc65f09a599a0dd7079adc5701430d67688142ec51cbe9ff074a9d8fae09dac",
+      "source": "payank-t123-qat/final/zeroFine-ep4",
+      "symbols": 262144,
+      "frequency": [
+        30,
+        1251,
+        1772,
+        1043
+      ]
+    },
+    "zeroFine-ep8": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 55046,
+      "rawPackageBytes": 95091,
+      "packedPackageBytes": 85618,
+      "weightSha256": "654917ffb2d608111b27fadad850dd66848d239515383f20b4b29a3cf877d83d",
+      "source": "payank-t123-qat/final/zeroFine-ep8",
+      "symbols": 262144,
+      "frequency": [
+        69,
+        1348,
+        1426,
+        1253
+      ]
+    },
+    "zeroSparse-ep1": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 20987,
+      "rawPackageBytes": 95091,
+      "packedPackageBytes": 51559,
+      "weightSha256": "15437467af8df7112843e6b63d5d66f20725b0f4e69fdbd81ff5bb230f9e4194",
+      "source": "payank-t123-qat/final/zeroSparse-ep1",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        314,
+        3608,
+        173
+      ]
+    },
+    "zeroSparse-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 28925,
+      "rawPackageBytes": 95088,
+      "packedPackageBytes": 59494,
+      "weightSha256": "d2e922df01d82ec7d7979bf104fca964faba3e781fd20550a38632532da19bcf",
+      "source": "payank-t123-qat/final/zeroSparse-ep2",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        475,
+        3324,
+        296
+      ]
+    },
+    "zeroSparse-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 36802,
+      "rawPackageBytes": 95091,
+      "packedPackageBytes": 67374,
+      "weightSha256": "a409a11581376438b626e9d768ebbfafe06966e4203a599391b14924f6e4d506",
+      "source": "payank-t123-qat/final/zeroSparse-ep4",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        660,
+        2970,
+        464
+      ]
+    },
+    "zeroSparse-ep8": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 43175,
+      "rawPackageBytes": 95091,
+      "packedPackageBytes": 73747,
+      "weightSha256": "7eef7e793c5aa5eb21c566afcdcf675c6b25cc81cfd45bf59b7f2ae1c6fafc4f",
+      "source": "payank-t123-qat/final/zeroSparse-ep8",
+      "symbols": 262144,
+      "frequency": [
+        4,
+        837,
+        2602,
+        653
+      ]
+    }
+  }
+}

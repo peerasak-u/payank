@@ -1,0 +1,141 @@
+{
+  "scope": "Conservative source formatting trim: only leading space/tab, whole-line // comments; preserve line breaks (ASI) and skip possible multiline templates/escaped newlines. No grammar/parameter changes, weights remain lossless.",
+  "models": {
+    "all41-mix-ep0": {
+      "rawPackageBytes": 72333,
+      "trimmedPackageBytes": 69034,
+      "savedBytes": 3299,
+      "source": "payank-t124-feature-ablation/packed/all41-mix-ep0",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "all41-teacher-ep4": {
+      "rawPackageBytes": 82897,
+      "trimmedPackageBytes": 79598,
+      "savedBytes": 3299,
+      "source": "payank-t124-feature-ablation/packed/all41-teacher-ep4",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "dropContext-mix-ep2": {
+      "rawPackageBytes": 79381,
+      "trimmedPackageBytes": 76082,
+      "savedBytes": 3299,
+      "source": "payank-t124-feature-ablation/packed/dropContext-mix-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "dropContext-teacher-ep4": {
+      "rawPackageBytes": 82954,
+      "trimmedPackageBytes": 79655,
+      "savedBytes": 3299,
+      "source": "payank-t124-feature-ablation/packed/dropContext-teacher-ep4",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "dropPairs-mix-ep4": {
+      "rawPackageBytes": 77465,
+      "trimmedPackageBytes": 74166,
+      "savedBytes": 3299,
+      "source": "payank-t124-feature-ablation/packed/dropPairs-mix-ep4",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "dropPairs-teacher-ep2": {
+      "rawPackageBytes": 80678,
+      "trimmedPackageBytes": 77379,
+      "savedBytes": 3299,
+      "source": "payank-t124-feature-ablation/packed/dropPairs-teacher-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "dropSingle-mix-ep1": {
+      "rawPackageBytes": 70532,
+      "trimmedPackageBytes": 67233,
+      "savedBytes": 3299,
+      "source": "payank-t124-feature-ablation/packed/dropSingle-mix-ep1",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "dropSingle-teacher-ep0": {
+      "rawPackageBytes": 59276,
+      "trimmedPackageBytes": 55977,
+      "savedBytes": 3299,
+      "source": "payank-t124-feature-ablation/packed/dropSingle-teacher-ep0",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    }
+  }
+}
