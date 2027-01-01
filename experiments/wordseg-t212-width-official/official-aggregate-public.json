@@ -1,0 +1,51 @@
+{
+  "scope": "Single deliberate official diagnostic after separately predeclared T207 short four-domain width criterion passed: +1.3752pp matched b20 vs b18 mean CI[+.553,+2.225] both seeds positive, every domain positive. Fixed b20 seed6101 (lowest seed fixed by rule and prior historical fit, not chosen on held result), no rarity arm or alternate seed, no threshold/tuning/re-ranking or training on official/held. Experimental 88,607 B exceeds preferred60,219; no production/Pages change regardless of score. Score exact same OpenThai 40,073 and scorer once; report size and result even if negative. This is evaluation only; official benchmark remains evaluation-only forever.",
+  "incumbent": {
+    "wordF1": 79.5136147820046,
+    "boundaryF1": 90.19543341046142,
+    "rawBytes": 42587
+  },
+  "candidate": {
+    "wordF1": 80.59567221283658,
+    "boundaryF1": 90.74719066803921,
+    "rawBytes": 88607,
+    "sets": {
+      "tud": {
+        "rows": 363,
+        "wordF1": 82.15767634854772,
+        "boundaryF1": 92.25039619651348
+      },
+      "pud": {
+        "rows": 1000,
+        "wordF1": 79.80762686871896,
+        "boundaryF1": 91.41359315841034
+      },
+      "ws160": {
+        "rows": 160,
+        "wordF1": 85.04434089884263,
+        "boundaryF1": 92.11852449103003
+      },
+      "vistec": {
+        "rows": 10000,
+        "wordF1": 81.94421052103483,
+        "boundaryF1": 90.9163354426487
+      },
+      "bestdd": {
+        "rows": 13072,
+        "wordF1": 79.04937046153016,
+        "boundaryF1": 90.20459912866671
+      },
+      "orchidndd": {
+        "rows": 1747,
+        "wordF1": 82.94984076433121,
+        "boundaryF1": 90.83660926858978
+      },
+      "khm": {
+        "rows": 13731,
+        "wordF1": 73.21663962685054,
+        "boundaryF1": 87.49027699041542
+      }
+    }
+  },
+  "deltaWordPP": 1.0820574308319806
+}

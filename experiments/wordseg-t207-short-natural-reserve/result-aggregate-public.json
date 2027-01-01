@@ -1,0 +1,240 @@
+{
+  "scope": "Prospective independent short natural ThaiTrees excerpts, four balanced domains, disjoint full prior doc pools. Width comparison T197 b20 vs b18 paired seeds primary as before; T206 rare20 vs T197 b20 paired fixed seeds independently predeclared second comparison, both reported. T131 reference only. Macro Word F1 over domains, stratified document bootstrap 1000. Each paired mean require >=.3 pp, CI lower positive, both seeds positive, no domain mean loss >1 pp. Each candidate <=100KB experimental (production cap unchanged, no promotion or official automatic). Fresh raw short-text scope, not general longer docs. Need >=20 strict per domain, D/E if needed all nonstrict unchanged and stable original consensus, no predictions if gate insufficient. Do not add/remove candidates, rerank, train/tune or promote using results. Evaluation only, AI consensus not human gold.",
+  "originalStrictRows": 90,
+  "adjudicatedRows": 81,
+  "combinedRows": 171,
+  "partialRows": 143,
+  "counts": {
+    "spoken": 45,
+    "wikipedia": 43,
+    "social_media": 49,
+    "news": 34
+  },
+  "metrics": {
+    "T131": {
+      "micro": 0.8705882352941177,
+      "macro": 0.8627493000629755,
+      "domains": {
+        "spoken": 0.9166666666666666,
+        "wikipedia": 0.8359659781287971,
+        "social_media": 0.9017543859649123,
+        "news": 0.7966101694915254
+      }
+    },
+    "b18-6101": {
+      "micro": 0.8644769528015457,
+      "macro": 0.8547691811902025,
+      "domains": {
+        "spoken": 0.9150460593654043,
+        "wikipedia": 0.8353808353808354,
+        "social_media": 0.9014084507042254,
+        "news": 0.7672413793103449
+      }
+    },
+    "b20-6101": {
+      "micro": 0.8813838550247117,
+      "macro": 0.8713669807567406,
+      "domains": {
+        "spoken": 0.9410569105691057,
+        "wikipedia": 0.8508557457212714,
+        "social_media": 0.9141856392294221,
+        "news": 0.7793696275071633
+      }
+    },
+    "rare20-6101": {
+      "micro": 0.8753096614368291,
+      "macro": 0.866686855089529,
+      "domains": {
+        "spoken": 0.9285714285714286,
+        "wikipedia": 0.8581907090464548,
+        "social_media": 0.9006156552330695,
+        "news": 0.7793696275071633
+      }
+    },
+    "b18-7103": {
+      "micro": 0.8691099476439791,
+      "macro": 0.8593987671677399,
+      "domains": {
+        "spoken": 0.9398572884811417,
+        "wikipedia": 0.8337408312958435,
+        "social_media": 0.8929824561403509,
+        "news": 0.7710144927536232
+      }
+    },
+    "b20-7103": {
+      "micro": 0.8790544255085212,
+      "macro": 0.8703050172895294,
+      "domains": {
+        "spoken": 0.9379450661241099,
+        "wikipedia": 0.843520782396088,
+        "social_media": 0.9060579455662863,
+        "news": 0.7936962750716332
+      }
+    },
+    "rare20-7103": {
+      "micro": 0.8744160483649355,
+      "macro": 0.8657184809661265,
+      "domains": {
+        "spoken": 0.9338758901322483,
+        "wikipedia": 0.8365853658536585,
+        "social_media": 0.9015817223198594,
+        "news": 0.7908309455587392
+      }
+    }
+  },
+  "originalStrictMetrics": {
+    "T131": {
+      "micro": 0.8908803373748023,
+      "macro": 0.8830352284995862,
+      "domains": {
+        "spoken": 0.9393939393939394,
+        "wikipedia": 0.8821548821548821,
+        "social_media": 0.9143835616438356,
+        "news": 0.7962085308056872
+      }
+    },
+    "b18-6101": {
+      "micro": 0.8783855549654807,
+      "macro": 0.8706161691617622,
+      "domains": {
+        "spoken": 0.9220338983050848,
+        "wikipedia": 0.8813559322033898,
+        "social_media": 0.910958904109589,
+        "news": 0.7681159420289855
+      }
+    },
+    "b20-6101": {
+      "micro": 0.8960422163588391,
+      "macro": 0.8847716403552617,
+      "domains": {
+        "spoken": 0.9546218487394958,
+        "wikipedia": 0.87248322147651,
+        "social_media": 0.9283276450511946,
+        "news": 0.7836538461538461
+      }
+    },
+    "rare20-6101": {
+      "micro": 0.891005291005291,
+      "macro": 0.8826297992492435,
+      "domains": {
+        "spoken": 0.9391891891891891,
+        "wikipedia": 0.8821548821548821,
+        "social_media": 0.9178082191780822,
+        "news": 0.7913669064748201
+      }
+    },
+    "b18-7103": {
+      "micro": 0.8842887473460722,
+      "macro": 0.8726535078085906,
+      "domains": {
+        "spoken": 0.9578414839797639,
+        "wikipedia": 0.8610169491525423,
+        "social_media": 0.9010238907849829,
+        "news": 0.7707317073170732
+      }
+    },
+    "b20-7103": {
+      "micro": 0.8965153115100317,
+      "macro": 0.8845076398557943,
+      "domains": {
+        "spoken": 0.959731543624161,
+        "wikipedia": 0.8619528619528619,
+        "social_media": 0.9230769230769231,
+        "news": 0.7932692307692307
+      }
+    },
+    "rare20-7103": {
+      "micro": 0.8932346723044398,
+      "macro": 0.8832639052296931,
+      "domains": {
+        "spoken": 0.9494949494949495,
+        "wikipedia": 0.87248322147651,
+        "social_media": 0.9178082191780822,
+        "news": 0.7932692307692307
+      }
+    }
+  },
+  "stable": {
+    "T131": {
+      "rows": 314,
+      "eligible": 7761,
+      "masked": 235,
+      "boundaryF1": 0.9557559236737262
+    },
+    "b18-6101": {
+      "rows": 314,
+      "eligible": 7761,
+      "masked": 235,
+      "boundaryF1": 0.9541323187486789
+    },
+    "b20-6101": {
+      "rows": 314,
+      "eligible": 7761,
+      "masked": 235,
+      "boundaryF1": 0.9610444304064013
+    },
+    "rare20-6101": {
+      "rows": 314,
+      "eligible": 7761,
+      "masked": 235,
+      "boundaryF1": 0.9592224804563702
+    },
+    "b18-7103": {
+      "rows": 314,
+      "eligible": 7761,
+      "masked": 235,
+      "boundaryF1": 0.9564850021123785
+    },
+    "b20-7103": {
+      "rows": 314,
+      "eligible": 7761,
+      "masked": 235,
+      "boundaryF1": 0.9613842582823381
+    },
+    "rare20-7103": {
+      "rows": 314,
+      "eligible": 7761,
+      "masked": 235,
+      "boundaryF1": 0.9587824984147115
+    }
+  },
+  "comparison": {
+    "width": {
+      "meanDeltaPP": 1.3752024844163768,
+      "bootstrap95PP": [
+        0.5529681690373489,
+        2.224627307132887
+      ],
+      "seedDeltaPP": {
+        "6101": 1.6597799566538063,
+        "7103": 1.0906250121789474
+      },
+      "domainMeanDeltaPP": {
+        "spoken": 1.204931442333479,
+        "wikipedia": 1.2627430720340227,
+        "social_media": 1.2926338975566054,
+        "news": 1.7405015257414225
+      },
+      "eligibleShortTransfer": true
+    },
+    "rarity": {
+      "meanDeltaPP": -0.46333309953072166,
+      "bootstrap95PP": [
+        -0.9793973808769285,
+        0.026544082156149118
+      ],
+      "seedDeltaPP": {
+        "6101": -0.4680125667211543,
+        "7103": -0.458653632340289
+      },
+      "domainMeanDeltaPP": {
+        "spoken": -0.8277328994769351,
+        "wikipedia": 0.019977339137694505,
+        "social_media": -0.9023103621389694,
+        "news": -0.14326647564469885
+      },
+      "eligibleShortTransfer": false
+    }
+  },
+  "officialPromotionAllowed": false
+}

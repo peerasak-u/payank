@@ -1,0 +1,39 @@
+{
+  "nonstrict": 310,
+  "deHighExact": 87,
+  "insufficientOriginal": 0,
+  "conflictOriginalStable": 6,
+  "accepted": 81,
+  "bySource": {
+    "spoken": {
+      "nonstrict": 73,
+      "deHighExact": 19,
+      "accepted": 18
+    },
+    "news": {
+      "nonstrict": 79,
+      "deHighExact": 16,
+      "accepted": 13
+    },
+    "wikipedia": {
+      "nonstrict": 84,
+      "deHighExact": 29,
+      "accepted": 27
+    },
+    "social_media": {
+      "nonstrict": 74,
+      "deHighExact": 23,
+      "accepted": 23
+    }
+  },
+  "strictRows": 90,
+  "combinedRows": 171,
+  "combinedBySource": {
+    "spoken": 45,
+    "wikipedia": 43,
+    "social_media": 49,
+    "news": 34
+  },
+  "eligibleMinDomain": true,
+  "scope": "T207 primary strict coverage wiki16<20. Before any model predictions D/E review ALL 310 nonstrict raw rows; neither reviewer previously annotated item. Exact both high S/L full agreement, structural validity, at least 2 valid original reviewers, preserve every stable unmasked original unanimous cut with >=2 observations. Combined primary needs>=20 every domain, if not eligible leave unopened. Short-text scope, AI consensus not human gold, eval-only no training/reranking."
+}
