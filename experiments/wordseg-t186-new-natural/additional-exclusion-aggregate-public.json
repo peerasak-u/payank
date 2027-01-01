@@ -1,0 +1,13 @@
+{
+  "scope": "Training candidate raw-only overlap exclusion against ALL permanent T187 source lines; no label/model access.",
+  "T186Rows": 102,
+  "T187Rows": 9932,
+  "pairsCompared": 1013064,
+  "literalExactPairs": 0,
+  "normalizedExactPairs": 0,
+  "containmentPairs": 0,
+  "jaccardPairs": 0,
+  "nearContainmentPairs": 0,
+  "excludedT186Rows": 0,
+  "remainingT186Rows": 102
+}

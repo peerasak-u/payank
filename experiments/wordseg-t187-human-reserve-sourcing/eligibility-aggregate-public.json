@@ -1,0 +1,41 @@
+{
+  "scope": "Wongnai human judge search-query segmentation: longest food word criterion, specialized restaurant-search diagnostic only, not ordinary S/L or general word benchmark. Entire source permanently eval-only. No raw/gold publication; no model predictions, label boundary counts, or segmentation used for selection. Query IDs, no document metadata provided. Exact normalized and near query-family exclusion implemented; no claims about semantic paraphrases.",
+  "sourceURL": "https://github.com/wongnai/wongnai-corpus/blob/113ad2962374fa3274eeed7e4aa74540472e3bd5/search/labeled_queries_by_judges.txt",
+  "sourceRows": 9932,
+  "eligibleRaw": 7509,
+  "keptRows": 7410,
+  "exclusions": {
+    "raw-format-or-short": 2423,
+    "v13": 9,
+    "historic": 2,
+    "current": 2,
+    "entire-historical-legacy-train": 23,
+    "all-wisesight1000-raw": 1,
+    "official-raw": 13,
+    "within-near": 49
+  },
+  "references": {
+    "v13": 10698,
+    "historic": 10991,
+    "current": 2600,
+    "historic-dev": 339,
+    "entire-historical-legacy-train": 36799,
+    "reserve-T143": 800,
+    "reserve-T144": 360,
+    "reserve-T155": 80,
+    "reserve-T159": 824,
+    "reserve-T164": 241,
+    "reserve-T172": 600,
+    "reserve-T177": 600,
+    "reserve-T178": 234,
+    "all-wisesight1000-raw": 993,
+    "official-raw": 40073,
+    "T186-available-raw": 204
+  },
+  "historicalSelectedIndexVerified": 9195,
+  "rawLengthBands": {
+    "20+": 1319,
+    "10–19": 4672,
+    "5–9": 1419
+  }
+}

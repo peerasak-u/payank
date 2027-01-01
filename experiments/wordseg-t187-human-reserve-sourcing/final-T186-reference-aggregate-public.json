@@ -1,0 +1,14 @@
+{
+  "scope": "Raw-only direct comparison of immutable frozen sample to finalized T186 selected training raw map; no label opening/model access. Full source remains held, all source lines registered as exclusion reference.",
+  "T186FinalRows": 102,
+  "frozenRows": 500,
+  "pairsCompared": 51000,
+  "literalExactPairs": 0,
+  "normalizedExactPairs": 0,
+  "nearNonExactPairs": 0,
+  "overlapQueryRows": 0,
+  "retainedFrozenRows": 500,
+  "fullRawRegistryRows": 9932,
+  "uniqueLiteralSurfaces": 9932,
+  "uniqueNormalizedSurfaces": 9928
+}

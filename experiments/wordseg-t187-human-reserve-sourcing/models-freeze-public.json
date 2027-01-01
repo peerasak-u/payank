@@ -1,0 +1,49 @@
+{
+  "scope": "One-shot specialized Wongnai human-judged longest-food-word search queries. Not general WordSeg; no candidate promotion, T185/T188 excluded, irreversible evaluation-only. Fixed 500 raw-length proportional frozen queries unless exact raw overlap with finalized T186 requires pre-gold quarantine. Report query micro non-whitespace-span Word F1 primary, boundary F1 on adjacent non-whitespace characters, exact non-whitespace span match, paired query bootstrap 1000, independent contrasts T184 vs T131/T171/T176. No training/tuning or official evaluation trigger. Mixed original source labels may combine food words differently than standard S/L, not a general capability claim.",
+  "models": {
+    "T131": {
+      "bytes": 42587,
+      "files": {
+        "abbr-model.br": "287af005ba5e3272d580c3c475458ab473756e8f23c1185202191a1df89b6e07",
+        "node-loader.mjs": "f493034a9ffb5a433166128e0f1aa21782ba533569b0b72cc60004efef3fa14c",
+        "result.json": "bf453841583e264c93eba3c408cffb6973e7f75dc36191e5af8a3dab77cfc6ff",
+        "runtime.br": "f936a51c093724a84c8bf0c505463ebefdb217113972dfb2943dbea004f24ab4",
+        "runtime.mjs": "dab5403a26aecfcf7642e6bc1d3deefd9e7f776142be74cc1a1adca718cfe755",
+        "weights.rans": "04f7d7007c3094eb9890b5dfe95f3399067dfa17c8e9fe6390721ea1e5230714"
+      }
+    },
+    "T171": {
+      "bytes": 36777,
+      "files": {
+        "abbr-model.br": "287af005ba5e3272d580c3c475458ab473756e8f23c1185202191a1df89b6e07",
+        "node-loader.mjs": "f493034a9ffb5a433166128e0f1aa21782ba533569b0b72cc60004efef3fa14c",
+        "result.json": "f797b6d03d695cfbe6a0c1ed5b30d9aa672ba79543173ddfe23d248a8b35e130",
+        "runtime.br": "f936a51c093724a84c8bf0c505463ebefdb217113972dfb2943dbea004f24ab4",
+        "runtime.mjs": "dab5403a26aecfcf7642e6bc1d3deefd9e7f776142be74cc1a1adca718cfe755",
+        "weights.rans": "4164631eb47acf53beab37711f0b60f8354bd66d2b69d7150d737ab493bdbef3"
+      }
+    },
+    "T176": {
+      "bytes": 53844,
+      "files": {
+        "abbr-model.br": "287af005ba5e3272d580c3c475458ab473756e8f23c1185202191a1df89b6e07",
+        "node-loader.mjs": "f493034a9ffb5a433166128e0f1aa21782ba533569b0b72cc60004efef3fa14c",
+        "result.json": "a530e96898808f612034da2212fb0cddec1f871492a1a11f633f1f3173816949",
+        "runtime.br": "acfbb7fd1b83dbff0eca9c67efe167d150a1a3362f5986e7c037528260ddbacb",
+        "runtime.mjs": "dab5403a26aecfcf7642e6bc1d3deefd9e7f776142be74cc1a1adca718cfe755",
+        "weights.rans": "80aaec304487063427e62306912fb37b6dc485b08b950947cd1f600fb70319d6"
+      }
+    },
+    "T184": {
+      "bytes": 52127,
+      "files": {
+        "abbr-model.br": "287af005ba5e3272d580c3c475458ab473756e8f23c1185202191a1df89b6e07",
+        "node-loader.mjs": "f493034a9ffb5a433166128e0f1aa21782ba533569b0b72cc60004efef3fa14c",
+        "result.json": "8045936d8c01fead3281aa555a7e762d21edcdf009f58301be1513395b92f5af",
+        "runtime.br": "acfbb7fd1b83dbff0eca9c67efe167d150a1a3362f5986e7c037528260ddbacb",
+        "runtime.mjs": "dab5403a26aecfcf7642e6bc1d3deefd9e7f776142be74cc1a1adca718cfe755",
+        "weights.rans": "2d4a3d76f71e5aef08a0fbcb0da8ac92f70f693880873c3f58e2ca80e3ac4534"
+      }
+    }
+  }
+}

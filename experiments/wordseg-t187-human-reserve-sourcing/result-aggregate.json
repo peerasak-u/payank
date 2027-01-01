@@ -1,0 +1,53 @@
+{
+  "scope": "One-shot specialized Wongnai human-judged longest-food-word search queries. Not general WordSeg; no candidate promotion, T185/T188 excluded, irreversible evaluation-only. Fixed 500 raw-length proportional frozen queries unless exact raw overlap with finalized T186 requires pre-gold quarantine. Report query micro non-whitespace-span Word F1 primary, boundary F1 on adjacent non-whitespace characters, exact non-whitespace span match, paired query bootstrap 1000, independent contrasts T184 vs T131/T171/T176. No training/tuning or official evaluation trigger. Mixed original source labels may combine food words differently than standard S/L, not a general capability claim.",
+  "metrics": {
+    "T131": {
+      "wordF1": 0.5429899302865996,
+      "boundaryF1": 0.5753176043557169,
+      "exactQuery": 0.38,
+      "rows": 500
+    },
+    "T171": {
+      "wordF1": 0.5168363351605325,
+      "boundaryF1": 0.5456238361266295,
+      "exactQuery": 0.376,
+      "rows": 500
+    },
+    "T176": {
+      "wordF1": 0.5453106450336367,
+      "boundaryF1": 0.5673352435530086,
+      "exactQuery": 0.402,
+      "rows": 500
+    },
+    "T184": {
+      "wordF1": 0.5458898643256185,
+      "boundaryF1": 0.5653021442495126,
+      "exactQuery": 0.412,
+      "rows": 500
+    }
+  },
+  "comparison": {
+    "T131": {
+      "deltaPP": 0.2899934039018892,
+      "bootstrap95PP": [
+        -2.2205257955362323,
+        2.7792997025908317
+      ]
+    },
+    "T171": {
+      "deltaPP": 2.9053529165085967,
+      "bootstrap95PP": [
+        0.9015545394313818,
+        5.052384070480387
+      ]
+    },
+    "T176": {
+      "deltaPP": 0.05792192919817918,
+      "bootstrap95PP": [
+        -1.4804251426057458,
+        1.586547425209739
+      ]
+    }
+  },
+  "rows": 500
+}

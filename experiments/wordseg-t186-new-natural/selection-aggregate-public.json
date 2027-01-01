@@ -1,0 +1,62 @@
+{
+  "scope": "Raw-only train candidates, no training, labels, held predictions or performance-informed selection. Registry and official text fields used only as exclusion references. Contiguous unmodified plain source substrings, no generated texts.",
+  "source": {
+    "repository": "https://github.com/reactjs/th.reactjs.org",
+    "revision": "fb1bfee2b2333e06a9fb4f2de92ee590f462eeef",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "primaryDocumentation": "https://legacy.reactjs.org/languages"
+  },
+  "referenceCounts": {
+    "legacy-train-all": 36799,
+    "legacy-dev-raw": 339,
+    "v13-train": 10698,
+    "historic-final": 5136,
+    "historic-reviewed-raw": 3725,
+    "historic-raw-map": 2130,
+    "recent-raw": 2600,
+    "recent-train": 1985,
+    "reserve-T143": 800,
+    "reserve-T144": 360,
+    "reserve-T155": 80,
+    "reserve-T159": 824,
+    "reserve-T164": 241,
+    "reserve-T172": 600,
+    "reserve-T177": 600,
+    "reserve-T178": 234,
+    "official-raw": 40073
+  },
+  "candidateRows": 195,
+  "sourceDocuments": 14,
+  "exclusions": {
+    "legacy-train-all": 3,
+    "official-raw": 2
+  },
+  "rows": 102,
+  "documentCount": 14,
+  "maxPerDocument": 10,
+  "byDocument": {
+    "content/tutorial/tutorial.md": 10,
+    "content/docs/forms.md": 10,
+    "content/docs/hello-world.md": 6,
+    "content/home/marketing/declarative.md": 3,
+    "content/docs/lists-and-keys.md": 10,
+    "content/docs/conditional-rendering.md": 6,
+    "content/docs/introducing-jsx.md": 10,
+    "content/docs/handling-events.md": 4,
+    "content/docs/lifting-state-up.md": 10,
+    "content/home/marketing/learn-once-write-anywhere.md": 1,
+    "content/docs/rendering-elements.md": 10,
+    "content/docs/state-and-lifecycle.md": 10,
+    "content/home/marketing/component-based.md": 2,
+    "content/docs/components-and-props.md": 10
+  },
+  "latinRows": 78,
+  "digitRows": 6,
+  "batchSizes": [
+    26,
+    26,
+    25,
+    25
+  ]
+}

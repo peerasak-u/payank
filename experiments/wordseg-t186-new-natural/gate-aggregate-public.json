@@ -1,0 +1,116 @@
+{
+  "raw": 102,
+  "additionalExclusion": 0,
+  "invalid": 4,
+  "unlocalizedUncertainty": 0,
+  "localizedUncertainty": 7,
+  "nonThaiDisagree": 0,
+  "tooMuchMask": 1,
+  "accepted": 97,
+  "strict": 33,
+  "partial": 64,
+  "legal": 5568,
+  "masked": 143,
+  "trusted": 5425,
+  "bySourceBand": {
+    "content/docs/rendering-elements.md": {
+      "raw": 10,
+      "accepted": 10,
+      "legal": 639,
+      "masked": 7,
+      "trusted": 632
+    },
+    "content/docs/lists-and-keys.md": {
+      "raw": 10,
+      "accepted": 10,
+      "legal": 516,
+      "masked": 8,
+      "trusted": 508
+    },
+    "content/tutorial/tutorial.md": {
+      "raw": 10,
+      "accepted": 10,
+      "legal": 678,
+      "masked": 17,
+      "trusted": 661
+    },
+    "content/docs/state-and-lifecycle.md": {
+      "raw": 10,
+      "accepted": 9,
+      "legal": 532,
+      "masked": 18,
+      "trusted": 514
+    },
+    "content/docs/forms.md": {
+      "raw": 10,
+      "accepted": 10,
+      "legal": 678,
+      "masked": 20,
+      "trusted": 658
+    },
+    "content/docs/components-and-props.md": {
+      "raw": 10,
+      "accepted": 10,
+      "legal": 539,
+      "masked": 9,
+      "trusted": 530
+    },
+    "content/docs/hello-world.md": {
+      "raw": 6,
+      "accepted": 6,
+      "legal": 365,
+      "masked": 9,
+      "trusted": 356
+    },
+    "content/docs/conditional-rendering.md": {
+      "raw": 6,
+      "accepted": 4,
+      "legal": 186,
+      "masked": 5,
+      "trusted": 181
+    },
+    "content/docs/handling-events.md": {
+      "raw": 4,
+      "accepted": 4,
+      "legal": 118,
+      "masked": 4,
+      "trusted": 114
+    },
+    "content/docs/lifting-state-up.md": {
+      "raw": 10,
+      "accepted": 10,
+      "legal": 532,
+      "masked": 18,
+      "trusted": 514
+    },
+    "content/home/marketing/learn-once-write-anywhere.md": {
+      "raw": 1,
+      "accepted": 1,
+      "legal": 79,
+      "masked": 1,
+      "trusted": 78
+    },
+    "content/home/marketing/component-based.md": {
+      "raw": 2,
+      "accepted": 1,
+      "legal": 94,
+      "masked": 1,
+      "trusted": 93
+    },
+    "content/docs/introducing-jsx.md": {
+      "raw": 10,
+      "accepted": 10,
+      "legal": 515,
+      "masked": 25,
+      "trusted": 490
+    },
+    "content/home/marketing/declarative.md": {
+      "raw": 3,
+      "accepted": 2,
+      "legal": 97,
+      "masked": 1,
+      "trusted": 96
+    }
+  },
+  "scope": "Three independent blind NECTEC-inspired reviews. Only jointly trusted legal EGC positions train; uncertainty and disagreements mask, invalid/unlocalized/non-Thai or >10% masked rows quarantined. No inherited labels, no reserve/official training. AI consensus is not human gold."
+}
