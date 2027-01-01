@@ -1,0 +1,33 @@
+{
+  "targetHashes": {
+    "0.2": "e75fb6a0abb255ce078694ca8b7d9f260e9faa2479bd409279ee93733110114b",
+    "0.4": "bc5ed148f93f43a24b7284971f7437cf8d0d5dfb47a63df955d51eb044b7aaa8",
+    "0.6": "a3393369409b295bada0a1a4759bedf08d0fd0a3b753aa60f2d3d4b1768bb5b4"
+  },
+  "positions": 375138,
+  "prefixPositions": 357594,
+  "folds": [
+    {
+      "fold": 0,
+      "scorePositions": 118476,
+      "trainPositions": 239118,
+      "weightSHA256": "9049cdd9dfaff7de40b9bc9ef0f0731b542aac3180b783f0b2bd3ecd86e6c866",
+      "trainMatrixSHA256": "0ef293989d2b439857ceecb62946551b5e4c38a313bd1b6f915b9a0b2c812611"
+    },
+    {
+      "fold": 1,
+      "scorePositions": 120902,
+      "trainPositions": 236692,
+      "weightSHA256": "f11c7a64d1b1e3e18ead195a65e418c72129cfe2d86e605c90f8a680b73666cd",
+      "trainMatrixSHA256": "4ac13f1ff2ae9d1154b87cb0acc67b6d155d21527a6ecd81467332a54055d8f3"
+    },
+    {
+      "fold": 2,
+      "scorePositions": 118216,
+      "trainPositions": 239378,
+      "weightSHA256": "1e5b9c67c635dc42c369b5a047b840ab672bba172731cf6225f8e09fca8c5e99",
+      "trainMatrixSHA256": "4c077ca55a2b76dab8f02b08b67ce40d1bd9075f3a23762b79211d5b9b89b2dd"
+    }
+  ],
+  "teacherAgreement": 0.975170165047512
+}

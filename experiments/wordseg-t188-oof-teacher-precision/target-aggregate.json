@@ -1,0 +1,29 @@
+{
+  "positions": 375138,
+  "oldPrefixPositions": 357594,
+  "folds": [
+    {
+      "fold": 0,
+      "scorePositions": 118476,
+      "trainPositions": 239118,
+      "weightSHA256": "a9c3cd5e11ab546fefc85ad8fca11a42065e805688bfe35e29ca390751b445f9",
+      "trainMatrixSHA256": "0ef293989d2b439857ceecb62946551b5e4c38a313bd1b6f915b9a0b2c812611"
+    },
+    {
+      "fold": 1,
+      "scorePositions": 120902,
+      "trainPositions": 236692,
+      "weightSHA256": "608f91271cb13d453ad586edfbadad015090ee4283b42259668903f58f0d952d",
+      "trainMatrixSHA256": "4ac13f1ff2ae9d1154b87cb0acc67b6d155d21527a6ecd81467332a54055d8f3"
+    },
+    {
+      "fold": 2,
+      "scorePositions": 118216,
+      "trainPositions": 239378,
+      "weightSHA256": "63a6c0f2e6fe683b80af3fcfa560fc926a030f551173d19360261fe97e718b56",
+      "trainMatrixSHA256": "4c077ca55a2b76dab8f02b08b67ce40d1bd9075f3a23762b79211d5b9b89b2dd"
+    }
+  ],
+  "teacherAgreement": 0.9767529656537861,
+  "targetSHA256": "1f1e4550f4acf2e9496a9775ff79adf197aa78158226033a5adde6aba0d1182d"
+}

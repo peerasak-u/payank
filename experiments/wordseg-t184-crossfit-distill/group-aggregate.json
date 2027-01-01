@@ -1,0 +1,24 @@
+{
+  "rows": 11603,
+  "sourceRows": [
+    10698,
+    905
+  ],
+  "familyKeys": 1964,
+  "familyUnions": 1211,
+  "exactUnions": 1,
+  "nearPairs": 44,
+  "nearUnions": 42,
+  "groups": 10349,
+  "largestGroup": 4,
+  "foldRows": {
+    "0": 3857,
+    "2": 3843,
+    "1": 3903
+  },
+  "foldGroups": {
+    "0": 3429,
+    "2": 3434,
+    "1": 3486
+  }
+}

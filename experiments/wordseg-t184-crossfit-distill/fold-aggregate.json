@@ -1,0 +1,21 @@
+{
+  "matrixSHA256": "b88551e1546fff3956e0ce5f3811135c2c546baeb0cb23a5fffc29f18148d497",
+  "foldSHA256": "2b6d0c1e91e985259cf767d5afaddb47ab7db90205a813b03c8f538094304643",
+  "exactMatchedPositions": 357594,
+  "counts": [
+    118476,
+    120902,
+    118216
+  ],
+  "trainCounts": [
+    239118,
+    236692,
+    239378
+  ],
+  "teacherUpdates": [
+    478236,
+    473384,
+    478756
+  ],
+  "studentUpdates": 1500552
+}
