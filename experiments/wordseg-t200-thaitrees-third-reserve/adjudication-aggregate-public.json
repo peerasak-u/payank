@@ -1,0 +1,17 @@
+{
+  "nonstrict": 438,
+  "deHighExact": 68,
+  "insufficientOriginal": 0,
+  "conflictOriginalStable": 6,
+  "accepted": 62,
+  "strictRows": 42,
+  "combinedRows": 104,
+  "combinedBySource": {
+    "social_media": 50,
+    "spoken": 23,
+    "news": 11,
+    "wikipedia": 20
+  },
+  "eligibleMinDomain": false,
+  "scope": "T200 original strict coverage is insufficient. Before any model predictions, independent D/E review all 438 nonstrict raw rows; neither reviewer previously annotated row, no prior labels/model/disagreement info. Exact both high S/L full token agreement and structural validity; at least 2 valid original reviewers; preserve all stable original unmasked unanimous cuts with >=2 votes. Combined primary requires >=20 rows every 4 domains; if not met leave all predictions unopened. Original strict separately if eligible; partial stable diagnostics only. Eval-only forever, no training/tuning."
+}

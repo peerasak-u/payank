@@ -1,0 +1,121 @@
+{
+  "scope": "T199 prospective document-disjoint but source-matched Taskmaster held dialogue diagnostic, translated simulated conversations, not general/native chat. Primary paired mean of both fixed T196 novel-vs-repeat seeds; >=.5 pp Word F1 mean, positive cluster bootstrap lower CI over source dialogs and both seeds positive; no domain deficit >1pp for mean. T184 both seed controls, T131/T171 merely reference. Need >=60 strict all-three S/L agreed, at least six scenario domains >=5 and at least 45 dialogs; otherwise D/E independent all nonstrict as previous before predictions with original stable boundaries preserved; same gate. No training/tuning/promotion/official evaluation triggered by this source-matched diagnostic, no reranking; T199 retire. AI consensus not human gold.",
+  "originalStrictRows": 102,
+  "adjudicatedRows": 0,
+  "combinedRows": 102,
+  "partialRows": 66,
+  "domainCounts": {
+    "coffee": 18,
+    "movie": 20,
+    "uber": 15,
+    "pizza": 17,
+    "restaurant": 12,
+    "auto": 20
+  },
+  "familyCount": 102,
+  "metrics": {
+    "T131": {
+      "wordF1": 0.9636963696369637,
+      "originalStrictWordF1": 0.9636963696369637
+    },
+    "T171": {
+      "wordF1": 0.970754716981132,
+      "originalStrictWordF1": 0.970754716981132
+    },
+    "crossfit6101": {
+      "wordF1": 0.9721566776781501,
+      "originalStrictWordF1": 0.9721566776781501
+    },
+    "new6101": {
+      "wordF1": 0.9783018867924528,
+      "originalStrictWordF1": 0.9783018867924528
+    },
+    "repeat6101": {
+      "wordF1": 0.9735849056603774,
+      "originalStrictWordF1": 0.9735849056603774
+    },
+    "crossfit7103": {
+      "wordF1": 0.9688679245283018,
+      "originalStrictWordF1": 0.9688679245283018
+    },
+    "new7103": {
+      "wordF1": 0.9644381223328592,
+      "originalStrictWordF1": 0.9644381223328592
+    },
+    "repeat7103": {
+      "wordF1": 0.9574669187145558,
+      "originalStrictWordF1": 0.9574669187145558
+    }
+  },
+  "stable": {
+    "T131": {
+      "rows": 168,
+      "eligible": 4089,
+      "masked": 94,
+      "boundaryF1": 0.9728739002932552
+    },
+    "T171": {
+      "rows": 168,
+      "eligible": 4089,
+      "masked": 94,
+      "boundaryF1": 0.97505502567865
+    },
+    "crossfit6101": {
+      "rows": 168,
+      "eligible": 4089,
+      "masked": 94,
+      "boundaryF1": 0.9801178203240059
+    },
+    "new6101": {
+      "rows": 168,
+      "eligible": 4089,
+      "masked": 94,
+      "boundaryF1": 0.9827269386255053
+    },
+    "repeat6101": {
+      "rows": 168,
+      "eligible": 4089,
+      "masked": 94,
+      "boundaryF1": 0.9794117647058823
+    },
+    "crossfit7103": {
+      "rows": 168,
+      "eligible": 4089,
+      "masked": 94,
+      "boundaryF1": 0.9775652813534388
+    },
+    "new7103": {
+      "rows": 168,
+      "eligible": 4089,
+      "masked": 94,
+      "boundaryF1": 0.9770710059171598
+    },
+    "repeat7103": {
+      "rows": 168,
+      "eligible": 4089,
+      "masked": 94,
+      "boundaryF1": 0.9716181349060081
+    }
+  },
+  "comparison": {
+    "meanDeltaPP": 0.5844092375189402,
+    "seedDeltaPP": {
+      "6101": 0.4716981132075415,
+      "7103": 0.697120361830339
+    },
+    "clusterBootstrap95PP": [
+      -0.07270045991052965,
+      1.2894579996804545
+    ],
+    "domainMeanDeltaPP": {
+      "coffee": 0.5864441792464203,
+      "movie": 0.3292785152593847,
+      "uber": 0.5836575875486361,
+      "pizza": 1.2967200610221163,
+      "restaurant": 0.7770800627943442,
+      "auto": 0.26655893755354043
+    },
+    "eligibleServiceTransfer": false
+  },
+  "officialPromotionAllowed": false
+}

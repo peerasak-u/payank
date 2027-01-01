@@ -1,0 +1,82 @@
+{
+  "scope": "TRAIN only, exact T170 375138 x 43 u32 matrix, no fit/held/official/predictions.",
+  "primaryRareWeight": 1.5,
+  "threshold": 2,
+  "frequency": "Exact original SHORT token surfaces, counted across all supplied own train tokens (v13,T157,T164); Thai-only criterion matches T205 classification (Script=Thai, no digits or Latin); non-Thai/mixed surfaces never rare. No normalization, no runtime lookup, frequency table never serialized.",
+  "position": "For label S=0, rare if containing SHORT word is rare; S=1, rare if either adjacent SHORT word is rare. Non-Thai/mixed words are not rare. Union of existing mask positions excluded; existing source-specific EGC policies preserved.",
+  "normalization": "Within each binary S label stratum divide all weights by the raw mean for that stratum, preserving effective class mass; output little-endian float32 aligned by matrix order.",
+  "sourceHashes": [
+    "[private verification metadata omitted]",
+    "[private verification metadata omitted]",
+    "[private verification metadata omitted]"
+  ],
+  "exactMatchedPositions": 375138,
+  "exactVerifiedColumns": 43,
+  "total": {
+    "sourceRows": 12391,
+    "shortThaiWordOccurrences": 124743,
+    "rareThaiWordOccurrences": 12539,
+    "positions": 375138,
+    "S0": 279142,
+    "S1": 95996,
+    "L1": 90860,
+    "rareS0": 53867,
+    "rareS1": 12725,
+    "noThaiS0": 664,
+    "noThaiS1": 0
+  },
+  "distinctThaiSurfaces": 14510,
+  "rareDistinctThaiSurfaces": 10479,
+  "rawClassMeans": [
+    1.096486734350259,
+    1.0662788032834702
+  ],
+  "finalClassMeans": [
+    1.000000019659527,
+    0.9999999811523502
+  ],
+  "classCount": [
+    279142,
+    95996
+  ],
+  "rareCount": [
+    53867,
+    12725
+  ],
+  "rareFraction": [
+    0.192973468700518,
+    0.1325576065669403
+  ],
+  "normalizedWeights": {
+    "common": [
+      0.9120037376398962,
+      0.937841019553823
+    ],
+    "rare": [
+      1.3680056064598443,
+      1.4067615293307345
+    ],
+    "float32Min": [
+      0.912003755569458,
+      0.93784099817276
+    ],
+    "float32Max": [
+      1.368005633354187,
+      1.4067615270614624
+    ]
+  },
+  "effectiveClassMass": [
+    279142.00548779964,
+    95995.99819070101
+  ],
+  "effectiveRareMass": [
+    73690.35945188999,
+    17901.04043185711
+  ],
+  "float32ClassMassError": [
+    0.005487799644470215,
+    -0.0018092989921569824
+  ],
+  "file": "rarity15-private.f32",
+  "weightBytes": 1500552
+}

@@ -1,0 +1,78 @@
+{
+  "raw": 176,
+  "heldRaw": 176,
+  "heldStrict": 102,
+  "heldRejected": 8,
+  "invalid": 0,
+  "unlocalizedUncertainty": 0,
+  "localizedUncertainty": 3,
+  "nonThaiDisagree": 5,
+  "tooMuchMask": 3,
+  "accepted": 0,
+  "strict": 102,
+  "partial": 66,
+  "legal": 4183,
+  "masked": 94,
+  "trusted": 4089,
+  "bySourceBand": {
+    "movie": {
+      "raw": 30,
+      "strict": 20,
+      "partial": 9,
+      "legal": 676,
+      "masked": 11,
+      "trusted": 665
+    },
+    "coffee": {
+      "raw": 28,
+      "strict": 18,
+      "partial": 7,
+      "legal": 544,
+      "masked": 9,
+      "trusted": 535
+    },
+    "uber": {
+      "raw": 29,
+      "strict": 15,
+      "partial": 12,
+      "legal": 697,
+      "masked": 23,
+      "trusted": 674
+    },
+    "pizza": {
+      "raw": 30,
+      "strict": 17,
+      "partial": 13,
+      "legal": 769,
+      "masked": 21,
+      "trusted": 748
+    },
+    "restaurant": {
+      "raw": 30,
+      "strict": 12,
+      "partial": 17,
+      "legal": 689,
+      "masked": 21,
+      "trusted": 668
+    },
+    "auto": {
+      "raw": 29,
+      "strict": 20,
+      "partial": 8,
+      "legal": 808,
+      "masked": 9,
+      "trusted": 799
+    }
+  },
+  "strictFamilies": 102,
+  "strictDomains": {
+    "movie": 20,
+    "coffee": 18,
+    "uber": 15,
+    "pizza": 17,
+    "restaurant": 12,
+    "auto": 20
+  },
+  "eligiblePrimary": true,
+  "scope": "Three independent blind reviews on evaluation-only source-matched document-disjoint Taskmaster professional Thai translations. Strict word score only three unanimous high; stable partial diagnostics use trusted legal EGC positions, mask disagreements/local uncertainty. Invalid/unlocalized/non-Thai or >10% masked rows quarantined. Never train on any rows. AI consensus is not human gold."
+}

@@ -1,0 +1,79 @@
+{
+  "scope": "Prospective permanent evaluation-only ThaiTrees raw excerpt reserve. No training, model/label inspection or error-based selection. Disjoint from full T172/T177 raw-pool document IDs and previously requested offsets; same ThaiTrees source family, not independent annotator gold. Triple blind AI consensus planned, limitations explicit.",
+  "source": "https://huggingface.co/datasets/nlp-chula/ThaiTrees",
+  "paper": "https://arxiv.org/abs/2609.27558",
+  "license": "CC BY-SA 4.0",
+  "priorDocumentFamilies": 2097,
+  "candidateRows": 619,
+  "candidateByDomain": {
+    "news": 159,
+    "wikipedia": 150,
+    "spoken": 154,
+    "social_media": 156
+  },
+  "eligibleByDomain": {
+    "news": 155,
+    "wikipedia": 140,
+    "spoken": 151,
+    "social_media": 148
+  },
+  "references": {
+    "v13": 10698,
+    "historic": 10991,
+    "recent": 2600,
+    "recent-train": 1985,
+    "historic-dev": 339,
+    "historic-legacy-train": 36799,
+    "payank-t186-new-natural": 199,
+    "payank-t194-everyday-train": 570,
+    "reserve-T143": 800,
+    "reserve-T144": 360,
+    "reserve-T155": 80,
+    "reserve-T159": 824,
+    "reserve-T164": 241,
+    "reserve-T172": 600,
+    "reserve-T177": 600,
+    "reserve-T178": 234,
+    "reserve-T187": 9932,
+    "reserve-T190": 131,
+    "reserve-T195": 144,
+    "reserve-T199": 176,
+    "payank-t172-thaitrees-reserve-full-pool": 990,
+    "payank-t177-thaitrees-second-reserve-full-pool": 1107,
+    "all-wisesight1000-raw": 993,
+    "official-raw": 40073
+  },
+  "exclusions": {
+    "v13": 2,
+    "recent": 1,
+    "historic-dev": 1,
+    "historic-legacy-train": 7,
+    "reserve-T187": 4,
+    "payank-t172-thaitrees-reserve-full-pool": 6,
+    "official-raw": 4,
+    "within-near": 1
+  },
+  "rows": 480,
+  "byDomain": {
+    "news": 120,
+    "wikipedia": 120,
+    "spoken": 120,
+    "social_media": 120
+  },
+  "documentFamilies": 480,
+  "maxPerDocument": 1,
+  "batchSizes": [
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40
+  ]
+}

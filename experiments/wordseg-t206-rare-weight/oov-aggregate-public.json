@@ -1,0 +1,1765 @@
+{
+  "scope": "785 fixed historical pre-T143 fit rows only, not held/official, no per-word data released. Compare frozen b18 and b20 model error shape. OOV relative exact token surfaces of own training only, representation not a runtime dictionary. Missing edge counts can double-count adjacent words; diagnostic, not causal.",
+  "models": {
+    "b18-6101-ep4": {
+      "total": {
+        "gold": 7063,
+        "correct": 6488,
+        "splitInside": 278,
+        "missingEdges": 354,
+        "splitWords": 262,
+        "mergedWords": 345
+      },
+      "byLength": {
+        "3-4": {
+          "gold": 3005,
+          "correct": 2784,
+          "splitInside": 73,
+          "missingEdges": 167,
+          "splitWords": 69,
+          "mergedWords": 163
+        },
+        "5-7": {
+          "gold": 1078,
+          "correct": 903,
+          "splitInside": 137,
+          "missingEdges": 57,
+          "splitWords": 131,
+          "mergedWords": 55
+        },
+        "1-2": {
+          "gold": 2691,
+          "correct": 2580,
+          "splitInside": 7,
+          "missingEdges": 109,
+          "splitWords": 7,
+          "mergedWords": 106
+        },
+        "8-11": {
+          "gold": 244,
+          "correct": 188,
+          "splitInside": 49,
+          "missingEdges": 16,
+          "splitWords": 44,
+          "mergedWords": 16
+        },
+        "12+": {
+          "gold": 45,
+          "correct": 33,
+          "splitInside": 12,
+          "missingEdges": 5,
+          "splitWords": 11,
+          "mergedWords": 5
+        }
+      },
+      "byType": {
+        "thai": {
+          "gold": 6715,
+          "correct": 6160,
+          "splitInside": 256,
+          "missingEdges": 349,
+          "splitWords": 244,
+          "mergedWords": 340
+        },
+        "mixed": {
+          "gold": 4,
+          "correct": 4,
+          "splitInside": 0,
+          "missingEdges": 0,
+          "splitWords": 0,
+          "mergedWords": 0
+        },
+        "latin": {
+          "gold": 115,
+          "correct": 110,
+          "splitInside": 6,
+          "missingEdges": 1,
+          "splitWords": 4,
+          "mergedWords": 1
+        },
+        "other": {
+          "gold": 117,
+          "correct": 103,
+          "splitInside": 16,
+          "missingEdges": 3,
+          "splitWords": 14,
+          "mergedWords": 3
+        },
+        "number": {
+          "gold": 112,
+          "correct": 111,
+          "splitInside": 0,
+          "missingEdges": 1,
+          "splitWords": 0,
+          "mergedWords": 1
+        }
+      },
+      "byOOV": {
+        "thai-known": {
+          "gold": 6353,
+          "correct": 5954,
+          "splitInside": 117,
+          "missingEdges": 305,
+          "splitWords": 115,
+          "mergedWords": 297
+        },
+        "thai-unseen": {
+          "gold": 362,
+          "correct": 206,
+          "splitInside": 139,
+          "missingEdges": 44,
+          "splitWords": 129,
+          "mergedWords": 43
+        },
+        "nonthai-or-mixed": {
+          "gold": 348,
+          "correct": 328,
+          "splitInside": 22,
+          "missingEdges": 5,
+          "splitWords": 18,
+          "mergedWords": 5
+        }
+      },
+      "byCohort": {
+        "old": {
+          "gold": 1387,
+          "correct": 1277,
+          "splitInside": 66,
+          "missingEdges": 64,
+          "splitWords": 61,
+          "mergedWords": 60
+        },
+        "T54": {
+          "gold": 548,
+          "correct": 486,
+          "splitInside": 20,
+          "missingEdges": 48,
+          "splitWords": 20,
+          "mergedWords": 46
+        },
+        "T55": {
+          "gold": 274,
+          "correct": 253,
+          "splitInside": 0,
+          "missingEdges": 22,
+          "splitWords": 0,
+          "mergedWords": 21
+        },
+        "T56": {
+          "gold": 168,
+          "correct": 165,
+          "splitInside": 3,
+          "missingEdges": 0,
+          "splitWords": 3,
+          "mergedWords": 0
+        },
+        "T57": {
+          "gold": 72,
+          "correct": 69,
+          "splitInside": 1,
+          "missingEdges": 2,
+          "splitWords": 1,
+          "mergedWords": 2
+        },
+        "T63": {
+          "gold": 698,
+          "correct": 661,
+          "splitInside": 27,
+          "missingEdges": 14,
+          "splitWords": 26,
+          "mergedWords": 14
+        },
+        "T67": {
+          "gold": 572,
+          "correct": 534,
+          "splitInside": 17,
+          "missingEdges": 22,
+          "splitWords": 17,
+          "mergedWords": 22
+        },
+        "T71": {
+          "gold": 818,
+          "correct": 735,
+          "splitInside": 42,
+          "missingEdges": 52,
+          "splitWords": 38,
+          "mergedWords": 51
+        },
+        "T84": {
+          "gold": 360,
+          "correct": 337,
+          "splitInside": 7,
+          "missingEdges": 18,
+          "splitWords": 7,
+          "mergedWords": 18
+        },
+        "T92": {
+          "gold": 1033,
+          "correct": 946,
+          "splitInside": 39,
+          "missingEdges": 52,
+          "splitWords": 38,
+          "mergedWords": 51
+        },
+        "T99": {
+          "gold": 544,
+          "correct": 499,
+          "splitInside": 26,
+          "missingEdges": 26,
+          "splitWords": 22,
+          "mergedWords": 26
+        },
+        "T109": {
+          "gold": 589,
+          "correct": 526,
+          "splitInside": 30,
+          "missingEdges": 34,
+          "splitWords": 29,
+          "mergedWords": 34
+        }
+      },
+      "falseCut": 278,
+      "missingCut": 177
+    },
+    "b18-7103-ep4": {
+      "total": {
+        "gold": 7063,
+        "correct": 6509,
+        "splitInside": 285,
+        "missingEdges": 334,
+        "splitWords": 266,
+        "mergedWords": 320
+      },
+      "byLength": {
+        "3-4": {
+          "gold": 3005,
+          "correct": 2811,
+          "splitInside": 67,
+          "missingEdges": 144,
+          "splitWords": 63,
+          "mergedWords": 139
+        },
+        "5-7": {
+          "gold": 1078,
+          "correct": 895,
+          "splitInside": 146,
+          "missingEdges": 67,
+          "splitWords": 137,
+          "mergedWords": 62
+        },
+        "1-2": {
+          "gold": 2691,
+          "correct": 2586,
+          "splitInside": 7,
+          "missingEdges": 104,
+          "splitWords": 7,
+          "mergedWords": 100
+        },
+        "8-11": {
+          "gold": 244,
+          "correct": 183,
+          "splitInside": 56,
+          "missingEdges": 15,
+          "splitWords": 50,
+          "mergedWords": 15
+        },
+        "12+": {
+          "gold": 45,
+          "correct": 34,
+          "splitInside": 9,
+          "missingEdges": 4,
+          "splitWords": 9,
+          "mergedWords": 4
+        }
+      },
+      "byType": {
+        "thai": {
+          "gold": 6715,
+          "correct": 6181,
+          "splitInside": 263,
+          "missingEdges": 329,
+          "splitWords": 248,
+          "mergedWords": 315
+        },
+        "mixed": {
+          "gold": 4,
+          "correct": 4,
+          "splitInside": 0,
+          "missingEdges": 0,
+          "splitWords": 0,
+          "mergedWords": 0
+        },
+        "latin": {
+          "gold": 115,
+          "correct": 110,
+          "splitInside": 6,
+          "missingEdges": 1,
+          "splitWords": 4,
+          "mergedWords": 1
+        },
+        "other": {
+          "gold": 117,
+          "correct": 103,
+          "splitInside": 16,
+          "missingEdges": 3,
+          "splitWords": 14,
+          "mergedWords": 3
+        },
+        "number": {
+          "gold": 112,
+          "correct": 111,
+          "splitInside": 0,
+          "missingEdges": 1,
+          "splitWords": 0,
+          "mergedWords": 1
+        }
+      },
+      "byOOV": {
+        "thai-known": {
+          "gold": 6353,
+          "correct": 5990,
+          "splitInside": 117,
+          "missingEdges": 275,
+          "splitWords": 114,
+          "mergedWords": 263
+        },
+        "thai-unseen": {
+          "gold": 362,
+          "correct": 191,
+          "splitInside": 146,
+          "missingEdges": 54,
+          "splitWords": 134,
+          "mergedWords": 52
+        },
+        "nonthai-or-mixed": {
+          "gold": 348,
+          "correct": 328,
+          "splitInside": 22,
+          "missingEdges": 5,
+          "splitWords": 18,
+          "mergedWords": 5
+        }
+      },
+      "byCohort": {
+        "old": {
+          "gold": 1387,
+          "correct": 1268,
+          "splitInside": 78,
+          "missingEdges": 62,
+          "splitWords": 72,
+          "mergedWords": 58
+        },
+        "T54": {
+          "gold": 548,
+          "correct": 489,
+          "splitInside": 19,
+          "missingEdges": 46,
+          "splitWords": 19,
+          "mergedWords": 43
+        },
+        "T55": {
+          "gold": 274,
+          "correct": 255,
+          "splitInside": 0,
+          "missingEdges": 20,
+          "splitWords": 0,
+          "mergedWords": 19
+        },
+        "T56": {
+          "gold": 168,
+          "correct": 166,
+          "splitInside": 2,
+          "missingEdges": 0,
+          "splitWords": 2,
+          "mergedWords": 0
+        },
+        "T57": {
+          "gold": 72,
+          "correct": 69,
+          "splitInside": 1,
+          "missingEdges": 2,
+          "splitWords": 1,
+          "mergedWords": 2
+        },
+        "T63": {
+          "gold": 698,
+          "correct": 665,
+          "splitInside": 24,
+          "missingEdges": 12,
+          "splitWords": 23,
+          "mergedWords": 12
+        },
+        "T67": {
+          "gold": 572,
+          "correct": 541,
+          "splitInside": 15,
+          "missingEdges": 18,
+          "splitWords": 15,
+          "mergedWords": 18
+        },
+        "T71": {
+          "gold": 818,
+          "correct": 729,
+          "splitInside": 45,
+          "missingEdges": 58,
+          "splitWords": 41,
+          "mergedWords": 55
+        },
+        "T84": {
+          "gold": 360,
+          "correct": 343,
+          "splitInside": 5,
+          "missingEdges": 12,
+          "splitWords": 5,
+          "mergedWords": 12
+        },
+        "T92": {
+          "gold": 1033,
+          "correct": 961,
+          "splitInside": 37,
+          "missingEdges": 38,
+          "splitWords": 36,
+          "mergedWords": 37
+        },
+        "T99": {
+          "gold": 544,
+          "correct": 493,
+          "splitInside": 30,
+          "missingEdges": 30,
+          "splitWords": 25,
+          "mergedWords": 30
+        },
+        "T109": {
+          "gold": 589,
+          "correct": 530,
+          "splitInside": 29,
+          "missingEdges": 36,
+          "splitWords": 27,
+          "mergedWords": 34
+        }
+      },
+      "falseCut": 285,
+      "missingCut": 167
+    },
+    "b18-rare-6101-ep4": {
+      "total": {
+        "gold": 7063,
+        "correct": 6374,
+        "splitInside": 216,
+        "missingEdges": 542,
+        "splitWords": 201,
+        "mergedWords": 524
+      },
+      "byLength": {
+        "3-4": {
+          "gold": 3005,
+          "correct": 2731,
+          "splitInside": 56,
+          "missingEdges": 246,
+          "splitWords": 50,
+          "mergedWords": 235
+        },
+        "5-7": {
+          "gold": 1078,
+          "correct": 896,
+          "splitInside": 113,
+          "missingEdges": 93,
+          "splitWords": 108,
+          "mergedWords": 89
+        },
+        "1-2": {
+          "gold": 2691,
+          "correct": 2518,
+          "splitInside": 6,
+          "missingEdges": 172,
+          "splitWords": 6,
+          "mergedWords": 169
+        },
+        "8-11": {
+          "gold": 244,
+          "correct": 197,
+          "splitInside": 34,
+          "missingEdges": 22,
+          "splitWords": 30,
+          "mergedWords": 22
+        },
+        "12+": {
+          "gold": 45,
+          "correct": 32,
+          "splitInside": 7,
+          "missingEdges": 9,
+          "splitWords": 7,
+          "mergedWords": 9
+        }
+      },
+      "byType": {
+        "thai": {
+          "gold": 6715,
+          "correct": 6047,
+          "splitInside": 191,
+          "missingEdges": 536,
+          "splitWords": 182,
+          "mergedWords": 518
+        },
+        "mixed": {
+          "gold": 4,
+          "correct": 4,
+          "splitInside": 0,
+          "missingEdges": 0,
+          "splitWords": 0,
+          "mergedWords": 0
+        },
+        "latin": {
+          "gold": 115,
+          "correct": 110,
+          "splitInside": 6,
+          "missingEdges": 1,
+          "splitWords": 4,
+          "mergedWords": 1
+        },
+        "other": {
+          "gold": 117,
+          "correct": 102,
+          "splitInside": 19,
+          "missingEdges": 4,
+          "splitWords": 15,
+          "mergedWords": 4
+        },
+        "number": {
+          "gold": 112,
+          "correct": 111,
+          "splitInside": 0,
+          "missingEdges": 1,
+          "splitWords": 0,
+          "mergedWords": 1
+        }
+      },
+      "byOOV": {
+        "thai-known": {
+          "gold": 6353,
+          "correct": 5827,
+          "splitInside": 90,
+          "missingEdges": 465,
+          "splitWords": 88,
+          "mergedWords": 449
+        },
+        "thai-unseen": {
+          "gold": 362,
+          "correct": 220,
+          "splitInside": 101,
+          "missingEdges": 71,
+          "splitWords": 94,
+          "mergedWords": 69
+        },
+        "nonthai-or-mixed": {
+          "gold": 348,
+          "correct": 327,
+          "splitInside": 25,
+          "missingEdges": 6,
+          "splitWords": 19,
+          "mergedWords": 6
+        }
+      },
+      "byCohort": {
+        "old": {
+          "gold": 1387,
+          "correct": 1257,
+          "splitInside": 60,
+          "missingEdges": 94,
+          "splitWords": 53,
+          "mergedWords": 89
+        },
+        "T54": {
+          "gold": 548,
+          "correct": 475,
+          "splitInside": 12,
+          "missingEdges": 68,
+          "splitWords": 12,
+          "mergedWords": 63
+        },
+        "T55": {
+          "gold": 274,
+          "correct": 249,
+          "splitInside": 0,
+          "missingEdges": 26,
+          "splitWords": 0,
+          "mergedWords": 25
+        },
+        "T56": {
+          "gold": 168,
+          "correct": 165,
+          "splitInside": 1,
+          "missingEdges": 2,
+          "splitWords": 1,
+          "mergedWords": 2
+        },
+        "T57": {
+          "gold": 72,
+          "correct": 67,
+          "splitInside": 1,
+          "missingEdges": 4,
+          "splitWords": 1,
+          "mergedWords": 4
+        },
+        "T63": {
+          "gold": 698,
+          "correct": 653,
+          "splitInside": 21,
+          "missingEdges": 26,
+          "splitWords": 20,
+          "mergedWords": 25
+        },
+        "T67": {
+          "gold": 572,
+          "correct": 523,
+          "splitInside": 12,
+          "missingEdges": 40,
+          "splitWords": 12,
+          "mergedWords": 39
+        },
+        "T71": {
+          "gold": 818,
+          "correct": 723,
+          "splitInside": 35,
+          "missingEdges": 76,
+          "splitWords": 32,
+          "mergedWords": 74
+        },
+        "T84": {
+          "gold": 360,
+          "correct": 322,
+          "splitInside": 5,
+          "missingEdges": 34,
+          "splitWords": 5,
+          "mergedWords": 34
+        },
+        "T92": {
+          "gold": 1033,
+          "correct": 937,
+          "splitInside": 28,
+          "missingEdges": 72,
+          "splitWords": 27,
+          "mergedWords": 71
+        },
+        "T99": {
+          "gold": 544,
+          "correct": 485,
+          "splitInside": 18,
+          "missingEdges": 46,
+          "splitWords": 16,
+          "mergedWords": 45
+        },
+        "T109": {
+          "gold": 589,
+          "correct": 518,
+          "splitInside": 23,
+          "missingEdges": 54,
+          "splitWords": 22,
+          "mergedWords": 53
+        }
+      },
+      "falseCut": 216,
+      "missingCut": 271
+    },
+    "b18-rare-7103-ep4": {
+      "total": {
+        "gold": 7063,
+        "correct": 6472,
+        "splitInside": 308,
+        "missingEdges": 358,
+        "splitWords": 284,
+        "mergedWords": 342
+      },
+      "byLength": {
+        "3-4": {
+          "gold": 3005,
+          "correct": 2799,
+          "splitInside": 70,
+          "missingEdges": 158,
+          "splitWords": 66,
+          "mergedWords": 149
+        },
+        "5-7": {
+          "gold": 1078,
+          "correct": 886,
+          "splitInside": 148,
+          "missingEdges": 70,
+          "splitWords": 139,
+          "mergedWords": 67
+        },
+        "1-2": {
+          "gold": 2691,
+          "correct": 2581,
+          "splitInside": 7,
+          "missingEdges": 109,
+          "splitWords": 7,
+          "mergedWords": 105
+        },
+        "8-11": {
+          "gold": 244,
+          "correct": 174,
+          "splitInside": 72,
+          "missingEdges": 14,
+          "splitWords": 61,
+          "mergedWords": 14
+        },
+        "12+": {
+          "gold": 45,
+          "correct": 32,
+          "splitInside": 11,
+          "missingEdges": 7,
+          "splitWords": 11,
+          "mergedWords": 7
+        }
+      },
+      "byType": {
+        "thai": {
+          "gold": 6715,
+          "correct": 6144,
+          "splitInside": 286,
+          "missingEdges": 353,
+          "splitWords": 266,
+          "mergedWords": 337
+        },
+        "mixed": {
+          "gold": 4,
+          "correct": 4,
+          "splitInside": 0,
+          "missingEdges": 0,
+          "splitWords": 0,
+          "mergedWords": 0
+        },
+        "latin": {
+          "gold": 115,
+          "correct": 110,
+          "splitInside": 6,
+          "missingEdges": 1,
+          "splitWords": 4,
+          "mergedWords": 1
+        },
+        "other": {
+          "gold": 117,
+          "correct": 103,
+          "splitInside": 16,
+          "missingEdges": 3,
+          "splitWords": 14,
+          "mergedWords": 3
+        },
+        "number": {
+          "gold": 112,
+          "correct": 111,
+          "splitInside": 0,
+          "missingEdges": 1,
+          "splitWords": 0,
+          "mergedWords": 1
+        }
+      },
+      "byOOV": {
+        "thai-known": {
+          "gold": 6353,
+          "correct": 5962,
+          "splitInside": 125,
+          "missingEdges": 296,
+          "splitWords": 122,
+          "mergedWords": 282
+        },
+        "thai-unseen": {
+          "gold": 362,
+          "correct": 182,
+          "splitInside": 161,
+          "missingEdges": 57,
+          "splitWords": 144,
+          "mergedWords": 55
+        },
+        "nonthai-or-mixed": {
+          "gold": 348,
+          "correct": 328,
+          "splitInside": 22,
+          "missingEdges": 5,
+          "splitWords": 18,
+          "mergedWords": 5
+        }
+      },
+      "byCohort": {
+        "old": {
+          "gold": 1387,
+          "correct": 1268,
+          "splitInside": 80,
+          "missingEdges": 60,
+          "splitWords": 73,
+          "mergedWords": 56
+        },
+        "T54": {
+          "gold": 548,
+          "correct": 484,
+          "splitInside": 19,
+          "missingEdges": 52,
+          "splitWords": 19,
+          "mergedWords": 48
+        },
+        "T55": {
+          "gold": 274,
+          "correct": 255,
+          "splitInside": 0,
+          "missingEdges": 20,
+          "splitWords": 0,
+          "mergedWords": 19
+        },
+        "T56": {
+          "gold": 168,
+          "correct": 166,
+          "splitInside": 2,
+          "missingEdges": 0,
+          "splitWords": 2,
+          "mergedWords": 0
+        },
+        "T57": {
+          "gold": 72,
+          "correct": 69,
+          "splitInside": 1,
+          "missingEdges": 2,
+          "splitWords": 1,
+          "mergedWords": 2
+        },
+        "T63": {
+          "gold": 698,
+          "correct": 658,
+          "splitInside": 27,
+          "missingEdges": 16,
+          "splitWords": 26,
+          "mergedWords": 15
+        },
+        "T67": {
+          "gold": 572,
+          "correct": 540,
+          "splitInside": 16,
+          "missingEdges": 18,
+          "splitWords": 16,
+          "mergedWords": 18
+        },
+        "T71": {
+          "gold": 818,
+          "correct": 726,
+          "splitInside": 53,
+          "missingEdges": 58,
+          "splitWords": 44,
+          "mergedWords": 54
+        },
+        "T84": {
+          "gold": 360,
+          "correct": 333,
+          "splitInside": 6,
+          "missingEdges": 22,
+          "splitWords": 6,
+          "mergedWords": 22
+        },
+        "T92": {
+          "gold": 1033,
+          "correct": 962,
+          "splitInside": 40,
+          "missingEdges": 36,
+          "splitWords": 39,
+          "mergedWords": 35
+        },
+        "T99": {
+          "gold": 544,
+          "correct": 488,
+          "splitInside": 36,
+          "missingEdges": 32,
+          "splitWords": 31,
+          "mergedWords": 32
+        },
+        "T109": {
+          "gold": 589,
+          "correct": 523,
+          "splitInside": 28,
+          "missingEdges": 42,
+          "splitWords": 27,
+          "mergedWords": 41
+        }
+      },
+      "falseCut": 308,
+      "missingCut": 179
+    },
+    "b20-6101-ep4": {
+      "total": {
+        "gold": 7063,
+        "correct": 6551,
+        "splitInside": 267,
+        "missingEdges": 296,
+        "splitWords": 251,
+        "mergedWords": 289
+      },
+      "byLength": {
+        "3-4": {
+          "gold": 3005,
+          "correct": 2824,
+          "splitInside": 66,
+          "missingEdges": 131,
+          "splitWords": 62,
+          "mergedWords": 127
+        },
+        "5-7": {
+          "gold": 1078,
+          "correct": 911,
+          "splitInside": 133,
+          "missingEdges": 54,
+          "splitWords": 128,
+          "mergedWords": 53
+        },
+        "1-2": {
+          "gold": 2691,
+          "correct": 2587,
+          "splitInside": 7,
+          "missingEdges": 101,
+          "splitWords": 7,
+          "mergedWords": 99
+        },
+        "8-11": {
+          "gold": 244,
+          "correct": 194,
+          "splitInside": 54,
+          "missingEdges": 6,
+          "splitWords": 47,
+          "mergedWords": 6
+        },
+        "12+": {
+          "gold": 45,
+          "correct": 35,
+          "splitInside": 7,
+          "missingEdges": 4,
+          "splitWords": 7,
+          "mergedWords": 4
+        }
+      },
+      "byType": {
+        "thai": {
+          "gold": 6715,
+          "correct": 6223,
+          "splitInside": 245,
+          "missingEdges": 291,
+          "splitWords": 233,
+          "mergedWords": 284
+        },
+        "mixed": {
+          "gold": 4,
+          "correct": 4,
+          "splitInside": 0,
+          "missingEdges": 0,
+          "splitWords": 0,
+          "mergedWords": 0
+        },
+        "latin": {
+          "gold": 115,
+          "correct": 110,
+          "splitInside": 6,
+          "missingEdges": 1,
+          "splitWords": 4,
+          "mergedWords": 1
+        },
+        "other": {
+          "gold": 117,
+          "correct": 103,
+          "splitInside": 16,
+          "missingEdges": 3,
+          "splitWords": 14,
+          "mergedWords": 3
+        },
+        "number": {
+          "gold": 112,
+          "correct": 111,
+          "splitInside": 0,
+          "missingEdges": 1,
+          "splitWords": 0,
+          "mergedWords": 1
+        }
+      },
+      "byOOV": {
+        "thai-known": {
+          "gold": 6353,
+          "correct": 6007,
+          "splitInside": 112,
+          "missingEdges": 254,
+          "splitWords": 110,
+          "mergedWords": 247
+        },
+        "thai-unseen": {
+          "gold": 362,
+          "correct": 216,
+          "splitInside": 133,
+          "missingEdges": 37,
+          "splitWords": 123,
+          "mergedWords": 37
+        },
+        "nonthai-or-mixed": {
+          "gold": 348,
+          "correct": 328,
+          "splitInside": 22,
+          "missingEdges": 5,
+          "splitWords": 18,
+          "mergedWords": 5
+        }
+      },
+      "byCohort": {
+        "old": {
+          "gold": 1387,
+          "correct": 1280,
+          "splitInside": 68,
+          "missingEdges": 54,
+          "splitWords": 63,
+          "mergedWords": 53
+        },
+        "T54": {
+          "gold": 548,
+          "correct": 500,
+          "splitInside": 20,
+          "missingEdges": 32,
+          "splitWords": 20,
+          "mergedWords": 30
+        },
+        "T55": {
+          "gold": 274,
+          "correct": 255,
+          "splitInside": 0,
+          "missingEdges": 20,
+          "splitWords": 0,
+          "mergedWords": 19
+        },
+        "T56": {
+          "gold": 168,
+          "correct": 164,
+          "splitInside": 4,
+          "missingEdges": 0,
+          "splitWords": 4,
+          "mergedWords": 0
+        },
+        "T57": {
+          "gold": 72,
+          "correct": 71,
+          "splitInside": 1,
+          "missingEdges": 0,
+          "splitWords": 1,
+          "mergedWords": 0
+        },
+        "T63": {
+          "gold": 698,
+          "correct": 661,
+          "splitInside": 30,
+          "missingEdges": 10,
+          "splitWords": 29,
+          "mergedWords": 10
+        },
+        "T67": {
+          "gold": 572,
+          "correct": 542,
+          "splitInside": 12,
+          "missingEdges": 18,
+          "splitWords": 12,
+          "mergedWords": 18
+        },
+        "T71": {
+          "gold": 818,
+          "correct": 742,
+          "splitInside": 40,
+          "missingEdges": 46,
+          "splitWords": 37,
+          "mergedWords": 45
+        },
+        "T84": {
+          "gold": 360,
+          "correct": 343,
+          "splitInside": 5,
+          "missingEdges": 12,
+          "splitWords": 5,
+          "mergedWords": 12
+        },
+        "T92": {
+          "gold": 1033,
+          "correct": 952,
+          "splitInside": 40,
+          "missingEdges": 48,
+          "splitWords": 38,
+          "mergedWords": 47
+        },
+        "T99": {
+          "gold": 544,
+          "correct": 503,
+          "splitInside": 24,
+          "missingEdges": 24,
+          "splitWords": 20,
+          "mergedWords": 24
+        },
+        "T109": {
+          "gold": 589,
+          "correct": 538,
+          "splitInside": 23,
+          "missingEdges": 32,
+          "splitWords": 22,
+          "mergedWords": 31
+        }
+      },
+      "falseCut": 267,
+      "missingCut": 148
+    },
+    "b20-7103-ep4": {
+      "total": {
+        "gold": 7063,
+        "correct": 6518,
+        "splitInside": 254,
+        "missingEdges": 342,
+        "splitWords": 239,
+        "mergedWords": 332
+      },
+      "byLength": {
+        "3-4": {
+          "gold": 3005,
+          "correct": 2802,
+          "splitInside": 69,
+          "missingEdges": 153,
+          "splitWords": 65,
+          "mergedWords": 147
+        },
+        "5-7": {
+          "gold": 1078,
+          "correct": 909,
+          "splitInside": 122,
+          "missingEdges": 65,
+          "splitWords": 116,
+          "mergedWords": 64
+        },
+        "1-2": {
+          "gold": 2691,
+          "correct": 2579,
+          "splitInside": 7,
+          "missingEdges": 109,
+          "splitWords": 7,
+          "mergedWords": 107
+        },
+        "8-11": {
+          "gold": 244,
+          "correct": 190,
+          "splitInside": 50,
+          "missingEdges": 13,
+          "splitWords": 45,
+          "mergedWords": 12
+        },
+        "12+": {
+          "gold": 45,
+          "correct": 38,
+          "splitInside": 6,
+          "missingEdges": 2,
+          "splitWords": 6,
+          "mergedWords": 2
+        }
+      },
+      "byType": {
+        "thai": {
+          "gold": 6715,
+          "correct": 6190,
+          "splitInside": 232,
+          "missingEdges": 337,
+          "splitWords": 221,
+          "mergedWords": 327
+        },
+        "mixed": {
+          "gold": 4,
+          "correct": 4,
+          "splitInside": 0,
+          "missingEdges": 0,
+          "splitWords": 0,
+          "mergedWords": 0
+        },
+        "latin": {
+          "gold": 115,
+          "correct": 110,
+          "splitInside": 6,
+          "missingEdges": 1,
+          "splitWords": 4,
+          "mergedWords": 1
+        },
+        "other": {
+          "gold": 117,
+          "correct": 103,
+          "splitInside": 16,
+          "missingEdges": 3,
+          "splitWords": 14,
+          "mergedWords": 3
+        },
+        "number": {
+          "gold": 112,
+          "correct": 111,
+          "splitInside": 0,
+          "missingEdges": 1,
+          "splitWords": 0,
+          "mergedWords": 1
+        }
+      },
+      "byOOV": {
+        "thai-known": {
+          "gold": 6353,
+          "correct": 5981,
+          "splitInside": 106,
+          "missingEdges": 288,
+          "splitWords": 103,
+          "mergedWords": 279
+        },
+        "thai-unseen": {
+          "gold": 362,
+          "correct": 209,
+          "splitInside": 126,
+          "missingEdges": 49,
+          "splitWords": 118,
+          "mergedWords": 48
+        },
+        "nonthai-or-mixed": {
+          "gold": 348,
+          "correct": 328,
+          "splitInside": 22,
+          "missingEdges": 5,
+          "splitWords": 18,
+          "mergedWords": 5
+        }
+      },
+      "byCohort": {
+        "old": {
+          "gold": 1387,
+          "correct": 1275,
+          "splitInside": 67,
+          "missingEdges": 62,
+          "splitWords": 61,
+          "mergedWords": 61
+        },
+        "T54": {
+          "gold": 548,
+          "correct": 497,
+          "splitInside": 17,
+          "missingEdges": 38,
+          "splitWords": 17,
+          "mergedWords": 36
+        },
+        "T55": {
+          "gold": 274,
+          "correct": 254,
+          "splitInside": 1,
+          "missingEdges": 20,
+          "splitWords": 1,
+          "mergedWords": 19
+        },
+        "T56": {
+          "gold": 168,
+          "correct": 166,
+          "splitInside": 2,
+          "missingEdges": 0,
+          "splitWords": 2,
+          "mergedWords": 0
+        },
+        "T57": {
+          "gold": 72,
+          "correct": 69,
+          "splitInside": 1,
+          "missingEdges": 2,
+          "splitWords": 1,
+          "mergedWords": 2
+        },
+        "T63": {
+          "gold": 698,
+          "correct": 659,
+          "splitInside": 30,
+          "missingEdges": 12,
+          "splitWords": 29,
+          "mergedWords": 12
+        },
+        "T67": {
+          "gold": 572,
+          "correct": 542,
+          "splitInside": 11,
+          "missingEdges": 20,
+          "splitWords": 11,
+          "mergedWords": 20
+        },
+        "T71": {
+          "gold": 818,
+          "correct": 731,
+          "splitInside": 38,
+          "missingEdges": 56,
+          "splitWords": 36,
+          "mergedWords": 54
+        },
+        "T84": {
+          "gold": 360,
+          "correct": 335,
+          "splitInside": 5,
+          "missingEdges": 20,
+          "splitWords": 5,
+          "mergedWords": 20
+        },
+        "T92": {
+          "gold": 1033,
+          "correct": 957,
+          "splitInside": 36,
+          "missingEdges": 44,
+          "splitWords": 35,
+          "mergedWords": 43
+        },
+        "T99": {
+          "gold": 544,
+          "correct": 500,
+          "splitInside": 24,
+          "missingEdges": 30,
+          "splitWords": 19,
+          "mergedWords": 28
+        },
+        "T109": {
+          "gold": 589,
+          "correct": 533,
+          "splitInside": 22,
+          "missingEdges": 38,
+          "splitWords": 22,
+          "mergedWords": 37
+        }
+      },
+      "falseCut": 254,
+      "missingCut": 171
+    },
+    "b20-rare-6101-ep4": {
+      "total": {
+        "gold": 7063,
+        "correct": 6550,
+        "splitInside": 247,
+        "missingEdges": 320,
+        "splitWords": 230,
+        "mergedWords": 312
+      },
+      "byLength": {
+        "3-4": {
+          "gold": 3005,
+          "correct": 2815,
+          "splitInside": 64,
+          "missingEdges": 146,
+          "splitWords": 60,
+          "mergedWords": 140
+        },
+        "5-7": {
+          "gold": 1078,
+          "correct": 925,
+          "splitInside": 118,
+          "missingEdges": 55,
+          "splitWords": 112,
+          "mergedWords": 55
+        },
+        "1-2": {
+          "gold": 2691,
+          "correct": 2580,
+          "splitInside": 7,
+          "missingEdges": 108,
+          "splitWords": 7,
+          "mergedWords": 106
+        },
+        "8-11": {
+          "gold": 244,
+          "correct": 195,
+          "splitInside": 51,
+          "missingEdges": 8,
+          "splitWords": 44,
+          "mergedWords": 8
+        },
+        "12+": {
+          "gold": 45,
+          "correct": 35,
+          "splitInside": 7,
+          "missingEdges": 3,
+          "splitWords": 7,
+          "mergedWords": 3
+        }
+      },
+      "byType": {
+        "thai": {
+          "gold": 6715,
+          "correct": 6222,
+          "splitInside": 225,
+          "missingEdges": 315,
+          "splitWords": 212,
+          "mergedWords": 307
+        },
+        "mixed": {
+          "gold": 4,
+          "correct": 4,
+          "splitInside": 0,
+          "missingEdges": 0,
+          "splitWords": 0,
+          "mergedWords": 0
+        },
+        "latin": {
+          "gold": 115,
+          "correct": 110,
+          "splitInside": 6,
+          "missingEdges": 1,
+          "splitWords": 4,
+          "mergedWords": 1
+        },
+        "other": {
+          "gold": 117,
+          "correct": 103,
+          "splitInside": 16,
+          "missingEdges": 3,
+          "splitWords": 14,
+          "mergedWords": 3
+        },
+        "number": {
+          "gold": 112,
+          "correct": 111,
+          "splitInside": 0,
+          "missingEdges": 1,
+          "splitWords": 0,
+          "mergedWords": 1
+        }
+      },
+      "byOOV": {
+        "thai-known": {
+          "gold": 6353,
+          "correct": 5993,
+          "splitInside": 104,
+          "missingEdges": 275,
+          "splitWords": 102,
+          "mergedWords": 268
+        },
+        "thai-unseen": {
+          "gold": 362,
+          "correct": 229,
+          "splitInside": 121,
+          "missingEdges": 40,
+          "splitWords": 110,
+          "mergedWords": 39
+        },
+        "nonthai-or-mixed": {
+          "gold": 348,
+          "correct": 328,
+          "splitInside": 22,
+          "missingEdges": 5,
+          "splitWords": 18,
+          "mergedWords": 5
+        }
+      },
+      "byCohort": {
+        "old": {
+          "gold": 1387,
+          "correct": 1284,
+          "splitInside": 63,
+          "missingEdges": 54,
+          "splitWords": 57,
+          "mergedWords": 54
+        },
+        "T54": {
+          "gold": 548,
+          "correct": 502,
+          "splitInside": 17,
+          "missingEdges": 34,
+          "splitWords": 17,
+          "mergedWords": 32
+        },
+        "T55": {
+          "gold": 274,
+          "correct": 255,
+          "splitInside": 0,
+          "missingEdges": 20,
+          "splitWords": 0,
+          "mergedWords": 19
+        },
+        "T56": {
+          "gold": 168,
+          "correct": 165,
+          "splitInside": 3,
+          "missingEdges": 0,
+          "splitWords": 3,
+          "mergedWords": 0
+        },
+        "T57": {
+          "gold": 72,
+          "correct": 69,
+          "splitInside": 1,
+          "missingEdges": 2,
+          "splitWords": 1,
+          "mergedWords": 2
+        },
+        "T63": {
+          "gold": 698,
+          "correct": 660,
+          "splitInside": 27,
+          "missingEdges": 14,
+          "splitWords": 26,
+          "mergedWords": 13
+        },
+        "T67": {
+          "gold": 572,
+          "correct": 539,
+          "splitInside": 11,
+          "missingEdges": 24,
+          "splitWords": 11,
+          "mergedWords": 24
+        },
+        "T71": {
+          "gold": 818,
+          "correct": 747,
+          "splitInside": 37,
+          "missingEdges": 44,
+          "splitWords": 34,
+          "mergedWords": 42
+        },
+        "T84": {
+          "gold": 360,
+          "correct": 340,
+          "splitInside": 6,
+          "missingEdges": 14,
+          "splitWords": 6,
+          "mergedWords": 14
+        },
+        "T92": {
+          "gold": 1033,
+          "correct": 946,
+          "splitInside": 37,
+          "missingEdges": 56,
+          "splitWords": 36,
+          "mergedWords": 55
+        },
+        "T99": {
+          "gold": 544,
+          "correct": 502,
+          "splitInside": 24,
+          "missingEdges": 26,
+          "splitWords": 19,
+          "mergedWords": 26
+        },
+        "T109": {
+          "gold": 589,
+          "correct": 541,
+          "splitInside": 21,
+          "missingEdges": 32,
+          "splitWords": 20,
+          "mergedWords": 31
+        }
+      },
+      "falseCut": 247,
+      "missingCut": 160
+    },
+    "b20-rare-7103-ep4": {
+      "total": {
+        "gold": 7063,
+        "correct": 6515,
+        "splitInside": 239,
+        "missingEdges": 368,
+        "splitWords": 220,
+        "mergedWords": 355
+      },
+      "byLength": {
+        "3-4": {
+          "gold": 3005,
+          "correct": 2789,
+          "splitInside": 65,
+          "missingEdges": 170,
+          "splitWords": 61,
+          "mergedWords": 163
+        },
+        "5-7": {
+          "gold": 1078,
+          "correct": 922,
+          "splitInside": 113,
+          "missingEdges": 67,
+          "splitWords": 104,
+          "mergedWords": 65
+        },
+        "1-2": {
+          "gold": 2691,
+          "correct": 2574,
+          "splitInside": 7,
+          "missingEdges": 115,
+          "splitWords": 7,
+          "mergedWords": 112
+        },
+        "8-11": {
+          "gold": 244,
+          "correct": 193,
+          "splitInside": 48,
+          "missingEdges": 13,
+          "splitWords": 42,
+          "mergedWords": 12
+        },
+        "12+": {
+          "gold": 45,
+          "correct": 37,
+          "splitInside": 6,
+          "missingEdges": 3,
+          "splitWords": 6,
+          "mergedWords": 3
+        }
+      },
+      "byType": {
+        "thai": {
+          "gold": 6715,
+          "correct": 6187,
+          "splitInside": 217,
+          "missingEdges": 363,
+          "splitWords": 202,
+          "mergedWords": 350
+        },
+        "mixed": {
+          "gold": 4,
+          "correct": 4,
+          "splitInside": 0,
+          "missingEdges": 0,
+          "splitWords": 0,
+          "mergedWords": 0
+        },
+        "latin": {
+          "gold": 115,
+          "correct": 110,
+          "splitInside": 6,
+          "missingEdges": 1,
+          "splitWords": 4,
+          "mergedWords": 1
+        },
+        "other": {
+          "gold": 117,
+          "correct": 103,
+          "splitInside": 16,
+          "missingEdges": 3,
+          "splitWords": 14,
+          "mergedWords": 3
+        },
+        "number": {
+          "gold": 112,
+          "correct": 111,
+          "splitInside": 0,
+          "missingEdges": 1,
+          "splitWords": 0,
+          "mergedWords": 1
+        }
+      },
+      "byOOV": {
+        "thai-known": {
+          "gold": 6353,
+          "correct": 5970,
+          "splitInside": 96,
+          "missingEdges": 312,
+          "splitWords": 93,
+          "mergedWords": 301
+        },
+        "thai-unseen": {
+          "gold": 362,
+          "correct": 217,
+          "splitInside": 121,
+          "missingEdges": 51,
+          "splitWords": 109,
+          "mergedWords": 49
+        },
+        "nonthai-or-mixed": {
+          "gold": 348,
+          "correct": 328,
+          "splitInside": 22,
+          "missingEdges": 5,
+          "splitWords": 18,
+          "mergedWords": 5
+        }
+      },
+      "byCohort": {
+        "old": {
+          "gold": 1387,
+          "correct": 1282,
+          "splitInside": 64,
+          "missingEdges": 60,
+          "splitWords": 58,
+          "mergedWords": 57
+        },
+        "T54": {
+          "gold": 548,
+          "correct": 489,
+          "splitInside": 18,
+          "missingEdges": 46,
+          "splitWords": 18,
+          "mergedWords": 43
+        },
+        "T55": {
+          "gold": 274,
+          "correct": 255,
+          "splitInside": 0,
+          "missingEdges": 20,
+          "splitWords": 0,
+          "mergedWords": 19
+        },
+        "T56": {
+          "gold": 168,
+          "correct": 165,
+          "splitInside": 3,
+          "missingEdges": 0,
+          "splitWords": 3,
+          "mergedWords": 0
+        },
+        "T57": {
+          "gold": 72,
+          "correct": 71,
+          "splitInside": 1,
+          "missingEdges": 0,
+          "splitWords": 1,
+          "mergedWords": 0
+        },
+        "T63": {
+          "gold": 698,
+          "correct": 655,
+          "splitInside": 28,
+          "missingEdges": 18,
+          "splitWords": 27,
+          "mergedWords": 18
+        },
+        "T67": {
+          "gold": 572,
+          "correct": 537,
+          "splitInside": 10,
+          "missingEdges": 26,
+          "splitWords": 10,
+          "mergedWords": 26
+        },
+        "T71": {
+          "gold": 818,
+          "correct": 729,
+          "splitInside": 29,
+          "missingEdges": 68,
+          "splitWords": 27,
+          "mergedWords": 66
+        },
+        "T84": {
+          "gold": 360,
+          "correct": 336,
+          "splitInside": 4,
+          "missingEdges": 20,
+          "splitWords": 4,
+          "mergedWords": 20
+        },
+        "T92": {
+          "gold": 1033,
+          "correct": 954,
+          "splitInside": 38,
+          "missingEdges": 48,
+          "splitWords": 34,
+          "mergedWords": 47
+        },
+        "T99": {
+          "gold": 544,
+          "correct": 504,
+          "splitInside": 24,
+          "missingEdges": 26,
+          "splitWords": 19,
+          "mergedWords": 24
+        },
+        "T109": {
+          "gold": 589,
+          "correct": 538,
+          "splitInside": 20,
+          "missingEdges": 36,
+          "splitWords": 19,
+          "mergedWords": 35
+        }
+      },
+      "falseCut": 239,
+      "missingCut": 184
+    }
+  }
+}

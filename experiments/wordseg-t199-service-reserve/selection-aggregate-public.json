@@ -1,0 +1,76 @@
+{
+  "scope": "Evaluation reserve only: source-matched document-disjoint human-translated service dialogue diagnostic, original Taskmaster written held dev/test IDs only; not native Thai or novel source, no private conversations/audio/model/previous held labels. Raw references only exclusion.",
+  "source": {
+    "release": "https://github.com/vistec-AI/dataset-releases/releases/tag/scb-mt-en-th-2020_v1.0",
+    "download": "https://github.com/vistec-AI/dataset-releases/releases/download/scb-mt-en-th-2020_v1.0/scb-mt-en-th-2020.zip",
+    "subDataset": "task_master_1",
+    "license": "CC BY-SA 4.0",
+    "upstreamRepo": "https://github.com/google-research-datasets/Taskmaster",
+    "upstreamRevision": "d92cb6af3005f1dc09c39e75e7daf4a04905e00b",
+    "upstreamLicense": "CC BY 4.0",
+    "originalTrainDialogs": 6168,
+    "originalDevDialogs": 770,
+    "originalTestDialogs": 770,
+    "T194DocsChecked": 216,
+    "csvRows": 222733
+  },
+  "formatExcluded": {
+    "format-contact-longdigit-or-length": 3426
+  },
+  "preselectedCandidates": 2820,
+  "referenceCounts": {
+    "legacy-train-all": 36799,
+    "legacy-dev-raw": 339,
+    "v13-train": 10698,
+    "historic-final": 5136,
+    "historic-reviewed-raw": 3725,
+    "historic-raw-map": 2130,
+    "recent-raw": 2600,
+    "recent-train": 1985,
+    "T186-full-raw-including-final-train": 102,
+    "T194-all-candidates-including-final-train": 216,
+    "reserve-T143": 800,
+    "reserve-T144": 360,
+    "reserve-T155": 80,
+    "reserve-T159": 824,
+    "reserve-T164": 241,
+    "reserve-T172": 600,
+    "reserve-T177": 600,
+    "reserve-T178": 234,
+    "reserve-T187": 9932,
+    "reserve-T190": 131,
+    "reserve-T195": 144,
+    "official-raw": 40073
+  },
+  "exclusions": {
+    "legacy-train-all": 17,
+    "recent-raw": 1,
+    "reserve-T187": 3,
+    "official-raw": 3,
+    "same-dialog-family": 13,
+    "within-near": 1,
+    "manual-raw-contact-name-like": 3,
+    "manual-raw-payment-placeholder": 1
+  },
+  "preManualSelected": 180,
+  "rawManualExcluded": {
+    "contact-name-like": 3,
+    "payment-placeholder": 1
+  },
+  "rows": 176,
+  "uniqueSourceDialogs": 176,
+  "latinRows": 16,
+  "digitRows": 60,
+  "lengthRange": [
+    15,
+    121
+  ],
+  "batchSizes": [
+    30,
+    30,
+    29,
+    29,
+    29,
+    29
+  ]
+}
