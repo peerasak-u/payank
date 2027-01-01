@@ -1,0 +1,11 @@
+{
+  "scope": "Original LONG strict only38 <50. Before predictions D/E independently review ALL nonstrict raw. Require high both, no masks, exact LONG tokens (S may differ if valid/nested), at least two valid original reviewers and preserve every stable unmasked original unanimous L boundary (>=2 observations). At least 50 combined, 25 documents. If not eligible no predictions. E reviewers who selected source saw raw but no previous annotations/model must document source-aware status. No training, no general claim.",
+  "rows": 144,
+  "nonstrict": 106,
+  "batchCounts": [
+    27,
+    24,
+    26,
+    29
+  ]
+}

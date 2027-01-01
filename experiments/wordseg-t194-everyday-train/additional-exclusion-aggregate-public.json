@@ -1,0 +1,9 @@
+{
+  "scope": "Raw-only exact/near direct pairwise gate against newly frozen T195, no labels/model/reselection. Only training candidate eligibility narrows; T195 reserve unchanged.",
+  "trainRows": 216,
+  "reserveRows": 144,
+  "pairsChecked": 31104,
+  "quarantined": 0,
+  "remaining": 216,
+  "reasons": {}
+}

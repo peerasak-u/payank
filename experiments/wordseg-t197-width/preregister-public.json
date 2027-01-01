@@ -1,0 +1,3 @@
+{
+  "scope": "Exact fixed T170 matrix 375138 positions and T184 OOF .2 targets, SHA frozen. Matched 3-bit [-127,-80,-48,-24,0,16,32,64], fixed p06 ep4 seed6101/7103 scale .01432486979788792, threshold -.3, 31 feature hashes. Width only b18 archived, b19, b20. b19 2bit not included to isolate width; prior precision T176. Historical pre-T143 fit only; all arms report size, <=60219 preferred cap, <=100000 diagnostic. No held/official/reranking/promotion. Exact weight decode and packed/plain 785 fit-row parity, matched runtime timing on 100 historical own fit raw."
+}

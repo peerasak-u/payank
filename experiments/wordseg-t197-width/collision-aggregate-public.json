@@ -1,0 +1,24 @@
+{
+  "scope": "Train-only distinct already-hashed feature IDs; counts of additional collisions caused by table-width masking. Does not measure collisions in original feature hashing or label-conflict effects; no held/official.",
+  "positions": 375138,
+  "featureUses": 11629278,
+  "uniqueStoredFeatureIDs": 872744,
+  "maxStoredFeatureID": 1048575,
+  "widths": {
+    "18": {
+      "tableSlots": 262144,
+      "occupied": 261960,
+      "additionalAliasedIDs": 610784
+    },
+    "19": {
+      "tableSlots": 524288,
+      "occupied": 509882,
+      "additionalAliasedIDs": 362862
+    },
+    "20": {
+      "tableSlots": 1048576,
+      "occupied": 872744,
+      "additionalAliasedIDs": 0
+    }
+  }
+}

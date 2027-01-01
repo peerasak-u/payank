@@ -1,0 +1,12 @@
+import fs from'node:fs';import path from'node:path';import{pathToFileURL}from'node:url';import{execFileSync}from'node:child_process';
+const P=process.cwd(),W=path.dirname(P),R=process.env.PAYANK_WORKDIR||'/tmp/payank-next',rows=JSON.parse(fs.readFileSync(P+'/speed-own-fit-private.json'));if(rows.length!==100)throw Error('speed rows');
+const dirs=Object.fromEntries(fs.readdirSync(P+'/packages').sort().map(x=>[x,P+'/packages/'+x]));
+const med=a=>a.slice().sort((x,y)=>x-y)[Math.floor(a.length/2)];
+const cold={};for(let j=0;j<5;j++)for(const k of Object.keys(dirs)){
+ const script="import fs from'node:fs';import{pathToFileURL}from'node:url';const a=performance.now(),m=await import(pathToFileURL(process.argv[1]+'/node-loader.mjs'));const t=performance.now(),r=JSON.parse(fs.readFileSync(process.argv[2]))[0],s=performance.now();m.tokenize(r);process.stdout.write(JSON.stringify({importMs:t-a,firstMs:performance.now()-s}));";
+ const v=JSON.parse(execFileSync(process.execPath,['--input-type=module','-e',script,dirs[k],P+'/speed-own-fit-private.json'],{encoding:'utf8'}));(cold[k]??=[]).push(v)
+}
+const fn={},warm={};for(const [k,d]of Object.entries(dirs)){fn[k]=(await import(pathToFileURL(d+'/node-loader.mjs'))).tokenize;for(let j=0;j<4;j++)for(const s of rows)if(fn[k](s).join('')!==s)throw Error('lossless')}
+const keys=Object.keys(fn);for(let j=0;j<9;j++)for(const k of [...keys.slice(j%keys.length),...keys.slice(0,j%keys.length)]){const c=process.cpuUsage(),a=performance.now();let ts=[];for(const r of rows){let t=performance.now();fn[k](r);ts.push(performance.now()-t)}const b=process.cpuUsage(c);ts.sort((x,y)=>x-y);(warm[k]??=[]).push({cpuMs:(b.user+b.system)/1000,wallMs:performance.now()-a,p50:ts[49],p95:ts[94]})}
+const out={scope:'Cold fresh Node process import + first tokenize, warm same process interleaved 100 raw texts, no labels. Stored size separate from expanded runtime memory. Timing under shared environment may fluctuate.',rows:rows.length,chars:rows.join('').length,cold:Object.fromEntries(Object.entries(cold).map(([k,v])=>[k,{importMs:med(v.map(x=>x.importMs)),firstMs:med(v.map(x=>x.firstMs))}])),warm:Object.fromEntries(Object.entries(warm).map(([k,v])=>[k,Object.fromEntries(['cpuMs','wallMs','p50','p95'].map(f=>[f,med(v.map(x=>x[f]))]))])),coldSamples:cold,warmSamples:warm};
+fs.writeFileSync('speed-aggregate.json',JSON.stringify(out,null,2)+'\n');console.log(JSON.stringify({cold:out.cold,warm:out.warm}));

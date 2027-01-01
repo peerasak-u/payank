@@ -1,0 +1,12 @@
+{
+  "raw": 144,
+  "longStrict": 38,
+  "shortLongStrict": 26,
+  "partial": 103,
+  "rejected": 3,
+  "invalid": 3,
+  "unlocalized": 0,
+  "docsWithStrict": 33,
+  "eligiblePrimary": false,
+  "scope": "Predeclared primary exact unanimous LONG with all high and individually valid S/L, no uncertainty; short label need not agree unless separately counting strict intersection. Partial stable LONG diagnostic only. EVAL-only."
+}

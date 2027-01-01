@@ -1,0 +1,14 @@
+{
+  "scope": "Optional LONG granularity evaluation only, travel/everyday independent raw. Preselected 4,096 head cached package primary (smallest; no rerank); 8,192 second diagnostic. Frozen T131 default SHORT comparator, no model edits or official evaluation. Three independent blind S/L labels; primary gold LONG only when all three high confidence, exact same LONG tokens, valid full S/L nested, exact reconstruction, no uncertainty; SHORT labels can disagree if LONG exact (separately record strict S/L intersection). Need >=50 LONG-strict rows, >=25 source documents; else additional D/E blind adjudication on all nonstrict with exact high LONG agreement and preserve original stable unmasked L positions with >=2 valid reviewers; gate same; no predictions if inadequate. Paired document-cluster bootstrap 1000, micro nonwhitespace span LONG Word F1 primary; require +.5pp and positive lower CI vs frozen SHORT, no more than 1pp negative on available source category. SHORT exact output parity all reserve rows independently required. Retire reserve; no training/general claim or automatic promotion. Before scoring, recheck any finalized T194 train raw against T195; if overlap quarantine train candidates, not reserve.",
+  "models": {
+    "T131": {
+      "bytes": 42587
+    },
+    "long4": {
+      "bytes": 47221
+    },
+    "long8": {
+      "bytes": 51317
+    }
+  }
+}

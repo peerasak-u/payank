@@ -1,0 +1,25 @@
+{
+  "scope": "T194 everyday data train only; legal positions with both criteria trusted, identical feature bytes across all arms; exclude either mask.",
+  "rows": 198,
+  "legal": 4885,
+  "shortMasked": 61,
+  "longMasked": 84,
+  "eitherMasked": 102,
+  "positions": 4783,
+  "Spositive": 1556,
+  "Lpositive": 1527,
+  "disagree": 29,
+  "bySource": {
+    "SCB-MT-EN-TH-2020-task_master_1-human-professional-translation": {
+      "rows": 198,
+      "legal": 4885,
+      "shortMasked": 61,
+      "longMasked": 84,
+      "eitherMasked": 102,
+      "positions": 4783,
+      "Spositive": 1556,
+      "Lpositive": 1527,
+      "disagree": 29
+    }
+  }
+}

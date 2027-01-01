@@ -1,0 +1,60 @@
+{
+  "raw": 216,
+  "additionalExclusion": 0,
+  "invalid": 3,
+  "unlocalizedUncertainty": 0,
+  "localizedUncertainty": 7,
+  "nonThaiDisagree": 7,
+  "tooMuchMask": 8,
+  "accepted": 198,
+  "strict": 122,
+  "partial": 76,
+  "legal": 4885,
+  "masked": 102,
+  "trusted": 4783,
+  "bySourceBand": {
+    "uber": {
+      "raw": 36,
+      "accepted": 32,
+      "legal": 822,
+      "masked": 13,
+      "trusted": 809
+    },
+    "movie": {
+      "raw": 36,
+      "accepted": 35,
+      "legal": 804,
+      "masked": 15,
+      "trusted": 789
+    },
+    "restaurant": {
+      "raw": 36,
+      "accepted": 33,
+      "legal": 796,
+      "masked": 20,
+      "trusted": 776
+    },
+    "coffee": {
+      "raw": 36,
+      "accepted": 31,
+      "legal": 757,
+      "masked": 15,
+      "trusted": 742
+    },
+    "pizza": {
+      "raw": 36,
+      "accepted": 34,
+      "legal": 894,
+      "masked": 26,
+      "trusted": 868
+    },
+    "auto": {
+      "raw": 36,
+      "accepted": 33,
+      "legal": 812,
+      "masked": 13,
+      "trusted": 799
+    }
+  },
+  "scope": "Three independent blind NECTEC-inspired reviews. Only jointly trusted legal EGC positions train; uncertainty and disagreements mask, invalid/unlocalized/non-Thai or >10% masked rows quarantined. No inherited labels, no reserve/official training. AI consensus is not human gold."
+}

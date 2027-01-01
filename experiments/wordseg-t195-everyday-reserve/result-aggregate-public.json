@@ -1,0 +1,62 @@
+{
+  "scope": "Optional LONG granularity evaluation only, travel/everyday independent raw. Preselected 4,096 head cached package primary (smallest; no rerank); 8,192 second diagnostic. Frozen T131 default SHORT comparator, no model edits or official evaluation. Three independent blind S/L labels; primary gold LONG only when all three high confidence, exact same LONG tokens, valid full S/L nested, exact reconstruction, no uncertainty; SHORT labels can disagree if LONG exact (separately record strict S/L intersection). Need >=50 LONG-strict rows, >=25 source documents; else additional D/E blind adjudication on all nonstrict with exact high LONG agreement and preserve original stable unmasked L positions with >=2 valid reviewers; gate same; no predictions if inadequate. Paired document-cluster bootstrap 1000, micro nonwhitespace span LONG Word F1 primary; require +.5pp and positive lower CI vs frozen SHORT, no more than 1pp negative on available source category. SHORT exact output parity all reserve rows independently required. Retire reserve; no training/general claim or automatic promotion. Before scoring, recheck any finalized T194 train raw against T195; if overlap quarantine train candidates, not reserve.",
+  "rawRowsShortParityAndLongNested": 144,
+  "originalLongStrictRows": 38,
+  "adjudicatedRows": 22,
+  "combinedRows": 60,
+  "docsWithStrict": 47,
+  "partialRows": 81,
+  "metrics": {
+    "T131": {
+      "wordF1": 0.8436018957345972,
+      "originalStrictWordF1": 0.84625
+    },
+    "long4": {
+      "wordF1": 0.8575624082232012,
+      "originalStrictWordF1": 0.8542713567839196
+    },
+    "long8": {
+      "wordF1": 0.8561995597945709,
+      "originalStrictWordF1": 0.8544542032622334
+    }
+  },
+  "stable": {
+    "T131": {
+      "rows": 141,
+      "eligible": 10705,
+      "masked": 188,
+      "boundaryF1": 0.9333572196345395
+    },
+    "long4": {
+      "rows": 141,
+      "eligible": 10705,
+      "masked": 188,
+      "boundaryF1": 0.9371284453251666
+    },
+    "long8": {
+      "rows": 141,
+      "eligible": 10705,
+      "masked": 188,
+      "boundaryF1": 0.9376351838500361
+    }
+  },
+  "comparison": {
+    "long4": {
+      "deltaPP": 1.396051248860397,
+      "clusterBootstrap95PP": [
+        0.39119944214209834,
+        2.7823668121037537
+      ]
+    },
+    "long8": {
+      "deltaPP": 1.2597664059973646,
+      "clusterBootstrap95PP": [
+        0.2598762940061672,
+        2.5905346102215843
+      ]
+    }
+  },
+  "eligiblePrimaryLongTransfer": true,
+  "categoryScope": "No predeclared distinct domain categories; one travel source. No category-based post-selection.",
+  "officialPromotionAllowed": false
+}

@@ -1,0 +1,16 @@
+{
+  "baselinePositions": 375138,
+  "everydayPositions": 4783,
+  "status": "ready",
+  "totalPositions": 379921,
+  "updatesPerArm": 1519684,
+  "labelStrata": {
+    "00": 3227,
+    "10": 29,
+    "11": 1527
+  },
+  "hashes": {
+    "new": {},
+    "repeat": {}
+  }
+}
