@@ -1,0 +1,38 @@
+[
+  {
+    "fold": 0,
+    "half": 0,
+    "positions": 52548,
+    "roots": 1503
+  },
+  {
+    "fold": 0,
+    "half": 1,
+    "positions": 56233,
+    "roots": 1647
+  },
+  {
+    "fold": 1,
+    "half": 0,
+    "positions": 54057,
+    "roots": 1611
+  },
+  {
+    "fold": 1,
+    "half": 1,
+    "positions": 55176,
+    "roots": 1568
+  },
+  {
+    "fold": 2,
+    "half": 0,
+    "positions": 55158,
+    "roots": 1583
+  },
+  {
+    "fold": 2,
+    "half": 1,
+    "positions": 51744,
+    "roots": 1533
+  }
+]

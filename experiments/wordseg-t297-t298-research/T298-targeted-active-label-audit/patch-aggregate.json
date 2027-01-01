@@ -1,0 +1,6 @@
+{
+  "scope": "Private proposed curated v14 S-only patch, not replacement or model promotion. Full original rows preserved except 49 independently reviewed target boundaries and nested LONG mask if required.",
+  "rows": 10698,
+  "changedRows": 49,
+  "maskedLongPositions": 0
+}
