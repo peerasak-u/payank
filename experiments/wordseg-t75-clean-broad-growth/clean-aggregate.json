@@ -1,0 +1,11 @@
+{
+  "scope": "T75 clean-only broad growth from v4 + newly reannotated broad old raw passages, no old labels. Separate task masks, original quality seed preserved. No legacy weak labels or external teacher, no benchmark training.",
+  "rows": 5318,
+  "by_source": {
+    "T73-coverage": 4133,
+    "T72-broad": 1185
+  },
+  "shortMasked": 759,
+  "longMasked": 1393,
+  "chars": 234320
+}

@@ -1,0 +1,41 @@
+{
+  "scope": "Post-annotation comparison of broad source-stratified raw old train against own newly reviewed short consensus; not a population estimate across all 33k or human gold. Old weak labels excluded from all clean training.",
+  "by_source": {
+    "tatoeba": {
+      "rows": 336,
+      "positions": 5252,
+      "disagreements": 191,
+      "extraOldCuts": 165,
+      "missingOldCuts": 26,
+      "noCachedThaiPositions": 20,
+      "disagreementRate": 0.036367098248286364
+    },
+    "wiki": {
+      "rows": 415,
+      "positions": 13972,
+      "disagreements": 1159,
+      "extraOldCuts": 1112,
+      "missingOldCuts": 47,
+      "noCachedThaiPositions": 23,
+      "disagreementRate": 0.08295161752075579
+    },
+    "talpco-weakword": {
+      "rows": 340,
+      "positions": 5582,
+      "disagreements": 152,
+      "extraOldCuts": 139,
+      "missingOldCuts": 13,
+      "noCachedThaiPositions": 41,
+      "disagreementRate": 0.02723038337513436
+    },
+    "syntheticNER": {
+      "rows": 94,
+      "positions": 2410,
+      "disagreements": 66,
+      "extraOldCuts": 30,
+      "missingOldCuts": 36,
+      "noCachedThaiPositions": 7,
+      "disagreementRate": 0.027385892116182572
+    }
+  }
+}

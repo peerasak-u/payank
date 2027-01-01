@@ -1,0 +1,22 @@
+{
+  "scope": "Clean-only teacher weights from T79 fit-best row-balanced hard-short clean consensus, no old-label or external model targets. Zero level exact, quantizer fits observed training features only, unobserved features remain zero. Teacher-only vs hard-short/teacher mixture distillation.",
+  "positions": 142375,
+  "arms": [
+    {
+      "bits": 18,
+      "teacherId": "hardbalanced-b18-ep4-float",
+      "observedCoefficients": 261526,
+      "unobservedCoefficients": 618,
+      "levels": [
+        -127,
+        -29,
+        0,
+        29
+      ],
+      "scale": 0.013099426870740038,
+      "bias": -0.5055919408798217,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 65541
+    }
+  ]
+}

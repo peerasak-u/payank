@@ -1,0 +1,1371 @@
+{
+  "normalization": {
+    "primary": "NFC casefold trim/collapse all Unicode whitespace runs",
+    "strict_alt": "exact Unicode NFC casefold; no whitespace normalization",
+    "forgiving_alt": "NFC casefold remove all whitespace; diagnostic only, not dedup recommendation"
+  },
+  "row_duplicates": {
+    "primary": {
+      "baseline_unique": 4133,
+      "baseline_duplicate_excess": 0,
+      "candidate_unique": 1185,
+      "candidate_duplicate_excess": 0,
+      "shared_distinct_keys": 0,
+      "candidate_rows_already_in_base": 0,
+      "novel_candidate_distinct_keys": 1185,
+      "union_distinct_keys": 5318,
+      "tokens_overlap_conflicting_any": 0,
+      "tokens_overlap_no_identical_label_signature": 0,
+      "longTokens_overlap_conflicting_any": 0,
+      "longTokens_overlap_no_identical_label_signature": 0
+    },
+    "strict_alt": {
+      "baseline_unique": 4133,
+      "baseline_duplicate_excess": 0,
+      "candidate_unique": 1185,
+      "candidate_duplicate_excess": 0,
+      "shared_distinct_keys": 0,
+      "candidate_rows_already_in_base": 0,
+      "novel_candidate_distinct_keys": 1185,
+      "union_distinct_keys": 5318
+    },
+    "forgiving_alt": {
+      "baseline_unique": 4133,
+      "baseline_duplicate_excess": 0,
+      "candidate_unique": 1185,
+      "candidate_duplicate_excess": 0,
+      "shared_distinct_keys": 0,
+      "candidate_rows_already_in_base": 0,
+      "novel_candidate_distinct_keys": 1185,
+      "union_distinct_keys": 5318
+    }
+  },
+  "language_definition": "Thai token: all code points in Thai letter/mark ranges U+0E01..0E3A or U+0E40..0E4E and at least one Thai consonant; no Thai digits, mixed-token strings or punctuation tokens. Length is code points including combining marks. Context pairs/triples skip whitespace-only tokens and do not skip punctuation or non-Thai tokens. Script transition counts are physically adjacent code points; Thai marks included; Latin uses Unicode name/category. Orthographic proxies overlap and are not linguistic origin labels.",
+  "proxy_regex": {
+    "rare_Indic_consonants": "[ฆฌฎฏฐฑฒณธภศษฬ]",
+    "double_ro": "รร",
+    "thanthakhat": "์",
+    "mai_taikhu": "็",
+    "doubled_loan_consonants": "([กขคจชซดตทนบปพฟมรลส])\\1",
+    "loan_like_initial_cluster": "^(?:ฟร|ฟล|บล|บร|ดร|ทร|คร|คล|กร|กล|ปร|ปล|สต|สป|สก|สค|สล|สม|สน|สว|ชร|ซล|ซร)"
+  },
+  "variants": {
+    "tokens": {
+      "base_all": {
+        "rows": 4133,
+        "source_rows": {
+          "T69-targeted": 3573,
+          "T71-coverage": 560
+        },
+        "all_label_tokens": 44450,
+        "thai_token_occurrences": 37972,
+        "thai_token_types": 6018,
+        "thai_occurrence_lengths_codepoints": {
+          "1-2": 4445,
+          "3-4": 19895,
+          "5-6": 6637,
+          "7-8": 4443,
+          "9-12": 2142,
+          ">12": 410
+        },
+        "thai_type_lengths_codepoints": {
+          "1-2": 133,
+          "3-4": 1264,
+          "5-6": 1621,
+          "7-8": 1614,
+          "9-12": 1134,
+          ">12": 252
+        },
+        "thai_row_count_buckets": {
+          "0-3": 202,
+          "16-30": 266,
+          "4-7": 1905,
+          "8-15": 1653,
+          ">30": 107
+        },
+        "row_nonspace_codepoint_buckets": {
+          "0-15": 120,
+          "16-30": 1454,
+          "31-60": 1951,
+          "61-120": 407,
+          ">120": 201
+        },
+        "thai_tokens_per_row_percentiles": {
+          "p10": 4,
+          "p50": 7,
+          "p90": 15,
+          "max": 57
+        },
+        "nonspace_codepoints_per_row_percentiles": {
+          "p10": 22,
+          "p50": 34,
+          "p90": 74,
+          "max": 217
+        },
+        "context_summary": {
+          "rows_at_least_1_pure_thai_token": 4133,
+          "rows_thai_tokens_0_3": 202,
+          "rows_thai_tokens_16_plus": 373,
+          "rows_thai_tokens_31_plus": 107
+        },
+        "thai_type_frequency_buckets": {
+          "1": 3343,
+          "2": 900,
+          "3-5": 820,
+          "6-10": 389,
+          ">10": 566
+        },
+        "distinct_adjacent_thai_token_pairs_ignoring_whitespace_only": 23336,
+        "distinct_internal_thai_token_triples_ignoring_whitespace_only": 25865,
+        "thai_types_with_2_plus_distinct_internal_left_right_contexts": 1998,
+        "thai_types_with_5_plus_distinct_internal_left_right_contexts": 813,
+        "mixed_rows_presence": {
+          "Thai+Latin": 473,
+          "Thai+Digit": 837,
+          "Thai+OtherLetter": 4,
+          "Thai+Latin+Digit": 264
+        },
+        "mixed_rows_with_presence_but_no_direct_transition": {
+          "Thai+Latin": 255,
+          "Thai+Digit": 454,
+          "Thai+OtherLetter": 4
+        },
+        "mixed_label_tokens": {
+          "Thai+Latin": 0,
+          "Thai+Digit": 8,
+          "Thai+OtherLetter": 0
+        },
+        "direct_adjacent_char_transition_occurrences": {
+          "Thai→Digit": 376,
+          "Thai→Latin": 229,
+          "Digit→Thai": 266,
+          "Latin→Thai": 110
+        },
+        "rows_with_each_direct_transition": {
+          "Thai→Digit": 328,
+          "Thai→Latin": 202,
+          "Digit→Thai": 224,
+          "Latin→Thai": 97
+        },
+        "orthographic_proxy": {
+          "rare_Indic_consonants": {
+            "types": 778,
+            "occurrences": 2523,
+            "rows": 1623
+          },
+          "double_ro": {
+            "types": 109,
+            "occurrences": 253,
+            "rows": 227
+          },
+          "thanthakhat": {
+            "types": 842,
+            "occurrences": 1429,
+            "rows": 1067
+          },
+          "mai_taikhu": {
+            "types": 219,
+            "occurrences": 1203,
+            "rows": 978
+          },
+          "doubled_loan_consonants": {
+            "types": 305,
+            "occurrences": 905,
+            "rows": 782
+          },
+          "loan_like_initial_cluster": {
+            "types": 440,
+            "occurrences": 1841,
+            "rows": 1380
+          }
+        }
+      },
+      "candidate_all": {
+        "rows": 1185,
+        "source_rows": {
+          "tatoeba": 336,
+          "wiki": 415,
+          "talpco-weakword": 340,
+          "syntheticNER": 94
+        },
+        "all_label_tokens": 11313,
+        "thai_token_occurrences": 9833,
+        "thai_token_types": 2633,
+        "thai_occurrence_lengths_codepoints": {
+          "1-2": 1110,
+          "3-4": 5085,
+          "5-6": 1592,
+          "7-8": 1235,
+          "9-12": 713,
+          ">12": 98
+        },
+        "thai_type_lengths_codepoints": {
+          "1-2": 70,
+          "3-4": 672,
+          "5-6": 679,
+          "7-8": 639,
+          "9-12": 489,
+          ">12": 84
+        },
+        "thai_row_count_buckets": {
+          "0-3": 27,
+          "16-30": 96,
+          "4-7": 651,
+          "8-15": 409,
+          ">30": 2
+        },
+        "row_nonspace_codepoint_buckets": {
+          "16-30": 551,
+          "31-60": 455,
+          "61-120": 156,
+          ">120": 23
+        },
+        "thai_tokens_per_row_percentiles": {
+          "p10": 4,
+          "p50": 7,
+          "p90": 14,
+          "max": 37
+        },
+        "nonspace_codepoints_per_row_percentiles": {
+          "p10": 20,
+          "p50": 32,
+          "p90": 74,
+          "max": 140
+        },
+        "context_summary": {
+          "rows_at_least_1_pure_thai_token": 1185,
+          "rows_thai_tokens_0_3": 27,
+          "rows_thai_tokens_16_plus": 98,
+          "rows_thai_tokens_31_plus": 2
+        },
+        "thai_type_frequency_buckets": {
+          "1": 1675,
+          "2": 347,
+          "3-5": 324,
+          "6-10": 142,
+          ">10": 145
+        },
+        "distinct_adjacent_thai_token_pairs_ignoring_whitespace_only": 6650,
+        "distinct_internal_thai_token_triples_ignoring_whitespace_only": 6702,
+        "thai_types_with_2_plus_distinct_internal_left_right_contexts": 701,
+        "thai_types_with_5_plus_distinct_internal_left_right_contexts": 248,
+        "mixed_rows_presence": {
+          "Thai+Latin": 51,
+          "Thai+Digit": 197,
+          "Thai+OtherLetter": 0,
+          "Thai+Latin+Digit": 32
+        },
+        "mixed_rows_with_presence_but_no_direct_transition": {
+          "Thai+Latin": 17,
+          "Thai+Digit": 116,
+          "Thai+OtherLetter": 0
+        },
+        "mixed_label_tokens": {
+          "Thai+Latin": 0,
+          "Thai+Digit": 0,
+          "Thai+OtherLetter": 0
+        },
+        "direct_adjacent_char_transition_occurrences": {
+          "Thai→Latin": 35,
+          "Latin→Thai": 26,
+          "Thai→Digit": 101,
+          "Digit→Thai": 84
+        },
+        "rows_with_each_direct_transition": {
+          "Thai→Latin": 30,
+          "Thai→Digit": 78,
+          "Digit→Thai": 68,
+          "Latin→Thai": 22
+        },
+        "orthographic_proxy": {
+          "rare_Indic_consonants": {
+            "types": 350,
+            "occurrences": 805,
+            "rows": 534
+          },
+          "double_ro": {
+            "types": 42,
+            "occurrences": 60,
+            "rows": 53
+          },
+          "thanthakhat": {
+            "types": 302,
+            "occurrences": 400,
+            "rows": 292
+          },
+          "mai_taikhu": {
+            "types": 84,
+            "occurrences": 365,
+            "rows": 294
+          },
+          "doubled_loan_consonants": {
+            "types": 104,
+            "occurrences": 205,
+            "rows": 178
+          },
+          "loan_like_initial_cluster": {
+            "types": 157,
+            "occurrences": 573,
+            "rows": 445
+          }
+        }
+      },
+      "candidate_novel_primary_rows": {
+        "rows": 1185,
+        "source_rows": {
+          "tatoeba": 336,
+          "wiki": 415,
+          "talpco-weakword": 340,
+          "syntheticNER": 94
+        },
+        "all_label_tokens": 11313,
+        "thai_token_occurrences": 9833,
+        "thai_token_types": 2633,
+        "thai_occurrence_lengths_codepoints": {
+          "1-2": 1110,
+          "3-4": 5085,
+          "5-6": 1592,
+          "7-8": 1235,
+          "9-12": 713,
+          ">12": 98
+        },
+        "thai_type_lengths_codepoints": {
+          "1-2": 70,
+          "3-4": 672,
+          "5-6": 679,
+          "7-8": 639,
+          "9-12": 489,
+          ">12": 84
+        },
+        "thai_row_count_buckets": {
+          "0-3": 27,
+          "16-30": 96,
+          "4-7": 651,
+          "8-15": 409,
+          ">30": 2
+        },
+        "row_nonspace_codepoint_buckets": {
+          "16-30": 551,
+          "31-60": 455,
+          "61-120": 156,
+          ">120": 23
+        },
+        "thai_tokens_per_row_percentiles": {
+          "p10": 4,
+          "p50": 7,
+          "p90": 14,
+          "max": 37
+        },
+        "nonspace_codepoints_per_row_percentiles": {
+          "p10": 20,
+          "p50": 32,
+          "p90": 74,
+          "max": 140
+        },
+        "context_summary": {
+          "rows_at_least_1_pure_thai_token": 1185,
+          "rows_thai_tokens_0_3": 27,
+          "rows_thai_tokens_16_plus": 98,
+          "rows_thai_tokens_31_plus": 2
+        },
+        "thai_type_frequency_buckets": {
+          "1": 1675,
+          "2": 347,
+          "3-5": 324,
+          "6-10": 142,
+          ">10": 145
+        },
+        "distinct_adjacent_thai_token_pairs_ignoring_whitespace_only": 6650,
+        "distinct_internal_thai_token_triples_ignoring_whitespace_only": 6702,
+        "thai_types_with_2_plus_distinct_internal_left_right_contexts": 701,
+        "thai_types_with_5_plus_distinct_internal_left_right_contexts": 248,
+        "mixed_rows_presence": {
+          "Thai+Latin": 51,
+          "Thai+Digit": 197,
+          "Thai+OtherLetter": 0,
+          "Thai+Latin+Digit": 32
+        },
+        "mixed_rows_with_presence_but_no_direct_transition": {
+          "Thai+Latin": 17,
+          "Thai+Digit": 116,
+          "Thai+OtherLetter": 0
+        },
+        "mixed_label_tokens": {
+          "Thai+Latin": 0,
+          "Thai+Digit": 0,
+          "Thai+OtherLetter": 0
+        },
+        "direct_adjacent_char_transition_occurrences": {
+          "Thai→Latin": 35,
+          "Latin→Thai": 26,
+          "Thai→Digit": 101,
+          "Digit→Thai": 84
+        },
+        "rows_with_each_direct_transition": {
+          "Thai→Latin": 30,
+          "Thai→Digit": 78,
+          "Digit→Thai": 68,
+          "Latin→Thai": 22
+        },
+        "orthographic_proxy": {
+          "rare_Indic_consonants": {
+            "types": 350,
+            "occurrences": 805,
+            "rows": 534
+          },
+          "double_ro": {
+            "types": 42,
+            "occurrences": 60,
+            "rows": 53
+          },
+          "thanthakhat": {
+            "types": 302,
+            "occurrences": 400,
+            "rows": 292
+          },
+          "mai_taikhu": {
+            "types": 84,
+            "occurrences": 365,
+            "rows": 294
+          },
+          "doubled_loan_consonants": {
+            "types": 104,
+            "occurrences": 205,
+            "rows": 178
+          },
+          "loan_like_initial_cluster": {
+            "types": 157,
+            "occurrences": 573,
+            "rows": 445
+          }
+        }
+      },
+      "deduplicated_union": {
+        "rows": 5318,
+        "source_rows": {
+          "T69-targeted": 3573,
+          "T71-coverage": 560,
+          "tatoeba": 336,
+          "wiki": 415,
+          "talpco-weakword": 340,
+          "syntheticNER": 94
+        },
+        "all_label_tokens": 55763,
+        "thai_token_occurrences": 47805,
+        "thai_token_types": 7050,
+        "thai_occurrence_lengths_codepoints": {
+          "1-2": 5555,
+          "3-4": 24980,
+          "5-6": 8229,
+          "7-8": 5678,
+          "9-12": 2855,
+          ">12": 508
+        },
+        "thai_type_lengths_codepoints": {
+          "1-2": 138,
+          "3-4": 1376,
+          "5-6": 1894,
+          "7-8": 1897,
+          "9-12": 1427,
+          ">12": 318
+        },
+        "thai_row_count_buckets": {
+          "0-3": 229,
+          "16-30": 362,
+          "4-7": 2556,
+          "8-15": 2062,
+          ">30": 109
+        },
+        "row_nonspace_codepoint_buckets": {
+          "0-15": 120,
+          "16-30": 2005,
+          "31-60": 2406,
+          "61-120": 563,
+          ">120": 224
+        },
+        "thai_tokens_per_row_percentiles": {
+          "p10": 4,
+          "p50": 7,
+          "p90": 14,
+          "max": 57
+        },
+        "nonspace_codepoints_per_row_percentiles": {
+          "p10": 21,
+          "p50": 34,
+          "p90": 74,
+          "max": 217
+        },
+        "context_summary": {
+          "rows_at_least_1_pure_thai_token": 5318,
+          "rows_thai_tokens_0_3": 229,
+          "rows_thai_tokens_16_plus": 471,
+          "rows_thai_tokens_31_plus": 109
+        },
+        "thai_type_frequency_buckets": {
+          "1": 3944,
+          "2": 1049,
+          "3-5": 925,
+          "6-10": 451,
+          ">10": 681
+        },
+        "distinct_adjacent_thai_token_pairs_ignoring_whitespace_only": 28267,
+        "distinct_internal_thai_token_triples_ignoring_whitespace_only": 32161,
+        "thai_types_with_2_plus_distinct_internal_left_right_contexts": 2318,
+        "thai_types_with_5_plus_distinct_internal_left_right_contexts": 958,
+        "mixed_rows_presence": {
+          "Thai+Latin": 524,
+          "Thai+Digit": 1034,
+          "Thai+OtherLetter": 4,
+          "Thai+Latin+Digit": 296
+        },
+        "mixed_rows_with_presence_but_no_direct_transition": {
+          "Thai+Latin": 272,
+          "Thai+Digit": 570,
+          "Thai+OtherLetter": 4
+        },
+        "mixed_label_tokens": {
+          "Thai+Latin": 0,
+          "Thai+Digit": 8,
+          "Thai+OtherLetter": 0
+        },
+        "direct_adjacent_char_transition_occurrences": {
+          "Thai→Digit": 477,
+          "Thai→Latin": 264,
+          "Digit→Thai": 350,
+          "Latin→Thai": 136
+        },
+        "rows_with_each_direct_transition": {
+          "Thai→Digit": 406,
+          "Thai→Latin": 232,
+          "Digit→Thai": 292,
+          "Latin→Thai": 119
+        },
+        "orthographic_proxy": {
+          "rare_Indic_consonants": {
+            "types": 929,
+            "occurrences": 3328,
+            "rows": 2157
+          },
+          "double_ro": {
+            "types": 133,
+            "occurrences": 313,
+            "rows": 280
+          },
+          "thanthakhat": {
+            "types": 1039,
+            "occurrences": 1829,
+            "rows": 1359
+          },
+          "mai_taikhu": {
+            "types": 261,
+            "occurrences": 1568,
+            "rows": 1272
+          },
+          "doubled_loan_consonants": {
+            "types": 367,
+            "occurrences": 1110,
+            "rows": 960
+          },
+          "loan_like_initial_cluster": {
+            "types": 490,
+            "occurrences": 2414,
+            "rows": 1825
+          }
+        }
+      },
+      "novelty": {
+        "new_thai_token_types_on_novel_rows": 1032,
+        "new_types_by_length_codepoints": {
+          "1-2": 5,
+          "3-4": 112,
+          "5-6": 273,
+          "7-8": 283,
+          "9-12": 293,
+          ">12": 66
+        },
+        "new_types_observed_only_once_in_novel_rows": 936,
+        "new_types_observed_2plus_in_novel_rows": 96,
+        "novel_rows_thai_occurrences_with_new_type": 1178,
+        "new_adjacent_thai_pairs": 4931,
+        "new_internal_thai_triples": 6296,
+        "new_internal_context_triples_for_baseline_known_center_types": 5519,
+        "baseline_types_gain_new_internal_context": 1272,
+        "new_types_matching_each_proxy": {
+          "rare_Indic_consonants": 151,
+          "double_ro": 24,
+          "thanthakhat": 197,
+          "mai_taikhu": 42,
+          "doubled_loan_consonants": 62,
+          "loan_like_initial_cluster": 50
+        }
+      }
+    },
+    "longTokens": {
+      "base_all": {
+        "rows": 4133,
+        "source_rows": {
+          "T69-targeted": 3573,
+          "T71-coverage": 560
+        },
+        "all_label_tokens": 42389,
+        "thai_token_occurrences": 35914,
+        "thai_token_types": 6439,
+        "thai_occurrence_lengths_codepoints": {
+          "1-2": 4359,
+          "3-4": 18579,
+          "5-6": 5811,
+          "7-8": 3889,
+          "9-12": 2202,
+          ">12": 1074
+        },
+        "thai_type_lengths_codepoints": {
+          "1-2": 129,
+          "3-4": 1199,
+          "5-6": 1484,
+          "7-8": 1462,
+          "9-12": 1313,
+          ">12": 852
+        },
+        "thai_row_count_buckets": {
+          "0-3": 333,
+          "16-30": 230,
+          "4-7": 1997,
+          "8-15": 1473,
+          ">30": 100
+        },
+        "row_nonspace_codepoint_buckets": {
+          "0-15": 120,
+          "16-30": 1454,
+          "31-60": 1951,
+          "61-120": 407,
+          ">120": 201
+        },
+        "thai_tokens_per_row_percentiles": {
+          "p10": 4,
+          "p50": 7,
+          "p90": 14,
+          "max": 57
+        },
+        "nonspace_codepoints_per_row_percentiles": {
+          "p10": 22,
+          "p50": 34,
+          "p90": 74,
+          "max": 217
+        },
+        "context_summary": {
+          "rows_at_least_1_pure_thai_token": 4131,
+          "rows_thai_tokens_0_3": 333,
+          "rows_thai_tokens_16_plus": 330,
+          "rows_thai_tokens_31_plus": 100
+        },
+        "thai_type_frequency_buckets": {
+          "1": 3925,
+          "2": 883,
+          "3-5": 761,
+          "6-10": 363,
+          ">10": 507
+        },
+        "distinct_adjacent_thai_token_pairs_ignoring_whitespace_only": 22399,
+        "distinct_internal_thai_token_triples_ignoring_whitespace_only": 24255,
+        "thai_types_with_2_plus_distinct_internal_left_right_contexts": 1809,
+        "thai_types_with_5_plus_distinct_internal_left_right_contexts": 734,
+        "mixed_rows_presence": {
+          "Thai+Latin": 473,
+          "Thai+Digit": 837,
+          "Thai+OtherLetter": 4,
+          "Thai+Latin+Digit": 264
+        },
+        "mixed_rows_with_presence_but_no_direct_transition": {
+          "Thai+Latin": 255,
+          "Thai+Digit": 454,
+          "Thai+OtherLetter": 4
+        },
+        "mixed_label_tokens": {
+          "Thai+Latin": 3,
+          "Thai+Digit": 9,
+          "Thai+OtherLetter": 0
+        },
+        "direct_adjacent_char_transition_occurrences": {
+          "Thai→Digit": 376,
+          "Thai→Latin": 229,
+          "Digit→Thai": 266,
+          "Latin→Thai": 110
+        },
+        "rows_with_each_direct_transition": {
+          "Thai→Digit": 328,
+          "Thai→Latin": 202,
+          "Digit→Thai": 224,
+          "Latin→Thai": 97
+        },
+        "orthographic_proxy": {
+          "rare_Indic_consonants": {
+            "types": 1010,
+            "occurrences": 2392,
+            "rows": 1618
+          },
+          "double_ro": {
+            "types": 146,
+            "occurrences": 256,
+            "rows": 233
+          },
+          "thanthakhat": {
+            "types": 944,
+            "occurrences": 1392,
+            "rows": 1062
+          },
+          "mai_taikhu": {
+            "types": 258,
+            "occurrences": 1203,
+            "rows": 978
+          },
+          "doubled_loan_consonants": {
+            "types": 396,
+            "occurrences": 928,
+            "rows": 810
+          },
+          "loan_like_initial_cluster": {
+            "types": 481,
+            "occurrences": 1689,
+            "rows": 1295
+          }
+        }
+      },
+      "candidate_all": {
+        "rows": 1185,
+        "source_rows": {
+          "tatoeba": 336,
+          "wiki": 415,
+          "talpco-weakword": 340,
+          "syntheticNER": 94
+        },
+        "all_label_tokens": 10923,
+        "thai_token_occurrences": 9443,
+        "thai_token_types": 2602,
+        "thai_occurrence_lengths_codepoints": {
+          "1-2": 1108,
+          "3-4": 4929,
+          "5-6": 1422,
+          "7-8": 1044,
+          "9-12": 670,
+          ">12": 270
+        },
+        "thai_type_lengths_codepoints": {
+          "1-2": 69,
+          "3-4": 638,
+          "5-6": 610,
+          "7-8": 547,
+          "9-12": 485,
+          ">12": 253
+        },
+        "thai_row_count_buckets": {
+          "0-3": 65,
+          "16-30": 83,
+          "4-7": 653,
+          "8-15": 382,
+          ">30": 2
+        },
+        "row_nonspace_codepoint_buckets": {
+          "16-30": 551,
+          "31-60": 455,
+          "61-120": 156,
+          ">120": 23
+        },
+        "thai_tokens_per_row_percentiles": {
+          "p10": 4,
+          "p50": 7,
+          "p90": 13,
+          "max": 37
+        },
+        "nonspace_codepoints_per_row_percentiles": {
+          "p10": 20,
+          "p50": 32,
+          "p90": 74,
+          "max": 140
+        },
+        "context_summary": {
+          "rows_at_least_1_pure_thai_token": 1185,
+          "rows_thai_tokens_0_3": 65,
+          "rows_thai_tokens_16_plus": 85,
+          "rows_thai_tokens_31_plus": 2
+        },
+        "thai_type_frequency_buckets": {
+          "1": 1719,
+          "2": 314,
+          "3-5": 299,
+          "6-10": 136,
+          ">10": 134
+        },
+        "distinct_adjacent_thai_token_pairs_ignoring_whitespace_only": 6342,
+        "distinct_internal_thai_token_triples_ignoring_whitespace_only": 6358,
+        "thai_types_with_2_plus_distinct_internal_left_right_contexts": 646,
+        "thai_types_with_5_plus_distinct_internal_left_right_contexts": 234,
+        "mixed_rows_presence": {
+          "Thai+Latin": 51,
+          "Thai+Digit": 197,
+          "Thai+OtherLetter": 0,
+          "Thai+Latin+Digit": 32
+        },
+        "mixed_rows_with_presence_but_no_direct_transition": {
+          "Thai+Latin": 17,
+          "Thai+Digit": 116,
+          "Thai+OtherLetter": 0
+        },
+        "mixed_label_tokens": {
+          "Thai+Latin": 0,
+          "Thai+Digit": 2,
+          "Thai+OtherLetter": 0
+        },
+        "direct_adjacent_char_transition_occurrences": {
+          "Thai→Latin": 35,
+          "Latin→Thai": 26,
+          "Thai→Digit": 101,
+          "Digit→Thai": 84
+        },
+        "rows_with_each_direct_transition": {
+          "Thai→Latin": 30,
+          "Thai→Digit": 78,
+          "Digit→Thai": 68,
+          "Latin→Thai": 22
+        },
+        "orthographic_proxy": {
+          "rare_Indic_consonants": {
+            "types": 407,
+            "occurrences": 787,
+            "rows": 534
+          },
+          "double_ro": {
+            "types": 52,
+            "occurrences": 60,
+            "rows": 53
+          },
+          "thanthakhat": {
+            "types": 309,
+            "occurrences": 398,
+            "rows": 292
+          },
+          "mai_taikhu": {
+            "types": 84,
+            "occurrences": 365,
+            "rows": 294
+          },
+          "doubled_loan_consonants": {
+            "types": 125,
+            "occurrences": 208,
+            "rows": 181
+          },
+          "loan_like_initial_cluster": {
+            "types": 175,
+            "occurrences": 555,
+            "rows": 436
+          }
+        }
+      },
+      "candidate_novel_primary_rows": {
+        "rows": 1185,
+        "source_rows": {
+          "tatoeba": 336,
+          "wiki": 415,
+          "talpco-weakword": 340,
+          "syntheticNER": 94
+        },
+        "all_label_tokens": 10923,
+        "thai_token_occurrences": 9443,
+        "thai_token_types": 2602,
+        "thai_occurrence_lengths_codepoints": {
+          "1-2": 1108,
+          "3-4": 4929,
+          "5-6": 1422,
+          "7-8": 1044,
+          "9-12": 670,
+          ">12": 270
+        },
+        "thai_type_lengths_codepoints": {
+          "1-2": 69,
+          "3-4": 638,
+          "5-6": 610,
+          "7-8": 547,
+          "9-12": 485,
+          ">12": 253
+        },
+        "thai_row_count_buckets": {
+          "0-3": 65,
+          "16-30": 83,
+          "4-7": 653,
+          "8-15": 382,
+          ">30": 2
+        },
+        "row_nonspace_codepoint_buckets": {
+          "16-30": 551,
+          "31-60": 455,
+          "61-120": 156,
+          ">120": 23
+        },
+        "thai_tokens_per_row_percentiles": {
+          "p10": 4,
+          "p50": 7,
+          "p90": 13,
+          "max": 37
+        },
+        "nonspace_codepoints_per_row_percentiles": {
+          "p10": 20,
+          "p50": 32,
+          "p90": 74,
+          "max": 140
+        },
+        "context_summary": {
+          "rows_at_least_1_pure_thai_token": 1185,
+          "rows_thai_tokens_0_3": 65,
+          "rows_thai_tokens_16_plus": 85,
+          "rows_thai_tokens_31_plus": 2
+        },
+        "thai_type_frequency_buckets": {
+          "1": 1719,
+          "2": 314,
+          "3-5": 299,
+          "6-10": 136,
+          ">10": 134
+        },
+        "distinct_adjacent_thai_token_pairs_ignoring_whitespace_only": 6342,
+        "distinct_internal_thai_token_triples_ignoring_whitespace_only": 6358,
+        "thai_types_with_2_plus_distinct_internal_left_right_contexts": 646,
+        "thai_types_with_5_plus_distinct_internal_left_right_contexts": 234,
+        "mixed_rows_presence": {
+          "Thai+Latin": 51,
+          "Thai+Digit": 197,
+          "Thai+OtherLetter": 0,
+          "Thai+Latin+Digit": 32
+        },
+        "mixed_rows_with_presence_but_no_direct_transition": {
+          "Thai+Latin": 17,
+          "Thai+Digit": 116,
+          "Thai+OtherLetter": 0
+        },
+        "mixed_label_tokens": {
+          "Thai+Latin": 0,
+          "Thai+Digit": 2,
+          "Thai+OtherLetter": 0
+        },
+        "direct_adjacent_char_transition_occurrences": {
+          "Thai→Latin": 35,
+          "Latin→Thai": 26,
+          "Thai→Digit": 101,
+          "Digit→Thai": 84
+        },
+        "rows_with_each_direct_transition": {
+          "Thai→Latin": 30,
+          "Thai→Digit": 78,
+          "Digit→Thai": 68,
+          "Latin→Thai": 22
+        },
+        "orthographic_proxy": {
+          "rare_Indic_consonants": {
+            "types": 407,
+            "occurrences": 787,
+            "rows": 534
+          },
+          "double_ro": {
+            "types": 52,
+            "occurrences": 60,
+            "rows": 53
+          },
+          "thanthakhat": {
+            "types": 309,
+            "occurrences": 398,
+            "rows": 292
+          },
+          "mai_taikhu": {
+            "types": 84,
+            "occurrences": 365,
+            "rows": 294
+          },
+          "doubled_loan_consonants": {
+            "types": 125,
+            "occurrences": 208,
+            "rows": 181
+          },
+          "loan_like_initial_cluster": {
+            "types": 175,
+            "occurrences": 555,
+            "rows": 436
+          }
+        }
+      },
+      "deduplicated_union": {
+        "rows": 5318,
+        "source_rows": {
+          "T69-targeted": 3573,
+          "T71-coverage": 560,
+          "tatoeba": 336,
+          "wiki": 415,
+          "talpco-weakword": 340,
+          "syntheticNER": 94
+        },
+        "all_label_tokens": 53312,
+        "thai_token_occurrences": 45357,
+        "thai_token_types": 7580,
+        "thai_occurrence_lengths_codepoints": {
+          "1-2": 5467,
+          "3-4": 23508,
+          "5-6": 7233,
+          "7-8": 4933,
+          "9-12": 2872,
+          ">12": 1344
+        },
+        "thai_type_lengths_codepoints": {
+          "1-2": 135,
+          "3-4": 1301,
+          "5-6": 1730,
+          "7-8": 1714,
+          "9-12": 1635,
+          ">12": 1065
+        },
+        "thai_row_count_buckets": {
+          "0-3": 398,
+          "16-30": 313,
+          "4-7": 2650,
+          "8-15": 1855,
+          ">30": 102
+        },
+        "row_nonspace_codepoint_buckets": {
+          "0-15": 120,
+          "16-30": 2005,
+          "31-60": 2406,
+          "61-120": 563,
+          ">120": 224
+        },
+        "thai_tokens_per_row_percentiles": {
+          "p10": 4,
+          "p50": 7,
+          "p90": 14,
+          "max": 57
+        },
+        "nonspace_codepoints_per_row_percentiles": {
+          "p10": 21,
+          "p50": 34,
+          "p90": 74,
+          "max": 217
+        },
+        "context_summary": {
+          "rows_at_least_1_pure_thai_token": 5316,
+          "rows_thai_tokens_0_3": 398,
+          "rows_thai_tokens_16_plus": 415,
+          "rows_thai_tokens_31_plus": 102
+        },
+        "thai_type_frequency_buckets": {
+          "1": 4673,
+          "2": 1007,
+          "3-5": 869,
+          "6-10": 415,
+          ">10": 616
+        },
+        "distinct_adjacent_thai_token_pairs_ignoring_whitespace_only": 27185,
+        "distinct_internal_thai_token_triples_ignoring_whitespace_only": 30277,
+        "thai_types_with_2_plus_distinct_internal_left_right_contexts": 2101,
+        "thai_types_with_5_plus_distinct_internal_left_right_contexts": 869,
+        "mixed_rows_presence": {
+          "Thai+Latin": 524,
+          "Thai+Digit": 1034,
+          "Thai+OtherLetter": 4,
+          "Thai+Latin+Digit": 296
+        },
+        "mixed_rows_with_presence_but_no_direct_transition": {
+          "Thai+Latin": 272,
+          "Thai+Digit": 570,
+          "Thai+OtherLetter": 4
+        },
+        "mixed_label_tokens": {
+          "Thai+Latin": 3,
+          "Thai+Digit": 11,
+          "Thai+OtherLetter": 0
+        },
+        "direct_adjacent_char_transition_occurrences": {
+          "Thai→Digit": 477,
+          "Thai→Latin": 264,
+          "Digit→Thai": 350,
+          "Latin→Thai": 136
+        },
+        "rows_with_each_direct_transition": {
+          "Thai→Digit": 406,
+          "Thai→Latin": 232,
+          "Digit→Thai": 292,
+          "Latin→Thai": 119
+        },
+        "orthographic_proxy": {
+          "rare_Indic_consonants": {
+            "types": 1247,
+            "occurrences": 3179,
+            "rows": 2152
+          },
+          "double_ro": {
+            "types": 180,
+            "occurrences": 316,
+            "rows": 286
+          },
+          "thanthakhat": {
+            "types": 1169,
+            "occurrences": 1790,
+            "rows": 1354
+          },
+          "mai_taikhu": {
+            "types": 305,
+            "occurrences": 1568,
+            "rows": 1272
+          },
+          "doubled_loan_consonants": {
+            "types": 480,
+            "occurrences": 1136,
+            "rows": 991
+          },
+          "loan_like_initial_cluster": {
+            "types": 554,
+            "occurrences": 2244,
+            "rows": 1731
+          }
+        }
+      },
+      "novelty": {
+        "new_thai_token_types_on_novel_rows": 1141,
+        "new_types_by_length_codepoints": {
+          "1-2": 6,
+          "3-4": 102,
+          "5-6": 246,
+          "7-8": 252,
+          "9-12": 322,
+          ">12": 213
+        },
+        "new_types_observed_only_once_in_novel_rows": 1046,
+        "new_types_observed_2plus_in_novel_rows": 95,
+        "novel_rows_thai_occurrences_with_new_type": 1285,
+        "new_adjacent_thai_pairs": 4786,
+        "new_internal_thai_triples": 6022,
+        "new_internal_context_triples_for_baseline_known_center_types": 5261,
+        "baseline_types_gain_new_internal_context": 1158,
+        "new_types_matching_each_proxy": {
+          "rare_Indic_consonants": 237,
+          "double_ro": 34,
+          "thanthakhat": 225,
+          "mai_taikhu": 47,
+          "doubled_loan_consonants": 84,
+          "loan_like_initial_cluster": 73
+        }
+      }
+    }
+  },
+  "source_mix": {
+    "baseline": {
+      "T69-targeted": {
+        "rows": 3573,
+        "rows_novel_to_baseline": null,
+        "thai_types": 5621,
+        "new_types_relative_to_baseline": null,
+        "thai_row_count_buckets": {
+          "0-3": 198,
+          "16-30": 266,
+          "4-7": 1556,
+          "8-15": 1492,
+          ">30": 61
+        },
+        "mixed_rows_presence": {
+          "Thai+Latin": 438,
+          "Thai+Digit": 793,
+          "Thai+OtherLetter": 4,
+          "Thai+Latin+Digit": 245
+        },
+        "rows_with_each_direct_transition": {
+          "Thai→Digit": 322,
+          "Thai→Latin": 192,
+          "Digit→Thai": 213,
+          "Latin→Thai": 93
+        },
+        "orthographic_proxy_rows": {
+          "rare_Indic_consonants": 1431,
+          "double_ro": 179,
+          "thanthakhat": 928,
+          "mai_taikhu": 870,
+          "doubled_loan_consonants": 671,
+          "loan_like_initial_cluster": 1193
+        }
+      },
+      "T71-coverage": {
+        "rows": 560,
+        "rows_novel_to_baseline": null,
+        "thai_types": 1533,
+        "new_types_relative_to_baseline": null,
+        "thai_row_count_buckets": {
+          "0-3": 4,
+          "4-7": 349,
+          "8-15": 161,
+          ">30": 46
+        },
+        "mixed_rows_presence": {
+          "Thai+Latin": 35,
+          "Thai+Digit": 44,
+          "Thai+OtherLetter": 0,
+          "Thai+Latin+Digit": 19
+        },
+        "rows_with_each_direct_transition": {
+          "Thai→Latin": 10,
+          "Digit→Thai": 11,
+          "Latin→Thai": 4,
+          "Thai→Digit": 6
+        },
+        "orthographic_proxy_rows": {
+          "rare_Indic_consonants": 192,
+          "double_ro": 48,
+          "thanthakhat": 139,
+          "mai_taikhu": 108,
+          "doubled_loan_consonants": 111,
+          "loan_like_initial_cluster": 187
+        }
+      }
+    },
+    "candidate": {
+      "tatoeba": {
+        "rows": 336,
+        "rows_novel_to_baseline": 336,
+        "thai_types": 631,
+        "new_types_relative_to_baseline": 94,
+        "thai_row_count_buckets": {
+          "0-3": 6,
+          "16-30": 2,
+          "4-7": 240,
+          "8-15": 88
+        },
+        "mixed_rows_presence": {
+          "Thai+Latin": 1,
+          "Thai+Digit": 8,
+          "Thai+OtherLetter": 0,
+          "Thai+Latin+Digit": 0
+        },
+        "rows_with_each_direct_transition": {},
+        "orthographic_proxy_rows": {
+          "rare_Indic_consonants": 119,
+          "double_ro": 3,
+          "thanthakhat": 28,
+          "mai_taikhu": 65,
+          "doubled_loan_consonants": 22,
+          "loan_like_initial_cluster": 40
+        }
+      },
+      "wiki": {
+        "rows": 415,
+        "rows_novel_to_baseline": 415,
+        "thai_types": 1742,
+        "new_types_relative_to_baseline": 757,
+        "thai_row_count_buckets": {
+          "0-3": 21,
+          "16-30": 93,
+          "4-7": 163,
+          "8-15": 136,
+          ">30": 2
+        },
+        "mixed_rows_presence": {
+          "Thai+Latin": 16,
+          "Thai+Digit": 108,
+          "Thai+OtherLetter": 0,
+          "Thai+Latin+Digit": 6
+        },
+        "rows_with_each_direct_transition": {
+          "Latin→Thai": 1,
+          "Digit→Thai": 1,
+          "Thai→Digit": 1
+        },
+        "orthographic_proxy_rows": {
+          "rare_Indic_consonants": 267,
+          "double_ro": 43,
+          "thanthakhat": 195,
+          "mai_taikhu": 141,
+          "doubled_loan_consonants": 120,
+          "loan_like_initial_cluster": 164
+        }
+      },
+      "talpco-weakword": {
+        "rows": 340,
+        "rows_novel_to_baseline": 340,
+        "thai_types": 577,
+        "new_types_relative_to_baseline": 66,
+        "thai_row_count_buckets": {
+          "4-7": 207,
+          "8-15": 133
+        },
+        "mixed_rows_presence": {
+          "Thai+Latin": 0,
+          "Thai+Digit": 28,
+          "Thai+OtherLetter": 0,
+          "Thai+Latin+Digit": 0
+        },
+        "rows_with_each_direct_transition": {
+          "Thai→Digit": 28,
+          "Digit→Thai": 28
+        },
+        "orthographic_proxy_rows": {
+          "rare_Indic_consonants": 96,
+          "double_ro": 3,
+          "thanthakhat": 39,
+          "mai_taikhu": 75,
+          "doubled_loan_consonants": 25,
+          "loan_like_initial_cluster": 200
+        }
+      },
+      "syntheticNER": {
+        "rows": 94,
+        "rows_novel_to_baseline": 94,
+        "thai_types": 456,
+        "new_types_relative_to_baseline": 134,
+        "thai_row_count_buckets": {
+          "16-30": 1,
+          "4-7": 41,
+          "8-15": 52
+        },
+        "mixed_rows_presence": {
+          "Thai+Latin": 34,
+          "Thai+Digit": 53,
+          "Thai+OtherLetter": 0,
+          "Thai+Latin+Digit": 26
+        },
+        "rows_with_each_direct_transition": {
+          "Thai→Latin": 30,
+          "Thai→Digit": 49,
+          "Digit→Thai": 39,
+          "Latin→Thai": 21
+        },
+        "orthographic_proxy_rows": {
+          "rare_Indic_consonants": 52,
+          "double_ro": 4,
+          "thanthakhat": 30,
+          "mai_taikhu": 13,
+          "doubled_loan_consonants": 11,
+          "loan_like_initial_cluster": 41
+        }
+      }
+    }
+  },
+  "review_status": {
+    "baseline": {
+      "short_vs_long_different_rows": 1169,
+      "short_masks_rows": 468,
+      "long_masks_rows": 827,
+      "partition_counts": {
+        "train": 4133
+      }
+    },
+    "candidate": {
+      "short_vs_long_different_rows": 227,
+      "short_masks_rows": 229,
+      "long_masks_rows": 271,
+      "partition_counts": {
+        "train": 1185
+      }
+    }
+  },
+  "unmasked_identical_labels_sensitivity": {
+    "baseline_rows": 2523,
+    "candidate_rows": 781,
+    "baseline_types": 3622,
+    "candidate_types": 1589,
+    "new_candidate_types_vs_unmasked_baseline": 659,
+    "new_candidate_types_vs_all_baseline_short_labels": 478,
+    "new_triples_vs_unmasked_baseline": 3757,
+    "note": "Row-level filter is conservative; does not interpret boundary masks individually. Types in provisional short/long profiles are descriptive, not established unambiguous gold."
+  }
+}

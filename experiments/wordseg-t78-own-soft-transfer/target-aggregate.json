@@ -1,0 +1,36 @@
+{
+  "scope": "Only raw prior train features on non-reannotated IDs, no old labels accessed. Own T75 clean teacher logits on raw text, strong own clean supervised+teacher target on clean features. Compare clean-only T76 frozen control at each size; low raw weights. No benchmark/evaluation labels or external teacher.",
+  "excludedReannotatedRows": 2532,
+  "rawPositions": 1209529,
+  "cleanPositions": 142375,
+  "arms": [
+    {
+      "bits": 16,
+      "teacher": "expanded-b16-ep8-float",
+      "start": "clean-b16-mix-ep4",
+      "rawWeight": 0.08,
+      "size": 10815232
+    },
+    {
+      "bits": 16,
+      "teacher": "expanded-b16-ep8-float",
+      "start": "clean-b16-mix-ep4",
+      "rawWeight": 0.25,
+      "size": 10815232
+    },
+    {
+      "bits": 18,
+      "teacher": "expanded-b18-ep2-float",
+      "start": "clean-b18-mix-ep0",
+      "rawWeight": 0.08,
+      "size": 10815232
+    },
+    {
+      "bits": 18,
+      "teacher": "expanded-b18-ep2-float",
+      "start": "clean-b18-mix-ep0",
+      "rawWeight": 0.25,
+      "size": 10815232
+    }
+  ]
+}

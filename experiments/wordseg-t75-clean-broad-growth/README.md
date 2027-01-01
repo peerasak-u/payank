@@ -1,0 +1,2 @@
+# T75 — clean corpus v5
+4,133 previous clean +1,185 broad reannotated =5,318 rows, 142,375 legal supervised positions, locked zero exact/contained overlap vs official/prior independent refs; separate task masks, no original weak labels/pretrained model or external teacher. Same zero initialization. 291KB float prior old held83.84→85.28; 1.078MB84.96→86.61, fresh held mixed outcomes. No promotion. Training-only float teacher experiments and data retained privately. See T76 compact distillation diagnostics.

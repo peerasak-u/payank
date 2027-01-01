@@ -1,0 +1,157 @@
+{
+  "scope": "T76 broad-data exact-zero 2bit clean-only distillation; best frozen fit per size. No external teacher or old weak labels. No external teacher, no official tuning.",
+  "baseline": {
+    "wordF1": 80.23043665709936,
+    "boundaryF1": 90.45384999499659,
+    "rawBytes": 291709
+  },
+  "arms": {
+    "clean-b16-mix-ep4": {
+      "wordF1": 75.75760172588936,
+      "boundaryF1": 88.0825396405153,
+      "rawBytes": 45946,
+      "sets": {
+        "tud": {
+          "rows": 363,
+          "wordF1": 76.93645484949833,
+          "boundaryF1": 89.64206525182135,
+          "predictionSha256": "e9ecdf55cbd812829ad643d3f931503510af94425b644e66d29c550e1b8d3164"
+        },
+        "pud": {
+          "rows": 1000,
+          "wordF1": 74.37217705510389,
+          "boundaryF1": 88.60619469026548,
+          "predictionSha256": "7bfb8a176d01cd815d3a42b23854e524e89620983e7dba724b5d90e40d291cb0"
+        },
+        "ws160": {
+          "rows": 160,
+          "wordF1": 77.8061607813674,
+          "boundaryF1": 87.93068708442475,
+          "predictionSha256": "b1ba536fdf58c0d35fa0b90c1b45a19804723b2da86c9e1748bac2c3efd20924"
+        },
+        "bestdd": {
+          "rows": 13072,
+          "wordF1": 74.71446394514223,
+          "boundaryF1": 87.84498539146793,
+          "predictionSha256": "2404f65aabfa1600145270399c1deddd28e6d425992aacaeafaebefa90c6b902"
+        },
+        "vistec": {
+          "rows": 10000,
+          "wordF1": 76.52762833546251,
+          "boundaryF1": 88.03048047792414,
+          "predictionSha256": "9d9d0f65b35641e9c52d9c5e9fd746eb649f0fd8fc4f2da58fb9eddb0020c884"
+        },
+        "orchidndd": {
+          "rows": 1747,
+          "wordF1": 78.52590195182971,
+          "boundaryF1": 88.27148572216858,
+          "predictionSha256": "ad9683e689249fc4fdfa51a18f02fd68b770e16cb92411367ab20cf2fa4ebad2"
+        },
+        "khm": {
+          "rows": 13731,
+          "wordF1": 71.42042516282146,
+          "boundaryF1": 86.25187886553483,
+          "predictionSha256": "3c48b5a91190be6975aac00442c0e3ac6a424876ed5cdc2dd19a3c35b5a5f23c"
+        }
+      }
+    },
+    "clean-b18-mix-ep0": {
+      "wordF1": 76.99442077930433,
+      "boundaryF1": 88.86212563227625,
+      "rawBytes": 95100,
+      "sets": {
+        "tud": {
+          "rows": 363,
+          "wordF1": 78.43773227920805,
+          "boundaryF1": 90.50252464534744,
+          "predictionSha256": "a8ba437c0d6b97763cbdc291d1c8cddb95ee418a896ddab28cb80c364d976243"
+        },
+        "pud": {
+          "rows": 1000,
+          "wordF1": 76.26211816352661,
+          "boundaryF1": 89.63766566908936,
+          "predictionSha256": "0d6443a81b6418ec941b25851669505119916c46ec3b3152cacd7a7f410f7874"
+        },
+        "ws160": {
+          "rows": 160,
+          "wordF1": 78.89125799573561,
+          "boundaryF1": 88.79770209273697,
+          "predictionSha256": "8f8556d5d90289e75a6ca168b15af9615bc60c2338bdbcf5477732c3613aad45"
+        },
+        "vistec": {
+          "rows": 10000,
+          "wordF1": 78.3463671614162,
+          "boundaryF1": 89.07249303281576,
+          "predictionSha256": "4bffde182a07b6298fe3dc3cc02be8e7e4da772cec21adfe8e4c9eeb4915cfcd"
+        },
+        "orchidndd": {
+          "rows": 1747,
+          "wordF1": 80.37903678179342,
+          "boundaryF1": 89.38488183697413,
+          "predictionSha256": "29080f0bf579a70b2c9a7f9432ab6eb55398924f55c23defb531481112f1ba1d"
+        },
+        "bestdd": {
+          "rows": 13072,
+          "wordF1": 75.52663449652047,
+          "boundaryF1": 88.40350592841024,
+          "predictionSha256": "0aae185eb4a4a5c6dfd1427e3c03658083db39a3600c9b2847a6af1925c3824d"
+        },
+        "khm": {
+          "rows": 13731,
+          "wordF1": 71.11779857692994,
+          "boundaryF1": 86.2361062205598,
+          "predictionSha256": "caae0c329d39a9b284c9789f9902a1d8ae01660239286723cfc036a7e46fc77e"
+        }
+      }
+    },
+    "clean-b20-mix-ep0": {
+      "wordF1": 76.85630987692147,
+      "boundaryF1": 88.78544020094007,
+      "rawBytes": 291706,
+      "sets": {
+        "tud": {
+          "rows": 363,
+          "wordF1": 78.3976140446011,
+          "boundaryF1": 90.38693588609122,
+          "predictionSha256": "6a0a4ce4362f9b45bde60d5f217d8e363a1e5719c621a768b2119c4e2bea2424"
+        },
+        "pud": {
+          "rows": 1000,
+          "wordF1": 76.01293251702552,
+          "boundaryF1": 89.58953323145393,
+          "predictionSha256": "5ded014e2574c02e16f60281387620978217294e84b215948d46d71f97682b9a"
+        },
+        "ws160": {
+          "rows": 160,
+          "wordF1": 78.65890998162891,
+          "boundaryF1": 88.63636363636364,
+          "predictionSha256": "3c915b514386916fc472494b915a27d3b2404d71bdb3b2ecd1eda9b6932a93a6"
+        },
+        "vistec": {
+          "rows": 10000,
+          "wordF1": 78.2722976878193,
+          "boundaryF1": 89.06210930280595,
+          "predictionSha256": "3f149d0f15f634495a8789dc1d2575b4b2e63c8385b8fc5f2675c9234078f429"
+        },
+        "orchidndd": {
+          "rows": 1747,
+          "wordF1": 80.7810399149124,
+          "boundaryF1": 89.4688208775516,
+          "predictionSha256": "9085b9d98be1013dedb6435d19ba5612ea412d79133eb5cf32bc01eaa7cb522f"
+        },
+        "bestdd": {
+          "rows": 13072,
+          "wordF1": 75.74126563203421,
+          "boundaryF1": 88.55821289753203,
+          "predictionSha256": "e7b71679960c5c9872f24b73a506a720ba52ab66f23e1013f58a69a998fb5890"
+        },
+        "khm": {
+          "rows": 13731,
+          "wordF1": 70.13010936042889,
+          "boundaryF1": 85.79610557478213,
+          "predictionSha256": "2fec935d66b76df2877ead608653e6bf100806c05fa22ccf884e52b237f067de"
+        }
+      }
+    }
+  }
+}

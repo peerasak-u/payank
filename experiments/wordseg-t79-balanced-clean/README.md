@@ -1,0 +1,2 @@
+# T79 — same corpus balancing
+Same 5,318 clean rows as T75, from zero, same 2^18 float architecture. Row-length balance sqrt(mean/row legal positions), clipped and normalized; compare hard-only short vs soft auxiliary long. Hard-balanced float fit90.851 vs T75 90.625; held90.582 vs90.047, small gain. No official or inference promotion for training teacher. No new labels or legacy weak labels used. See T80 compact distillation.

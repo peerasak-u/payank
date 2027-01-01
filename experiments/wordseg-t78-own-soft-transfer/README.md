@@ -1,0 +1,2 @@
+# T78 — own clean teacher raw-only label transfer
+Teacher T75 float predicts on existing raw training features excluding reannotated row IDs, never reads old weak label column. Add teacher-only soft raw targets to same clean strong targets, two raw weights, 16/18-bit hash tables, unchanged 2-bit width. Fit best soft-b18-r0.25-ep0 objective89.8666 vs T76 95KB90.0323; held88.80 vs88.66. No fit improvement, no official or promotion. Raw coverage alone is not a reliable solution; no external teacher or old labels. Source and aggregate only.

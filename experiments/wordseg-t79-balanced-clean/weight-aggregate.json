@@ -1,0 +1,7 @@
+{
+  "scope": "Same clean labels, same zero-init optimizer, row-length balance sqrt(mean legal positions per row / row legal positions), clipped .5–2 normalized to same total mass. No new label/old weak label/model prediction/official.",
+  "rows": 5318,
+  "positions": 142375,
+  "minWeight": 0.5238729849323327,
+  "maxWeight": 2.095491939729331
+}

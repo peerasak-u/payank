@@ -1,0 +1,26 @@
+{
+  "scope": "Third independent short-disagreement review; accept coherent whole annotation only when endorsed by one reviewer, preserve separate masks, random agreed quality audit. All own training labels.",
+  "third": {
+    "rows": 1185,
+    "remainingShortMask": 65,
+    "remainingLongMask": 160,
+    "thirdRows": 229,
+    "thirdHigh": 183,
+    "shortResolved": 212,
+    "shortChanged": 109,
+    "longResolved": 183,
+    "shortIncoherentSkipped": 2,
+    "thirdUncertain": 46,
+    "longIncoherentSkipped": 7
+  },
+  "random": {
+    "rows": 150,
+    "uncertain": 1,
+    "highRows": 149,
+    "shortExact": 141,
+    "shortTP": 1370,
+    "shortTotal": 2749,
+    "shortBoundaryAgreementF1": 0.9967260822117133
+  },
+  "trainRows": 1185
+}

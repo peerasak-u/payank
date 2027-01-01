@@ -1,0 +1,2 @@
+# T80 — balanced teacher to 95KB
+T79 fit-best row-balanced hard-short clean float teacher distilled to exact-zero 2bit at 2^18. Fit-selected clean-b18-mix-ep0 objective89.8666 vs T76 90.0323 (below); held89.2960 vs88.6585. No official/promotion based on fit; promising but not conclusive. 95,102 B and no dictionary, external teacher, legacy labels. Safe selected compact artifact, code/aggregate only.

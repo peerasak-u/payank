@@ -106,6 +106,12 @@ All official scores are frozen JS predictions across 40,073 texts / seven sets. 
 - [T73 clean growth](wordseg-t73-clean-coverage-growth/): 4133 train-only, 112508 legal positions; T71 held291KB float82.33→84.00, 1.078MB84.88→86.81. No weak labels.
 - [T74 clean distill](wordseg-t74-clean-coverage-distill/): 45,949 B74.6918, **95,103 B78.1171**, 291,710 B77.8821 Word F1. Same clean-room constraints, no fixed dictionary. OOV small-sample counts and speed diagnostics retained. T57 still best compact overall.
 
+- [T72 broad raw reannotation](wordseg-t72-broad-reannotation/): 1,500 original training raw, 1,185 accepted, 229 third reviews, random150 audit99.67% boundary agreement on149 high; original weak Wiki label disagreement8.30% vs others2.72–3.64%. Old labels not used in training.
+- [T75 clean broad growth](wordseg-t75-clean-broad-growth/): 5,318 clean rows, 142,375 legal positions, zero exact/contained official/prior independent raw overlaps. Broad independent float held gain; official student below.
+- [T76 clean distill](wordseg-t76-clean-broad-distill/): 45,946 B75.7576 /95,100 B76.9944 /291,706 B76.8563. 95KB regresses versus T74 78.1171; no replacement. 46KB improves.
+- [T78 own soft raw transfer](wordseg-t78-own-soft-transfer/): add own clean float teacher soft logits on prior raw without weak labels; no selected fit gain, no official.
+- [T79 balanced teacher](wordseg-t79-balanced-clean/) / [T80 packed](wordseg-t80-balanced-clean-distill/): row-length balance and hard-short improve float teacher held, packed gain on repeated held not fit, no official/no promotion.
+
 ## Current direction
 Payank's structure should provide **probabilistic** priors rather than hard rules or mandatory etymology classes: native Thai-like syllable structure, Indic consonant sequences and silent/implicit vowel marks, Khmer-like weak presyllables and clusters, modern transliteration and adapted codas, plus mixed/unknown forms. Royal register is context, not one etymology. Common cues can cross word boundaries (45.3% of Pali-compatible grapheme-pair occurrences in one held diagnostic). A span-level type estimate should combine contextual evidence and phonology, with no forced origin label.
 

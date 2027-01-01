@@ -1,0 +1,21 @@
+{
+  "scope": "Immutable train-only corpus version manifest. Exact normalized and substantial full-row containment both directions vs pinned official raw texts and every prior independent fit/held raw reference. No labels used for exclusion; no claim exhaustive paraphrase dedupe. Token reconstruction/nesting/whitespace checked, legal positions separate.",
+  "version": "clean-v5",
+  "rows": 5318,
+  "chars": 234320,
+  "sources": {
+    "T73-coverage": 4133,
+    "T72-broad": 1185
+  },
+  "shortMaskPositions": 759,
+  "longMaskPositions": 1393,
+  "invariantFailures": {},
+  "rawOverlap": {
+    "exact": 0,
+    "contains": 0,
+    "contained": 0,
+    "blockedRows": 0
+  },
+  "trainFileSha256": "b1eab0513d8897997d9661947f7746e23ff6cb6d0f77e1dea0ce30916828e703",
+  "rubricSha256": "cc2d488c1c724cb35c4b8cf4201a48cd79ef91fac68be8cbce87a82b7fbdca05"
+}

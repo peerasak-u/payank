@@ -1,0 +1,76 @@
+{
+  "scope": "Broad source-balanced old raw training rows reannotated independently in fresh AI contexts; never old weak labels. Separate S/L masks, uncertain rows quarantined. All train-only, no held/model data.",
+  "overall": {
+    "rows": 1499,
+    "shortExact": 1130,
+    "longExact": 1082,
+    "bothExact": 1011,
+    "shortTP": 15512,
+    "shortTotal": 31523,
+    "longTP": 14670,
+    "longTotal": 29943,
+    "uncertainRows": 314,
+    "accepted": 1185,
+    "acceptedPartial": 306,
+    "invalidStructure": 1,
+    "shortBoundaryAgreementF1": 0.9841702883608794,
+    "longBoundaryAgreementF1": 0.9798617373008717
+  },
+  "by_source": {
+    "wiki": {
+      "rows": 599,
+      "shortExact": 409,
+      "longExact": 374,
+      "bothExact": 324,
+      "shortTP": 8626,
+      "shortTotal": 17516,
+      "longTP": 8024,
+      "longTotal": 16388,
+      "uncertainRows": 184,
+      "shortBoundaryAgreementF1": 0.9849280657684403,
+      "longBoundaryAgreementF1": 0.979253112033195
+    },
+    "tatoeba": {
+      "rows": 350,
+      "shortExact": 295,
+      "longExact": 292,
+      "bothExact": 289,
+      "shortTP": 2420,
+      "shortTotal": 4899,
+      "longTP": 2404,
+      "longTotal": 4874,
+      "uncertainRows": 14,
+      "shortBoundaryAgreementF1": 0.9879567258624209,
+      "longBoundaryAgreementF1": 0.9864587607714403
+    },
+    "talpco-weakword": {
+      "rows": 350,
+      "shortExact": 307,
+      "longExact": 307,
+      "bothExact": 304,
+      "shortTP": 2539,
+      "shortTotal": 5133,
+      "longTP": 2531,
+      "longTotal": 5113,
+      "uncertainRows": 10,
+      "shortBoundaryAgreementF1": 0.9892850185076953,
+      "longBoundaryAgreementF1": 0.9900254253862703
+    },
+    "syntheticNER": {
+      "rows": 200,
+      "shortExact": 119,
+      "longExact": 109,
+      "bothExact": 94,
+      "shortTP": 1927,
+      "shortTotal": 3975,
+      "longTP": 1711,
+      "longTotal": 3568,
+      "uncertainRows": 106,
+      "shortBoundaryAgreementF1": 0.969559748427673,
+      "longBoundaryAgreementF1": 0.9590807174887892
+    }
+  },
+  "shortMasked": 277,
+  "longMasked": 343,
+  "quarantined": 315
+}

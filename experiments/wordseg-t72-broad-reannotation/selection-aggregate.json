@@ -1,0 +1,11 @@
+{
+  "scope": "Broad source/length-stratified random raw existing weak training texts only. Exclude all T58/T59 previous review IDs, exact normalized clean train strings, near-duplicates among new samples. No model disagreement, weak label targets or benchmark labels used. All annotation will be new own teacher only.",
+  "rows": 1500,
+  "by_source": {
+    "wiki": 600,
+    "talpco-weakword": 350,
+    "tatoeba": 350,
+    "syntheticNER": 200
+  },
+  "chars": 68924
+}
