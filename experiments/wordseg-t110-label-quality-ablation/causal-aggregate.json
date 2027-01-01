@@ -1,0 +1,805 @@
+{
+  "scope": "Fit-only matched-label causal contrast. Metrics in percentage points where indicated. All other training settings held fixed; best thresholds/epochs fit-selected under identical grids and matched recipe sensitivity shown. No official or held. Label-quality effect only on exact 981 T98 rows with verified cached positions; masks and all v9 positions identical. No general effect claim about other weak labels.",
+  "matched": {
+    "scope": "Only T98 reviewed-row short labels differ, old weak control vs own clean. Exact text, full cached and regenerated UTF16 legal grid, first 41 features and original cache old labels verified. Both arms identical v9 base (hard S), row order, positional masks, update count, seed, epochs, b18 architecture. No legacy cache used to generate clean labels.",
+    "baseRows": 8222,
+    "basePositions": 250481,
+    "candidateRows": 1048,
+    "matchedRows": 981,
+    "matchedSupervisedPositions": 30230,
+    "maskedPositions": 321,
+    "labelsDiffer": 1410,
+    "totalPositions": 280711,
+    "reject": {
+      "missing cache or no legal positions": 67
+    },
+    "bySource": {
+      "talpco-weakword": {
+        "rows": 150,
+        "positions": 2525,
+        "changed": 80,
+        "oldFalseCuts": 66,
+        "oldMissingCuts": 14
+      },
+      "tatoeba": {
+        "rows": 436,
+        "positions": 6619,
+        "changed": 218,
+        "oldFalseCuts": 183,
+        "oldMissingCuts": 35
+      },
+      "authored-multiregister-v8": {
+        "rows": 170,
+        "positions": 8324,
+        "changed": 221,
+        "oldFalseCuts": 8,
+        "oldMissingCuts": 213
+      },
+      "wiki": {
+        "rows": 225,
+        "positions": 12762,
+        "changed": 891,
+        "oldFalseCuts": 845,
+        "oldMissingCuts": 46
+      }
+    },
+    "matchedFeatureOrderSha256": "24905d43e64f921f1e5c34c18d567c232a3ceee05b3f3b0f67d728735c650372",
+    "cleanTargetSha256": "78a56575c6e1daebff93b9f3acdadaad1b715cbc3220e3f7bd6e7c1c5cfb4435",
+    "weakTargetSha256": "6be6fe6d1fdaf71b1d9877135c32311fd4ae8aec2af7309154f20737155cf752"
+  },
+  "teacher": {
+    "selected": {
+      "clean": "clean-b18-ep4-float",
+      "weak": "weak-b18-ep4-float",
+      "cleanThreshold": -0.3,
+      "weakThreshold": -0.3,
+      "cleanObjective": 0.9106795737360409,
+      "weakObjective": 0.9060658017441416,
+      "deltaPP": 0.46137719918992737,
+      "oldDeltaPP": 1.0014834781648552,
+      "freshDeltaPP": -0.07872907978501154,
+      "rawBytes": {
+        "clean": 1078041,
+        "weak": 1078041
+      }
+    },
+    "pairedCandidates": [
+      {
+        "recipe": "b18-ep2-float",
+        "bestClean": 0.9102343179226038,
+        "bestWeak": 0.9034155272443578,
+        "bestDeltaPP": 0.6818790678245978,
+        "fixedThresholdDeltaPP": {
+          "-0.6": 0.6018034882826151,
+          "-0.3": 0.7310655665540899,
+          "0": 0.07462209444877299,
+          "0.3": 0.3967305668865384,
+          "0.6": -0.515651641086301
+        }
+      },
+      {
+        "recipe": "b18-ep4-float",
+        "bestClean": 0.9106795737360409,
+        "bestWeak": 0.9060658017441416,
+        "bestDeltaPP": 0.46137719918992737,
+        "fixedThresholdDeltaPP": {
+          "-0.6": 0.8012987185359588,
+          "-0.3": 0.46137719918992737,
+          "0": 0.5826033646219697,
+          "0.3": 0.4284428472950741,
+          "0.6": -0.13421918470001293
+        }
+      },
+      {
+        "recipe": "b18-ep8-float",
+        "bestClean": 0.9094378243949852,
+        "bestWeak": 0.9031530968858494,
+        "bestDeltaPP": 0.6284727509135779,
+        "fixedThresholdDeltaPP": {
+          "-0.6": 0.6284727509135779,
+          "-0.3": 0.7377466216660467,
+          "0": 0.14732930747112238,
+          "0.3": 0.40461281180237396,
+          "0.6": 0.5731551494108755
+        }
+      }
+    ],
+    "pairedCategoryChanges": {
+      "old": {
+        "cleanObjective": 0.8935193322145555,
+        "weakObjective": 0.8835044974329069,
+        "deltaPP": 1.0014834781648552,
+        "byCategory": {
+          "talpco-weakword": {
+            "falseCut": -4,
+            "missingCut": 2,
+            "oovMatched": 0
+          },
+          "syntheticNER": {
+            "falseCut": -6,
+            "missingCut": -1,
+            "oovMatched": 3
+          },
+          "tatoeba": {
+            "falseCut": -1,
+            "missingCut": 2,
+            "oovMatched": 0
+          },
+          "wiki": {
+            "falseCut": -7,
+            "missingCut": 2,
+            "oovMatched": 5
+          }
+        }
+      },
+      "T54": {
+        "cleanObjective": 0.8992678065669095,
+        "weakObjective": 0.9022049490780377,
+        "deltaPP": -0.2937142511128199,
+        "byCategory": {
+          "indic-royal": {
+            "falseCut": 0,
+            "missingCut": 1,
+            "oovMatched": 0
+          },
+          "context-grammar": {
+            "falseCut": -1,
+            "missingCut": 0,
+            "oovMatched": 1
+          },
+          "loan-names": {
+            "falseCut": 0,
+            "missingCut": 1,
+            "oovMatched": 0
+          },
+          "everyday-domains": {
+            "falseCut": 1,
+            "missingCut": 1,
+            "oovMatched": 0
+          },
+          "compounds": {
+            "falseCut": -1,
+            "missingCut": 0,
+            "oovMatched": 0
+          },
+          "root-crossed": {
+            "falseCut": 0,
+            "missingCut": 0,
+            "oovMatched": 0
+          }
+        }
+      },
+      "T55": {
+        "cleanObjective": 0.9561989115907665,
+        "weakObjective": 0.9561989115907665,
+        "deltaPP": 0.0,
+        "byCategory": {
+          "english": {
+            "falseCut": 0,
+            "missingCut": 0,
+            "oovMatched": 0
+          },
+          "numbers": {
+            "falseCut": 0,
+            "missingCut": 0,
+            "oovMatched": 0
+          },
+          "mixed-work": {
+            "falseCut": 0,
+            "missingCut": 0,
+            "oovMatched": 0
+          },
+          "root": {
+            "falseCut": 0,
+            "missingCut": 0,
+            "oovMatched": 0
+          }
+        }
+      },
+      "T56": {
+        "cleanObjective": 0.960747898045053,
+        "weakObjective": 0.9536225500683702,
+        "deltaPP": 0.712534797668285,
+        "byCategory": {
+          "pseudo-lotusdis-fresh": {
+            "falseCut": 0,
+            "missingCut": 0,
+            "oovMatched": 0
+          },
+          "pseudo-massive-fresh": {
+            "falseCut": 0,
+            "missingCut": -1,
+            "oovMatched": 0
+          },
+          "pseudo-oasst2-fresh": {
+            "falseCut": 0,
+            "missingCut": 0,
+            "oovMatched": 0
+          },
+          "pseudo-tatoeba-fresh": {
+            "falseCut": 0,
+            "missingCut": 0,
+            "oovMatched": 0
+          }
+        }
+      },
+      "T57": {
+        "cleanObjective": 0.9583333333333334,
+        "weakObjective": 0.9583333333333334,
+        "deltaPP": 0.0,
+        "byCategory": {
+          "root": {
+            "falseCut": 0,
+            "missingCut": 0,
+            "oovMatched": 0
+          }
+        }
+      },
+      "T63": {
+        "cleanObjective": 0.9175643793418953,
+        "weakObjective": 0.906086758679024,
+        "deltaPP": 1.147762066287128,
+        "byCategory": {
+          "pseudo-massive-fresh": {
+            "falseCut": 0,
+            "missingCut": 0,
+            "oovMatched": 0
+          },
+          "pseudo-wiki-repaired": {
+            "falseCut": -3,
+            "missingCut": 1,
+            "oovMatched": -1
+          },
+          "pseudo-tatoeba-fresh": {
+            "falseCut": 0,
+            "missingCut": 1,
+            "oovMatched": 0
+          },
+          "pseudo-lotusdis-fresh": {
+            "falseCut": -1,
+            "missingCut": 1,
+            "oovMatched": 0
+          },
+          "pseudo-oasst2-fresh": {
+            "falseCut": -1,
+            "missingCut": 0,
+            "oovMatched": 1
+          }
+        }
+      },
+      "T67": {
+        "cleanObjective": 0.933556525240218,
+        "weakObjective": 0.9283792425520183,
+        "deltaPP": 0.5177282688199725,
+        "byCategory": {
+          "longloan": {
+            "falseCut": 0,
+            "missingCut": -2,
+            "oovMatched": 1
+          },
+          "compound": {
+            "falseCut": -1,
+            "missingCut": 1,
+            "oovMatched": 1
+          },
+          "mixed": {
+            "falseCut": 0,
+            "missingCut": 0,
+            "oovMatched": 0
+          },
+          "punctuation": {
+            "falseCut": 0,
+            "missingCut": 0,
+            "oovMatched": 0
+          },
+          "terse": {
+            "falseCut": 0,
+            "missingCut": 0,
+            "oovMatched": 0
+          }
+        }
+      },
+      "T71": {
+        "cleanObjective": 0.8868851970872593,
+        "weakObjective": 0.8914728012306565,
+        "deltaPP": -0.4587604143397206,
+        "byCategory": {
+          "indic": {
+            "falseCut": 1,
+            "missingCut": 1,
+            "oovMatched": 0
+          },
+          "names": {
+            "falseCut": -5,
+            "missingCut": 2,
+            "oovMatched": 2
+          },
+          "punctuation": {
+            "falseCut": 0,
+            "missingCut": 1,
+            "oovMatched": 0
+          },
+          "conversation": {
+            "falseCut": 0,
+            "missingCut": 0,
+            "oovMatched": 0
+          },
+          "compound": {
+            "falseCut": 0,
+            "missingCut": 2,
+            "oovMatched": 0
+          }
+        }
+      },
+      "T84": {
+        "cleanObjective": 0.9429182103646767,
+        "weakObjective": 0.9570705649003354,
+        "deltaPP": -1.4152354535658662,
+        "byCategory": {
+          "everyday": {
+            "falseCut": 0,
+            "missingCut": 1,
+            "oovMatched": 0
+          },
+          "compound": {
+            "falseCut": 0,
+            "missingCut": 1,
+            "oovMatched": 0
+          },
+          "formal": {
+            "falseCut": 0,
+            "missingCut": 1,
+            "oovMatched": -1
+          }
+        }
+      },
+      "T92": {
+        "cleanObjective": 0.8950860757476251,
+        "weakObjective": 0.9042748430658463,
+        "deltaPP": -0.9188767318221158,
+        "byCategory": {
+          "names": {
+            "falseCut": 2,
+            "missingCut": 1,
+            "oovMatched": -3
+          },
+          "compound": {
+            "falseCut": 0,
+            "missingCut": 3,
+            "oovMatched": 0
+          },
+          "chat": {
+            "falseCut": 0,
+            "missingCut": 0,
+            "oovMatched": 0
+          },
+          "orthography": {
+            "falseCut": -1,
+            "missingCut": 3,
+            "oovMatched": -1
+          },
+          "long": {
+            "falseCut": 0,
+            "missingCut": 0,
+            "oovMatched": 0
+          },
+          "mixed": {
+            "falseCut": -2,
+            "missingCut": 1,
+            "oovMatched": 1
+          }
+        }
+      }
+    }
+  },
+  "student": {
+    "selected": {
+      "clean": "clean-b18-mix-ep0",
+      "weak": "weak-b18-mix-ep2",
+      "cleanThreshold": -0.3,
+      "weakThreshold": 0,
+      "cleanObjective": 0.8993724296533008,
+      "weakObjective": 0.897134422725386,
+      "deltaPP": 0.22380069279147596,
+      "oldDeltaPP": 0.1445124332430936,
+      "freshDeltaPP": 0.30308895233986943,
+      "rawBytes": {
+        "clean": 95103,
+        "weak": 95099
+      }
+    },
+    "pairedCandidates": [
+      {
+        "recipe": "b18-mix-ep0",
+        "bestClean": 0.8993724296533008,
+        "bestWeak": 0.8950197471984866,
+        "bestDeltaPP": 0.43526824548141274,
+        "fixedThresholdDeltaPP": {
+          "-0.6": 0.3663090818767367,
+          "-0.3": 0.43526824548141274,
+          "0": -0.003648388264654301,
+          "0.3": -0.1087724664929679,
+          "0.6": 0.7671657640861196
+        }
+      },
+      {
+        "recipe": "b18-mix-ep1",
+        "bestClean": 0.8967924418487218,
+        "bestWeak": 0.8967174949579766,
+        "bestDeltaPP": 0.007494689074516447,
+        "fixedThresholdDeltaPP": {
+          "-0.6": 0.45281877456712083,
+          "-0.3": 0.007494689074516447,
+          "0": 0.19284375220669503,
+          "0.3": -0.3240891825120551,
+          "0.6": 0.46153868660787634
+        }
+      },
+      {
+        "recipe": "b18-mix-ep2",
+        "bestClean": 0.8974273361573281,
+        "bestWeak": 0.897134422725386,
+        "bestDeltaPP": 0.029291343194204345,
+        "fixedThresholdDeltaPP": {
+          "-0.6": 0.6305575874191893,
+          "-0.3": 0.22202082682126756,
+          "0": -0.16865042618280368,
+          "0.3": -0.33248984688953875,
+          "0.6": 0.29382815894672953
+        }
+      },
+      {
+        "recipe": "b18-mix-ep4",
+        "bestClean": 0.8939195348195534,
+        "bestWeak": 0.8962316808789235,
+        "bestDeltaPP": -0.23121460593700238,
+        "fixedThresholdDeltaPP": {
+          "-0.6": 0.4019110923736635,
+          "-0.3": -0.2483938669072261,
+          "0": -0.23602877310049397,
+          "0.3": -0.6090266907282982,
+          "0.6": -0.3149072556161814
+        }
+      },
+      {
+        "recipe": "b18-teacher-ep0",
+        "bestClean": 0.894792747600827,
+        "bestWeak": 0.8948292314834736,
+        "bestDeltaPP": -0.003648388264654301,
+        "fixedThresholdDeltaPP": {
+          "-0.6": -0.003648388264654301,
+          "-0.3": -0.05458111088783024,
+          "0": 0.4992074093926768,
+          "0.3": 0.60709066873601,
+          "0.6": -0.11870184738814737
+        }
+      },
+      {
+        "recipe": "b18-teacher-ep1",
+        "bestClean": 0.8928069530234469,
+        "bestWeak": 0.8905661132246308,
+        "bestDeltaPP": 0.22408397988161743,
+        "fixedThresholdDeltaPP": {
+          "-0.6": 0.5551987845176409,
+          "-0.3": 0.09539979171985236,
+          "0": 0.333009268721951,
+          "0.3": 0.6525564336325229,
+          "0.6": 0.1408630436085745
+        }
+      },
+      {
+        "recipe": "b18-teacher-ep2",
+        "bestClean": 0.8961832750764565,
+        "bestWeak": 0.8873186018416617,
+        "bestDeltaPP": 0.8864673234794784,
+        "fixedThresholdDeltaPP": {
+          "-0.6": 1.3316764219726274,
+          "-0.3": 0.8070453849888803,
+          "0": 0.976153263232904,
+          "0.3": 0.8191068113553523,
+          "0.6": 0.20438740597767957
+        }
+      },
+      {
+        "recipe": "b18-teacher-ep4",
+        "bestClean": 0.8987941690023662,
+        "bestWeak": 0.8886090656426155,
+        "bestDeltaPP": 1.0185103359750647,
+        "fixedThresholdDeltaPP": {
+          "-0.6": 1.3780741047463185,
+          "-0.3": 0.7266750564705271,
+          "0": 1.162588959720412,
+          "0.3": 0.6942328736183168,
+          "0.6": -0.2831411541902473
+        }
+      }
+    ],
+    "pairedCategoryChanges": {
+      "old": {
+        "cleanObjective": 0.8800049059338717,
+        "weakObjective": 0.8785597816014408,
+        "deltaPP": 0.1445124332430936,
+        "byCategory": {
+          "talpco-weakword": {
+            "falseCut": 2,
+            "missingCut": -4,
+            "oovMatched": 0
+          },
+          "syntheticNER": {
+            "falseCut": -3,
+            "missingCut": -4,
+            "oovMatched": -1
+          },
+          "tatoeba": {
+            "falseCut": -2,
+            "missingCut": -2,
+            "oovMatched": 0
+          },
+          "wiki": {
+            "falseCut": 11,
+            "missingCut": -5,
+            "oovMatched": -8
+          }
+        }
+      },
+      "T54": {
+        "cleanObjective": 0.8984156872820441,
+        "weakObjective": 0.8827148179313677,
+        "deltaPP": 1.5700869350676383,
+        "byCategory": {
+          "indic-royal": {
+            "falseCut": 0,
+            "missingCut": -1,
+            "oovMatched": 0
+          },
+          "context-grammar": {
+            "falseCut": -1,
+            "missingCut": -1,
+            "oovMatched": 0
+          },
+          "loan-names": {
+            "falseCut": 0,
+            "missingCut": -2,
+            "oovMatched": -1
+          },
+          "everyday-domains": {
+            "falseCut": 0,
+            "missingCut": -3,
+            "oovMatched": 1
+          },
+          "compounds": {
+            "falseCut": 3,
+            "missingCut": -3,
+            "oovMatched": 2
+          },
+          "root-crossed": {
+            "falseCut": 0,
+            "missingCut": 0,
+            "oovMatched": 1
+          }
+        }
+      },
+      "T55": {
+        "cleanObjective": 0.9618042825722266,
+        "weakObjective": 0.9504161807249791,
+        "deltaPP": 1.1388101847247478,
+        "byCategory": {
+          "english": {
+            "falseCut": 0,
+            "missingCut": -1,
+            "oovMatched": 0
+          },
+          "numbers": {
+            "falseCut": 0,
+            "missingCut": -1,
+            "oovMatched": 0
+          },
+          "mixed-work": {
+            "falseCut": 0,
+            "missingCut": 0,
+            "oovMatched": 0
+          },
+          "root": {
+            "falseCut": 0,
+            "missingCut": 0,
+            "oovMatched": 0
+          }
+        }
+      },
+      "T56": {
+        "cleanObjective": 0.9448387593059149,
+        "weakObjective": 0.9486622168191002,
+        "deltaPP": -0.38234575131853576,
+        "byCategory": {
+          "pseudo-lotusdis-fresh": {
+            "falseCut": 0,
+            "missingCut": -1,
+            "oovMatched": 0
+          },
+          "pseudo-massive-fresh": {
+            "falseCut": 0,
+            "missingCut": 1,
+            "oovMatched": 0
+          },
+          "pseudo-oasst2-fresh": {
+            "falseCut": 0,
+            "missingCut": 0,
+            "oovMatched": 0
+          },
+          "pseudo-tatoeba-fresh": {
+            "falseCut": 0,
+            "missingCut": 0,
+            "oovMatched": 0
+          }
+        }
+      },
+      "T57": {
+        "cleanObjective": 0.9583333333333334,
+        "weakObjective": 0.9583333333333334,
+        "deltaPP": 0.0,
+        "byCategory": {
+          "root": {
+            "falseCut": 0,
+            "missingCut": 0,
+            "oovMatched": -1
+          }
+        }
+      },
+      "T63": {
+        "cleanObjective": 0.9052401792905014,
+        "weakObjective": 0.9345035249211481,
+        "deltaPP": -2.9263345630646698,
+        "byCategory": {
+          "pseudo-massive-fresh": {
+            "falseCut": 0,
+            "missingCut": 1,
+            "oovMatched": -1
+          },
+          "pseudo-wiki-repaired": {
+            "falseCut": -3,
+            "missingCut": 3,
+            "oovMatched": 0
+          },
+          "pseudo-tatoeba-fresh": {
+            "falseCut": 2,
+            "missingCut": 0,
+            "oovMatched": -1
+          },
+          "pseudo-lotusdis-fresh": {
+            "falseCut": -2,
+            "missingCut": -2,
+            "oovMatched": 2
+          },
+          "pseudo-oasst2-fresh": {
+            "falseCut": 3,
+            "missingCut": 1,
+            "oovMatched": -1
+          }
+        }
+      },
+      "T67": {
+        "cleanObjective": 0.9280497941495309,
+        "weakObjective": 0.9077284160689039,
+        "deltaPP": 2.032137808062706,
+        "byCategory": {
+          "longloan": {
+            "falseCut": -1,
+            "missingCut": -6,
+            "oovMatched": 3
+          },
+          "compound": {
+            "falseCut": 0,
+            "missingCut": -2,
+            "oovMatched": -1
+          },
+          "mixed": {
+            "falseCut": -1,
+            "missingCut": -1,
+            "oovMatched": 0
+          },
+          "punctuation": {
+            "falseCut": 0,
+            "missingCut": -2,
+            "oovMatched": -1
+          },
+          "terse": {
+            "falseCut": 0,
+            "missingCut": 0,
+            "oovMatched": 0
+          }
+        }
+      },
+      "T71": {
+        "cleanObjective": 0.8628858620338385,
+        "weakObjective": 0.8586772778198108,
+        "deltaPP": 0.42085842140276997,
+        "byCategory": {
+          "indic": {
+            "falseCut": 4,
+            "missingCut": -2,
+            "oovMatched": 1
+          },
+          "names": {
+            "falseCut": 7,
+            "missingCut": -5,
+            "oovMatched": -4
+          },
+          "punctuation": {
+            "falseCut": 1,
+            "missingCut": -3,
+            "oovMatched": 0
+          },
+          "conversation": {
+            "falseCut": 0,
+            "missingCut": -2,
+            "oovMatched": 1
+          },
+          "compound": {
+            "falseCut": 3,
+            "missingCut": -6,
+            "oovMatched": -1
+          }
+        }
+      },
+      "T84": {
+        "cleanObjective": 0.9196428153851092,
+        "weakObjective": 0.9219557540799338,
+        "deltaPP": -0.2312938694824629,
+        "byCategory": {
+          "everyday": {
+            "falseCut": 2,
+            "missingCut": -1,
+            "oovMatched": -1
+          },
+          "compound": {
+            "falseCut": 2,
+            "missingCut": -1,
+            "oovMatched": 0
+          },
+          "formal": {
+            "falseCut": 1,
+            "missingCut": -1,
+            "oovMatched": -1
+          }
+        }
+      },
+      "T92": {
+        "cleanObjective": 0.8894488670020704,
+        "weakObjective": 0.8783900529454047,
+        "deltaPP": 1.1058814056665645,
+        "byCategory": {
+          "names": {
+            "falseCut": 6,
+            "missingCut": -4,
+            "oovMatched": -2
+          },
+          "compound": {
+            "falseCut": 1,
+            "missingCut": -3,
+            "oovMatched": 0
+          },
+          "chat": {
+            "falseCut": 0,
+            "missingCut": 0,
+            "oovMatched": 0
+          },
+          "orthography": {
+            "falseCut": 0,
+            "missingCut": -2,
+            "oovMatched": -1
+          },
+          "long": {
+            "falseCut": 1,
+            "missingCut": 0,
+            "oovMatched": 0
+          },
+          "mixed": {
+            "falseCut": 2,
+            "missingCut": -3,
+            "oovMatched": 1
+          }
+        }
+      }
+    }
+  }
+}

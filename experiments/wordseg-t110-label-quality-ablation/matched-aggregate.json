@@ -1,0 +1,47 @@
+{
+  "scope": "Only T98 reviewed-row short labels differ, old weak control vs own clean. Exact text, full cached and regenerated UTF16 legal grid, first 41 features and original cache old labels verified. Both arms identical v9 base (hard S), row order, positional masks, update count, seed, epochs, b18 architecture. No legacy cache used to generate clean labels.",
+  "baseRows": 8222,
+  "basePositions": 250481,
+  "candidateRows": 1048,
+  "matchedRows": 981,
+  "matchedSupervisedPositions": 30230,
+  "maskedPositions": 321,
+  "labelsDiffer": 1410,
+  "totalPositions": 280711,
+  "reject": {
+    "missing cache or no legal positions": 67
+  },
+  "bySource": {
+    "talpco-weakword": {
+      "rows": 150,
+      "positions": 2525,
+      "changed": 80,
+      "oldFalseCuts": 66,
+      "oldMissingCuts": 14
+    },
+    "tatoeba": {
+      "rows": 436,
+      "positions": 6619,
+      "changed": 218,
+      "oldFalseCuts": 183,
+      "oldMissingCuts": 35
+    },
+    "authored-multiregister-v8": {
+      "rows": 170,
+      "positions": 8324,
+      "changed": 221,
+      "oldFalseCuts": 8,
+      "oldMissingCuts": 213
+    },
+    "wiki": {
+      "rows": 225,
+      "positions": 12762,
+      "changed": 891,
+      "oldFalseCuts": 845,
+      "oldMissingCuts": 46
+    }
+  },
+  "matchedFeatureOrderSha256": "24905d43e64f921f1e5c34c18d567c232a3ceee05b3f3b0f67d728735c650372",
+  "cleanTargetSha256": "78a56575c6e1daebff93b9f3acdadaad1b715cbc3220e3f7bd6e7c1c5cfb4435",
+  "weakTargetSha256": "6be6fe6d1fdaf71b1d9877135c32311fd4ae8aec2af7309154f20737155cf752"
+}

@@ -1,0 +1,13 @@
+{
+  "scope": "Strict v11: preserve v10 control; add T99 long lexical family clean train and two T97 localized uncertainty train-only rows. No old weak labels.",
+  "rows": 9513,
+  "by_source": {
+    "T101-clean-v10": 9270,
+    "T99-long-lexical": 241,
+    "T97-localized": 2
+  },
+  "chars": 479321,
+  "shortMasked": 2150,
+  "longMasked": 3207,
+  "quarantined": {}
+}

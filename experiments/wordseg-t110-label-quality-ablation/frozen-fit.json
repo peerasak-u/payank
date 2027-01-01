@@ -1,0 +1,6959 @@
+{
+  "scope": "T110 matched-label ablation fit only, same architecture/seed/positions/grid, old weak labels in isolated control arm only. Teacher best on identical fit grid per source; student selected same modes/epochs/threshold grid per arm, reports all matched candidates. No held or official scoring. OOV is relative to all own v9+T98 words (descriptive only, unmatched T98 included).",
+  "arms": [
+    {
+      "id": "clean-b18-mix-ep0",
+      "threshold": -0.3,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8838526912181303,
+          "macro": 0.876157120649613,
+          "objective": 0.8800049059338717,
+          "exact": 99,
+          "byCategory": {
+            "talpco-weakword": {
+              "rows": 59,
+              "falseCut": 11,
+              "missingCut": 6,
+              "oovGold": 6,
+              "oovMatched": 1
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "falseCut": 28,
+              "missingCut": 15,
+              "oovGold": 31,
+              "oovMatched": 11
+            },
+            "tatoeba": {
+              "rows": 48,
+              "falseCut": 8,
+              "missingCut": 3,
+              "oovGold": 5,
+              "oovMatched": 3
+            },
+            "wiki": {
+              "rows": 35,
+              "falseCut": 28,
+              "missingCut": 10,
+              "oovGold": 51,
+              "oovMatched": 30
+            }
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8967391304347826,
+          "macro": 0.9000922441293056,
+          "objective": 0.8984156872820441,
+          "exact": 29,
+          "byCategory": {
+            "indic-royal": {
+              "rows": 8,
+              "falseCut": 2,
+              "missingCut": 3,
+              "oovGold": 4,
+              "oovMatched": 2
+            },
+            "context-grammar": {
+              "rows": 13,
+              "falseCut": 5,
+              "missingCut": 6,
+              "oovGold": 4,
+              "oovMatched": 1
+            },
+            "loan-names": {
+              "rows": 9,
+              "falseCut": 1,
+              "missingCut": 3,
+              "oovGold": 6,
+              "oovMatched": 4
+            },
+            "everyday-domains": {
+              "rows": 9,
+              "falseCut": 3,
+              "missingCut": 1,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "compounds": {
+              "rows": 11,
+              "falseCut": 10,
+              "missingCut": 3,
+              "oovGold": 5,
+              "oovMatched": 3
+            },
+            "root-crossed": {
+              "rows": 5,
+              "falseCut": 3,
+              "missingCut": 0,
+              "oovGold": 2,
+              "oovMatched": 1
+            }
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9537892791127541,
+          "macro": 0.969819286031699,
+          "objective": 0.9618042825722266,
+          "exact": 29,
+          "byCategory": {
+            "english": {
+              "rows": 21,
+              "falseCut": 1,
+              "missingCut": 5,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "numbers": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "mixed-work": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "root": {
+              "rows": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9467455621301775,
+          "macro": 0.9429319564816523,
+          "objective": 0.9448387593059149,
+          "exact": 18,
+          "byCategory": {
+            "pseudo-lotusdis-fresh": {
+              "rows": 4,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "pseudo-massive-fresh": {
+              "rows": 10,
+              "falseCut": 2,
+              "missingCut": 1,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 0
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 7,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9583333333333334,
+          "macro": 0.9583333333333334,
+          "objective": 0.9583333333333334,
+          "exact": 9,
+          "byCategory": {
+            "root": {
+              "rows": 11,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 1,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T63": {
+          "rows": 69,
+          "micro": 0.9226401703335699,
+          "macro": 0.8878401882474328,
+          "objective": 0.9052401792905014,
+          "exact": 42,
+          "byCategory": {
+            "pseudo-massive-fresh": {
+              "rows": 16,
+              "falseCut": 3,
+              "missingCut": 2,
+              "oovGold": 3,
+              "oovMatched": 2
+            },
+            "pseudo-wiki-repaired": {
+              "rows": 10,
+              "falseCut": 6,
+              "missingCut": 6,
+              "oovGold": 21,
+              "oovMatched": 17
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 21,
+              "falseCut": 6,
+              "missingCut": 1,
+              "oovGold": 3,
+              "oovMatched": 1
+            },
+            "pseudo-lotusdis-fresh": {
+              "rows": 20,
+              "falseCut": 8,
+              "missingCut": 3,
+              "oovGold": 7,
+              "oovMatched": 3
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 3,
+              "missingCut": 1,
+              "oovGold": 1,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T67": {
+          "rows": 86,
+          "micro": 0.935064935064935,
+          "macro": 0.9210346532341269,
+          "objective": 0.9280497941495309,
+          "exact": 64,
+          "byCategory": {
+            "longloan": {
+              "rows": 15,
+              "falseCut": 3,
+              "missingCut": 2,
+              "oovGold": 5,
+              "oovMatched": 4
+            },
+            "compound": {
+              "rows": 11,
+              "falseCut": 7,
+              "missingCut": 3,
+              "oovGold": 7,
+              "oovMatched": 1
+            },
+            "mixed": {
+              "rows": 21,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "punctuation": {
+              "rows": 25,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 5,
+              "oovMatched": 4
+            },
+            "terse": {
+              "rows": 14,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 4,
+              "oovMatched": 2
+            }
+          }
+        },
+        "T71": {
+          "rows": 116,
+          "micro": 0.8605625374027528,
+          "macro": 0.8652091866649243,
+          "objective": 0.8628858620338385,
+          "exact": 58,
+          "byCategory": {
+            "indic": {
+              "rows": 25,
+              "falseCut": 15,
+              "missingCut": 6,
+              "oovGold": 15,
+              "oovMatched": 8
+            },
+            "names": {
+              "rows": 29,
+              "falseCut": 26,
+              "missingCut": 7,
+              "oovGold": 31,
+              "oovMatched": 10
+            },
+            "punctuation": {
+              "rows": 17,
+              "falseCut": 1,
+              "missingCut": 2,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "conversation": {
+              "rows": 22,
+              "falseCut": 3,
+              "missingCut": 3,
+              "oovGold": 6,
+              "oovMatched": 2
+            },
+            "compound": {
+              "rows": 23,
+              "falseCut": 12,
+              "missingCut": 7,
+              "oovGold": 9,
+              "oovMatched": 2
+            }
+          }
+        },
+        "T84": {
+          "rows": 31,
+          "micro": 0.9194444444444444,
+          "macro": 0.9198411863257739,
+          "objective": 0.9196428153851092,
+          "exact": 19,
+          "byCategory": {
+            "everyday": {
+              "rows": 12,
+              "falseCut": 6,
+              "missingCut": 5,
+              "oovGold": 7,
+              "oovMatched": 2
+            },
+            "compound": {
+              "rows": 12,
+              "falseCut": 3,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "formal": {
+              "rows": 7,
+              "falseCut": 1,
+              "missingCut": 3,
+              "oovGold": 6,
+              "oovMatched": 5
+            }
+          }
+        },
+        "T92": {
+          "rows": 84,
+          "micro": 0.8894184938036225,
+          "macro": 0.8894792402005184,
+          "objective": 0.8894488670020704,
+          "exact": 29,
+          "byCategory": {
+            "names": {
+              "rows": 19,
+              "falseCut": 24,
+              "missingCut": 8,
+              "oovGold": 25,
+              "oovMatched": 8
+            },
+            "compound": {
+              "rows": 13,
+              "falseCut": 10,
+              "missingCut": 5,
+              "oovGold": 10,
+              "oovMatched": 3
+            },
+            "chat": {
+              "rows": 15,
+              "falseCut": 1,
+              "missingCut": 2,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "orthography": {
+              "rows": 16,
+              "falseCut": 10,
+              "missingCut": 5,
+              "oovGold": 7,
+              "oovMatched": 1
+            },
+            "long": {
+              "rows": 7,
+              "falseCut": 4,
+              "missingCut": 5,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "mixed": {
+              "rows": 14,
+              "falseCut": 6,
+              "missingCut": 4,
+              "oovGold": 5,
+              "oovMatched": 3
+            }
+          }
+        }
+      },
+      "fresh": 0.91873995337273,
+      "objective": 0.8993724296533008,
+      "rawBytes": 95103,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.8973583003267195,
+          "old": 0.876233195586137,
+          "fresh": 0.918483405067302
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.8993724296533008,
+          "old": 0.8800049059338717,
+          "fresh": 0.91873995337273
+        },
+        {
+          "threshold": 0,
+          "objective": 0.894792747600827,
+          "old": 0.8778468034696143,
+          "fresh": 0.9117386917320398
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.8872704208566298,
+          "old": 0.8728018051727453,
+          "fresh": 0.9017390365405143
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.8864534582629151,
+          "old": 0.8739382072977198,
+          "fresh": 0.8989687092281103
+        }
+      ],
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "33680a33b3d7922bd1c13fa6cc122df546a091e35df500ce8909edc5ad30c0f8",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "4b29c991e929f7a0445b2785cd2a312aa18f9a22171c68af50a79de00016683c",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "7501b698ae5dae2b29f58be41977a3dabab774336d6df1aa5417c66967dfc7b5"
+      }
+    },
+    {
+      "id": "clean-b18-mix-ep1",
+      "threshold": -0.3,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.879347054648687,
+          "macro": 0.8697171206109472,
+          "objective": 0.874532087629817,
+          "exact": 96,
+          "byCategory": {
+            "talpco-weakword": {
+              "rows": 59,
+              "falseCut": 10,
+              "missingCut": 8,
+              "oovGold": 6,
+              "oovMatched": 1
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "falseCut": 30,
+              "missingCut": 18,
+              "oovGold": 31,
+              "oovMatched": 10
+            },
+            "tatoeba": {
+              "rows": 48,
+              "falseCut": 12,
+              "missingCut": 3,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "wiki": {
+              "rows": 35,
+              "falseCut": 23,
+              "missingCut": 12,
+              "oovGold": 51,
+              "oovMatched": 31
+            }
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.9090909090909091,
+          "macro": 0.9080074930084363,
+          "objective": 0.9085492010496727,
+          "exact": 30,
+          "byCategory": {
+            "indic-royal": {
+              "rows": 8,
+              "falseCut": 2,
+              "missingCut": 3,
+              "oovGold": 4,
+              "oovMatched": 2
+            },
+            "context-grammar": {
+              "rows": 13,
+              "falseCut": 5,
+              "missingCut": 3,
+              "oovGold": 4,
+              "oovMatched": 2
+            },
+            "loan-names": {
+              "rows": 9,
+              "falseCut": 1,
+              "missingCut": 2,
+              "oovGold": 6,
+              "oovMatched": 5
+            },
+            "everyday-domains": {
+              "rows": 9,
+              "falseCut": 2,
+              "missingCut": 4,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "compounds": {
+              "rows": 11,
+              "falseCut": 5,
+              "missingCut": 3,
+              "oovGold": 5,
+              "oovMatched": 3
+            },
+            "root-crossed": {
+              "rows": 5,
+              "falseCut": 4,
+              "missingCut": 0,
+              "oovGold": 2,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9481481481481482,
+          "macro": 0.9673824206850434,
+          "objective": 0.9577652844165958,
+          "exact": 28,
+          "byCategory": {
+            "english": {
+              "rows": 21,
+              "falseCut": 1,
+              "missingCut": 6,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "numbers": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "mixed-work": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "root": {
+              "rows": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9557522123893806,
+          "macro": 0.9481752252582228,
+          "objective": 0.9519637188238017,
+          "exact": 18,
+          "byCategory": {
+            "pseudo-lotusdis-fresh": {
+              "rows": 4,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "pseudo-massive-fresh": {
+              "rows": 10,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 0
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 7,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9583333333333334,
+          "macro": 0.9583333333333334,
+          "objective": 0.9583333333333334,
+          "exact": 9,
+          "byCategory": {
+            "root": {
+              "rows": 11,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 1,
+              "oovMatched": 1
+            }
+          }
+        },
+        "T63": {
+          "rows": 69,
+          "micro": 0.9235127478753541,
+          "macro": 0.9246648088244003,
+          "objective": 0.9240887783498772,
+          "exact": 43,
+          "byCategory": {
+            "pseudo-massive-fresh": {
+              "rows": 16,
+              "falseCut": 2,
+              "missingCut": 2,
+              "oovGold": 3,
+              "oovMatched": 3
+            },
+            "pseudo-wiki-repaired": {
+              "rows": 10,
+              "falseCut": 11,
+              "missingCut": 3,
+              "oovGold": 21,
+              "oovMatched": 14
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 21,
+              "falseCut": 5,
+              "missingCut": 2,
+              "oovGold": 3,
+              "oovMatched": 2
+            },
+            "pseudo-lotusdis-fresh": {
+              "rows": 20,
+              "falseCut": 8,
+              "missingCut": 4,
+              "oovGold": 7,
+              "oovMatched": 4
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T67": {
+          "rows": 86,
+          "micro": 0.9241499564080209,
+          "macro": 0.913445309140171,
+          "objective": 0.9187976327740959,
+          "exact": 62,
+          "byCategory": {
+            "longloan": {
+              "rows": 15,
+              "falseCut": 4,
+              "missingCut": 7,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "compound": {
+              "rows": 11,
+              "falseCut": 7,
+              "missingCut": 5,
+              "oovGold": 7,
+              "oovMatched": 1
+            },
+            "mixed": {
+              "rows": 21,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "punctuation": {
+              "rows": 25,
+              "falseCut": 2,
+              "missingCut": 1,
+              "oovGold": 5,
+              "oovMatched": 3
+            },
+            "terse": {
+              "rows": 14,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 4,
+              "oovMatched": 3
+            }
+          }
+        },
+        "T71": {
+          "rows": 116,
+          "micro": 0.8533494266747134,
+          "macro": 0.858775383753186,
+          "objective": 0.8560624052139496,
+          "exact": 55,
+          "byCategory": {
+            "indic": {
+              "rows": 25,
+              "falseCut": 16,
+              "missingCut": 7,
+              "oovGold": 15,
+              "oovMatched": 7
+            },
+            "names": {
+              "rows": 29,
+              "falseCut": 24,
+              "missingCut": 11,
+              "oovGold": 31,
+              "oovMatched": 13
+            },
+            "punctuation": {
+              "rows": 17,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "conversation": {
+              "rows": 22,
+              "falseCut": 2,
+              "missingCut": 4,
+              "oovGold": 6,
+              "oovMatched": 3
+            },
+            "compound": {
+              "rows": 23,
+              "falseCut": 12,
+              "missingCut": 12,
+              "oovGold": 9,
+              "oovMatched": 3
+            }
+          }
+        },
+        "T84": {
+          "rows": 31,
+          "micro": 0.9205020920502092,
+          "macro": 0.9156496582703048,
+          "objective": 0.9180758751602569,
+          "exact": 19,
+          "byCategory": {
+            "everyday": {
+              "rows": 12,
+              "falseCut": 6,
+              "missingCut": 3,
+              "oovGold": 7,
+              "oovMatched": 4
+            },
+            "compound": {
+              "rows": 12,
+              "falseCut": 2,
+              "missingCut": 4,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "formal": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 4,
+              "oovGold": 6,
+              "oovMatched": 6
+            }
+          }
+        },
+        "T92": {
+          "rows": 84,
+          "micro": 0.87774594078319,
+          "macro": 0.877931930190921,
+          "objective": 0.8778389354870555,
+          "exact": 28,
+          "byCategory": {
+            "names": {
+              "rows": 19,
+              "falseCut": 24,
+              "missingCut": 9,
+              "oovGold": 25,
+              "oovMatched": 8
+            },
+            "compound": {
+              "rows": 13,
+              "falseCut": 9,
+              "missingCut": 8,
+              "oovGold": 10,
+              "oovMatched": 4
+            },
+            "chat": {
+              "rows": 15,
+              "falseCut": 2,
+              "missingCut": 1,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "orthography": {
+              "rows": 16,
+              "falseCut": 10,
+              "missingCut": 5,
+              "oovGold": 7,
+              "oovMatched": 2
+            },
+            "long": {
+              "rows": 7,
+              "falseCut": 5,
+              "missingCut": 5,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "mixed": {
+              "rows": 14,
+              "falseCut": 6,
+              "missingCut": 6,
+              "oovGold": 5,
+              "oovMatched": 1
+            }
+          }
+        }
+      },
+      "fresh": 0.9190527960676265,
+      "objective": 0.8967924418487218,
+      "rawBytes": 95100,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.8958440742272792,
+          "old": 0.8732150306739037,
+          "fresh": 0.9184731177806547
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.8967924418487218,
+          "old": 0.874532087629817,
+          "fresh": 0.9190527960676265
+        },
+        {
+          "threshold": 0,
+          "objective": 0.8931276489762843,
+          "old": 0.8799663898033345,
+          "fresh": 0.906288908149234
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.8865689391792182,
+          "old": 0.8792027987545882,
+          "fresh": 0.8939350796038481
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.8866367435866116,
+          "old": 0.8798070941792675,
+          "fresh": 0.8934663929939557
+        }
+      ]
+    },
+    {
+      "id": "clean-b18-mix-ep2",
+      "threshold": -0.3,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8830430145751866,
+          "macro": 0.8739450997097714,
+          "objective": 0.8784940571424791,
+          "exact": 95,
+          "byCategory": {
+            "talpco-weakword": {
+              "rows": 59,
+              "falseCut": 11,
+              "missingCut": 10,
+              "oovGold": 6,
+              "oovMatched": 1
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "falseCut": 28,
+              "missingCut": 18,
+              "oovGold": 31,
+              "oovMatched": 11
+            },
+            "tatoeba": {
+              "rows": 48,
+              "falseCut": 11,
+              "missingCut": 3,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "wiki": {
+              "rows": 35,
+              "falseCut": 21,
+              "missingCut": 11,
+              "oovGold": 51,
+              "oovMatched": 32
+            }
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.9012797074954296,
+          "macro": 0.9055668624255113,
+          "objective": 0.9034232849604704,
+          "exact": 30,
+          "byCategory": {
+            "indic-royal": {
+              "rows": 8,
+              "falseCut": 3,
+              "missingCut": 2,
+              "oovGold": 4,
+              "oovMatched": 3
+            },
+            "context-grammar": {
+              "rows": 13,
+              "falseCut": 4,
+              "missingCut": 5,
+              "oovGold": 4,
+              "oovMatched": 1
+            },
+            "loan-names": {
+              "rows": 9,
+              "falseCut": 2,
+              "missingCut": 3,
+              "oovGold": 6,
+              "oovMatched": 4
+            },
+            "everyday-domains": {
+              "rows": 9,
+              "falseCut": 2,
+              "missingCut": 6,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "compounds": {
+              "rows": 11,
+              "falseCut": 6,
+              "missingCut": 5,
+              "oovGold": 5,
+              "oovMatched": 3
+            },
+            "root-crossed": {
+              "rows": 5,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 2,
+              "oovMatched": 1
+            }
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.935064935064935,
+          "macro": 0.9551513879278165,
+          "objective": 0.9451081614963758,
+          "exact": 26,
+          "byCategory": {
+            "english": {
+              "rows": 21,
+              "falseCut": 2,
+              "missingCut": 7,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "numbers": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "mixed-work": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "root": {
+              "rows": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9557522123893806,
+          "macro": 0.9481752252582228,
+          "objective": 0.9519637188238017,
+          "exact": 18,
+          "byCategory": {
+            "pseudo-lotusdis-fresh": {
+              "rows": 4,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "pseudo-massive-fresh": {
+              "rows": 10,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 0
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 7,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9583333333333334,
+          "macro": 0.9583333333333334,
+          "objective": 0.9583333333333334,
+          "exact": 9,
+          "byCategory": {
+            "root": {
+              "rows": 11,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 1,
+              "oovMatched": 1
+            }
+          }
+        },
+        "T63": {
+          "rows": 69,
+          "micro": 0.9240596167494677,
+          "macro": 0.9243924384776824,
+          "objective": 0.924226027613575,
+          "exact": 41,
+          "byCategory": {
+            "pseudo-massive-fresh": {
+              "rows": 16,
+              "falseCut": 2,
+              "missingCut": 1,
+              "oovGold": 3,
+              "oovMatched": 3
+            },
+            "pseudo-wiki-repaired": {
+              "rows": 10,
+              "falseCut": 8,
+              "missingCut": 4,
+              "oovGold": 21,
+              "oovMatched": 15
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 21,
+              "falseCut": 6,
+              "missingCut": 3,
+              "oovGold": 3,
+              "oovMatched": 1
+            },
+            "pseudo-lotusdis-fresh": {
+              "rows": 20,
+              "falseCut": 8,
+              "missingCut": 4,
+              "oovGold": 7,
+              "oovMatched": 4
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T67": {
+          "rows": 86,
+          "micro": 0.9225413402959095,
+          "macro": 0.9111394559407427,
+          "objective": 0.9168403981183262,
+          "exact": 61,
+          "byCategory": {
+            "longloan": {
+              "rows": 15,
+              "falseCut": 3,
+              "missingCut": 7,
+              "oovGold": 5,
+              "oovMatched": 3
+            },
+            "compound": {
+              "rows": 11,
+              "falseCut": 9,
+              "missingCut": 5,
+              "oovGold": 7,
+              "oovMatched": 1
+            },
+            "mixed": {
+              "rows": 21,
+              "falseCut": 1,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "punctuation": {
+              "rows": 25,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 5,
+              "oovMatched": 4
+            },
+            "terse": {
+              "rows": 14,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 4,
+              "oovMatched": 3
+            }
+          }
+        },
+        "T71": {
+          "rows": 116,
+          "micro": 0.8382441371016236,
+          "macro": 0.8450509349512838,
+          "objective": 0.8416475360264537,
+          "exact": 53,
+          "byCategory": {
+            "indic": {
+              "rows": 25,
+              "falseCut": 16,
+              "missingCut": 6,
+              "oovGold": 15,
+              "oovMatched": 7
+            },
+            "names": {
+              "rows": 29,
+              "falseCut": 33,
+              "missingCut": 11,
+              "oovGold": 31,
+              "oovMatched": 10
+            },
+            "punctuation": {
+              "rows": 17,
+              "falseCut": 0,
+              "missingCut": 3,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "conversation": {
+              "rows": 22,
+              "falseCut": 2,
+              "missingCut": 4,
+              "oovGold": 6,
+              "oovMatched": 3
+            },
+            "compound": {
+              "rows": 23,
+              "falseCut": 12,
+              "missingCut": 15,
+              "oovGold": 9,
+              "oovMatched": 2
+            }
+          }
+        },
+        "T84": {
+          "rows": 31,
+          "micro": 0.924791086350975,
+          "macro": 0.9194794574874489,
+          "objective": 0.922135271919212,
+          "exact": 20,
+          "byCategory": {
+            "everyday": {
+              "rows": 12,
+              "falseCut": 6,
+              "missingCut": 3,
+              "oovGold": 7,
+              "oovMatched": 4
+            },
+            "compound": {
+              "rows": 12,
+              "falseCut": 2,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "formal": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 4,
+              "oovGold": 6,
+              "oovMatched": 6
+            }
+          }
+        },
+        "T92": {
+          "rows": 84,
+          "micro": 0.883564925730714,
+          "macro": 0.8835706827853795,
+          "objective": 0.8835678042580468,
+          "exact": 29,
+          "byCategory": {
+            "names": {
+              "rows": 19,
+              "falseCut": 22,
+              "missingCut": 10,
+              "oovGold": 25,
+              "oovMatched": 8
+            },
+            "compound": {
+              "rows": 13,
+              "falseCut": 9,
+              "missingCut": 8,
+              "oovGold": 10,
+              "oovMatched": 4
+            },
+            "chat": {
+              "rows": 15,
+              "falseCut": 1,
+              "missingCut": 2,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "orthography": {
+              "rows": 16,
+              "falseCut": 9,
+              "missingCut": 3,
+              "oovGold": 7,
+              "oovMatched": 2
+            },
+            "long": {
+              "rows": 7,
+              "falseCut": 4,
+              "missingCut": 7,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "mixed": {
+              "rows": 14,
+              "falseCut": 5,
+              "missingCut": 5,
+              "oovGold": 5,
+              "oovMatched": 2
+            }
+          }
+        }
+      },
+      "fresh": 0.916360615172177,
+      "objective": 0.8974273361573281,
+      "rawBytes": 95100,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.8945043433932482,
+          "old": 0.8756518644211333,
+          "fresh": 0.9133568223653631
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.8974273361573281,
+          "old": 0.8784940571424791,
+          "fresh": 0.916360615172177
+        },
+        {
+          "threshold": 0,
+          "objective": 0.895447918463558,
+          "old": 0.8783088372237098,
+          "fresh": 0.9125869997034061
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.8888192440934108,
+          "old": 0.87658478836964,
+          "fresh": 0.9010536998171818
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.8879255120605976,
+          "old": 0.8788030992271989,
+          "fresh": 0.8970479248939962
+        }
+      ]
+    },
+    {
+      "id": "clean-b18-mix-ep4",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8743824982357092,
+          "macro": 0.8656155798300174,
+          "objective": 0.8699990390328634,
+          "exact": 94,
+          "byCategory": {
+            "talpco-weakword": {
+              "rows": 59,
+              "falseCut": 15,
+              "missingCut": 5,
+              "oovGold": 6,
+              "oovMatched": 1
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "falseCut": 32,
+              "missingCut": 17,
+              "oovGold": 31,
+              "oovMatched": 9
+            },
+            "tatoeba": {
+              "rows": 48,
+              "falseCut": 11,
+              "missingCut": 3,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "wiki": {
+              "rows": 35,
+              "falseCut": 28,
+              "missingCut": 11,
+              "oovGold": 51,
+              "oovMatched": 30
+            }
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.9046321525885559,
+          "macro": 0.9057805438567422,
+          "objective": 0.9052063482226491,
+          "exact": 31,
+          "byCategory": {
+            "indic-royal": {
+              "rows": 8,
+              "falseCut": 2,
+              "missingCut": 2,
+              "oovGold": 4,
+              "oovMatched": 3
+            },
+            "context-grammar": {
+              "rows": 13,
+              "falseCut": 5,
+              "missingCut": 4,
+              "oovGold": 4,
+              "oovMatched": 1
+            },
+            "loan-names": {
+              "rows": 9,
+              "falseCut": 2,
+              "missingCut": 3,
+              "oovGold": 6,
+              "oovMatched": 4
+            },
+            "everyday-domains": {
+              "rows": 9,
+              "falseCut": 3,
+              "missingCut": 5,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "compounds": {
+              "rows": 11,
+              "falseCut": 7,
+              "missingCut": 3,
+              "oovGold": 5,
+              "oovMatched": 3
+            },
+            "root-crossed": {
+              "rows": 5,
+              "falseCut": 3,
+              "missingCut": 0,
+              "oovGold": 2,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9442379182156134,
+          "macro": 0.9602407754846779,
+          "objective": 0.9522393468501457,
+          "exact": 28,
+          "byCategory": {
+            "english": {
+              "rows": 21,
+              "falseCut": 1,
+              "missingCut": 7,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "numbers": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "mixed-work": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "root": {
+              "rows": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9560117302052786,
+          "macro": 0.9495568942048712,
+          "objective": 0.952784312205075,
+          "exact": 18,
+          "byCategory": {
+            "pseudo-lotusdis-fresh": {
+              "rows": 4,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "pseudo-massive-fresh": {
+              "rows": 10,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 0
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 7,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9793103448275862,
+          "macro": 0.9793103448275862,
+          "objective": 0.9793103448275862,
+          "exact": 10,
+          "byCategory": {
+            "root": {
+              "rows": 11,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 1
+            }
+          }
+        },
+        "T63": {
+          "rows": 69,
+          "micro": 0.9154929577464789,
+          "macro": 0.8902557184025252,
+          "objective": 0.902874338074502,
+          "exact": 42,
+          "byCategory": {
+            "pseudo-massive-fresh": {
+              "rows": 16,
+              "falseCut": 3,
+              "missingCut": 1,
+              "oovGold": 3,
+              "oovMatched": 3
+            },
+            "pseudo-wiki-repaired": {
+              "rows": 10,
+              "falseCut": 13,
+              "missingCut": 3,
+              "oovGold": 21,
+              "oovMatched": 14
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 21,
+              "falseCut": 6,
+              "missingCut": 2,
+              "oovGold": 3,
+              "oovMatched": 2
+            },
+            "pseudo-lotusdis-fresh": {
+              "rows": 20,
+              "falseCut": 8,
+              "missingCut": 3,
+              "oovGold": 7,
+              "oovMatched": 4
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 3,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T67": {
+          "rows": 86,
+          "micro": 0.9193408499566349,
+          "macro": 0.9070973692686902,
+          "objective": 0.9132191096126625,
+          "exact": 59,
+          "byCategory": {
+            "longloan": {
+              "rows": 15,
+              "falseCut": 3,
+              "missingCut": 7,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "compound": {
+              "rows": 11,
+              "falseCut": 9,
+              "missingCut": 2,
+              "oovGold": 7,
+              "oovMatched": 1
+            },
+            "mixed": {
+              "rows": 21,
+              "falseCut": 1,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "punctuation": {
+              "rows": 25,
+              "falseCut": 2,
+              "missingCut": 1,
+              "oovGold": 5,
+              "oovMatched": 4
+            },
+            "terse": {
+              "rows": 14,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 4,
+              "oovMatched": 3
+            }
+          }
+        },
+        "T71": {
+          "rows": 116,
+          "micro": 0.8415430267062315,
+          "macro": 0.8483117731550948,
+          "objective": 0.8449273999306631,
+          "exact": 53,
+          "byCategory": {
+            "indic": {
+              "rows": 25,
+              "falseCut": 18,
+              "missingCut": 6,
+              "oovGold": 15,
+              "oovMatched": 6
+            },
+            "names": {
+              "rows": 29,
+              "falseCut": 39,
+              "missingCut": 8,
+              "oovGold": 31,
+              "oovMatched": 8
+            },
+            "punctuation": {
+              "rows": 17,
+              "falseCut": 0,
+              "missingCut": 3,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "conversation": {
+              "rows": 22,
+              "falseCut": 3,
+              "missingCut": 3,
+              "oovGold": 6,
+              "oovMatched": 3
+            },
+            "compound": {
+              "rows": 23,
+              "falseCut": 14,
+              "missingCut": 8,
+              "oovGold": 9,
+              "oovMatched": 2
+            }
+          }
+        },
+        "T84": {
+          "rows": 31,
+          "micro": 0.9239280774550485,
+          "macro": 0.9248438736405942,
+          "objective": 0.9243859755478213,
+          "exact": 20,
+          "byCategory": {
+            "everyday": {
+              "rows": 12,
+              "falseCut": 8,
+              "missingCut": 3,
+              "oovGold": 7,
+              "oovMatched": 5
+            },
+            "compound": {
+              "rows": 12,
+              "falseCut": 3,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "formal": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 3,
+              "oovGold": 6,
+              "oovMatched": 5
+            }
+          }
+        },
+        "T92": {
+          "rows": 84,
+          "micro": 0.8849809885931559,
+          "macro": 0.8862452117770153,
+          "objective": 0.8856131001850855,
+          "exact": 29,
+          "byCategory": {
+            "names": {
+              "rows": 19,
+              "falseCut": 23,
+              "missingCut": 7,
+              "oovGold": 25,
+              "oovMatched": 9
+            },
+            "compound": {
+              "rows": 13,
+              "falseCut": 8,
+              "missingCut": 6,
+              "oovGold": 10,
+              "oovMatched": 5
+            },
+            "chat": {
+              "rows": 15,
+              "falseCut": 2,
+              "missingCut": 1,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "orthography": {
+              "rows": 16,
+              "falseCut": 10,
+              "missingCut": 2,
+              "oovGold": 7,
+              "oovMatched": 2
+            },
+            "long": {
+              "rows": 7,
+              "falseCut": 6,
+              "missingCut": 5,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "mixed": {
+              "rows": 14,
+              "falseCut": 8,
+              "missingCut": 4,
+              "oovGold": 5,
+              "oovMatched": 2
+            }
+          }
+        }
+      },
+      "fresh": 0.9178400306062434,
+      "objective": 0.8939195348195534,
+      "rawBytes": 95100,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.8939195348195534,
+          "old": 0.8699990390328634,
+          "fresh": 0.9178400306062434
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.8937477422098512,
+          "old": 0.877311724251201,
+          "fresh": 0.9101837601685016
+        },
+        {
+          "threshold": 0,
+          "objective": 0.891834771680974,
+          "old": 0.8750805088852458,
+          "fresh": 0.9085890344767024
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.8821182145891958,
+          "old": 0.8683258565080034,
+          "fresh": 0.8959105726703882
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.8815755189786955,
+          "old": 0.867171697903645,
+          "fresh": 0.8959793400537459
+        }
+      ]
+    },
+    {
+      "id": "clean-b18-teacher-ep0",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8818279186004998,
+          "macro": 0.8738656883387287,
+          "objective": 0.8778468034696143,
+          "exact": 95,
+          "byCategory": {
+            "talpco-weakword": {
+              "rows": 59,
+              "falseCut": 10,
+              "missingCut": 8,
+              "oovGold": 6,
+              "oovMatched": 1
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "falseCut": 25,
+              "missingCut": 20,
+              "oovGold": 31,
+              "oovMatched": 13
+            },
+            "tatoeba": {
+              "rows": 48,
+              "falseCut": 7,
+              "missingCut": 4,
+              "oovGold": 5,
+              "oovMatched": 4
+            },
+            "wiki": {
+              "rows": 35,
+              "falseCut": 23,
+              "missingCut": 15,
+              "oovGold": 51,
+              "oovMatched": 29
+            }
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8817598533455545,
+          "macro": 0.8847004583319915,
+          "objective": 0.883230155838773,
+          "exact": 26,
+          "byCategory": {
+            "indic-royal": {
+              "rows": 8,
+              "falseCut": 2,
+              "missingCut": 6,
+              "oovGold": 4,
+              "oovMatched": 1
+            },
+            "context-grammar": {
+              "rows": 13,
+              "falseCut": 5,
+              "missingCut": 7,
+              "oovGold": 4,
+              "oovMatched": 0
+            },
+            "loan-names": {
+              "rows": 9,
+              "falseCut": 1,
+              "missingCut": 4,
+              "oovGold": 6,
+              "oovMatched": 4
+            },
+            "everyday-domains": {
+              "rows": 9,
+              "falseCut": 3,
+              "missingCut": 2,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "compounds": {
+              "rows": 11,
+              "falseCut": 8,
+              "missingCut": 6,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "root-crossed": {
+              "rows": 5,
+              "falseCut": 2,
+              "missingCut": 1,
+              "oovGold": 2,
+              "oovMatched": 1
+            }
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9481481481481482,
+          "macro": 0.9673824206850434,
+          "objective": 0.9577652844165958,
+          "exact": 28,
+          "byCategory": {
+            "english": {
+              "rows": 21,
+              "falseCut": 1,
+              "missingCut": 6,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "numbers": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "mixed-work": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "root": {
+              "rows": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9436201780415431,
+          "macro": 0.9394184429681387,
+          "objective": 0.941519310504841,
+          "exact": 18,
+          "byCategory": {
+            "pseudo-lotusdis-fresh": {
+              "rows": 4,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "pseudo-massive-fresh": {
+              "rows": 10,
+              "falseCut": 2,
+              "missingCut": 1,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 0
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 7,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9583333333333334,
+          "macro": 0.9583333333333334,
+          "objective": 0.9583333333333334,
+          "exact": 9,
+          "byCategory": {
+            "root": {
+              "rows": 11,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 1,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T63": {
+          "rows": 69,
+          "micro": 0.9198855507868383,
+          "macro": 0.8987724186018344,
+          "objective": 0.9093289846943364,
+          "exact": 39,
+          "byCategory": {
+            "pseudo-massive-fresh": {
+              "rows": 16,
+              "falseCut": 2,
+              "missingCut": 2,
+              "oovGold": 3,
+              "oovMatched": 3
+            },
+            "pseudo-wiki-repaired": {
+              "rows": 10,
+              "falseCut": 5,
+              "missingCut": 7,
+              "oovGold": 21,
+              "oovMatched": 16
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 21,
+              "falseCut": 4,
+              "missingCut": 6,
+              "oovGold": 3,
+              "oovMatched": 2
+            },
+            "pseudo-lotusdis-fresh": {
+              "rows": 20,
+              "falseCut": 8,
+              "missingCut": 3,
+              "oovGold": 7,
+              "oovMatched": 3
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 2,
+              "missingCut": 1,
+              "oovGold": 1,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T67": {
+          "rows": 86,
+          "micro": 0.9301919720767888,
+          "macro": 0.9121950267834513,
+          "objective": 0.9211934994301201,
+          "exact": 62,
+          "byCategory": {
+            "longloan": {
+              "rows": 15,
+              "falseCut": 2,
+              "missingCut": 4,
+              "oovGold": 5,
+              "oovMatched": 3
+            },
+            "compound": {
+              "rows": 11,
+              "falseCut": 6,
+              "missingCut": 5,
+              "oovGold": 7,
+              "oovMatched": 2
+            },
+            "mixed": {
+              "rows": 21,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "punctuation": {
+              "rows": 25,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 5,
+              "oovMatched": 5
+            },
+            "terse": {
+              "rows": 14,
+              "falseCut": 2,
+              "missingCut": 1,
+              "oovGold": 4,
+              "oovMatched": 1
+            }
+          }
+        },
+        "T71": {
+          "rows": 116,
+          "micro": 0.851244687310261,
+          "macro": 0.855671796298013,
+          "objective": 0.853458241804137,
+          "exact": 56,
+          "byCategory": {
+            "indic": {
+              "rows": 25,
+              "falseCut": 12,
+              "missingCut": 8,
+              "oovGold": 15,
+              "oovMatched": 7
+            },
+            "names": {
+              "rows": 29,
+              "falseCut": 22,
+              "missingCut": 12,
+              "oovGold": 31,
+              "oovMatched": 13
+            },
+            "punctuation": {
+              "rows": 17,
+              "falseCut": 1,
+              "missingCut": 3,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "conversation": {
+              "rows": 22,
+              "falseCut": 2,
+              "missingCut": 4,
+              "oovGold": 6,
+              "oovMatched": 1
+            },
+            "compound": {
+              "rows": 23,
+              "falseCut": 10,
+              "missingCut": 12,
+              "oovGold": 9,
+              "oovMatched": 3
+            }
+          }
+        },
+        "T84": {
+          "rows": 31,
+          "micro": 0.9026798307475318,
+          "macro": 0.8857547646387216,
+          "objective": 0.8942172976931266,
+          "exact": 16,
+          "byCategory": {
+            "everyday": {
+              "rows": 12,
+              "falseCut": 5,
+              "missingCut": 7,
+              "oovGold": 7,
+              "oovMatched": 2
+            },
+            "compound": {
+              "rows": 12,
+              "falseCut": 1,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "formal": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 7,
+              "oovGold": 6,
+              "oovMatched": 5
+            }
+          }
+        },
+        "T92": {
+          "rows": 84,
+          "micro": 0.8868560423688011,
+          "macro": 0.8863481933773891,
+          "objective": 0.8866021178730952,
+          "exact": 28,
+          "byCategory": {
+            "names": {
+              "rows": 19,
+              "falseCut": 19,
+              "missingCut": 11,
+              "oovGold": 25,
+              "oovMatched": 8
+            },
+            "compound": {
+              "rows": 13,
+              "falseCut": 9,
+              "missingCut": 8,
+              "oovGold": 10,
+              "oovMatched": 3
+            },
+            "chat": {
+              "rows": 15,
+              "falseCut": 1,
+              "missingCut": 2,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "orthography": {
+              "rows": 16,
+              "falseCut": 8,
+              "missingCut": 6,
+              "oovGold": 7,
+              "oovMatched": 1
+            },
+            "long": {
+              "rows": 7,
+              "falseCut": 4,
+              "missingCut": 7,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "mixed": {
+              "rows": 14,
+              "falseCut": 3,
+              "missingCut": 5,
+              "oovGold": 5,
+              "oovMatched": 2
+            }
+          }
+        }
+      },
+      "fresh": 0.9117386917320398,
+      "objective": 0.894792747600827,
+      "rawBytes": 95099,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.894792747600827,
+          "old": 0.8778468034696143,
+          "fresh": 0.9117386917320398
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.8878123344126811,
+          "old": 0.8749629253340088,
+          "fresh": 0.9006617434913535
+        },
+        {
+          "threshold": 0,
+          "objective": 0.8837738747159807,
+          "old": 0.869972763345532,
+          "fresh": 0.8975749860864295
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.8762183194491012,
+          "old": 0.8617447446847316,
+          "fresh": 0.8906918942134708
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.854702442349479,
+          "old": 0.838917926860478,
+          "fresh": 0.8704869578384801
+        }
+      ]
+    },
+    {
+      "id": "clean-b18-teacher-ep1",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8746458923512748,
+          "macro": 0.865331372434016,
+          "objective": 0.8699886323926453,
+          "exact": 92,
+          "byCategory": {
+            "talpco-weakword": {
+              "rows": 59,
+              "falseCut": 15,
+              "missingCut": 7,
+              "oovGold": 6,
+              "oovMatched": 1
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "falseCut": 33,
+              "missingCut": 19,
+              "oovGold": 31,
+              "oovMatched": 11
+            },
+            "tatoeba": {
+              "rows": 48,
+              "falseCut": 9,
+              "missingCut": 4,
+              "oovGold": 5,
+              "oovMatched": 4
+            },
+            "wiki": {
+              "rows": 35,
+              "falseCut": 25,
+              "missingCut": 12,
+              "oovGold": 51,
+              "oovMatched": 31
+            }
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8915223336371924,
+          "macro": 0.8902089812248866,
+          "objective": 0.8908656574310394,
+          "exact": 27,
+          "byCategory": {
+            "indic-royal": {
+              "rows": 8,
+              "falseCut": 1,
+              "missingCut": 4,
+              "oovGold": 4,
+              "oovMatched": 2
+            },
+            "context-grammar": {
+              "rows": 13,
+              "falseCut": 6,
+              "missingCut": 2,
+              "oovGold": 4,
+              "oovMatched": 1
+            },
+            "loan-names": {
+              "rows": 9,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 6,
+              "oovMatched": 5
+            },
+            "everyday-domains": {
+              "rows": 9,
+              "falseCut": 3,
+              "missingCut": 8,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "compounds": {
+              "rows": 11,
+              "falseCut": 5,
+              "missingCut": 5,
+              "oovGold": 5,
+              "oovMatched": 3
+            },
+            "root-crossed": {
+              "rows": 5,
+              "falseCut": 4,
+              "missingCut": 1,
+              "oovGold": 2,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9630996309963099,
+          "macro": 0.9683550241052556,
+          "objective": 0.9657273275507827,
+          "exact": 31,
+          "byCategory": {
+            "english": {
+              "rows": 21,
+              "falseCut": 1,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "numbers": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "mixed-work": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "root": {
+              "rows": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9470588235294117,
+          "macro": 0.9395568942048712,
+          "objective": 0.9433078588671415,
+          "exact": 17,
+          "byCategory": {
+            "pseudo-lotusdis-fresh": {
+              "rows": 4,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "pseudo-massive-fresh": {
+              "rows": 10,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 0
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 7,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9793103448275862,
+          "macro": 0.9793103448275862,
+          "objective": 0.9793103448275862,
+          "exact": 10,
+          "byCategory": {
+            "root": {
+              "rows": 11,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 1
+            }
+          }
+        },
+        "T63": {
+          "rows": 69,
+          "micro": 0.9044585987261147,
+          "macro": 0.8731584857186515,
+          "objective": 0.888808542222383,
+          "exact": 36,
+          "byCategory": {
+            "pseudo-massive-fresh": {
+              "rows": 16,
+              "falseCut": 2,
+              "missingCut": 3,
+              "oovGold": 3,
+              "oovMatched": 2
+            },
+            "pseudo-wiki-repaired": {
+              "rows": 10,
+              "falseCut": 12,
+              "missingCut": 2,
+              "oovGold": 21,
+              "oovMatched": 13
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 21,
+              "falseCut": 7,
+              "missingCut": 4,
+              "oovGold": 3,
+              "oovMatched": 2
+            },
+            "pseudo-lotusdis-fresh": {
+              "rows": 20,
+              "falseCut": 10,
+              "missingCut": 4,
+              "oovGold": 7,
+              "oovMatched": 2
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 1,
+              "missingCut": 2,
+              "oovGold": 1,
+              "oovMatched": 1
+            }
+          }
+        },
+        "T67": {
+          "rows": 86,
+          "micro": 0.9242819843342036,
+          "macro": 0.9111487585381057,
+          "objective": 0.9177153714361547,
+          "exact": 60,
+          "byCategory": {
+            "longloan": {
+              "rows": 15,
+              "falseCut": 3,
+              "missingCut": 8,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "compound": {
+              "rows": 11,
+              "falseCut": 7,
+              "missingCut": 3,
+              "oovGold": 7,
+              "oovMatched": 1
+            },
+            "mixed": {
+              "rows": 21,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "punctuation": {
+              "rows": 25,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 5,
+              "oovMatched": 4
+            },
+            "terse": {
+              "rows": 14,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 4,
+              "oovMatched": 2
+            }
+          }
+        },
+        "T71": {
+          "rows": 116,
+          "micro": 0.8556021569802277,
+          "macro": 0.8615630372937867,
+          "objective": 0.8585825971370071,
+          "exact": 55,
+          "byCategory": {
+            "indic": {
+              "rows": 25,
+              "falseCut": 11,
+              "missingCut": 7,
+              "oovGold": 15,
+              "oovMatched": 9
+            },
+            "names": {
+              "rows": 29,
+              "falseCut": 29,
+              "missingCut": 7,
+              "oovGold": 31,
+              "oovMatched": 11
+            },
+            "punctuation": {
+              "rows": 17,
+              "falseCut": 1,
+              "missingCut": 1,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "conversation": {
+              "rows": 22,
+              "falseCut": 5,
+              "missingCut": 3,
+              "oovGold": 6,
+              "oovMatched": 3
+            },
+            "compound": {
+              "rows": 23,
+              "falseCut": 14,
+              "missingCut": 12,
+              "oovGold": 9,
+              "oovMatched": 2
+            }
+          }
+        },
+        "T84": {
+          "rows": 31,
+          "micro": 0.9205020920502092,
+          "macro": 0.9156585493584708,
+          "objective": 0.91808032070434,
+          "exact": 17,
+          "byCategory": {
+            "everyday": {
+              "rows": 12,
+              "falseCut": 5,
+              "missingCut": 4,
+              "oovGold": 7,
+              "oovMatched": 4
+            },
+            "compound": {
+              "rows": 12,
+              "falseCut": 3,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "formal": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 4,
+              "oovGold": 6,
+              "oovMatched": 5
+            }
+          }
+        },
+        "T92": {
+          "rows": 84,
+          "micro": 0.8788598574821853,
+          "macro": 0.8775990279414133,
+          "objective": 0.8782294427117994,
+          "exact": 27,
+          "byCategory": {
+            "names": {
+              "rows": 19,
+              "falseCut": 23,
+              "missingCut": 6,
+              "oovGold": 25,
+              "oovMatched": 9
+            },
+            "compound": {
+              "rows": 13,
+              "falseCut": 12,
+              "missingCut": 9,
+              "oovGold": 10,
+              "oovMatched": 3
+            },
+            "chat": {
+              "rows": 15,
+              "falseCut": 2,
+              "missingCut": 2,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "orthography": {
+              "rows": 16,
+              "falseCut": 10,
+              "missingCut": 3,
+              "oovGold": 7,
+              "oovMatched": 1
+            },
+            "long": {
+              "rows": 7,
+              "falseCut": 8,
+              "missingCut": 5,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "mixed": {
+              "rows": 14,
+              "falseCut": 6,
+              "missingCut": 3,
+              "oovGold": 5,
+              "oovMatched": 2
+            }
+          }
+        }
+      },
+      "fresh": 0.9156252736542485,
+      "objective": 0.8928069530234469,
+      "rawBytes": 95099,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.8928069530234469,
+          "old": 0.8699886323926453,
+          "fresh": 0.9156252736542485
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.8915201111418293,
+          "old": 0.8716278705993104,
+          "fresh": 0.9114123516843482
+        },
+        {
+          "threshold": 0,
+          "objective": 0.8920212207762672,
+          "old": 0.8749810579800605,
+          "fresh": 0.9090613835724738
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.8899465510155237,
+          "old": 0.8762841535126848,
+          "fresh": 0.9036089485183625
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.8803792387374019,
+          "old": 0.8705818577221427,
+          "fresh": 0.8901766197526612
+        }
+      ]
+    },
+    {
+      "id": "clean-b18-teacher-ep2",
+      "threshold": 0,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8855507868383404,
+          "macro": 0.8776728570281672,
+          "objective": 0.8816118219332538,
+          "exact": 99,
+          "byCategory": {
+            "talpco-weakword": {
+              "rows": 59,
+              "falseCut": 11,
+              "missingCut": 12,
+              "oovGold": 6,
+              "oovMatched": 1
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "falseCut": 25,
+              "missingCut": 18,
+              "oovGold": 31,
+              "oovMatched": 14
+            },
+            "tatoeba": {
+              "rows": 48,
+              "falseCut": 9,
+              "missingCut": 5,
+              "oovGold": 5,
+              "oovMatched": 4
+            },
+            "wiki": {
+              "rows": 35,
+              "falseCut": 17,
+              "missingCut": 14,
+              "oovGold": 51,
+              "oovMatched": 34
+            }
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8788990825688073,
+          "macro": 0.8869814846351018,
+          "objective": 0.8829402836019546,
+          "exact": 24,
+          "byCategory": {
+            "indic-royal": {
+              "rows": 8,
+              "falseCut": 1,
+              "missingCut": 4,
+              "oovGold": 4,
+              "oovMatched": 3
+            },
+            "context-grammar": {
+              "rows": 13,
+              "falseCut": 6,
+              "missingCut": 5,
+              "oovGold": 4,
+              "oovMatched": 1
+            },
+            "loan-names": {
+              "rows": 9,
+              "falseCut": 2,
+              "missingCut": 3,
+              "oovGold": 6,
+              "oovMatched": 5
+            },
+            "everyday-domains": {
+              "rows": 9,
+              "falseCut": 3,
+              "missingCut": 6,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "compounds": {
+              "rows": 11,
+              "falseCut": 6,
+              "missingCut": 8,
+              "oovGold": 5,
+              "oovMatched": 3
+            },
+            "root-crossed": {
+              "rows": 5,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 2,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9481481481481482,
+          "macro": 0.9607831414533857,
+          "objective": 0.9544656448007669,
+          "exact": 28,
+          "byCategory": {
+            "english": {
+              "rows": 21,
+              "falseCut": 1,
+              "missingCut": 5,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "numbers": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "mixed-work": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "root": {
+              "rows": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9467455621301775,
+          "macro": 0.9240274979854955,
+          "objective": 0.9353865300578366,
+          "exact": 18,
+          "byCategory": {
+            "pseudo-lotusdis-fresh": {
+              "rows": 4,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "pseudo-massive-fresh": {
+              "rows": 10,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 1,
+              "missingCut": 1,
+              "oovGold": 1,
+              "oovMatched": 0
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 7,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9583333333333334,
+          "macro": 0.9583333333333334,
+          "objective": 0.9583333333333334,
+          "exact": 9,
+          "byCategory": {
+            "root": {
+              "rows": 11,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 1,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T63": {
+          "rows": 69,
+          "micro": 0.8992907801418439,
+          "macro": 0.8741295878413237,
+          "objective": 0.8867101839915839,
+          "exact": 38,
+          "byCategory": {
+            "pseudo-massive-fresh": {
+              "rows": 16,
+              "falseCut": 2,
+              "missingCut": 2,
+              "oovGold": 3,
+              "oovMatched": 2
+            },
+            "pseudo-wiki-repaired": {
+              "rows": 10,
+              "falseCut": 13,
+              "missingCut": 5,
+              "oovGold": 21,
+              "oovMatched": 13
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 21,
+              "falseCut": 5,
+              "missingCut": 6,
+              "oovGold": 3,
+              "oovMatched": 2
+            },
+            "pseudo-lotusdis-fresh": {
+              "rows": 20,
+              "falseCut": 10,
+              "missingCut": 4,
+              "oovGold": 7,
+              "oovMatched": 2
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 2,
+              "missingCut": 1,
+              "oovGold": 1,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T67": {
+          "rows": 86,
+          "micro": 0.9124343257443083,
+          "macro": 0.9019327748382988,
+          "objective": 0.9071835502913035,
+          "exact": 57,
+          "byCategory": {
+            "longloan": {
+              "rows": 15,
+              "falseCut": 1,
+              "missingCut": 10,
+              "oovGold": 5,
+              "oovMatched": 1
+            },
+            "compound": {
+              "rows": 11,
+              "falseCut": 8,
+              "missingCut": 3,
+              "oovGold": 7,
+              "oovMatched": 1
+            },
+            "mixed": {
+              "rows": 21,
+              "falseCut": 0,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "punctuation": {
+              "rows": 25,
+              "falseCut": 2,
+              "missingCut": 3,
+              "oovGold": 5,
+              "oovMatched": 3
+            },
+            "terse": {
+              "rows": 14,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 4,
+              "oovMatched": 2
+            }
+          }
+        },
+        "T71": {
+          "rows": 116,
+          "micro": 0.8618381010346926,
+          "macro": 0.8669961607548199,
+          "objective": 0.8644171308947562,
+          "exact": 57,
+          "byCategory": {
+            "indic": {
+              "rows": 25,
+              "falseCut": 11,
+              "missingCut": 8,
+              "oovGold": 15,
+              "oovMatched": 8
+            },
+            "names": {
+              "rows": 29,
+              "falseCut": 18,
+              "missingCut": 10,
+              "oovGold": 31,
+              "oovMatched": 13
+            },
+            "punctuation": {
+              "rows": 17,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "conversation": {
+              "rows": 22,
+              "falseCut": 4,
+              "missingCut": 7,
+              "oovGold": 6,
+              "oovMatched": 2
+            },
+            "compound": {
+              "rows": 23,
+              "falseCut": 10,
+              "missingCut": 13,
+              "oovGold": 9,
+              "oovMatched": 2
+            }
+          }
+        },
+        "T84": {
+          "rows": 31,
+          "micro": 0.9325842696629213,
+          "macro": 0.9196935973833971,
+          "objective": 0.9261389335231591,
+          "exact": 18,
+          "byCategory": {
+            "everyday": {
+              "rows": 12,
+              "falseCut": 3,
+              "missingCut": 4,
+              "oovGold": 7,
+              "oovMatched": 4
+            },
+            "compound": {
+              "rows": 12,
+              "falseCut": 1,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "formal": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 5,
+              "oovGold": 6,
+              "oovMatched": 5
+            }
+          }
+        },
+        "T92": {
+          "rows": 84,
+          "micro": 0.8815347721822542,
+          "macro": 0.8808991547822232,
+          "objective": 0.8812169634822387,
+          "exact": 31,
+          "byCategory": {
+            "names": {
+              "rows": 19,
+              "falseCut": 20,
+              "missingCut": 10,
+              "oovGold": 25,
+              "oovMatched": 8
+            },
+            "compound": {
+              "rows": 13,
+              "falseCut": 9,
+              "missingCut": 9,
+              "oovGold": 10,
+              "oovMatched": 3
+            },
+            "chat": {
+              "rows": 15,
+              "falseCut": 1,
+              "missingCut": 2,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "orthography": {
+              "rows": 16,
+              "falseCut": 11,
+              "missingCut": 3,
+              "oovGold": 7,
+              "oovMatched": 2
+            },
+            "long": {
+              "rows": 7,
+              "falseCut": 4,
+              "missingCut": 7,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "mixed": {
+              "rows": 14,
+              "falseCut": 4,
+              "missingCut": 5,
+              "oovGold": 5,
+              "oovMatched": 2
+            }
+          }
+        }
+      },
+      "fresh": 0.9107547282196591,
+      "objective": 0.8961832750764565,
+      "rawBytes": 95099,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.8961630960757689,
+          "old": 0.8766234491721479,
+          "fresh": 0.9157027429793901
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.8953890556915505,
+          "old": 0.8788451676299447,
+          "fresh": 0.9119329437531564
+        },
+        {
+          "threshold": 0,
+          "objective": 0.8961832750764565,
+          "old": 0.8816118219332538,
+          "fresh": 0.9107547282196591
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.8925296057081094,
+          "old": 0.8797701124764994,
+          "fresh": 0.9052890989397194
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.8820782410333052,
+          "old": 0.8724598768875033,
+          "fresh": 0.8916966051791072
+        }
+      ]
+    },
+    {
+      "id": "clean-b18-teacher-ep4",
+      "threshold": 0,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.888254194930382,
+          "macro": 0.8792733100025156,
+          "objective": 0.8837637524664488,
+          "exact": 101,
+          "byCategory": {
+            "talpco-weakword": {
+              "rows": 59,
+              "falseCut": 12,
+              "missingCut": 7,
+              "oovGold": 6,
+              "oovMatched": 1
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "falseCut": 26,
+              "missingCut": 18,
+              "oovGold": 31,
+              "oovMatched": 13
+            },
+            "tatoeba": {
+              "rows": 48,
+              "falseCut": 8,
+              "missingCut": 5,
+              "oovGold": 5,
+              "oovMatched": 4
+            },
+            "wiki": {
+              "rows": 35,
+              "falseCut": 16,
+              "missingCut": 14,
+              "oovGold": 51,
+              "oovMatched": 35
+            }
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8854262144821264,
+          "macro": 0.8911157719778339,
+          "objective": 0.8882709932299802,
+          "exact": 25,
+          "byCategory": {
+            "indic-royal": {
+              "rows": 8,
+              "falseCut": 1,
+              "missingCut": 4,
+              "oovGold": 4,
+              "oovMatched": 2
+            },
+            "context-grammar": {
+              "rows": 13,
+              "falseCut": 5,
+              "missingCut": 4,
+              "oovGold": 4,
+              "oovMatched": 1
+            },
+            "loan-names": {
+              "rows": 9,
+              "falseCut": 2,
+              "missingCut": 4,
+              "oovGold": 6,
+              "oovMatched": 5
+            },
+            "everyday-domains": {
+              "rows": 9,
+              "falseCut": 3,
+              "missingCut": 6,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "compounds": {
+              "rows": 11,
+              "falseCut": 6,
+              "missingCut": 6,
+              "oovGold": 5,
+              "oovMatched": 3
+            },
+            "root-crossed": {
+              "rows": 5,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 2,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9481481481481482,
+          "macro": 0.9539479962905941,
+          "objective": 0.9510480722193712,
+          "exact": 28,
+          "byCategory": {
+            "english": {
+              "rows": 21,
+              "falseCut": 1,
+              "missingCut": 4,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "numbers": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "mixed-work": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "root": {
+              "rows": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9644970414201184,
+          "macro": 0.9532767840678591,
+          "objective": 0.9588869127439887,
+          "exact": 19,
+          "byCategory": {
+            "pseudo-lotusdis-fresh": {
+              "rows": 4,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "pseudo-massive-fresh": {
+              "rows": 10,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 2,
+              "oovMatched": 2
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 0
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 7,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9793103448275862,
+          "macro": 0.9793103448275862,
+          "objective": 0.9793103448275862,
+          "exact": 10,
+          "byCategory": {
+            "root": {
+              "rows": 11,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 1
+            }
+          }
+        },
+        "T63": {
+          "rows": 69,
+          "micro": 0.8942512420156139,
+          "macro": 0.8505521607245005,
+          "objective": 0.8724017013700571,
+          "exact": 36,
+          "byCategory": {
+            "pseudo-massive-fresh": {
+              "rows": 16,
+              "falseCut": 3,
+              "missingCut": 3,
+              "oovGold": 3,
+              "oovMatched": 2
+            },
+            "pseudo-wiki-repaired": {
+              "rows": 10,
+              "falseCut": 13,
+              "missingCut": 4,
+              "oovGold": 21,
+              "oovMatched": 13
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 21,
+              "falseCut": 5,
+              "missingCut": 7,
+              "oovGold": 3,
+              "oovMatched": 2
+            },
+            "pseudo-lotusdis-fresh": {
+              "rows": 20,
+              "falseCut": 10,
+              "missingCut": 4,
+              "oovGold": 7,
+              "oovMatched": 2
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 2,
+              "missingCut": 2,
+              "oovGold": 1,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T67": {
+          "rows": 86,
+          "micro": 0.9178321678321678,
+          "macro": 0.9067087265813981,
+          "objective": 0.912270447206783,
+          "exact": 58,
+          "byCategory": {
+            "longloan": {
+              "rows": 15,
+              "falseCut": 1,
+              "missingCut": 9,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "compound": {
+              "rows": 11,
+              "falseCut": 8,
+              "missingCut": 3,
+              "oovGold": 7,
+              "oovMatched": 1
+            },
+            "mixed": {
+              "rows": 21,
+              "falseCut": 0,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "punctuation": {
+              "rows": 25,
+              "falseCut": 1,
+              "missingCut": 2,
+              "oovGold": 5,
+              "oovMatched": 4
+            },
+            "terse": {
+              "rows": 14,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 4,
+              "oovMatched": 2
+            }
+          }
+        },
+        "T71": {
+          "rows": 116,
+          "micro": 0.8613138686131386,
+          "macro": 0.8668713929095162,
+          "objective": 0.8640926307613275,
+          "exact": 57,
+          "byCategory": {
+            "indic": {
+              "rows": 25,
+              "falseCut": 9,
+              "missingCut": 9,
+              "oovGold": 15,
+              "oovMatched": 8
+            },
+            "names": {
+              "rows": 29,
+              "falseCut": 19,
+              "missingCut": 10,
+              "oovGold": 31,
+              "oovMatched": 13
+            },
+            "punctuation": {
+              "rows": 17,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "conversation": {
+              "rows": 22,
+              "falseCut": 4,
+              "missingCut": 4,
+              "oovGold": 6,
+              "oovMatched": 2
+            },
+            "compound": {
+              "rows": 23,
+              "falseCut": 11,
+              "missingCut": 14,
+              "oovGold": 9,
+              "oovMatched": 2
+            }
+          }
+        },
+        "T84": {
+          "rows": 31,
+          "micro": 0.9256661991584852,
+          "macro": 0.9121991437136429,
+          "objective": 0.918932671436064,
+          "exact": 18,
+          "byCategory": {
+            "everyday": {
+              "rows": 12,
+              "falseCut": 4,
+              "missingCut": 4,
+              "oovGold": 7,
+              "oovMatched": 4
+            },
+            "compound": {
+              "rows": 12,
+              "falseCut": 2,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "formal": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 6,
+              "oovGold": 6,
+              "oovMatched": 5
+            }
+          }
+        },
+        "T92": {
+          "rows": 84,
+          "micro": 0.8796920115495669,
+          "macro": 0.8787229805492255,
+          "objective": 0.8792074960493962,
+          "exact": 30,
+          "byCategory": {
+            "names": {
+              "rows": 19,
+              "falseCut": 17,
+              "missingCut": 11,
+              "oovGold": 25,
+              "oovMatched": 10
+            },
+            "compound": {
+              "rows": 13,
+              "falseCut": 8,
+              "missingCut": 9,
+              "oovGold": 10,
+              "oovMatched": 3
+            },
+            "chat": {
+              "rows": 15,
+              "falseCut": 1,
+              "missingCut": 3,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "orthography": {
+              "rows": 16,
+              "falseCut": 10,
+              "missingCut": 3,
+              "oovGold": 7,
+              "oovMatched": 2
+            },
+            "long": {
+              "rows": 7,
+              "falseCut": 5,
+              "missingCut": 7,
+              "oovGold": 5,
+              "oovMatched": 1
+            },
+            "mixed": {
+              "rows": 14,
+              "falseCut": 4,
+              "missingCut": 6,
+              "oovGold": 5,
+              "oovMatched": 2
+            }
+          }
+        }
+      },
+      "fresh": 0.9138245855382837,
+      "objective": 0.8987941690023662,
+      "rawBytes": 95099,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.8980164919411293,
+          "old": 0.88108106070184,
+          "fresh": 0.9149519231804185
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.8958758162073208,
+          "old": 0.8778195207275722,
+          "fresh": 0.9139321116870693
+        },
+        {
+          "threshold": 0,
+          "objective": 0.8987941690023662,
+          "old": 0.8837637524664488,
+          "fresh": 0.9138245855382837
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.8923811555633356,
+          "old": 0.877957519838233,
+          "fresh": 0.9068047912884383
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.8782509239264278,
+          "old": 0.863025478018921,
+          "fresh": 0.8934763698339346
+        }
+      ]
+    },
+    {
+      "id": "weak-b18-mix-ep0",
+      "threshold": -0.3,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8710359408033826,
+          "macro": 0.8628681662346027,
+          "objective": 0.8669520535189927,
+          "exact": 89,
+          "byCategory": {
+            "talpco-weakword": {
+              "rows": 59,
+              "falseCut": 12,
+              "missingCut": 6,
+              "oovGold": 6,
+              "oovMatched": 1
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "falseCut": 30,
+              "missingCut": 18,
+              "oovGold": 31,
+              "oovMatched": 11
+            },
+            "tatoeba": {
+              "rows": 48,
+              "falseCut": 10,
+              "missingCut": 5,
+              "oovGold": 5,
+              "oovMatched": 4
+            },
+            "wiki": {
+              "rows": 35,
+              "falseCut": 39,
+              "missingCut": 7,
+              "oovGold": 51,
+              "oovMatched": 27
+            }
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.9021739130434783,
+          "macro": 0.9003762824709097,
+          "objective": 0.9012750977571939,
+          "exact": 28,
+          "byCategory": {
+            "indic-royal": {
+              "rows": 8,
+              "falseCut": 1,
+              "missingCut": 2,
+              "oovGold": 4,
+              "oovMatched": 4
+            },
+            "context-grammar": {
+              "rows": 13,
+              "falseCut": 5,
+              "missingCut": 4,
+              "oovGold": 4,
+              "oovMatched": 2
+            },
+            "loan-names": {
+              "rows": 9,
+              "falseCut": 1,
+              "missingCut": 2,
+              "oovGold": 6,
+              "oovMatched": 5
+            },
+            "everyday-domains": {
+              "rows": 9,
+              "falseCut": 3,
+              "missingCut": 2,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "compounds": {
+              "rows": 11,
+              "falseCut": 9,
+              "missingCut": 4,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "root-crossed": {
+              "rows": 5,
+              "falseCut": 4,
+              "missingCut": 1,
+              "oovGold": 2,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.959409594095941,
+          "macro": 0.9757226849583538,
+          "objective": 0.9675661395271473,
+          "exact": 30,
+          "byCategory": {
+            "english": {
+              "rows": 21,
+              "falseCut": 1,
+              "missingCut": 5,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "numbers": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "mixed-work": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "root": {
+              "rows": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9467455621301775,
+          "macro": 0.9429319564816523,
+          "objective": 0.9448387593059149,
+          "exact": 18,
+          "byCategory": {
+            "pseudo-lotusdis-fresh": {
+              "rows": 4,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "pseudo-massive-fresh": {
+              "rows": 10,
+              "falseCut": 2,
+              "missingCut": 1,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 0
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 7,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9793103448275862,
+          "macro": 0.9793103448275862,
+          "objective": 0.9793103448275862,
+          "exact": 10,
+          "byCategory": {
+            "root": {
+              "rows": 11,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 1
+            }
+          }
+        },
+        "T63": {
+          "rows": 69,
+          "micro": 0.9128277817150957,
+          "macro": 0.8802901453211949,
+          "objective": 0.8965589635181452,
+          "exact": 37,
+          "byCategory": {
+            "pseudo-massive-fresh": {
+              "rows": 16,
+              "falseCut": 3,
+              "missingCut": 2,
+              "oovGold": 3,
+              "oovMatched": 3
+            },
+            "pseudo-wiki-repaired": {
+              "rows": 10,
+              "falseCut": 9,
+              "missingCut": 4,
+              "oovGold": 21,
+              "oovMatched": 19
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 21,
+              "falseCut": 6,
+              "missingCut": 3,
+              "oovGold": 3,
+              "oovMatched": 2
+            },
+            "pseudo-lotusdis-fresh": {
+              "rows": 20,
+              "falseCut": 10,
+              "missingCut": 3,
+              "oovGold": 7,
+              "oovMatched": 2
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 1,
+              "missingCut": 2,
+              "oovGold": 1,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T67": {
+          "rows": 86,
+          "micro": 0.935064935064935,
+          "macro": 0.9268201552476103,
+          "objective": 0.9309425451562727,
+          "exact": 64,
+          "byCategory": {
+            "longloan": {
+              "rows": 15,
+              "falseCut": 5,
+              "missingCut": 4,
+              "oovGold": 5,
+              "oovMatched": 3
+            },
+            "compound": {
+              "rows": 11,
+              "falseCut": 6,
+              "missingCut": 1,
+              "oovGold": 7,
+              "oovMatched": 1
+            },
+            "mixed": {
+              "rows": 21,
+              "falseCut": 1,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "punctuation": {
+              "rows": 25,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 5,
+              "oovMatched": 5
+            },
+            "terse": {
+              "rows": 14,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 4,
+              "oovMatched": 2
+            }
+          }
+        },
+        "T71": {
+          "rows": 116,
+          "micro": 0.8526946107784431,
+          "macro": 0.8589269105236905,
+          "objective": 0.8558107606510668,
+          "exact": 57,
+          "byCategory": {
+            "indic": {
+              "rows": 25,
+              "falseCut": 12,
+              "missingCut": 8,
+              "oovGold": 15,
+              "oovMatched": 7
+            },
+            "names": {
+              "rows": 29,
+              "falseCut": 30,
+              "missingCut": 9,
+              "oovGold": 31,
+              "oovMatched": 10
+            },
+            "punctuation": {
+              "rows": 17,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "conversation": {
+              "rows": 22,
+              "falseCut": 3,
+              "missingCut": 1,
+              "oovGold": 6,
+              "oovMatched": 4
+            },
+            "compound": {
+              "rows": 23,
+              "falseCut": 14,
+              "missingCut": 8,
+              "oovGold": 9,
+              "oovMatched": 3
+            }
+          }
+        },
+        "T84": {
+          "rows": 31,
+          "micro": 0.9457579972183588,
+          "macro": 0.9526058736585052,
+          "objective": 0.9491819354384321,
+          "exact": 21,
+          "byCategory": {
+            "everyday": {
+              "rows": 12,
+              "falseCut": 5,
+              "missingCut": 3,
+              "oovGold": 7,
+              "oovMatched": 3
+            },
+            "compound": {
+              "rows": 12,
+              "falseCut": 1,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "formal": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 6,
+              "oovMatched": 6
+            }
+          }
+        },
+        "T92": {
+          "rows": 84,
+          "micro": 0.8816793893129771,
+          "macro": 0.8829254541271542,
+          "objective": 0.8823024217200657,
+          "exact": 26,
+          "byCategory": {
+            "names": {
+              "rows": 19,
+              "falseCut": 22,
+              "missingCut": 8,
+              "oovGold": 25,
+              "oovMatched": 8
+            },
+            "compound": {
+              "rows": 13,
+              "falseCut": 9,
+              "missingCut": 4,
+              "oovGold": 10,
+              "oovMatched": 5
+            },
+            "chat": {
+              "rows": 15,
+              "falseCut": 1,
+              "missingCut": 2,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "orthography": {
+              "rows": 16,
+              "falseCut": 12,
+              "missingCut": 7,
+              "oovGold": 7,
+              "oovMatched": 1
+            },
+            "long": {
+              "rows": 7,
+              "falseCut": 6,
+              "missingCut": 4,
+              "oovGold": 5,
+              "oovMatched": 1
+            },
+            "mixed": {
+              "rows": 14,
+              "falseCut": 4,
+              "missingCut": 5,
+              "oovGold": 5,
+              "oovMatched": 3
+            }
+          }
+        }
+      },
+      "fresh": 0.9230874408779806,
+      "objective": 0.8950197471984866,
+      "rawBytes": 95099,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.8936952095079521,
+          "old": 0.8648199771445826,
+          "fresh": 0.9225704418713216
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.8950197471984866,
+          "old": 0.8669520535189927,
+          "fresh": 0.9230874408779806
+        },
+        {
+          "threshold": 0,
+          "objective": 0.8948292314834736,
+          "old": 0.8706323568397435,
+          "fresh": 0.9190261061272036
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.8883581455215595,
+          "old": 0.8680577954098816,
+          "fresh": 0.9086584956332374
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.8787818006220539,
+          "old": 0.8606488873398455,
+          "fresh": 0.8969147139042624
+        }
+      ]
+    },
+    {
+      "id": "weak-b18-mix-ep1",
+      "threshold": -0.3,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8810448288033886,
+          "macro": 0.87310044808674,
+          "objective": 0.8770726384450643,
+          "exact": 93,
+          "byCategory": {
+            "talpco-weakword": {
+              "rows": 59,
+              "falseCut": 13,
+              "missingCut": 6,
+              "oovGold": 6,
+              "oovMatched": 1
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "falseCut": 32,
+              "missingCut": 16,
+              "oovGold": 31,
+              "oovMatched": 12
+            },
+            "tatoeba": {
+              "rows": 48,
+              "falseCut": 10,
+              "missingCut": 3,
+              "oovGold": 5,
+              "oovMatched": 3
+            },
+            "wiki": {
+              "rows": 35,
+              "falseCut": 29,
+              "missingCut": 9,
+              "oovGold": 51,
+              "oovMatched": 29
+            }
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8886877828054298,
+          "macro": 0.8910565302302325,
+          "objective": 0.8898721565178311,
+          "exact": 29,
+          "byCategory": {
+            "indic-royal": {
+              "rows": 8,
+              "falseCut": 4,
+              "missingCut": 2,
+              "oovGold": 4,
+              "oovMatched": 3
+            },
+            "context-grammar": {
+              "rows": 13,
+              "falseCut": 7,
+              "missingCut": 3,
+              "oovGold": 4,
+              "oovMatched": 1
+            },
+            "loan-names": {
+              "rows": 9,
+              "falseCut": 2,
+              "missingCut": 4,
+              "oovGold": 6,
+              "oovMatched": 4
+            },
+            "everyday-domains": {
+              "rows": 9,
+              "falseCut": 3,
+              "missingCut": 4,
+              "oovGold": 2,
+              "oovMatched": 0
+            },
+            "compounds": {
+              "rows": 11,
+              "falseCut": 8,
+              "missingCut": 5,
+              "oovGold": 5,
+              "oovMatched": 1
+            },
+            "root-crossed": {
+              "rows": 5,
+              "falseCut": 3,
+              "missingCut": 0,
+              "oovGold": 2,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9407407407407408,
+          "macro": 0.9575984280775895,
+          "objective": 0.9491695844091652,
+          "exact": 27,
+          "byCategory": {
+            "english": {
+              "rows": 21,
+              "falseCut": 2,
+              "missingCut": 6,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "numbers": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "mixed-work": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "root": {
+              "rows": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9557522123893806,
+          "macro": 0.9481752252582228,
+          "objective": 0.9519637188238017,
+          "exact": 18,
+          "byCategory": {
+            "pseudo-lotusdis-fresh": {
+              "rows": 4,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "pseudo-massive-fresh": {
+              "rows": 10,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 0
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 7,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9793103448275862,
+          "macro": 0.9793103448275862,
+          "objective": 0.9793103448275862,
+          "exact": 10,
+          "byCategory": {
+            "root": {
+              "rows": 11,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 1
+            }
+          }
+        },
+        "T63": {
+          "rows": 69,
+          "micro": 0.9176636171710063,
+          "macro": 0.9066401453276247,
+          "objective": 0.9121518812493155,
+          "exact": 42,
+          "byCategory": {
+            "pseudo-massive-fresh": {
+              "rows": 16,
+              "falseCut": 3,
+              "missingCut": 1,
+              "oovGold": 3,
+              "oovMatched": 3
+            },
+            "pseudo-wiki-repaired": {
+              "rows": 10,
+              "falseCut": 12,
+              "missingCut": 3,
+              "oovGold": 21,
+              "oovMatched": 17
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 21,
+              "falseCut": 5,
+              "missingCut": 0,
+              "oovGold": 3,
+              "oovMatched": 2
+            },
+            "pseudo-lotusdis-fresh": {
+              "rows": 20,
+              "falseCut": 11,
+              "missingCut": 4,
+              "oovGold": 7,
+              "oovMatched": 2
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T67": {
+          "rows": 86,
+          "micro": 0.9139878366637706,
+          "macro": 0.9032380279351674,
+          "objective": 0.9086129322994689,
+          "exact": 58,
+          "byCategory": {
+            "longloan": {
+              "rows": 15,
+              "falseCut": 5,
+              "missingCut": 7,
+              "oovGold": 5,
+              "oovMatched": 1
+            },
+            "compound": {
+              "rows": 11,
+              "falseCut": 8,
+              "missingCut": 4,
+              "oovGold": 7,
+              "oovMatched": 2
+            },
+            "mixed": {
+              "rows": 21,
+              "falseCut": 1,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "punctuation": {
+              "rows": 25,
+              "falseCut": 2,
+              "missingCut": 2,
+              "oovGold": 5,
+              "oovMatched": 4
+            },
+            "terse": {
+              "rows": 14,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 4,
+              "oovMatched": 2
+            }
+          }
+        },
+        "T71": {
+          "rows": 116,
+          "micro": 0.8501199040767387,
+          "macro": 0.8546720909570131,
+          "objective": 0.8523959975168759,
+          "exact": 53,
+          "byCategory": {
+            "indic": {
+              "rows": 25,
+              "falseCut": 15,
+              "missingCut": 5,
+              "oovGold": 15,
+              "oovMatched": 7
+            },
+            "names": {
+              "rows": 29,
+              "falseCut": 27,
+              "missingCut": 10,
+              "oovGold": 31,
+              "oovMatched": 10
+            },
+            "punctuation": {
+              "rows": 17,
+              "falseCut": 1,
+              "missingCut": 3,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "conversation": {
+              "rows": 22,
+              "falseCut": 4,
+              "missingCut": 3,
+              "oovGold": 6,
+              "oovMatched": 3
+            },
+            "compound": {
+              "rows": 23,
+              "falseCut": 12,
+              "missingCut": 9,
+              "oovGold": 9,
+              "oovMatched": 2
+            }
+          }
+        },
+        "T84": {
+          "rows": 31,
+          "micro": 0.9286713286713286,
+          "macro": 0.9222335931330715,
+          "objective": 0.9254524609022001,
+          "exact": 20,
+          "byCategory": {
+            "everyday": {
+              "rows": 12,
+              "falseCut": 4,
+              "missingCut": 4,
+              "oovGold": 7,
+              "oovMatched": 3
+            },
+            "compound": {
+              "rows": 12,
+              "falseCut": 2,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "formal": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 4,
+              "oovGold": 6,
+              "oovMatched": 6
+            }
+          }
+        },
+        "T92": {
+          "rows": 84,
+          "micro": 0.8782816229116945,
+          "macro": 0.8783825504718162,
+          "objective": 0.8783320866917554,
+          "exact": 31,
+          "byCategory": {
+            "names": {
+              "rows": 19,
+              "falseCut": 27,
+              "missingCut": 10,
+              "oovGold": 25,
+              "oovMatched": 8
+            },
+            "compound": {
+              "rows": 13,
+              "falseCut": 11,
+              "missingCut": 5,
+              "oovGold": 10,
+              "oovMatched": 3
+            },
+            "chat": {
+              "rows": 15,
+              "falseCut": 1,
+              "missingCut": 1,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "orthography": {
+              "rows": 16,
+              "falseCut": 10,
+              "missingCut": 8,
+              "oovGold": 7,
+              "oovMatched": 1
+            },
+            "long": {
+              "rows": 7,
+              "falseCut": 3,
+              "missingCut": 4,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "mixed": {
+              "rows": 14,
+              "falseCut": 3,
+              "missingCut": 4,
+              "oovGold": 5,
+              "oovMatched": 3
+            }
+          }
+        }
+      },
+      "fresh": 0.916362351470889,
+      "objective": 0.8967174949579766,
+      "rawBytes": 95098,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.891315886481608,
+          "old": 0.865447019660419,
+          "fresh": 0.917184753302797
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.8967174949579766,
+          "old": 0.8770726384450643,
+          "fresh": 0.916362351470889
+        },
+        {
+          "threshold": 0,
+          "objective": 0.8911992114542173,
+          "old": 0.8716788057637084,
+          "fresh": 0.9107196171447262
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.8898098310043387,
+          "old": 0.8729762650137007,
+          "fresh": 0.9066433969949768
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.8820213567205328,
+          "old": 0.8689516602357172,
+          "fresh": 0.8950910532053484
+        }
+      ]
+    },
+    {
+      "id": "weak-b18-mix-ep2",
+      "threshold": 0,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8832559800071403,
+          "macro": 0.8738635831957412,
+          "objective": 0.8785597816014408,
+          "exact": 100,
+          "byCategory": {
+            "talpco-weakword": {
+              "rows": 59,
+              "falseCut": 9,
+              "missingCut": 10,
+              "oovGold": 6,
+              "oovMatched": 1
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "falseCut": 31,
+              "missingCut": 19,
+              "oovGold": 31,
+              "oovMatched": 12
+            },
+            "tatoeba": {
+              "rows": 48,
+              "falseCut": 10,
+              "missingCut": 5,
+              "oovGold": 5,
+              "oovMatched": 3
+            },
+            "wiki": {
+              "rows": 35,
+              "falseCut": 17,
+              "missingCut": 15,
+              "oovGold": 51,
+              "oovMatched": 38
+            }
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8809523809523809,
+          "macro": 0.8844772549103547,
+          "objective": 0.8827148179313677,
+          "exact": 25,
+          "byCategory": {
+            "indic-royal": {
+              "rows": 8,
+              "falseCut": 2,
+              "missingCut": 4,
+              "oovGold": 4,
+              "oovMatched": 2
+            },
+            "context-grammar": {
+              "rows": 13,
+              "falseCut": 6,
+              "missingCut": 7,
+              "oovGold": 4,
+              "oovMatched": 1
+            },
+            "loan-names": {
+              "rows": 9,
+              "falseCut": 1,
+              "missingCut": 5,
+              "oovGold": 6,
+              "oovMatched": 5
+            },
+            "everyday-domains": {
+              "rows": 9,
+              "falseCut": 3,
+              "missingCut": 4,
+              "oovGold": 2,
+              "oovMatched": 0
+            },
+            "compounds": {
+              "rows": 11,
+              "falseCut": 7,
+              "missingCut": 6,
+              "oovGold": 5,
+              "oovMatched": 1
+            },
+            "root-crossed": {
+              "rows": 5,
+              "falseCut": 3,
+              "missingCut": 0,
+              "oovGold": 2,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9424860853432282,
+          "macro": 0.9583462761067302,
+          "objective": 0.9504161807249791,
+          "exact": 27,
+          "byCategory": {
+            "english": {
+              "rows": 21,
+              "falseCut": 1,
+              "missingCut": 6,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "numbers": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "mixed-work": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "root": {
+              "rows": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9526627218934911,
+          "macro": 0.9446617117447094,
+          "objective": 0.9486622168191002,
+          "exact": 18,
+          "byCategory": {
+            "pseudo-lotusdis-fresh": {
+              "rows": 4,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "pseudo-massive-fresh": {
+              "rows": 10,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 0
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 7,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9583333333333334,
+          "macro": 0.9583333333333334,
+          "objective": 0.9583333333333334,
+          "exact": 9,
+          "byCategory": {
+            "root": {
+              "rows": 11,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 1,
+              "oovMatched": 1
+            }
+          }
+        },
+        "T63": {
+          "rows": 69,
+          "micro": 0.9263456090651558,
+          "macro": 0.9426614407771403,
+          "objective": 0.9345035249211481,
+          "exact": 44,
+          "byCategory": {
+            "pseudo-massive-fresh": {
+              "rows": 16,
+              "falseCut": 3,
+              "missingCut": 1,
+              "oovGold": 3,
+              "oovMatched": 3
+            },
+            "pseudo-wiki-repaired": {
+              "rows": 10,
+              "falseCut": 9,
+              "missingCut": 3,
+              "oovGold": 21,
+              "oovMatched": 17
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 21,
+              "falseCut": 4,
+              "missingCut": 1,
+              "oovGold": 3,
+              "oovMatched": 2
+            },
+            "pseudo-lotusdis-fresh": {
+              "rows": 20,
+              "falseCut": 10,
+              "missingCut": 5,
+              "oovGold": 7,
+              "oovMatched": 1
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 1
+            }
+          }
+        },
+        "T67": {
+          "rows": 86,
+          "micro": 0.9135371179039301,
+          "macro": 0.9019197142338777,
+          "objective": 0.9077284160689039,
+          "exact": 58,
+          "byCategory": {
+            "longloan": {
+              "rows": 15,
+              "falseCut": 4,
+              "missingCut": 8,
+              "oovGold": 5,
+              "oovMatched": 1
+            },
+            "compound": {
+              "rows": 11,
+              "falseCut": 7,
+              "missingCut": 5,
+              "oovGold": 7,
+              "oovMatched": 2
+            },
+            "mixed": {
+              "rows": 21,
+              "falseCut": 1,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "punctuation": {
+              "rows": 25,
+              "falseCut": 1,
+              "missingCut": 2,
+              "oovGold": 5,
+              "oovMatched": 5
+            },
+            "terse": {
+              "rows": 14,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 4,
+              "oovMatched": 2
+            }
+          }
+        },
+        "T71": {
+          "rows": 116,
+          "micro": 0.8571428571428571,
+          "macro": 0.8602116984967646,
+          "objective": 0.8586772778198108,
+          "exact": 55,
+          "byCategory": {
+            "indic": {
+              "rows": 25,
+              "falseCut": 11,
+              "missingCut": 8,
+              "oovGold": 15,
+              "oovMatched": 7
+            },
+            "names": {
+              "rows": 29,
+              "falseCut": 19,
+              "missingCut": 12,
+              "oovGold": 31,
+              "oovMatched": 14
+            },
+            "punctuation": {
+              "rows": 17,
+              "falseCut": 0,
+              "missingCut": 5,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "conversation": {
+              "rows": 22,
+              "falseCut": 3,
+              "missingCut": 5,
+              "oovGold": 6,
+              "oovMatched": 1
+            },
+            "compound": {
+              "rows": 23,
+              "falseCut": 9,
+              "missingCut": 13,
+              "oovGold": 9,
+              "oovMatched": 3
+            }
+          }
+        },
+        "T84": {
+          "rows": 31,
+          "micro": 0.9241573033707865,
+          "macro": 0.9197542047890811,
+          "objective": 0.9219557540799338,
+          "exact": 19,
+          "byCategory": {
+            "everyday": {
+              "rows": 12,
+              "falseCut": 4,
+              "missingCut": 6,
+              "oovGold": 7,
+              "oovMatched": 3
+            },
+            "compound": {
+              "rows": 12,
+              "falseCut": 1,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "formal": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 4,
+              "oovGold": 6,
+              "oovMatched": 6
+            }
+          }
+        },
+        "T92": {
+          "rows": 84,
+          "micro": 0.8786127167630058,
+          "macro": 0.8781673891278038,
+          "objective": 0.8783900529454047,
+          "exact": 33,
+          "byCategory": {
+            "names": {
+              "rows": 19,
+              "falseCut": 18,
+              "missingCut": 12,
+              "oovGold": 25,
+              "oovMatched": 10
+            },
+            "compound": {
+              "rows": 13,
+              "falseCut": 9,
+              "missingCut": 8,
+              "oovGold": 10,
+              "oovMatched": 3
+            },
+            "chat": {
+              "rows": 15,
+              "falseCut": 1,
+              "missingCut": 2,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "orthography": {
+              "rows": 16,
+              "falseCut": 10,
+              "missingCut": 7,
+              "oovGold": 7,
+              "oovMatched": 2
+            },
+            "long": {
+              "rows": 7,
+              "falseCut": 3,
+              "missingCut": 5,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "mixed": {
+              "rows": 14,
+              "falseCut": 4,
+              "missingCut": 7,
+              "oovGold": 5,
+              "oovMatched": 2
+            }
+          }
+        }
+      },
+      "fresh": 0.9157090638493313,
+      "objective": 0.897134422725386,
+      "rawBytes": 95099,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.8881987675190564,
+          "old": 0.8623154248180673,
+          "fresh": 0.9140821102200454
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.8952071278891154,
+          "old": 0.8731555543018179,
+          "fresh": 0.9172587014764129
+        },
+        {
+          "threshold": 0,
+          "objective": 0.897134422725386,
+          "old": 0.8785597816014408,
+          "fresh": 0.9157090638493313
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.8921441425623062,
+          "old": 0.877751861720554,
+          "fresh": 0.9065364234040586
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.8849872304711303,
+          "old": 0.8730645374184849,
+          "fresh": 0.8969099235237756
+        }
+      ],
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "33680a33b3d7922bd1c13fa6cc122df546a091e35df500ce8909edc5ad30c0f8",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "c2202ac56834cc461058aad150a3a191cdd2641165a10bddd461b7207d0b6115",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "91e0060a40637330c485a09875f3cd379b0b7236653696d479fe5deb59e2fa67"
+      }
+    },
+    {
+      "id": "weak-b18-mix-ep4",
+      "threshold": -0.3,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8807923593915812,
+          "macro": 0.8720883011961944,
+          "objective": 0.8764403302938878,
+          "exact": 96,
+          "byCategory": {
+            "talpco-weakword": {
+              "rows": 59,
+              "falseCut": 12,
+              "missingCut": 6,
+              "oovGold": 6,
+              "oovMatched": 1
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "falseCut": 32,
+              "missingCut": 17,
+              "oovGold": 31,
+              "oovMatched": 11
+            },
+            "tatoeba": {
+              "rows": 48,
+              "falseCut": 10,
+              "missingCut": 4,
+              "oovGold": 5,
+              "oovMatched": 3
+            },
+            "wiki": {
+              "rows": 35,
+              "falseCut": 27,
+              "missingCut": 10,
+              "oovGold": 51,
+              "oovMatched": 32
+            }
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8836363636363637,
+          "macro": 0.8854015902785516,
+          "objective": 0.8845189769574576,
+          "exact": 27,
+          "byCategory": {
+            "indic-royal": {
+              "rows": 8,
+              "falseCut": 1,
+              "missingCut": 2,
+              "oovGold": 4,
+              "oovMatched": 3
+            },
+            "context-grammar": {
+              "rows": 13,
+              "falseCut": 6,
+              "missingCut": 5,
+              "oovGold": 4,
+              "oovMatched": 1
+            },
+            "loan-names": {
+              "rows": 9,
+              "falseCut": 2,
+              "missingCut": 4,
+              "oovGold": 6,
+              "oovMatched": 4
+            },
+            "everyday-domains": {
+              "rows": 9,
+              "falseCut": 3,
+              "missingCut": 3,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "compounds": {
+              "rows": 11,
+              "falseCut": 9,
+              "missingCut": 5,
+              "oovGold": 5,
+              "oovMatched": 1
+            },
+            "root-crossed": {
+              "rows": 5,
+              "falseCut": 3,
+              "missingCut": 1,
+              "oovGold": 2,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9537892791127541,
+          "macro": 0.9732858196116982,
+          "objective": 0.9635375493622262,
+          "exact": 29,
+          "byCategory": {
+            "english": {
+              "rows": 21,
+              "falseCut": 1,
+              "missingCut": 6,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "numbers": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "mixed-work": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "root": {
+              "rows": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9436201780415431,
+          "macro": 0.9394184429681387,
+          "objective": 0.941519310504841,
+          "exact": 17,
+          "byCategory": {
+            "pseudo-lotusdis-fresh": {
+              "rows": 4,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "pseudo-massive-fresh": {
+              "rows": 10,
+              "falseCut": 2,
+              "missingCut": 1,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 0
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 7,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9793103448275862,
+          "macro": 0.9793103448275862,
+          "objective": 0.9793103448275862,
+          "exact": 10,
+          "byCategory": {
+            "root": {
+              "rows": 11,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 1
+            }
+          }
+        },
+        "T63": {
+          "rows": 69,
+          "micro": 0.9135628952916374,
+          "macro": 0.8853436348437931,
+          "objective": 0.8994532650677152,
+          "exact": 41,
+          "byCategory": {
+            "pseudo-massive-fresh": {
+              "rows": 16,
+              "falseCut": 4,
+              "missingCut": 1,
+              "oovGold": 3,
+              "oovMatched": 3
+            },
+            "pseudo-wiki-repaired": {
+              "rows": 10,
+              "falseCut": 12,
+              "missingCut": 2,
+              "oovGold": 21,
+              "oovMatched": 18
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 21,
+              "falseCut": 6,
+              "missingCut": 1,
+              "oovGold": 3,
+              "oovMatched": 2
+            },
+            "pseudo-lotusdis-fresh": {
+              "rows": 20,
+              "falseCut": 11,
+              "missingCut": 3,
+              "oovGold": 7,
+              "oovMatched": 2
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 2,
+              "missingCut": 1,
+              "oovGold": 1,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T67": {
+          "rows": 86,
+          "micro": 0.9157254561251086,
+          "macro": 0.9029258073794697,
+          "objective": 0.9093256317522891,
+          "exact": 58,
+          "byCategory": {
+            "longloan": {
+              "rows": 15,
+              "falseCut": 4,
+              "missingCut": 7,
+              "oovGold": 5,
+              "oovMatched": 1
+            },
+            "compound": {
+              "rows": 11,
+              "falseCut": 7,
+              "missingCut": 3,
+              "oovGold": 7,
+              "oovMatched": 2
+            },
+            "mixed": {
+              "rows": 21,
+              "falseCut": 1,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "punctuation": {
+              "rows": 25,
+              "falseCut": 2,
+              "missingCut": 2,
+              "oovGold": 5,
+              "oovMatched": 4
+            },
+            "terse": {
+              "rows": 14,
+              "falseCut": 3,
+              "missingCut": 0,
+              "oovGold": 4,
+              "oovMatched": 2
+            }
+          }
+        },
+        "T71": {
+          "rows": 116,
+          "micro": 0.8479041916167664,
+          "macro": 0.8524739142884673,
+          "objective": 0.8501890529526168,
+          "exact": 51,
+          "byCategory": {
+            "indic": {
+              "rows": 25,
+              "falseCut": 15,
+              "missingCut": 6,
+              "oovGold": 15,
+              "oovMatched": 6
+            },
+            "names": {
+              "rows": 29,
+              "falseCut": 30,
+              "missingCut": 9,
+              "oovGold": 31,
+              "oovMatched": 10
+            },
+            "punctuation": {
+              "rows": 17,
+              "falseCut": 0,
+              "missingCut": 4,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "conversation": {
+              "rows": 22,
+              "falseCut": 5,
+              "missingCut": 4,
+              "oovGold": 6,
+              "oovMatched": 2
+            },
+            "compound": {
+              "rows": 23,
+              "falseCut": 12,
+              "missingCut": 8,
+              "oovGold": 9,
+              "oovMatched": 2
+            }
+          }
+        },
+        "T84": {
+          "rows": 31,
+          "micro": 0.9286713286713286,
+          "macro": 0.9281594246909343,
+          "objective": 0.9284153766811314,
+          "exact": 20,
+          "byCategory": {
+            "everyday": {
+              "rows": 12,
+              "falseCut": 4,
+              "missingCut": 5,
+              "oovGold": 7,
+              "oovMatched": 3
+            },
+            "compound": {
+              "rows": 12,
+              "falseCut": 2,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "formal": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 3,
+              "oovGold": 6,
+              "oovMatched": 6
+            }
+          }
+        },
+        "T92": {
+          "rows": 84,
+          "micro": 0.8878281622911695,
+          "macro": 0.8880473878483678,
+          "objective": 0.8879377750697686,
+          "exact": 31,
+          "byCategory": {
+            "names": {
+              "rows": 19,
+              "falseCut": 20,
+              "missingCut": 9,
+              "oovGold": 25,
+              "oovMatched": 8
+            },
+            "compound": {
+              "rows": 13,
+              "falseCut": 11,
+              "missingCut": 3,
+              "oovGold": 10,
+              "oovMatched": 4
+            },
+            "chat": {
+              "rows": 15,
+              "falseCut": 1,
+              "missingCut": 1,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "orthography": {
+              "rows": 16,
+              "falseCut": 9,
+              "missingCut": 7,
+              "oovGold": 7,
+              "oovMatched": 1
+            },
+            "long": {
+              "rows": 7,
+              "falseCut": 3,
+              "missingCut": 3,
+              "oovGold": 5,
+              "oovMatched": 3
+            },
+            "mixed": {
+              "rows": 14,
+              "falseCut": 7,
+              "missingCut": 5,
+              "oovGold": 5,
+              "oovMatched": 2
+            }
+          }
+        }
+      },
+      "fresh": 0.9160230314639592,
+      "objective": 0.8962316808789235,
+      "rawBytes": 95098,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.8899004238958168,
+          "old": 0.8646689226564166,
+          "fresh": 0.915131925135217
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.8962316808789235,
+          "old": 0.8764403302938878,
+          "fresh": 0.9160230314639592
+        },
+        {
+          "threshold": 0,
+          "objective": 0.894195059411979,
+          "old": 0.8770243237010256,
+          "fresh": 0.9113657951229324
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.8882084814964788,
+          "old": 0.8705060812133554,
+          "fresh": 0.9059108817796022
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.8847245915348573,
+          "old": 0.8672903757464445,
+          "fresh": 0.90215880732327
+        }
+      ]
+    },
+    {
+      "id": "weak-b18-teacher-ep0",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8749557208643287,
+          "macro": 0.8663089928151583,
+          "objective": 0.8706323568397435,
+          "exact": 92,
+          "byCategory": {
+            "talpco-weakword": {
+              "rows": 59,
+              "falseCut": 10,
+              "missingCut": 6,
+              "oovGold": 6,
+              "oovMatched": 1
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "falseCut": 27,
+              "missingCut": 21,
+              "oovGold": 31,
+              "oovMatched": 12
+            },
+            "tatoeba": {
+              "rows": 48,
+              "falseCut": 10,
+              "missingCut": 5,
+              "oovGold": 5,
+              "oovMatched": 4
+            },
+            "wiki": {
+              "rows": 35,
+              "falseCut": 35,
+              "missingCut": 10,
+              "oovGold": 51,
+              "oovMatched": 29
+            }
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8957952468007313,
+          "macro": 0.8922050022601676,
+          "objective": 0.8940001245304494,
+          "exact": 27,
+          "byCategory": {
+            "indic-royal": {
+              "rows": 8,
+              "falseCut": 0,
+              "missingCut": 4,
+              "oovGold": 4,
+              "oovMatched": 3
+            },
+            "context-grammar": {
+              "rows": 13,
+              "falseCut": 5,
+              "missingCut": 4,
+              "oovGold": 4,
+              "oovMatched": 2
+            },
+            "loan-names": {
+              "rows": 9,
+              "falseCut": 1,
+              "missingCut": 4,
+              "oovGold": 6,
+              "oovMatched": 4
+            },
+            "everyday-domains": {
+              "rows": 9,
+              "falseCut": 2,
+              "missingCut": 3,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "compounds": {
+              "rows": 11,
+              "falseCut": 7,
+              "missingCut": 5,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "root-crossed": {
+              "rows": 5,
+              "falseCut": 4,
+              "missingCut": 1,
+              "oovGold": 2,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9481481481481482,
+          "macro": 0.964249675033385,
+          "objective": 0.9561989115907665,
+          "exact": 28,
+          "byCategory": {
+            "english": {
+              "rows": 21,
+              "falseCut": 1,
+              "missingCut": 6,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "numbers": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "mixed-work": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "root": {
+              "rows": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9467455621301775,
+          "macro": 0.9429319564816523,
+          "objective": 0.9448387593059149,
+          "exact": 18,
+          "byCategory": {
+            "pseudo-lotusdis-fresh": {
+              "rows": 4,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "pseudo-massive-fresh": {
+              "rows": 10,
+              "falseCut": 2,
+              "missingCut": 1,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 0
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 7,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9583333333333334,
+          "macro": 0.9583333333333334,
+          "objective": 0.9583333333333334,
+          "exact": 9,
+          "byCategory": {
+            "root": {
+              "rows": 11,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 1,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T63": {
+          "rows": 69,
+          "micro": 0.9150606709493219,
+          "macro": 0.8967566387805185,
+          "objective": 0.9059086548649202,
+          "exact": 36,
+          "byCategory": {
+            "pseudo-massive-fresh": {
+              "rows": 16,
+              "falseCut": 2,
+              "missingCut": 2,
+              "oovGold": 3,
+              "oovMatched": 3
+            },
+            "pseudo-wiki-repaired": {
+              "rows": 10,
+              "falseCut": 6,
+              "missingCut": 5,
+              "oovGold": 21,
+              "oovMatched": 19
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 21,
+              "falseCut": 5,
+              "missingCut": 5,
+              "oovGold": 3,
+              "oovMatched": 2
+            },
+            "pseudo-lotusdis-fresh": {
+              "rows": 20,
+              "falseCut": 10,
+              "missingCut": 4,
+              "oovGold": 7,
+              "oovMatched": 2
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 1,
+              "oovMatched": 1
+            }
+          }
+        },
+        "T67": {
+          "rows": 86,
+          "micro": 0.9285714285714286,
+          "macro": 0.9207218840311331,
+          "objective": 0.9246466563012808,
+          "exact": 62,
+          "byCategory": {
+            "longloan": {
+              "rows": 15,
+              "falseCut": 4,
+              "missingCut": 7,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "compound": {
+              "rows": 11,
+              "falseCut": 5,
+              "missingCut": 2,
+              "oovGold": 7,
+              "oovMatched": 2
+            },
+            "mixed": {
+              "rows": 21,
+              "falseCut": 1,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "punctuation": {
+              "rows": 25,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 5,
+              "oovMatched": 5
+            },
+            "terse": {
+              "rows": 14,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 4,
+              "oovMatched": 2
+            }
+          }
+        },
+        "T71": {
+          "rows": 116,
+          "micro": 0.865979381443299,
+          "macro": 0.8702601078613059,
+          "objective": 0.8681197446523025,
+          "exact": 58,
+          "byCategory": {
+            "indic": {
+              "rows": 25,
+              "falseCut": 8,
+              "missingCut": 9,
+              "oovGold": 15,
+              "oovMatched": 8
+            },
+            "names": {
+              "rows": 29,
+              "falseCut": 23,
+              "missingCut": 11,
+              "oovGold": 31,
+              "oovMatched": 11
+            },
+            "punctuation": {
+              "rows": 17,
+              "falseCut": 0,
+              "missingCut": 3,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "conversation": {
+              "rows": 22,
+              "falseCut": 3,
+              "missingCut": 1,
+              "oovGold": 6,
+              "oovMatched": 4
+            },
+            "compound": {
+              "rows": 23,
+              "falseCut": 10,
+              "missingCut": 10,
+              "oovGold": 9,
+              "oovMatched": 3
+            }
+          }
+        },
+        "T84": {
+          "rows": 31,
+          "micro": 0.9329608938547486,
+          "macro": 0.9370250245195623,
+          "objective": 0.9349929591871554,
+          "exact": 19,
+          "byCategory": {
+            "everyday": {
+              "rows": 12,
+              "falseCut": 5,
+              "missingCut": 4,
+              "oovGold": 7,
+              "oovMatched": 3
+            },
+            "compound": {
+              "rows": 12,
+              "falseCut": 1,
+              "missingCut": 4,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "formal": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 6,
+              "oovMatched": 6
+            }
+          }
+        },
+        "T92": {
+          "rows": 84,
+          "micro": 0.8831168831168831,
+          "macro": 0.8852747396405323,
+          "objective": 0.8841958113787076,
+          "exact": 29,
+          "byCategory": {
+            "names": {
+              "rows": 19,
+              "falseCut": 17,
+              "missingCut": 10,
+              "oovGold": 25,
+              "oovMatched": 9
+            },
+            "compound": {
+              "rows": 13,
+              "falseCut": 8,
+              "missingCut": 4,
+              "oovGold": 10,
+              "oovMatched": 5
+            },
+            "chat": {
+              "rows": 15,
+              "falseCut": 1,
+              "missingCut": 2,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "orthography": {
+              "rows": 16,
+              "falseCut": 9,
+              "missingCut": 8,
+              "oovGold": 7,
+              "oovMatched": 1
+            },
+            "long": {
+              "rows": 7,
+              "falseCut": 6,
+              "missingCut": 7,
+              "oovGold": 5,
+              "oovMatched": 1
+            },
+            "mixed": {
+              "rows": 14,
+              "falseCut": 4,
+              "missingCut": 7,
+              "oovGold": 5,
+              "oovMatched": 3
+            }
+          }
+        }
+      },
+      "fresh": 0.9190261061272036,
+      "objective": 0.8948292314834736,
+      "rawBytes": 95099,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.8948292314834736,
+          "old": 0.8706323568397435,
+          "fresh": 0.9190261061272036
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.8883581455215595,
+          "old": 0.8680577954098816,
+          "fresh": 0.9086584956332374
+        },
+        {
+          "threshold": 0,
+          "objective": 0.8787818006220539,
+          "old": 0.8606488873398455,
+          "fresh": 0.8969147139042624
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.8701474127617411,
+          "old": 0.8491508346469316,
+          "fresh": 0.8911439908765506
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.8558894608233605,
+          "old": 0.8396985455278704,
+          "fresh": 0.8720803761188507
+        }
+      ]
+    },
+    {
+      "id": "weak-b18-teacher-ep1",
+      "threshold": -0.3,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.871994342291372,
+          "macro": 0.8636813744952831,
+          "objective": 0.8678378583933275,
+          "exact": 90,
+          "byCategory": {
+            "talpco-weakword": {
+              "rows": 59,
+              "falseCut": 14,
+              "missingCut": 6,
+              "oovGold": 6,
+              "oovMatched": 1
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "falseCut": 30,
+              "missingCut": 18,
+              "oovGold": 31,
+              "oovMatched": 11
+            },
+            "tatoeba": {
+              "rows": 48,
+              "falseCut": 9,
+              "missingCut": 5,
+              "oovGold": 5,
+              "oovMatched": 3
+            },
+            "wiki": {
+              "rows": 35,
+              "falseCut": 32,
+              "missingCut": 11,
+              "oovGold": 51,
+              "oovMatched": 25
+            }
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8781818181818182,
+          "macro": 0.8771139924446317,
+          "objective": 0.8776479053132249,
+          "exact": 28,
+          "byCategory": {
+            "indic-royal": {
+              "rows": 8,
+              "falseCut": 1,
+              "missingCut": 6,
+              "oovGold": 4,
+              "oovMatched": 2
+            },
+            "context-grammar": {
+              "rows": 13,
+              "falseCut": 8,
+              "missingCut": 2,
+              "oovGold": 4,
+              "oovMatched": 0
+            },
+            "loan-names": {
+              "rows": 9,
+              "falseCut": 1,
+              "missingCut": 3,
+              "oovGold": 6,
+              "oovMatched": 5
+            },
+            "everyday-domains": {
+              "rows": 9,
+              "falseCut": 3,
+              "missingCut": 5,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "compounds": {
+              "rows": 11,
+              "falseCut": 8,
+              "missingCut": 4,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "root-crossed": {
+              "rows": 5,
+              "falseCut": 4,
+              "missingCut": 1,
+              "oovGold": 2,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9405204460966543,
+          "macro": 0.9551872987338239,
+          "objective": 0.9478538724152391,
+          "exact": 27,
+          "byCategory": {
+            "english": {
+              "rows": 21,
+              "falseCut": 1,
+              "missingCut": 6,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "numbers": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "mixed-work": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "root": {
+              "rows": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9644970414201184,
+          "macro": 0.9532767840678591,
+          "objective": 0.9588869127439887,
+          "exact": 19,
+          "byCategory": {
+            "pseudo-lotusdis-fresh": {
+              "rows": 4,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "pseudo-massive-fresh": {
+              "rows": 10,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 2,
+              "oovMatched": 2
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 0
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 7,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9793103448275862,
+          "macro": 0.9793103448275862,
+          "objective": 0.9793103448275862,
+          "exact": 10,
+          "byCategory": {
+            "root": {
+              "rows": 11,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 1
+            }
+          }
+        },
+        "T63": {
+          "rows": 69,
+          "micro": 0.8901408450704226,
+          "macro": 0.8639976107877574,
+          "objective": 0.8770692279290899,
+          "exact": 35,
+          "byCategory": {
+            "pseudo-massive-fresh": {
+              "rows": 16,
+              "falseCut": 4,
+              "missingCut": 2,
+              "oovGold": 3,
+              "oovMatched": 2
+            },
+            "pseudo-wiki-repaired": {
+              "rows": 10,
+              "falseCut": 18,
+              "missingCut": 6,
+              "oovGold": 21,
+              "oovMatched": 13
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 21,
+              "falseCut": 7,
+              "missingCut": 4,
+              "oovGold": 3,
+              "oovMatched": 1
+            },
+            "pseudo-lotusdis-fresh": {
+              "rows": 20,
+              "falseCut": 10,
+              "missingCut": 2,
+              "oovGold": 7,
+              "oovMatched": 2
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 1,
+              "missingCut": 2,
+              "oovGold": 1,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T67": {
+          "rows": 86,
+          "micro": 0.9130434782608695,
+          "macro": 0.9032378679957164,
+          "objective": 0.9081406731282929,
+          "exact": 59,
+          "byCategory": {
+            "longloan": {
+              "rows": 15,
+              "falseCut": 4,
+              "missingCut": 8,
+              "oovGold": 5,
+              "oovMatched": 1
+            },
+            "compound": {
+              "rows": 11,
+              "falseCut": 9,
+              "missingCut": 3,
+              "oovGold": 7,
+              "oovMatched": 1
+            },
+            "mixed": {
+              "rows": 21,
+              "falseCut": 0,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "punctuation": {
+              "rows": 25,
+              "falseCut": 3,
+              "missingCut": 2,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "terse": {
+              "rows": 14,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 4,
+              "oovMatched": 2
+            }
+          }
+        },
+        "T71": {
+          "rows": 116,
+          "micro": 0.8598917618761275,
+          "macro": 0.865114880057531,
+          "objective": 0.8625033209668292,
+          "exact": 55,
+          "byCategory": {
+            "indic": {
+              "rows": 25,
+              "falseCut": 13,
+              "missingCut": 6,
+              "oovGold": 15,
+              "oovMatched": 7
+            },
+            "names": {
+              "rows": 29,
+              "falseCut": 23,
+              "missingCut": 9,
+              "oovGold": 31,
+              "oovMatched": 11
+            },
+            "punctuation": {
+              "rows": 17,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "conversation": {
+              "rows": 22,
+              "falseCut": 4,
+              "missingCut": 2,
+              "oovGold": 6,
+              "oovMatched": 4
+            },
+            "compound": {
+              "rows": 23,
+              "falseCut": 14,
+              "missingCut": 11,
+              "oovGold": 9,
+              "oovMatched": 1
+            }
+          }
+        },
+        "T84": {
+          "rows": 31,
+          "micro": 0.9318497913769124,
+          "macro": 0.9302030221562992,
+          "objective": 0.9310264067666059,
+          "exact": 19,
+          "byCategory": {
+            "everyday": {
+              "rows": 12,
+              "falseCut": 5,
+              "missingCut": 3,
+              "oovGold": 7,
+              "oovMatched": 5
+            },
+            "compound": {
+              "rows": 12,
+              "falseCut": 3,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "formal": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 3,
+              "oovGold": 6,
+              "oovMatched": 6
+            }
+          }
+        },
+        "T92": {
+          "rows": 84,
+          "micro": 0.8774439675727229,
+          "macro": 0.8769773292523787,
+          "objective": 0.8772106484125508,
+          "exact": 26,
+          "byCategory": {
+            "names": {
+              "rows": 19,
+              "falseCut": 21,
+              "missingCut": 9,
+              "oovGold": 25,
+              "oovMatched": 10
+            },
+            "compound": {
+              "rows": 13,
+              "falseCut": 11,
+              "missingCut": 5,
+              "oovGold": 10,
+              "oovMatched": 4
+            },
+            "chat": {
+              "rows": 15,
+              "falseCut": 2,
+              "missingCut": 3,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "orthography": {
+              "rows": 16,
+              "falseCut": 10,
+              "missingCut": 4,
+              "oovGold": 7,
+              "oovMatched": 1
+            },
+            "long": {
+              "rows": 7,
+              "falseCut": 7,
+              "missingCut": 4,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "mixed": {
+              "rows": 14,
+              "falseCut": 4,
+              "missingCut": 5,
+              "oovGold": 5,
+              "oovMatched": 2
+            }
+          }
+        }
+      },
+      "fresh": 0.9132943680559341,
+      "objective": 0.8905661132246308,
+      "rawBytes": 95099,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.8872549651782705,
+          "old": 0.8606060243932128,
+          "fresh": 0.9139039059633283
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.8905661132246308,
+          "old": 0.8678378583933275,
+          "fresh": 0.9132943680559341
+        },
+        {
+          "threshold": 0,
+          "objective": 0.8886911280890477,
+          "old": 0.8676901710870575,
+          "fresh": 0.9096920850910379
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.8834209866791984,
+          "old": 0.8610773349726413,
+          "fresh": 0.9057646383857555
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.8789706083013161,
+          "old": 0.8596444443152963,
+          "fresh": 0.898296772287336
+        }
+      ]
+    },
+    {
+      "id": "weak-b18-teacher-ep2",
+      "threshold": -0.3,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8664310954063604,
+          "macro": 0.8575481732268991,
+          "objective": 0.8619896343166298,
+          "exact": 87,
+          "byCategory": {
+            "talpco-weakword": {
+              "rows": 59,
+              "falseCut": 13,
+              "missingCut": 9,
+              "oovGold": 6,
+              "oovMatched": 1
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "falseCut": 33,
+              "missingCut": 21,
+              "oovGold": 31,
+              "oovMatched": 10
+            },
+            "tatoeba": {
+              "rows": 48,
+              "falseCut": 11,
+              "missingCut": 4,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "wiki": {
+              "rows": 35,
+              "falseCut": 33,
+              "missingCut": 10,
+              "oovGold": 51,
+              "oovMatched": 25
+            }
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8848594741613781,
+          "macro": 0.8814441061861982,
+          "objective": 0.8831517901737882,
+          "exact": 29,
+          "byCategory": {
+            "indic-royal": {
+              "rows": 8,
+              "falseCut": 3,
+              "missingCut": 5,
+              "oovGold": 4,
+              "oovMatched": 2
+            },
+            "context-grammar": {
+              "rows": 13,
+              "falseCut": 7,
+              "missingCut": 1,
+              "oovGold": 4,
+              "oovMatched": 0
+            },
+            "loan-names": {
+              "rows": 9,
+              "falseCut": 1,
+              "missingCut": 3,
+              "oovGold": 6,
+              "oovMatched": 5
+            },
+            "everyday-domains": {
+              "rows": 9,
+              "falseCut": 3,
+              "missingCut": 5,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "compounds": {
+              "rows": 11,
+              "falseCut": 7,
+              "missingCut": 3,
+              "oovGold": 5,
+              "oovMatched": 3
+            },
+            "root-crossed": {
+              "rows": 5,
+              "falseCut": 4,
+              "missingCut": 1,
+              "oovGold": 2,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9330855018587361,
+          "macro": 0.9519924105549102,
+          "objective": 0.9425389562068232,
+          "exact": 26,
+          "byCategory": {
+            "english": {
+              "rows": 21,
+              "falseCut": 2,
+              "missingCut": 7,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "numbers": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "mixed-work": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "root": {
+              "rows": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9554896142433235,
+          "macro": 0.944243170622481,
+          "objective": 0.9498663924329023,
+          "exact": 18,
+          "byCategory": {
+            "pseudo-lotusdis-fresh": {
+              "rows": 4,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "pseudo-massive-fresh": {
+              "rows": 10,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 2,
+              "oovMatched": 2
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 0
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 7,
+              "falseCut": 1,
+              "missingCut": 1,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9793103448275862,
+          "macro": 0.9793103448275862,
+          "objective": 0.9793103448275862,
+          "exact": 10,
+          "byCategory": {
+            "root": {
+              "rows": 11,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 1
+            }
+          }
+        },
+        "T63": {
+          "rows": 69,
+          "micro": 0.8898305084745762,
+          "macro": 0.8816666457824995,
+          "objective": 0.8857485771285378,
+          "exact": 34,
+          "byCategory": {
+            "pseudo-massive-fresh": {
+              "rows": 16,
+              "falseCut": 4,
+              "missingCut": 2,
+              "oovGold": 3,
+              "oovMatched": 2
+            },
+            "pseudo-wiki-repaired": {
+              "rows": 10,
+              "falseCut": 17,
+              "missingCut": 6,
+              "oovGold": 21,
+              "oovMatched": 12
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 21,
+              "falseCut": 5,
+              "missingCut": 5,
+              "oovGold": 3,
+              "oovMatched": 1
+            },
+            "pseudo-lotusdis-fresh": {
+              "rows": 20,
+              "falseCut": 10,
+              "missingCut": 3,
+              "oovGold": 7,
+              "oovMatched": 2
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 1,
+              "missingCut": 1,
+              "oovGold": 1,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T67": {
+          "rows": 86,
+          "micro": 0.9116117850953206,
+          "macro": 0.9014019492948915,
+          "objective": 0.906506867195106,
+          "exact": 58,
+          "byCategory": {
+            "longloan": {
+              "rows": 15,
+              "falseCut": 5,
+              "missingCut": 7,
+              "oovGold": 5,
+              "oovMatched": 0
+            },
+            "compound": {
+              "rows": 11,
+              "falseCut": 10,
+              "missingCut": 2,
+              "oovGold": 7,
+              "oovMatched": 1
+            },
+            "mixed": {
+              "rows": 21,
+              "falseCut": 0,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "punctuation": {
+              "rows": 25,
+              "falseCut": 3,
+              "missingCut": 2,
+              "oovGold": 5,
+              "oovMatched": 3
+            },
+            "terse": {
+              "rows": 14,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 4,
+              "oovMatched": 2
+            }
+          }
+        },
+        "T71": {
+          "rows": 116,
+          "micro": 0.8504504504504504,
+          "macro": 0.8569345118179894,
+          "objective": 0.8536924811342199,
+          "exact": 51,
+          "byCategory": {
+            "indic": {
+              "rows": 25,
+              "falseCut": 14,
+              "missingCut": 8,
+              "oovGold": 15,
+              "oovMatched": 6
+            },
+            "names": {
+              "rows": 29,
+              "falseCut": 31,
+              "missingCut": 10,
+              "oovGold": 31,
+              "oovMatched": 6
+            },
+            "punctuation": {
+              "rows": 17,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "conversation": {
+              "rows": 22,
+              "falseCut": 3,
+              "missingCut": 3,
+              "oovGold": 6,
+              "oovMatched": 3
+            },
+            "compound": {
+              "rows": 23,
+              "falseCut": 11,
+              "missingCut": 11,
+              "oovGold": 9,
+              "oovMatched": 2
+            }
+          }
+        },
+        "T84": {
+          "rows": 31,
+          "micro": 0.9331476323119777,
+          "macro": 0.9306294613887086,
+          "objective": 0.9318885468503432,
+          "exact": 19,
+          "byCategory": {
+            "everyday": {
+              "rows": 12,
+              "falseCut": 4,
+              "missingCut": 3,
+              "oovGold": 7,
+              "oovMatched": 5
+            },
+            "compound": {
+              "rows": 12,
+              "falseCut": 3,
+              "missingCut": 3,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "formal": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 3,
+              "oovGold": 6,
+              "oovMatched": 5
+            }
+          }
+        },
+        "T92": {
+          "rows": 84,
+          "micro": 0.8813720819437828,
+          "macro": 0.8808762547580842,
+          "objective": 0.8811241683509334,
+          "exact": 28,
+          "byCategory": {
+            "names": {
+              "rows": 19,
+              "falseCut": 23,
+              "missingCut": 10,
+              "oovGold": 25,
+              "oovMatched": 8
+            },
+            "compound": {
+              "rows": 13,
+              "falseCut": 12,
+              "missingCut": 3,
+              "oovGold": 10,
+              "oovMatched": 4
+            },
+            "chat": {
+              "rows": 15,
+              "falseCut": 1,
+              "missingCut": 4,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "orthography": {
+              "rows": 16,
+              "falseCut": 9,
+              "missingCut": 5,
+              "oovGold": 7,
+              "oovMatched": 2
+            },
+            "long": {
+              "rows": 7,
+              "falseCut": 6,
+              "missingCut": 3,
+              "oovGold": 5,
+              "oovMatched": 2
+            },
+            "mixed": {
+              "rows": 14,
+              "falseCut": 5,
+              "missingCut": 4,
+              "oovGold": 5,
+              "oovMatched": 2
+            }
+          }
+        }
+      },
+      "fresh": 0.9126475693666934,
+      "objective": 0.8873186018416617,
+      "rawBytes": 95100,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.8828463318560427,
+          "old": 0.8548492007801824,
+          "fresh": 0.9108434629319029
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.8873186018416617,
+          "old": 0.8619896343166298,
+          "fresh": 0.9126475693666934
+        },
+        {
+          "threshold": 0,
+          "objective": 0.8864217424441274,
+          "old": 0.8599129717326024,
+          "fresh": 0.9129305131556524
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.8843385375945558,
+          "old": 0.8636505807435761,
+          "fresh": 0.9050264944455356
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.8800343669735284,
+          "old": 0.864530621383065,
+          "fresh": 0.8955381125639919
+        }
+      ]
+    },
+    {
+      "id": "weak-b18-teacher-ep4",
+      "threshold": -0.3,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.864922206506365,
+          "macro": 0.856912659931965,
+          "objective": 0.8609174332191649,
+          "exact": 87,
+          "byCategory": {
+            "talpco-weakword": {
+              "rows": 59,
+              "falseCut": 14,
+              "missingCut": 7,
+              "oovGold": 6,
+              "oovMatched": 1
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "falseCut": 31,
+              "missingCut": 19,
+              "oovGold": 31,
+              "oovMatched": 11
+            },
+            "tatoeba": {
+              "rows": 48,
+              "falseCut": 10,
+              "missingCut": 5,
+              "oovGold": 5,
+              "oovMatched": 3
+            },
+            "wiki": {
+              "rows": 35,
+              "falseCut": 33,
+              "missingCut": 13,
+              "oovGold": 51,
+              "oovMatched": 22
+            }
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8896925858951176,
+          "macro": 0.8875268957891467,
+          "objective": 0.8886097408421321,
+          "exact": 26,
+          "byCategory": {
+            "indic-royal": {
+              "rows": 8,
+              "falseCut": 3,
+              "missingCut": 3,
+              "oovGold": 4,
+              "oovMatched": 1
+            },
+            "context-grammar": {
+              "rows": 13,
+              "falseCut": 7,
+              "missingCut": 3,
+              "oovGold": 4,
+              "oovMatched": 0
+            },
+            "loan-names": {
+              "rows": 9,
+              "falseCut": 1,
+              "missingCut": 3,
+              "oovGold": 6,
+              "oovMatched": 5
+            },
+            "everyday-domains": {
+              "rows": 9,
+              "falseCut": 3,
+              "missingCut": 3,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "compounds": {
+              "rows": 11,
+              "falseCut": 8,
+              "missingCut": 3,
+              "oovGold": 5,
+              "oovMatched": 3
+            },
+            "root-crossed": {
+              "rows": 5,
+              "falseCut": 4,
+              "missingCut": 1,
+              "oovGold": 2,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9518518518518518,
+          "macro": 0.9635275630071343,
+          "objective": 0.957689707429493,
+          "exact": 29,
+          "byCategory": {
+            "english": {
+              "rows": 21,
+              "falseCut": 1,
+              "missingCut": 5,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "numbers": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "mixed-work": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "root": {
+              "rows": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9557522123893806,
+          "macro": 0.9481752252582228,
+          "objective": 0.9519637188238017,
+          "exact": 18,
+          "byCategory": {
+            "pseudo-lotusdis-fresh": {
+              "rows": 4,
+              "falseCut": 0,
+              "missingCut": 1,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "pseudo-massive-fresh": {
+              "rows": 10,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 2,
+              "oovMatched": 1
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 0
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 7,
+              "falseCut": 1,
+              "missingCut": 0,
+              "oovGold": 0,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9793103448275862,
+          "macro": 0.9793103448275862,
+          "objective": 0.9793103448275862,
+          "exact": 10,
+          "byCategory": {
+            "root": {
+              "rows": 11,
+              "falseCut": 0,
+              "missingCut": 0,
+              "oovGold": 1,
+              "oovMatched": 1
+            }
+          }
+        },
+        "T63": {
+          "rows": 69,
+          "micro": 0.8945147679324894,
+          "macro": 0.8712214513152572,
+          "objective": 0.8828681096238733,
+          "exact": 38,
+          "byCategory": {
+            "pseudo-massive-fresh": {
+              "rows": 16,
+              "falseCut": 5,
+              "missingCut": 2,
+              "oovGold": 3,
+              "oovMatched": 2
+            },
+            "pseudo-wiki-repaired": {
+              "rows": 10,
+              "falseCut": 17,
+              "missingCut": 5,
+              "oovGold": 21,
+              "oovMatched": 12
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 21,
+              "falseCut": 5,
+              "missingCut": 2,
+              "oovGold": 3,
+              "oovMatched": 1
+            },
+            "pseudo-lotusdis-fresh": {
+              "rows": 20,
+              "falseCut": 10,
+              "missingCut": 3,
+              "oovGold": 7,
+              "oovMatched": 2
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "falseCut": 2,
+              "missingCut": 1,
+              "oovGold": 1,
+              "oovMatched": 0
+            }
+          }
+        },
+        "T67": {
+          "rows": 86,
+          "micro": 0.9165217391304348,
+          "macro": 0.9076396723861349,
+          "objective": 0.9120807057582848,
+          "exact": 59,
+          "byCategory": {
+            "longloan": {
+              "rows": 15,
+              "falseCut": 4,
+              "missingCut": 7,
+              "oovGold": 5,
+              "oovMatched": 1
+            },
+            "compound": {
+              "rows": 11,
+              "falseCut": 9,
+              "missingCut": 2,
+              "oovGold": 7,
+              "oovMatched": 1
+            },
+            "mixed": {
+              "rows": 21,
+              "falseCut": 0,
+              "missingCut": 4,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "punctuation": {
+              "rows": 25,
+              "falseCut": 2,
+              "missingCut": 2,
+              "oovGold": 5,
+              "oovMatched": 4
+            },
+            "terse": {
+              "rows": 14,
+              "falseCut": 2,
+              "missingCut": 0,
+              "oovGold": 4,
+              "oovMatched": 2
+            }
+          }
+        },
+        "T71": {
+          "rows": 116,
+          "micro": 0.8550811785929044,
+          "macro": 0.860968651279617,
+          "objective": 0.8580249149362607,
+          "exact": 54,
+          "byCategory": {
+            "indic": {
+              "rows": 25,
+              "falseCut": 12,
+              "missingCut": 9,
+              "oovGold": 15,
+              "oovMatched": 9
+            },
+            "names": {
+              "rows": 29,
+              "falseCut": 28,
+              "missingCut": 8,
+              "oovGold": 31,
+              "oovMatched": 9
+            },
+            "punctuation": {
+              "rows": 17,
+              "falseCut": 0,
+              "missingCut": 2,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "conversation": {
+              "rows": 22,
+              "falseCut": 3,
+              "missingCut": 2,
+              "oovGold": 6,
+              "oovMatched": 3
+            },
+            "compound": {
+              "rows": 23,
+              "falseCut": 13,
+              "missingCut": 11,
+              "oovGold": 9,
+              "oovMatched": 2
+            }
+          }
+        },
+        "T84": {
+          "rows": 31,
+          "micro": 0.9416666666666667,
+          "macro": 0.9374685400263224,
+          "objective": 0.9395676033464946,
+          "exact": 20,
+          "byCategory": {
+            "everyday": {
+              "rows": 12,
+              "falseCut": 4,
+              "missingCut": 2,
+              "oovGold": 7,
+              "oovMatched": 6
+            },
+            "compound": {
+              "rows": 12,
+              "falseCut": 3,
+              "missingCut": 2,
+              "oovGold": 0,
+              "oovMatched": 0
+            },
+            "formal": {
+              "rows": 7,
+              "falseCut": 0,
+              "missingCut": 3,
+              "oovGold": 6,
+              "oovMatched": 5
+            }
+          }
+        },
+        "T92": {
+          "rows": 84,
+          "micro": 0.8766079085278704,
+          "macro": 0.8765749654854718,
+          "objective": 0.8765914370066711,
+          "exact": 28,
+          "byCategory": {
+            "names": {
+              "rows": 19,
+              "falseCut": 22,
+              "missingCut": 9,
+              "oovGold": 25,
+              "oovMatched": 9
+            },
+            "compound": {
+              "rows": 13,
+              "falseCut": 12,
+              "missingCut": 3,
+              "oovGold": 10,
+              "oovMatched": 3
+            },
+            "chat": {
+              "rows": 15,
+              "falseCut": 1,
+              "missingCut": 4,
+              "oovGold": 1,
+              "oovMatched": 1
+            },
+            "orthography": {
+              "rows": 16,
+              "falseCut": 10,
+              "missingCut": 5,
+              "oovGold": 7,
+              "oovMatched": 1
+            },
+            "long": {
+              "rows": 7,
+              "falseCut": 6,
+              "missingCut": 5,
+              "oovGold": 5,
+              "oovMatched": 1
+            },
+            "mixed": {
+              "rows": 14,
+              "falseCut": 6,
+              "missingCut": 4,
+              "oovGold": 5,
+              "oovMatched": 2
+            }
+          }
+        }
+      },
+      "fresh": 0.9163006980660663,
+      "objective": 0.8886090656426155,
+      "rawBytes": 95100,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.8842357508936661,
+          "old": 0.854651682812817,
+          "fresh": 0.9138198189745153
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.8886090656426155,
+          "old": 0.8609174332191649,
+          "fresh": 0.9163006980660663
+        },
+        {
+          "threshold": 0,
+          "objective": 0.8871682794051621,
+          "old": 0.8603165564555142,
+          "fresh": 0.9140200023548098
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.8854388268271525,
+          "old": 0.864568166011352,
+          "fresh": 0.906309487642953
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.8810823354683303,
+          "old": 0.8649118498715092,
+          "fresh": 0.8972528210651514
+        }
+      ]
+    }
+  ],
+  "selected": [
+    "clean-b18-mix-ep0",
+    "weak-b18-mix-ep2"
+  ],
+  "best": {
+    "clean": "clean-b18-mix-ep0",
+    "weak": "weak-b18-mix-ep2"
+  }
+}

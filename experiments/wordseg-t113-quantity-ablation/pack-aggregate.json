@@ -1,0 +1,85 @@
+{
+  "scope": "Exact lossless static four-symbol rANS, disk package only, decode once; after load the original 2-bit array and runtime are unchanged. No lexical dictionary or training.",
+  "models": {
+    "p000-student-mix-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 46120,
+      "rawPackageBytes": 95101,
+      "packedPackageBytes": 76702,
+      "weightSha256": "991d103ddac34912824c8dffe7df57f981a1e494bf52b5970abbfc639bb18193",
+      "source": "payank-t113-quantity-ablation/student-final/p000-student-mix-ep4",
+      "symbols": 262144,
+      "frequency": [
+        5,
+        1095,
+        2336,
+        660
+      ],
+      "verifiedWeightParity": true
+    },
+    "p025-student-mix-ep1": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 44981,
+      "rawPackageBytes": 95102,
+      "packedPackageBytes": 75564,
+      "weightSha256": "27813a38a00877e24bf3a3e8f19cffc82e6fa51b24a05c25d6da2691646b5fc2",
+      "source": "payank-t113-quantity-ablation/student-final/p025-student-mix-ep1",
+      "symbols": 262144,
+      "frequency": [
+        6,
+        1054,
+        2430,
+        606
+      ],
+      "verifiedWeightParity": true
+    },
+    "p025rep-student-mix-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 47837,
+      "rawPackageBytes": 95102,
+      "packedPackageBytes": 78420,
+      "weightSha256": "fbdc965bbc743789a975ad17cd237c0eff59c902a55697f297490fb36c9a37c2",
+      "source": "payank-t113-quantity-ablation/student-final/p025rep-student-mix-ep4",
+      "symbols": 262144,
+      "frequency": [
+        6,
+        1122,
+        2201,
+        767
+      ],
+      "verifiedWeightParity": true
+    },
+    "p050-student-mix-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 38440,
+      "rawPackageBytes": 95101,
+      "packedPackageBytes": 69022,
+      "weightSha256": "e66d5d803066079879c4dc58f20cf95d12dfdf7c1c72ccca68526cb7ae598e6b",
+      "source": "payank-t113-quantity-ablation/student-final/p050-student-mix-ep0",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        774,
+        2863,
+        458
+      ],
+      "verifiedWeightParity": true
+    },
+    "p100-student-mix-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 38245,
+      "rawPackageBytes": 95098,
+      "packedPackageBytes": 68824,
+      "weightSha256": "f23af8caaa9e115ed94d6913c1afc723220ba3d9d4d713c3cc1ed4d033a3891d",
+      "source": "payank-t113-quantity-ablation/student-final/p100-student-mix-ep0",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        765,
+        2874,
+        456
+      ],
+      "verifiedWeightParity": true
+    }
+  }
+}

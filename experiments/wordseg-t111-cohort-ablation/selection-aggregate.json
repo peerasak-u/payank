@@ -1,0 +1,478 @@
+{
+  "scope": "Matched cohort ablation; v7 fixed base; whole-row hash order per cohort and replicate, final row deterministic feature-record subsample, exact 8000 supervised positions each. Fit-only; never old weak labels or teacher targets; train-only rows. Added-data package effect, not isolated categorical effects.",
+  "base": {
+    "rows": 6719,
+    "positions": 209141
+  },
+  "budget": 8000,
+  "seeds": [
+    "20270101-cohort-A",
+    "20270101-cohort-B"
+  ],
+  "arms": {
+    "t88-1": {
+      "cohort": "T88",
+      "seed": "20270101-cohort-A",
+      "eligiblePositions": 25578,
+      "eligibleRows": 1100,
+      "rows": 351,
+      "positions": 8000,
+      "totalPositions": 217141,
+      "partialFinalRows": 1,
+      "chars": 12311,
+      "shortMasked": 21,
+      "longMasked": 35,
+      "sources": {
+        "authored-multiregister-v8": {
+          "rows": 77,
+          "positions": 3613
+        },
+        "tatoeba": {
+          "rows": 180,
+          "positions": 2751
+        },
+        "talpco-weakword": {
+          "rows": 94,
+          "positions": 1636
+        }
+      },
+      "lengthBands": {
+        "long": {
+          "rows": 13,
+          "positions": 768
+        },
+        "short": {
+          "rows": 237,
+          "positions": 3307
+        },
+        "medium": {
+          "rows": 101,
+          "positions": 3925
+        }
+      },
+      "quality": {
+        "exact": {
+          "rows": 335,
+          "positions": 7296
+        },
+        "partial": {
+          "rows": 16,
+          "positions": 704
+        }
+      },
+      "shortPositive": 2413,
+      "longPositive": 2352,
+      "addedFeatureSha256": "96ff1383061df56390b251bfc5fcfd631e169b6103b71fe0bd08b65f0c454340"
+    },
+    "t88-2": {
+      "cohort": "T88",
+      "seed": "20270101-cohort-B",
+      "eligiblePositions": 25578,
+      "eligibleRows": 1100,
+      "rows": 342,
+      "positions": 8000,
+      "totalPositions": 217141,
+      "partialFinalRows": 1,
+      "chars": 12246,
+      "shortMasked": 25,
+      "longMasked": 40,
+      "sources": {
+        "tatoeba": {
+          "rows": 167,
+          "positions": 2601
+        },
+        "authored-multiregister-v8": {
+          "rows": 86,
+          "positions": 3903
+        },
+        "talpco-weakword": {
+          "rows": 89,
+          "positions": 1496
+        }
+      },
+      "lengthBands": {
+        "short": {
+          "rows": 226,
+          "positions": 3157
+        },
+        "medium": {
+          "rows": 104,
+          "positions": 4137
+        },
+        "long": {
+          "rows": 12,
+          "positions": 706
+        }
+      },
+      "quality": {
+        "exact": {
+          "rows": 322,
+          "positions": 7138
+        },
+        "partial": {
+          "rows": 20,
+          "positions": 862
+        }
+      },
+      "shortPositive": 2367,
+      "longPositive": 2317,
+      "addedFeatureSha256": "03f93a3afb9cfb045ea78badd1729e083be575eb7de587de7b24c67d465b2e65"
+    },
+    "t92-1": {
+      "cohort": "T92",
+      "seed": "20270101-cohort-A",
+      "eligiblePositions": 15762,
+      "eligibleRows": 403,
+      "rows": 198,
+      "positions": 8000,
+      "totalPositions": 217141,
+      "partialFinalRows": 1,
+      "chars": 12657,
+      "shortMasked": 84,
+      "longMasked": 101,
+      "sources": {
+        "orthography": {
+          "rows": 33,
+          "positions": 947
+        },
+        "names": {
+          "rows": 32,
+          "positions": 916
+        },
+        "compound": {
+          "rows": 33,
+          "positions": 912
+        },
+        "long": {
+          "rows": 39,
+          "positions": 3346
+        },
+        "mixed": {
+          "rows": 31,
+          "positions": 1093
+        },
+        "chat": {
+          "rows": 30,
+          "positions": 786
+        }
+      },
+      "lengthBands": {
+        "medium": {
+          "rows": 95,
+          "positions": 2759
+        },
+        "long": {
+          "rows": 50,
+          "positions": 4194
+        },
+        "short": {
+          "rows": 53,
+          "positions": 1047
+        }
+      },
+      "quality": {
+        "exact": {
+          "rows": 138,
+          "positions": 4508
+        },
+        "partial": {
+          "rows": 60,
+          "positions": 3492
+        }
+      },
+      "shortPositive": 2575,
+      "longPositive": 2536,
+      "addedFeatureSha256": "9ccba14cb73e8be22ab4cfadbf69685a4036207df93526ca7549de7768257304"
+    },
+    "t92-2": {
+      "cohort": "T92",
+      "seed": "20270101-cohort-B",
+      "eligiblePositions": 15762,
+      "eligibleRows": 403,
+      "rows": 210,
+      "positions": 8000,
+      "totalPositions": 217141,
+      "partialFinalRows": 1,
+      "chars": 12697,
+      "shortMasked": 74,
+      "longMasked": 87,
+      "sources": {
+        "names": {
+          "rows": 39,
+          "positions": 1160
+        },
+        "chat": {
+          "rows": 39,
+          "positions": 1147
+        },
+        "orthography": {
+          "rows": 31,
+          "positions": 885
+        },
+        "mixed": {
+          "rows": 38,
+          "positions": 1160
+        },
+        "compound": {
+          "rows": 30,
+          "positions": 853
+        },
+        "long": {
+          "rows": 33,
+          "positions": 2795
+        }
+      },
+      "lengthBands": {
+        "medium": {
+          "rows": 103,
+          "positions": 3044
+        },
+        "short": {
+          "rows": 60,
+          "positions": 1211
+        },
+        "long": {
+          "rows": 47,
+          "positions": 3745
+        }
+      },
+      "quality": {
+        "exact": {
+          "rows": 154,
+          "positions": 5155
+        },
+        "partial": {
+          "rows": 56,
+          "positions": 2845
+        }
+      },
+      "shortPositive": 2602,
+      "longPositive": 2555,
+      "addedFeatureSha256": "f9a2de9740ad9e54ece6acd0b0c894b19bb17fbf126a1fbf1663ab6c3bbd6336"
+    },
+    "t98-1": {
+      "cohort": "T98",
+      "seed": "20270101-cohort-A",
+      "eligiblePositions": 32098,
+      "eligibleRows": 1048,
+      "rows": 266,
+      "positions": 8000,
+      "totalPositions": 217141,
+      "partialFinalRows": 1,
+      "chars": 13073,
+      "shortMasked": 103,
+      "longMasked": 143,
+      "sources": {
+        "tatoeba": {
+          "rows": 115,
+          "positions": 1768
+        },
+        "talpco-weakword": {
+          "rows": 53,
+          "positions": 960
+        },
+        "wiki": {
+          "rows": 55,
+          "positions": 3193
+        },
+        "authored-multiregister-v8": {
+          "rows": 43,
+          "positions": 2079
+        }
+      },
+      "lengthBands": {
+        "short": {
+          "rows": 161,
+          "positions": 2423
+        },
+        "medium": {
+          "rows": 52,
+          "positions": 2076
+        },
+        "long": {
+          "rows": 53,
+          "positions": 3501
+        }
+      },
+      "quality": {
+        "exact": {
+          "rows": 189,
+          "positions": 4417
+        },
+        "partial": {
+          "rows": 77,
+          "positions": 3583
+        }
+      },
+      "shortPositive": 2128,
+      "longPositive": 2030,
+      "addedFeatureSha256": "6218b2dcbbff35e9c1ca7987493daa22802c221fbb743a454a097d2d1c4d51e1"
+    },
+    "t98-2": {
+      "cohort": "T98",
+      "seed": "20270101-cohort-B",
+      "eligiblePositions": 32098,
+      "eligibleRows": 1048,
+      "rows": 253,
+      "positions": 8000,
+      "totalPositions": 217141,
+      "partialFinalRows": 1,
+      "chars": 13226,
+      "shortMasked": 77,
+      "longMasked": 121,
+      "sources": {
+        "authored-multiregister-v8": {
+          "rows": 46,
+          "positions": 2211
+        },
+        "tatoeba": {
+          "rows": 105,
+          "positions": 1618
+        },
+        "talpco-weakword": {
+          "rows": 39,
+          "positions": 693
+        },
+        "wiki": {
+          "rows": 63,
+          "positions": 3478
+        }
+      },
+      "lengthBands": {
+        "medium": {
+          "rows": 54,
+          "positions": 2127
+        },
+        "long": {
+          "rows": 61,
+          "positions": 3794
+        },
+        "short": {
+          "rows": 138,
+          "positions": 2079
+        }
+      },
+      "quality": {
+        "exact": {
+          "rows": 180,
+          "positions": 4973
+        },
+        "partial": {
+          "rows": 73,
+          "positions": 3027
+        }
+      },
+      "shortPositive": 2152,
+      "longPositive": 2065,
+      "addedFeatureSha256": "299967b8b1ed21391034828a0c901fd4289b5935e61c4e41c7444aeafb9c7abe"
+    },
+    "t99-1": {
+      "cohort": "T99",
+      "seed": "20270101-cohort-A",
+      "eligiblePositions": 10856,
+      "eligibleRows": 241,
+      "rows": 179,
+      "positions": 8000,
+      "totalPositions": 217141,
+      "partialFinalRows": 1,
+      "chars": 11367,
+      "shortMasked": 58,
+      "longMasked": 80,
+      "sources": {
+        "loans": {
+          "rows": 56,
+          "positions": 2356
+        },
+        "formal": {
+          "rows": 49,
+          "positions": 2071
+        },
+        "admin": {
+          "rows": 38,
+          "positions": 1929
+        },
+        "technical": {
+          "rows": 36,
+          "positions": 1644
+        }
+      },
+      "lengthBands": {
+        "medium": {
+          "rows": 172,
+          "positions": 7598
+        },
+        "long": {
+          "rows": 7,
+          "positions": 402
+        }
+      },
+      "quality": {
+        "exact": {
+          "rows": 121,
+          "positions": 5327
+        },
+        "partial": {
+          "rows": 58,
+          "positions": 2673
+        }
+      },
+      "shortPositive": 1979,
+      "longPositive": 1882,
+      "addedFeatureSha256": "36510bc8838e533a8116ff66f7813ac18eba55776dcbd6e7f1715f3c13c7cb27"
+    },
+    "t99-2": {
+      "cohort": "T99",
+      "seed": "20270101-cohort-B",
+      "eligiblePositions": 10856,
+      "eligibleRows": 241,
+      "rows": 178,
+      "positions": 8000,
+      "totalPositions": 217141,
+      "partialFinalRows": 1,
+      "chars": 11320,
+      "shortMasked": 55,
+      "longMasked": 88,
+      "sources": {
+        "formal": {
+          "rows": 40,
+          "positions": 1731
+        },
+        "loans": {
+          "rows": 53,
+          "positions": 2230
+        },
+        "admin": {
+          "rows": 39,
+          "positions": 1941
+        },
+        "technical": {
+          "rows": 46,
+          "positions": 2098
+        }
+      },
+      "lengthBands": {
+        "medium": {
+          "rows": 173,
+          "positions": 7716
+        },
+        "long": {
+          "rows": 5,
+          "positions": 284
+        }
+      },
+      "quality": {
+        "partial": {
+          "rows": 60,
+          "positions": 2744
+        },
+        "exact": {
+          "rows": 118,
+          "positions": 5256
+        }
+      },
+      "shortPositive": 1935,
+      "longPositive": 1833,
+      "addedFeatureSha256": "4c0975f538571f4a77356b782b74ebe31a043d755d0cee7f88b73afdcc2a9ef8"
+    }
+  }
+}

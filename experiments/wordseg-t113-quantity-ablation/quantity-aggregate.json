@@ -1,0 +1,1070 @@
+{
+  "scope": "T113 learning curve results; same b18 capacity, architecture, seed and epoch count. p025rep isolates repeated 25% exposures vs 100% unique additions, same total update count. Single draw, fit-only, not independent held/official.",
+  "arms": {
+    "p000": {
+      "uniqueAdded": 0,
+      "totalUpdates": 2003848,
+      "float": {
+        "id": "p000-ep2",
+        "threshold": -0.3,
+        "scores": {
+          "old": {
+            "rows": 165,
+            "micro": 0.8954691402069211,
+            "macro": 0.8859938799739873,
+            "objective": 0.8907315100904543,
+            "exact": 102
+          },
+          "T54": {
+            "rows": 55,
+            "micro": 0.8943985307621671,
+            "macro": 0.8964403502639277,
+            "objective": 0.8954194405130473,
+            "exact": 28
+          },
+          "T55": {
+            "rows": 36,
+            "micro": 0.9518518518518518,
+            "macro": 0.9724358974358974,
+            "objective": 0.9621438746438746,
+            "exact": 29
+          },
+          "T56": {
+            "rows": 23,
+            "micro": 0.9554896142433235,
+            "macro": 0.951755485893417,
+            "objective": 0.9536225500683702,
+            "exact": 19
+          },
+          "T57": {
+            "rows": 11,
+            "micro": 0.9583333333333334,
+            "macro": 0.9583333333333334,
+            "objective": 0.9583333333333334,
+            "exact": 9
+          },
+          "T63": {
+            "rows": 69,
+            "micro": 0.9309608540925267,
+            "macro": 0.9132745226686495,
+            "objective": 0.9221176883805882,
+            "exact": 44
+          },
+          "T67": {
+            "rows": 86,
+            "micro": 0.9413823272090989,
+            "macro": 0.9336735494750699,
+            "objective": 0.9375279383420844,
+            "exact": 64
+          },
+          "T71": {
+            "rows": 116,
+            "micro": 0.8852258852258852,
+            "macro": 0.8881226764897223,
+            "objective": 0.8866742808578038,
+            "exact": 66
+          },
+          "T84": {
+            "rows": 31,
+            "micro": 0.958217270194986,
+            "macro": 0.9629692838648062,
+            "objective": 0.9605932770298962,
+            "exact": 25
+          },
+          "T92": {
+            "rows": 84,
+            "micro": 0.9022988505747126,
+            "macro": 0.9017113631373146,
+            "objective": 0.9020051068560135,
+            "exact": 33
+          },
+          "T99": {
+            "rows": 44,
+            "micro": 0.8872593950504125,
+            "macro": 0.8857694987952945,
+            "objective": 0.8865144469228535,
+            "exact": 18
+          }
+        },
+        "fresh": 0.9264951936947867,
+        "objective": 0.9086133518926205,
+        "rawBytes": 1078041,
+        "files": {
+          "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+          "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+          "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+          "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+          "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+          "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+          "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+          "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+          "base/runtime.mjs": "a69cc4048468ec07749535de06bb2cc1b64777dc7a6c85b80a8e47c5e22bda0f",
+          "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+          "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+          "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+          "result.json": "669559363e70eeca8efff7700a3e78eb83157591b5b9a9394687f19ed0bb48d0",
+          "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+          "weights.bin": "bd5218ea14c967e43ef5326fb38381b3ed5d9b7956adacf353490bff135039da"
+        }
+      },
+      "student": {
+        "id": "p000-student-mix-ep4",
+        "threshold": -0.6,
+        "scores": {
+          "old": {
+            "rows": 165,
+            "micro": 0.875968992248062,
+            "macro": 0.8675671666590411,
+            "objective": 0.8717680794535516,
+            "exact": 96
+          },
+          "T54": {
+            "rows": 55,
+            "micro": 0.9100817438692098,
+            "macro": 0.9116868292916703,
+            "objective": 0.9108842865804401,
+            "exact": 30
+          },
+          "T55": {
+            "rows": 36,
+            "micro": 0.9574861367837338,
+            "macro": 0.9748832637011551,
+            "objective": 0.9661847002424444,
+            "exact": 30
+          },
+          "T56": {
+            "rows": 23,
+            "micro": 0.9557522123893806,
+            "macro": 0.9481752252582228,
+            "objective": 0.9519637188238017,
+            "exact": 18
+          },
+          "T57": {
+            "rows": 11,
+            "micro": 0.9583333333333334,
+            "macro": 0.9583333333333334,
+            "objective": 0.9583333333333334,
+            "exact": 9
+          },
+          "T63": {
+            "rows": 69,
+            "micro": 0.9023190442726634,
+            "macro": 0.8792629007902841,
+            "objective": 0.8907909725314738,
+            "exact": 38
+          },
+          "T67": {
+            "rows": 86,
+            "micro": 0.9360967184801382,
+            "macro": 0.9274108298001769,
+            "objective": 0.9317537741401576,
+            "exact": 63
+          },
+          "T71": {
+            "rows": 116,
+            "micro": 0.8608955223880597,
+            "macro": 0.867274281762661,
+            "objective": 0.8640849020753603,
+            "exact": 57
+          },
+          "T84": {
+            "rows": 31,
+            "micro": 0.9335180055401662,
+            "macro": 0.931657043830211,
+            "objective": 0.9325875246851886,
+            "exact": 20
+          },
+          "T92": {
+            "rows": 84,
+            "micro": 0.8901569186875892,
+            "macro": 0.8910009050078805,
+            "objective": 0.8905789118477349,
+            "exact": 34
+          },
+          "T99": {
+            "rows": 44,
+            "micro": 0.8769092542677448,
+            "macro": 0.8755886094231331,
+            "objective": 0.876248931845439,
+            "exact": 17
+          }
+        },
+        "fresh": 0.9173411056105374,
+        "objective": 0.8945545925320445,
+        "rawBytes": 95101,
+        "files": {
+          "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+          "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+          "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+          "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+          "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+          "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+          "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+          "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+          "base/runtime.mjs": "33680a33b3d7922bd1c13fa6cc122df546a091e35df500ce8909edc5ad30c0f8",
+          "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+          "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+          "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+          "result.json": "6f358fb590b3359815a46ae2c018d0a31f9afbc489568d2103b47152a9d4107a",
+          "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+          "weights.bin": "991d103ddac34912824c8dffe7df57f981a1e494bf52b5970abbfc639bb18193"
+        }
+      },
+      "studentLosslessPackageBytes": 76702,
+      "floatEp8Threshold0": 0.8992364409081277,
+      "studentMixEp0Threshold0": 0.8936898085012542
+    },
+    "p025": {
+      "uniqueAdded": 8024,
+      "totalUpdates": 2068040,
+      "float": {
+        "id": "p025-ep2",
+        "threshold": -0.3,
+        "scores": {
+          "old": {
+            "rows": 165,
+            "micro": 0.8962566844919786,
+            "macro": 0.8864682227312989,
+            "objective": 0.8913624536116387,
+            "exact": 102
+          },
+          "T54": {
+            "rows": 55,
+            "micro": 0.8899082568807339,
+            "macro": 0.891999667950023,
+            "objective": 0.8909539624153784,
+            "exact": 26
+          },
+          "T55": {
+            "rows": 36,
+            "micro": 0.9518518518518518,
+            "macro": 0.9724358974358974,
+            "objective": 0.9621438746438746,
+            "exact": 29
+          },
+          "T56": {
+            "rows": 23,
+            "micro": 0.9644970414201184,
+            "macro": 0.961755485893417,
+            "objective": 0.9631262636567677,
+            "exact": 20
+          },
+          "T57": {
+            "rows": 11,
+            "micro": 0.9583333333333334,
+            "macro": 0.9583333333333334,
+            "objective": 0.9583333333333334,
+            "exact": 9
+          },
+          "T63": {
+            "rows": 69,
+            "micro": 0.9288762446657184,
+            "macro": 0.9127314321713133,
+            "objective": 0.9208038384185158,
+            "exact": 43
+          },
+          "T67": {
+            "rows": 86,
+            "micro": 0.9388111888111889,
+            "macro": 0.9312229275498849,
+            "objective": 0.9350170581805368,
+            "exact": 63
+          },
+          "T71": {
+            "rows": 116,
+            "micro": 0.8804878048780488,
+            "macro": 0.8834889026637758,
+            "objective": 0.8819883537709123,
+            "exact": 65
+          },
+          "T84": {
+            "rows": 31,
+            "micro": 0.9539748953974896,
+            "macro": 0.9591960153757907,
+            "objective": 0.9565854553866402,
+            "exact": 24
+          },
+          "T92": {
+            "rows": 84,
+            "micro": 0.8963531669865643,
+            "macro": 0.8951692383264498,
+            "objective": 0.895761202656507,
+            "exact": 33
+          },
+          "T99": {
+            "rows": 44,
+            "micro": 0.8811700182815356,
+            "macro": 0.8795224066557121,
+            "objective": 0.8803462124686239,
+            "exact": 17
+          }
+        },
+        "fresh": 0.9245059554931091,
+        "objective": 0.907934204552374,
+        "rawBytes": 1078041,
+        "files": {
+          "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+          "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+          "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+          "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+          "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+          "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+          "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+          "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+          "base/runtime.mjs": "a69cc4048468ec07749535de06bb2cc1b64777dc7a6c85b80a8e47c5e22bda0f",
+          "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+          "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+          "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+          "result.json": "eb1c799d5efc834c764d0202ecbe9c13296546022cb533e5ad1b30e07a354cd4",
+          "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+          "weights.bin": "3f995625239d836ca6c193f129c5dc6a38e7db259ecc558ad9600e91e2b018cd"
+        }
+      },
+      "student": {
+        "id": "p025-student-mix-ep1",
+        "threshold": -0.6,
+        "scores": {
+          "old": {
+            "rows": 165,
+            "micro": 0.8832451499118166,
+            "macro": 0.8751367226810136,
+            "objective": 0.8791909362964151,
+            "exact": 100
+          },
+          "T54": {
+            "rows": 55,
+            "micro": 0.894927536231884,
+            "macro": 0.9017950398908315,
+            "objective": 0.8983612880613578,
+            "exact": 28
+          },
+          "T55": {
+            "rows": 36,
+            "micro": 0.9461966604823747,
+            "macro": 0.9633997528575842,
+            "objective": 0.9547982066699794,
+            "exact": 28
+          },
+          "T56": {
+            "rows": 23,
+            "micro": 0.9647058823529412,
+            "macro": 0.9581752252582229,
+            "objective": 0.961440553805582,
+            "exact": 19
+          },
+          "T57": {
+            "rows": 11,
+            "micro": 0.9793103448275862,
+            "macro": 0.9793103448275862,
+            "objective": 0.9793103448275862,
+            "exact": 10
+          },
+          "T63": {
+            "rows": 69,
+            "micro": 0.9127988748241913,
+            "macro": 0.8998073195496528,
+            "objective": 0.906303097186922,
+            "exact": 39
+          },
+          "T67": {
+            "rows": 86,
+            "micro": 0.9205526770293609,
+            "macro": 0.9102594618896607,
+            "objective": 0.9154060694595108,
+            "exact": 61
+          },
+          "T71": {
+            "rows": 116,
+            "micro": 0.8467933491686461,
+            "macro": 0.8527873517886096,
+            "objective": 0.8497903504786279,
+            "exact": 49
+          },
+          "T84": {
+            "rows": 31,
+            "micro": 0.9239280774550485,
+            "macro": 0.917182807418543,
+            "objective": 0.9205554424367957,
+            "exact": 17
+          },
+          "T92": {
+            "rows": 84,
+            "micro": 0.8856193640246797,
+            "macro": 0.8857347835431826,
+            "objective": 0.8856770737839311,
+            "exact": 32
+          },
+          "T99": {
+            "rows": 44,
+            "micro": 0.8525754884547069,
+            "macro": 0.8521196482288725,
+            "objective": 0.8523475683417897,
+            "exact": 15
+          }
+        },
+        "fresh": 0.9123989995052083,
+        "objective": 0.8957949679008117,
+        "rawBytes": 95102,
+        "files": {
+          "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+          "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+          "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+          "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+          "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+          "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+          "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+          "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+          "base/runtime.mjs": "33680a33b3d7922bd1c13fa6cc122df546a091e35df500ce8909edc5ad30c0f8",
+          "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+          "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+          "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+          "result.json": "7124674b222d62bef9ba3015595850e3619fc112598a55f80b72ba07cf852467",
+          "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+          "weights.bin": "27813a38a00877e24bf3a3e8f19cffc82e6fa51b24a05c25d6da2691646b5fc2"
+        }
+      },
+      "studentLosslessPackageBytes": 75564,
+      "floatEp8Threshold0": 0.9022659026252058,
+      "studentMixEp0Threshold0": 0.8944996038879998
+    },
+    "p050": {
+      "uniqueAdded": 16049,
+      "totalUpdates": 2132240,
+      "float": {
+        "id": "p050-ep4",
+        "threshold": -0.6,
+        "scores": {
+          "old": {
+            "rows": 165,
+            "micro": 0.8969438521677328,
+            "macro": 0.8875807017071443,
+            "objective": 0.8922622769374385,
+            "exact": 105
+          },
+          "T54": {
+            "rows": 55,
+            "micro": 0.8994515539305301,
+            "macro": 0.8984930659495522,
+            "objective": 0.8989723099400412,
+            "exact": 29
+          },
+          "T55": {
+            "rows": 36,
+            "micro": 0.9555555555555556,
+            "macro": 0.9740384615384615,
+            "objective": 0.9647970085470086,
+            "exact": 29
+          },
+          "T56": {
+            "rows": 23,
+            "micro": 0.9644970414201184,
+            "macro": 0.9569987546699875,
+            "objective": 0.960747898045053,
+            "exact": 19
+          },
+          "T57": {
+            "rows": 11,
+            "micro": 0.9583333333333334,
+            "macro": 0.9583333333333334,
+            "objective": 0.9583333333333334,
+            "exact": 9
+          },
+          "T63": {
+            "rows": 69,
+            "micro": 0.9241672572643516,
+            "macro": 0.8919696143662106,
+            "objective": 0.9080684358152811,
+            "exact": 41
+          },
+          "T67": {
+            "rows": 86,
+            "micro": 0.9433304272013949,
+            "macro": 0.9358156093749113,
+            "objective": 0.9395730182881531,
+            "exact": 65
+          },
+          "T71": {
+            "rows": 116,
+            "micro": 0.8919902912621359,
+            "macro": 0.8950642509606803,
+            "objective": 0.8935272711114082,
+            "exact": 68
+          },
+          "T84": {
+            "rows": 31,
+            "micro": 0.95,
+            "macro": 0.9563484792877309,
+            "objective": 0.9531742396438654,
+            "exact": 23
+          },
+          "T92": {
+            "rows": 84,
+            "micro": 0.9027645376549094,
+            "macro": 0.9027687571858426,
+            "objective": 0.9027666474203759,
+            "exact": 34
+          },
+          "T99": {
+            "rows": 44,
+            "micro": 0.8742081447963801,
+            "macro": 0.8736206075662882,
+            "objective": 0.8739143761813342,
+            "exact": 17
+          }
+        },
+        "fresh": 0.9253874538325855,
+        "objective": 0.908824865385012,
+        "rawBytes": 1078041,
+        "files": {
+          "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+          "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+          "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+          "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+          "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+          "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+          "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+          "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+          "base/runtime.mjs": "a69cc4048468ec07749535de06bb2cc1b64777dc7a6c85b80a8e47c5e22bda0f",
+          "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+          "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+          "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+          "result.json": "24107beeac9faa473612672751090ab34f4f2b052996bde01f319f37a1bef0d5",
+          "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+          "weights.bin": "eefeb1a98cc96e0c363d921c124f3159ade71b51e3ad430d440076d205ec6f22"
+        }
+      },
+      "student": {
+        "id": "p050-student-mix-ep0",
+        "threshold": -0.3,
+        "scores": {
+          "old": {
+            "rows": 165,
+            "micro": 0.8852112676056338,
+            "macro": 0.8775933099548721,
+            "objective": 0.881402288780253,
+            "exact": 99
+          },
+          "T54": {
+            "rows": 55,
+            "micro": 0.8878842676311031,
+            "macro": 0.8862242620046515,
+            "objective": 0.8870542648178773,
+            "exact": 26
+          },
+          "T55": {
+            "rows": 36,
+            "micro": 0.9611829944547134,
+            "macro": 0.976480707790612,
+            "objective": 0.9688318511226628,
+            "exact": 30
+          },
+          "T56": {
+            "rows": 23,
+            "micro": 0.9560117302052786,
+            "macro": 0.9531430754119831,
+            "objective": 0.9545774028086309,
+            "exact": 18
+          },
+          "T57": {
+            "rows": 11,
+            "micro": 0.9793103448275862,
+            "macro": 0.9793103448275862,
+            "objective": 0.9793103448275862,
+            "exact": 10
+          },
+          "T63": {
+            "rows": 69,
+            "micro": 0.921015514809591,
+            "macro": 0.8881348204738273,
+            "objective": 0.9045751676417091,
+            "exact": 42
+          },
+          "T67": {
+            "rows": 86,
+            "micro": 0.9270833333333334,
+            "macro": 0.9130500207224677,
+            "objective": 0.9200666770279005,
+            "exact": 58
+          },
+          "T71": {
+            "rows": 116,
+            "micro": 0.8547717842323651,
+            "macro": 0.8598107483769665,
+            "objective": 0.8572912663046658,
+            "exact": 55
+          },
+          "T84": {
+            "rows": 31,
+            "micro": 0.9375866851595007,
+            "macro": 0.9345541695303496,
+            "objective": 0.9360704273449252,
+            "exact": 19
+          },
+          "T92": {
+            "rows": 84,
+            "micro": 0.8879432624113475,
+            "macro": 0.8893247858719744,
+            "objective": 0.8886340241416609,
+            "exact": 30
+          },
+          "T99": {
+            "rows": 44,
+            "micro": 0.8745519713261649,
+            "macro": 0.8753733719692609,
+            "objective": 0.8749626716477129,
+            "exact": 15
+          }
+        },
+        "fresh": 0.9171374097685332,
+        "objective": 0.8992698492743931,
+        "rawBytes": 95101,
+        "files": {
+          "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+          "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+          "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+          "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+          "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+          "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+          "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+          "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+          "base/runtime.mjs": "33680a33b3d7922bd1c13fa6cc122df546a091e35df500ce8909edc5ad30c0f8",
+          "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+          "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+          "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+          "result.json": "d912e34661f15acdcca9ebfe1f2921d32fb9334e75c7527b3aaaf43e6f4f9900",
+          "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+          "weights.bin": "e66d5d803066079879c4dc58f20cf95d12dfdf7c1c72ccca68526cb7ae598e6b"
+        }
+      },
+      "studentLosslessPackageBytes": 69022,
+      "floatEp8Threshold0": 0.9010200400009336,
+      "studentMixEp0Threshold0": 0.8951465602880357
+    },
+    "p100": {
+      "uniqueAdded": 32098,
+      "totalUpdates": 2260632,
+      "float": {
+        "id": "p100-ep4",
+        "threshold": -0.6,
+        "scores": {
+          "old": {
+            "rows": 165,
+            "micro": 0.8976545842217484,
+            "macro": 0.8890683462069698,
+            "objective": 0.8933614652143591,
+            "exact": 103
+          },
+          "T54": {
+            "rows": 55,
+            "micro": 0.9032846715328468,
+            "macro": 0.9066753188391207,
+            "objective": 0.9049799951859837,
+            "exact": 30
+          },
+          "T55": {
+            "rows": 36,
+            "micro": 0.9536178107606679,
+            "macro": 0.9731882265644324,
+            "objective": 0.9634030186625502,
+            "exact": 29
+          },
+          "T56": {
+            "rows": 23,
+            "micro": 0.9644970414201184,
+            "macro": 0.9569987546699875,
+            "objective": 0.960747898045053,
+            "exact": 19
+          },
+          "T57": {
+            "rows": 11,
+            "micro": 0.9583333333333334,
+            "macro": 0.9583333333333334,
+            "objective": 0.9583333333333334,
+            "exact": 9
+          },
+          "T63": {
+            "rows": 69,
+            "micro": 0.9303977272727273,
+            "macro": 0.912002834299285,
+            "objective": 0.9212002807860061,
+            "exact": 42
+          },
+          "T67": {
+            "rows": 86,
+            "micro": 0.9406631762652705,
+            "macro": 0.9331435687718361,
+            "objective": 0.9369033725185534,
+            "exact": 64
+          },
+          "T71": {
+            "rows": 116,
+            "micro": 0.8891580860084797,
+            "macro": 0.8925717116095392,
+            "objective": 0.8908648988090094,
+            "exact": 66
+          },
+          "T84": {
+            "rows": 31,
+            "micro": 0.9542302357836339,
+            "macro": 0.9594050527080545,
+            "objective": 0.9568176442458443,
+            "exact": 24
+          },
+          "T92": {
+            "rows": 84,
+            "micro": 0.9083969465648855,
+            "macro": 0.9080120472523939,
+            "objective": 0.9082044969086397,
+            "exact": 35
+          },
+          "T99": {
+            "rows": 44,
+            "micro": 0.8805834092980857,
+            "macro": 0.8784106282712589,
+            "objective": 0.8794970187846722,
+            "exact": 19
+          }
+        },
+        "fresh": 0.9280951957279646,
+        "objective": 0.9107283304711619,
+        "rawBytes": 1078041,
+        "files": {
+          "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+          "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+          "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+          "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+          "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+          "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+          "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+          "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+          "base/runtime.mjs": "a69cc4048468ec07749535de06bb2cc1b64777dc7a6c85b80a8e47c5e22bda0f",
+          "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+          "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+          "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+          "result.json": "b83282e33c64bbc7b2ab6f553a6917de6ea0dd8e9bc26f81e4f2e8873f101649",
+          "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+          "weights.bin": "6a6a722b8b52b591bb5c7f99df892e47ac3cd7f51bf2219ea47fe2f68d16f4d4"
+        }
+      },
+      "student": {
+        "id": "p100-student-mix-ep0",
+        "threshold": 0,
+        "scores": {
+          "old": {
+            "rows": 165,
+            "micro": 0.8843827819281395,
+            "macro": 0.8761812061272081,
+            "objective": 0.8802819940276738,
+            "exact": 100
+          },
+          "T54": {
+            "rows": 55,
+            "micro": 0.8813868613138686,
+            "macro": 0.8811781806973613,
+            "objective": 0.881282521005615,
+            "exact": 25
+          },
+          "T55": {
+            "rows": 36,
+            "micro": 0.9555555555555556,
+            "macro": 0.9705773088639572,
+            "objective": 0.9630664322097564,
+            "exact": 29
+          },
+          "T56": {
+            "rows": 23,
+            "micro": 0.9470588235294117,
+            "macro": 0.9479012526554832,
+            "objective": 0.9474800380924475,
+            "exact": 18
+          },
+          "T57": {
+            "rows": 11,
+            "micro": 0.9793103448275862,
+            "macro": 0.9793103448275862,
+            "objective": 0.9793103448275862,
+            "exact": 10
+          },
+          "T63": {
+            "rows": 69,
+            "micro": 0.9274537695590327,
+            "macro": 0.9095915645583175,
+            "objective": 0.918522667058675,
+            "exact": 42
+          },
+          "T67": {
+            "rows": 86,
+            "micro": 0.9372822299651568,
+            "macro": 0.9227829212198004,
+            "objective": 0.9300325755924785,
+            "exact": 62
+          },
+          "T71": {
+            "rows": 116,
+            "micro": 0.8533494266747134,
+            "macro": 0.858892603624825,
+            "objective": 0.8561210151497691,
+            "exact": 57
+          },
+          "T84": {
+            "rows": 31,
+            "micro": 0.9228611500701263,
+            "macro": 0.9124954725034272,
+            "objective": 0.9176783112867768,
+            "exact": 19
+          },
+          "T92": {
+            "rows": 84,
+            "micro": 0.890057361376673,
+            "macro": 0.8903714341726855,
+            "objective": 0.8902143977746793,
+            "exact": 28
+          },
+          "T99": {
+            "rows": 44,
+            "micro": 0.8737511353315168,
+            "macro": 0.8748116903225185,
+            "objective": 0.8742814128270177,
+            "exact": 15
+          }
+        },
+        "fresh": 0.9157989715824801,
+        "objective": 0.898040482805077,
+        "rawBytes": 95098,
+        "files": {
+          "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+          "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+          "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+          "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+          "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+          "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+          "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+          "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+          "base/runtime.mjs": "33680a33b3d7922bd1c13fa6cc122df546a091e35df500ce8909edc5ad30c0f8",
+          "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+          "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+          "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+          "result.json": "61d41c23fa6466659811de9934b8c104eedc83b59a14f6f6c5c30ba6cf570930",
+          "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+          "weights.bin": "f23af8caaa9e115ed94d6913c1afc723220ba3d9d4d713c3cc1ed4d033a3891d"
+        }
+      },
+      "studentLosslessPackageBytes": 68824,
+      "floatEp8Threshold0": 0.8973859195636227,
+      "studentMixEp0Threshold0": 0.898040482805077
+    },
+    "p025rep": {
+      "uniqueAdded": 8024,
+      "totalUpdates": 2260632,
+      "float": {
+        "id": "p025rep-ep4",
+        "threshold": -0.3,
+        "scores": {
+          "old": {
+            "rows": 165,
+            "micro": 0.899856938483548,
+            "macro": 0.8881224059837494,
+            "objective": 0.8939896722336487,
+            "exact": 107
+          },
+          "T54": {
+            "rows": 55,
+            "micro": 0.8899082568807339,
+            "macro": 0.8909684783583561,
+            "objective": 0.8904383676195451,
+            "exact": 27
+          },
+          "T55": {
+            "rows": 36,
+            "micro": 0.9479553903345725,
+            "macro": 0.9672848276377776,
+            "objective": 0.9576201089861751,
+            "exact": 28
+          },
+          "T56": {
+            "rows": 23,
+            "micro": 0.9644970414201184,
+            "macro": 0.961755485893417,
+            "objective": 0.9631262636567677,
+            "exact": 20
+          },
+          "T57": {
+            "rows": 11,
+            "micro": 0.9583333333333334,
+            "macro": 0.9583333333333334,
+            "objective": 0.9583333333333334,
+            "exact": 9
+          },
+          "T63": {
+            "rows": 69,
+            "micro": 0.9252669039145908,
+            "macro": 0.9083088764896358,
+            "objective": 0.9167878902021133,
+            "exact": 42
+          },
+          "T67": {
+            "rows": 86,
+            "micro": 0.9326334208223972,
+            "macro": 0.9198376271032673,
+            "objective": 0.9262355239628323,
+            "exact": 61
+          },
+          "T71": {
+            "rows": 116,
+            "micro": 0.8920073215375229,
+            "macro": 0.8944986093053051,
+            "objective": 0.8932529654214141,
+            "exact": 68
+          },
+          "T84": {
+            "rows": 31,
+            "micro": 0.9370629370629371,
+            "macro": 0.9356500613950541,
+            "objective": 0.9363564992289957,
+            "exact": 22
+          },
+          "T92": {
+            "rows": 84,
+            "micro": 0.9018286814244466,
+            "macro": 0.9006250430541236,
+            "objective": 0.9012268622392852,
+            "exact": 34
+          },
+          "T99": {
+            "rows": 44,
+            "micro": 0.8825688073394495,
+            "macro": 0.881774725211561,
+            "objective": 0.8821717662755053,
+            "exact": 17
+          }
+        },
+        "fresh": 0.9225549580925968,
+        "objective": 0.9082723151631227,
+        "rawBytes": 1078040,
+        "files": {
+          "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+          "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+          "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+          "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+          "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+          "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+          "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+          "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+          "base/runtime.mjs": "a69cc4048468ec07749535de06bb2cc1b64777dc7a6c85b80a8e47c5e22bda0f",
+          "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+          "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+          "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+          "result.json": "b4611f74a280c9fecdc184de6cac8f5af31f94a04157b7b31a4f8f33a61e500c",
+          "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+          "weights.bin": "3eba0b5f8677628bcb66aae6ed13303a267c87adef1e3cdb00bce87203c9eede"
+        }
+      },
+      "student": {
+        "id": "p025rep-student-mix-ep4",
+        "threshold": -0.6,
+        "scores": {
+          "old": {
+            "rows": 165,
+            "micro": 0.8849557522123894,
+            "macro": 0.875281349138009,
+            "objective": 0.8801185506751992,
+            "exact": 97
+          },
+          "T54": {
+            "rows": 55,
+            "micro": 0.8943533697632058,
+            "macro": 0.8924612415034495,
+            "objective": 0.8934073056333276,
+            "exact": 30
+          },
+          "T55": {
+            "rows": 36,
+            "micro": 0.9574861367837338,
+            "macro": 0.9748832637011551,
+            "objective": 0.9661847002424444,
+            "exact": 30
+          },
+          "T56": {
+            "rows": 23,
+            "micro": 0.9647058823529412,
+            "macro": 0.9581752252582229,
+            "objective": 0.961440553805582,
+            "exact": 19
+          },
+          "T57": {
+            "rows": 11,
+            "micro": 0.9583333333333334,
+            "macro": 0.9583333333333334,
+            "objective": 0.9583333333333334,
+            "exact": 9
+          },
+          "T63": {
+            "rows": 69,
+            "micro": 0.9201413427561838,
+            "macro": 0.9072853185707078,
+            "objective": 0.9137133306634457,
+            "exact": 43
+          },
+          "T67": {
+            "rows": 86,
+            "micro": 0.9238754325259516,
+            "macro": 0.904887698213714,
+            "objective": 0.9143815653698328,
+            "exact": 61
+          },
+          "T71": {
+            "rows": 116,
+            "micro": 0.8347305389221557,
+            "macro": 0.8408431051856493,
+            "objective": 0.8377868220539024,
+            "exact": 49
+          },
+          "T84": {
+            "rows": 31,
+            "micro": 0.9316596931659693,
+            "macro": 0.9205978936874848,
+            "objective": 0.926128793426727,
+            "exact": 18
+          },
+          "T92": {
+            "rows": 84,
+            "micro": 0.8914285714285715,
+            "macro": 0.8905240233354575,
+            "objective": 0.8909762973820146,
+            "exact": 35
+          },
+          "T99": {
+            "rows": 44,
+            "micro": 0.8586666666666667,
+            "macro": 0.8582883640052765,
+            "objective": 0.8584775153359716,
+            "exact": 14
+          }
+        },
+        "fresh": 0.9120830217246583,
+        "objective": 0.8961007861999287,
+        "rawBytes": 95102,
+        "files": {
+          "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+          "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+          "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+          "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+          "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+          "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+          "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+          "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+          "base/runtime.mjs": "33680a33b3d7922bd1c13fa6cc122df546a091e35df500ce8909edc5ad30c0f8",
+          "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+          "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+          "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+          "result.json": "6c1fdc157dae94714019b7bcfb26698f76415b6314bf51bb6bcaa5f51878b23d",
+          "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+          "weights.bin": "fbdc965bbc743789a975ad17cd237c0eff59c902a55697f297490fb36c9a37c2"
+        }
+      },
+      "studentLosslessPackageBytes": 78420,
+      "floatEp8Threshold0": 0.8991389106205563,
+      "studentMixEp0Threshold0": 0.8926160266891714
+    }
+  }
+}

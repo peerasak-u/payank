@@ -1,0 +1,31 @@
+{
+  "scope": "Four independent original long-lexical raw generators; freeze family split before annotation. Exact normalized and Jaccard 5gram >=.82 across prior corpora and different new families removed; within-family meaningful contrast permitted. No official examples used to construct data.",
+  "rows": 480,
+  "families": 120,
+  "partitions": {
+    "train": 288,
+    "fit": 96,
+    "held": 96
+  },
+  "long80plus": {
+    "fit": 5,
+    "held": 4,
+    "train": 11
+  },
+  "by_source": {
+    "technical": 120,
+    "formal": 120,
+    "admin": 120,
+    "loans": 120
+  },
+  "groups": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    80
+  ],
+  "dropped": 0,
+  "rawMapSha256": "653e94730b96efc3cc0379f52182ec3ea21cba2ff1b0ae286aa331845f811689"
+}

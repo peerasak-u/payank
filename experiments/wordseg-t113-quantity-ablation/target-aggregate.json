@@ -1,0 +1,95 @@
+{
+  "scope": "T113 per-arm T102 exact-zero quantizer and teacher/mix targets, threshold absorbed from fit-selected float teacher. Same arm features throughout; repeats p025 only in compute-matched arm.",
+  "arms": [
+    {
+      "arm": "p000",
+      "positions": 250481,
+      "bits": 18,
+      "teacherId": "p000-ep2",
+      "observedCoefficients": 262108,
+      "unobservedCoefficients": 36,
+      "levels": [
+        -127,
+        -30,
+        0,
+        35
+      ],
+      "scale": 0.01198813688265704,
+      "bias": -0.5358820676803588,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 65541
+    },
+    {
+      "arm": "p025",
+      "positions": 258505,
+      "bits": 18,
+      "teacherId": "p025-ep2",
+      "observedCoefficients": 262120,
+      "unobservedCoefficients": 24,
+      "levels": [
+        -127,
+        -30,
+        0,
+        36
+      ],
+      "scale": 0.012057748196257725,
+      "bias": -0.5583945035934448,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 65541
+    },
+    {
+      "arm": "p025rep",
+      "positions": 282579,
+      "bits": 18,
+      "teacherId": "p025rep-ep4",
+      "observedCoefficients": 262120,
+      "unobservedCoefficients": 24,
+      "levels": [
+        -127,
+        -30,
+        0,
+        33
+      ],
+      "scale": 0.013229677010267137,
+      "bias": -0.587237012386322,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 65541
+    },
+    {
+      "arm": "p050",
+      "positions": 266530,
+      "bits": 18,
+      "teacherId": "p050-ep4",
+      "observedCoefficients": 262124,
+      "unobservedCoefficients": 20,
+      "levels": [
+        -127,
+        -30,
+        0,
+        33
+      ],
+      "scale": 0.013205801805157909,
+      "bias": -0.2927314281463623,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 65541
+    },
+    {
+      "arm": "p100",
+      "positions": 282579,
+      "bits": 18,
+      "teacherId": "p100-ep4",
+      "observedCoefficients": 262132,
+      "unobservedCoefficients": 12,
+      "levels": [
+        -127,
+        -30,
+        0,
+        33
+      ],
+      "scale": 0.013394516230153591,
+      "bias": -0.3014077186584473,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 65541
+    }
+  ]
+}

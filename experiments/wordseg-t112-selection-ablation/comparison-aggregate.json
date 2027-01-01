@@ -1,0 +1,328 @@
+{
+  "scope": "Matched source/length/legal positions and label certainty, fit-only. No official or held. Positive deltas favor T98 structural rarity, negative T77 model disagreement. One matched sample and fixed trainer seed; not statistical causal proof.",
+  "match": {
+    "scope": "Exact match per pair on Wiki source, no masks, both first blind reviewers high and identical S/L to each other and frozen final, same Unicode codepoint length band (40 chars), exact new legal-feature positions per pair; minimum absolute length-pair greedy deterministic, excludes T77 random arm, no feature truncation. Same v5 base and same pair order.",
+    "baseRows": 5318,
+    "basePositions": 142375,
+    "poolRows": {
+      "disagreement": 566,
+      "rarity": 111
+    },
+    "matchedRowsPerArm": 95,
+    "arms": {
+      "disagreement": {
+        "rows": 95,
+        "positions": 5042,
+        "characters": 8549,
+        "utf16Characters": 8549,
+        "meanChars": 89.98947368421052,
+        "bands": {
+          "3": 25,
+          "1": 32,
+          "2": 28,
+          "0": 10
+        },
+        "positionByBand": {
+          "0": 178,
+          "1": 1093,
+          "2": 1652,
+          "3": 2119
+        },
+        "selectionArm": {
+          "model_disagree": 36,
+          "both_vs_old": 59
+        },
+        "shortPositive": 1107,
+        "longPositive": 1040,
+        "distinctRawFeatures": 117146,
+        "novelRawFeatures": 10068,
+        "novelB18Buckets": 95,
+        "matrixSha256": "b9a813dce593372185fdad5802ec72503512dbc3cca398d3dd16e0407a598466"
+      },
+      "rarity": {
+        "rows": 95,
+        "positions": 5042,
+        "characters": 8539,
+        "utf16Characters": 8539,
+        "meanChars": 89.88421052631578,
+        "bands": {
+          "3": 25,
+          "1": 32,
+          "2": 28,
+          "0": 10
+        },
+        "positionByBand": {
+          "0": 178,
+          "1": 1093,
+          "2": 1652,
+          "3": 2119
+        },
+        "selectionArm": {
+          "structural-diversity": 95
+        },
+        "shortPositive": 1082,
+        "longPositive": 950,
+        "distinctRawFeatures": 119273,
+        "novelRawFeatures": 9930,
+        "novelB18Buckets": 104,
+        "matrixSha256": "9d83a74bceb66442ae5a6f58fb3e15100747a3ece88a2dd36b1c684e8421630a"
+      }
+    },
+    "unmatchedRarity": 16,
+    "matchedPositionsPerArm": 5042,
+    "pairMeanAbsLengthDifference": 4.231578947368421,
+    "pairMaxAbsLengthDifference": 28
+  },
+  "shape": {
+    "scope": "Training-only raw structure features exactly as T98 selection (no label/prediction use for feature counting), against common v5 base.",
+    "baseFeatures": 5145,
+    "arms": {
+      "disagreement": {
+        "rawStructuralTypes": 1885,
+        "novelRawStructuralTypes": 70,
+        "novelByKind": {
+          "cluster": 19,
+          "shape": 31,
+          "right": 12,
+          "left": 8
+        },
+        "baseRare<=3Docs": 197,
+        "thaiRareConsonantRows": 68,
+        "karanRows": 66,
+        "latinRows": 2,
+        "digitRows": 36
+      },
+      "rarity": {
+        "rawStructuralTypes": 2844,
+        "novelRawStructuralTypes": 514,
+        "novelByKind": {
+          "shape": 395,
+          "left": 46,
+          "right": 44,
+          "cluster": 29
+        },
+        "baseRare<=3Docs": 873,
+        "thaiRareConsonantRows": 80,
+        "karanRows": 65,
+        "latinRows": 30,
+        "digitRows": 45
+      }
+    }
+  },
+  "comparisons": {
+    "teacher": {
+      "arms": {
+        "disagreement": {
+          "id": "disagreement-b18-ep2-float",
+          "objective": 0.9035693676547731,
+          "old": 0.8934264459513528,
+          "fresh": 0.9137122893581934,
+          "rawBytes": 1078040,
+          "threshold": -0.3
+        },
+        "rarity": {
+          "id": "rarity-b18-ep2-float",
+          "objective": 0.902752591946374,
+          "old": 0.8923994499425585,
+          "fresh": 0.9131057339501896,
+          "rawBytes": 1078041,
+          "threshold": -0.3
+        }
+      },
+      "deltaOverallPp": -0.0816775708399109,
+      "deltaOldPp": -0.10269960087943009,
+      "deltaFreshPp": -0.0606555408003806,
+      "cohortDeltaPp": {
+        "old": -0.10269960087943009,
+        "T54": -0.41767464278776867,
+        "T55": -3.3067424249243915,
+        "T56": 0.0,
+        "T57": 2.0977011494252795,
+        "T63": -0.17821017759711566,
+        "T67": -0.2993154549063348,
+        "T71": 0.14745022460280754,
+        "T84": -0.1318743745295281,
+        "T92": 0.7638130373405327,
+        "T99": 0.7182972553726796
+      },
+      "sourceDeltaPp": {
+        "old": {
+          "talpco-weakword": 0.017500630910427528,
+          "syntheticNER": -1.1881188118811892,
+          "tatoeba": 1.0708803391730193,
+          "wiki": -0.32736120327361284
+        },
+        "T54": {
+          "indic-royal": -0.6255949952400419,
+          "context-grammar": 0.0,
+          "loan-names": -1.9072847682119254,
+          "everyday-domains": -1.4341085271317833,
+          "compounds": 1.2460003764351635,
+          "root-crossed": 0.0
+        },
+        "T55": {
+          "english": -0.3399688703203063,
+          "numbers": 0.0,
+          "mixed-work": 0.0,
+          "root": -23.076923076923073
+        },
+        "T56": {
+          "pseudo-lotusdis-fresh": 0,
+          "pseudo-massive-fresh": 0.0,
+          "pseudo-oasst2-fresh": 0.0,
+          "pseudo-tatoeba-fresh": 0.0
+        },
+        "T57": {
+          "root": 2.0977011494252795
+        },
+        "T63": {
+          "pseudo-massive-fresh": -1.2042096741550212,
+          "pseudo-wiki-repaired": -0.6597851351598627,
+          "pseudo-tatoeba-fresh": 1.120106171201063,
+          "pseudo-lotusdis-fresh": 0.0,
+          "pseudo-oasst2-fresh": 0.0
+        },
+        "T67": {
+          "longloan": -0.8733624454148381,
+          "compound": 1.9161147902869713,
+          "mixed": 0.0,
+          "punctuation": 0.0,
+          "terse": -3.157172271791353
+        },
+        "T71": {
+          "indic": 0.9721566776781487,
+          "names": 0.7983040180198131,
+          "punctuation": -1.1604482905376634,
+          "conversation": 0.0,
+          "compound": 0.0
+        },
+        "T84": {
+          "everyday": -0.3326679973386648,
+          "compound": 0.0,
+          "formal": 0.0
+        },
+        "T92": {
+          "names": 0.9092715889893688,
+          "compound": 1.031746031746028,
+          "chat": 0.0,
+          "orthography": 2.716070340048926,
+          "long": 0.7439379583815797,
+          "mixed": -0.7929062520079633
+        },
+        "T99": {
+          "technical": -1.228153046764291,
+          "formal": -1.1965811965811923,
+          "loans": 1.241094001378984,
+          "admin": 3.8951494365507155
+        }
+      }
+    },
+    "student": {
+      "arms": {
+        "disagreement": {
+          "id": "disagreement-student-b18-teacher-ep0",
+          "objective": 0.8890911902180405,
+          "old": 0.8781902111171602,
+          "fresh": 0.8999921693189208,
+          "rawBytes": 95102,
+          "threshold": -0.6
+        },
+        "rarity": {
+          "id": "rarity-student-b18-mix-ep0",
+          "objective": 0.8862281237933199,
+          "old": 0.8726829587792553,
+          "fresh": 0.8997732888073846,
+          "rawBytes": 95099,
+          "threshold": 0
+        }
+      },
+      "deltaOverallPp": -0.28630664247205617,
+      "deltaOldPp": -0.5507252337904944,
+      "deltaFreshPp": -0.021888051153617916,
+      "cohortDeltaPp": {
+        "old": -0.5507252337904944,
+        "T54": -1.1994305731032662,
+        "T55": 0.572720083168643,
+        "T56": 0.692350194516167,
+        "T57": 0.0,
+        "T63": -0.17006665302232715,
+        "T67": -0.5445347990799321,
+        "T71": -0.17361701831448695,
+        "T84": 1.1900229410589436,
+        "T92": -0.20505973679005862,
+        "T99": -0.38126494996995053
+      },
+      "sourceDeltaPp": {
+        "old": {
+          "talpco-weakword": 0.20884120006909868,
+          "syntheticNER": -0.4804828973843045,
+          "tatoeba": -0.16140993761724065,
+          "wiki": -1.667903842859586
+        },
+        "T54": {
+          "indic-royal": -3.529411764705881,
+          "context-grammar": 3.8798022061620308,
+          "loan-names": 0.0,
+          "everyday-domains": 1.4611030670001357,
+          "compounds": -2.0960698689956314,
+          "root-crossed": -10.187265917602994
+        },
+        "T55": {
+          "english": 0.0,
+          "numbers": 0.0,
+          "mixed-work": 2.3253082795067437,
+          "root": 0
+        },
+        "T56": {
+          "pseudo-lotusdis-fresh": 0,
+          "pseudo-massive-fresh": 2.0406235238545123,
+          "pseudo-oasst2-fresh": 0.0,
+          "pseudo-tatoeba-fresh": 0.0
+        },
+        "T57": {
+          "root": 0.0
+        },
+        "T63": {
+          "pseudo-massive-fresh": -1.214161820222437,
+          "pseudo-wiki-repaired": -1.4733066124929084,
+          "pseudo-tatoeba-fresh": 2.326735994632667,
+          "pseudo-lotusdis-fresh": -0.053415950002677626,
+          "pseudo-oasst2-fresh": 0.0
+        },
+        "T67": {
+          "longloan": -1.249288019745587,
+          "compound": 0.0,
+          "mixed": -0.8496599803924587,
+          "punctuation": -0.3038052149585857,
+          "terse": 0.0
+        },
+        "T71": {
+          "indic": -1.5900317241906436,
+          "names": 0.5070259307547342,
+          "punctuation": -1.1697094592633461,
+          "conversation": 1.0924369747899232,
+          "compound": 0.21854738835871412
+        },
+        "T84": {
+          "everyday": 1.0088113648624386,
+          "compound": -1.111403585738946,
+          "formal": 4.78899952584163
+        },
+        "T92": {
+          "names": 1.2567814174710756,
+          "compound": -2.0255360400005085,
+          "chat": 2.1427763037108805,
+          "orthography": -2.00012589305385,
+          "long": 1.4598540145985384,
+          "mixed": -2.030456852791873
+        },
+        "T99": {
+          "technical": -3.2542372881355974,
+          "formal": 2.281368821292784,
+          "loans": -0.20505809979494138,
+          "admin": -0.06124448799608162
+        }
+      }
+    }
+  }
+}

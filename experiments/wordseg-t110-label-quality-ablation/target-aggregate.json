@@ -1,0 +1,41 @@
+{
+  "scope": "Both matched-label arms with only the T98 binary short target changed; same exact-zero 2bit recipe and hard/teacher modes. Own clean labels vs historical weak-label control.",
+  "arms": [
+    {
+      "regime": "clean",
+      "bits": 18,
+      "positions": 280711,
+      "teacherId": "clean-b18-ep4-float",
+      "observedCoefficients": 262130,
+      "unobservedCoefficients": 14,
+      "levels": [
+        -127,
+        -30,
+        0,
+        32
+      ],
+      "scale": 0.013692445165481855,
+      "bias": -0.5746527433395385,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 65541
+    },
+    {
+      "regime": "weak",
+      "bits": 18,
+      "positions": 280711,
+      "teacherId": "weak-b18-ep4-float",
+      "observedCoefficients": 262130,
+      "unobservedCoefficients": 14,
+      "levels": [
+        -127,
+        -31,
+        0,
+        35
+      ],
+      "scale": 0.012157481484132494,
+      "bias": -0.5125513792037963,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 65541
+    }
+  ]
+}

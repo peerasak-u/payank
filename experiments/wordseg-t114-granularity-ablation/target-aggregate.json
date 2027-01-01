@@ -1,0 +1,78 @@
+{
+  "scope": "Fixed epoch-8 calibrated b18 own clean granularity teachers. Teacher-only + identical common 80/20 hard-label target mix. No held/official.",
+  "positions": 291820,
+  "arms": [
+    {
+      "bits": 18,
+      "variant": "hardS",
+      "teacherId": "hardS-ep8",
+      "teacherSha256": "602ddf3a9c7cb62178f239035279d47b58e762daef8391f6d5ce5f3c00d9ae03",
+      "observedCoefficients": 262137,
+      "unobservedCoefficients": 7,
+      "levels": [
+        -127,
+        -32,
+        0,
+        33
+      ],
+      "scale": 0.01432486979788792,
+      "bias": -0.2973297476768494,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 65541
+    },
+    {
+      "bits": 18,
+      "variant": "soft85",
+      "teacherId": "soft85-ep8",
+      "teacherSha256": "2e6305574a057de6088adee544c86fb0c51aa5ed6f5f8d008cc4d29ccfc9cb57",
+      "observedCoefficients": 262137,
+      "unobservedCoefficients": 7,
+      "levels": [
+        -127,
+        -32,
+        0,
+        33
+      ],
+      "scale": 0.014020479528266397,
+      "bias": -0.6245527386665344,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 65541
+    },
+    {
+      "bits": 18,
+      "variant": "soft50",
+      "teacherId": "soft50-ep8",
+      "teacherSha256": "354d475c4e1f38fe18f382b4dbf0687a37c029271c59974830771abd359767e8",
+      "observedCoefficients": 262137,
+      "unobservedCoefficients": 7,
+      "levels": [
+        -127,
+        -32,
+        0,
+        33
+      ],
+      "scale": 0.013779488303539596,
+      "bias": -0.2907020092010498,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 65541
+    },
+    {
+      "bits": 18,
+      "variant": "hardL",
+      "teacherId": "hardL-ep8",
+      "teacherSha256": "086379a1985e60760bd3a223953017ed565c3171316cfc1c618b6b51db507b7b",
+      "observedCoefficients": 262137,
+      "unobservedCoefficients": 7,
+      "levels": [
+        -127,
+        -32,
+        0,
+        33
+      ],
+      "scale": 0.013773555205441938,
+      "bias": -0.29881765842437746,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 65541
+    }
+  ]
+}

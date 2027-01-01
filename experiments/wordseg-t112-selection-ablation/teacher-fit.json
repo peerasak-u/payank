@@ -1,0 +1,4423 @@
+{
+  "scope": "T112 controlled matched Wiki selection. Fit only (old parity fit + T54/55/56/57/63/67/71/84/92/99 fit, equally weighted fresh), same threshold grid and objective. No held/official.",
+  "arms": [
+    {
+      "id": "disagreement-b18-ep2-float",
+      "threshold": -0.3,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8966259870782484,
+          "macro": 0.8902269048244571,
+          "objective": 0.8934264459513528,
+          "exact": 98,
+          "bySource": {
+            "talpco-weakword": {
+              "rows": 59,
+              "f1": 0.9222096956031567
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "f1": 0.8118811881188119
+            },
+            "tatoeba": {
+              "rows": 48,
+              "f1": 0.9265734265734266
+            },
+            "wiki": {
+              "rows": 35,
+              "f1": 0.9002433090024331
+            }
+          },
+          "byCategory": {
+            "talpco-weakword": {
+              "rows": 59,
+              "f1": 0.9222096956031567
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "f1": 0.8118811881188119
+            },
+            "tatoeba": {
+              "rows": 48,
+              "f1": 0.9265734265734266
+            },
+            "wiki": {
+              "rows": 35,
+              "f1": 0.9002433090024331
+            }
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.9036363636363637,
+          "macro": 0.9099555096066725,
+          "objective": 0.9067959366215181,
+          "exact": 29,
+          "bySource": {
+            "indic-royal": {
+              "rows": 8,
+              "f1": 0.9302325581395349
+            },
+            "context-grammar": {
+              "rows": 13,
+              "f1": 0.9
+            },
+            "loan-names": {
+              "rows": 9,
+              "f1": 0.88
+            },
+            "everyday-domains": {
+              "rows": 9,
+              "f1": 0.9166666666666666
+            },
+            "compounds": {
+              "rows": 11,
+              "f1": 0.8658008658008658
+            },
+            "root-crossed": {
+              "rows": 5,
+              "f1": 0.967032967032967
+            }
+          },
+          "byCategory": {
+            "orthography": {
+              "rows": 2,
+              "f1": 0.918918918918919
+            },
+            "agentive role": {
+              "rows": 4,
+              "f1": 0.9135802469135802
+            },
+            "loan-names": {
+              "rows": 9,
+              "f1": 0.88
+            },
+            "everyday-domain": {
+              "rows": 9,
+              "f1": 0.9166666666666666
+            },
+            "indic": {
+              "rows": 6,
+              "f1": 0.9333333333333333
+            },
+            "compound-context": {
+              "rows": 11,
+              "f1": 0.8658008658008658
+            },
+            "grammatical function": {
+              "rows": 5,
+              "f1": 0.898876404494382
+            },
+            "crossed-criterion": {
+              "rows": 5,
+              "f1": 0.967032967032967
+            },
+            "context-dependent composition": {
+              "rows": 3,
+              "f1": 0.8979591836734694
+            },
+            "nominalization": {
+              "rows": 1,
+              "f1": 0.8571428571428571
+            }
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9537892791127541,
+          "macro": 0.9700629457321518,
+          "objective": 0.961926112422453,
+          "exact": 29,
+          "bySource": {
+            "english": {
+              "rows": 21,
+              "f1": 0.939297124600639
+            },
+            "numbers": {
+              "rows": 7,
+              "f1": 0.963855421686747
+            },
+            "mixed-work": {
+              "rows": 7,
+              "f1": 0.9770992366412213
+            },
+            "root": {
+              "rows": 1,
+              "f1": 1
+            }
+          },
+          "byCategory": {
+            "url": {
+              "rows": 2,
+              "f1": 0.8695652173913043
+            },
+            "name": {
+              "rows": 4,
+              "f1": 1
+            },
+            "id": {
+              "rows": 2,
+              "f1": 1
+            },
+            "switch": {
+              "rows": 5,
+              "f1": 0.961038961038961
+            },
+            "range": {
+              "rows": 2,
+              "f1": 0.896551724137931
+            },
+            "email": {
+              "rows": 4,
+              "f1": 0.9387755102040817
+            },
+            "mixed-work": {
+              "rows": 7,
+              "f1": 0.9770992366412213
+            },
+            "identifier": {
+              "rows": 3,
+              "f1": 1
+            },
+            "root-mixed": {
+              "rows": 1,
+              "f1": 1
+            },
+            "quantity": {
+              "rows": 1,
+              "f1": 1
+            },
+            "price": {
+              "rows": 2,
+              "f1": 1
+            },
+            "apostrophe": {
+              "rows": 1,
+              "f1": 0.8
+            },
+            "hyphen": {
+              "rows": 2,
+              "f1": 0.7407407407407407
+            }
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9647058823529412,
+          "macro": 0.9581752252582229,
+          "objective": 0.961440553805582,
+          "exact": 19,
+          "bySource": {
+            "pseudo-lotusdis-fresh": {
+              "rows": 4,
+              "f1": 1
+            },
+            "pseudo-massive-fresh": {
+              "rows": 10,
+              "f1": 0.958904109589041
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "f1": 0.9090909090909091
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 7,
+              "f1": 0.9647058823529412
+            }
+          },
+          "byCategory": {
+            "source-real": {
+              "rows": 23,
+              "f1": 0.9647058823529412
+            }
+          }
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9583333333333334,
+          "macro": 0.9583333333333334,
+          "objective": 0.9583333333333334,
+          "exact": 9,
+          "bySource": {
+            "root": {
+              "rows": 11,
+              "f1": 0.9583333333333334
+            }
+          },
+          "byCategory": {
+            "numeric-contrast": {
+              "rows": 11,
+              "f1": 0.9583333333333334
+            }
+          }
+        },
+        "T63": {
+          "rows": 69,
+          "micro": 0.9173789173789174,
+          "macro": 0.9018806747588771,
+          "objective": 0.9096297960688973,
+          "exact": 40,
+          "bySource": {
+            "pseudo-massive-fresh": {
+              "rows": 16,
+              "f1": 0.9382716049382716
+            },
+            "pseudo-wiki-repaired": {
+              "rows": 10,
+              "f1": 0.9188034188034188
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 21,
+              "f1": 0.9197080291970803
+            },
+            "pseudo-lotusdis-fresh": {
+              "rows": 20,
+              "f1": 0.9090909090909091
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "f1": 0.8235294117647058
+            }
+          },
+          "byCategory": {
+            "source-real": {
+              "rows": 69,
+              "f1": 0.9173789173789174
+            }
+          }
+        },
+        "T67": {
+          "rows": 86,
+          "micro": 0.9332161687170475,
+          "macro": 0.9282993059162289,
+          "objective": 0.9307577373166382,
+          "exact": 63,
+          "bySource": {
+            "longloan": {
+              "rows": 15,
+              "f1": 0.8820960698689956
+            },
+            "compound": {
+              "rows": 11,
+              "f1": 0.8741721854304636
+            },
+            "mixed": {
+              "rows": 21,
+              "f1": 0.9666666666666667
+            },
+            "punctuation": {
+              "rows": 25,
+              "f1": 0.9508196721311475
+            },
+            "terse": {
+              "rows": 14,
+              "f1": 0.967741935483871
+            }
+          },
+          "byCategory": {
+            "productive_orthographic_control": {
+              "rows": 10,
+              "f1": 0.89171974522293
+            },
+            "compound": {
+              "rows": 11,
+              "f1": 0.8741721854304636
+            },
+            "mixed_route": {
+              "rows": 4,
+              "f1": 1
+            },
+            "punctuation": {
+              "rows": 25,
+              "f1": 0.9508196721311475
+            },
+            "mixed_punct": {
+              "rows": 6,
+              "f1": 0.9318181818181818
+            },
+            "terse": {
+              "rows": 14,
+              "f1": 0.967741935483871
+            },
+            "long_transliteration": {
+              "rows": 3,
+              "f1": 0.9302325581395349
+            },
+            "mixed_plain": {
+              "rows": 2,
+              "f1": 1
+            },
+            "mixed_product": {
+              "rows": 2,
+              "f1": 1
+            },
+            "mixed_number": {
+              "rows": 4,
+              "f1": 1
+            },
+            "indic_technical_lexeme": {
+              "rows": 1,
+              "f1": 0.75
+            },
+            "mixed_document": {
+              "rows": 3,
+              "f1": 0.9142857142857143
+            },
+            "long_technical_transliteration": {
+              "rows": 1,
+              "f1": 0.7692307692307693
+            }
+          }
+        },
+        "T71": {
+          "rows": 116,
+          "micro": 0.8528164748637189,
+          "macro": 0.8566098172798489,
+          "objective": 0.8547131460717838,
+          "exact": 54,
+          "bySource": {
+            "indic": {
+              "rows": 25,
+              "f1": 0.8307692307692308
+            },
+            "names": {
+              "rows": 29,
+              "f1": 0.7701149425287356
+            },
+            "punctuation": {
+              "rows": 17,
+              "f1": 0.924812030075188
+            },
+            "conversation": {
+              "rows": 22,
+              "f1": 0.9262536873156342
+            },
+            "compound": {
+              "rows": 23,
+              "f1": 0.8310991957104558
+            }
+          },
+          "byCategory": {
+            "indic_formal_orthography": {
+              "rows": 25,
+              "f1": 0.8307692307692308
+            },
+            "long_names_place": {
+              "rows": 10,
+              "f1": 0.7441860465116279
+            },
+            "long_names_foreign": {
+              "rows": 8,
+              "f1": 0.875
+            },
+            "long_names_technical": {
+              "rows": 4,
+              "f1": 0.8
+            },
+            "long_names_org": {
+              "rows": 1,
+              "f1": 1
+            },
+            "long_names_thai": {
+              "rows": 6,
+              "f1": 0.6060606060606061
+            },
+            "date": {
+              "rows": 1,
+              "f1": 0.8
+            },
+            "dotted_abbreviation": {
+              "rows": 6,
+              "f1": 0.9696969696969697
+            },
+            "repetition_punctuation": {
+              "rows": 2,
+              "f1": 1
+            },
+            "sentence_period": {
+              "rows": 2,
+              "f1": 0.8888888888888888
+            },
+            "colloquial_punctuation": {
+              "rows": 3,
+              "f1": 0.926829268292683
+            },
+            "decimal": {
+              "rows": 1,
+              "f1": 1
+            },
+            "mixed_identifier": {
+              "rows": 2,
+              "f1": 0.7647058823529411
+            },
+            "compound": {
+              "rows": 10,
+              "f1": 0.9295774647887324
+            },
+            "mixed": {
+              "rows": 6,
+              "f1": 0.9387755102040817
+            },
+            "function": {
+              "rows": 5,
+              "f1": 0.926829268292683
+            },
+            "name": {
+              "rows": 1,
+              "f1": 0.8235294117647058
+            },
+            "compound-context": {
+              "rows": 23,
+              "f1": 0.8310991957104558
+            }
+          }
+        },
+        "T84": {
+          "rows": 31,
+          "micro": 0.9116409537166901,
+          "macro": 0.9101162124608777,
+          "objective": 0.9108785830887839,
+          "exact": 16,
+          "bySource": {
+            "everyday": {
+              "rows": 12,
+              "f1": 0.8922155688622755
+            },
+            "compound": {
+              "rows": 12,
+              "f1": 0.9433962264150944
+            },
+            "formal": {
+              "rows": 7,
+              "f1": 0.8947368421052632
+            }
+          },
+          "byCategory": {
+            "daily": {
+              "rows": 1,
+              "f1": 0.90625
+            },
+            "work": {
+              "rows": 4,
+              "f1": 0.928
+            },
+            "function": {
+              "rows": 5,
+              "f1": 0.9793103448275862
+            },
+            "orthography": {
+              "rows": 2,
+              "f1": 0.75
+            },
+            "khmer_influenced": {
+              "rows": 2,
+              "f1": 0.896551724137931
+            },
+            "fictional_names": {
+              "rows": 1,
+              "f1": 1
+            },
+            "tech": {
+              "rows": 3,
+              "f1": 0.9508196721311475
+            },
+            "medical": {
+              "rows": 1,
+              "f1": 0.8
+            },
+            "pali_sanskrit": {
+              "rows": 2,
+              "f1": 0.9142857142857143
+            },
+            "academic": {
+              "rows": 1,
+              "f1": 0.8235294117647058
+            },
+            "shopping": {
+              "rows": 2,
+              "f1": 0.9333333333333333
+            },
+            "commerce": {
+              "rows": 1,
+              "f1": 0.5714285714285714
+            },
+            "compound": {
+              "rows": 4,
+              "f1": 0.961038961038961
+            },
+            "context": {
+              "rows": 1,
+              "f1": 0.8421052631578947
+            },
+            "delivery": {
+              "rows": 1,
+              "f1": 0.6666666666666666
+            }
+          }
+        },
+        "T92": {
+          "rows": 84,
+          "micro": 0.8923076923076924,
+          "macro": 0.8940953363502855,
+          "objective": 0.8932015143289889,
+          "exact": 32,
+          "bySource": {
+            "names": {
+              "rows": 19,
+              "f1": 0.8357348703170029
+            },
+            "compound": {
+              "rows": 13,
+              "f1": 0.8785714285714286
+            },
+            "chat": {
+              "rows": 15,
+              "f1": 0.9788732394366197
+            },
+            "orthography": {
+              "rows": 16,
+              "f1": 0.8753462603878116
+            },
+            "long": {
+              "rows": 7,
+              "f1": 0.9200968523002422
+            },
+            "mixed": {
+              "rows": 14,
+              "f1": 0.8759493670886076
+            }
+          },
+          "byCategory": {
+            "place-thai": {
+              "rows": 9,
+              "f1": 0.881578947368421
+            },
+            "predicate_object": {
+              "rows": 5,
+              "f1": 0.918918918918919
+            },
+            "colloquial-chat": {
+              "rows": 15,
+              "f1": 0.9788732394366197
+            },
+            "orthography-native_short": {
+              "rows": 5,
+              "f1": 0.90625
+            },
+            "long-prose": {
+              "rows": 7,
+              "f1": 0.9200968523002422
+            },
+            "orthography-khmerlike_cluster": {
+              "rows": 3,
+              "f1": 0.8695652173913043
+            },
+            "idiom": {
+              "rows": 3,
+              "f1": 0.8387096774193549
+            },
+            "mixed_thai_structured": {
+              "rows": 14,
+              "f1": 0.8759493670886076
+            },
+            "person-thai": {
+              "rows": 4,
+              "f1": 0.725
+            },
+            "foreign-place": {
+              "rows": 3,
+              "f1": 0.9473684210526315
+            },
+            "foreign-person": {
+              "rows": 3,
+              "f1": 0.7586206896551724
+            },
+            "orthography-indic_style": {
+              "rows": 6,
+              "f1": 0.8095238095238095
+            },
+            "lexicalized": {
+              "rows": 5,
+              "f1": 0.8598130841121495
+            },
+            "orthography-leading_cluster": {
+              "rows": 2,
+              "f1": 1
+            }
+          }
+        },
+        "T99": {
+          "rows": 44,
+          "micro": 0.8498168498168498,
+          "macro": 0.8490755112310601,
+          "objective": 0.8494461805239549,
+          "exact": 11,
+          "bySource": {
+            "technical": {
+              "rows": 12,
+              "f1": 0.7931034482758621
+            },
+            "formal": {
+              "rows": 11,
+              "f1": 0.8888888888888888
+            },
+            "loans": {
+              "rows": 9,
+              "f1": 0.8296943231441049
+            },
+            "admin": {
+              "rows": 12,
+              "f1": 0.8846153846153846
+            }
+          },
+          "byCategory": {
+            "technical": {
+              "rows": 12,
+              "f1": 0.7931034482758621
+            },
+            "education": {
+              "rows": 4,
+              "f1": 0.865979381443299
+            },
+            "science": {
+              "rows": 3,
+              "f1": 0.9142857142857143
+            },
+            "formal": {
+              "rows": 3,
+              "f1": 0.8571428571428571
+            },
+            "art_loan": {
+              "rows": 2,
+              "f1": 0.8636363636363636
+            },
+            "legal_formal": {
+              "rows": 3,
+              "f1": 0.75
+            },
+            "culture": {
+              "rows": 1,
+              "f1": 1
+            },
+            "administrative": {
+              "rows": 7,
+              "f1": 0.9042553191489362
+            },
+            "food_loan": {
+              "rows": 3,
+              "f1": 0.85
+            },
+            "science_loan": {
+              "rows": 1,
+              "f1": 0.6470588235294118
+            },
+            "organizational": {
+              "rows": 2,
+              "f1": 1
+            },
+            "geographic_loan": {
+              "rows": 2,
+              "f1": 0.875
+            },
+            "medical_loan": {
+              "rows": 1,
+              "f1": 0.8695652173913043
+            }
+          }
+        }
+      },
+      "fresh": 0.9137122893581934,
+      "objective": 0.9035693676547731,
+      "rawBytes": 1078040,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "a69cc4048468ec07749535de06bb2cc1b64777dc7a6c85b80a8e47c5e22bda0f",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "f3a43d02aa5ce0a1647cb44e3e05e8e19f6e7e247c9d7521916349bf5d23c43a",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "ff2e0b0b2562c43ecf66e05c6bc5ff16a7af5b100903d6f1ddd85a4c0ac5100d"
+      }
+    },
+    {
+      "id": "disagreement-b18-ep4-float",
+      "threshold": -0.3,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.889367816091954,
+          "macro": 0.8797461929196436,
+          "objective": 0.8845570045057989,
+          "exact": 97,
+          "bySource": {
+            "talpco-weakword": {
+              "rows": 59,
+              "f1": 0.9331823329558324
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "f1": 0.7716535433070866
+            },
+            "tatoeba": {
+              "rows": 48,
+              "f1": 0.9214659685863874
+            },
+            "wiki": {
+              "rows": 35,
+              "f1": 0.8926829268292683
+            }
+          },
+          "byCategory": {
+            "talpco-weakword": {
+              "rows": 59,
+              "f1": 0.9331823329558324
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "f1": 0.7716535433070866
+            },
+            "tatoeba": {
+              "rows": 48,
+              "f1": 0.9214659685863874
+            },
+            "wiki": {
+              "rows": 35,
+              "f1": 0.8926829268292683
+            }
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8969917958067457,
+          "macro": 0.9036842548100568,
+          "objective": 0.9003380253084012,
+          "exact": 28,
+          "bySource": {
+            "indic-royal": {
+              "rows": 8,
+              "f1": 0.9122807017543859
+            },
+            "context-grammar": {
+              "rows": 13,
+              "f1": 0.9
+            },
+            "loan-names": {
+              "rows": 9,
+              "f1": 0.881578947368421
+            },
+            "everyday-domains": {
+              "rows": 9,
+              "f1": 0.8878504672897196
+            },
+            "compounds": {
+              "rows": 11,
+              "f1": 0.8733624454148472
+            },
+            "root-crossed": {
+              "rows": 5,
+              "f1": 0.967032967032967
+            }
+          },
+          "byCategory": {
+            "orthography": {
+              "rows": 2,
+              "f1": 0.8333333333333334
+            },
+            "agentive role": {
+              "rows": 4,
+              "f1": 0.9135802469135802
+            },
+            "loan-names": {
+              "rows": 9,
+              "f1": 0.881578947368421
+            },
+            "everyday-domain": {
+              "rows": 9,
+              "f1": 0.8878504672897196
+            },
+            "indic": {
+              "rows": 6,
+              "f1": 0.9333333333333333
+            },
+            "compound-context": {
+              "rows": 11,
+              "f1": 0.8733624454148472
+            },
+            "grammatical function": {
+              "rows": 5,
+              "f1": 0.898876404494382
+            },
+            "crossed-criterion": {
+              "rows": 5,
+              "f1": 0.967032967032967
+            },
+            "context-dependent composition": {
+              "rows": 3,
+              "f1": 0.8979591836734694
+            },
+            "nominalization": {
+              "rows": 1,
+              "f1": 0.8571428571428571
+            }
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9537892791127541,
+          "macro": 0.9700629457321518,
+          "objective": 0.961926112422453,
+          "exact": 29,
+          "bySource": {
+            "english": {
+              "rows": 21,
+              "f1": 0.939297124600639
+            },
+            "numbers": {
+              "rows": 7,
+              "f1": 0.963855421686747
+            },
+            "mixed-work": {
+              "rows": 7,
+              "f1": 0.9770992366412213
+            },
+            "root": {
+              "rows": 1,
+              "f1": 1
+            }
+          },
+          "byCategory": {
+            "url": {
+              "rows": 2,
+              "f1": 0.8695652173913043
+            },
+            "name": {
+              "rows": 4,
+              "f1": 1
+            },
+            "id": {
+              "rows": 2,
+              "f1": 1
+            },
+            "switch": {
+              "rows": 5,
+              "f1": 0.961038961038961
+            },
+            "range": {
+              "rows": 2,
+              "f1": 0.896551724137931
+            },
+            "email": {
+              "rows": 4,
+              "f1": 0.9387755102040817
+            },
+            "mixed-work": {
+              "rows": 7,
+              "f1": 0.9770992366412213
+            },
+            "identifier": {
+              "rows": 3,
+              "f1": 1
+            },
+            "root-mixed": {
+              "rows": 1,
+              "f1": 1
+            },
+            "quantity": {
+              "rows": 1,
+              "f1": 1
+            },
+            "price": {
+              "rows": 2,
+              "f1": 1
+            },
+            "apostrophe": {
+              "rows": 1,
+              "f1": 0.8
+            },
+            "hyphen": {
+              "rows": 2,
+              "f1": 0.7407407407407407
+            }
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9647058823529412,
+          "macro": 0.9581752252582229,
+          "objective": 0.961440553805582,
+          "exact": 19,
+          "bySource": {
+            "pseudo-lotusdis-fresh": {
+              "rows": 4,
+              "f1": 1
+            },
+            "pseudo-massive-fresh": {
+              "rows": 10,
+              "f1": 0.958904109589041
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "f1": 0.9090909090909091
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 7,
+              "f1": 0.9647058823529412
+            }
+          },
+          "byCategory": {
+            "source-real": {
+              "rows": 23,
+              "f1": 0.9647058823529412
+            }
+          }
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9583333333333334,
+          "macro": 0.9583333333333334,
+          "objective": 0.9583333333333334,
+          "exact": 9,
+          "bySource": {
+            "root": {
+              "rows": 11,
+              "f1": 0.9583333333333334
+            }
+          },
+          "byCategory": {
+            "numeric-contrast": {
+              "rows": 11,
+              "f1": 0.9583333333333334
+            }
+          }
+        },
+        "T63": {
+          "rows": 69,
+          "micro": 0.9154228855721394,
+          "macro": 0.9022777638400161,
+          "objective": 0.9088503247060777,
+          "exact": 39,
+          "bySource": {
+            "pseudo-massive-fresh": {
+              "rows": 16,
+              "f1": 0.9508196721311475
+            },
+            "pseudo-wiki-repaired": {
+              "rows": 10,
+              "f1": 0.9125799573560768
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 21,
+              "f1": 0.9304029304029304
+            },
+            "pseudo-lotusdis-fresh": {
+              "rows": 20,
+              "f1": 0.8940568475452196
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "f1": 0.8235294117647058
+            }
+          },
+          "byCategory": {
+            "source-real": {
+              "rows": 69,
+              "f1": 0.9154228855721394
+            }
+          }
+        },
+        "T67": {
+          "rows": 86,
+          "micro": 0.9333333333333333,
+          "macro": 0.9261980174912626,
+          "objective": 0.929765675412298,
+          "exact": 63,
+          "bySource": {
+            "longloan": {
+              "rows": 15,
+              "f1": 0.8820960698689956
+            },
+            "compound": {
+              "rows": 11,
+              "f1": 0.8552631578947368
+            },
+            "mixed": {
+              "rows": 21,
+              "f1": 0.9750692520775623
+            },
+            "punctuation": {
+              "rows": 25,
+              "f1": 0.9508196721311475
+            },
+            "terse": {
+              "rows": 14,
+              "f1": 0.967741935483871
+            }
+          },
+          "byCategory": {
+            "productive_orthographic_control": {
+              "rows": 10,
+              "f1": 0.89171974522293
+            },
+            "compound": {
+              "rows": 11,
+              "f1": 0.8552631578947368
+            },
+            "mixed_route": {
+              "rows": 4,
+              "f1": 1
+            },
+            "punctuation": {
+              "rows": 25,
+              "f1": 0.9508196721311475
+            },
+            "mixed_punct": {
+              "rows": 6,
+              "f1": 0.9662921348314607
+            },
+            "terse": {
+              "rows": 14,
+              "f1": 0.967741935483871
+            },
+            "long_transliteration": {
+              "rows": 3,
+              "f1": 0.9302325581395349
+            },
+            "mixed_plain": {
+              "rows": 2,
+              "f1": 1
+            },
+            "mixed_product": {
+              "rows": 2,
+              "f1": 1
+            },
+            "mixed_number": {
+              "rows": 4,
+              "f1": 1
+            },
+            "indic_technical_lexeme": {
+              "rows": 1,
+              "f1": 0.75
+            },
+            "mixed_document": {
+              "rows": 3,
+              "f1": 0.9142857142857143
+            },
+            "long_technical_transliteration": {
+              "rows": 1,
+              "f1": 0.7692307692307693
+            }
+          }
+        },
+        "T71": {
+          "rows": 116,
+          "micro": 0.8569696969696969,
+          "macro": 0.8617117620620857,
+          "objective": 0.8593407295158912,
+          "exact": 55,
+          "bySource": {
+            "indic": {
+              "rows": 25,
+              "f1": 0.8307692307692308
+            },
+            "names": {
+              "rows": 29,
+              "f1": 0.7793696275071633
+            },
+            "punctuation": {
+              "rows": 17,
+              "f1": 0.9473684210526315
+            },
+            "conversation": {
+              "rows": 22,
+              "f1": 0.9262536873156342
+            },
+            "compound": {
+              "rows": 23,
+              "f1": 0.8247978436657682
+            }
+          },
+          "byCategory": {
+            "indic_formal_orthography": {
+              "rows": 25,
+              "f1": 0.8307692307692308
+            },
+            "long_names_place": {
+              "rows": 10,
+              "f1": 0.7441860465116279
+            },
+            "long_names_foreign": {
+              "rows": 8,
+              "f1": 0.875
+            },
+            "long_names_technical": {
+              "rows": 4,
+              "f1": 0.8
+            },
+            "long_names_org": {
+              "rows": 1,
+              "f1": 1
+            },
+            "long_names_thai": {
+              "rows": 6,
+              "f1": 0.6567164179104478
+            },
+            "date": {
+              "rows": 1,
+              "f1": 1
+            },
+            "dotted_abbreviation": {
+              "rows": 6,
+              "f1": 0.9696969696969697
+            },
+            "repetition_punctuation": {
+              "rows": 2,
+              "f1": 1
+            },
+            "sentence_period": {
+              "rows": 2,
+              "f1": 0.8888888888888888
+            },
+            "colloquial_punctuation": {
+              "rows": 3,
+              "f1": 1
+            },
+            "decimal": {
+              "rows": 1,
+              "f1": 1
+            },
+            "mixed_identifier": {
+              "rows": 2,
+              "f1": 0.7647058823529411
+            },
+            "compound": {
+              "rows": 10,
+              "f1": 0.9295774647887324
+            },
+            "mixed": {
+              "rows": 6,
+              "f1": 0.9387755102040817
+            },
+            "function": {
+              "rows": 5,
+              "f1": 0.926829268292683
+            },
+            "name": {
+              "rows": 1,
+              "f1": 0.8235294117647058
+            },
+            "compound-context": {
+              "rows": 23,
+              "f1": 0.8247978436657682
+            }
+          }
+        },
+        "T84": {
+          "rows": 31,
+          "micro": 0.9159663865546218,
+          "macro": 0.9191169752373841,
+          "objective": 0.917541680896003,
+          "exact": 17,
+          "bySource": {
+            "everyday": {
+              "rows": 12,
+              "f1": 0.8922155688622755
+            },
+            "compound": {
+              "rows": 12,
+              "f1": 0.9433962264150944
+            },
+            "formal": {
+              "rows": 7,
+              "f1": 0.9217391304347826
+            }
+          },
+          "byCategory": {
+            "daily": {
+              "rows": 1,
+              "f1": 0.90625
+            },
+            "work": {
+              "rows": 4,
+              "f1": 0.928
+            },
+            "function": {
+              "rows": 5,
+              "f1": 0.9793103448275862
+            },
+            "orthography": {
+              "rows": 2,
+              "f1": 0.75
+            },
+            "khmer_influenced": {
+              "rows": 2,
+              "f1": 1
+            },
+            "fictional_names": {
+              "rows": 1,
+              "f1": 1
+            },
+            "tech": {
+              "rows": 3,
+              "f1": 0.9508196721311475
+            },
+            "medical": {
+              "rows": 1,
+              "f1": 0.8
+            },
+            "pali_sanskrit": {
+              "rows": 2,
+              "f1": 0.9142857142857143
+            },
+            "academic": {
+              "rows": 1,
+              "f1": 0.8235294117647058
+            },
+            "shopping": {
+              "rows": 2,
+              "f1": 0.9333333333333333
+            },
+            "commerce": {
+              "rows": 1,
+              "f1": 0.5714285714285714
+            },
+            "compound": {
+              "rows": 4,
+              "f1": 0.961038961038961
+            },
+            "context": {
+              "rows": 1,
+              "f1": 0.8421052631578947
+            },
+            "delivery": {
+              "rows": 1,
+              "f1": 0.6666666666666666
+            }
+          }
+        },
+        "T92": {
+          "rows": 84,
+          "micro": 0.8953207911239749,
+          "macro": 0.8976058759600404,
+          "objective": 0.8964633335420076,
+          "exact": 36,
+          "bySource": {
+            "names": {
+              "rows": 19,
+              "f1": 0.8323699421965318
+            },
+            "compound": {
+              "rows": 13,
+              "f1": 0.8880866425992779
+            },
+            "chat": {
+              "rows": 15,
+              "f1": 0.9893992932862191
+            },
+            "orthography": {
+              "rows": 16,
+              "f1": 0.8802228412256268
+            },
+            "long": {
+              "rows": 7,
+              "f1": 0.927536231884058
+            },
+            "mixed": {
+              "rows": 14,
+              "f1": 0.868020304568528
+            }
+          },
+          "byCategory": {
+            "place-thai": {
+              "rows": 9,
+              "f1": 0.8627450980392157
+            },
+            "predicate_object": {
+              "rows": 5,
+              "f1": 0.8909090909090909
+            },
+            "colloquial-chat": {
+              "rows": 15,
+              "f1": 0.9893992932862191
+            },
+            "orthography-native_short": {
+              "rows": 5,
+              "f1": 0.9291338582677166
+            },
+            "long-prose": {
+              "rows": 7,
+              "f1": 0.927536231884058
+            },
+            "orthography-khmerlike_cluster": {
+              "rows": 3,
+              "f1": 0.8695652173913043
+            },
+            "idiom": {
+              "rows": 3,
+              "f1": 0.8387096774193549
+            },
+            "mixed_thai_structured": {
+              "rows": 14,
+              "f1": 0.868020304568528
+            },
+            "person-thai": {
+              "rows": 4,
+              "f1": 0.725
+            },
+            "foreign-place": {
+              "rows": 3,
+              "f1": 1
+            },
+            "foreign-person": {
+              "rows": 3,
+              "f1": 0.7368421052631579
+            },
+            "orthography-indic_style": {
+              "rows": 6,
+              "f1": 0.8
+            },
+            "lexicalized": {
+              "rows": 5,
+              "f1": 0.9142857142857143
+            },
+            "orthography-leading_cluster": {
+              "rows": 2,
+              "f1": 1
+            }
+          }
+        },
+        "T99": {
+          "rows": 44,
+          "micro": 0.8461538461538461,
+          "macro": 0.8452624548768007,
+          "objective": 0.8457081505153234,
+          "exact": 11,
+          "bySource": {
+            "technical": {
+              "rows": 12,
+              "f1": 0.7903780068728522
+            },
+            "formal": {
+              "rows": 11,
+              "f1": 0.8778625954198473
+            },
+            "loans": {
+              "rows": 9,
+              "f1": 0.8281938325991189
+            },
+            "admin": {
+              "rows": 12,
+              "f1": 0.8846153846153846
+            }
+          },
+          "byCategory": {
+            "technical": {
+              "rows": 12,
+              "f1": 0.7903780068728522
+            },
+            "education": {
+              "rows": 4,
+              "f1": 0.8367346938775511
+            },
+            "science": {
+              "rows": 3,
+              "f1": 0.9142857142857143
+            },
+            "formal": {
+              "rows": 3,
+              "f1": 0.8571428571428571
+            },
+            "art_loan": {
+              "rows": 2,
+              "f1": 0.8636363636363636
+            },
+            "legal_formal": {
+              "rows": 3,
+              "f1": 0.75
+            },
+            "culture": {
+              "rows": 1,
+              "f1": 1
+            },
+            "administrative": {
+              "rows": 7,
+              "f1": 0.9042553191489362
+            },
+            "food_loan": {
+              "rows": 3,
+              "f1": 0.85
+            },
+            "science_loan": {
+              "rows": 1,
+              "f1": 0.625
+            },
+            "organizational": {
+              "rows": 2,
+              "f1": 1
+            },
+            "geographic_loan": {
+              "rows": 2,
+              "f1": 0.875
+            },
+            "medical_loan": {
+              "rows": 1,
+              "f1": 0.8695652173913043
+            }
+          }
+        }
+      },
+      "fresh": 0.913970791945737,
+      "objective": 0.8992638982257679,
+      "rawBytes": 1078040
+    },
+    {
+      "id": "disagreement-b18-ep8-float",
+      "threshold": -0.3,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8884892086330936,
+          "macro": 0.8793621145671934,
+          "objective": 0.8839256616001434,
+          "exact": 97,
+          "bySource": {
+            "talpco-weakword": {
+              "rows": 59,
+              "f1": 0.927437641723356
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "f1": 0.7707509881422925
+            },
+            "tatoeba": {
+              "rows": 48,
+              "f1": 0.9263157894736842
+            },
+            "wiki": {
+              "rows": 35,
+              "f1": 0.8929440389294404
+            }
+          },
+          "byCategory": {
+            "talpco-weakword": {
+              "rows": 59,
+              "f1": 0.927437641723356
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "f1": 0.7707509881422925
+            },
+            "tatoeba": {
+              "rows": 48,
+              "f1": 0.9263157894736842
+            },
+            "wiki": {
+              "rows": 35,
+              "f1": 0.8929440389294404
+            }
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8968036529680365,
+          "macro": 0.9035112384427085,
+          "objective": 0.9001574457053725,
+          "exact": 28,
+          "bySource": {
+            "indic-royal": {
+              "rows": 8,
+              "f1": 0.9112426035502958
+            },
+            "context-grammar": {
+              "rows": 13,
+              "f1": 0.9
+            },
+            "loan-names": {
+              "rows": 9,
+              "f1": 0.881578947368421
+            },
+            "everyday-domains": {
+              "rows": 9,
+              "f1": 0.8878504672897196
+            },
+            "compounds": {
+              "rows": 11,
+              "f1": 0.8733624454148472
+            },
+            "root-crossed": {
+              "rows": 5,
+              "f1": 0.967032967032967
+            }
+          },
+          "byCategory": {
+            "orthography": {
+              "rows": 2,
+              "f1": 0.8333333333333334
+            },
+            "agentive role": {
+              "rows": 4,
+              "f1": 0.9135802469135802
+            },
+            "loan-names": {
+              "rows": 9,
+              "f1": 0.881578947368421
+            },
+            "everyday-domain": {
+              "rows": 9,
+              "f1": 0.8878504672897196
+            },
+            "indic": {
+              "rows": 6,
+              "f1": 0.9323308270676691
+            },
+            "compound-context": {
+              "rows": 11,
+              "f1": 0.8733624454148472
+            },
+            "grammatical function": {
+              "rows": 5,
+              "f1": 0.898876404494382
+            },
+            "crossed-criterion": {
+              "rows": 5,
+              "f1": 0.967032967032967
+            },
+            "context-dependent composition": {
+              "rows": 3,
+              "f1": 0.8979591836734694
+            },
+            "nominalization": {
+              "rows": 1,
+              "f1": 0.8571428571428571
+            }
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9499072356215214,
+          "macro": 0.9650023169601483,
+          "objective": 0.9574547762908348,
+          "exact": 28,
+          "bySource": {
+            "english": {
+              "rows": 21,
+              "f1": 0.9423076923076923
+            },
+            "numbers": {
+              "rows": 7,
+              "f1": 0.963855421686747
+            },
+            "mixed-work": {
+              "rows": 7,
+              "f1": 0.9538461538461539
+            },
+            "root": {
+              "rows": 1,
+              "f1": 1
+            }
+          },
+          "byCategory": {
+            "url": {
+              "rows": 2,
+              "f1": 0.8695652173913043
+            },
+            "name": {
+              "rows": 4,
+              "f1": 1
+            },
+            "id": {
+              "rows": 2,
+              "f1": 1
+            },
+            "switch": {
+              "rows": 5,
+              "f1": 0.961038961038961
+            },
+            "range": {
+              "rows": 2,
+              "f1": 0.896551724137931
+            },
+            "email": {
+              "rows": 4,
+              "f1": 0.9387755102040817
+            },
+            "mixed-work": {
+              "rows": 7,
+              "f1": 0.9538461538461539
+            },
+            "identifier": {
+              "rows": 3,
+              "f1": 1
+            },
+            "root-mixed": {
+              "rows": 1,
+              "f1": 1
+            },
+            "quantity": {
+              "rows": 1,
+              "f1": 1
+            },
+            "price": {
+              "rows": 2,
+              "f1": 1
+            },
+            "apostrophe": {
+              "rows": 1,
+              "f1": 0.8
+            },
+            "hyphen": {
+              "rows": 2,
+              "f1": 0.7692307692307693
+            }
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9647058823529412,
+          "macro": 0.9581752252582229,
+          "objective": 0.961440553805582,
+          "exact": 19,
+          "bySource": {
+            "pseudo-lotusdis-fresh": {
+              "rows": 4,
+              "f1": 1
+            },
+            "pseudo-massive-fresh": {
+              "rows": 10,
+              "f1": 0.958904109589041
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "f1": 0.9090909090909091
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 7,
+              "f1": 0.9647058823529412
+            }
+          },
+          "byCategory": {
+            "source-real": {
+              "rows": 23,
+              "f1": 0.9647058823529412
+            }
+          }
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9583333333333334,
+          "macro": 0.9583333333333334,
+          "objective": 0.9583333333333334,
+          "exact": 9,
+          "bySource": {
+            "root": {
+              "rows": 11,
+              "f1": 0.9583333333333334
+            }
+          },
+          "byCategory": {
+            "numeric-contrast": {
+              "rows": 11,
+              "f1": 0.9583333333333334
+            }
+          }
+        },
+        "T63": {
+          "rows": 69,
+          "micro": 0.915954415954416,
+          "macro": 0.9037750129762772,
+          "objective": 0.9098647144653466,
+          "exact": 40,
+          "bySource": {
+            "pseudo-massive-fresh": {
+              "rows": 16,
+              "f1": 0.9629629629629629
+            },
+            "pseudo-wiki-repaired": {
+              "rows": 10,
+              "f1": 0.9079229122055674
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 21,
+              "f1": 0.9304029304029304
+            },
+            "pseudo-lotusdis-fresh": {
+              "rows": 20,
+              "f1": 0.8940568475452196
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "f1": 0.8235294117647058
+            }
+          },
+          "byCategory": {
+            "source-real": {
+              "rows": 69,
+              "f1": 0.915954415954416
+            }
+          }
+        },
+        "T67": {
+          "rows": 86,
+          "micro": 0.9308836395450568,
+          "macro": 0.9232482278504509,
+          "objective": 0.9270659336977538,
+          "exact": 62,
+          "bySource": {
+            "longloan": {
+              "rows": 15,
+              "f1": 0.8956521739130435
+            },
+            "compound": {
+              "rows": 11,
+              "f1": 0.8366013071895425
+            },
+            "mixed": {
+              "rows": 21,
+              "f1": 0.9750692520775623
+            },
+            "punctuation": {
+              "rows": 25,
+              "f1": 0.9411764705882353
+            },
+            "terse": {
+              "rows": 14,
+              "f1": 0.967741935483871
+            }
+          },
+          "byCategory": {
+            "productive_orthographic_control": {
+              "rows": 10,
+              "f1": 0.89171974522293
+            },
+            "compound": {
+              "rows": 11,
+              "f1": 0.8366013071895425
+            },
+            "mixed_route": {
+              "rows": 4,
+              "f1": 1
+            },
+            "punctuation": {
+              "rows": 25,
+              "f1": 0.9411764705882353
+            },
+            "mixed_punct": {
+              "rows": 6,
+              "f1": 0.9662921348314607
+            },
+            "terse": {
+              "rows": 14,
+              "f1": 0.967741935483871
+            },
+            "long_transliteration": {
+              "rows": 3,
+              "f1": 0.9302325581395349
+            },
+            "mixed_plain": {
+              "rows": 2,
+              "f1": 1
+            },
+            "mixed_product": {
+              "rows": 2,
+              "f1": 1
+            },
+            "mixed_number": {
+              "rows": 4,
+              "f1": 1
+            },
+            "indic_technical_lexeme": {
+              "rows": 1,
+              "f1": 0.75
+            },
+            "mixed_document": {
+              "rows": 3,
+              "f1": 0.9142857142857143
+            },
+            "long_technical_transliteration": {
+              "rows": 1,
+              "f1": 1
+            }
+          }
+        },
+        "T71": {
+          "rows": 116,
+          "micro": 0.8522796352583587,
+          "macro": 0.8570945348832651,
+          "objective": 0.8546870850708119,
+          "exact": 55,
+          "bySource": {
+            "indic": {
+              "rows": 25,
+              "f1": 0.845679012345679
+            },
+            "names": {
+              "rows": 29,
+              "f1": 0.7679083094555874
+            },
+            "punctuation": {
+              "rows": 17,
+              "f1": 0.9358490566037736
+            },
+            "conversation": {
+              "rows": 22,
+              "f1": 0.9262536873156342
+            },
+            "compound": {
+              "rows": 23,
+              "f1": 0.8097826086956522
+            }
+          },
+          "byCategory": {
+            "indic_formal_orthography": {
+              "rows": 25,
+              "f1": 0.845679012345679
+            },
+            "long_names_place": {
+              "rows": 10,
+              "f1": 0.7230769230769231
+            },
+            "long_names_foreign": {
+              "rows": 8,
+              "f1": 0.875
+            },
+            "long_names_technical": {
+              "rows": 4,
+              "f1": 0.8
+            },
+            "long_names_org": {
+              "rows": 1,
+              "f1": 1
+            },
+            "long_names_thai": {
+              "rows": 6,
+              "f1": 0.6363636363636364
+            },
+            "date": {
+              "rows": 1,
+              "f1": 1
+            },
+            "dotted_abbreviation": {
+              "rows": 6,
+              "f1": 0.9387755102040817
+            },
+            "repetition_punctuation": {
+              "rows": 2,
+              "f1": 1
+            },
+            "sentence_period": {
+              "rows": 2,
+              "f1": 0.8888888888888888
+            },
+            "colloquial_punctuation": {
+              "rows": 3,
+              "f1": 1
+            },
+            "decimal": {
+              "rows": 1,
+              "f1": 1
+            },
+            "mixed_identifier": {
+              "rows": 2,
+              "f1": 0.7647058823529411
+            },
+            "compound": {
+              "rows": 10,
+              "f1": 0.9295774647887324
+            },
+            "mixed": {
+              "rows": 6,
+              "f1": 0.9387755102040817
+            },
+            "function": {
+              "rows": 5,
+              "f1": 0.926829268292683
+            },
+            "name": {
+              "rows": 1,
+              "f1": 0.8235294117647058
+            },
+            "compound-context": {
+              "rows": 23,
+              "f1": 0.8097826086956522
+            }
+          }
+        },
+        "T84": {
+          "rows": 31,
+          "micro": 0.9118881118881119,
+          "macro": 0.9161474126789222,
+          "objective": 0.914017762283517,
+          "exact": 17,
+          "bySource": {
+            "everyday": {
+              "rows": 12,
+              "f1": 0.8828828828828829
+            },
+            "compound": {
+              "rows": 12,
+              "f1": 0.9438202247191011
+            },
+            "formal": {
+              "rows": 7,
+              "f1": 0.9217391304347826
+            }
+          },
+          "byCategory": {
+            "daily": {
+              "rows": 1,
+              "f1": 0.90625
+            },
+            "work": {
+              "rows": 4,
+              "f1": 0.928
+            },
+            "function": {
+              "rows": 5,
+              "f1": 0.9793103448275862
+            },
+            "orthography": {
+              "rows": 2,
+              "f1": 0.75
+            },
+            "khmer_influenced": {
+              "rows": 2,
+              "f1": 1
+            },
+            "fictional_names": {
+              "rows": 1,
+              "f1": 1
+            },
+            "tech": {
+              "rows": 3,
+              "f1": 0.9508196721311475
+            },
+            "medical": {
+              "rows": 1,
+              "f1": 0.8
+            },
+            "pali_sanskrit": {
+              "rows": 2,
+              "f1": 0.9142857142857143
+            },
+            "academic": {
+              "rows": 1,
+              "f1": 0.8235294117647058
+            },
+            "shopping": {
+              "rows": 2,
+              "f1": 0.9333333333333333
+            },
+            "commerce": {
+              "rows": 1,
+              "f1": 0.5714285714285714
+            },
+            "compound": {
+              "rows": 4,
+              "f1": 0.9230769230769231
+            },
+            "context": {
+              "rows": 1,
+              "f1": 1
+            },
+            "delivery": {
+              "rows": 1,
+              "f1": 0.47058823529411764
+            }
+          }
+        },
+        "T92": {
+          "rows": 84,
+          "micro": 0.8942539835828103,
+          "macro": 0.8961288123104971,
+          "objective": 0.8951913979466537,
+          "exact": 34,
+          "bySource": {
+            "names": {
+              "rows": 19,
+              "f1": 0.8347826086956521
+            },
+            "compound": {
+              "rows": 13,
+              "f1": 0.8768115942028986
+            },
+            "chat": {
+              "rows": 15,
+              "f1": 0.9893992932862191
+            },
+            "orthography": {
+              "rows": 16,
+              "f1": 0.8802228412256268
+            },
+            "long": {
+              "rows": 7,
+              "f1": 0.927536231884058
+            },
+            "mixed": {
+              "rows": 14,
+              "f1": 0.868020304568528
+            }
+          },
+          "byCategory": {
+            "place-thai": {
+              "rows": 9,
+              "f1": 0.8627450980392157
+            },
+            "predicate_object": {
+              "rows": 5,
+              "f1": 0.8623853211009175
+            },
+            "colloquial-chat": {
+              "rows": 15,
+              "f1": 0.9893992932862191
+            },
+            "orthography-native_short": {
+              "rows": 5,
+              "f1": 0.9291338582677166
+            },
+            "long-prose": {
+              "rows": 7,
+              "f1": 0.927536231884058
+            },
+            "orthography-khmerlike_cluster": {
+              "rows": 3,
+              "f1": 0.8695652173913043
+            },
+            "idiom": {
+              "rows": 3,
+              "f1": 0.8387096774193549
+            },
+            "mixed_thai_structured": {
+              "rows": 14,
+              "f1": 0.868020304568528
+            },
+            "person-thai": {
+              "rows": 4,
+              "f1": 0.7341772151898734
+            },
+            "foreign-place": {
+              "rows": 3,
+              "f1": 1
+            },
+            "foreign-person": {
+              "rows": 3,
+              "f1": 0.7368421052631579
+            },
+            "orthography-indic_style": {
+              "rows": 6,
+              "f1": 0.8
+            },
+            "lexicalized": {
+              "rows": 5,
+              "f1": 0.9142857142857143
+            },
+            "orthography-leading_cluster": {
+              "rows": 2,
+              "f1": 1
+            }
+          }
+        },
+        "T99": {
+          "rows": 44,
+          "micro": 0.8414298808432631,
+          "macro": 0.8396536665410973,
+          "objective": 0.8405417736921802,
+          "exact": 10,
+          "bySource": {
+            "technical": {
+              "rows": 12,
+              "f1": 0.7972508591065293
+            },
+            "formal": {
+              "rows": 11,
+              "f1": 0.8669201520912547
+            },
+            "loans": {
+              "rows": 9,
+              "f1": 0.8105726872246696
+            },
+            "admin": {
+              "rows": 12,
+              "f1": 0.8838709677419355
+            }
+          },
+          "byCategory": {
+            "technical": {
+              "rows": 12,
+              "f1": 0.7972508591065293
+            },
+            "education": {
+              "rows": 4,
+              "f1": 0.8367346938775511
+            },
+            "science": {
+              "rows": 3,
+              "f1": 0.9142857142857143
+            },
+            "formal": {
+              "rows": 3,
+              "f1": 0.8571428571428571
+            },
+            "art_loan": {
+              "rows": 2,
+              "f1": 0.8636363636363636
+            },
+            "legal_formal": {
+              "rows": 3,
+              "f1": 0.75
+            },
+            "culture": {
+              "rows": 1,
+              "f1": 0.88
+            },
+            "administrative": {
+              "rows": 7,
+              "f1": 0.9032258064516129
+            },
+            "food_loan": {
+              "rows": 3,
+              "f1": 0.8860759493670886
+            },
+            "science_loan": {
+              "rows": 1,
+              "f1": 0.625
+            },
+            "organizational": {
+              "rows": 2,
+              "f1": 1
+            },
+            "geographic_loan": {
+              "rows": 2,
+              "f1": 0.7916666666666666
+            },
+            "medical_loan": {
+              "rows": 1,
+              "f1": 0.75
+            }
+          }
+        }
+      },
+      "fresh": 0.9118754776291386,
+      "objective": 0.8979005696146409,
+      "rawBytes": 1078040
+    },
+    {
+      "id": "rarity-b18-ep2-float",
+      "threshold": -0.3,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8956397426733381,
+          "macro": 0.8891591572117787,
+          "objective": 0.8923994499425585,
+          "exact": 99,
+          "bySource": {
+            "talpco-weakword": {
+              "rows": 59,
+              "f1": 0.922384701912261
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "f1": 0.8
+            },
+            "tatoeba": {
+              "rows": 48,
+              "f1": 0.9372822299651568
+            },
+            "wiki": {
+              "rows": 35,
+              "f1": 0.896969696969697
+            }
+          },
+          "byCategory": {
+            "talpco-weakword": {
+              "rows": 59,
+              "f1": 0.922384701912261
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "f1": 0.8
+            },
+            "tatoeba": {
+              "rows": 48,
+              "f1": 0.9372822299651568
+            },
+            "wiki": {
+              "rows": 35,
+              "f1": 0.896969696969697
+            }
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8998178506375227,
+          "macro": 0.9054205297497581,
+          "objective": 0.9026191901936405,
+          "exact": 29,
+          "bySource": {
+            "indic-royal": {
+              "rows": 8,
+              "f1": 0.9239766081871345
+            },
+            "context-grammar": {
+              "rows": 13,
+              "f1": 0.9
+            },
+            "loan-names": {
+              "rows": 9,
+              "f1": 0.8609271523178808
+            },
+            "everyday-domains": {
+              "rows": 9,
+              "f1": 0.9023255813953488
+            },
+            "compounds": {
+              "rows": 11,
+              "f1": 0.8782608695652174
+            },
+            "root-crossed": {
+              "rows": 5,
+              "f1": 0.967032967032967
+            }
+          },
+          "byCategory": {
+            "orthography": {
+              "rows": 2,
+              "f1": 0.918918918918919
+            },
+            "agentive role": {
+              "rows": 4,
+              "f1": 0.9135802469135802
+            },
+            "loan-names": {
+              "rows": 9,
+              "f1": 0.8609271523178808
+            },
+            "everyday-domain": {
+              "rows": 9,
+              "f1": 0.9023255813953488
+            },
+            "indic": {
+              "rows": 6,
+              "f1": 0.9253731343283582
+            },
+            "compound-context": {
+              "rows": 11,
+              "f1": 0.8782608695652174
+            },
+            "grammatical function": {
+              "rows": 5,
+              "f1": 0.898876404494382
+            },
+            "crossed-criterion": {
+              "rows": 5,
+              "f1": 0.967032967032967
+            },
+            "context-dependent composition": {
+              "rows": 3,
+              "f1": 0.8979591836734694
+            },
+            "nominalization": {
+              "rows": 1,
+              "f1": 0.8571428571428571
+            }
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9461966604823747,
+          "macro": 0.9115207158640434,
+          "objective": 0.928858688173209,
+          "exact": 28,
+          "bySource": {
+            "english": {
+              "rows": 21,
+              "f1": 0.9358974358974359
+            },
+            "numbers": {
+              "rows": 7,
+              "f1": 0.963855421686747
+            },
+            "mixed-work": {
+              "rows": 7,
+              "f1": 0.9770992366412213
+            },
+            "root": {
+              "rows": 1,
+              "f1": 0.7692307692307693
+            }
+          },
+          "byCategory": {
+            "url": {
+              "rows": 2,
+              "f1": 0.8695652173913043
+            },
+            "name": {
+              "rows": 4,
+              "f1": 1
+            },
+            "id": {
+              "rows": 2,
+              "f1": 1
+            },
+            "switch": {
+              "rows": 5,
+              "f1": 0.9473684210526315
+            },
+            "range": {
+              "rows": 2,
+              "f1": 0.896551724137931
+            },
+            "email": {
+              "rows": 4,
+              "f1": 0.9387755102040817
+            },
+            "mixed-work": {
+              "rows": 7,
+              "f1": 0.9770992366412213
+            },
+            "identifier": {
+              "rows": 3,
+              "f1": 1
+            },
+            "root-mixed": {
+              "rows": 1,
+              "f1": 0.7692307692307693
+            },
+            "quantity": {
+              "rows": 1,
+              "f1": 1
+            },
+            "price": {
+              "rows": 2,
+              "f1": 1
+            },
+            "apostrophe": {
+              "rows": 1,
+              "f1": 0.8
+            },
+            "hyphen": {
+              "rows": 2,
+              "f1": 0.7407407407407407
+            }
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9647058823529412,
+          "macro": 0.9581752252582229,
+          "objective": 0.961440553805582,
+          "exact": 19,
+          "bySource": {
+            "pseudo-lotusdis-fresh": {
+              "rows": 4,
+              "f1": 1
+            },
+            "pseudo-massive-fresh": {
+              "rows": 10,
+              "f1": 0.958904109589041
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "f1": 0.9090909090909091
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 7,
+              "f1": 0.9647058823529412
+            }
+          },
+          "byCategory": {
+            "source-real": {
+              "rows": 23,
+              "f1": 0.9647058823529412
+            }
+          }
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9793103448275862,
+          "macro": 0.9793103448275862,
+          "objective": 0.9793103448275862,
+          "exact": 10,
+          "bySource": {
+            "root": {
+              "rows": 11,
+              "f1": 0.9793103448275862
+            }
+          },
+          "byCategory": {
+            "numeric-contrast": {
+              "rows": 11,
+              "f1": 0.9793103448275862
+            }
+          }
+        },
+        "T63": {
+          "rows": 69,
+          "micro": 0.9153024911032028,
+          "macro": 0.9003928974826495,
+          "objective": 0.9078476942929261,
+          "exact": 40,
+          "bySource": {
+            "pseudo-massive-fresh": {
+              "rows": 16,
+              "f1": 0.9262295081967213
+            },
+            "pseudo-wiki-repaired": {
+              "rows": 10,
+              "f1": 0.9122055674518201
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 21,
+              "f1": 0.9309090909090909
+            },
+            "pseudo-lotusdis-fresh": {
+              "rows": 20,
+              "f1": 0.9090909090909091
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "f1": 0.8235294117647058
+            }
+          },
+          "byCategory": {
+            "source-real": {
+              "rows": 69,
+              "f1": 0.9153024911032028
+            }
+          }
+        },
+        "T67": {
+          "rows": 86,
+          "micro": 0.9314586994727593,
+          "macro": 0.9240704660623905,
+          "objective": 0.9277645827675749,
+          "exact": 62,
+          "bySource": {
+            "longloan": {
+              "rows": 15,
+              "f1": 0.8733624454148472
+            },
+            "compound": {
+              "rows": 11,
+              "f1": 0.8933333333333333
+            },
+            "mixed": {
+              "rows": 21,
+              "f1": 0.9666666666666667
+            },
+            "punctuation": {
+              "rows": 25,
+              "f1": 0.9508196721311475
+            },
+            "terse": {
+              "rows": 14,
+              "f1": 0.9361702127659575
+            }
+          },
+          "byCategory": {
+            "productive_orthographic_control": {
+              "rows": 10,
+              "f1": 0.8717948717948718
+            },
+            "compound": {
+              "rows": 11,
+              "f1": 0.8933333333333333
+            },
+            "mixed_route": {
+              "rows": 4,
+              "f1": 1
+            },
+            "punctuation": {
+              "rows": 25,
+              "f1": 0.9508196721311475
+            },
+            "mixed_punct": {
+              "rows": 6,
+              "f1": 0.9318181818181818
+            },
+            "terse": {
+              "rows": 14,
+              "f1": 0.9361702127659575
+            },
+            "long_transliteration": {
+              "rows": 3,
+              "f1": 0.9302325581395349
+            },
+            "mixed_plain": {
+              "rows": 2,
+              "f1": 1
+            },
+            "mixed_product": {
+              "rows": 2,
+              "f1": 1
+            },
+            "mixed_number": {
+              "rows": 4,
+              "f1": 1
+            },
+            "indic_technical_lexeme": {
+              "rows": 1,
+              "f1": 0.8235294117647058
+            },
+            "mixed_document": {
+              "rows": 3,
+              "f1": 0.9142857142857143
+            },
+            "long_technical_transliteration": {
+              "rows": 1,
+              "f1": 0.7692307692307693
+            }
+          }
+        },
+        "T71": {
+          "rows": 116,
+          "micro": 0.8545454545454545,
+          "macro": 0.8578298420901694,
+          "objective": 0.8561876483178119,
+          "exact": 54,
+          "bySource": {
+            "indic": {
+              "rows": 25,
+              "f1": 0.8404907975460123
+            },
+            "names": {
+              "rows": 29,
+              "f1": 0.7780979827089337
+            },
+            "punctuation": {
+              "rows": 17,
+              "f1": 0.9132075471698113
+            },
+            "conversation": {
+              "rows": 22,
+              "f1": 0.9262536873156342
+            },
+            "compound": {
+              "rows": 23,
+              "f1": 0.8310991957104558
+            }
+          },
+          "byCategory": {
+            "indic_formal_orthography": {
+              "rows": 25,
+              "f1": 0.8404907975460123
+            },
+            "long_names_place": {
+              "rows": 10,
+              "f1": 0.7441860465116279
+            },
+            "long_names_foreign": {
+              "rows": 8,
+              "f1": 0.8723404255319149
+            },
+            "long_names_technical": {
+              "rows": 4,
+              "f1": 0.8
+            },
+            "long_names_org": {
+              "rows": 1,
+              "f1": 1
+            },
+            "long_names_thai": {
+              "rows": 6,
+              "f1": 0.6567164179104478
+            },
+            "date": {
+              "rows": 1,
+              "f1": 0.8
+            },
+            "dotted_abbreviation": {
+              "rows": 6,
+              "f1": 0.9696969696969697
+            },
+            "repetition_punctuation": {
+              "rows": 2,
+              "f1": 1
+            },
+            "sentence_period": {
+              "rows": 2,
+              "f1": 0.8888888888888888
+            },
+            "colloquial_punctuation": {
+              "rows": 3,
+              "f1": 0.926829268292683
+            },
+            "decimal": {
+              "rows": 1,
+              "f1": 0.8571428571428571
+            },
+            "mixed_identifier": {
+              "rows": 2,
+              "f1": 0.7647058823529411
+            },
+            "compound": {
+              "rows": 10,
+              "f1": 0.9295774647887324
+            },
+            "mixed": {
+              "rows": 6,
+              "f1": 0.9387755102040817
+            },
+            "function": {
+              "rows": 5,
+              "f1": 0.926829268292683
+            },
+            "name": {
+              "rows": 1,
+              "f1": 0.8235294117647058
+            },
+            "compound-context": {
+              "rows": 23,
+              "f1": 0.8310991957104558
+            }
+          }
+        },
+        "T84": {
+          "rows": 31,
+          "micro": 0.9101123595505618,
+          "macro": 0.9090073191364154,
+          "objective": 0.9095598393434886,
+          "exact": 16,
+          "bySource": {
+            "everyday": {
+              "rows": 12,
+              "f1": 0.8888888888888888
+            },
+            "compound": {
+              "rows": 12,
+              "f1": 0.9433962264150944
+            },
+            "formal": {
+              "rows": 7,
+              "f1": 0.8947368421052632
+            }
+          },
+          "byCategory": {
+            "daily": {
+              "rows": 1,
+              "f1": 0.8888888888888888
+            },
+            "work": {
+              "rows": 4,
+              "f1": 0.928
+            },
+            "function": {
+              "rows": 5,
+              "f1": 0.9793103448275862
+            },
+            "orthography": {
+              "rows": 2,
+              "f1": 0.75
+            },
+            "khmer_influenced": {
+              "rows": 2,
+              "f1": 0.896551724137931
+            },
+            "fictional_names": {
+              "rows": 1,
+              "f1": 1
+            },
+            "tech": {
+              "rows": 3,
+              "f1": 0.9508196721311475
+            },
+            "medical": {
+              "rows": 1,
+              "f1": 0.8
+            },
+            "pali_sanskrit": {
+              "rows": 2,
+              "f1": 0.9142857142857143
+            },
+            "academic": {
+              "rows": 1,
+              "f1": 0.8235294117647058
+            },
+            "shopping": {
+              "rows": 2,
+              "f1": 0.9333333333333333
+            },
+            "commerce": {
+              "rows": 1,
+              "f1": 0.5714285714285714
+            },
+            "compound": {
+              "rows": 4,
+              "f1": 0.961038961038961
+            },
+            "context": {
+              "rows": 1,
+              "f1": 0.8421052631578947
+            },
+            "delivery": {
+              "rows": 1,
+              "f1": 0.6666666666666666
+            }
+          }
+        },
+        "T92": {
+          "rows": 84,
+          "micro": 0.8999037536092397,
+          "macro": 0.9017755357955487,
+          "objective": 0.9008396447023942,
+          "exact": 36,
+          "bySource": {
+            "names": {
+              "rows": 19,
+              "f1": 0.8448275862068966
+            },
+            "compound": {
+              "rows": 13,
+              "f1": 0.8888888888888888
+            },
+            "chat": {
+              "rows": 15,
+              "f1": 0.9788732394366197
+            },
+            "orthography": {
+              "rows": 16,
+              "f1": 0.9025069637883009
+            },
+            "long": {
+              "rows": 7,
+              "f1": 0.927536231884058
+            },
+            "mixed": {
+              "rows": 14,
+              "f1": 0.868020304568528
+            }
+          },
+          "byCategory": {
+            "place-thai": {
+              "rows": 9,
+              "f1": 0.9019607843137255
+            },
+            "predicate_object": {
+              "rows": 5,
+              "f1": 0.9454545454545454
+            },
+            "colloquial-chat": {
+              "rows": 15,
+              "f1": 0.9788732394366197
+            },
+            "orthography-native_short": {
+              "rows": 5,
+              "f1": 0.953125
+            },
+            "long-prose": {
+              "rows": 7,
+              "f1": 0.927536231884058
+            },
+            "orthography-khmerlike_cluster": {
+              "rows": 3,
+              "f1": 0.8985507246376812
+            },
+            "idiom": {
+              "rows": 3,
+              "f1": 0.8387096774193549
+            },
+            "mixed_thai_structured": {
+              "rows": 14,
+              "f1": 0.868020304568528
+            },
+            "person-thai": {
+              "rows": 4,
+              "f1": 0.725
+            },
+            "foreign-place": {
+              "rows": 3,
+              "f1": 0.9473684210526315
+            },
+            "foreign-person": {
+              "rows": 3,
+              "f1": 0.7586206896551724
+            },
+            "orthography-indic_style": {
+              "rows": 6,
+              "f1": 0.8225806451612904
+            },
+            "lexicalized": {
+              "rows": 5,
+              "f1": 0.8598130841121495
+            },
+            "orthography-leading_cluster": {
+              "rows": 2,
+              "f1": 1
+            }
+          }
+        },
+        "T99": {
+          "rows": 44,
+          "micro": 0.8574040219378428,
+          "macro": 0.8558542842175206,
+          "objective": 0.8566291530776817,
+          "exact": 12,
+          "bySource": {
+            "technical": {
+              "rows": 12,
+              "f1": 0.7808219178082192
+            },
+            "formal": {
+              "rows": 11,
+              "f1": 0.8769230769230769
+            },
+            "loans": {
+              "rows": 9,
+              "f1": 0.8421052631578947
+            },
+            "admin": {
+              "rows": 12,
+              "f1": 0.9235668789808917
+            }
+          },
+          "byCategory": {
+            "technical": {
+              "rows": 12,
+              "f1": 0.7808219178082192
+            },
+            "education": {
+              "rows": 4,
+              "f1": 0.865979381443299
+            },
+            "science": {
+              "rows": 3,
+              "f1": 0.8695652173913043
+            },
+            "formal": {
+              "rows": 3,
+              "f1": 0.8571428571428571
+            },
+            "art_loan": {
+              "rows": 2,
+              "f1": 0.8636363636363636
+            },
+            "legal_formal": {
+              "rows": 3,
+              "f1": 0.918918918918919
+            },
+            "culture": {
+              "rows": 1,
+              "f1": 1
+            },
+            "administrative": {
+              "rows": 7,
+              "f1": 0.9042553191489362
+            },
+            "food_loan": {
+              "rows": 3,
+              "f1": 0.8860759493670886
+            },
+            "science_loan": {
+              "rows": 1,
+              "f1": 0.6470588235294118
+            },
+            "organizational": {
+              "rows": 2,
+              "f1": 1
+            },
+            "geographic_loan": {
+              "rows": 2,
+              "f1": 0.875
+            },
+            "medical_loan": {
+              "rows": 1,
+              "f1": 0.8695652173913043
+            }
+          }
+        }
+      },
+      "fresh": 0.9131057339501896,
+      "objective": 0.902752591946374,
+      "rawBytes": 1078041,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "a69cc4048468ec07749535de06bb2cc1b64777dc7a6c85b80a8e47c5e22bda0f",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "eb6c25f197d2198513c97331c1951f65b636cb1a7a22d41439e78b768e399e3f",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "989f4a872ba062d1e6d367108801a97cd52d309cf97af09ab80e81dbe48ce1e8"
+      }
+    },
+    {
+      "id": "rarity-b18-ep4-float",
+      "threshold": -0.3,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8880143112701252,
+          "macro": 0.878821174242864,
+          "objective": 0.8834177427564947,
+          "exact": 98,
+          "bySource": {
+            "talpco-weakword": {
+              "rows": 59,
+              "f1": 0.9298642533936652
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "f1": 0.7686274509803922
+            },
+            "tatoeba": {
+              "rows": 48,
+              "f1": 0.926829268292683
+            },
+            "wiki": {
+              "rows": 35,
+              "f1": 0.8899637243047158
+            }
+          },
+          "byCategory": {
+            "talpco-weakword": {
+              "rows": 59,
+              "f1": 0.9298642533936652
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "f1": 0.7686274509803922
+            },
+            "tatoeba": {
+              "rows": 48,
+              "f1": 0.926829268292683
+            },
+            "wiki": {
+              "rows": 35,
+              "f1": 0.8899637243047158
+            }
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8931506849315068,
+          "macro": 0.8991758974994318,
+          "objective": 0.8961632912154693,
+          "exact": 28,
+          "bySource": {
+            "indic-royal": {
+              "rows": 8,
+              "f1": 0.9058823529411765
+            },
+            "context-grammar": {
+              "rows": 13,
+              "f1": 0.9
+            },
+            "loan-names": {
+              "rows": 9,
+              "f1": 0.8609271523178808
+            },
+            "everyday-domains": {
+              "rows": 9,
+              "f1": 0.8878504672897196
+            },
+            "compounds": {
+              "rows": 11,
+              "f1": 0.8733624454148472
+            },
+            "root-crossed": {
+              "rows": 5,
+              "f1": 0.967032967032967
+            }
+          },
+          "byCategory": {
+            "orthography": {
+              "rows": 2,
+              "f1": 0.8333333333333334
+            },
+            "agentive role": {
+              "rows": 4,
+              "f1": 0.9135802469135802
+            },
+            "loan-names": {
+              "rows": 9,
+              "f1": 0.8609271523178808
+            },
+            "everyday-domain": {
+              "rows": 9,
+              "f1": 0.8878504672897196
+            },
+            "indic": {
+              "rows": 6,
+              "f1": 0.9253731343283582
+            },
+            "compound-context": {
+              "rows": 11,
+              "f1": 0.8733624454148472
+            },
+            "grammatical function": {
+              "rows": 5,
+              "f1": 0.898876404494382
+            },
+            "crossed-criterion": {
+              "rows": 5,
+              "f1": 0.967032967032967
+            },
+            "context-dependent composition": {
+              "rows": 3,
+              "f1": 0.8979591836734694
+            },
+            "nominalization": {
+              "rows": 1,
+              "f1": 0.8571428571428571
+            }
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9555555555555556,
+          "macro": 0.9708155876589152,
+          "objective": 0.9631855716072354,
+          "exact": 29,
+          "bySource": {
+            "english": {
+              "rows": 21,
+              "f1": 0.9423076923076923
+            },
+            "numbers": {
+              "rows": 7,
+              "f1": 0.963855421686747
+            },
+            "mixed-work": {
+              "rows": 7,
+              "f1": 0.9770992366412213
+            },
+            "root": {
+              "rows": 1,
+              "f1": 1
+            }
+          },
+          "byCategory": {
+            "url": {
+              "rows": 2,
+              "f1": 0.8695652173913043
+            },
+            "name": {
+              "rows": 4,
+              "f1": 1
+            },
+            "id": {
+              "rows": 2,
+              "f1": 1
+            },
+            "switch": {
+              "rows": 5,
+              "f1": 0.961038961038961
+            },
+            "range": {
+              "rows": 2,
+              "f1": 0.896551724137931
+            },
+            "email": {
+              "rows": 4,
+              "f1": 0.9387755102040817
+            },
+            "mixed-work": {
+              "rows": 7,
+              "f1": 0.9770992366412213
+            },
+            "identifier": {
+              "rows": 3,
+              "f1": 1
+            },
+            "root-mixed": {
+              "rows": 1,
+              "f1": 1
+            },
+            "quantity": {
+              "rows": 1,
+              "f1": 1
+            },
+            "price": {
+              "rows": 2,
+              "f1": 1
+            },
+            "apostrophe": {
+              "rows": 1,
+              "f1": 0.8
+            },
+            "hyphen": {
+              "rows": 2,
+              "f1": 0.7692307692307693
+            }
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9647058823529412,
+          "macro": 0.9581752252582229,
+          "objective": 0.961440553805582,
+          "exact": 19,
+          "bySource": {
+            "pseudo-lotusdis-fresh": {
+              "rows": 4,
+              "f1": 1
+            },
+            "pseudo-massive-fresh": {
+              "rows": 10,
+              "f1": 0.958904109589041
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "f1": 0.9090909090909091
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 7,
+              "f1": 0.9647058823529412
+            }
+          },
+          "byCategory": {
+            "source-real": {
+              "rows": 23,
+              "f1": 0.9647058823529412
+            }
+          }
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9583333333333334,
+          "macro": 0.9583333333333334,
+          "objective": 0.9583333333333334,
+          "exact": 9,
+          "bySource": {
+            "root": {
+              "rows": 11,
+              "f1": 0.9583333333333334
+            }
+          },
+          "byCategory": {
+            "numeric-contrast": {
+              "rows": 11,
+              "f1": 0.9583333333333334
+            }
+          }
+        },
+        "T63": {
+          "rows": 69,
+          "micro": 0.9161931818181818,
+          "macro": 0.9037690091579327,
+          "objective": 0.9099810954880572,
+          "exact": 40,
+          "bySource": {
+            "pseudo-massive-fresh": {
+              "rows": 16,
+              "f1": 0.9508196721311475
+            },
+            "pseudo-wiki-repaired": {
+              "rows": 10,
+              "f1": 0.905982905982906
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 21,
+              "f1": 0.9416058394160584
+            },
+            "pseudo-lotusdis-fresh": {
+              "rows": 20,
+              "f1": 0.8969072164948454
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "f1": 0.8235294117647058
+            }
+          },
+          "byCategory": {
+            "source-real": {
+              "rows": 69,
+              "f1": 0.9161931818181818
+            }
+          }
+        },
+        "T67": {
+          "rows": 86,
+          "micro": 0.9278169014084507,
+          "macro": 0.9232194989860814,
+          "objective": 0.925518200197266,
+          "exact": 61,
+          "bySource": {
+            "longloan": {
+              "rows": 15,
+              "f1": 0.868421052631579
+            },
+            "compound": {
+              "rows": 11,
+              "f1": 0.8741721854304636
+            },
+            "mixed": {
+              "rows": 21,
+              "f1": 0.9750692520775623
+            },
+            "punctuation": {
+              "rows": 25,
+              "f1": 0.9306930693069307
+            },
+            "terse": {
+              "rows": 14,
+              "f1": 0.967741935483871
+            }
+          },
+          "byCategory": {
+            "productive_orthographic_control": {
+              "rows": 10,
+              "f1": 0.8717948717948718
+            },
+            "compound": {
+              "rows": 11,
+              "f1": 0.8741721854304636
+            },
+            "mixed_route": {
+              "rows": 4,
+              "f1": 1
+            },
+            "punctuation": {
+              "rows": 25,
+              "f1": 0.9306930693069307
+            },
+            "mixed_punct": {
+              "rows": 6,
+              "f1": 0.9662921348314607
+            },
+            "terse": {
+              "rows": 14,
+              "f1": 0.967741935483871
+            },
+            "long_transliteration": {
+              "rows": 3,
+              "f1": 0.9302325581395349
+            },
+            "mixed_plain": {
+              "rows": 2,
+              "f1": 1
+            },
+            "mixed_product": {
+              "rows": 2,
+              "f1": 1
+            },
+            "mixed_number": {
+              "rows": 4,
+              "f1": 1
+            },
+            "indic_technical_lexeme": {
+              "rows": 1,
+              "f1": 0.75
+            },
+            "mixed_document": {
+              "rows": 3,
+              "f1": 0.9142857142857143
+            },
+            "long_technical_transliteration": {
+              "rows": 1,
+              "f1": 0.7692307692307693
+            }
+          }
+        },
+        "T71": {
+          "rows": 116,
+          "micro": 0.8606208155812538,
+          "macro": 0.8653567175740502,
+          "objective": 0.862988766577652,
+          "exact": 58,
+          "bySource": {
+            "indic": {
+              "rows": 25,
+              "f1": 0.845679012345679
+            },
+            "names": {
+              "rows": 29,
+              "f1": 0.782608695652174
+            },
+            "punctuation": {
+              "rows": 17,
+              "f1": 0.9473684210526315
+            },
+            "conversation": {
+              "rows": 22,
+              "f1": 0.9349112426035503
+            },
+            "compound": {
+              "rows": 23,
+              "f1": 0.8162162162162162
+            }
+          },
+          "byCategory": {
+            "indic_formal_orthography": {
+              "rows": 25,
+              "f1": 0.845679012345679
+            },
+            "long_names_place": {
+              "rows": 10,
+              "f1": 0.765625
+            },
+            "long_names_foreign": {
+              "rows": 8,
+              "f1": 0.8723404255319149
+            },
+            "long_names_technical": {
+              "rows": 4,
+              "f1": 0.8
+            },
+            "long_names_org": {
+              "rows": 1,
+              "f1": 1
+            },
+            "long_names_thai": {
+              "rows": 6,
+              "f1": 0.6363636363636364
+            },
+            "date": {
+              "rows": 1,
+              "f1": 1
+            },
+            "dotted_abbreviation": {
+              "rows": 6,
+              "f1": 0.9696969696969697
+            },
+            "repetition_punctuation": {
+              "rows": 2,
+              "f1": 1
+            },
+            "sentence_period": {
+              "rows": 2,
+              "f1": 0.8888888888888888
+            },
+            "colloquial_punctuation": {
+              "rows": 3,
+              "f1": 1
+            },
+            "decimal": {
+              "rows": 1,
+              "f1": 1
+            },
+            "mixed_identifier": {
+              "rows": 2,
+              "f1": 0.7647058823529411
+            },
+            "compound": {
+              "rows": 10,
+              "f1": 0.9295774647887324
+            },
+            "mixed": {
+              "rows": 6,
+              "f1": 0.9387755102040817
+            },
+            "function": {
+              "rows": 5,
+              "f1": 0.9629629629629629
+            },
+            "name": {
+              "rows": 1,
+              "f1": 0.8235294117647058
+            },
+            "compound-context": {
+              "rows": 23,
+              "f1": 0.8162162162162162
+            }
+          }
+        },
+        "T84": {
+          "rows": 31,
+          "micro": 0.9202797202797203,
+          "macro": 0.9229473057807236,
+          "objective": 0.9216135130302219,
+          "exact": 18,
+          "bySource": {
+            "everyday": {
+              "rows": 12,
+              "f1": 0.8922155688622755
+            },
+            "compound": {
+              "rows": 12,
+              "f1": 0.9548872180451128
+            },
+            "formal": {
+              "rows": 7,
+              "f1": 0.9217391304347826
+            }
+          },
+          "byCategory": {
+            "daily": {
+              "rows": 1,
+              "f1": 0.90625
+            },
+            "work": {
+              "rows": 4,
+              "f1": 0.928
+            },
+            "function": {
+              "rows": 5,
+              "f1": 0.9793103448275862
+            },
+            "orthography": {
+              "rows": 2,
+              "f1": 0.75
+            },
+            "khmer_influenced": {
+              "rows": 2,
+              "f1": 1
+            },
+            "fictional_names": {
+              "rows": 1,
+              "f1": 1
+            },
+            "tech": {
+              "rows": 3,
+              "f1": 0.9508196721311475
+            },
+            "medical": {
+              "rows": 1,
+              "f1": 0.8
+            },
+            "pali_sanskrit": {
+              "rows": 2,
+              "f1": 0.9142857142857143
+            },
+            "academic": {
+              "rows": 1,
+              "f1": 0.8235294117647058
+            },
+            "shopping": {
+              "rows": 2,
+              "f1": 0.9333333333333333
+            },
+            "commerce": {
+              "rows": 1,
+              "f1": 0.5714285714285714
+            },
+            "compound": {
+              "rows": 4,
+              "f1": 0.961038961038961
+            },
+            "context": {
+              "rows": 1,
+              "f1": 1
+            },
+            "delivery": {
+              "rows": 1,
+              "f1": 0.6666666666666666
+            }
+          }
+        },
+        "T92": {
+          "rows": 84,
+          "micro": 0.9022628791526239,
+          "macro": 0.9041118980126499,
+          "objective": 0.9031873885826369,
+          "exact": 37,
+          "bySource": {
+            "names": {
+              "rows": 19,
+              "f1": 0.8448275862068966
+            },
+            "compound": {
+              "rows": 13,
+              "f1": 0.8825622775800712
+            },
+            "chat": {
+              "rows": 15,
+              "f1": 0.9893992932862191
+            },
+            "orthography": {
+              "rows": 16,
+              "f1": 0.9050279329608939
+            },
+            "long": {
+              "rows": 7,
+              "f1": 0.927536231884058
+            },
+            "mixed": {
+              "rows": 14,
+              "f1": 0.8753180661577609
+            }
+          },
+          "byCategory": {
+            "place-thai": {
+              "rows": 9,
+              "f1": 0.8831168831168831
+            },
+            "predicate_object": {
+              "rows": 5,
+              "f1": 0.918918918918919
+            },
+            "colloquial-chat": {
+              "rows": 15,
+              "f1": 0.9893992932862191
+            },
+            "orthography-native_short": {
+              "rows": 5,
+              "f1": 0.953125
+            },
+            "long-prose": {
+              "rows": 7,
+              "f1": 0.927536231884058
+            },
+            "orthography-khmerlike_cluster": {
+              "rows": 3,
+              "f1": 0.9117647058823529
+            },
+            "idiom": {
+              "rows": 3,
+              "f1": 0.8571428571428571
+            },
+            "mixed_thai_structured": {
+              "rows": 14,
+              "f1": 0.8753180661577609
+            },
+            "person-thai": {
+              "rows": 4,
+              "f1": 0.725
+            },
+            "foreign-place": {
+              "rows": 3,
+              "f1": 1
+            },
+            "foreign-person": {
+              "rows": 3,
+              "f1": 0.7586206896551724
+            },
+            "orthography-indic_style": {
+              "rows": 6,
+              "f1": 0.8225806451612904
+            },
+            "lexicalized": {
+              "rows": 5,
+              "f1": 0.8598130841121495
+            },
+            "orthography-leading_cluster": {
+              "rows": 2,
+              "f1": 1
+            }
+          }
+        },
+        "T99": {
+          "rows": 44,
+          "micro": 0.8453796889295517,
+          "macro": 0.8445496316390936,
+          "objective": 0.8449646602843226,
+          "exact": 10,
+          "bySource": {
+            "technical": {
+              "rows": 12,
+              "f1": 0.7903780068728522
+            },
+            "formal": {
+              "rows": 11,
+              "f1": 0.8778625954198473
+            },
+            "loans": {
+              "rows": 9,
+              "f1": 0.8260869565217391
+            },
+            "admin": {
+              "rows": 12,
+              "f1": 0.8838709677419355
+            }
+          },
+          "byCategory": {
+            "technical": {
+              "rows": 12,
+              "f1": 0.7903780068728522
+            },
+            "education": {
+              "rows": 4,
+              "f1": 0.8367346938775511
+            },
+            "science": {
+              "rows": 3,
+              "f1": 0.8695652173913043
+            },
+            "formal": {
+              "rows": 3,
+              "f1": 0.9014084507042254
+            },
+            "art_loan": {
+              "rows": 2,
+              "f1": 0.8636363636363636
+            },
+            "legal_formal": {
+              "rows": 3,
+              "f1": 0.7887323943661971
+            },
+            "culture": {
+              "rows": 1,
+              "f1": 1
+            },
+            "administrative": {
+              "rows": 7,
+              "f1": 0.8877005347593583
+            },
+            "food_loan": {
+              "rows": 3,
+              "f1": 0.85
+            },
+            "science_loan": {
+              "rows": 1,
+              "f1": 0.6285714285714286
+            },
+            "organizational": {
+              "rows": 2,
+              "f1": 1
+            },
+            "geographic_loan": {
+              "rows": 2,
+              "f1": 0.875
+            },
+            "medical_loan": {
+              "rows": 1,
+              "f1": 0.8695652173913043
+            }
+          }
+        }
+      },
+      "fresh": 0.9147376374121776,
+      "objective": 0.8990776900843361,
+      "rawBytes": 1078040
+    },
+    {
+      "id": "rarity-b18-ep8-float",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8842180263626648,
+          "macro": 0.8759848182585667,
+          "objective": 0.8801014223106157,
+          "exact": 96,
+          "bySource": {
+            "talpco-weakword": {
+              "rows": 59,
+              "f1": 0.9301801801801802
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "f1": 0.7719298245614035
+            },
+            "tatoeba": {
+              "rows": 48,
+              "f1": 0.926829268292683
+            },
+            "wiki": {
+              "rows": 35,
+              "f1": 0.875
+            }
+          },
+          "byCategory": {
+            "talpco-weakword": {
+              "rows": 59,
+              "f1": 0.9301801801801802
+            },
+            "syntheticNER": {
+              "rows": 23,
+              "f1": 0.7719298245614035
+            },
+            "tatoeba": {
+              "rows": 48,
+              "f1": 0.926829268292683
+            },
+            "wiki": {
+              "rows": 35,
+              "f1": 0.875
+            }
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8998178506375227,
+          "macro": 0.9066762308742483,
+          "objective": 0.9032470407558855,
+          "exact": 28,
+          "bySource": {
+            "indic-royal": {
+              "rows": 8,
+              "f1": 0.9302325581395349
+            },
+            "context-grammar": {
+              "rows": 13,
+              "f1": 0.9
+            },
+            "loan-names": {
+              "rows": 9,
+              "f1": 0.881578947368421
+            },
+            "everyday-domains": {
+              "rows": 9,
+              "f1": 0.8878504672897196
+            },
+            "compounds": {
+              "rows": 11,
+              "f1": 0.8733624454148472
+            },
+            "root-crossed": {
+              "rows": 5,
+              "f1": 0.967032967032967
+            }
+          },
+          "byCategory": {
+            "orthography": {
+              "rows": 2,
+              "f1": 0.918918918918919
+            },
+            "agentive role": {
+              "rows": 4,
+              "f1": 0.9135802469135802
+            },
+            "loan-names": {
+              "rows": 9,
+              "f1": 0.881578947368421
+            },
+            "everyday-domain": {
+              "rows": 9,
+              "f1": 0.8878504672897196
+            },
+            "indic": {
+              "rows": 6,
+              "f1": 0.9333333333333333
+            },
+            "compound-context": {
+              "rows": 11,
+              "f1": 0.8733624454148472
+            },
+            "grammatical function": {
+              "rows": 5,
+              "f1": 0.898876404494382
+            },
+            "crossed-criterion": {
+              "rows": 5,
+              "f1": 0.967032967032967
+            },
+            "context-dependent composition": {
+              "rows": 3,
+              "f1": 0.8979591836734694
+            },
+            "nominalization": {
+              "rows": 1,
+              "f1": 0.8571428571428571
+            }
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9611829944547134,
+          "macro": 0.9732578339110656,
+          "objective": 0.9672204141828895,
+          "exact": 30,
+          "bySource": {
+            "english": {
+              "rows": 21,
+              "f1": 0.952076677316294
+            },
+            "numbers": {
+              "rows": 7,
+              "f1": 0.963855421686747
+            },
+            "mixed-work": {
+              "rows": 7,
+              "f1": 0.9770992366412213
+            },
+            "root": {
+              "rows": 1,
+              "f1": 1
+            }
+          },
+          "byCategory": {
+            "url": {
+              "rows": 2,
+              "f1": 1
+            },
+            "name": {
+              "rows": 4,
+              "f1": 1
+            },
+            "id": {
+              "rows": 2,
+              "f1": 1
+            },
+            "switch": {
+              "rows": 5,
+              "f1": 0.961038961038961
+            },
+            "range": {
+              "rows": 2,
+              "f1": 0.896551724137931
+            },
+            "email": {
+              "rows": 4,
+              "f1": 0.9387755102040817
+            },
+            "mixed-work": {
+              "rows": 7,
+              "f1": 0.9770992366412213
+            },
+            "identifier": {
+              "rows": 3,
+              "f1": 1
+            },
+            "root-mixed": {
+              "rows": 1,
+              "f1": 1
+            },
+            "quantity": {
+              "rows": 1,
+              "f1": 1
+            },
+            "price": {
+              "rows": 2,
+              "f1": 1
+            },
+            "apostrophe": {
+              "rows": 1,
+              "f1": 0.8
+            },
+            "hyphen": {
+              "rows": 2,
+              "f1": 0.7692307692307693
+            }
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9647058823529412,
+          "macro": 0.9581752252582229,
+          "objective": 0.961440553805582,
+          "exact": 19,
+          "bySource": {
+            "pseudo-lotusdis-fresh": {
+              "rows": 4,
+              "f1": 1
+            },
+            "pseudo-massive-fresh": {
+              "rows": 10,
+              "f1": 0.958904109589041
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "f1": 0.9090909090909091
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 7,
+              "f1": 0.9647058823529412
+            }
+          },
+          "byCategory": {
+            "source-real": {
+              "rows": 23,
+              "f1": 0.9647058823529412
+            }
+          }
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9583333333333334,
+          "macro": 0.9583333333333334,
+          "objective": 0.9583333333333334,
+          "exact": 9,
+          "bySource": {
+            "root": {
+              "rows": 11,
+              "f1": 0.9583333333333334
+            }
+          },
+          "byCategory": {
+            "numeric-contrast": {
+              "rows": 11,
+              "f1": 0.9583333333333334
+            }
+          }
+        },
+        "T63": {
+          "rows": 69,
+          "micro": 0.9074204946996467,
+          "macro": 0.8952390432623825,
+          "objective": 0.9013297689810146,
+          "exact": 40,
+          "bySource": {
+            "pseudo-massive-fresh": {
+              "rows": 16,
+              "f1": 0.926829268292683
+            },
+            "pseudo-wiki-repaired": {
+              "rows": 10,
+              "f1": 0.8997867803837953
+            },
+            "pseudo-tatoeba-fresh": {
+              "rows": 21,
+              "f1": 0.9309090909090909
+            },
+            "pseudo-lotusdis-fresh": {
+              "rows": 20,
+              "f1": 0.8951406649616368
+            },
+            "pseudo-oasst2-fresh": {
+              "rows": 2,
+              "f1": 0.8235294117647058
+            }
+          },
+          "byCategory": {
+            "source-real": {
+              "rows": 69,
+              "f1": 0.9074204946996467
+            }
+          }
+        },
+        "T67": {
+          "rows": 86,
+          "micro": 0.9327510917030568,
+          "macro": 0.9257152805476826,
+          "objective": 0.9292331861253698,
+          "exact": 62,
+          "bySource": {
+            "longloan": {
+              "rows": 15,
+              "f1": 0.9004329004329005
+            },
+            "compound": {
+              "rows": 11,
+              "f1": 0.8441558441558441
+            },
+            "mixed": {
+              "rows": 21,
+              "f1": 0.9750692520775623
+            },
+            "punctuation": {
+              "rows": 25,
+              "f1": 0.9411764705882353
+            },
+            "terse": {
+              "rows": 14,
+              "f1": 0.967741935483871
+            }
+          },
+          "byCategory": {
+            "productive_orthographic_control": {
+              "rows": 10,
+              "f1": 0.89171974522293
+            },
+            "compound": {
+              "rows": 11,
+              "f1": 0.8441558441558441
+            },
+            "mixed_route": {
+              "rows": 4,
+              "f1": 1
+            },
+            "punctuation": {
+              "rows": 25,
+              "f1": 0.9411764705882353
+            },
+            "mixed_punct": {
+              "rows": 6,
+              "f1": 0.9662921348314607
+            },
+            "terse": {
+              "rows": 14,
+              "f1": 0.967741935483871
+            },
+            "long_transliteration": {
+              "rows": 3,
+              "f1": 0.9302325581395349
+            },
+            "mixed_plain": {
+              "rows": 2,
+              "f1": 1
+            },
+            "mixed_product": {
+              "rows": 2,
+              "f1": 1
+            },
+            "mixed_number": {
+              "rows": 4,
+              "f1": 1
+            },
+            "indic_technical_lexeme": {
+              "rows": 1,
+              "f1": 0.8235294117647058
+            },
+            "mixed_document": {
+              "rows": 3,
+              "f1": 0.9142857142857143
+            },
+            "long_technical_transliteration": {
+              "rows": 1,
+              "f1": 1
+            }
+          }
+        },
+        "T71": {
+          "rows": 116,
+          "micro": 0.8604229607250755,
+          "macro": 0.8654700118712005,
+          "objective": 0.862946486298138,
+          "exact": 57,
+          "bySource": {
+            "indic": {
+              "rows": 25,
+              "f1": 0.8475609756097561
+            },
+            "names": {
+              "rows": 29,
+              "f1": 0.7749287749287749
+            },
+            "punctuation": {
+              "rows": 17,
+              "f1": 0.9473684210526315
+            },
+            "conversation": {
+              "rows": 22,
+              "f1": 0.9349112426035503
+            },
+            "compound": {
+              "rows": 23,
+              "f1": 0.8225806451612904
+            }
+          },
+          "byCategory": {
+            "indic_formal_orthography": {
+              "rows": 25,
+              "f1": 0.8475609756097561
+            },
+            "long_names_place": {
+              "rows": 10,
+              "f1": 0.7480916030534351
+            },
+            "long_names_foreign": {
+              "rows": 8,
+              "f1": 0.865979381443299
+            },
+            "long_names_technical": {
+              "rows": 4,
+              "f1": 0.8
+            },
+            "long_names_org": {
+              "rows": 1,
+              "f1": 1
+            },
+            "long_names_thai": {
+              "rows": 6,
+              "f1": 0.6363636363636364
+            },
+            "date": {
+              "rows": 1,
+              "f1": 1
+            },
+            "dotted_abbreviation": {
+              "rows": 6,
+              "f1": 0.9696969696969697
+            },
+            "repetition_punctuation": {
+              "rows": 2,
+              "f1": 1
+            },
+            "sentence_period": {
+              "rows": 2,
+              "f1": 0.8888888888888888
+            },
+            "colloquial_punctuation": {
+              "rows": 3,
+              "f1": 1
+            },
+            "decimal": {
+              "rows": 1,
+              "f1": 1
+            },
+            "mixed_identifier": {
+              "rows": 2,
+              "f1": 0.7647058823529411
+            },
+            "compound": {
+              "rows": 10,
+              "f1": 0.9295774647887324
+            },
+            "mixed": {
+              "rows": 6,
+              "f1": 0.9387755102040817
+            },
+            "function": {
+              "rows": 5,
+              "f1": 0.9629629629629629
+            },
+            "name": {
+              "rows": 1,
+              "f1": 0.8235294117647058
+            },
+            "compound-context": {
+              "rows": 23,
+              "f1": 0.8225806451612904
+            }
+          }
+        },
+        "T84": {
+          "rows": 31,
+          "micro": 0.924791086350975,
+          "macro": 0.9261518494484101,
+          "objective": 0.9254714678996925,
+          "exact": 18,
+          "bySource": {
+            "everyday": {
+              "rows": 12,
+              "f1": 0.9014925373134328
+            },
+            "compound": {
+              "rows": 12,
+              "f1": 0.9552238805970149
+            },
+            "formal": {
+              "rows": 7,
+              "f1": 0.9217391304347826
+            }
+          },
+          "byCategory": {
+            "daily": {
+              "rows": 1,
+              "f1": 0.90625
+            },
+            "work": {
+              "rows": 4,
+              "f1": 0.928
+            },
+            "function": {
+              "rows": 5,
+              "f1": 1
+            },
+            "orthography": {
+              "rows": 2,
+              "f1": 0.75
+            },
+            "khmer_influenced": {
+              "rows": 2,
+              "f1": 1
+            },
+            "fictional_names": {
+              "rows": 1,
+              "f1": 1
+            },
+            "tech": {
+              "rows": 3,
+              "f1": 0.9508196721311475
+            },
+            "medical": {
+              "rows": 1,
+              "f1": 0.8
+            },
+            "pali_sanskrit": {
+              "rows": 2,
+              "f1": 0.9142857142857143
+            },
+            "academic": {
+              "rows": 1,
+              "f1": 0.8235294117647058
+            },
+            "shopping": {
+              "rows": 2,
+              "f1": 0.9333333333333333
+            },
+            "commerce": {
+              "rows": 1,
+              "f1": 0.7272727272727273
+            },
+            "compound": {
+              "rows": 4,
+              "f1": 0.9230769230769231
+            },
+            "context": {
+              "rows": 1,
+              "f1": 1
+            },
+            "delivery": {
+              "rows": 1,
+              "f1": 0.6666666666666666
+            }
+          }
+        },
+        "T92": {
+          "rows": 84,
+          "micro": 0.9046478198370868,
+          "macro": 0.9065460716512965,
+          "objective": 0.9055969457441917,
+          "exact": 37,
+          "bySource": {
+            "names": {
+              "rows": 19,
+              "f1": 0.84
+            },
+            "compound": {
+              "rows": 13,
+              "f1": 0.8936170212765957
+            },
+            "chat": {
+              "rows": 15,
+              "f1": 0.9893992932862191
+            },
+            "orthography": {
+              "rows": 16,
+              "f1": 0.8980716253443526
+            },
+            "long": {
+              "rows": 7,
+              "f1": 0.9349397590361446
+            },
+            "mixed": {
+              "rows": 14,
+              "f1": 0.883248730964467
+            }
+          },
+          "byCategory": {
+            "place-thai": {
+              "rows": 9,
+              "f1": 0.8831168831168831
+            },
+            "predicate_object": {
+              "rows": 5,
+              "f1": 0.918918918918919
+            },
+            "colloquial-chat": {
+              "rows": 15,
+              "f1": 0.9893992932862191
+            },
+            "orthography-native_short": {
+              "rows": 5,
+              "f1": 0.9767441860465116
+            },
+            "long-prose": {
+              "rows": 7,
+              "f1": 0.9349397590361446
+            },
+            "orthography-khmerlike_cluster": {
+              "rows": 3,
+              "f1": 0.8285714285714286
+            },
+            "idiom": {
+              "rows": 3,
+              "f1": 0.8571428571428571
+            },
+            "mixed_thai_structured": {
+              "rows": 14,
+              "f1": 0.883248730964467
+            },
+            "person-thai": {
+              "rows": 4,
+              "f1": 0.691358024691358
+            },
+            "foreign-place": {
+              "rows": 3,
+              "f1": 1
+            },
+            "foreign-person": {
+              "rows": 3,
+              "f1": 0.7796610169491526
+            },
+            "orthography-indic_style": {
+              "rows": 6,
+              "f1": 0.8253968253968254
+            },
+            "lexicalized": {
+              "rows": 5,
+              "f1": 0.8888888888888888
+            },
+            "orthography-leading_cluster": {
+              "rows": 2,
+              "f1": 1
+            }
+          }
+        },
+        "T99": {
+          "rows": 44,
+          "micro": 0.8483754512635379,
+          "macro": 0.8477905164600036,
+          "objective": 0.8480829838617707,
+          "exact": 14,
+          "bySource": {
+            "technical": {
+              "rows": 12,
+              "f1": 0.7919463087248322
+            },
+            "formal": {
+              "rows": 11,
+              "f1": 0.8905660377358491
+            },
+            "loans": {
+              "rows": 9,
+              "f1": 0.8240343347639485
+            },
+            "admin": {
+              "rows": 12,
+              "f1": 0.8846153846153846
+            }
+          },
+          "byCategory": {
+            "technical": {
+              "rows": 12,
+              "f1": 0.7919463087248322
+            },
+            "education": {
+              "rows": 4,
+              "f1": 0.8686868686868687
+            },
+            "science": {
+              "rows": 3,
+              "f1": 0.8732394366197183
+            },
+            "formal": {
+              "rows": 3,
+              "f1": 0.9014084507042254
+            },
+            "art_loan": {
+              "rows": 2,
+              "f1": 0.8636363636363636
+            },
+            "legal_formal": {
+              "rows": 3,
+              "f1": 0.7887323943661971
+            },
+            "culture": {
+              "rows": 1,
+              "f1": 1
+            },
+            "administrative": {
+              "rows": 7,
+              "f1": 0.9197860962566845
+            },
+            "food_loan": {
+              "rows": 3,
+              "f1": 0.85
+            },
+            "science_loan": {
+              "rows": 1,
+              "f1": 0.6285714285714286
+            },
+            "organizational": {
+              "rows": 2,
+              "f1": 0.8888888888888888
+            },
+            "geographic_loan": {
+              "rows": 2,
+              "f1": 0.875
+            },
+            "medical_loan": {
+              "rows": 1,
+              "f1": 0.8461538461538461
+            }
+          }
+        }
+      },
+      "fresh": 0.9162902180987867,
+      "objective": 0.8981958202047012,
+      "rawBytes": 1078040
+    }
+  ],
+  "selected": [
+    "disagreement-b18-ep2-float",
+    "rarity-b18-ep2-float"
+  ]
+}

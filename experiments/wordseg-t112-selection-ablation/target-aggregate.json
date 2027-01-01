@@ -1,0 +1,41 @@
+{
+  "scope": "T112 matched independent Wiki arms; exact-zero 4 levels, teacher threshold absorbed. Teacher/mix student training uses own matched training features only.",
+  "arms": [
+    {
+      "bits": 18,
+      "arm": "disagreement",
+      "positions": 147417,
+      "teacherId": "disagreement-b18-ep2-float",
+      "observedCoefficients": 261621,
+      "unobservedCoefficients": 523,
+      "levels": [
+        -127,
+        -28,
+        0,
+        31
+      ],
+      "scale": 0.012462876183822195,
+      "bias": -0.548406970500946,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 65541
+    },
+    {
+      "bits": 18,
+      "arm": "rarity",
+      "positions": 147417,
+      "teacherId": "rarity-b18-ep2-float",
+      "observedCoefficients": 261630,
+      "unobservedCoefficients": 514,
+      "levels": [
+        -127,
+        -28,
+        0,
+        30
+      ],
+      "scale": 0.01253082945433087,
+      "bias": -0.5665471076965332,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 65541
+    }
+  ]
+}

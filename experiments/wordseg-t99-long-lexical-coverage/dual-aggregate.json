@@ -1,0 +1,16 @@
+{
+  "scope": "Blind C for every fit/held item, disagreement or uncertainty; no labels shown, split frozen.",
+  "bothLegal": 480,
+  "bothExact": 304,
+  "uncertainAB": 79,
+  "third": 322,
+  "groups": [
+    54,
+    54,
+    54,
+    54,
+    53,
+    53
+  ],
+  "thirdMapSha256": "cf18fcd916eb8988b990996b004bd28db74cf6577808160cc9c6708a7353070d"
+}

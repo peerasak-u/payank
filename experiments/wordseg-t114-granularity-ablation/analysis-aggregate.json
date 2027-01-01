@@ -1,0 +1,166 @@
+{
+  "scope": "Controlled annotation split-policy experiment on identical jointly trusted v11 training positions. Fit-only, no held or official. Best checkpoints separately chosen with identical grid; fixed ep0 mixed and teacher-only controls also reported. No old labels or new architecture.",
+  "data": {
+    "scope": "T103 v11 own train only; legal positions with both criteria trusted, identical feature bytes across all arms; exclude either mask.",
+    "rows": 9513,
+    "legal": 295630,
+    "shortMasked": 2058,
+    "longMasked": 3100,
+    "eitherMasked": 3810,
+    "positions": 291820,
+    "Spositive": 74622,
+    "Lpositive": 70654,
+    "disagree": 3968,
+    "featureSha256": "b223fb46d08a42a0a385eee9da240eea3354f2d436c1264d3768173d50c68b06"
+  },
+  "teacherFixedEpoch8": {
+    "hardL": {
+      "objective": 0.8849341921843117,
+      "threshold": -0.6,
+      "zeroThresholdObjective": 0.8781638847827303
+    },
+    "hardS": {
+      "objective": 0.9085079954876457,
+      "threshold": -0.6,
+      "zeroThresholdObjective": 0.9028852339563759
+    },
+    "soft50": {
+      "objective": 0.9021498335661478,
+      "threshold": -0.6,
+      "zeroThresholdObjective": 0.8946728722903811
+    },
+    "soft85": {
+      "objective": 0.9050500652220281,
+      "threshold": -0.3,
+      "zeroThresholdObjective": 0.8994387582262646
+    }
+  },
+  "studentBestPerPolicyMode": {
+    "hardL-mix-ep1": {
+      "objective": 0.8830310471221209,
+      "rawBytes": 95102,
+      "packedBytes": 79546,
+      "threshold": -0.6,
+      "falseCut": 348,
+      "missingCut": 231
+    },
+    "hardL-teacher-ep4": {
+      "objective": 0.8755657584287071,
+      "rawBytes": 95102,
+      "packedBytes": 83396,
+      "threshold": -0.3,
+      "falseCut": 309,
+      "missingCut": 282
+    },
+    "hardS-mix-ep0": {
+      "objective": 0.9015744201185338,
+      "rawBytes": 95100,
+      "packedBytes": 72333,
+      "threshold": -0.3,
+      "falseCut": 321,
+      "missingCut": 178
+    },
+    "hardS-teacher-ep4": {
+      "objective": 0.8976863438790784,
+      "rawBytes": 95098,
+      "packedBytes": 82897,
+      "threshold": 0,
+      "falseCut": 292,
+      "missingCut": 220
+    },
+    "soft50-mix-ep2": {
+      "objective": 0.8917885305605762,
+      "rawBytes": 95098,
+      "packedBytes": 79408,
+      "threshold": 0,
+      "falseCut": 279,
+      "missingCut": 250
+    },
+    "soft50-teacher-ep1": {
+      "objective": 0.8889852635230192,
+      "rawBytes": 95102,
+      "packedBytes": 83260,
+      "threshold": -0.3,
+      "falseCut": 325,
+      "missingCut": 232
+    },
+    "soft85-mix-ep1": {
+      "objective": 0.9005699149215975,
+      "rawBytes": 95102,
+      "packedBytes": 78970,
+      "threshold": -0.3,
+      "falseCut": 281,
+      "missingCut": 218
+    },
+    "soft85-teacher-ep0": {
+      "objective": 0.8947667360904028,
+      "rawBytes": 95102,
+      "packedBytes": 72584,
+      "threshold": -0.6,
+      "falseCut": 238,
+      "missingCut": 282
+    }
+  },
+  "fixedEp0Mixed": {
+    "hardL": {
+      "objective": 0.8813089054390014,
+      "threshold": -0.6,
+      "zeroThresholdObjective": 0.8781143153234336
+    },
+    "hardS": {
+      "objective": 0.9015744201185338,
+      "threshold": -0.3,
+      "zeroThresholdObjective": 0.8970904848289676
+    },
+    "soft50": {
+      "objective": 0.8911353562867266,
+      "threshold": 0,
+      "zeroThresholdObjective": 0.8911353562867266
+    },
+    "soft85": {
+      "objective": 0.8959277891614762,
+      "threshold": -0.6,
+      "zeroThresholdObjective": 0.893749332315092
+    }
+  },
+  "fixedEp0Teacher": {
+    "hardL": {
+      "objective": 0.8743362605273944,
+      "threshold": -0.6,
+      "zeroThresholdObjective": 0.8581441091282265
+    },
+    "hardS": {
+      "objective": 0.8971148491078327,
+      "threshold": -0.6,
+      "zeroThresholdObjective": 0.8930215301755089
+    },
+    "soft50": {
+      "objective": 0.8881116828106344,
+      "threshold": -0.6,
+      "zeroThresholdObjective": 0.8712317885953524
+    },
+    "soft85": {
+      "objective": 0.8947667360904028,
+      "threshold": -0.6,
+      "zeroThresholdObjective": 0.8706742370336318
+    }
+  },
+  "differenceHardSVsCurrent": {
+    "fitDeltaPP": 0.10045051969362895,
+    "cohortDeltaPP": {
+      "old": 0.30803093283772176,
+      "T54": -2.502439147630231,
+      "T55": 1.5151677480896852,
+      "T56": -0.8784179221251298,
+      "T57": 0.0,
+      "T63": -1.3776437956044996,
+      "T67": 0.4008825969936569,
+      "T71": -1.6747705045321415,
+      "T84": 2.2204141851162817,
+      "T92": 0.8885319592579211,
+      "T99": 0.33697594592965174
+    },
+    "falseCutDelta": 40,
+    "missingCutDelta": -40
+  }
+}

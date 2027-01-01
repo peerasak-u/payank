@@ -1,0 +1,35 @@
+{
+  "scope": "Raw pinned official text only, no labels or scoring. Compare pretrim vs trim tokenizer output after exact weight restoration. No training or model selection.",
+  "rows": 40073,
+  "exact": 40073,
+  "by": {
+    "tud": {
+      "rows": 363,
+      "predictionSha256": "029c0a7d91b4ed21373018a153e96e2f149a31fad8ac59e08e9627f8a7ce0525"
+    },
+    "pud": {
+      "rows": 1000,
+      "predictionSha256": "b8d0d72e1fef6328c46ac270725e80258cdad60099e691e89cb00c35b76e1b9c"
+    },
+    "ws160": {
+      "rows": 160,
+      "predictionSha256": "b5d19f35a831bef1c86af4651e6eeab4779b0b17159ad29affa3e2ae55683505"
+    },
+    "vistec": {
+      "rows": 10000,
+      "predictionSha256": "8e20568504a9cbb1a339674ddaeb3ef2efff77914848b602f7ce9a7399bd20ca"
+    },
+    "bestdd": {
+      "rows": 13072,
+      "predictionSha256": "9b9d89e8ffb6fedea12f2b6428f0730983f1a5599b8318ae117df0c3a37123d4"
+    },
+    "orchidndd": {
+      "rows": 1747,
+      "predictionSha256": "997fb4ebc3d2cd5d4772e4b7cca58e6e9f6d3fcf4f9c2299e5792af5abf06ec9"
+    },
+    "khm": {
+      "rows": 13731,
+      "predictionSha256": "fee426727235872500dcad209287964ea123fd6aa322c89b922e8e6d5ef66dfa"
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "scope": "Exact lossless static four-symbol rANS, disk package only, decode once; after load the original 2-bit array and runtime are unchanged. No lexical dictionary or training.",
+  "models": {
+    "hardL-mix-ep1": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 48963,
+      "rawPackageBytes": 95102,
+      "packedPackageBytes": 79546,
+      "weightSha256": "f2373dc9dc879a5c2a2d7f8d86bde9988297e5f217005d768c44d8caca6dbc77",
+      "source": "payank-t114-granularity-ablation/final/hardL-mix-ep1",
+      "symbols": 262144,
+      "frequency": [
+        8,
+        1119,
+        2116,
+        853
+      ],
+      "roundtripSha256Verified": true
+    },
+    "hardL-teacher-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 52813,
+      "rawPackageBytes": 95102,
+      "packedPackageBytes": 83396,
+      "weightSha256": "93279f2f382e75ffbabecb86935b238b497c8c8052bd1dfabaa6550fc1963977",
+      "source": "payank-t114-granularity-ablation/final/hardL-teacher-ep4",
+      "symbols": 262144,
+      "frequency": [
+        30,
+        1256,
+        1702,
+        1108
+      ],
+      "roundtripSha256Verified": true
+    },
+    "hardS-mix-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 41752,
+      "rawPackageBytes": 95100,
+      "packedPackageBytes": 72333,
+      "weightSha256": "e0f68584a1f268d69928ee1d4db6a5693e5ee77b9946640b2d85f8bd644c8b8d",
+      "source": "payank-t114-granularity-ablation/final/hardS-mix-ep0",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        809,
+        2683,
+        602
+      ],
+      "roundtripSha256Verified": true
+    },
+    "hardS-teacher-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 52318,
+      "rawPackageBytes": 95098,
+      "packedPackageBytes": 82897,
+      "weightSha256": "e7bb3b79ed6f9d3bb932d6892ee657c06c5b4e05d69d508881e9a0e33a1d74d6",
+      "source": "payank-t114-granularity-ablation/final/hardS-teacher-ep4",
+      "symbols": 262144,
+      "frequency": [
+        25,
+        1199,
+        1769,
+        1103
+      ],
+      "roundtripSha256Verified": true
+    },
+    "soft50-mix-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 48829,
+      "rawPackageBytes": 95098,
+      "packedPackageBytes": 79408,
+      "weightSha256": "5a5c93ba186dc6863ff4c72319308d5f7b765bf30cec36546d18bdffd4eaa4e1",
+      "source": "payank-t114-granularity-ablation/final/soft50-mix-ep2",
+      "symbols": 262144,
+      "frequency": [
+        8,
+        1113,
+        2129,
+        846
+      ],
+      "roundtripSha256Verified": true
+    },
+    "soft50-teacher-ep1": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 52677,
+      "rawPackageBytes": 95102,
+      "packedPackageBytes": 83260,
+      "weightSha256": "9d0feadb0afd81c5ade6cbd0b569e38b07ff6d7ab208c8c1490bbfa5409ce62c",
+      "source": "payank-t114-granularity-ablation/final/soft50-teacher-ep1",
+      "symbols": 262144,
+      "frequency": [
+        32,
+        1221,
+        1757,
+        1086
+      ],
+      "roundtripSha256Verified": true
+    },
+    "soft85-mix-ep1": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 48387,
+      "rawPackageBytes": 95102,
+      "packedPackageBytes": 78970,
+      "weightSha256": "1cfe5ff3249316b3d84f14565a1e55b33aaa8676cac6b169c2ec6d716e68d87a",
+      "source": "payank-t114-granularity-ablation/final/soft85-mix-ep1",
+      "symbols": 262144,
+      "frequency": [
+        8,
+        1074,
+        2178,
+        836
+      ],
+      "roundtripSha256Verified": true
+    },
+    "soft85-teacher-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 42001,
+      "rawPackageBytes": 95102,
+      "packedPackageBytes": 72584,
+      "weightSha256": "ad3133d1dffe82eb93f6f63a40bb2095c6eacc31f6e47b114cd28a9055c360e9",
+      "source": "payank-t114-granularity-ablation/final/soft85-teacher-ep0",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        834,
+        2664,
+        596
+      ],
+      "roundtripSha256Verified": true
+    }
+  }
+}

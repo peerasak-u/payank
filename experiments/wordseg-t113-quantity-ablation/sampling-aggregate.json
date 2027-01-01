@@ -1,0 +1,364 @@
+{
+  "scope": "Nested deterministic position-level sample from identical T98 supervised features tail; stratified by source, text-length band and S/L target class. Common v9 features exact prefix of v10, no legacy labels. p025rep repeats identical p025 positions to match p100 total epoch updates and distill exposures; not independent new information. Repeated rows reweight added sample; no added diversity. All arms same initial seed/optimizer/epochs/architecture and fit rules. Single sampling seed; no population inference.",
+  "samplingSeed": 11301,
+  "basePositions": 250481,
+  "availableAddedPositions": 32098,
+  "prefixIdentical": true,
+  "arms": {
+    "p000": {
+      "addedUniquePositions": 0,
+      "addedExposuresPerEpoch": 0,
+      "totalExposuresPerEpoch": 250481,
+      "totalFloatUpdates8epochs": 2003848,
+      "addedShortPositive": 0,
+      "addedLongPositive": 0,
+      "indexHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "strata": {
+        "talpco-weakword:short": {
+          "unique": 0,
+          "exposures": 0,
+          "shortPositive": 0,
+          "longPositive": 0
+        },
+        "tatoeba:short": {
+          "unique": 0,
+          "exposures": 0,
+          "shortPositive": 0,
+          "longPositive": 0
+        },
+        "authored-multiregister-v8:long": {
+          "unique": 0,
+          "exposures": 0,
+          "shortPositive": 0,
+          "longPositive": 0
+        },
+        "authored-multiregister-v8:medium": {
+          "unique": 0,
+          "exposures": 0,
+          "shortPositive": 0,
+          "longPositive": 0
+        },
+        "wiki:long": {
+          "unique": 0,
+          "exposures": 0,
+          "shortPositive": 0,
+          "longPositive": 0
+        },
+        "wiki:medium": {
+          "unique": 0,
+          "exposures": 0,
+          "shortPositive": 0,
+          "longPositive": 0
+        },
+        "talpco-weakword:medium": {
+          "unique": 0,
+          "exposures": 0,
+          "shortPositive": 0,
+          "longPositive": 0
+        },
+        "tatoeba:medium": {
+          "unique": 0,
+          "exposures": 0,
+          "shortPositive": 0,
+          "longPositive": 0
+        },
+        "wiki:short": {
+          "unique": 0,
+          "exposures": 0,
+          "shortPositive": 0,
+          "longPositive": 0
+        },
+        "tatoeba:long": {
+          "unique": 0,
+          "exposures": 0,
+          "shortPositive": 0,
+          "longPositive": 0
+        }
+      }
+    },
+    "p025": {
+      "addedUniquePositions": 8024,
+      "addedExposuresPerEpoch": 8024,
+      "totalExposuresPerEpoch": 258505,
+      "totalFloatUpdates8epochs": 2068040,
+      "addedShortPositive": 2104,
+      "addedLongPositive": 2003,
+      "indexHash": "8849867438bd9e3e1b0e1e07350199bb318a02f414ee6f609cb9a4d23c83d2d8",
+      "strata": {
+        "talpco-weakword:short": {
+          "unique": 643,
+          "exposures": 643,
+          "shortPositive": 217,
+          "longPositive": 216
+        },
+        "tatoeba:short": {
+          "unique": 1574,
+          "exposures": 1574,
+          "shortPositive": 516,
+          "longPositive": 512
+        },
+        "authored-multiregister-v8:long": {
+          "unique": 968,
+          "exposures": 968,
+          "shortPositive": 267,
+          "longPositive": 259
+        },
+        "authored-multiregister-v8:medium": {
+          "unique": 1165,
+          "exposures": 1165,
+          "shortPositive": 285,
+          "longPositive": 275
+        },
+        "wiki:long": {
+          "unique": 2816,
+          "exposures": 2816,
+          "shortPositive": 632,
+          "longPositive": 570
+        },
+        "wiki:medium": {
+          "unique": 478,
+          "exposures": 478,
+          "shortPositive": 90,
+          "longPositive": 77
+        },
+        "talpco-weakword:medium": {
+          "unique": 82,
+          "exposures": 82,
+          "shortPositive": 26,
+          "longPositive": 26
+        },
+        "tatoeba:medium": {
+          "unique": 152,
+          "exposures": 152,
+          "shortPositive": 48,
+          "longPositive": 47
+        },
+        "wiki:short": {
+          "unique": 107,
+          "exposures": 107,
+          "shortPositive": 12,
+          "longPositive": 10
+        },
+        "tatoeba:long": {
+          "unique": 39,
+          "exposures": 39,
+          "shortPositive": 11,
+          "longPositive": 11
+        }
+      }
+    },
+    "p050": {
+      "addedUniquePositions": 16049,
+      "addedExposuresPerEpoch": 16049,
+      "totalExposuresPerEpoch": 266530,
+      "totalFloatUpdates8epochs": 2132240,
+      "addedShortPositive": 4205,
+      "addedLongPositive": 4004,
+      "indexHash": "fd5bc58a7fa3ae8e33884388ee429d1ecd740b6468724d16cefa69df17e99dd0",
+      "strata": {
+        "talpco-weakword:short": {
+          "unique": 1286,
+          "exposures": 1286,
+          "shortPositive": 433,
+          "longPositive": 431
+        },
+        "tatoeba:short": {
+          "unique": 3146,
+          "exposures": 3146,
+          "shortPositive": 1031,
+          "longPositive": 1024
+        },
+        "authored-multiregister-v8:long": {
+          "unique": 1937,
+          "exposures": 1937,
+          "shortPositive": 535,
+          "longPositive": 518
+        },
+        "authored-multiregister-v8:medium": {
+          "unique": 2332,
+          "exposures": 2332,
+          "shortPositive": 572,
+          "longPositive": 551
+        },
+        "wiki:long": {
+          "unique": 5633,
+          "exposures": 5633,
+          "shortPositive": 1265,
+          "longPositive": 1140
+        },
+        "wiki:medium": {
+          "unique": 955,
+          "exposures": 955,
+          "shortPositive": 179,
+          "longPositive": 154
+        },
+        "talpco-weakword:medium": {
+          "unique": 164,
+          "exposures": 164,
+          "shortPositive": 51,
+          "longPositive": 51
+        },
+        "tatoeba:medium": {
+          "unique": 303,
+          "exposures": 303,
+          "shortPositive": 94,
+          "longPositive": 93
+        },
+        "wiki:short": {
+          "unique": 215,
+          "exposures": 215,
+          "shortPositive": 24,
+          "longPositive": 21
+        },
+        "tatoeba:long": {
+          "unique": 78,
+          "exposures": 78,
+          "shortPositive": 21,
+          "longPositive": 21
+        }
+      }
+    },
+    "p100": {
+      "addedUniquePositions": 32098,
+      "addedExposuresPerEpoch": 32098,
+      "totalExposuresPerEpoch": 282579,
+      "totalFloatUpdates8epochs": 2260632,
+      "addedShortPositive": 8412,
+      "addedLongPositive": 8008,
+      "indexHash": "4ab380d2f600721a6df024d98d371dd79c0b7a389982adde8f34bb6421506af7",
+      "strata": {
+        "talpco-weakword:short": {
+          "unique": 2571,
+          "exposures": 2571,
+          "shortPositive": 866,
+          "longPositive": 863
+        },
+        "tatoeba:short": {
+          "unique": 6292,
+          "exposures": 6292,
+          "shortPositive": 2062,
+          "longPositive": 2047
+        },
+        "authored-multiregister-v8:long": {
+          "unique": 3873,
+          "exposures": 3873,
+          "shortPositive": 1069,
+          "longPositive": 1035
+        },
+        "authored-multiregister-v8:medium": {
+          "unique": 4664,
+          "exposures": 4664,
+          "shortPositive": 1144,
+          "longPositive": 1102
+        },
+        "wiki:long": {
+          "unique": 11265,
+          "exposures": 11265,
+          "shortPositive": 2529,
+          "longPositive": 2279
+        },
+        "wiki:medium": {
+          "unique": 1912,
+          "exposures": 1912,
+          "shortPositive": 360,
+          "longPositive": 309
+        },
+        "talpco-weakword:medium": {
+          "unique": 330,
+          "exposures": 330,
+          "shortPositive": 104,
+          "longPositive": 103
+        },
+        "tatoeba:medium": {
+          "unique": 606,
+          "exposures": 606,
+          "shortPositive": 188,
+          "longPositive": 186
+        },
+        "wiki:short": {
+          "unique": 428,
+          "exposures": 428,
+          "shortPositive": 47,
+          "longPositive": 41
+        },
+        "tatoeba:long": {
+          "unique": 157,
+          "exposures": 157,
+          "shortPositive": 43,
+          "longPositive": 43
+        }
+      }
+    },
+    "p025rep": {
+      "addedUniquePositions": 8024,
+      "addedExposuresPerEpoch": 32098,
+      "totalExposuresPerEpoch": 282579,
+      "totalFloatUpdates8epochs": 2260632,
+      "addedShortPositive": 8417,
+      "addedLongPositive": 8013,
+      "indexHash": "3d222e5217138e7dfc233c7053f246de983366dc77425f5fb0425dc23de39bb3",
+      "strata": {
+        "talpco-weakword:short": {
+          "unique": 643,
+          "exposures": 2574,
+          "shortPositive": 869,
+          "longPositive": 865
+        },
+        "tatoeba:short": {
+          "unique": 1574,
+          "exposures": 6296,
+          "shortPositive": 2064,
+          "longPositive": 2048
+        },
+        "authored-multiregister-v8:long": {
+          "unique": 968,
+          "exposures": 3872,
+          "shortPositive": 1068,
+          "longPositive": 1036
+        },
+        "authored-multiregister-v8:medium": {
+          "unique": 1165,
+          "exposures": 4660,
+          "shortPositive": 1140,
+          "longPositive": 1100
+        },
+        "wiki:long": {
+          "unique": 2816,
+          "exposures": 11264,
+          "shortPositive": 2528,
+          "longPositive": 2280
+        },
+        "wiki:medium": {
+          "unique": 478,
+          "exposures": 1912,
+          "shortPositive": 360,
+          "longPositive": 308
+        },
+        "talpco-weakword:medium": {
+          "unique": 82,
+          "exposures": 328,
+          "shortPositive": 104,
+          "longPositive": 104
+        },
+        "tatoeba:medium": {
+          "unique": 152,
+          "exposures": 608,
+          "shortPositive": 192,
+          "longPositive": 188
+        },
+        "wiki:short": {
+          "unique": 107,
+          "exposures": 428,
+          "shortPositive": 48,
+          "longPositive": 40
+        },
+        "tatoeba:long": {
+          "unique": 39,
+          "exposures": 156,
+          "shortPositive": 44,
+          "longPositive": 44
+        }
+      }
+    }
+  }
+}

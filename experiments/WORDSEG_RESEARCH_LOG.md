@@ -145,6 +145,14 @@ All official scores are frozen JS predictions across 40,073 texts / seven sets. 
 - [T106 lossless T102](wordseg-t106-near80-pack/): 145,028 B79.7790, 68,824 B78.0288, exact parity.
 - [T108 fit errors by category](wordseg-t108-fit-error-audit/): names and rare spelling remain hardest. Aggregate only, no exact fit training.
 
+- [T99 long lexical coverage](wordseg-t99-long-lexical-coverage/): 480 raw,1282 blind reviews,241 strict train,44 fit,40 held. Stable long >=11 chars 7.13% S,10.00% L vs2.90%/4.92%.
+- [T103 clean v11](wordseg-t103-long-lexical-growth/): 9513 train,293572 legal positions, zero final leakage.
+- [T107 compact v11](wordseg-t107-long-lexical-distill/): 45,946 B76.3869 /95,101 B78.1868 /291,710 B79.1451. Targeted long coverage improved, aggregate score did not; no promotion. Controlled data-factor experiments next.
+
+- [Controlled data study](CONTROLLED_DATA_STUDY.md): five matched experiments plus paired held validation; clean labels +1.549pp held (95% bootstrap .744–2.309), structural-diversity package +.980pp mean, hard-L −1.356pp; matched repeat vs full uncertain. 
+- [T110 label quality](wordseg-t110-label-quality-ablation/), [T111 matched cohort](wordseg-t111-cohort-ablation/), [T112 selection](wordseg-t112-selection-ablation/), [T113 quantity](wordseg-t113-quantity-ablation/), [T114 granularity](wordseg-t114-granularity-ablation/), [T115 paired held](wordseg-t115-paired-held/): fit-frozen, causal controls and aggregate diagnostics.
+- [T117 compact champion](wordseg-t117-hardS-champion/): **69,034 B78.8359%**, full raw parity, hard S fit-selected candidate evaluated once. Prior champions retained.
+
 ## Current direction
 Payank's structure should provide **probabilistic** priors rather than hard rules or mandatory etymology classes: native Thai-like syllable structure, Indic consonant sequences and silent/implicit vowel marks, Khmer-like weak presyllables and clusters, modern transliteration and adapted codas, plus mixed/unknown forms. Royal register is context, not one etymology. Common cues can cross word boundaries (45.3% of Pali-compatible grapheme-pair occurrences in one held diagnostic). A span-level type estimate should combine contextual evidence and phonology, with no forced origin label.
 

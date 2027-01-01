@@ -1,0 +1,73 @@
+{
+  "scope": "Exact match per pair on Wiki source, no masks, both first blind reviewers high and identical S/L to each other and frozen final, same Unicode codepoint length band (40 chars), exact new legal-feature positions per pair; minimum absolute length-pair greedy deterministic, excludes T77 random arm, no feature truncation. Same v5 base and same pair order.",
+  "baseRows": 5318,
+  "basePositions": 142375,
+  "poolRows": {
+    "disagreement": 566,
+    "rarity": 111
+  },
+  "matchedRowsPerArm": 95,
+  "arms": {
+    "disagreement": {
+      "rows": 95,
+      "positions": 5042,
+      "characters": 8549,
+      "utf16Characters": 8549,
+      "meanChars": 89.98947368421052,
+      "bands": {
+        "3": 25,
+        "1": 32,
+        "2": 28,
+        "0": 10
+      },
+      "positionByBand": {
+        "0": 178,
+        "1": 1093,
+        "2": 1652,
+        "3": 2119
+      },
+      "selectionArm": {
+        "model_disagree": 36,
+        "both_vs_old": 59
+      },
+      "shortPositive": 1107,
+      "longPositive": 1040,
+      "distinctRawFeatures": 117146,
+      "novelRawFeatures": 10068,
+      "novelB18Buckets": 95,
+      "matrixSha256": "b9a813dce593372185fdad5802ec72503512dbc3cca398d3dd16e0407a598466"
+    },
+    "rarity": {
+      "rows": 95,
+      "positions": 5042,
+      "characters": 8539,
+      "utf16Characters": 8539,
+      "meanChars": 89.88421052631578,
+      "bands": {
+        "3": 25,
+        "1": 32,
+        "2": 28,
+        "0": 10
+      },
+      "positionByBand": {
+        "0": 178,
+        "1": 1093,
+        "2": 1652,
+        "3": 2119
+      },
+      "selectionArm": {
+        "structural-diversity": 95
+      },
+      "shortPositive": 1082,
+      "longPositive": 950,
+      "distinctRawFeatures": 119273,
+      "novelRawFeatures": 9930,
+      "novelB18Buckets": 104,
+      "matrixSha256": "9d83a74bceb66442ae5a6f58fb3e15100747a3ece88a2dd36b1c684e8421630a"
+    }
+  },
+  "unmatchedRarity": 16,
+  "matchedPositionsPerArm": 5042,
+  "pairMeanAbsLengthDifference": 4.231578947368421,
+  "pairMaxAbsLengthDifference": 28
+}

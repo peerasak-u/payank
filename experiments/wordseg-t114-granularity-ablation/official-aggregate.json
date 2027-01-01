@@ -1,0 +1,59 @@
+{
+  "scope": "T114 one predeclared fit-selected hard-S compact candidate, same trusted positions, 72,333 B lossless package, no tuning on official; selected on fit+size (hardS-mix-ep0) before paired held verification.",
+  "baseline": {
+    "wordF1": 80.23043665709936,
+    "boundaryF1": 90.45384999499659,
+    "rawBytes": 291709
+  },
+  "arms": {
+    "hardS-mix-ep0": {
+      "wordF1": 78.83589833685643,
+      "boundaryF1": 89.83174588994484,
+      "rawBytes": 95100,
+      "sets": {
+        "ws160": {
+          "rows": 160,
+          "wordF1": 80.51597420128994,
+          "boundaryF1": 89.68844221105527,
+          "predictionSha256": "7acc17cfb2306227d082ec0bb0bd78404403144bda353fff0c06143dba828e12"
+        },
+        "pud": {
+          "rows": 1000,
+          "wordF1": 77.72648456324454,
+          "boundaryF1": 90.42656516603229,
+          "predictionSha256": "d7eab54896b3c8a402851506f577374c84a30ab4317d90c2a42a646665d91793"
+        },
+        "tud": {
+          "rows": 363,
+          "wordF1": 81.31326584976026,
+          "boundaryF1": 91.90168583582795,
+          "predictionSha256": "8449f47a40f985d47871bfc978a692e0a25c55f7870c3995f07afd59b9a909e9"
+        },
+        "orchidndd": {
+          "rows": 1747,
+          "wordF1": 81.73459097110992,
+          "boundaryF1": 90.12152634899734,
+          "predictionSha256": "0025b9da31d8a7a367bd4f2807cf6f990e9800fb1cfbc7f8ec88aad1cdd2da95"
+        },
+        "vistec": {
+          "rows": 10000,
+          "wordF1": 79.54121851480306,
+          "boundaryF1": 89.69662650237683,
+          "predictionSha256": "de354b5a7674dfde561b3e65dd3ca05085fff9ee76ae1700ce4cd68d3eeb1f1f"
+        },
+        "khm": {
+          "rows": 13731,
+          "wordF1": 73.0491377819518,
+          "boundaryF1": 87.36708034928341,
+          "predictionSha256": "00a861f3c63d3227330747d208a0440776e7326945f3e40e15ce09b0919e82c1"
+        },
+        "bestdd": {
+          "rows": 13072,
+          "wordF1": 77.97061647583551,
+          "boundaryF1": 89.62029481604078,
+          "predictionSha256": "16c1d653f1e6e46ee555cedb8c80b8a420725383fe2c0dcf2868fdfbf7ca312e"
+        }
+      }
+    }
+  }
+}

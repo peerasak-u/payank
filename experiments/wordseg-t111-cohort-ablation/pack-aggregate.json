@@ -1,0 +1,149 @@
+{
+  "scope": "Exact lossless static four-symbol rANS, disk package only, decode once; after load the original 2-bit array and runtime are unchanged. No lexical dictionary or training.",
+  "models": {
+    "control-mix-ep1": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 44737,
+      "rawPackageBytes": 95102,
+      "packedPackageBytes": 75320,
+      "weightSha256": "831e576141f9bdc089d560cd911eda6c8b6165d7753b31705f3ed8ce8aebc944",
+      "source": "payank-t111-cohort-ablation/student-final/control-mix-ep1",
+      "symbols": 262144,
+      "frequency": [
+        6,
+        1094,
+        2427,
+        569
+      ],
+      "byteParity": true
+    },
+    "t88-1-teacher-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 38203,
+      "rawPackageBytes": 95103,
+      "packedPackageBytes": 68787,
+      "weightSha256": "e42dcb3300b1c7743ce80c6a4096b7b4e42ae3303e80ecd200bb73394350d643",
+      "source": "payank-t111-cohort-ablation/student-final/t88-1-teacher-ep0",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        821,
+        2859,
+        415
+      ],
+      "byteParity": true
+    },
+    "t88-2-teacher-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 37682,
+      "rawPackageBytes": 95103,
+      "packedPackageBytes": 68266,
+      "weightSha256": "5270930b68646d2f1e59a4ba8022bc901557879b6ad05edd0cb12bb309be5f2d",
+      "source": "payank-t111-cohort-ablation/student-final/t88-2-teacher-ep0",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        809,
+        2886,
+        400
+      ],
+      "byteParity": true
+    },
+    "t92-1-mix-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 38488,
+      "rawPackageBytes": 95102,
+      "packedPackageBytes": 69071,
+      "weightSha256": "c949a2f9605cae301722b5be8633cb7efa5b0b331a6567d5b6ea55e9ffedbe72",
+      "source": "payank-t111-cohort-ablation/student-final/t92-1-mix-ep0",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        806,
+        2851,
+        438
+      ],
+      "byteParity": true
+    },
+    "t92-2-mix-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 32080,
+      "rawPackageBytes": 95101,
+      "packedPackageBytes": 62662,
+      "weightSha256": "bf83828ee7b2d5cf42d7c9794d7ed46a860b8c2d4bb594e12e665e171f5f2932",
+      "source": "payank-t111-cohort-ablation/student-final/t92-2-mix-ep0",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        702,
+        3143,
+        250
+      ],
+      "byteParity": true
+    },
+    "t98-1-mix-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 37896,
+      "rawPackageBytes": 95101,
+      "packedPackageBytes": 68478,
+      "weightSha256": "52f4ed8eb24850c57b15d5baaaaf063429fde5bab98efdc3338d92266e0f47a1",
+      "source": "payank-t111-cohort-ablation/student-final/t98-1-mix-ep0",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        818,
+        2873,
+        404
+      ],
+      "byteParity": true
+    },
+    "t98-2-mix-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 37723,
+      "rawPackageBytes": 95101,
+      "packedPackageBytes": 68305,
+      "weightSha256": "b60b6cfc840e4e396667437db56f49d143f58abce3023122d736015b00d3fdce",
+      "source": "payank-t111-cohort-ablation/student-final/t98-2-mix-ep0",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        809,
+        2884,
+        402
+      ],
+      "byteParity": true
+    },
+    "t99-1-mix-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 37708,
+      "rawPackageBytes": 95102,
+      "packedPackageBytes": 68291,
+      "weightSha256": "d2600d5f36749b6509815cceca2535eec4c65015198bc0ff2dcb7ba868412f7e",
+      "source": "payank-t111-cohort-ablation/student-final/t99-1-mix-ep0",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        813,
+        2883,
+        399
+      ],
+      "byteParity": true
+    },
+    "t99-2-mix-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 32814,
+      "rawPackageBytes": 95101,
+      "packedPackageBytes": 63396,
+      "weightSha256": "554592e2c4da6e2ad92d1d105e7bfaa543ebb50ca5e148ff90f50ce7256d92c4",
+      "source": "payank-t111-cohort-ablation/student-final/t99-2-mix-ep0",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        750,
+        3098,
+        247
+      ],
+      "byteParity": true
+    }
+  }
+}

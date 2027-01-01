@@ -1,0 +1,71 @@
+{
+  "scope": "Hash-bucket novelty in fixed b18 table (41 model features; collision-prone, not unique linguistic types). Base support and 8000 added positions. No eval.",
+  "basePositions": 209141,
+  "baseObservedBuckets": 262061,
+  "arms": {
+    "t88-1": {
+      "distinctAddedBuckets": 110641,
+      "newBuckets": 16,
+      "newBucketOccurrences": 22,
+      "positionsWithNewBucket": 22,
+      "shortPositiveRate": 0.301625,
+      "longPositiveRate": 0.294
+    },
+    "t88-2": {
+      "distinctAddedBuckets": 110040,
+      "newBuckets": 17,
+      "newBucketOccurrences": 22,
+      "positionsWithNewBucket": 22,
+      "shortPositiveRate": 0.295875,
+      "longPositiveRate": 0.289625
+    },
+    "t92-1": {
+      "distinctAddedBuckets": 130913,
+      "newBuckets": 20,
+      "newBucketOccurrences": 20,
+      "positionsWithNewBucket": 20,
+      "shortPositiveRate": 0.321875,
+      "longPositiveRate": 0.317
+    },
+    "t92-2": {
+      "distinctAddedBuckets": 131838,
+      "newBuckets": 17,
+      "newBucketOccurrences": 18,
+      "positionsWithNewBucket": 18,
+      "shortPositiveRate": 0.32525,
+      "longPositiveRate": 0.319375
+    },
+    "t98-1": {
+      "distinctAddedBuckets": 123649,
+      "newBuckets": 19,
+      "newBucketOccurrences": 23,
+      "positionsWithNewBucket": 23,
+      "shortPositiveRate": 0.266,
+      "longPositiveRate": 0.25375
+    },
+    "t98-2": {
+      "distinctAddedBuckets": 122709,
+      "newBuckets": 15,
+      "newBucketOccurrences": 18,
+      "positionsWithNewBucket": 18,
+      "shortPositiveRate": 0.269,
+      "longPositiveRate": 0.258125
+    },
+    "t99-1": {
+      "distinctAddedBuckets": 126458,
+      "newBuckets": 21,
+      "newBucketOccurrences": 26,
+      "positionsWithNewBucket": 26,
+      "shortPositiveRate": 0.247375,
+      "longPositiveRate": 0.23525
+    },
+    "t99-2": {
+      "distinctAddedBuckets": 126394,
+      "newBuckets": 18,
+      "newBucketOccurrences": 24,
+      "positionsWithNewBucket": 24,
+      "shortPositiveRate": 0.241875,
+      "longPositiveRate": 0.229125
+    }
+  }
+}

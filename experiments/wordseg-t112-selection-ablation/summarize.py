@@ -1,0 +1,7 @@
+import json,pathlib
+P=pathlib.Path.cwd()
+out={'scope':'Matched source/length/legal positions and label certainty, fit-only. No official or held. Positive deltas favor T98 structural rarity, negative T77 model disagreement. One matched sample and fixed trainer seed; not statistical causal proof.','match':json.load(open(P/'match-aggregate.json')),'shape':json.load(open(P/'shape-aggregate.json')),'comparisons':{}}
+for mode,file in [('teacher','teacher-fit.json'),('student','frozen-fit.json')]:
+ f=json.load(open(P/file));a={r['id']:r for r in f['arms']};b={n:a[next(i for i in f['selected']if i.startswith(n+'-'))]for n in ['disagreement','rarity']}
+ d=b['disagreement'];r=b['rarity'];out['comparisons'][mode]={'arms':{k:{'id':v['id'],'objective':v['objective'],'old':v['scores']['old']['objective'],'fresh':v['fresh'],'rawBytes':v['rawBytes'],'threshold':v['threshold']}for k,v in b.items()},'deltaOverallPp':(r['objective']-d['objective'])*100,'deltaOldPp':(r['scores']['old']['objective']-d['scores']['old']['objective'])*100,'deltaFreshPp':(r['fresh']-d['fresh'])*100,'cohortDeltaPp':{k:(r['scores'][k]['objective']-d['scores'][k]['objective'])*100 for k in d['scores']},'sourceDeltaPp':{k:{c:(r['scores'][k]['bySource'][c]['f1']-d['scores'][k]['bySource'][c]['f1'])*100 for c in d['scores'][k]['bySource']}for k in d['scores']}}
+(P/'comparison-aggregate.json').write_text(json.dumps(out,indent=2)+'\n')

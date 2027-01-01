@@ -1,0 +1,23 @@
+T99 targeted long lexical coverage vs clean v10, with training-only historical comparison
+
+241 T99 strict train passages vs 9,270 v10. Zero exact/whitespace-normalized raw overlap; zero normalized character 5-gram Jaccard >=.5 (not a family/paraphrase guarantee). Four cohorts: technical 56, formal 62, administrative 57, loanwords 66. Source is targeted authored material, not a natural-source diversity claim.
+
+Actual stable lexical length >=11 Unicode code points:
+              S count / share of stable   L count / share of stable
+v10           2729 / 2.90%               4311 / 4.92%
+T99            201 / 7.13%                258 / 10.00%
+T92             74 / 1.30%                121 / 2.18%
+T98            241 / 2.29%                414 / 4.23%
+
+T99 raises the stable long-token occurrence rate by 2.45x S and 2.03x L versus v10. Mean stable lexical length S 5.182/L 5.470 versus v10 4.607/4.792; p90 increases from 8 to 10 in both tasks. This is real lexical-unit length, not sentence length. With 23% as many rows as T98, T99 achieves 83% of its long S occurrences and 62% of L.
+
+Novel stable long types absent from all prior potential types:
+              S         L
+T92           28        66
+T98           73       214
+T99           56       126
+T99 delivers 0.232/0.523 new stable long S/L types per row, compared to T92 0.069/0.164 and T98 0.070/0.204. Total novel stable types 167/222, of which long 56/126; novel Thai spelling shapes 134/192; novel long spelling shapes 56/126. New stable contiguous pairs 1,629/1,496, triples 2,134/1,887. This is strong targeted long lexical density rather than maximal broad lexical count.
+
+Stable long occurrences by cohort, S/L: technical 35/64, formal 55/60, administrative 53/75, loans 58/59. New stable long types vs prior stable: technical 20/51, formal 4/15, administrative 16/37, loans 18/24 (cohort sets overlap). Technical and administrative categories especially increase long L terminology; formal increases recurrence rather than novelty. S/L masks 78/117 across 58/74 rows; stable occurrences 2,821/2,944 S and 2,579/2,738 L; no Latin/numeric lexical occurrences in this batch.
+
+Conclusion: yes, T99 addresses the measurable long-lexical coverage gap at corpus level, independent of benchmark accuracy. The unresolved issue is transfer from targeted authored terms to natural non-Wiki technical/administrative documents and productive-context contrasts; add independent natural sources of unique long terms, not merely longer prose or memorized names. Continue mask quality checks and frozen independent evaluation before any performance claim.

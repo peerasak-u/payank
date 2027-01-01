@@ -1,0 +1,36 @@
+{
+  "scope": "Training-only raw structure features exactly as T98 selection (no label/prediction use for feature counting), against common v5 base.",
+  "baseFeatures": 5145,
+  "arms": {
+    "disagreement": {
+      "rawStructuralTypes": 1885,
+      "novelRawStructuralTypes": 70,
+      "novelByKind": {
+        "cluster": 19,
+        "shape": 31,
+        "right": 12,
+        "left": 8
+      },
+      "baseRare<=3Docs": 197,
+      "thaiRareConsonantRows": 68,
+      "karanRows": 66,
+      "latinRows": 2,
+      "digitRows": 36
+    },
+    "rarity": {
+      "rawStructuralTypes": 2844,
+      "novelRawStructuralTypes": 514,
+      "novelByKind": {
+        "shape": 395,
+        "left": 46,
+        "right": 44,
+        "cluster": 29
+      },
+      "baseRare<=3Docs": 873,
+      "thaiRareConsonantRows": 80,
+      "karanRows": 65,
+      "latinRows": 30,
+      "digitRows": 45
+    }
+  }
+}
