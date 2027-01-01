@@ -1,0 +1,225 @@
+{
+  "params": 73281,
+  "gradientMaxError": 0.00024103978648781776,
+  "folds": [
+    {
+      "fold": 0,
+      "seed": 6101,
+      "trainPositions": 236889,
+      "scorePositions": 117331,
+      "epochs": [
+        {
+          "epoch": 1,
+          "positions": 236889,
+          "accuracyOnline": 0.897926877144992,
+          "loss": 0.22645740456423497,
+          "seconds": 8.357291221618652
+        },
+        {
+          "epoch": 2,
+          "positions": 236889,
+          "accuracyOnline": 0.9429690699019372,
+          "loss": 0.1387779390662518,
+          "seconds": 7.670534372329712
+        },
+        {
+          "epoch": 3,
+          "positions": 236889,
+          "accuracyOnline": 0.9522265702502015,
+          "loss": 0.11867063354154218,
+          "seconds": 7.938143968582153
+        },
+        {
+          "epoch": 4,
+          "positions": 236889,
+          "accuracyOnline": 0.9588414827197548,
+          "loss": 0.10452554107590759,
+          "seconds": 8.076760292053223
+        },
+        {
+          "epoch": 5,
+          "positions": 236889,
+          "accuracyOnline": 0.9631008615849618,
+          "loss": 0.09462753022895906,
+          "seconds": 9.55893063545227
+        },
+        {
+          "epoch": 6,
+          "positions": 236889,
+          "accuracyOnline": 0.9661487025568938,
+          "loss": 0.08811465310920705,
+          "seconds": 8.261240243911743
+        }
+      ],
+      "steps": 2964,
+      "oof": {
+        "n": 117331,
+        "agreement": 0.9583145119363169,
+        "boundaryF1": 0.9208460779077859,
+        "precision": 0.8998892930570932,
+        "recall": 0.9428022269353128,
+        "bce": 0.10874061286449432,
+        "brier": 0.03132930397987366,
+        "pMean": 0.2687385678291321,
+        "targetMean": 0.2571869194507599
+      },
+      "teacherBytes": 298568
+    },
+    {
+      "fold": 1,
+      "seed": 6102,
+      "trainPositions": 234471,
+      "scorePositions": 119749,
+      "epochs": [
+        {
+          "epoch": 1,
+          "positions": 234471,
+          "accuracyOnline": 0.8992284760162238,
+          "loss": 0.22329717272969912,
+          "seconds": 7.3946661949157715
+        },
+        {
+          "epoch": 2,
+          "positions": 234471,
+          "accuracyOnline": 0.9400181685581586,
+          "loss": 0.14525161567581316,
+          "seconds": 7.44433069229126
+        },
+        {
+          "epoch": 3,
+          "positions": 234471,
+          "accuracyOnline": 0.950979012329883,
+          "loss": 0.1214398368469058,
+          "seconds": 8.241476774215698
+        },
+        {
+          "epoch": 4,
+          "positions": 234471,
+          "accuracyOnline": 0.9570266685432314,
+          "loss": 0.10881484147000951,
+          "seconds": 7.973879814147949
+        },
+        {
+          "epoch": 5,
+          "positions": 234471,
+          "accuracyOnline": 0.9604556640266814,
+          "loss": 0.10036300614141411,
+          "seconds": 7.549039602279663
+        },
+        {
+          "epoch": 6,
+          "positions": 234471,
+          "accuracyOnline": 0.9643111514856848,
+          "loss": 0.09095787492438263,
+          "seconds": 6.558974981307983
+        }
+      ],
+      "steps": 2904,
+      "oof": {
+        "n": 119749,
+        "agreement": 0.9616865276536756,
+        "boundaryF1": 0.9252647010913829,
+        "precision": 0.910667906499503,
+        "recall": 0.9403370526106678,
+        "bce": 0.10194960236549377,
+        "brier": 0.02906600944697857,
+        "pMean": 0.2570730745792389,
+        "targetMean": 0.25221922993659973
+      },
+      "teacherBytes": 298568
+    },
+    {
+      "fold": 2,
+      "seed": 6103,
+      "trainPositions": 237080,
+      "scorePositions": 117140,
+      "epochs": [
+        {
+          "epoch": 1,
+          "positions": 237080,
+          "accuracyOnline": 0.8989075417580563,
+          "loss": 0.21888401727494583,
+          "seconds": 6.563714265823364
+        },
+        {
+          "epoch": 2,
+          "positions": 237080,
+          "accuracyOnline": 0.9429601822169732,
+          "loss": 0.13992775523885348,
+          "seconds": 8.295405864715576
+        },
+        {
+          "epoch": 3,
+          "positions": 237080,
+          "accuracyOnline": 0.9533786063775941,
+          "loss": 0.11774187349533323,
+          "seconds": 6.982506513595581
+        },
+        {
+          "epoch": 4,
+          "positions": 237080,
+          "accuracyOnline": 0.9596001349755356,
+          "loss": 0.1033676079127913,
+          "seconds": 6.578051328659058
+        },
+        {
+          "epoch": 5,
+          "positions": 237080,
+          "accuracyOnline": 0.9629787413531298,
+          "loss": 0.0956229548338629,
+          "seconds": 7.292615175247192
+        },
+        {
+          "epoch": 6,
+          "positions": 237080,
+          "accuracyOnline": 0.9658343175299478,
+          "loss": 0.08828116659878675,
+          "seconds": 6.809939622879028
+        }
+      ],
+      "steps": 2928,
+      "oof": {
+        "n": 117140,
+        "agreement": 0.9575550623185931,
+        "boundaryF1": 0.9189198003978997,
+        "precision": 0.900591337701774,
+        "recall": 0.9380097879282219,
+        "bce": 0.10813724994659424,
+        "brier": 0.03150590509176254,
+        "pMean": 0.2634287178516388,
+        "targetMean": 0.25641965866088867
+      },
+      "teacherBytes": 298568
+    }
+  ],
+  "contextualOOF": {
+    "n": 354220,
+    "agreement": 0.9592033199706397,
+    "boundaryF1": 0.9216760703077999,
+    "precision": 0.9036955158523494,
+    "recall": 0.9403866572288091,
+    "bce": 0.10624527931213379,
+    "brier": 0.030622564256191254,
+    "pMean": 0.26303890347480774,
+    "targetMean": 0.25525379180908203
+  },
+  "sparseOOFSamePositions": {
+    "n": 354220,
+    "agreement": 0.9749336570492914,
+    "boundaryF1": 0.951276662294974,
+    "precision": 0.9440190814337214,
+    "recall": 0.9586466996991683,
+    "bce": 0.06917230039834976,
+    "brier": 0.0192098468542099,
+    "pMean": 0.260567843914032,
+    "targetMean": 0.25525379180908203
+  },
+  "targets": {
+    "totalPositions": 375138,
+    "softPositions": 354220,
+    "hardOldNonEGC": 3374,
+    "hardSocial": 17544,
+    "temperature": 2,
+    "softWeight": 0.2
+  }
+}

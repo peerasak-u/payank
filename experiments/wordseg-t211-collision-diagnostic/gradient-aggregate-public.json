@@ -1,0 +1,19 @@
+{
+  "scope": "Training-only frozen b18 gradient at current weights, original OOF targets. Groups among already-hashed 20-bit IDs under b18 low bits. Top10% multi-child buckets by absolute gradient cancellation; no held/official. Not original feature tuple identity or causal proof.",
+  "seeds": {
+    "6101": {
+      "positions": 375138,
+      "multiChildParents": 257891,
+      "highParents": 25790,
+      "gradientMassTotal": 71196.7475981779,
+      "canceledMassTotal": 17810.14293991781
+    },
+    "7103": {
+      "positions": 375138,
+      "multiChildParents": 257891,
+      "highParents": 25790,
+      "gradientMassTotal": 70666.78786589278,
+      "canceledMassTotal": 18161.052311637948
+    }
+  }
+}

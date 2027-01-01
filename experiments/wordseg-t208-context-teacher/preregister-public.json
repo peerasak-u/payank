@@ -1,0 +1,20 @@
+{
+  "scope": "T208 training-only contextual teacher. Exact T170 old prefix 357594 positions and T184 frozen grouped three-fold assignment. Replay all 41 feature columns and S/L labels, preserve exact both-trusted legal mask; additionally mask non-EGC positions. Social suffix 17544 remains hard, never seen by any teacher. Model is 64-channel Thai Unicode character embedding, 4 residual temporal blocks with depthwise kernel3 dilation1,2,4,8, pointwise expansion to128 ReLU and projection to64, residual ReLU, scalar boundary logit. ~73k params, receptive field31 chars. No sparse model input, pretrained weights, dictionary, external data, fit/held/official. Fixed epochs=6, seed=6101+fold, Adam .003, batch32 runs padded in 16-char buckets, BCE unweighted; no tuning/model selection, report exactly terminal epoch. Every teacher trained only on complementary old groups; predicted its own OOF fold; social and non-EGC stay hard in mixed target. Mix 0.8 hard +0.2 sigmoid(logit/2) temperature2 matches T184. Compare T184 sparse OOF probability on precisely eligible positions only; student not trained here unless delegated. No promotion or push.",
+  "width": 64,
+  "expansion": 128,
+  "vocab": 96,
+  "dilations": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "epochs": 6,
+  "seedBase": 6101,
+  "lr": 0.003,
+  "batchRuns": 32,
+  "temperature": 2,
+  "softWeight": 0.2,
+  "oldPrefix": 357594,
+  "totalPositions": 375138
+}

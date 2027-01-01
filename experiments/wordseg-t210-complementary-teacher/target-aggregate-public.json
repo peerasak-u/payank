@@ -1,0 +1,8 @@
+{
+  "scope": "Preregistered 75% sparse OOF /25% contextual OOF blend on identical eligible old positions, both originally .8 hard+.2 soft; preservation of sparse targets on non-EGC excluded positions and social hard unchanged. No historical fit/held/official used to select ratio. Fixed b20 3-bit same matrix, QAT p06 ep4 seeds6101/7103 threshold-.3. Compare exact T197 b20 controls. No promotion; diagnostic cap100k.",
+  "positions": 375138,
+  "blendedPositions": 354220,
+  "unchangedPositions": 20918,
+  "changedPositions": 354218,
+  "meanAbsDelta": 0.003055667271837592
+}

@@ -1,0 +1,29 @@
+{
+  "scope": "T184 exact train old prefix and fold map; no social source open; extra EGC mask",
+  "rows": 11603,
+  "runs": 22904,
+  "oldPositions": 357594,
+  "stable": 354220,
+  "egcExcluded": 3374,
+  "counts": [
+    117331,
+    119749,
+    117140
+  ],
+  "fullCounts": [
+    118476,
+    120902,
+    118216
+  ],
+  "excluded": [
+    1145,
+    1153,
+    1076
+  ],
+  "rowCounts": [
+    3857,
+    3903,
+    3843
+  ],
+  "socialHard": 17544
+}

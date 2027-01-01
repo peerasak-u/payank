@@ -1,0 +1,83 @@
+{
+  "scope": "Historical fit diagnostic only, not independent. Frozen b18/b20 same seed; top10% train gradient-cancel parent flags, low<=3 vs high>=7 of 31 features, actual token boundary correctness on EGC Thai positions. Matched strata source, Thai-run length, mean log2(1+training-feature-use) band and gold cut label, min5 eligible in each, equalized min count weighting. No held/official output or raw records published; not causal proof.",
+  "seeds": {
+    "6101": {
+      "total": {
+        "n": 18515,
+        "baseCorrect": 18090,
+        "wideCorrect": 18131,
+        "baseWrongWideCorrect": 121,
+        "baseCorrectWideWrong": 80
+      },
+      "byExposure": {
+        "low": {
+          "n": 3307,
+          "baseCorrect": 3244,
+          "wideCorrect": 3254,
+          "baseWrongWideCorrect": 22,
+          "baseCorrectWideWrong": 12
+        },
+        "mid": {
+          "n": 8988,
+          "baseCorrect": 8803,
+          "wideCorrect": 8813,
+          "baseWrongWideCorrect": 43,
+          "baseCorrectWideWrong": 33
+        },
+        "high": {
+          "n": 6220,
+          "baseCorrect": 6043,
+          "wideCorrect": 6064,
+          "baseWrongWideCorrect": 56,
+          "baseCorrectWideWrong": 35
+        }
+      },
+      "matched": {
+        "strata": 160,
+        "matchedUnits": 2926,
+        "lowDeltaPP": 0.3269707133875753,
+        "highDeltaPP": 0.36989021411701745,
+        "differencePP": 0.04291950072944223
+      }
+    },
+    "7103": {
+      "total": {
+        "n": 18515,
+        "baseCorrect": 18093,
+        "wideCorrect": 18121,
+        "baseWrongWideCorrect": 111,
+        "baseCorrectWideWrong": 83
+      },
+      "byExposure": {
+        "low": {
+          "n": 3786,
+          "baseCorrect": 3735,
+          "wideCorrect": 3743,
+          "baseWrongWideCorrect": 14,
+          "baseCorrectWideWrong": 6
+        },
+        "mid": {
+          "n": 9037,
+          "baseCorrect": 8849,
+          "wideCorrect": 8865,
+          "baseWrongWideCorrect": 53,
+          "baseCorrectWideWrong": 37
+        },
+        "high": {
+          "n": 5692,
+          "baseCorrect": 5509,
+          "wideCorrect": 5513,
+          "baseWrongWideCorrect": 44,
+          "baseCorrectWideWrong": 40
+        }
+      },
+      "matched": {
+        "strata": 155,
+        "matchedUnits": 3116,
+        "lowDeltaPP": 0.21245484372975756,
+        "highDeltaPP": 0.27040426733574136,
+        "differencePP": 0.05794942360598377
+      }
+    }
+  }
+}

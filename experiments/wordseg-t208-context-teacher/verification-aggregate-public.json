@@ -1,0 +1,27 @@
+{
+  "exactMatrixAlignment": true,
+  "exactOOFRowFoldAlignment": true,
+  "foldCounts": [
+    117331,
+    119749,
+    117140
+  ],
+  "uniqueScoredPositions": 354220,
+  "hardNonEGC": 3374,
+  "hardSocial": 17544,
+  "contextual": {
+    "bceTemperature2": 0.12362416833639145,
+    "brierTemperature2": 0.033369727432727814,
+    "meanAbsFromHard": 0.0916888415813446
+  },
+  "sparse": {
+    "bceTemperature2": 0.11483173072338104,
+    "brierTemperature2": 0.025743022561073303,
+    "meanAbsFromHard": 0.09375349432229996
+  },
+  "contextualCorrectSparseWrong": 3807,
+  "sparseCorrectContextualWrong": 9379,
+  "bothWrong": 5072,
+  "bothCorrect": 335962,
+  "hardTargetExactExcluded": true
+}

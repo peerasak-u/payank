@@ -1,0 +1,5 @@
+# T210 complementary OOF teacher mixture
+
+A training-only contextual teacher T208 was weaker than the existing sparse OOF teacher overall, but correct on thousands of boundaries sparse missed. On exactly the eligible original prefix, use 75% of sparse soft target and 25% contextual soft target (both already 80% hard /20% soft); untouched non-EGC excluded positions retain sparse control; social suffix hard unchanged. Same b20 3bit QAT parameters, p06 ep4 threshold-.3 and two fixed seeds as T197. No held/official or ratio tuning.
+
+Historic fit: seed6101 91.972754→91.986900 (+.014146 pp), seed7103 91.614367→91.929353 (+.314985 pp), mean +.164566 pp. Stored packages 87,789/87,771 B, smaller than matched 88,607/88,507 B; experimental only. All exact packed/plain and independent direct feature-score parity passes (785 rows/18,714 positions per seed). No independent evidence or promotion. Archive source and numeric aggregates only; private vectors/models/data retained locally, not distributed.
