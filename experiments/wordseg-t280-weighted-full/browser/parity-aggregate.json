@@ -1,0 +1,37 @@
+{
+  "scope": "Private T280 browser-compatible ESM stage; real local HTTP fetch and exact parity on own raw training plus demos, no actual browser device test, no score or live change",
+  "modelNodeBytes": 81560,
+  "browserRawAssets": 92703,
+  "tableBytes": 524296,
+  "weightChecks": 1048576,
+  "rawRows": 10698,
+  "demoRows": 80,
+  "logits": 504093,
+  "httpRequests": [
+    "/abbr-model.bin",
+    "/t280/result.json",
+    "/t280/weights.rans"
+  ],
+  "files": [
+    {
+      "file": "browser-loader.mjs",
+      "bytes": 15213,
+      "sha256": "e425f16bc71c26bb35947ff4601db71fe9052f9adb7ffdb52d2d4b87840bcee4"
+    },
+    {
+      "file": "abbr-model.bin",
+      "bytes": 5252,
+      "sha256": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b"
+    },
+    {
+      "file": "t280/result.json",
+      "bytes": 64,
+      "sha256": "2b0fe52237e738336b7e14bf919bc47b069d7e9e2a8a68211a73dd72a89e6184"
+    },
+    {
+      "file": "t280/weights.rans",
+      "bytes": 72174,
+      "sha256": "5521416fc5bf55581e846488c89a6cf11e35500418da26dc364603afabd3911f"
+    }
+  ]
+}
