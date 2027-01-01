@@ -1,0 +1,6 @@
+{
+  "scope": "Private proposed curated v15 cumulative S-only patch, not replacement or model promotion. Full original rows preserved except cumulative independently reviewed target boundaries and nested LONG mask if required.",
+  "rows": 10698,
+  "changedRows": 95,
+  "maskedLongPositions": 0
+}

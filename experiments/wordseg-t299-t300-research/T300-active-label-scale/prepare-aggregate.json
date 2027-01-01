@@ -1,0 +1,23 @@
+[
+  {
+    "fold": 0,
+    "positions": 216135,
+    "modifiedS": 63,
+    "otherColsIdentical": true,
+    "outerExcluded": true
+  },
+  {
+    "fold": 1,
+    "positions": 215683,
+    "modifiedS": 67,
+    "otherColsIdentical": true,
+    "outerExcluded": true
+  },
+  {
+    "fold": 2,
+    "positions": 218014,
+    "modifiedS": 60,
+    "otherColsIdentical": true,
+    "outerExcluded": true
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "context-f0-s6101-ep4": {
+    "exactWeightChecks": 1048576,
+    "packageBytes": 67246
+  },
+  "context-f0-s7103-ep4": {
+    "exactWeightChecks": 1048576,
+    "packageBytes": 67311
+  },
+  "context-f1-s6101-ep4": {
+    "exactWeightChecks": 1048576,
+    "packageBytes": 67980
+  },
+  "context-f1-s7103-ep4": {
+    "exactWeightChecks": 1048576,
+    "packageBytes": 68061
+  },
+  "context-f2-s6101-ep4": {
+    "exactWeightChecks": 1048576,
+    "packageBytes": 67945
+  },
+  "context-f2-s7103-ep4": {
+    "exactWeightChecks": 1048576,
+    "packageBytes": 67881
+  }
+}

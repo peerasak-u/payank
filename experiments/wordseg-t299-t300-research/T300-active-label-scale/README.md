@@ -1,0 +1,5 @@
+# T300 cumulative active label audit
+
+Second original-fold-only high-confidence disagreement batch, excluding every root reviewed in T298 and old T289 reviewed rows. 300 new distinct-root targets, six independent blind target reviewers, 195 high-consensus points; 46 proposed corrections (45 missing cuts, 1 extra cut). Combine with T298 for 95 total independently adjudicated corrections (92 missing /3 extra). Private v15 candidate is separate from immutable v13; original raw unchanged, no LONG mask needed.
+
+Matched label-only hard-S b20 three-fold OOF vs T274, corrected complementary training supports 63/67/60 positions, no held label change. Word F1 +.017/+ .056 pp, long raw-OOV recall +.254/+ .102 pp. Both seeds improve descriptively but paired mean Word F1 95% CI lower −.01756 pp, fixed gate fails. No full model transfer or official/retired/supplemental evaluation. Preserve curated label patch candidate and actual fold weights privately. Further label QA can improve corpus cleanliness independently of this small score; avoid repeated OOF score-based tuning.

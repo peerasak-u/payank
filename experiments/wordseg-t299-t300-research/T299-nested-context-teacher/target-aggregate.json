@@ -1,0 +1,91 @@
+{
+  "groupExclusionVerified": true,
+  "outerPositionsNeverUsedInFitOrTargets": true,
+  "exactT278ReproductionAndNonEGCFallback": true,
+  "folds": [
+    {
+      "outerFold": 0,
+      "positions": 216135,
+      "contextBlended": 213906,
+      "exactSparseFallback": 2229,
+      "changed": 213906,
+      "meanAbsDelta": 0.0038609523326158524,
+      "sparseRightContextWrong": 7821,
+      "contextRightSparseWrong": 2890,
+      "sparseAgreement": 0.9684955073723972,
+      "contextAgreement": 0.9454433255729152,
+      "sources": [
+        {
+          "fitFold": 1,
+          "scoreFold": 2,
+          "fitPositions": 109233,
+          "scorePositions": 106902,
+          "contextPositions": 105826
+        },
+        {
+          "fitFold": 2,
+          "scoreFold": 1,
+          "fitPositions": 106902,
+          "scorePositions": 109233,
+          "contextPositions": 108080
+        }
+      ]
+    },
+    {
+      "outerFold": 1,
+      "positions": 215683,
+      "contextBlended": 213462,
+      "exactSparseFallback": 2221,
+      "changed": 213461,
+      "meanAbsDelta": 0.003828975837677717,
+      "sparseRightContextWrong": 7833,
+      "contextRightSparseWrong": 3032,
+      "sparseAgreement": 0.9665514236725975,
+      "contextAgreement": 0.9440603011308805,
+      "sources": [
+        {
+          "fitFold": 0,
+          "scoreFold": 2,
+          "fitPositions": 108781,
+          "scorePositions": 106902,
+          "contextPositions": 105826
+        },
+        {
+          "fitFold": 2,
+          "scoreFold": 0,
+          "fitPositions": 106902,
+          "scorePositions": 108781,
+          "contextPositions": 107636
+        }
+      ]
+    },
+    {
+      "outerFold": 2,
+      "positions": 218014,
+      "contextBlended": 215716,
+      "exactSparseFallback": 2298,
+      "changed": 215716,
+      "meanAbsDelta": 0.0037804394960403442,
+      "sparseRightContextWrong": 7614,
+      "contextRightSparseWrong": 2878,
+      "sparseAgreement": 0.9683843572104063,
+      "contextAgreement": 0.9464295647981605,
+      "sources": [
+        {
+          "fitFold": 0,
+          "scoreFold": 1,
+          "fitPositions": 108781,
+          "scorePositions": 109233,
+          "contextPositions": 108080
+        },
+        {
+          "fitFold": 1,
+          "scoreFold": 0,
+          "fitPositions": 109233,
+          "scorePositions": 108781,
+          "contextPositions": 107636
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "scope": "Within original fold grouped half-crossfit high-confidence conflicting targets, own training only",
+  "rows": 10698,
+  "positions": 324916,
+  "folds": [
+    {
+      "fold": 0,
+      "candidates0": 496,
+      "candidates1": 103,
+      "chosenEach": 50,
+      "selected": 100,
+      "roots": 100
+    },
+    {
+      "fold": 1,
+      "candidates0": 445,
+      "candidates1": 136,
+      "chosenEach": 50,
+      "selected": 100,
+      "roots": 100
+    },
+    {
+      "fold": 2,
+      "candidates0": 447,
+      "candidates1": 117,
+      "chosenEach": 50,
+      "selected": 100,
+      "roots": 100
+    }
+  ]
+}

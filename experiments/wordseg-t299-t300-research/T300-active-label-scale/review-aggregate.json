@@ -1,0 +1,43 @@
+{
+  "scope": "High-confidence two blind target-only agreement; actual legacy S corrections proposed, original rows and held gold immutable.",
+  "folds": [
+    {
+      "fold": 0,
+      "rows": 100,
+      "reviewerAgree": 66,
+      "bothHigh": 63,
+      "consensusHigh": 62,
+      "keptOriginal": 47,
+      "corrected": 15,
+      "old0to1": 15,
+      "old1to0": 0
+    },
+    {
+      "fold": 1,
+      "rows": 100,
+      "reviewerAgree": 73,
+      "bothHigh": 73,
+      "consensusHigh": 73,
+      "keptOriginal": 55,
+      "corrected": 18,
+      "old0to1": 18,
+      "old1to0": 0
+    },
+    {
+      "fold": 2,
+      "rows": 100,
+      "reviewerAgree": 77,
+      "bothHigh": 60,
+      "consensusHigh": 60,
+      "keptOriginal": 47,
+      "corrected": 13,
+      "old0to1": 12,
+      "old1to0": 1
+    }
+  ],
+  "totalSelected": 300,
+  "newCorrectionCount": 46,
+  "priorCorrectionCount": 49,
+  "correctionCount": 95,
+  "trainGate": true
+}

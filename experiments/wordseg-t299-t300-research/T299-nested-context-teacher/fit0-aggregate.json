@@ -1,0 +1,85 @@
+{
+  "fitFold": 0,
+  "params": 73281,
+  "gradientMaxError": 0.00024103978648781776,
+  "seed": 6101,
+  "trainPositions": 107636,
+  "scorePositions": 213906,
+  "epochs": [
+    {
+      "epoch": 1,
+      "positions": 107636,
+      "accuracyOnline": 0.8592849975844513,
+      "loss": 0.2952377041305848,
+      "seconds": 10.1777822971344
+    },
+    {
+      "epoch": 2,
+      "positions": 107636,
+      "accuracyOnline": 0.9253688357055261,
+      "loss": 0.17507165881741335,
+      "seconds": 5.254461765289307
+    },
+    {
+      "epoch": 3,
+      "positions": 107636,
+      "accuracyOnline": 0.9392675313092274,
+      "loss": 0.1466745543363394,
+      "seconds": 5.238831996917725
+    },
+    {
+      "epoch": 4,
+      "positions": 107636,
+      "accuracyOnline": 0.948232933219369,
+      "loss": 0.12883097269890764,
+      "seconds": 4.96422004699707
+    },
+    {
+      "epoch": 5,
+      "positions": 107636,
+      "accuracyOnline": 0.9524415623025754,
+      "loss": 0.11863085684838987,
+      "seconds": 10.539774417877197
+    },
+    {
+      "epoch": 6,
+      "positions": 107636,
+      "accuracyOnline": 0.9583875283362444,
+      "loss": 0.10668802330513857,
+      "seconds": 24.715194940567017
+    }
+  ],
+  "steps": 1326,
+  "oof": [
+    {
+      "scoreFold": 1,
+      "metrics": {
+        "n": 108080,
+        "agreement": 0.9480292376017765,
+        "boundaryF1": 0.9011839628450293,
+        "precision": 0.8673258609596695,
+        "recall": 0.9377929115407148,
+        "bce": 0.1347944140434265,
+        "brier": 0.03906528651714325,
+        "pMean": 0.27188101410865784,
+        "targetMean": 0.25270169973373413
+      }
+    },
+    {
+      "scoreFold": 2,
+      "metrics": {
+        "n": 105826,
+        "agreement": 0.94632698958668,
+        "boundaryF1": 0.899600523208541,
+        "precision": 0.865956577962295,
+        "recall": 0.935964396057084,
+        "bce": 0.14160223305225372,
+        "brier": 0.04064478725194931,
+        "pMean": 0.2768649756908417,
+        "targetMean": 0.2569122910499573
+      }
+    }
+  ],
+  "teacherBytes": 298568,
+  "fitOwnFoldOnly": true
+}
