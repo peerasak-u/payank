@@ -1,0 +1,37 @@
+{
+  "scope": "Private T292 browser-compatible ESM stage; real local HTTP fetch and exact parity on own raw training plus demos, no actual browser device test, no score or live change",
+  "modelNodeBytes": 86905,
+  "browserRawAssets": 98048,
+  "tableBytes": 524296,
+  "weightChecks": 1048576,
+  "rawRows": 10698,
+  "demoRows": 80,
+  "logits": 504093,
+  "httpRequests": [
+    "/abbr-model.bin",
+    "/t292/result.json",
+    "/t292/weights.rans"
+  ],
+  "files": [
+    {
+      "file": "browser-loader.mjs",
+      "bytes": 15213,
+      "sha256": "6651e43784e856a05652b858952812f3be4f26e16322200026e74899360c4764"
+    },
+    {
+      "file": "abbr-model.bin",
+      "bytes": 5252,
+      "sha256": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b"
+    },
+    {
+      "file": "t292/result.json",
+      "bytes": 64,
+      "sha256": "d0d29ba4ed74243c9d7c085d1bc020a5cf39527fe622350feb52873cc1384242"
+    },
+    {
+      "file": "t292/weights.rans",
+      "bytes": 77519,
+      "sha256": "97476fc0e671eec37093a19b40384dfbce7656b8f92c7837c5efbcfdb0182aba"
+    }
+  ]
+}

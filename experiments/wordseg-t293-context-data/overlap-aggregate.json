@@ -1,0 +1,33 @@
+{
+  "submitted": 323,
+  "eligible": 120,
+  "focus": 108,
+  "contrasts": 12,
+  "byAuthor": {
+    "('daily', 'focus')": 89,
+    "('technical', 'focus')": 19,
+    "('daily', 'contrast')": 6,
+    "('technical', 'contrast')": 6
+  },
+  "excluded": {
+    "focus-seen-v13-old-cohort": 154,
+    "no-matched-retained-focus-key": 49
+  },
+  "batches": [
+    40,
+    40,
+    40
+  ],
+  "refCounts": {
+    "trainAndOldAuthored": 10818,
+    "officialRaw": {
+      "tud": 363,
+      "pud": 1000,
+      "ws160": 160,
+      "vistec": 10000,
+      "bestdd": 13072,
+      "orchidndd": 1747,
+      "khm": 13731
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "scope": "Original preregistered strict three-way entire-row blind agreement, no post-result relaxation.",
+  "batches": [
+    {
+      "batch": 0,
+      "rows": 40,
+      "valid": 40,
+      "illegal": 0,
+      "allHigh": 22,
+      "exactS": 31,
+      "exactL": 19,
+      "strict": 14,
+      "focus": 14,
+      "contrast": 0
+    },
+    {
+      "batch": 1,
+      "rows": 40,
+      "valid": 40,
+      "illegal": 0,
+      "allHigh": 7,
+      "exactS": 25,
+      "exactL": 31,
+      "strict": 7,
+      "focus": 6,
+      "contrast": 1
+    },
+    {
+      "batch": 2,
+      "rows": 40,
+      "valid": 40,
+      "illegal": 0,
+      "allHigh": 10,
+      "exactS": 31,
+      "exactL": 21,
+      "strict": 7,
+      "focus": 7,
+      "contrast": 0
+    }
+  ],
+  "strictFocus": 27,
+  "strictMatchedContrast": 1,
+  "unmatchedAfterReview": 0,
+  "gate": false,
+  "accepted": 28
+}
