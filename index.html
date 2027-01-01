@@ -3,65 +3,72 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Payank WordSeg — Thai word segmentation using a grammar-first syllable encoder and tiny quantized sparse boundary models. ทดลองตัดคำไทยบนเครื่องคุณ">
-<meta name="theme-color" content="#f8f7f2">
+<meta name="description" content="Payank WordSeg — Thai word segmentation using a grammar-first syllable encoder and tiny dictionary-free word segmentation model. ทดลองตัดคำไทยบนเครื่องคุณ">
+<meta name="theme-color" content="#ffffff">
 <title>Payank · พยางค์ — Thai Word Segmentation</title>
-<link rel="stylesheet" href="./wordseg/playground.css?v=marketing1">
+<link rel="stylesheet" href="./wordseg/playground.css?v=single-benchmark1">
 </head>
 <body>
-<header><nav class="wrap"><a class="brand" href="./">Payank <span>พยางค์</span></a><div class="nav-links"><a href="./syllables.html">แบ่งพยางค์</a><a href="https://github.com/peerasak-u/payank">GitHub ↗</a></div></nav></header>
+<header><nav class="wrap"><a class="brand" href="./">Payank <span>พยางค์</span></a><div class="nav-links"><a href="#benchmark">Benchmark</a><a href="./syllables.html">แบ่งพยางค์</a><a href="https://github.com/peerasak-u/payank">GitHub ↗</a></div></nav></header>
 <main class="wrap">
 <section class="hero hero-compact">
- <div class="hero-copy"><div class="eyebrow">THAI WORD SEGMENTATION · OPEN SOURCE</div><h1>ตัดคำไทย <span>เบาและเป็นส่วนตัว</span></h1><p>แยกคำจากข้อความภาษาไทยด้วยโมเดลขนาดเล็ก ทำงานบนอุปกรณ์ของคุณ ไม่ส่งข้อความไปที่เซิร์ฟเวอร์</p></div>
- <div class="trust"><div><strong>42.6 KB</strong><span>ขนาดโมเดล¹</span></div><div><strong>79.51%</strong><span>คะแนน Word F1²</span></div></div>
+ <div class="hero-copy"><div class="eyebrow">THAI WORD SEGMENTATION · OPEN SOURCE</div><h1>ตัดคำไทย <span>เบาและเป็นส่วนตัว</span></h1><p>แยกคำภาษาไทยด้วยโมเดลขนาดเล็ก ไม่ใช้พจนานุกรมคำหรือตัวย่อแบบตายตัว ทำงานบนอุปกรณ์ของคุณ ไม่ส่งข้อความไปที่เซิร์ฟเวอร์</p></div>
+ <div class="trust"><div><strong>42.6 KB</strong><span>แพ็กเกจ Node¹</span></div><div><strong>79.51%</strong><span>Word F1²</span></div></div>
 </section>
 <section class="card" id="playground" aria-labelledby="playtitle">
  <div class="card-head"><div><h2 id="playtitle">ลองตัดคำได้เลย</h2></div><div class="status" id="status" role="status">กำลังโหลดโมเดล…</div></div>
- <div class="model-bar"><label for="model">Model</label><select id="model" aria-label="เลือกโมเดล"><option value="t131" selected>ทั่วไป · T131 (แนะนำ)</option><option value="t171">เล็กพิเศษ · T171</option><option value="t23">ความแม่นยำสูงสุด · T23</option><option value="t25">รุ่นไม่ใช้รายการตัวย่อ · T25</option></select><span id="model-note" class="subtle">ขนาดเล็ก เหมาะกับการใช้งานทั่วไป</span></div>
  <div class="grid">
   <div class="pane"><div class="pane-top"><label for="input">ข้อความของคุณ</label><button id="clear" type="button">ล้าง</button></div><textarea id="input" lang="th" spellcheck="false" placeholder="พิมพ์หรือวางข้อความภาษาไทย…">สามารถวางไว้ที่หน้าประตูได้เลยจ้า</textarea><div class="meta"><span id="chars"></span><span>ไม่เกิน 12,000 หน่วยอักขระ UTF-16</span></div></div>
   <div class="pane"><div class="pane-top"><strong>ผลการตัดคำ</strong><span class="subtle" id="elapsed">—</span></div><div id="tokens" lang="th" aria-label="ผลการตัดคำ" aria-live="polite"></div><div class="meta" id="counts"></div><div class="detail" id="detail">แตะคำเพื่อดูตำแหน่งในข้อความต้นฉบับ</div></div>
  </div>
  <div class="actions"><div class="copy-actions"><button id="copy-pipe" class="primary" type="button" disabled>คัดลอก |</button><button id="copy-json" type="button" disabled>คัดลอก JSON</button><button id="copy-input" type="button">คัดลอกข้อความ</button></div><span id="copy-status" role="status" class="subtle"></span></div>
  <div class="browser-bench"><button id="speed-test" type="button">ทดสอบความเร็ว</button><span id="speed-result" role="status" class="subtle">ทดสอบด้วย 100 ข้อความตัวอย่างบนเครื่องนี้</span></div>
- <div class="example-panel"><div class="pane-top"><div><h3>ตัวอย่าง <span id="example-count"></span></h3><p class="subtle">เลือกข้อความตัวอย่างแล้วลองได้ทันที</p></div></div><div class="example-controls"><label for="group" class="visually-hidden">ประเภทตัวอย่าง</label><select id="group"></select><button id="load-group" type="button">ใส่ทั้งกลุ่ม</button><button id="copy-group" type="button">คัดลอกกลุ่ม</button><button id="copy-all" type="button">คัดลอกทั้งหมด</button></div><div class="examples" id="examples"></div><p class="subtle">ตัวอย่างเพื่อทดลองทั่วไป ไม่ใช่ชุดทดสอบมาตรฐาน</p></div>
+ <details class="example-panel"><summary>ลองข้อความตัวอย่าง <span id="example-count"></span></summary><p class="subtle">เลือกข้อความตัวอย่างแล้วลองได้ทันที</p><div class="example-controls"><label for="group" class="visually-hidden">ประเภทตัวอย่าง</label><select id="group"></select><button id="load-group" type="button">ใส่ทั้งกลุ่ม</button><button id="copy-group" type="button">คัดลอกกลุ่ม</button><button id="copy-all" type="button">คัดลอกทั้งหมด</button></div><div class="examples" id="examples"></div><p class="subtle">ตัวอย่างเพื่อทดลองทั่วไป ไม่ใช่ชุดทดสอบมาตรฐาน</p></details>
  <noscript>กรุณาเปิด JavaScript เพื่อทดลอง โปรแกรมไม่ส่งข้อความไปประมวลผลที่เซิร์ฟเวอร์</noscript>
 </section>
-<div class="footnotes subtle">¹ ขนาดแพ็กเกจ Node ของ T131 · ² คะแนน Word F1 บน OpenThai (ไม่ใช่อัตราความถูกต้องทั้งประโยค)</div>
-<details class="technical" id="technical"><summary>รายละเอียดโมเดล ผลทดสอบ และวิธีทำงาน <span>ข้อมูลสำหรับนักพัฒนา</span></summary>
-<section class="section" id="architecture">
- <div class="eyebrow">01 / ARCHITECTURE</div><h2>จากพยางค์สู่คำ</h2>
- <p class="intro">T131 และ T171 รุ่นขนาดเล็กใช้ grammar ของ Payank กับ sparse boundary classifier ที่ฝึกแบบ quantization-aware (QAT) เก็บน้ำหนัก 4 ระดับใน 2 บิต และบีบอัดแบบ lossless rANS ใช้ classifier รูปสะกดสำหรับตัวย่อ ไม่ใช้รายการคำหรือตัวย่อคงที่</p>
- <div class="two"><div><h3>T131 Universal · ค่าเริ่มต้น</h3><p>โมเดล compact สำหรับการใช้งานทั่วไป คะแนน Word F1 79.514% บน OpenThai; stored Node package 42,587 bytes</p></div><div><h3>T171 Compact · ทางเลือก</h3><p>รันด้วยโครงสร้างเดียวกันและ weights ที่เล็กลงจากการฝึก distillation; Word F1 79.485% · stored Node package 36,777 bytes</p></div></div>
- <p class="subtle">ด้านล่างคือโครงสร้างของ T23 รุ่นเดิมที่ยังเลือกทดลองได้ คะแนนสูงกว่าแต่มีขนาดใหญ่กว่า</p>
- <p class="intro">T23 Multi-Expert Exact V2 คือรุ่นที่ได้คะแนน OpenThai สูงสุดของ Payank ณ วันที่ 31 ธ.ค. 2026. เป็น sparse boundary classifier ไม่ใช่ CNN ensemble และไม่ใช่ LLM</p>
- <div class="pipeline">
-  <article><span>01</span><h3>Payank grammar</h3><p>แยกช่วงอักษรไทยและวิเคราะห์พยางค์ด้วยกฎรูปสะกด เปิดใช้ grammar แต่ปิด lexicon/context ของชั้นเดิม เก็บตำแหน่งที่อนุญาตให้ตัดได้</p></article>
-  <article><span>02</span><h3>Shared INT8 backbone</h3><p>41 sparse hashed features ต่อ boundary จากพยางค์ปัจจุบัน/ข้างเคียง รูปสะกด และอักขระซ้าย–ขวาสูงสุด 5 ตัว รวมคะแนนจากตาราง INT8 1 MiB</p></article>
-  <article><span>03</span><h3>4 residual experts</h3><p>20 local features ป้อน expert สี่ชุด (32,768 น้ำหนักต่อชุด) พร้อม softmax router ที่ผสมคะแนนตามแต่ละ boundary ไม่ได้กำหนดว่า expert ใดเป็นบาลีหรือเขมร</p></article>
-  <article><span>04</span><h3>Decode &amp; postprocess</h3><p>ตัดเมื่อคะแนนรวมมากกว่า 0.5: backbone + 0.75 × ผล expert แบบถ่วงน้ำหนัก แล้วจัดการอักขระผสม ตัวเลข และตัวย่อ 30 รายการ</p></article>
- </div>
- <div class="formula"><code>score = base + 0.75 × Σ softmax(router)[k] × expert[k]</code><span>cut if score &gt; 0.5</span></div>
- <div class="two"><div><h3>ไม่ใช่ dictionary-free แบบ 100%</h3><p>T23 ไม่มี dictionary คำไทยทั่วไป แต่มีรายการตัวย่อคงที่ 30 รายการ เช่น พ.ศ. และ ก.พ. ส่วน T25 ใช้โมเดลรูปสะกดตัวย่อแทนรายการดังกล่าว เลือก T25 ใน playground เพื่อเปรียบเทียบ</p></div><div><h3>ข้อจำกัด</h3><p>คำทับศัพท์ ชื่อใหม่ คำประสม และคำที่กำกวมตามบริบทยังผิดได้ อีกทั้ง hashed lexical features อาจเรียนรู้รูปคำที่เคยพบ ไม่ใช่การเข้าใจความหมายแบบมนุษย์ การทดลอง structural grammar T35 ยังไม่เพิ่มคะแนนหลัก</p></div></div>
- <a href="https://github.com/peerasak-u/payank/tree/experiment/wordseg-clean-night/experiments/wordseg-t23-multi-expert-exact-v2">โค้ดและ weights รุ่นที่ freeze แล้ว ↗</a>
+<div class="footnotes subtle">¹ ขนาดแพ็กเกจ Node รวมโมเดล · ² คะแนน Word F1 ไม่ใช่อัตราความถูกต้องทั้งประโยค</div>
+<section id="benchmark" class="benchmark-section" aria-labelledby="bench-title">
+ <div class="eyebrow">OPEN THAI WORD SEGMENTATION BENCHMARK</div><h2 id="bench-title">เล็กแค่ไหน เร็วแค่ไหน และแม่นแค่ไหน</h2>
+ <p class="intro">วัดจากข้อความเดียวกัน 40,073 ข้อ ใน 7 ชุดทดสอบ แสดง Word F1 ที่วัดจริง ยิ่งสูงยิ่งดี</p>
+ <div class="table-wrap"><table class="compare"><thead><tr><th scope="col">Word F1</th><th scope="col" class="our-head">Payank</th><th scope="col">Khammoon</th><th scope="col">LATTE-Lite</th></tr></thead><tbody>
+<tr><th scope="row">TUD</th><td><span>81.16%</span></td><td><span>85.52%</span></td><td class="winner"><span>90.29%</span><small class="unit">short</small><span class="visually-hidden"> คะแนนสูงสุด</span></td></tr>
+<tr><th scope="row">PUD</th><td><span>78.79%</span></td><td><span>79.90%</span></td><td class="winner"><span>86.19%</span><small class="unit">long</small><span class="visually-hidden"> คะแนนสูงสุด</span></td></tr>
+<tr><th scope="row">Wisesight-160</th><td><span>82.10%</span></td><td><span>82.87%</span></td><td class="winner"><span>88.37%</span><small class="unit">short</small><span class="visually-hidden"> คะแนนสูงสุด</span></td></tr>
+<tr><th scope="row">VISTEC</th><td><span>79.92%</span></td><td><span>75.68%</span></td><td class="winner"><span>92.77%</span><small class="unit">long</small><span class="visually-hidden"> คะแนนสูงสุด</span></td></tr>
+<tr><th scope="row">BEST</th><td><span>78.69%</span></td><td><span>82.17%</span></td><td class="winner"><span>86.97%</span><small class="unit">short</small><span class="visually-hidden"> คะแนนสูงสุด</span></td></tr>
+<tr class="payank-win"><th scope="row">ORCHID</th><td class="winner"><span>81.25%</span><span class="visually-hidden"> คะแนนสูงสุด</span></td><td><span>67.97%</span></td><td><span>79.76%</span><small class="unit">long</small></td></tr>
+<tr><th scope="row">KHM</th><td><span>74.69%</span></td><td><span>98.33%</span></td><td class="winner"><span>98.45%</span><small class="unit">minimal</small><span class="visually-hidden"> คะแนนสูงสุด</span></td></tr>
+<tr class="aggregate-row"><th scope="row">เฉลี่ย 7 ชุด</th><td>79.51%</td><td>81.78%</td><td class="winner">88.97%<small class="unit">ตามหน่วยรายชุด</small><span class="visually-hidden"> คะแนนสูงสุด</span></td></tr>
+ </tbody></table></div>
+ <p class="bench-caption"><span class="winner-key" aria-hidden="true"></span> คะแนนสูงสุดในแต่ละชุด · <strong>Payank ชนะ ORCHID</strong> จาก 3 โมเดลที่แสดง</p>
+ <p class="subtle">LATTE-Lite ใช้หน่วยคำตามกติกาของ benchmark รายชุด (short / long / minimal) ซึ่งเป็นโหมดที่ได้คะแนน Word F1 สูงสุดของ LATTE-Lite ในแต่ละชุดที่วัดครั้งนี้ ไม่ใช่โมเดลโหมดเดียวตลอดการทดสอบ</p>
+ <div class="table-wrap"><table class="compare summary-table"><thead><tr><th scope="col">ภาพรวม</th><th scope="col" class="our-head">Payank</th><th scope="col">Khammoon</th><th scope="col">LATTE-Lite</th></tr></thead><tbody>
+ <tr><th scope="row">Word F1<small>โหมดเดียว</small></th><td>79.51%</td><td>81.78%</td><td class="winner">85.66%<small>short</small></td></tr>
+ <tr><th scope="row">Boundary F1<small>โหมดเดียว</small></th><td>90.20%</td><td>91.32%</td><td class="winner">93.31%<small>short</small></td></tr>
+ <tr><th scope="row">ขนาด<small>ไม่รวม dependencies</small></th><td class="winner">42.6 KB</td><td>4.25 MB</td><td>3.83 MB</td></tr>
+ <tr><th scope="row">ความเร็ว<small>CPU / 100 ข้อความ</small></th><td class="winner">29.71 ms</td><td>365.03 ms</td><td>316.69 ms<small>short</small></td></tr>
+ </tbody></table></div>
+ <p class="bench-caption"><strong>ขนาดเล็กกว่า ~90–100 เท่า · ใช้เวลา CPU น้อยกว่า ~11–12 เท่า</strong> ในการวัดแบบทีละข้อความนี้</p>
+ <p class="subtle">ขนาด Payank คือ stored Node package; Khammoon คือ ONNX + code; LATTE-Lite คือ model assets รวม dictionary (ไม่รวม Python/ONNX Runtime/NumPy/Node runtime) · เวลา median อุ่นเครื่องแล้ว แบบทีละข้อความใน CPU ที่ pin ไว้ หนึ่ง thread ไม่รวมเวลาโหลดโมเดล ไม่ใช่ผลทดสอบทุกอุปกรณ์</p>
+ <details class="technical" id="technical"><summary>ระเบียบการทดสอบและรายละเอียดสำหรับนักพัฒนา</summary>
+ <section class="section"><h3>วิธีทำงานของ Payank</h3><p>ใช้กฎรูปสะกดและพยางค์ภาษาไทยร่วมกับโมเดลทำนายขอบเขตคำจากบริบท (sparse boundary classifier, quantization-aware training, น้ำหนัก 4 ระดับแบบ 2-bit และ lossless rANS) พร้อมตัวจำแนกตัวย่อที่เรียนรู้รูปสะกด ไม่ใช้รายการคำหรือรายการตัวย่อคงที่ในการตัดคำ</p>
+ <p>ขนาดแพ็กเกจ Node ที่บีบอัดแล้ว 42,587 bytes; browser โหลดไฟล์โมเดลรวม 53,194 bytes ก่อน HTTP compression ไม่รวม HTML/CSS/UI หรือ RAM · <a href="./wordseg/compact/assets.json">รายละเอียดขนาดไฟล์และ SHA-256</a> · <a href="./wordseg/compact/verification.json">ตรวจความตรงกันของผลลัพธ์กับโมเดล Node ครบ 40,073 ข้อ</a></p>
+ <h3>คะแนนจริง (Word F1 / Boundary F1)</h3><p>Payank: 79.5136% / 90.1954% · Khammoon: 81.7770% / 91.3163% · LATTE-Lite short คงที่: 85.6592% / 93.3070% · LATTE-Lite ตามหน่วยที่ benchmark กำหนดในแต่ละชุด: 88.9701% / 94.8148% (ไม่ใช่โหมดเดียว)</p>
+ <div class="table-wrap"><table class="compare"><thead><tr><th scope="col">Boundary F1</th><th scope="col">Payank</th><th scope="col">Khammoon</th><th scope="col">LATTE-Lite</th></tr></thead><tbody><tr><th scope="row">TUD</th><td><span>91.83%</span></td><td><span>93.93%</span></td><td class="winner"><span>95.91%</span><small class="unit">short</small><span class="visually-hidden"> คะแนนสูงสุด</span></td></tr>
+<tr><th scope="row">PUD</th><td><span>90.97%</span></td><td><span>91.46%</span></td><td class="winner"><span>94.23%</span><small class="unit">long</small><span class="visually-hidden"> คะแนนสูงสุด</span></td></tr>
+<tr><th scope="row">Wisesight-160</th><td><span>90.62%</span></td><td><span>91.38%</span></td><td class="winner"><span>94.00%</span><small class="unit">short</small><span class="visually-hidden"> คะแนนสูงสุด</span></td></tr>
+<tr><th scope="row">VISTEC</th><td><span>89.86%</span></td><td><span>88.07%</span></td><td class="winner"><span>96.61%</span><small class="unit">long</small><span class="visually-hidden"> คะแนนสูงสุด</span></td></tr>
+<tr><th scope="row">BEST</th><td><span>89.99%</span></td><td><span>91.91%</span></td><td class="winner"><span>94.27%</span><small class="unit">short</small><span class="visually-hidden"> คะแนนสูงสุด</span></td></tr>
+<tr class="payank-win"><th scope="row">ORCHID</th><td class="winner"><span>89.85%</span><span class="visually-hidden"> คะแนนสูงสุด</span></td><td><span>83.24%</span></td><td><span>89.42%</span><small class="unit">long</small></td></tr>
+<tr><th scope="row">KHM</th><td><span>88.24%</span></td><td><span>99.22%</span></td><td class="winner"><span>99.28%</span><small class="unit">minimal</small><span class="visually-hidden"> คะแนนสูงสุด</span></td></tr></tbody></table></div>
+ <p>OpenThai2.0 WordSeg Benchmark 1.0: ข้อความ 40,073 รายการ คะแนน F1 ระดับ corpus ของแต่ละชุด แล้วเฉลี่ย 7 ชุดด้วยน้ำหนักเท่ากัน (ไม่ใช่ pooled F1) ทุกระบบใช้ข้อมูล input เดียวกัน แต่แนวทางตัดคำและประวัติข้อมูลฝึกแตกต่างกัน จึงไม่รับประกันว่าทุกชุดไม่เคยปรากฏขณะฝึกในทุกโมเดล โดยเฉพาะ KHM เป็นเกณฑ์ morpheme ของ Khammoon และ BEST อาจทับซ้อนข้อมูลฝึกของระบบอื่น Payank ไม่ใช้ benchmark นี้ในการฝึกหรือตั้ง threshold</p>
+ <h3>ขนาดและความเร็ว</h3><p>Payank T131: 42,587 B package · Khammoon ONNX + code: 4,250,219 B · LATTE-Lite model assets: 3,827,372 B (รวม dictionary 844,547 B; ไม่รวม Python package code 27,635 B) · ไม่รวม dependencies ของทุกระบบ ขนาด stored package และ model assets ไม่ใช่ RAM ขณะรัน</p>
+ <p>100 ข้อความเดียวกัน (7,146 codepoints), Intel Xeon Platinum 8573C, pinned CPU 8, 1 thread, warm 4 รอบ + วัด 9 รอบ, median CPU time แบบทีละข้อความ; Payank Node, คู่แข่ง ONNX Runtime 1.23.2 + Python. ผลแบบ batch ของคู่แข่งอาจเร็วขึ้น การวัดนี้ไม่รวม initialization และ cold start และไม่ใช่ผลบน Mac/มือถือ</p>
+ <p><a href="https://huggingface.co/iapp/OpenThai2.0-LATTE-WordSeg-Lite/tree/d5f39bcfb592763845ad7a5048726b0f62fd47a2">LATTE-Lite model card / benchmark protocol ↗</a> · <a href="https://huggingface.co/typhoon-ai/khammoon/tree/52e6550d3cd41d3a22d0649cb06bcdb67b3bef46">Khammoon model card ↗</a> · <a href="https://arxiv.org/abs/2611.13012">Khammoon paper ↗</a> · <a href="https://arxiv.org/abs/2611.21300">OpenThai benchmark paper ↗</a> · <a href="https://github.com/peerasak-u/payank/blob/experiment/wordseg-clean-night/experiments/WORDSEG_RESEARCH_LOG.md">Payank research log ↗</a></p>
+ </section></details>
 </section>
-<section class="section" id="benchmark"><div class="eyebrow">02 / MEASURED, NOT ESTIMATED</div><h2>ความแม่นยำและความเร็ว</h2>
- <p class="intro">OpenThai WordSeg Benchmark 40,073 ข้อ จาก 7 ชุด: TUD, PUD, Wisesight-160, VISTEC, BEST, ORCHID และ Khammoon. คะแนนเป็นค่าเฉลี่ย F1 ระดับ corpus ของแต่ละชุด ไม่ใช่เปอร์เซ็นต์ประโยคที่ถูกทั้งหมด ไม่มีข้อมูล benchmark ใช้ฝึกหรือเลือก threshold</p>
- <div class="table-wrap"><table><thead><tr><th>Model</th><th>Word F1</th><th>Boundary F1</th><th>Stored Node bytes</th></tr></thead><tbody><tr><td>T131 Universal · default</td><td>79.5136%</td><td>90.1954%</td><td>42,587</td></tr><tr><td>T171 Compact</td><td>79.4852%</td><td>90.1886%</td><td>36,777</td></tr><tr class="highlight"><td>T23 Exact V2 · best</td><td>80.6789%</td><td>90.6522%</td><td>1,227,328</td></tr><tr><td>T25 Strict</td><td>80.6304%</td><td>90.6169%</td><td>1,252,981</td></tr><tr><td>T35 Grammar · rejected</td><td>77.1583%</td><td>88.8645%</td><td>1,261,824</td></tr></tbody></table></div>
- <div class="table-wrap"><table><thead><tr><th>Browser model assets</th><th>Raw bytes (standalone)</th><th>Additional bytes after shared load</th></tr></thead><tbody><tr><td>T131</td><td>53,194</td><td>33,247</td></tr><tr><td>T171</td><td>47,384</td><td>27,437</td></tr></tbody></table></div>
- <p class="subtle">ทั้งสองรุ่นแชร์ runtime กับ abbreviation model รวม 19,947 bytes โหลดเพียงครั้งเดียวในหน้าเว็บ; ตัวเลข browser assets คือขนาดไฟล์โมเดลก่อน HTTP compression (ไม่รวม HTML, CSS, ตัวอย่าง หรือ UI) ไม่ใช่ network transfer หรือ RAM. Node package บีบอัด code และ abbreviation weights ด้วย Brotli จึงมีขนาดเล็กกว่า แต่ไม่ใช่ไฟล์ที่เบราว์เซอร์โหลดโดยตรง · <a href="./wordseg/compact/assets.json">รายละเอียดไฟล์และ SHA-256</a></p>
- <div class="speed"><h3>100 ประโยค · 7,146 อักขระ</h3><p class="subtle">Node.js บน cloud CPU เดียวที่ pin ไว้, 3 processes × 7 warmed repeats, median ของแต่ละรอบ ไม่รวมการโหลดโมเดล</p>
- <div class="bar-row"><span>T23 (serial)</span><div class="bar-track"><i style="width:16.01%"></i></div><b>30.92 ms</b></div>
- <div class="bar-row"><span>LATTE-Lite (batch)</span><div class="bar-track"><i class="alt" style="width:84.08%"></i></div><b>162.39 ms</b></div>
- <div class="bar-row"><span>LATTE-Lite (serial)</span><div class="bar-track"><i class="alt" style="width:100%"></i></div><b>193.14 ms</b></div>
- <p><strong>~6.25×</strong> เร็วกว่า LATTE-Lite serial ในการทดสอบนี้ · <strong>~3,234</strong> ประโยค/วินาที · p95 ต่อประโยค ~0.53 ms. ไม่ใช่การรับประกันความเร็วบน Mac หรือโทรศัพท์ของคุณ</p>
- </div>
- <p class="subtle">ขนาดในตาราง Node คือ stored inference package รวม weights ไม่ใช่ขนาดเว็บหรือ network transfer. Browser adapter เปลี่ยนเฉพาะวิธีโหลดไฟล์ ไม่เปลี่ยน weights หรือการคำนวณ; ตรวจ <a href="./wordseg/compact/verification.json">T131/T171 browser parity กับรุ่นที่ freeze ครบ 40,073 ข้อต่อโมเดล</a> และ <a href="./wordseg/adapter-verification.json">ผลตรวจ T23/T25 รุ่นเดิม</a></p>
- <a href="https://github.com/peerasak-u/payank/blob/experiment/wordseg-clean-night/experiments/WORDSEG_RESEARCH_LOG.md">Research log และประวัติการทดลอง ↗</a> · <a href="https://github.com/peerasak-u/payank/blob/92baf6a81322f7da28483a209bd34e04b4988935/experiments/wordseg-t35-grammar-boundary-encoder/OFFICIAL_DIAGNOSTIC.md">ผล T35 ทั้ง 7 ชุด ↗</a>
-</section>
-</details>
 </main>
 <footer><div class="wrap foot"><span>Payank · Open source · ประมวลผลบนเครื่องคุณ</span><div><a href="./syllables.html">Syllable playground</a> · <a href="./legacy.html">Legacy 2015</a></div></div></footer>
-<script type="module" src="./wordseg/playground.mjs?v=marketing1"></script>
+<script type="module" src="./wordseg/playground.mjs?v=single-benchmark1"></script>
 </body>
 </html>
