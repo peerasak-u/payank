@@ -1,0 +1,3 @@
+{
+  "scope": "T204 restore the ten existing left-right feature pair namespaces 31\u201340 at width b20 under 100,000B experimental cap. T197 matched b20/31-feature control. Same own T170 matrix and frozen T184 OOF targets, QAT 3bit codebook, scale, penalty .06, threshold -.3, fixed epoch4, both seeds. The prior feature pruning was size-motivated; test if wider table allows richer cross-boundary context. No new feature weights access to held/official, no dataset mode tuning. Report all arms and exact direct feature-score runtime parity; historic fit only, no automatic promotion."
+}

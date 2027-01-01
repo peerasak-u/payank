@@ -1,0 +1,3 @@
+# T205 width error diagnostic
+
+Same 785 historical development rows, not held/official. Exact surface membership of own training tokens used only to define OOV diagnostic, not runtime dictionary. T131 known Thai token recall 93.37% (6,353 gold tokens), unseen Thai 51.38% (362 gold tokens). Gold words 8–11 grapheme clusters 68.9% exact. Width b20 compared with matched b18 averages improves unseen Thai recall from 54.83% to 58.70%, and known from 94.00% to 94.35%, with differing false/missing boundary tradeoffs. The two seeds improve unseen recall. This is development diagnostic, not generalization evidence; no per-word examples, training records, or private hashes are published, no future fitting on these diagnostic rows.

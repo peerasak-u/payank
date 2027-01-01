@@ -1,0 +1,3 @@
+# T204 restore ten context pair features to wide model
+
+Same exact own training matrix, OOF targets, b20 3-bit QAT scale/penalty, fixed threshold and 2 seeds as T197; only restore ten existing left-right pair features (31→41). No held or official. Both under experimental-only 100 KB diagnostic cap, historically worse: seed 6101 91.9728→91.7653% (−.2074 pp), 7103 91.6144→91.5590% (−.0553 pp), sizes 92,709/92,852 B vs 88,607/88,507. All exact dense weight decode, packed/plain and direct F32 feature-score parity 785 rows/18,714 positions per arm. Stop configuration; no promotion. No raw records or private matrices distributed.

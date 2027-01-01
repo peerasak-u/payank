@@ -1,0 +1,331 @@
+{
+  "scope": "Matched feature width 41 vs 31 at b20, historical fit only. Exact code decode and packed/plain parity 785. No held/official.",
+  "arms": [
+    {
+      "id": "b20-6101-ep4",
+      "scores": {
+        "old": {
+          "tp": 1271,
+          "pred": 1415,
+          "gold": 1387,
+          "rows": 165,
+          "exact": 108,
+          "falseCut": 62,
+          "missingCut": 34,
+          "micro": 0.907209136331192,
+          "macro": 0.8963111664595746,
+          "objective": 0.9017601513953833
+        },
+        "T54": {
+          "tp": 497,
+          "pred": 546,
+          "gold": 548,
+          "rows": 55,
+          "exact": 31,
+          "falseCut": 16,
+          "missingCut": 18,
+          "micro": 0.9085923217550275,
+          "macro": 0.9104380231624813,
+          "objective": 0.9095151724587545
+        },
+        "T55": {
+          "tp": 254,
+          "pred": 264,
+          "gold": 274,
+          "rows": 36,
+          "exact": 27,
+          "falseCut": 0,
+          "missingCut": 10,
+          "micro": 0.9442379182156134,
+          "macro": 0.9656771105959769,
+          "objective": 0.9549575144057951
+        },
+        "T56": {
+          "tp": 166,
+          "pred": 170,
+          "gold": 168,
+          "rows": 23,
+          "exact": 21,
+          "falseCut": 2,
+          "missingCut": 0,
+          "micro": 0.9822485207100592,
+          "macro": 0.9897260273972602,
+          "objective": 0.9859872740536597
+        },
+        "T57": {
+          "tp": 71,
+          "pred": 73,
+          "gold": 72,
+          "rows": 11,
+          "exact": 10,
+          "falseCut": 1,
+          "missingCut": 0,
+          "micro": 0.9793103448275862,
+          "macro": 0.9793103448275862,
+          "objective": 0.9793103448275862
+        },
+        "T63": {
+          "tp": 664,
+          "pred": 717,
+          "gold": 698,
+          "rows": 69,
+          "exact": 47,
+          "falseCut": 25,
+          "missingCut": 6,
+          "micro": 0.9385159010600707,
+          "macro": 0.9197562629364111,
+          "objective": 0.9291360819982408
+        },
+        "T67": {
+          "tp": 538,
+          "pred": 574,
+          "gold": 572,
+          "rows": 86,
+          "exact": 65,
+          "falseCut": 13,
+          "missingCut": 11,
+          "micro": 0.9389179755671903,
+          "macro": 0.9331361554868856,
+          "objective": 0.936027065527038
+        },
+        "T71": {
+          "tp": 735,
+          "pred": 827,
+          "gold": 818,
+          "rows": 116,
+          "exact": 69,
+          "falseCut": 37,
+          "missingCut": 28,
+          "micro": 0.8936170212765957,
+          "macro": 0.8979853496061067,
+          "objective": 0.8958011854413512
+        },
+        "T84": {
+          "tp": 339,
+          "pred": 357,
+          "gold": 360,
+          "rows": 31,
+          "exact": 23,
+          "falseCut": 5,
+          "missingCut": 8,
+          "micro": 0.9456066945606695,
+          "macro": 0.9517053786716708,
+          "objective": 0.9486560366161702
+        },
+        "T92": {
+          "tp": 964,
+          "pred": 1053,
+          "gold": 1033,
+          "rows": 84,
+          "exact": 42,
+          "falseCut": 38,
+          "missingCut": 18,
+          "micro": 0.9242569511025887,
+          "macro": 0.9255252032823743,
+          "objective": 0.9248910771924814
+        },
+        "T99": {
+          "tp": 502,
+          "pred": 557,
+          "gold": 544,
+          "rows": 44,
+          "exact": 23,
+          "falseCut": 25,
+          "missingCut": 12,
+          "micro": 0.9118982742960945,
+          "macro": 0.911949704809185,
+          "objective": 0.9119239895526398
+        },
+        "T109": {
+          "tp": 530,
+          "pred": 599,
+          "gold": 589,
+          "rows": 65,
+          "exact": 31,
+          "falseCut": 29,
+          "missingCut": 19,
+          "micro": 0.8922558922558923,
+          "macro": 0.8933605957376098,
+          "objective": 0.8928082439967511
+        }
+      },
+      "fresh": 0.9335467260064063,
+      "objective": 0.9176534387008948,
+      "bytes": 92709,
+      "fitsCap": false
+    },
+    {
+      "id": "b20-7103-ep4",
+      "scores": {
+        "old": {
+          "tp": 1264,
+          "pred": 1410,
+          "gold": 1387,
+          "rows": 165,
+          "exact": 108,
+          "falseCut": 62,
+          "missingCut": 39,
+          "micro": 0.903825527350733,
+          "macro": 0.8936826425485448,
+          "objective": 0.8987540849496389
+        },
+        "T54": {
+          "tp": 494,
+          "pred": 543,
+          "gold": 548,
+          "rows": 55,
+          "exact": 30,
+          "falseCut": 16,
+          "missingCut": 21,
+          "micro": 0.9055912007332723,
+          "macro": 0.9008661400215517,
+          "objective": 0.903228670377412
+        },
+        "T55": {
+          "tp": 259,
+          "pred": 266,
+          "gold": 274,
+          "rows": 36,
+          "exact": 30,
+          "falseCut": 0,
+          "missingCut": 8,
+          "micro": 0.9592592592592593,
+          "macro": 0.9690420073017556,
+          "objective": 0.9641506332805074
+        },
+        "T56": {
+          "tp": 164,
+          "pred": 169,
+          "gold": 168,
+          "rows": 23,
+          "exact": 20,
+          "falseCut": 2,
+          "missingCut": 1,
+          "micro": 0.973293768545994,
+          "macro": 0.9760040567951318,
+          "objective": 0.9746489126705629
+        },
+        "T57": {
+          "tp": 69,
+          "pred": 72,
+          "gold": 72,
+          "rows": 11,
+          "exact": 9,
+          "falseCut": 1,
+          "missingCut": 1,
+          "micro": 0.9583333333333334,
+          "macro": 0.9583333333333334,
+          "objective": 0.9583333333333334
+        },
+        "T63": {
+          "tp": 664,
+          "pred": 714,
+          "gold": 698,
+          "rows": 69,
+          "exact": 45,
+          "falseCut": 23,
+          "missingCut": 7,
+          "micro": 0.9405099150141643,
+          "macro": 0.937956423343685,
+          "objective": 0.9392331691789246
+        },
+        "T67": {
+          "tp": 538,
+          "pred": 571,
+          "gold": 572,
+          "rows": 86,
+          "exact": 65,
+          "falseCut": 11,
+          "missingCut": 12,
+          "micro": 0.9413823272090989,
+          "macro": 0.9313200622255451,
+          "objective": 0.936351194717322
+        },
+        "T71": {
+          "tp": 739,
+          "pred": 826,
+          "gold": 818,
+          "rows": 116,
+          "exact": 70,
+          "falseCut": 34,
+          "missingCut": 26,
+          "micro": 0.8990267639902676,
+          "macro": 0.9025502597757805,
+          "objective": 0.9007885118830241
+        },
+        "T84": {
+          "tp": 335,
+          "pred": 352,
+          "gold": 360,
+          "rows": 31,
+          "exact": 23,
+          "falseCut": 3,
+          "missingCut": 11,
+          "micro": 0.9410112359550562,
+          "macro": 0.937727413239522,
+          "objective": 0.9393693245972892
+        },
+        "T92": {
+          "tp": 958,
+          "pred": 1046,
+          "gold": 1033,
+          "rows": 84,
+          "exact": 39,
+          "falseCut": 36,
+          "missingCut": 23,
+          "micro": 0.9215969215969216,
+          "macro": 0.9202391479299833,
+          "objective": 0.9209180347634525
+        },
+        "T99": {
+          "tp": 499,
+          "pred": 555,
+          "gold": 544,
+          "rows": 44,
+          "exact": 25,
+          "falseCut": 26,
+          "missingCut": 15,
+          "micro": 0.908098271155596,
+          "macro": 0.9091242490741696,
+          "objective": 0.9086112601148828
+        },
+        "T109": {
+          "tp": 538,
+          "pred": 594,
+          "gold": 589,
+          "rows": 65,
+          "exact": 36,
+          "falseCut": 22,
+          "missingCut": 17,
+          "micro": 0.9095519864750634,
+          "macro": 0.9125622126050348,
+          "objective": 0.9110570995400491
+        }
+      },
+      "fresh": 0.9324263767687964,
+      "objective": 0.9155902308592176,
+      "bytes": 92852,
+      "fitsCap": false
+    }
+  ],
+  "pairs": [
+    {
+      "seed": 6101,
+      "control": 0.9197275418365396,
+      "all41": 0.9176534387008948,
+      "deltaPP": -0.20741031356448225,
+      "controlBytes": 88607,
+      "all41Bytes": 92709,
+      "diagnosticCap": true
+    },
+    {
+      "seed": 7103,
+      "control": 0.9161436723048952,
+      "all41": 0.9155902308592176,
+      "deltaPP": -0.05534414456775938,
+      "controlBytes": 88507,
+      "all41Bytes": 92852,
+      "diagnosticCap": true
+    }
+  ]
+}

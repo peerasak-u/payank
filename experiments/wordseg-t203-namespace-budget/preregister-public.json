@@ -1,0 +1,3 @@
+{
+  "scope": "T203 one fixed 4-namespace allocation within 262,144 weights. Based solely on own train ID diversity and counts: namespaces 0\u201320 structural 147,456 slots; 21\u201324 short rolling 16,384; 25\u201326 medium 32,768; 27\u201330 long 65,536. Total equal to unpartitioned b18; map same 20-bit feature hash via group index (no lexical index/file, only numeric rule). Existing exact T184/T197 b18 3bit core control; same matrix/OOF targets, seeds6101/7103, fixed p06 4 epoch threshold -.3. No held/official, no reallocation after observing fit. Cap 60,219B. One configuration, no automatic promotion."
+}
