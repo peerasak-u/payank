@@ -1,0 +1,72 @@
+{
+  "base": {
+    "meanBytes": 38834.75,
+    "meanBoundaryF1": 0.9843711554302703,
+    "meanTeacherMarginRMSE": 0.9392095878720284,
+    "meanTeacherAgreement": 0.9959515114357307,
+    "withinCap": 8,
+    "total": 8,
+    "meanWithinCapBoundaryF1": 0.9843711554302703,
+    "meanWithinCapBytes": 38834.75
+  },
+  "teacher": {
+    "meanBytes": 52083.875,
+    "meanBoundaryF1": 0.9868054456776236,
+    "meanTeacherMarginRMSE": 0.0,
+    "meanTeacherAgreement": 1.0,
+    "withinCap": 8,
+    "total": 8,
+    "meanWithinCapBoundaryF1": 0.9868054456776236,
+    "meanWithinCapBytes": 52083.875
+  },
+  "0": {
+    "meanBytes": 38923.125,
+    "meanBoundaryF1": 0.9813181207454106,
+    "meanTeacherMarginRMSE": 0.8861798197031021,
+    "meanTeacherAgreement": 0.9948452577704323,
+    "withinCap": 8,
+    "total": 8,
+    "meanWithinCapBoundaryF1": 0.9813181207454106,
+    "meanWithinCapBytes": 38923.125
+  },
+  "512": {
+    "meanBytes": 39940.0,
+    "meanBoundaryF1": 0.9843794286504477,
+    "meanTeacherMarginRMSE": 0.6492073088884354,
+    "meanTeacherAgreement": 0.9961481047075758,
+    "withinCap": 8,
+    "total": 8,
+    "meanWithinCapBoundaryF1": 0.9843794286504477,
+    "meanWithinCapBytes": 39940.0
+  },
+  "2048": {
+    "meanBytes": 42777.375,
+    "meanBoundaryF1": 0.9842271789016698,
+    "meanTeacherMarginRMSE": 0.6016668677330017,
+    "meanTeacherAgreement": 0.9964113397664872,
+    "withinCap": 8,
+    "total": 8,
+    "meanWithinCapBoundaryF1": 0.9842271789016698,
+    "meanWithinCapBytes": 42777.375
+  },
+  "8192": {
+    "meanBytes": 52179.625,
+    "meanBoundaryF1": 0.9848401528945256,
+    "meanTeacherMarginRMSE": 0.49463382363319397,
+    "meanTeacherAgreement": 0.9972410300154609,
+    "withinCap": 8,
+    "total": 8,
+    "meanWithinCapBoundaryF1": 0.9848401528945256,
+    "meanWithinCapBytes": 52179.625
+  },
+  "16384": {
+    "meanBytes": 61530.25,
+    "meanBoundaryF1": 0.9859267150050509,
+    "meanTeacherMarginRMSE": 0.40476444736123085,
+    "meanTeacherAgreement": 0.9979441008690089,
+    "withinCap": 4,
+    "total": 8,
+    "meanWithinCapBoundaryF1": 0.9820568683391225,
+    "meanWithinCapBytes": 57990.0
+  }
+}

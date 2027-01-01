@@ -1,0 +1,12 @@
+{
+  "matrixSHA256": "b88551e1546fff3956e0ce5f3811135c2c546baeb0cb23a5fffc29f18148d497",
+  "controlSHA256": "9192e1ecac24b7a1acf3d1c660e49b6e3daa1290b0bd45c3ed1bb863cdb7a288",
+  "treatmentSHA256": "2bb06fae9eeb032ae0e04c6866d5f6019e7bf067791d3e5b46edc7c11c9f50f1",
+  "positions": 375138,
+  "prefixPositions": 357594,
+  "conflictPositions": 3756,
+  "changedPositions": 3756,
+  "meanConflictMix": 0.1510047632609757,
+  "meanOriginalConflictDistance": 0.12449761836951216,
+  "meanTreatmentConflictDistance": 0.09007590359396225
+}

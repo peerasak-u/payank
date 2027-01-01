@@ -1,0 +1,7 @@
+{
+  "packages": 40,
+  "exactDecodedWeightHashes": 40,
+  "fixtures": 10,
+  "exactTokenAndBoundaryComparisons": 400,
+  "sourceReconstruction": true
+}

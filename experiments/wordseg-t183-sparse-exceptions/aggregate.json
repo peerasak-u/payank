@@ -1,0 +1,698 @@
+{
+  "p03-6101-ep2": {
+    "base": {
+      "bytes": 36777,
+      "rmse": 0.9066939353942871,
+      "teacherAgreement": 0.9950951644719305,
+      "boundaryF1": 0.9815440603067325,
+      "tp": 9440,
+      "fp": 273,
+      "fn": 82
+    },
+    "teacher": {
+      "bytes": 51213,
+      "rmse": 0.0,
+      "teacherAgreement": 1.0,
+      "boundaryF1": 0.9845674201091192,
+      "tp": 9474,
+      "fp": 249,
+      "fn": 48
+    },
+    "candidates": {
+      "0": {
+        "bytes": 36866,
+        "underCap": true,
+        "exceptions": 0,
+        "exceptionBytes": 0,
+        "bias": -0.21956735380829923,
+        "rmse": 0.8514019250869751,
+        "teacherAgreement": 0.9936290451564749,
+        "boundaryF1": 0.9765238879736409,
+        "tp": 9484,
+        "fp": 418,
+        "fn": 38
+      },
+      "512": {
+        "bytes": 37882,
+        "underCap": true,
+        "exceptions": 512,
+        "exceptionBytes": 1017,
+        "bias": -0.8443169857913514,
+        "rmse": 0.6583844423294067,
+        "teacherAgreement": 0.995068507757104,
+        "boundaryF1": 0.9811007268951194,
+        "tp": 9448,
+        "fp": 290,
+        "fn": 74
+      },
+      "2048": {
+        "bytes": 40727,
+        "underCap": true,
+        "exceptions": 2048,
+        "exceptionBytes": 3862,
+        "bias": -0.7510247141581499,
+        "rmse": 0.6180811524391174,
+        "teacherAgreement": 0.995415045049848,
+        "boundaryF1": 0.980768233891452,
+        "tp": 9460,
+        "fp": 309,
+        "fn": 62
+      },
+      "8192": {
+        "bytes": 50107,
+        "underCap": true,
+        "exceptions": 8192,
+        "exceptionBytes": 13242,
+        "bias": -0.6456503815755323,
+        "rmse": 0.5142221450805664,
+        "teacherAgreement": 0.9966412539318654,
+        "boundaryF1": 0.9819955377989934,
+        "tp": 9463,
+        "fp": 288,
+        "fn": 59
+      },
+      "16384": {
+        "bytes": 59490,
+        "underCap": true,
+        "exceptions": 16384,
+        "exceptionBytes": 22625,
+        "bias": -0.6135645728420471,
+        "rmse": 0.4263180196285248,
+        "teacherAgreement": 0.9976008956656182,
+        "boundaryF1": 0.9834294322372864,
+        "tp": 9466,
+        "fp": 263,
+        "fn": 56
+      }
+    }
+  },
+  "p03-6101-ep4": {
+    "base": {
+      "bytes": 43574,
+      "rmse": 0.8595706224441528,
+      "teacherAgreement": 0.9971210747987418,
+      "boundaryF1": 0.9887828037773256,
+      "tp": 9476,
+      "fp": 169,
+      "fn": 46
+    },
+    "teacher": {
+      "bytes": 59441,
+      "rmse": 0.0,
+      "teacherAgreement": 1.0,
+      "boundaryF1": 0.9914860276834683,
+      "tp": 9491,
+      "fp": 132,
+      "fn": 31
+    },
+    "candidates": {
+      "0": {
+        "bytes": 43662,
+        "underCap": true,
+        "exceptions": 0,
+        "exceptionBytes": 0,
+        "bias": -0.3206701893795576,
+        "rmse": 0.8333636522293091,
+        "teacherAgreement": 0.9956016420536333,
+        "boundaryF1": 0.985066887897957,
+        "tp": 9499,
+        "fp": 265,
+        "fn": 23
+      },
+      "512": {
+        "bytes": 44678,
+        "underCap": true,
+        "exceptions": 512,
+        "exceptionBytes": 1016,
+        "bias": -0.8503169596419944,
+        "rmse": 0.6899116039276123,
+        "teacherAgreement": 0.9973876419470065,
+        "boundaryF1": 0.98910152787193,
+        "tp": 9484,
+        "fp": 171,
+        "fn": 38
+      },
+      "2048": {
+        "bytes": 47522,
+        "underCap": true,
+        "exceptions": 2048,
+        "exceptionBytes": 3860,
+        "bias": -0.7662783772179821,
+        "rmse": 0.6498796343803406,
+        "teacherAgreement": 0.9972810150877006,
+        "boundaryF1": 0.9887921597247563,
+        "tp": 9484,
+        "fp": 177,
+        "fn": 38
+      },
+      "8192": {
+        "bytes": 56888,
+        "underCap": true,
+        "exceptions": 8192,
+        "exceptionBytes": 13226,
+        "bias": -0.6653289523681857,
+        "rmse": 0.557499349117279,
+        "teacherAgreement": 0.9982406568214534,
+        "boundaryF1": 0.9895165075887967,
+        "tp": 9486,
+        "fp": 165,
+        "fn": 36
+      },
+      "16384": {
+        "bytes": 66282,
+        "underCap": false,
+        "exceptions": 16384,
+        "exceptionBytes": 22620,
+        "bias": -0.6254615044664541,
+        "rmse": 0.474882036447525,
+        "teacherAgreement": 0.998453910540065,
+        "boundaryF1": 0.9904503470229087,
+        "tp": 9490,
+        "fp": 151,
+        "fn": 32
+      }
+    }
+  },
+  "p03-7103-ep2": {
+    "base": {
+      "bytes": 36452,
+      "rmse": 0.9518994092941284,
+      "teacherAgreement": 0.9947752838940129,
+      "boundaryF1": 0.9819317885967196,
+      "tp": 9429,
+      "fp": 254,
+      "fn": 93
+    },
+    "teacher": {
+      "bytes": 50958,
+      "rmse": 0.0,
+      "teacherAgreement": 1.0,
+      "boundaryF1": 0.9849518354595157,
+      "tp": 9458,
+      "fp": 225,
+      "fn": 64
+    },
+    "candidates": {
+      "0": {
+        "bytes": 36540,
+        "underCap": true,
+        "exceptions": 0,
+        "exceptionBytes": 0,
+        "bias": -0.6114404415350132,
+        "rmse": 0.9489550590515137,
+        "teacherAgreement": 0.9947752838940129,
+        "boundaryF1": 0.9819317885967196,
+        "tp": 9429,
+        "fp": 254,
+        "fn": 93
+      },
+      "512": {
+        "bytes": 37559,
+        "underCap": true,
+        "exceptions": 512,
+        "exceptionBytes": 1019,
+        "bias": -0.8044000722309537,
+        "rmse": 0.6591811776161194,
+        "teacherAgreement": 0.995121821186757,
+        "boundaryF1": 0.9817028797172264,
+        "tp": 9443,
+        "fp": 273,
+        "fn": 79
+      },
+      "2048": {
+        "bytes": 40385,
+        "underCap": true,
+        "exceptions": 2048,
+        "exceptionBytes": 3845,
+        "bias": -0.7136790490825669,
+        "rmse": 0.6141701340675354,
+        "teacherAgreement": 0.995761582342592,
+        "boundaryF1": 0.9817142857142858,
+        "tp": 9449,
+        "fp": 279,
+        "fn": 73
+      },
+      "8192": {
+        "bytes": 49795,
+        "underCap": true,
+        "exceptions": 8192,
+        "exceptionBytes": 13255,
+        "bias": -0.6046079243636099,
+        "rmse": 0.5059692859649658,
+        "teacherAgreement": 0.9962680599242949,
+        "boundaryF1": 0.9820751285914688,
+        "tp": 9451,
+        "fp": 274,
+        "fn": 71
+      },
+      "16384": {
+        "bytes": 59141,
+        "underCap": true,
+        "exceptions": 16384,
+        "exceptionBytes": 22601,
+        "bias": -0.5810700524518425,
+        "rmse": 0.41864559054374695,
+        "teacherAgreement": 0.9971477315135683,
+        "boundaryF1": 0.9837753510140406,
+        "tp": 9459,
+        "fp": 249,
+        "fn": 63
+      }
+    }
+  },
+  "p03-7103-ep4": {
+    "base": {
+      "bytes": 43535,
+      "rmse": 0.9214391112327576,
+      "teacherAgreement": 0.9970411046542624,
+      "boundaryF1": 0.9899084967320262,
+      "tp": 9466,
+      "fp": 137,
+      "fn": 56
+    },
+    "teacher": {
+      "bytes": 59402,
+      "rmse": 0.0,
+      "teacherAgreement": 1.0,
+      "boundaryF1": 0.9915316257187663,
+      "tp": 9484,
+      "fp": 124,
+      "fn": 38
+    },
+    "candidates": {
+      "0": {
+        "bytes": 43623,
+        "underCap": true,
+        "exceptions": 0,
+        "exceptionBytes": 0,
+        "bias": -0.2101656699798891,
+        "rmse": 0.8691242933273315,
+        "teacherAgreement": 0.9961347763501626,
+        "boundaryF1": 0.9873720313880372,
+        "tp": 9500,
+        "fp": 221,
+        "fn": 22
+      },
+      "512": {
+        "bytes": 44638,
+        "underCap": true,
+        "exceptions": 512,
+        "exceptionBytes": 1015,
+        "bias": -0.8289557526920791,
+        "rmse": 0.6912026405334473,
+        "teacherAgreement": 0.9974409553766593,
+        "boundaryF1": 0.9898683935659076,
+        "tp": 9477,
+        "fp": 149,
+        "fn": 45
+      },
+      "2048": {
+        "bytes": 47466,
+        "underCap": true,
+        "exceptions": 2048,
+        "exceptionBytes": 3843,
+        "bias": -0.7459942620958608,
+        "rmse": 0.6524933576583862,
+        "teacherAgreement": 0.9973076718025271,
+        "boundaryF1": 0.9904473560578378,
+        "tp": 9487,
+        "fp": 148,
+        "fn": 35
+      },
+      "8192": {
+        "bytes": 56885,
+        "underCap": true,
+        "exceptions": 8192,
+        "exceptionBytes": 13262,
+        "bias": -0.6397601169340014,
+        "rmse": 0.5547398924827576,
+        "teacherAgreement": 0.9979207762435357,
+        "boundaryF1": 0.9901868671051258,
+        "tp": 9485,
+        "fp": 151,
+        "fn": 37
+      },
+      "16384": {
+        "bytes": 66183,
+        "underCap": false,
+        "exceptions": 16384,
+        "exceptionBytes": 22560,
+        "bias": -0.6007548605378952,
+        "rmse": 0.4722933769226074,
+        "teacherAgreement": 0.998453910540065,
+        "boundaryF1": 0.9905965938773378,
+        "tp": 9481,
+        "fp": 139,
+        "fn": 41
+      }
+    }
+  },
+  "p06-6101-ep2": {
+    "base": {
+      "bytes": 34099,
+      "rmse": 0.9737899303436279,
+      "teacherAgreement": 0.9948552540384923,
+      "boundaryF1": 0.9789468212299215,
+      "tp": 9416,
+      "fp": 299,
+      "fn": 106
+    },
+    "teacher": {
+      "bytes": 44232,
+      "rmse": 0.0,
+      "teacherAgreement": 1.0,
+      "boundaryF1": 0.981606567598462,
+      "tp": 9446,
+      "fp": 278,
+      "fn": 76
+    },
+    "candidates": {
+      "0": {
+        "bytes": 34188,
+        "underCap": true,
+        "exceptions": 0,
+        "exceptionBytes": 0,
+        "bias": -0.09235594057636126,
+        "rmse": 0.8757519721984863,
+        "teacherAgreement": 0.9930159407154662,
+        "boundaryF1": 0.9737681308507355,
+        "tp": 9466,
+        "fp": 454,
+        "fn": 56
+      },
+      "512": {
+        "bytes": 35206,
+        "underCap": true,
+        "exceptions": 512,
+        "exceptionBytes": 1019,
+        "bias": -0.8948744598782102,
+        "rmse": 0.6075361371040344,
+        "teacherAgreement": 0.9951751346164098,
+        "boundaryF1": 0.979198007988795,
+        "tp": 9438,
+        "fp": 317,
+        "fn": 84
+      },
+      "2048": {
+        "bytes": 38042,
+        "underCap": true,
+        "exceptions": 2048,
+        "exceptionBytes": 3855,
+        "bias": -0.7978119925778799,
+        "rmse": 0.5526240468025208,
+        "teacherAgreement": 0.9958415524870715,
+        "boundaryF1": 0.9788469514724181,
+        "tp": 9440,
+        "fp": 326,
+        "fn": 82
+      },
+      "8192": {
+        "bytes": 47492,
+        "underCap": true,
+        "exceptions": 8192,
+        "exceptionBytes": 13305,
+        "bias": -0.6874167190465929,
+        "rmse": 0.4330666959285736,
+        "teacherAgreement": 0.9963746867836007,
+        "boundaryF1": 0.9790456431535269,
+        "tp": 9438,
+        "fp": 320,
+        "fn": 84
+      },
+      "16384": {
+        "bytes": 56865,
+        "underCap": true,
+        "exceptions": 16384,
+        "exceptionBytes": 22678,
+        "bias": -0.6726321355788082,
+        "rmse": 0.3356844186782837,
+        "teacherAgreement": 0.9975742389507917,
+        "boundaryF1": 0.9807342784442021,
+        "tp": 9443,
+        "fp": 292,
+        "fn": 79
+      }
+    }
+  },
+  "p06-6101-ep4": {
+    "base": {
+      "bytes": 41263,
+      "rmse": 0.884056568145752,
+      "teacherAgreement": 0.996961134509783,
+      "boundaryF1": 0.9871834948421382,
+      "tp": 9474,
+      "fp": 198,
+      "fn": 48
+    },
+    "teacher": {
+      "bytes": 53844,
+      "rmse": 0.0,
+      "teacherAgreement": 1.0,
+      "boundaryF1": 0.9894572025052192,
+      "tp": 9479,
+      "fp": 159,
+      "fn": 43
+    },
+    "candidates": {
+      "0": {
+        "bytes": 41351,
+        "underCap": true,
+        "exceptions": 0,
+        "exceptionBytes": 0,
+        "bias": -0.7214329240815234,
+        "rmse": 0.8574193120002747,
+        "teacherAgreement": 0.996961134509783,
+        "boundaryF1": 0.9871834948421382,
+        "tp": 9474,
+        "fp": 198,
+        "fn": 48
+      },
+      "512": {
+        "bytes": 42368,
+        "underCap": true,
+        "exceptions": 512,
+        "exceptionBytes": 1017,
+        "bias": -0.8787127123298739,
+        "rmse": 0.6383548378944397,
+        "teacherAgreement": 0.9967745375059978,
+        "boundaryF1": 0.987651748033137,
+        "tp": 9478,
+        "fp": 193,
+        "fn": 44
+      },
+      "2048": {
+        "bytes": 45205,
+        "underCap": true,
+        "exceptions": 2048,
+        "exceptionBytes": 3855,
+        "bias": -0.817749789331905,
+        "rmse": 0.5851830840110779,
+        "teacherAgreement": 0.9970144479394359,
+        "boundaryF1": 0.9874934861907243,
+        "tp": 9475,
+        "fp": 193,
+        "fn": 47
+      },
+      "8192": {
+        "bytes": 54570,
+        "underCap": true,
+        "exceptions": 8192,
+        "exceptionBytes": 13219,
+        "bias": -0.6929029542289116,
+        "rmse": 0.47921761870384216,
+        "teacherAgreement": 0.9975209255211388,
+        "boundaryF1": 0.987651748033137,
+        "tp": 9478,
+        "fp": 193,
+        "fn": 44
+      },
+      "16384": {
+        "bytes": 63946,
+        "underCap": false,
+        "exceptions": 16384,
+        "exceptionBytes": 22595,
+        "bias": -0.6547387566233238,
+        "rmse": 0.38887864351272583,
+        "teacherAgreement": 0.9982939702511062,
+        "boundaryF1": 0.9888437076425816,
+        "tp": 9484,
+        "fp": 176,
+        "fn": 38
+      }
+    }
+  },
+  "p06-7103-ep2": {
+    "base": {
+      "bytes": 33805,
+      "rmse": 0.938198447227478,
+      "teacherAgreement": 0.9948819107533188,
+      "boundaryF1": 0.9784352536722575,
+      "tp": 9392,
+      "fp": 284,
+      "fn": 130
+    },
+    "teacher": {
+      "bytes": 43847,
+      "rmse": 0.0,
+      "teacherAgreement": 1.0,
+      "boundaryF1": 0.981081081081081,
+      "tp": 9438,
+      "fp": 280,
+      "fn": 84
+    },
+    "candidates": {
+      "0": {
+        "bytes": 33893,
+        "underCap": true,
+        "exceptions": 0,
+        "exceptionBytes": 0,
+        "bias": -0.1493717521721593,
+        "rmse": 0.8621964454650879,
+        "teacherAgreement": 0.9930692541451192,
+        "boundaryF1": 0.9734458624948539,
+        "tp": 9458,
+        "fp": 452,
+        "fn": 64
+      },
+      "512": {
+        "bytes": 34913,
+        "underCap": true,
+        "exceptions": 512,
+        "exceptionBytes": 1020,
+        "bias": -0.8672164104432079,
+        "rmse": 0.6052910089492798,
+        "teacherAgreement": 0.9953084181905422,
+        "boundaryF1": 0.9782112471467109,
+        "tp": 9428,
+        "fp": 326,
+        "fn": 94
+      },
+      "2048": {
+        "bytes": 37758,
+        "underCap": true,
+        "exceptions": 2048,
+        "exceptionBytes": 3865,
+        "bias": -0.7871956770345083,
+        "rmse": 0.5487737059593201,
+        "teacherAgreement": 0.9956549554832862,
+        "boundaryF1": 0.9776510241120041,
+        "tp": 9427,
+        "fp": 336,
+        "fn": 95
+      },
+      "8192": {
+        "bytes": 47175,
+        "underCap": true,
+        "exceptions": 8192,
+        "exceptionBytes": 13283,
+        "bias": -0.664835107221907,
+        "rmse": 0.42764201760292053,
+        "teacherAgreement": 0.9971477315135683,
+        "boundaryF1": 0.9796193538349842,
+        "tp": 9445,
+        "fp": 316,
+        "fn": 77
+      },
+      "16384": {
+        "bytes": 56464,
+        "underCap": true,
+        "exceptions": 16384,
+        "exceptionBytes": 22572,
+        "bias": -0.655391630794563,
+        "rmse": 0.32868286967277527,
+        "teacherAgreement": 0.9976008956656182,
+        "boundaryF1": 0.9802884116609607,
+        "tp": 9449,
+        "fp": 307,
+        "fn": 73
+      }
+    }
+  },
+  "p06-7103-ep4": {
+    "base": {
+      "bytes": 41173,
+      "rmse": 1.078028678894043,
+      "teacherAgreement": 0.9968811643653036,
+      "boundaryF1": 0.988236524285042,
+      "tp": 9451,
+      "fp": 154,
+      "fn": 71
+    },
+    "teacher": {
+      "bytes": 53734,
+      "rmse": 0.0,
+      "teacherAgreement": 1.0,
+      "boundaryF1": 0.9897618052653573,
+      "tp": 9474,
+      "fp": 148,
+      "fn": 48
+    },
+    "candidates": {
+      "0": {
+        "bytes": 41262,
+        "underCap": true,
+        "exceptions": 0,
+        "exceptionBytes": 0,
+        "bias": -0.08239215253390875,
+        "rmse": 0.9912258982658386,
+        "teacherAgreement": 0.9955749853388068,
+        "boundaryF1": 0.9852528819192025,
+        "tp": 9487,
+        "fp": 249,
+        "fn": 35
+      },
+      "512": {
+        "bytes": 42276,
+        "underCap": true,
+        "exceptions": 512,
+        "exceptionBytes": 1015,
+        "bias": -0.8903687118692039,
+        "rmse": 0.6437966227531433,
+        "teacherAgreement": 0.9969078210801301,
+        "boundaryF1": 0.9882008979847552,
+        "tp": 9464,
+        "fp": 168,
+        "fn": 58
+      },
+      "2048": {
+        "bytes": 45114,
+        "underCap": true,
+        "exceptions": 2048,
+        "exceptionBytes": 3853,
+        "bias": -0.8142134245699024,
+        "rmse": 0.5921298265457153,
+        "teacherAgreement": 0.9970144479394359,
+        "boundaryF1": 0.98810393404988,
+        "tp": 9469,
+        "fp": 175,
+        "fn": 53
+      },
+      "8192": {
+        "bytes": 54525,
+        "underCap": true,
+        "exceptions": 8192,
+        "exceptionBytes": 13264,
+        "bias": -0.6905369373196427,
+        "rmse": 0.4847135841846466,
+        "teacherAgreement": 0.9978141493842299,
+        "boundaryF1": 0.9886304370501721,
+        "tp": 9478,
+        "fp": 174,
+        "fn": 44
+      },
+      "16384": {
+        "bytes": 63871,
+        "underCap": false,
+        "exceptions": 16384,
+        "exceptionBytes": 22610,
+        "bias": -0.6443088267375986,
+        "rmse": 0.39273062348365784,
+        "teacherAgreement": 0.9984272538252386,
+        "boundaryF1": 0.9892955981410892,
+        "tp": 9473,
+        "fp": 156,
+        "fn": 49
+      }
+    }
+  }
+}
