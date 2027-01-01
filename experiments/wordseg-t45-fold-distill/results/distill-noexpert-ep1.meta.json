@@ -1,0 +1,12 @@
+{
+  "id": "distill-noexpert-ep1",
+  "bits": [
+    2,
+    0,
+    0
+  ],
+  "epoch": 1,
+  "target": "noexpert",
+  "biasCorrectionUnits": 18.92051506,
+  "rawBytes": 300988
+}

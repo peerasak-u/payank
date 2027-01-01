@@ -1,0 +1,132 @@
+{
+  "baseline": {
+    "macro": 0.9050110346266989,
+    "micro": 0.8846611177170036,
+    "objective": 0.8948360761718512,
+    "exact": 105,
+    "rows": 174
+  },
+  "arms": [
+    {
+      "id": "distill-folded-ep0",
+      "bits": [
+        2,
+        3,
+        0
+      ],
+      "rawBytes": 314582,
+      "threshold": 0.75,
+      "macro": 0.9051474651622837,
+      "micro": 0.8846383741781231,
+      "objective": 0.8948929196702033,
+      "exact": 102,
+      "rows": 174
+    },
+    {
+      "id": "distill-folded-ep1",
+      "bits": [
+        2,
+        3,
+        0
+      ],
+      "rawBytes": 314582,
+      "threshold": 0.75,
+      "macro": 0.9065479803967655,
+      "micro": 0.8870919436957173,
+      "objective": 0.8968199620462414,
+      "exact": 104,
+      "rows": 174
+    },
+    {
+      "id": "distill-folded-ep2",
+      "bits": [
+        2,
+        3,
+        0
+      ],
+      "rawBytes": 314582,
+      "threshold": 0.75,
+      "macro": 0.9062515389489183,
+      "micro": 0.8865609099072134,
+      "objective": 0.8964062244280658,
+      "exact": 103,
+      "rows": 174
+    },
+    {
+      "id": "distill-folded-ep4",
+      "bits": [
+        2,
+        3,
+        0
+      ],
+      "rawBytes": 314582,
+      "threshold": 0.75,
+      "macro": 0.9093012987490561,
+      "micro": 0.8888222954749775,
+      "objective": 0.8990617971120167,
+      "exact": 104,
+      "rows": 174
+    },
+    {
+      "id": "distill-noexpert-ep0",
+      "bits": [
+        2,
+        0,
+        0
+      ],
+      "rawBytes": 300988,
+      "threshold": 0.3,
+      "macro": 0.8961501796274308,
+      "micro": 0.8755568755568756,
+      "objective": 0.8858535275921532,
+      "exact": 98,
+      "rows": 174
+    },
+    {
+      "id": "distill-noexpert-ep1",
+      "bits": [
+        2,
+        0,
+        0
+      ],
+      "rawBytes": 300988,
+      "threshold": 0.6,
+      "macro": 0.8991282913606259,
+      "micro": 0.8785714285714286,
+      "objective": 0.8888498599660273,
+      "exact": 99,
+      "rows": 174
+    },
+    {
+      "id": "distill-noexpert-ep2",
+      "bits": [
+        2,
+        0,
+        0
+      ],
+      "rawBytes": 300988,
+      "threshold": 0.6,
+      "macro": 0.8995780450751005,
+      "micro": 0.8795001487652484,
+      "objective": 0.8895390969201744,
+      "exact": 99,
+      "rows": 174
+    },
+    {
+      "id": "distill-noexpert-ep4",
+      "bits": [
+        2,
+        0,
+        0
+      ],
+      "rawBytes": 300988,
+      "threshold": 0.6,
+      "macro": 0.8999642158813688,
+      "micro": 0.8795718108831401,
+      "objective": 0.8897680133822544,
+      "exact": 101,
+      "rows": 174
+    }
+  ],
+  "scope": "Post-freeze audit; no tuning"
+}

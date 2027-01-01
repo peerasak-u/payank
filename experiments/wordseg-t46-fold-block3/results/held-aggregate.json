@@ -1,0 +1,192 @@
+{
+  "baseline": {
+    "macro": 0.9050110346266989,
+    "micro": 0.8846611177170036,
+    "objective": 0.8948360761718512,
+    "exact": 105,
+    "rows": 174
+  },
+  "arms": [
+    {
+      "id": "foldblock-0-ep0",
+      "bits": [
+        3,
+        3,
+        0
+      ],
+      "rawBytes": 445658,
+      "threshold": 0.5,
+      "macro": 0.9092134026242075,
+      "micro": 0.889894419306184,
+      "objective": 0.8995539109651958,
+      "exact": 106,
+      "rows": 174
+    },
+    {
+      "id": "foldblock-0-ep1",
+      "bits": [
+        3,
+        3,
+        0
+      ],
+      "rawBytes": 445655,
+      "threshold": 1,
+      "macro": 0.9053095246269909,
+      "micro": 0.8869460355743142,
+      "objective": 0.8961277801006525,
+      "exact": 104,
+      "rows": 174
+    },
+    {
+      "id": "foldblock-0-ep2",
+      "bits": [
+        3,
+        3,
+        0
+      ],
+      "rawBytes": 445658,
+      "threshold": 0.75,
+      "macro": 0.9078113503698557,
+      "micro": 0.8874251497005988,
+      "objective": 0.8976182500352272,
+      "exact": 106,
+      "rows": 174
+    },
+    {
+      "id": "foldblock-0-ep4",
+      "bits": [
+        3,
+        3,
+        0
+      ],
+      "rawBytes": 445656,
+      "threshold": 1,
+      "macro": 0.9035443062494871,
+      "micro": 0.8845342176665661,
+      "objective": 0.8940392619580266,
+      "exact": 104,
+      "rows": 174
+    },
+    {
+      "id": "foldblock-10-ep0",
+      "bits": [
+        3,
+        3,
+        0
+      ],
+      "rawBytes": 454313,
+      "threshold": 1.25,
+      "macro": 0.9010599345923958,
+      "micro": 0.8871997567649742,
+      "objective": 0.894129845678685,
+      "exact": 99,
+      "rows": 174
+    },
+    {
+      "id": "foldblock-10-ep1",
+      "bits": [
+        3,
+        3,
+        0
+      ],
+      "rawBytes": 454311,
+      "threshold": 1,
+      "macro": 0.9046676876643029,
+      "micro": 0.8862815884476535,
+      "objective": 0.8954746380559782,
+      "exact": 103,
+      "rows": 174
+    },
+    {
+      "id": "foldblock-10-ep2",
+      "bits": [
+        3,
+        3,
+        0
+      ],
+      "rawBytes": 454313,
+      "threshold": 1.5,
+      "macro": 0.9070601257059924,
+      "micro": 0.8948491313623895,
+      "objective": 0.900954628534191,
+      "exact": 104,
+      "rows": 174
+    },
+    {
+      "id": "foldblock-10-ep4",
+      "bits": [
+        3,
+        3,
+        0
+      ],
+      "rawBytes": 454312,
+      "threshold": 1.5,
+      "macro": 0.9048881196150015,
+      "micro": 0.8921389396709324,
+      "objective": 0.8985135296429669,
+      "exact": 102,
+      "rows": 174
+    },
+    {
+      "id": "foldblock-8-ep0",
+      "bits": [
+        3,
+        3,
+        0
+      ],
+      "rawBytes": 478886,
+      "threshold": 0.6,
+      "macro": 0.905701626164276,
+      "micro": 0.8848448687350835,
+      "objective": 0.8952732474496797,
+      "exact": 104,
+      "rows": 174
+    },
+    {
+      "id": "foldblock-8-ep1",
+      "bits": [
+        3,
+        3,
+        0
+      ],
+      "rawBytes": 478886,
+      "threshold": 0.5,
+      "macro": 0.9072781200311306,
+      "micro": 0.8864447086801427,
+      "objective": 0.8968614143556366,
+      "exact": 107,
+      "rows": 174
+    },
+    {
+      "id": "foldblock-8-ep2",
+      "bits": [
+        3,
+        3,
+        0
+      ],
+      "rawBytes": 478886,
+      "threshold": 1.5,
+      "macro": 0.9010165800913644,
+      "micro": 0.8881438585797014,
+      "objective": 0.8945802193355329,
+      "exact": 101,
+      "rows": 174
+    },
+    {
+      "id": "foldblock-8-ep4",
+      "bits": [
+        3,
+        3,
+        0
+      ],
+      "rawBytes": 478886,
+      "threshold": 1.5,
+      "macro": 0.9010165800913644,
+      "micro": 0.8881438585797014,
+      "objective": 0.8945802193355329,
+      "exact": 101,
+      "rows": 174
+    }
+  ],
+  "scope": "Post-freeze audit; no tuning"
+}

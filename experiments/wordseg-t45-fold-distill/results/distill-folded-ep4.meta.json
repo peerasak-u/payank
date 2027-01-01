@@ -1,0 +1,12 @@
+{
+  "id": "distill-folded-ep4",
+  "bits": [
+    2,
+    3,
+    0
+  ],
+  "epoch": 4,
+  "target": "folded",
+  "biasCorrectionUnits": 10.2206459,
+  "rawBytes": 314581
+}

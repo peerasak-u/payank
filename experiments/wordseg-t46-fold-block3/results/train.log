@@ -1,0 +1,15 @@
+foldblock-8 ep 0 weightedMSE 275.798 biasInUnits -1.58129 changed 0
+foldblock-8 ep 1 weightedMSE 33.0996 biasInUnits -1.67823 changed 252809
+foldblock-8 ep 2 weightedMSE 27.5447 biasInUnits -1.68022 changed 117892
+foldblock-8 ep 3 weightedMSE 24.4102 biasInUnits -1.69491 changed 64932
+foldblock-8 ep 4 weightedMSE 23.3171 biasInUnits -1.70027 changed 37550
+foldblock-10 ep 0 weightedMSE 1251.98 biasInUnits 1.83297 changed 0
+foldblock-10 ep 1 weightedMSE 99.1644 biasInUnits 1.73592 changed 451645
+foldblock-10 ep 2 weightedMSE 77.1236 biasInUnits 1.73777 changed 244622
+foldblock-10 ep 3 weightedMSE 64.464 biasInUnits 1.7251 changed 148441
+foldblock-10 ep 4 weightedMSE 60.3298 biasInUnits 1.6994 changed 87038
+foldblock-0 ep 0 weightedMSE 15234.1 biasInUnits -40.5591 changed 0
+foldblock-0 ep 1 weightedMSE 662.776 biasInUnits -40.5907 changed 741334
+foldblock-0 ep 2 weightedMSE 418.835 biasInUnits -40.7568 changed 490752
+foldblock-0 ep 3 weightedMSE 307.192 biasInUnits -40.9209 changed 367170
+foldblock-0 ep 4 weightedMSE 271.33 biasInUnits -41.0303 changed 242951

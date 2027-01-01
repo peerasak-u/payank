@@ -1,0 +1,13 @@
+{
+  "id": "ternary-10-0-ep4",
+  "bits": [
+    1.6,
+    3,
+    3
+  ],
+  "blockSize": 1024,
+  "epoch": 4,
+  "importance": "uniform",
+  "biasCorrectionUnits": 33.74307632,
+  "rawBytes": 308979
+}

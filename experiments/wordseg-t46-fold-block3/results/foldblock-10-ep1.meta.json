@@ -1,0 +1,12 @@
+{
+  "id": "foldblock-10-ep1",
+  "bits": [
+    3,
+    3,
+    0
+  ],
+  "blockSize": 1024,
+  "epoch": 1,
+  "biasCorrectionUnits": 1.735918641,
+  "rawBytes": 454313
+}

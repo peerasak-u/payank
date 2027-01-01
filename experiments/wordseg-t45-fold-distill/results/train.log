@@ -1,0 +1,10 @@
+distill-folded ep 0 weightedMSE 700.757 biasInUnits 9.00758 changed 0
+distill-folded ep 1 weightedMSE 676.618 biasInUnits 9.46482 changed 36936
+distill-folded ep 2 weightedMSE 669.019 biasInUnits 9.74254 changed 24303
+distill-folded ep 3 weightedMSE 661.607 biasInUnits 10.0155 changed 17380
+distill-folded ep 4 weightedMSE 657.406 biasInUnits 10.2206 changed 12887
+distill-noexpert ep 0 weightedMSE 3707.58 biasInUnits 18.3355 changed 0
+distill-noexpert ep 1 weightedMSE 1058.48 biasInUnits 18.9205 changed 209887
+distill-noexpert ep 2 weightedMSE 917.507 biasInUnits 19.3575 changed 130322
+distill-noexpert ep 3 weightedMSE 840.645 biasInUnits 19.6352 changed 83206
+distill-noexpert ep 4 weightedMSE 808.201 biasInUnits 19.9225 changed 51308

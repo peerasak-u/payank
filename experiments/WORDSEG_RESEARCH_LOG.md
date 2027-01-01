@@ -66,6 +66,13 @@ All official scores are frozen JS predictions across 40,073 texts / seven sets. 
 - [T40 block-local codebooks](wordseg-t40-block-codebooks/): 554,925 B / 80.4919 Word F1 / 28.101ms, 55.71% smaller than T25 and only 0.1385pp lower; 362,414 B / 78.3448.
 - [T41 full-margin coordinate distillation](wordseg-t41-full-margin-quantization/): 357,854 B / 79.8929 Word F1 / 25.555ms. Preserve T25 logits accounting for quantized expert deltas. [T42 block coordinate](wordseg-t42-block-coordinate/): no fit gain from further coordinate sweeps; no official.
 
+- [T43 ternary codebook](wordseg-t43-ternary/): 308,981 B / 77.3783 Word F1 / 28.116ms; no improvement.
+- [T44 folded residual experts](wordseg-t44-fold-experts/): one residual table, no router; 314,582 B / 79.8835 / 19.468ms.
+- [T45 fully distilled no-expert](wordseg-t45-fold-distill/): 300,988 B / **79.9210** / 18.198ms; code-space training approximates full T25 logits with 2-bit base only.
+- [T46 folded 3-bit/full-margin block](wordseg-t46-fold-block3/): 445,655 B / 79.1308; no gain.
+- [T47 factorized hash backbone](wordseg-t47-factorized-hash/): 2×262,144 coefficients rather than 1,196,032 total, 231,449 B / 79.3162 / 19.972ms; no expert/router.
+- [T48 runtime trim](wordseg-t48-runtime-trim/): 296,302 B exact F64 abbreviation serialization or **291,050 B F32**; both output digests identical to frozen T45 on all 40,073 official rows and 339 independent rows. Word F1 79.9210, boundary90.2435, warm 19.158 ms/100 for F32. New practical compact reference.
+
 ## Current direction
 Payank's structure should provide **probabilistic** priors rather than hard rules or mandatory etymology classes: native Thai-like syllable structure, Indic consonant sequences and silent/implicit vowel marks, Khmer-like weak presyllables and clusters, modern transliteration and adapted codas, plus mixed/unknown forms. Royal register is context, not one etymology. Common cues can cross word boundaries (45.3% of Pali-compatible grapheme-pair occurrences in one held diagnostic). A span-level type estimate should combine contextual evidence and phonology, with no forced origin label.
 

@@ -1,0 +1,11 @@
+import fs from'node:fs';import crypto from'node:crypto';import path from'node:path';import{pathToFileURL}from'node:url';
+const R=process.env.PAYANK_WORKDIR||process.cwd(),T=process.env.T45_WORKDIR,root=path.dirname(new URL(import.meta.url).pathname);
+const hashes=JSON.parse(fs.readFileSync(T+'/official-aggregate.json')).arms['distill-noexpert-ep1'].sets;
+const pins=JSON.parse(fs.readFileSync(R+'/verification/benchmark/checksums.json')),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+const ref=(await import(T+'/packages/distill-noexpert-ep1/node-loader.mjs')).tokenize;
+const rows=fs.readFileSync(R+'/t18-repair-data/dev.jsonl','utf8').trim().split('\n').map(JSON.parse);const results={scope:'Engineering-only package trimming and binary float serialization check (no threshold or model training). Aggregate parity to frozen T45.',arms:{}};
+for(const id of ['exact-f64','f32']){const d=root+'/packages/'+id,{tokenize}=await import(pathToFileURL(d+'/node-loader.mjs'));const a=results.arms[id]={rawBytes:0,independentRows:rows.length,independentExact:0,sets:{},files:{}};
+for(const f of fs.readdirSync(d,{recursive:true})){const p=d+'/'+f;if(fs.statSync(p).isFile()){const b=fs.readFileSync(p);a.rawBytes+=b.length;a.files[f]=sha(b)}}
+for(const r of rows){const tok=tokenize(r.text);if(tok.join('')!==r.text)throw Error('roundtrip');a.independentExact+=+(JSON.stringify(tok)===JSON.stringify(ref(r.text)))}
+for(const name of ['tud','pud','ws160','vistec','bestdd','orchidndd','khm']){const raw=fs.readFileSync(R+'/verification/benchmark/data/'+name+'.jsonl');if(sha(raw)!==pins[name+'.jsonl'])throw Error('pin');const hash=crypto.createHash('sha256');let n=0,diff=0;for(const l of raw.toString().trim().split('\n')){const r=JSON.parse(l),tokens=tokenize(r.text);if(tokens.join('')!==r.text)throw Error('lossless');hash.update(JSON.stringify({id:r.id,tokens})+'\n');n++;}const h=hash.digest('hex');a.sets[name]={rows:n,sha256:h,equalFrozen:h===hashes[name].predictionSha256};console.log(id,name,n,a.sets[name].equalFrozen);if(id==='exact-f64'&&!a.sets[name].equalFrozen)throw Error('exact implementation mismatch')}
+fs.writeFileSync(root+'/parity-aggregate.json',JSON.stringify(results,null,2)+'\n')}

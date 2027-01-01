@@ -1,0 +1,24 @@
+bits 3 block 128 method 0 bytes 234292 weightedMSE 12.2516
+ternary-7-0 ep 0 weightedMSE 5182.35 biasInUnits -1.85238 changed 0
+ternary-7-0 ep 1 weightedMSE 793.152 biasInUnits -2.08653 changed 367434
+ternary-7-0 ep 2 weightedMSE 639.114 biasInUnits -2.01645 changed 156856
+ternary-7-0 ep 3 weightedMSE 585.253 biasInUnits -1.96147 changed 80844
+ternary-7-0 ep 4 weightedMSE 568.08 biasInUnits -1.92236 changed 44560
+bits 3 block 128 method 1 bytes 234292 weightedMSE 20.2494
+ternary-7-1 ep 0 weightedMSE 2798.28 biasInUnits -5.87362 changed 0
+ternary-7-1 ep 1 weightedMSE 427.492 biasInUnits -6.09912 changed 245068
+ternary-7-1 ep 2 weightedMSE 353.309 biasInUnits -5.99556 changed 106004
+ternary-7-1 ep 3 weightedMSE 322.226 biasInUnits -5.95227 changed 54662
+ternary-7-1 ep 4 weightedMSE 311.958 biasInUnits -5.9069 changed 30361
+bits 3 block 1024 method 0 bytes 212788 weightedMSE 17.4378
+ternary-10-0 ep 0 weightedMSE 27742 biasInUnits 32.7207 changed 0
+ternary-10-0 ep 1 weightedMSE 3885.44 biasInUnits 32.9367 changed 637265
+ternary-10-0 ep 2 weightedMSE 2924.18 biasInUnits 33.2585 changed 236991
+ternary-10-0 ep 3 weightedMSE 2673.75 biasInUnits 33.5505 changed 121847
+ternary-10-0 ep 4 weightedMSE 2600.57 biasInUnits 33.7431 changed 66046
+bits 3 block 1024 method 1 bytes 212788 weightedMSE 39.9314
+ternary-10-1 ep 0 weightedMSE 8785.3 biasInUnits -3.80318 changed 0
+ternary-10-1 ep 1 weightedMSE 989.289 biasInUnits -3.77544 changed 302554
+ternary-10-1 ep 2 weightedMSE 792.112 biasInUnits -3.64638 changed 132820
+ternary-10-1 ep 3 weightedMSE 710.871 biasInUnits -3.63163 changed 68211
+ternary-10-1 ep 4 weightedMSE 683.68 biasInUnits -3.63425 changed 38356

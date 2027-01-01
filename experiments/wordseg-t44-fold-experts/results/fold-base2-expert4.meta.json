@@ -1,0 +1,10 @@
+{
+  "id": "fold-base2-expert4",
+  "bits": [
+    2,
+    4,
+    0
+  ],
+  "rawBytes": 318685,
+  "method": "Arithmetic mean of four original expert coefficients, one direct table, eliminate router. Base preserved."
+}

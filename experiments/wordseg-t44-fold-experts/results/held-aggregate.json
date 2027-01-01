@@ -1,0 +1,132 @@
+{
+  "baseline": {
+    "macro": 0.9050110346266989,
+    "micro": 0.8846611177170036,
+    "objective": 0.8948360761718512,
+    "exact": 105,
+    "rows": 174
+  },
+  "arms": [
+    {
+      "id": "fold-base2-expert2",
+      "bits": [
+        2,
+        2,
+        0
+      ],
+      "rawBytes": 310481,
+      "threshold": 0.6,
+      "macro": 0.9042630575177155,
+      "micro": 0.8843618933493109,
+      "objective": 0.8943124754335132,
+      "exact": 102,
+      "rows": 174
+    },
+    {
+      "id": "fold-base2-expert3",
+      "bits": [
+        2,
+        3,
+        0
+      ],
+      "rawBytes": 314582,
+      "threshold": 0.75,
+      "macro": 0.9051474651622837,
+      "micro": 0.8846383741781231,
+      "objective": 0.8948929196702033,
+      "exact": 102,
+      "rows": 174
+    },
+    {
+      "id": "fold-base2-expert4",
+      "bits": [
+        2,
+        4,
+        0
+      ],
+      "rawBytes": 318686,
+      "threshold": 0.75,
+      "macro": 0.9072472696899052,
+      "micro": 0.8870292887029289,
+      "objective": 0.8971382791964171,
+      "exact": 104,
+      "rows": 174
+    },
+    {
+      "id": "fold-base2-expert8",
+      "bits": [
+        2,
+        8,
+        0
+      ],
+      "rawBytes": 335053,
+      "threshold": 0.75,
+      "macro": 0.9061791932648108,
+      "micro": 0.8860986547085202,
+      "objective": 0.8961389239866655,
+      "exact": 103,
+      "rows": 174
+    },
+    {
+      "id": "fold-base3-expert2",
+      "bits": [
+        3,
+        2,
+        0
+      ],
+      "rawBytes": 441558,
+      "threshold": 0.4,
+      "macro": 0.8986780892759085,
+      "micro": 0.8779035139964264,
+      "objective": 0.8882908016361675,
+      "exact": 97,
+      "rows": 174
+    },
+    {
+      "id": "fold-base3-expert3",
+      "bits": [
+        3,
+        3,
+        0
+      ],
+      "rawBytes": 445656,
+      "threshold": 1,
+      "macro": 0.9073181860163726,
+      "micro": 0.8903735195870027,
+      "objective": 0.8988458528016876,
+      "exact": 103,
+      "rows": 174
+    },
+    {
+      "id": "fold-base3-expert4",
+      "bits": [
+        3,
+        4,
+        0
+      ],
+      "rawBytes": 449760,
+      "threshold": 1,
+      "macro": 0.9074456840997801,
+      "micro": 0.8907103825136612,
+      "objective": 0.8990780333067206,
+      "exact": 104,
+      "rows": 174
+    },
+    {
+      "id": "fold-base3-expert8",
+      "bits": [
+        3,
+        8,
+        0
+      ],
+      "rawBytes": 466130,
+      "threshold": 0.75,
+      "macro": 0.9108488646421183,
+      "micro": 0.8910237166016212,
+      "objective": 0.9009362906218698,
+      "exact": 107,
+      "rows": 174
+    }
+  ],
+  "scope": "Post-freeze audit; no tuning"
+}

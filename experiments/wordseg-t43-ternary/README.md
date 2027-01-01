@@ -1,0 +1,2 @@
+# T43 — ternary base codebooks
+3 levels per 128 or 1024 hashed-weight block, 5 trits per byte, direct base-3 lookup without weight expansion. Uniform or sqrt-activation weighted block initialization, then 4 full-margin coordinate sweeps against train-only T25 targets, 16 frozen arms. Smallest qualified and highest fit objective same (ternary-10-1-ep4): 308,981 B / OpenThai Word F1 77.378348 / 28.116 ms per 100. Under 310 KB but worse accuracy than T41; no promotion, no benchmark tuning. Reproduction uses T40 importance, T41 full-margin teacher target, original T25 weights. 

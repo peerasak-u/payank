@@ -1,0 +1,252 @@
+{
+  "baseline": {
+    "macro": 0.9050110346266989,
+    "micro": 0.8846611177170036,
+    "objective": 0.8948360761718512,
+    "exact": 105,
+    "rows": 174
+  },
+  "arms": [
+    {
+      "id": "ternary-10-0-ep0",
+      "bits": [
+        1.6,
+        3,
+        3
+      ],
+      "rawBytes": 308980,
+      "threshold": 0.4,
+      "macro": 0.8985287924429087,
+      "micro": 0.882017412188532,
+      "objective": 0.8902731023157204,
+      "exact": 98,
+      "rows": 174
+    },
+    {
+      "id": "ternary-10-0-ep1",
+      "bits": [
+        1.6,
+        3,
+        3
+      ],
+      "rawBytes": 308980,
+      "threshold": 0.3,
+      "macro": 0.8839514172741474,
+      "micro": 0.8653109342764516,
+      "objective": 0.8746311757752995,
+      "exact": 91,
+      "rows": 174
+    },
+    {
+      "id": "ternary-10-0-ep2",
+      "bits": [
+        1.6,
+        3,
+        3
+      ],
+      "rawBytes": 308981,
+      "threshold": 1.25,
+      "macro": 0.8981502876613386,
+      "micro": 0.8841593189419277,
+      "objective": 0.8911548033016332,
+      "exact": 99,
+      "rows": 174
+    },
+    {
+      "id": "ternary-10-0-ep4",
+      "bits": [
+        1.6,
+        3,
+        3
+      ],
+      "rawBytes": 308979,
+      "threshold": 0.4,
+      "macro": 0.8913002998813052,
+      "micro": 0.8716735659373152,
+      "objective": 0.8814869329093102,
+      "exact": 96,
+      "rows": 174
+    },
+    {
+      "id": "ternary-10-1-ep0",
+      "bits": [
+        1.6,
+        3,
+        3
+      ],
+      "rawBytes": 308982,
+      "threshold": 0.75,
+      "macro": 0.8977909839710716,
+      "micro": 0.881437125748503,
+      "objective": 0.8896140548597873,
+      "exact": 100,
+      "rows": 174
+    },
+    {
+      "id": "ternary-10-1-ep1",
+      "bits": [
+        1.6,
+        3,
+        3
+      ],
+      "rawBytes": 308982,
+      "threshold": 1.5,
+      "macro": 0.9039522862237868,
+      "micro": 0.8911253430924062,
+      "objective": 0.8975388146580965,
+      "exact": 103,
+      "rows": 174
+    },
+    {
+      "id": "ternary-10-1-ep2",
+      "bits": [
+        1.6,
+        3,
+        3
+      ],
+      "rawBytes": 308979,
+      "threshold": 1,
+      "macro": 0.9059159127354596,
+      "micro": 0.8889557628648811,
+      "objective": 0.8974358378001703,
+      "exact": 104,
+      "rows": 174
+    },
+    {
+      "id": "ternary-10-1-ep4",
+      "bits": [
+        1.6,
+        3,
+        3
+      ],
+      "rawBytes": 308981,
+      "threshold": 1.5,
+      "macro": 0.9037616563150469,
+      "micro": 0.8897709923664122,
+      "objective": 0.8967663243407296,
+      "exact": 103,
+      "rows": 174
+    },
+    {
+      "id": "ternary-7-0-ep0",
+      "bits": [
+        1.6,
+        3,
+        3
+      ],
+      "rawBytes": 330486,
+      "threshold": 0.75,
+      "macro": 0.8916290311571321,
+      "micro": 0.8745519713261649,
+      "objective": 0.8830905012416486,
+      "exact": 93,
+      "rows": 174
+    },
+    {
+      "id": "ternary-7-0-ep1",
+      "bits": [
+        1.6,
+        3,
+        3
+      ],
+      "rawBytes": 330483,
+      "threshold": 1,
+      "macro": 0.90209498580895,
+      "micro": 0.8841408365934397,
+      "objective": 0.8931179112011949,
+      "exact": 102,
+      "rows": 174
+    },
+    {
+      "id": "ternary-7-0-ep2",
+      "bits": [
+        1.6,
+        3,
+        3
+      ],
+      "rawBytes": 330485,
+      "threshold": 0.75,
+      "macro": 0.9019905199814352,
+      "micro": 0.8825112107623319,
+      "objective": 0.8922508653718835,
+      "exact": 101,
+      "rows": 174
+    },
+    {
+      "id": "ternary-7-0-ep4",
+      "bits": [
+        1.6,
+        3,
+        3
+      ],
+      "rawBytes": 330485,
+      "threshold": 0.75,
+      "macro": 0.904894389354556,
+      "micro": 0.8859020310633214,
+      "objective": 0.8953982102089387,
+      "exact": 102,
+      "rows": 174
+    },
+    {
+      "id": "ternary-7-1-ep0",
+      "bits": [
+        1.6,
+        3,
+        3
+      ],
+      "rawBytes": 330485,
+      "threshold": 0.75,
+      "macro": 0.8996896261068084,
+      "micro": 0.881771924573481,
+      "objective": 0.8907307753401447,
+      "exact": 101,
+      "rows": 174
+    },
+    {
+      "id": "ternary-7-1-ep1",
+      "bits": [
+        1.6,
+        3,
+        3
+      ],
+      "rawBytes": 330482,
+      "threshold": 1,
+      "macro": 0.9005815407304728,
+      "micro": 0.8826714801444043,
+      "objective": 0.8916265104374386,
+      "exact": 101,
+      "rows": 174
+    },
+    {
+      "id": "ternary-7-1-ep2",
+      "bits": [
+        1.6,
+        3,
+        3
+      ],
+      "rawBytes": 330484,
+      "threshold": 1.5,
+      "macro": 0.9010935266517,
+      "micro": 0.8881418092909535,
+      "objective": 0.8946176679713267,
+      "exact": 102,
+      "rows": 174
+    },
+    {
+      "id": "ternary-7-1-ep4",
+      "bits": [
+        1.6,
+        3,
+        3
+      ],
+      "rawBytes": 330484,
+      "threshold": 0.4,
+      "macro": 0.9004512802800473,
+      "micro": 0.8792643132601602,
+      "objective": 0.8898577967701038,
+      "exact": 104,
+      "rows": 174
+    }
+  ],
+  "scope": "Post-freeze audit; no tuning"
+}
