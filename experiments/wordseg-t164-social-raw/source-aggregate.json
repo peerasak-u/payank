@@ -1,0 +1,36 @@
+{
+  "source": "https://github.com/PyThaiNLP/wisesight-sentiment/tree/v1.1",
+  "license": "CC0-1.0 curated dataset; public, masked social text; no raw redistribution",
+  "doi": "10.5281/zenodo.3457446",
+  "parts": [
+    {
+      "name": "q",
+      "start": 1,
+      "end": 575,
+      "sourceBlobSha": "fa3d3938415e27ea5a0f0cd109be4d4e4e906a11",
+      "integrity": "575 d22c33f98bb4ae405247636e18eb00ed45486d3ec8e555adea4bc39af760c858"
+    },
+    {
+      "name": "pos",
+      "start": 1001,
+      "end": 1450,
+      "sourceBlobSha": "a1ed029e2da56b2de1204e6457ea2932ed29b48e",
+      "integrity": "450 13f0c9846d2c14a8ed25a59839d42254a0a567874b26080f797184019d84b134"
+    },
+    {
+      "name": "neg",
+      "start": 3001,
+      "end": 3450,
+      "sourceBlobSha": "9c006df59734e6e8d1a11d98e2dc73f6830b3b3c",
+      "integrity": "450 525276b85b304bd7ffc57d1a0f8116914cbca1b6bfbcee907dbfcc1137c8601f"
+    },
+    {
+      "name": "neu",
+      "start": 9001,
+      "end": 9450,
+      "sourceBlobSha": "fb61271c3728e8b9457dbbe9a91aaecc5b6e084c",
+      "integrity": "450 bf8b5524624e72b3b2ebaab125765f8f9e59156307906aa96f22d3fab781d5d6"
+    }
+  ],
+  "scope": "UTF-8 source slices only, no word segmentation labels; all 993 Wisesight-1000 and official raw excluded before train."
+}

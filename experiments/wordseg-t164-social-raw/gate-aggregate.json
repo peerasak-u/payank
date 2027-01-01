@@ -1,0 +1,64 @@
+{
+  "raw": 1200,
+  "heldRaw": 241,
+  "heldStrict": 139,
+  "heldRejected": 102,
+  "invalid": 32,
+  "unlocalizedUncertainty": 0,
+  "localizedUncertainty": 173,
+  "nonThaiDisagree": 106,
+  "tooMuchMask": 71,
+  "accepted": 788,
+  "strict": 572,
+  "partial": 216,
+  "legal": 17855,
+  "masked": 311,
+  "trusted": 17544,
+  "bySourceBand": {
+    "wisesight-raw-neg:41-79": {
+      "raw": 300,
+      "accepted": 206,
+      "legal": 6326,
+      "masked": 121,
+      "trusted": 6205
+    },
+    "wisesight-raw-q:12-40": {
+      "raw": 178,
+      "accepted": 121,
+      "legal": 1567,
+      "masked": 22,
+      "trusted": 1545
+    },
+    "wisesight-raw-pos:12-40": {
+      "raw": 300,
+      "accepted": 202,
+      "legal": 1499,
+      "masked": 2,
+      "trusted": 1497
+    },
+    "wisesight-raw-q:41-79": {
+      "raw": 93,
+      "accepted": 62,
+      "legal": 1747,
+      "masked": 29,
+      "trusted": 1718
+    },
+    "wisesight-raw-neu:41-79": {
+      "raw": 300,
+      "accepted": 179,
+      "legal": 5663,
+      "masked": 120,
+      "trusted": 5543
+    },
+    "wisesight-raw-q:80-180": {
+      "raw": 29,
+      "accepted": 18,
+      "legal": 1053,
+      "masked": 17,
+      "trusted": 1036
+    }
+  },
+  "scope": "Three independent blind NECTEC-inspired reviews. Only jointly trusted legal EGC positions train; uncertainty and disagreements mask, invalid/unlocalized/non-Thai or >10% masked rows quarantined. Held strict unanimous/high only, permanently excluded. No inherited labels, no reserve/official training. AI consensus is not human gold.",
+  "trainSha256": "b2c7f7ca898608a22a5ac6e6bc9c07059b3448012af37bfe802611defa8018b0",
+  "heldSha256": "04f6a831f4232d52d39aa307dd1f91f0382d65560423f211848ddd8d0d946ee7"
+}

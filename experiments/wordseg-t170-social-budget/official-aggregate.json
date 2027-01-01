@@ -1,0 +1,58 @@
+{
+  "scope": "One prospectively selected T170 seed6101 after matched fit and independent social strict reserve positive CI. OpenThai evaluation-only, no threshold/weights tuning, no second seed/rerank. Compare fixed T131 official. Promote compact champion only if Word F1 exceeds T131 by >=0.10 pp with no material CPU regression; otherwise retain T131 universal. Social held remains evaluation-only, not human gold.",
+  "incumbent": {
+    "wordF1": 79.5136147820046,
+    "boundaryF1": 90.19543341046142,
+    "rawBytes": 60219
+  },
+  "candidate": {
+    "wordF1": 79.02165207536751,
+    "boundaryF1": 89.92636186857926,
+    "rawBytes": 58015,
+    "sets": {
+      "tud": {
+        "rows": 363,
+        "wordF1": 80.45637583892618,
+        "boundaryF1": 91.413579265384,
+        "predictionSha256": "f672aaaca984154b6bd1f27a4b551ec2d78f222c14cf074500e9548fe9ff9cbe"
+      },
+      "pud": {
+        "rows": 1000,
+        "wordF1": 78.37088860621479,
+        "boundaryF1": 90.68731438268986,
+        "predictionSha256": "0a817bac5bfe234af63135ffebec6680cc57f74fa1c434136416cdc51d1dd121"
+      },
+      "ws160": {
+        "rows": 160,
+        "wordF1": 82.02332273209147,
+        "boundaryF1": 90.65363469761759,
+        "predictionSha256": "1eadafd86a856087665eae8b8e6e6526f7201c2fba3522a54f207f5840b25852"
+      },
+      "vistec": {
+        "rows": 10000,
+        "wordF1": 80.35338474252296,
+        "boundaryF1": 90.09553017136571,
+        "predictionSha256": "5d85e88c873ca91ba9e811715aa29881367d5218cdfb372108ff9f24e1dc1706"
+      },
+      "bestdd": {
+        "rows": 13072,
+        "wordF1": 78.04893261370346,
+        "boundaryF1": 89.65118581967619,
+        "predictionSha256": "8a32cd04acb83887c75b2d6e2b8b9f4b890c1e2b2527dd9e289aab62b86ca52a"
+      },
+      "orchidndd": {
+        "rows": 1747,
+        "wordF1": 81.33883539660707,
+        "boundaryF1": 89.93757802746566,
+        "predictionSha256": "fe46dbc93032001a28da4867bac11bde7628dd3935c3ecded318c516537585bf"
+      },
+      "khm": {
+        "rows": 13731,
+        "wordF1": 72.55982459750666,
+        "boundaryF1": 87.04571071585579,
+        "predictionSha256": "8d45349b592cc9450aaa8f29e57f9c87df0d571db9710ceef0f396ae705aacbb"
+      }
+    }
+  },
+  "deltaWordPP": -0.4919627066370822
+}

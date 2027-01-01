@@ -1,0 +1,36 @@
+{
+  "scope": "One preregistered seed 6101 candidate evaluated once on T164 strict triple-AI social rows after exact/near filtering. No tuning or reranking. Word F1 uses nonwhitespace token spans; stratified paired row bootstrap 1000 (template-family independence not proven). Does not establish independence from all historical/third-party models. AI consensus, not human gold; no training or public raw.",
+  "rows": 139,
+  "goldIllegalThai": 0,
+  "goldNonEGC": 0,
+  "metrics": {
+    "incumbent": {
+      "wordF1": 0.9012010848508331,
+      "boundaryF1": 0.9460211463550362
+    },
+    "repeat": {
+      "wordF1": 0.8921875,
+      "boundaryF1": 0.9425675675675675
+    },
+    "social": {
+      "wordF1": 0.9310077519379845,
+      "boundaryF1": 0.9632516703786191
+    }
+  },
+  "comparison": {
+    "repeat": {
+      "deltaPP": 3.882025193798444,
+      "bootstrap95PP": [
+        2.4394853382261883,
+        5.504455513986583
+      ]
+    },
+    "incumbent": {
+      "deltaPP": 2.9806667087151406,
+      "bootstrap95PP": [
+        1.5584680871516543,
+        4.648908620051795
+      ]
+    }
+  }
+}

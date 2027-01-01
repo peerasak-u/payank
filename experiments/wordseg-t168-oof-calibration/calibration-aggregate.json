@@ -1,0 +1,154 @@
+{
+  "scope": "All calibration input logits from base QAT trained on other folds. Only fixed-margin uncertain positions; no fit/held/official labels used. Int8 export weight scales per matrix; float biases rounded six decimals. Same sparse full base at inference.",
+  "folds": [
+    {
+      "fold": 0,
+      "scored": 108322,
+      "trained": 216594,
+      "weightSHA256": "4798f2e67a98ae06dfbdd27575df6f3ff03fb0322c7ac9d4cbd4775dccc8bcba"
+    },
+    {
+      "fold": 1,
+      "scored": 109784,
+      "trained": 215132,
+      "weightSHA256": "43cd76a08416e29950024fc232049dad2399a272097f0e97f0524e59ce313e48"
+    },
+    {
+      "fold": 2,
+      "scored": 106810,
+      "trained": 218106,
+      "weightSHA256": "d6aae1b500b296867450af472d9aff7939cea0efc1afaa623ceef59d196adb58"
+    }
+  ],
+  "positions": 324916,
+  "uncertain": 15976,
+  "baseLoss": 0.6085630440219497,
+  "models": {
+    "linear": {
+      "kind": "linear",
+      "w": {
+        "scale": 0.007181972007364622,
+        "codes": [
+          -27,
+          48,
+          -58,
+          87,
+          85,
+          127,
+          90
+        ]
+      },
+      "b": [
+        -0.348782
+      ],
+      "loss": 0.5928045940829574,
+      "changedBoundaryDecisions": 1557
+    },
+    "mlp": {
+      "kind": "mlp",
+      "w1": {
+        "scale": 0.010159647739585357,
+        "codes": [
+          [
+            -50,
+            -49,
+            -54,
+            -127,
+            -48,
+            -51,
+            -47,
+            -55
+          ],
+          [
+            -7,
+            -10,
+            -14,
+            -14,
+            -21,
+            -14,
+            -8,
+            -17
+          ],
+          [
+            -5,
+            -5,
+            12,
+            13,
+            2,
+            14,
+            -5,
+            16
+          ],
+          [
+            8,
+            7,
+            -28,
+            1,
+            55,
+            -26,
+            7,
+            -30
+          ],
+          [
+            5,
+            8,
+            -45,
+            -13,
+            66,
+            -44,
+            6,
+            -51
+          ],
+          [
+            60,
+            60,
+            8,
+            21,
+            -66,
+            7,
+            56,
+            7
+          ],
+          [
+            -33,
+            -33,
+            -23,
+            50,
+            -66,
+            -19,
+            -30,
+            -17
+          ]
+        ]
+      },
+      "b1": [
+        0.072059,
+        0.057838,
+        0.475874,
+        -0.21722,
+        0.509328,
+        0.41474,
+        0.062367,
+        0.402525
+      ],
+      "w2": {
+        "scale": 0.010880516459116779,
+        "codes": [
+          73,
+          73,
+          -69,
+          127,
+          -119,
+          -63,
+          69,
+          -69
+        ]
+      },
+      "b2": [
+        0.464898
+      ],
+      "loss": 0.5767982703695317,
+      "changedBoundaryDecisions": 1428
+    }
+  }
+}

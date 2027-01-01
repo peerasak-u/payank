@@ -1,0 +1,56 @@
+{
+  "scope": "Social raw only, no sentiment or segmentation labels. Up to 300 per source category, 80/20 frozen train/held inside source\u00d7length. Exclude prior/current/reserves, all 993 Wisesight-1000 and 40,073 official raw (including Wisesight160), near duplicates and contact-like data, before any annotations or scoring. No raw publication.",
+  "sourceRows": 1925,
+  "formatExcluded": {
+    "format-or-length": 64,
+    "contact-or-long-digit": 16
+  },
+  "comparisonExcluded": {
+    "v13": 16,
+    "reserve-T159": 244,
+    "all-wisesight1000-raw": 48,
+    "official-raw": 4,
+    "within-near": 3
+  },
+  "references": {
+    "v13": 10698,
+    "historic": 8861,
+    "current": 1400,
+    "historic-dev": 339,
+    "reserve-T143": 800,
+    "reserve-T144": 360,
+    "reserve-T155": 80,
+    "reserve-T159": 824,
+    "all-wisesight1000-raw": 993,
+    "official-raw": 40073
+  },
+  "rows": 1200,
+  "bySourcePart": {
+    "wisesight-raw-neg:train": 240,
+    "wisesight-raw-q:train": 239,
+    "wisesight-raw-pos:held": 60,
+    "wisesight-raw-neu:train": 240,
+    "wisesight-raw-neu:held": 60,
+    "wisesight-raw-q:held": 61,
+    "wisesight-raw-pos:train": 240,
+    "wisesight-raw-neg:held": 60
+  },
+  "batchSizes": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+  ],
+  "mapSHA256": "94b5c11822dd7724b7492cbe68f8aa8f513e972cd7ce2270db0bc5ae8f7bb75c",
+  "heldMapSHA256": "290f57f85f5805e3af2522e57a3653990d86c6cb4a1e7bd3b81846fdb0e68fc2",
+  "extraLegacyIndexed": 9195,
+  "extraLegacyExclusions": 0
+}

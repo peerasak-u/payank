@@ -1,0 +1,4 @@
+import{unpackWeights}from'./unpack.mjs';
+import fs from'node:fs';import{createModel as backbone}from'./base/runtime.mjs';import{runs}from'./base/syllable-features.mjs';import{other}from'./base/rules.mjs';import{learnedPost}from'./learned-abbr.mjs';
+export function createModel(cfg,weights){const model=backbone(cfg,weights);function tokenize(text){const out=[];for(const q of runs(text)){if(!q.thai){out.push(...other(q.text));continue}const z=model.boundary(q.text);let a=0;for(let i=1;i<z.length;i++)if(z[i]>cfg.threshold){out.push(q.text.slice(a,i));a=i}out.push(q.text.slice(a))}return /[.ฯ]/u.test(text)?learnedPost(out):out}return{boundary:model.boundary,tokenize}}
+let m;export function tokenize(t){if(!m){const read=f=>fs.readFileSync(new URL(f,import.meta.url));m=createModel(JSON.parse(read('result.json')),unpackWeights(read('weights.rans')))}return m.tokenize(t)}

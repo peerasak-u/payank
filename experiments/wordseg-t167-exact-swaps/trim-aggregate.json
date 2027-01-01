@@ -1,0 +1,73 @@
+{
+  "scope": "Conservative source formatting trim: only leading space/tab, whole-line // comments; preserve line breaks (ASI) and skip possible multiline templates/escaped newlines. No grammar/parameter changes, weights remain lossless.",
+  "models": {
+    "natural-swaps256": {
+      "rawPackageBytes": 63518,
+      "trimmedPackageBytes": 60219,
+      "savedBytes": 3299,
+      "source": "payank-t167-exact-swaps/packed/natural-swaps256",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "natural-swaps64": {
+      "rawPackageBytes": 63518,
+      "trimmedPackageBytes": 60219,
+      "savedBytes": 3299,
+      "source": "payank-t167-exact-swaps/packed/natural-swaps64",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "repeat-swaps256": {
+      "rawPackageBytes": 63518,
+      "trimmedPackageBytes": 60219,
+      "savedBytes": 3299,
+      "source": "payank-t167-exact-swaps/packed/repeat-swaps256",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "repeat-swaps64": {
+      "rawPackageBytes": 63518,
+      "trimmedPackageBytes": 60219,
+      "savedBytes": 3299,
+      "source": "payank-t167-exact-swaps/packed/repeat-swaps64",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    }
+  }
+}

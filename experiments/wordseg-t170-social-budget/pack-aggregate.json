@@ -1,0 +1,95 @@
+{
+  "scope": "Exact lossless static four-symbol rANS, disk package only, decode once; after load the original 2-bit array and runtime are unchanged. No lexical dictionary or training.",
+  "models": {
+    "base6101-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 30505,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 60840,
+      "weightSha256": "cde0fb6c21bbf7a17eaecc832840564779c5e6e185b1ee78e5885b4f0b086e89",
+      "source": "payank-t170-social-budget/final/base6101-ep2",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        536,
+        3256,
+        302
+      ]
+    },
+    "base7103-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 30501,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 60836,
+      "weightSha256": "4532beb3526cdc3214abf09a062d14a8589ede982be1ada10350b748e7f727af",
+      "source": "payank-t170-social-budget/final/base7103-ep2",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        540,
+        3255,
+        299
+      ]
+    },
+    "repeat6101-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 31246,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 61581,
+      "weightSha256": "23e1b52ee04eaddd666ca0068d6c5a6a9b03f498d94970af7726b7979d43565f",
+      "source": "payank-t170-social-budget/final/repeat6101-ep2",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        549,
+        3225,
+        320
+      ]
+    },
+    "repeat7103-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 31270,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 61605,
+      "weightSha256": "2188dd0af032e1dd8157560a396f3444d179f6014b0e70d2b3dbb19408205441",
+      "source": "payank-t170-social-budget/final/repeat7103-ep2",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        558,
+        3222,
+        314
+      ]
+    },
+    "social6101-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 30979,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 61314,
+      "weightSha256": "0771c377ba1e6e40f494ade70029910c5953f278e628d4ab715441f548a0a1cd",
+      "source": "payank-t170-social-budget/final/social6101-ep2",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        540,
+        3238,
+        316
+      ]
+    },
+    "social7103-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 31014,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 61349,
+      "weightSha256": "2077494012e8fe98e861e09cdfd592661454f44f4770f305842725e868538e1b",
+      "source": "payank-t170-social-budget/final/social7103-ep2",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        550,
+        3234,
+        310
+      ]
+    }
+  }
+}

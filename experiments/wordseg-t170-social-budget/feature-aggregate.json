@@ -1,0 +1,59 @@
+{
+  "scope": "T164 social data train only; legal positions with both criteria trusted, identical feature bytes across all arms; exclude either mask.",
+  "rows": 788,
+  "legal": 17855,
+  "shortMasked": 255,
+  "longMasked": 281,
+  "eitherMasked": 311,
+  "positions": 17544,
+  "Spositive": 5580,
+  "Lpositive": 5539,
+  "disagree": 41,
+  "bySource": {
+    "wisesight-raw-neg": {
+      "rows": 206,
+      "legal": 6326,
+      "shortMasked": 97,
+      "longMasked": 109,
+      "eitherMasked": 121,
+      "positions": 6205,
+      "Spositive": 2150,
+      "Lpositive": 2142,
+      "disagree": 8
+    },
+    "wisesight-raw-q": {
+      "rows": 201,
+      "legal": 4367,
+      "shortMasked": 61,
+      "longMasked": 58,
+      "eitherMasked": 68,
+      "positions": 4299,
+      "Spositive": 1383,
+      "Lpositive": 1372,
+      "disagree": 11
+    },
+    "wisesight-raw-neu": {
+      "rows": 179,
+      "legal": 5663,
+      "shortMasked": 96,
+      "longMasked": 112,
+      "eitherMasked": 120,
+      "positions": 5543,
+      "Spositive": 1561,
+      "Lpositive": 1539,
+      "disagree": 22
+    },
+    "wisesight-raw-pos": {
+      "rows": 202,
+      "legal": 1499,
+      "shortMasked": 1,
+      "longMasked": 2,
+      "eitherMasked": 2,
+      "positions": 1497,
+      "Spositive": 486,
+      "Lpositive": 486,
+      "disagree": 0
+    }
+  },
+  "featureSha256": "ee426009c35f926447b95f90ad4c1de5059e66fb9357b537e7a454670c0c9c75"
+}

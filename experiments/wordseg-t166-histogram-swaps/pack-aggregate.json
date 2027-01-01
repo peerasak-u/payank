@@ -1,0 +1,65 @@
+{
+  "scope": "Exact lossless static four-symbol rANS, disk package only, decode once; after load the original 2-bit array and runtime are unchanged. No lexical dictionary or training.",
+  "models": {
+    "natural-swaps256": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 33183,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 63518,
+      "weightSha256": "2049d15dae1efb48b90ae8f2ed3a01ff4c1267f66626928b4d340f3c33404223",
+      "source": "payank-t166-histogram-swaps/final/natural-swaps256",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        614,
+        3134,
+        346
+      ]
+    },
+    "natural-swaps64": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 33183,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 63518,
+      "weightSha256": "c28336013b088f0407f63fe8c41fc32b2909b8737a0fe0e0171c73dfbcb8a9cc",
+      "source": "payank-t166-histogram-swaps/final/natural-swaps64",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        614,
+        3134,
+        346
+      ]
+    },
+    "repeat-swaps256": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 33183,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 63518,
+      "weightSha256": "40bcab1443ed01118eac718514df15fef8b2aba446b10e67aa1e4862a50ac133",
+      "source": "payank-t166-histogram-swaps/final/repeat-swaps256",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        614,
+        3134,
+        346
+      ]
+    },
+    "repeat-swaps64": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 33183,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 63518,
+      "weightSha256": "d57a21a1b1520caa96166a683fbab6f57f69c24b0dfbd6b8df0f0b2331847943",
+      "source": "payank-t166-histogram-swaps/final/repeat-swaps64",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        614,
+        3134,
+        346
+      ]
+    }
+  }
+}
