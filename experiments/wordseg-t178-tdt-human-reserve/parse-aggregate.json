@@ -1,0 +1,10 @@
+{
+  "source": "https://github.com/UniversalDependencies/UD_Thai-TDT/tree/r2.19",
+  "license": "CC-BY-SA-4.0",
+  "sourceSHA256": "5ae31d0b3b16f8681e28932d36acee9e9b4c9ca40c29440574bfe9d33fd612de",
+  "sourceRows": 239,
+  "docs": 9,
+  "exactAligned": 239,
+  "rejected": {},
+  "scope": "Human UD word forms align exactly to original # text. No normalization or hypothesized corrections. Quarantine surface mismatches before models. Evaluation-only. No raw publication."
+}

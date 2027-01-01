@@ -1,0 +1,83 @@
+{
+  "scope": "Choose one 3-bit candidate prospectively from historical fit results only, never T172. All 8 matched precision gains positive. Among configurations, choose mean across seeds highest within .10 pp of top, smallest average package, then seed6101 fixed. p06 ep4 53,844 B selected; compare fixed T131 lossless compact package, matched 2bit p06 seed6101 ep4, and T171 old6101 as additional baseline. T177 independent source-doc-disjoint ThaiTrees reserve, no model outputs used to select raw. Word F1 domain macro primary, paired stratified bootstrap 1000, stable partial boundary diagnostic. Require >=.3pp macro vs incumbent, CI lower positive, no domain deficit >1pp, and positive paired CI vs matched2, cap 60,219 and no material CPU regression before single official evaluation. No reranking/tuning or alternative seeds on held. T172 not opened for this candidate; no training reserve. AI consensus not human gold.",
+  "decisionSHA256": "96e627a036d85ba73edd06f91a0b0ea36c895174845768e1a8d0f66b575b32be",
+  "reserveMapSHA256": "c4829ea644088f39faa817b5d4dd95a8fa43d64f05e33f261e8e3ad08d26f948",
+  "configMeans": {
+    "p03-ep2": {
+      "mean": 0.9068984478761988,
+      "bytes": 51085.5
+    },
+    "p03-ep4": {
+      "mean": 0.9120467352761324,
+      "bytes": 59421.5
+    },
+    "p06-ep2": {
+      "mean": 0.907748933461276,
+      "bytes": 44039.5
+    },
+    "p06-ep4": {
+      "mean": 0.9119142883493025,
+      "bytes": 53789.0
+    }
+  },
+  "models": {
+    "incumbent": {
+      "dir": "payank-t175-lossless-assets/packages/full-br",
+      "bytes": 42587,
+      "files": {
+        "abbr-model.br": "287af005ba5e3272d580c3c475458ab473756e8f23c1185202191a1df89b6e07",
+        "node-loader.mjs": "f493034a9ffb5a433166128e0f1aa21782ba533569b0b72cc60004efef3fa14c",
+        "result.json": "bf453841583e264c93eba3c408cffb6973e7f75dc36191e5af8a3dab77cfc6ff",
+        "runtime.br": "f936a51c093724a84c8bf0c505463ebefdb217113972dfb2943dbea004f24ab4",
+        "runtime.mjs": "dab5403a26aecfcf7642e6bc1d3deefd9e7f776142be74cc1a1adca718cfe755",
+        "weights.rans": "04f7d7007c3094eb9890b5dfe95f3399067dfa17c8e9fe6390721ea1e5230714"
+      }
+    },
+    "matched2": {
+      "dir": "payank-t176-eight-level-qat/packages2/p06-6101-ep4",
+      "bytes": 41263,
+      "files": {
+        "abbr-model.br": "287af005ba5e3272d580c3c475458ab473756e8f23c1185202191a1df89b6e07",
+        "node-loader.mjs": "f493034a9ffb5a433166128e0f1aa21782ba533569b0b72cc60004efef3fa14c",
+        "result.json": "538b3a3552aa19ae5572a315174ce2893199bdd7317f6d267e881e080776d01a",
+        "runtime.br": "f936a51c093724a84c8bf0c505463ebefdb217113972dfb2943dbea004f24ab4",
+        "runtime.mjs": "dab5403a26aecfcf7642e6bc1d3deefd9e7f776142be74cc1a1adca718cfe755",
+        "weights.rans": "7eb8ca75df6031f662a54f4e9bc5860d02948558b1d867ad069b7885ac448514"
+      }
+    },
+    "oldDistill": {
+      "dir": "payank-t171-domain-distill/trimmed/old6101-ep2",
+      "bytes": 54409,
+      "files": {
+        "abbr-candidates.mjs": "4ee08714f6b5f016e663f7187d80b50cee0054bb5b5500e1493bb7123f37dcd3",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "19ac0973245032d0354d9f22391a26a05b21cf306904ef8da4cb3488cc9aff5c",
+        "base/payank/dist/index.js": "5dcc15b1f6f875d0f20d42f54101a2db1f5d531172fc2ba8b48d01983891f6bd",
+        "base/payank/dist/lexicon.js": "eb616eb07f5cfaec8c262e3726033dd5b5ace027b030e19172fc13ed8289fca1",
+        "base/payank/dist/phonology.js": "3bb73a9504f8b4c8c16e6a9c68182ed30144e99212e62a1f73c9d8f5ce37a6d3",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "d96aab0c90be509c0a05c51738d50fb27e3e590103352ebce5fe599309a0ccd2",
+        "base/syllable-features.mjs": "ff05a234078d28bc018bff7aac0e4075caa5b6de96af5f01785bb1f1dc391af8",
+        "learned-abbr.mjs": "948b71e126da92095b479b6c2d69e9d4ffd9666bd1831189de58e1d471ce7f42",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "f797b6d03d695cfbe6a0c1ed5b30d9aa672ba79543173ddfe23d248a8b35e130",
+        "runtime.mjs": "4d2815ed0eede93de7a100430812178e1cc9c8fab2b7d8f7b368a8d64f6a1ce6",
+        "unpack.mjs": "137f520053edbb33ad3fbc8a9a968ac6abe7b5a67148a042f8aea635cca4819a",
+        "weights.rans": "4164631eb47acf53beab37711f0b60f8354bd66d2b69d7150d737ab493bdbef3"
+      }
+    },
+    "candidate": {
+      "dir": "payank-t176-eight-level-qat/packages/p06-6101-ep4",
+      "bytes": 53844,
+      "files": {
+        "abbr-model.br": "287af005ba5e3272d580c3c475458ab473756e8f23c1185202191a1df89b6e07",
+        "node-loader.mjs": "f493034a9ffb5a433166128e0f1aa21782ba533569b0b72cc60004efef3fa14c",
+        "result.json": "a530e96898808f612034da2212fb0cddec1f871492a1a11f633f1f3173816949",
+        "runtime.br": "acfbb7fd1b83dbff0eca9c67efe167d150a1a3362f5986e7c037528260ddbacb",
+        "runtime.mjs": "dab5403a26aecfcf7642e6bc1d3deefd9e7f776142be74cc1a1adca718cfe755",
+        "weights.rans": "80aaec304487063427e62306912fb37b6dc485b08b950947cd1f600fb70319d6"
+      }
+    }
+  }
+}

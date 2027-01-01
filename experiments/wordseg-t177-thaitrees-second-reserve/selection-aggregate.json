@@ -1,0 +1,46 @@
+{
+  "scope": "Frozen evaluation-only ThaiTrees raw text excerpts, equal 150 per four domains at most. Independent of current training by exact/near checks against all previous train/fit/held raw maps, legacy source indices, current T164, registered reserves, all 993 Wisesight-1000 and official raw. No word labels or model predictions used for selection. One excerpt per source doc. All raw permanently excluded from training.",
+  "candidates": 1107,
+  "rows": 600,
+  "byDomain": {
+    "news": 150,
+    "wikipedia": 150,
+    "spoken": 150,
+    "social_media": 150
+  },
+  "exclusions": {
+    "v13": 3,
+    "historic-dev": 1,
+    "official-raw": 14
+  },
+  "references": {
+    "v13": 10698,
+    "historic": 10991,
+    "current": 2600,
+    "historic-dev": 339,
+    "historical-index": 9195,
+    "reserve-T143": 800,
+    "reserve-T144": 360,
+    "reserve-T155": 80,
+    "reserve-T159": 824,
+    "reserve-T164": 241,
+    "reserve-T172": 600,
+    "all-wisesight1000-raw": 993,
+    "official-raw": 40073
+  },
+  "batchSizes": [
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50
+  ],
+  "mapSHA256": "c4829ea644088f39faa817b5d4dd95a8fa43d64f05e33f261e8e3ad08d26f948"
+}

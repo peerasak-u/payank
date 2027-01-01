@@ -1,0 +1,165 @@
+{
+  "scope": "Choose one 3-bit candidate prospectively from historical fit results only, never T172. All 8 matched precision gains positive. Among configurations, choose mean across seeds highest within .10 pp of top, smallest average package, then seed6101 fixed. p06 ep4 53,844 B selected; compare fixed T131 lossless compact package, matched 2bit p06 seed6101 ep4, and T171 old6101 as additional baseline. T177 independent source-doc-disjoint ThaiTrees reserve, no model outputs used to select raw. Word F1 domain macro primary, paired stratified bootstrap 1000, stable partial boundary diagnostic. Require >=.3pp macro vs incumbent, CI lower positive, no domain deficit >1pp, and positive paired CI vs matched2, cap 60,219 and no material CPU regression before single official evaluation. No reranking/tuning or alternative seeds on held. T172 not opened for this candidate; no training reserve. AI consensus not human gold. Original strict produced inadequate coverage, so a separately frozen pre-prediction D/E adjudication protocol added only exact mutually agreed labels consistent with stable original consensus. Combined macro primary, original strict separate. Before any predictions: triple blind A/B/C strict gate; if every domain has >=20 strict rows, use original strict as primary and do not adjudicate for selection. If any domain <20, run two extra independent D/E on every nonstrict raw row, neither reviewer saw that row before, raw and same S/L rubric only (no previous cuts/disagreement locations/model). Accept adjudicated rows only D/E both high and exact same S/L full tokens, structurally valid, and preserve every stable original position with >=2 valid unmasked old reviewers unanimous. At least 2 valid prior reviewers required. Combined strict+adjudicated macro primary only if >=20 per domain; original strict separate, partial stable diagnostic only. Report conditional acceptance and unresolved; never train or tune. No model score until primary coverage met.",
+  "originalStrictRows": 64,
+  "adjudicatedRows": 75,
+  "combinedRows": 139,
+  "partialRows": 299,
+  "originalStrictMetrics": {
+    "incumbent": {
+      "micro": 0.9090498758745205,
+      "macro": 0.9055811654117943,
+      "domains": {
+        "spoken": 0.9396363636363636,
+        "social_media": 0.9020556227327691,
+        "news": 0.8754448398576512,
+        "wikipedia": 0.9051878354203936
+      }
+    },
+    "matched2": {
+      "micro": 0.9038374717832958,
+      "macro": 0.9000679055570417,
+      "domains": {
+        "spoken": 0.9311094996374184,
+        "social_media": 0.8979343863912516,
+        "news": 0.8772348033373063,
+        "wikipedia": 0.8939929328621908
+      }
+    },
+    "oldDistill": {
+      "micro": 0.9016764839148165,
+      "macro": 0.8991684734889759,
+      "domains": {
+        "spoken": 0.9301310043668122,
+        "social_media": 0.8942891859052248,
+        "news": 0.8670658682634731,
+        "wikipedia": 0.9051878354203936
+      }
+    },
+    "candidate": {
+      "micro": 0.9078529278256923,
+      "macro": 0.906802088905303,
+      "domains": {
+        "spoken": 0.9374090247452693,
+        "social_media": 0.8939024390243903,
+        "news": 0.8835534213685474,
+        "wikipedia": 0.9123434704830053
+      }
+    }
+  },
+  "counts": {
+    "spoken": 35,
+    "social_media": 58,
+    "news": 23,
+    "wikipedia": 23
+  },
+  "metrics": {
+    "incumbent": {
+      "micro": 0.910300384575408,
+      "macro": 0.902564047285297,
+      "domains": {
+        "spoken": 0.9324127906976745,
+        "social_media": 0.914698795180723,
+        "news": 0.8785292186474064,
+        "wikipedia": 0.8846153846153846
+      }
+    },
+    "matched2": {
+      "micro": 0.9038901601830663,
+      "macro": 0.8969192989984043,
+      "domains": {
+        "spoken": 0.9237472766884531,
+        "social_media": 0.9074208363548465,
+        "news": 0.8798424162836507,
+        "wikipedia": 0.8766666666666667
+      }
+    },
+    "oldDistill": {
+      "micro": 0.9061718098415346,
+      "macro": 0.8995490440276002,
+      "domains": {
+        "spoken": 0.9230769230769231,
+        "social_media": 0.9110681488641856,
+        "news": 0.8785292186474064,
+        "wikipedia": 0.8855218855218855
+      }
+    },
+    "candidate": {
+      "micro": 0.9125443539970779,
+      "macro": 0.9065019149383999,
+      "domains": {
+        "spoken": 0.9352727272727273,
+        "social_media": 0.9130118730312575,
+        "news": 0.8877146631439894,
+        "wikipedia": 0.8900083963056256
+      }
+    }
+  },
+  "comparison": {
+    "incumbent": {
+      "macroDeltaPP": 0.3937867653102889,
+      "bootstrap95PP": [
+        -0.32940003937780293,
+        1.0978889137825187
+      ],
+      "domainDeltas": {
+        "spoken": 0.28599365750527905,
+        "social_media": -0.16869221494654196,
+        "news": 0.9185444496582984,
+        "wikipedia": 0.5393011690240979
+      }
+    },
+    "matched2": {
+      "macroDeltaPP": 0.9582615939995653,
+      "bootstrap95PP": [
+        0.22235670618667713,
+        1.7343040426189837
+      ],
+      "domainDeltas": {
+        "spoken": 1.1525450584274122,
+        "social_media": 0.5591036676411032,
+        "news": 0.7872246860338716,
+        "wikipedia": 1.3341729638958855
+      }
+    },
+    "oldDistill": {
+      "macroDeltaPP": 0.6952870910799769,
+      "bootstrap95PP": [
+        -0.04239831635032276,
+        1.4981510733021342
+      ],
+      "domainDeltas": {
+        "spoken": 1.2195804195804127,
+        "social_media": 0.1943724167071892,
+        "news": 0.9185444496582984,
+        "wikipedia": 0.4486510783740072
+      }
+    }
+  },
+  "stable": {
+    "incumbent": {
+      "rows": 438,
+      "eligible": 35849,
+      "masked": 916,
+      "boundaryF1": 0.9543332852124536
+    },
+    "matched2": {
+      "rows": 438,
+      "eligible": 35849,
+      "masked": 916,
+      "boundaryF1": 0.9568657724597125
+    },
+    "oldDistill": {
+      "rows": 438,
+      "eligible": 35849,
+      "masked": 916,
+      "boundaryF1": 0.9560508630276072
+    },
+    "candidate": {
+      "rows": 438,
+      "eligible": 35849,
+      "masked": 916,
+      "boundaryF1": 0.9608061624921274
+    }
+  },
+  "eligibleForOfficialPendingSpeed": false
+}

@@ -1,0 +1,46 @@
+{
+  "scope": "One preselected T176 p06-6101-ep4 exact candidate vs frozen T131/matched2/T171 on new human-annotated T178 news, docs clustered (9). Diagnostic only; no candidate rerank, thresholds or training; T177 mixed reserve remains fixed and separate, no official until T177 criterion passes. Use T178 once and retire, report any negative result. Human news not general language.",
+  "rows": 234,
+  "docs": 9,
+  "metrics": {
+    "incumbent": {
+      "wordF1": 0.8157094292359993,
+      "boundaryF1": 0.9099018733273863
+    },
+    "matched2": {
+      "wordF1": 0.8097035040431266,
+      "boundaryF1": 0.907847533632287
+    },
+    "oldDistill": {
+      "wordF1": 0.8114872164205977,
+      "boundaryF1": 0.9078444594290852
+    },
+    "candidate": {
+      "wordF1": 0.8139325031582747,
+      "boundaryF1": 0.9105049594229035
+    }
+  },
+  "comparison": {
+    "incumbent": {
+      "deltaPP": -0.17769260777246165,
+      "bootstrap95PP": [
+        -1.8058815443551257,
+        0.8627476678384038
+      ]
+    },
+    "matched2": {
+      "deltaPP": 0.4228999115148069,
+      "bootstrap95PP": [
+        -0.44570154194002454,
+        1.1037267117214977
+      ]
+    },
+    "oldDistill": {
+      "deltaPP": 0.2445286737676966,
+      "bootstrap95PP": [
+        -0.43729880727476633,
+        0.7145372363440372
+      ]
+    }
+  }
+}

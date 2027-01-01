@@ -1,0 +1,1 @@
+{"scope":"Before any model fit scores, add exact matched 2-bit controls with same target, seeds, penalties .03/.06, epochs2/4, threshold -.3. Same compressed packaging using T175 template, compare precision at matched configurations; report all arms no selection/promotion. Old prereg preserved."}

@@ -1,0 +1,54 @@
+{
+  "raw": 600,
+  "heldRaw": 600,
+  "heldStrict": 64,
+  "heldRejected": 181,
+  "invalid": 56,
+  "unlocalizedUncertainty": 0,
+  "localizedUncertainty": 190,
+  "nonThaiDisagree": 103,
+  "tooMuchMask": 22,
+  "accepted": 0,
+  "strict": 64,
+  "partial": 355,
+  "legal": 35417,
+  "masked": 1025,
+  "trusted": 34392,
+  "bySourceBand": {
+    "spoken": {
+      "raw": 150,
+      "strict": 18,
+      "partial": 60,
+      "legal": 7086,
+      "masked": 171,
+      "trusted": 6915
+    },
+    "news": {
+      "raw": 150,
+      "strict": 12,
+      "partial": 96,
+      "legal": 9763,
+      "masked": 306,
+      "trusted": 9457
+    },
+    "wikipedia": {
+      "raw": 150,
+      "strict": 11,
+      "partial": 116,
+      "legal": 9998,
+      "masked": 358,
+      "trusted": 9640
+    },
+    "social_media": {
+      "raw": 150,
+      "strict": 23,
+      "partial": 83,
+      "legal": 8570,
+      "masked": 190,
+      "trusted": 8380
+    }
+  },
+  "scope": "Three independent blind reviews on evaluation-only ThaiTrees original excerpts. Strict word score only three unanimous high; stable partial diagnostics use trusted legal EGC positions, mask disagreements/local uncertainty. Invalid/unlocalized/non-Thai or >10% masked rows quarantined. Never train on any rows. AI consensus is not human gold.",
+  "heldSha256": "816473b211fa27a9b7eb2c28417a3b2001ac0aa7a48ad88e0a0be37c422a2f41",
+  "partialSha256": "c06fe4e57cf36cf2eddd10b46bbabd128505d711882e85e9d7859c8a5e28cfe9"
+}

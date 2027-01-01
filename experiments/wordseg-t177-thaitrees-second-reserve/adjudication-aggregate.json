@@ -1,0 +1,43 @@
+{
+  "nonstrict": 536,
+  "deHighExact": 81,
+  "insufficientOriginal": 0,
+  "conflictOriginalStable": 6,
+  "accepted": 75,
+  "bySource": {
+    "spoken": {
+      "nonstrict": 132,
+      "deHighExact": 18,
+      "accepted": 17
+    },
+    "news": {
+      "nonstrict": 138,
+      "deHighExact": 12,
+      "accepted": 11
+    },
+    "wikipedia": {
+      "nonstrict": 139,
+      "deHighExact": 14,
+      "accepted": 12
+    },
+    "social_media": {
+      "nonstrict": 127,
+      "deHighExact": 37,
+      "accepted": 35
+    }
+  },
+  "strictRows": 64,
+  "combinedRows": 139,
+  "combinedBySource": {
+    "spoken": 35,
+    "social_media": 58,
+    "news": 23,
+    "wikipedia": 23
+  },
+  "eligibleMinDomain": true,
+  "scope": "Before any predictions: triple blind A/B/C strict gate; if every domain has >=20 strict rows, use original strict as primary and do not adjudicate for selection. If any domain <20, run two extra independent D/E on every nonstrict raw row, neither reviewer saw that row before, raw and same S/L rubric only (no previous cuts/disagreement locations/model). Accept adjudicated rows only D/E both high and exact same S/L full tokens, structurally valid, and preserve every stable original position with >=2 valid unmasked old reviewers unanimous. At least 2 valid prior reviewers required. Combined strict+adjudicated macro primary only if >=20 per domain; original strict separate, partial stable diagnostic only. Report conditional acceptance and unresolved; never train or tune. No model score until primary coverage met.",
+  "originalStrictSHA256": "816473b211fa27a9b7eb2c28417a3b2001ac0aa7a48ad88e0a0be37c422a2f41",
+  "adjudicatedSHA256": "97908fd726a28cfd72e9dd904a97422eeb52c0e5d42ba562d041aba3039b80ee",
+  "combinedSHA256": "be671fc91d1befd912427ab78a91a287559ba506adda6b74d20e9928453001a1",
+  "planSHA256": "396a3cfaf00042e00b16f4086248f03d95afb7f9b054dcb3165ecc30156fa3cc"
+}
