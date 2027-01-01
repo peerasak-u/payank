@@ -1,0 +1,28 @@
+{
+  "scope": "train-only exact T170 matrix replay; EGC verified",
+  "positions": 375138,
+  "stable": 371764,
+  "egcExcluded": 3374,
+  "rows": 12391,
+  "nRuns": 24801,
+  "gate": 4.939297103881836,
+  "gateN": 130769,
+  "gateFraction": 0.3517527248469459,
+  "by": {
+    "payank-t121-active-growth/clean-train-private.jsonl": {
+      "rows": 10698,
+      "positions": 324916,
+      "runs": 20870
+    },
+    "payank-t157-natural-train/train-new-private.jsonl": {
+      "rows": 905,
+      "positions": 32678,
+      "runs": 2034
+    },
+    "payank-t164-social-raw/train-new-private.jsonl": {
+      "rows": 788,
+      "positions": 17544,
+      "runs": 1897
+    }
+  }
+}

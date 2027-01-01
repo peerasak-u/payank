@@ -1,0 +1,20 @@
+{
+  "scope": "T198 feasibility only: frozen losslessly compact T131 zeroBase-ep2 42587B; own T170 train raw sources exactly reproduce matrix (strict both-trusted supervision, additionally check EGC; no reserve, held or official). 12-channel character embedding, depthwise 3-tap dilation 1,2,4 convolution and pointwise mixing, ReLU, linear residual bounded 3*tanh, no dictionary/whole-word IDs. Base margin unchanged, gate predeclared abs(margin)<=train-only 35th percentile, train both gated and ungated with same seed/config, plus zero-control, fixed two seeds 6101/7103, 3 epochs, Adam .004, batch 64 runs grouped by length, no fit-based selection, quantize final parameters symmetrically int8 per tensor. Use only pre-T143 historical fit diagnostics after all training/pack freezes. Same fixed 100-text CPU speed (four warmups, nine paired medians), exact token parity/EGC guard. Target package <=60219B. No official promotion, no push.",
+  "width": 12,
+  "vocab": 96,
+  "dilations": [
+    1,
+    2,
+    4
+  ],
+  "gateQuantile": 0.35,
+  "maxResidual": 3,
+  "seeds": [
+    6101,
+    7103
+  ],
+  "epochs": 3,
+  "lr": 0.004,
+  "batchRuns": 64,
+  "targetBytes": 60219
+}

@@ -1,0 +1,42 @@
+{
+  "ungated6101": {
+    "n": 371764,
+    "correct": 367666,
+    "baseCorrect": 367245,
+    "flips": 1941,
+    "accuracy": 0.9889768778041984,
+    "baseAccuracy": 0.9878444389451372,
+    "deltaAccuracy": 0,
+    "deltaFlips": 0
+  },
+  "gated6101": {
+    "n": 371764,
+    "correct": 367727,
+    "baseCorrect": 367245,
+    "flips": 1934,
+    "accuracy": 0.9891409603942286,
+    "baseAccuracy": 0.9878444389451372,
+    "deltaAccuracy": 0,
+    "deltaFlips": 0
+  },
+  "ungated7103": {
+    "n": 371764,
+    "correct": 367622,
+    "baseCorrect": 367245,
+    "flips": 1775,
+    "accuracy": 0.9888585231490946,
+    "baseAccuracy": 0.9878444389451372,
+    "deltaAccuracy": 0,
+    "deltaFlips": 0
+  },
+  "gated7103": {
+    "n": 371764,
+    "correct": 367652,
+    "baseCorrect": 367245,
+    "flips": 1979,
+    "accuracy": 0.9889392195048472,
+    "baseAccuracy": 0.9878444389451372,
+    "deltaAccuracy": 0,
+    "deltaFlips": 0
+  }
+}

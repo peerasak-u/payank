@@ -1,0 +1,814 @@
+{
+  "scope": "Fixed train-only T198, historical pre-T143 fit diagnostic only; no held or official scoring. No selection.",
+  "fitRowsN": 785,
+  "control": {
+    "scores": {
+      "old": {
+        "tp": 1266,
+        "pred": 1443,
+        "gold": 1387,
+        "rows": 165,
+        "exact": 96,
+        "falseCut": 85,
+        "missingCut": 29,
+        "micro": 0.8946996466431095,
+        "macro": 0.8868255753599121,
+        "objective": 0.8907626110015108
+      },
+      "T54": {
+        "tp": 486,
+        "pred": 546,
+        "gold": 548,
+        "rows": 55,
+        "exact": 24,
+        "falseCut": 21,
+        "missingCut": 23,
+        "micro": 0.8884826325411335,
+        "macro": 0.8861408059197385,
+        "objective": 0.8873117192304361
+      },
+      "T55": {
+        "tp": 257,
+        "pred": 267,
+        "gold": 274,
+        "rows": 36,
+        "exact": 29,
+        "falseCut": 2,
+        "missingCut": 9,
+        "micro": 0.9500924214417745,
+        "macro": 0.968226929343801,
+        "objective": 0.9591596753927878
+      },
+      "T56": {
+        "tp": 161,
+        "pred": 170,
+        "gold": 168,
+        "rows": 23,
+        "exact": 18,
+        "falseCut": 4,
+        "missingCut": 2,
+        "micro": 0.9526627218934911,
+        "macro": 0.9446617117447094,
+        "objective": 0.9486622168191002
+      },
+      "T57": {
+        "tp": 69,
+        "pred": 72,
+        "gold": 72,
+        "rows": 11,
+        "exact": 9,
+        "falseCut": 1,
+        "missingCut": 1,
+        "micro": 0.9583333333333334,
+        "macro": 0.9583333333333334,
+        "objective": 0.9583333333333334
+      },
+      "T63": {
+        "tp": 654,
+        "pred": 722,
+        "gold": 698,
+        "rows": 69,
+        "exact": 45,
+        "falseCut": 32,
+        "missingCut": 8,
+        "micro": 0.9211267605633803,
+        "macro": 0.8780880878325416,
+        "objective": 0.8996074241979609
+      },
+      "T67": {
+        "tp": 533,
+        "pred": 578,
+        "gold": 572,
+        "rows": 86,
+        "exact": 61,
+        "falseCut": 18,
+        "missingCut": 12,
+        "micro": 0.9269565217391305,
+        "macro": 0.9150951396635725,
+        "objective": 0.9210258307013515
+      },
+      "T71": {
+        "tp": 727,
+        "pred": 857,
+        "gold": 818,
+        "rows": 116,
+        "exact": 58,
+        "falseCut": 62,
+        "missingCut": 23,
+        "micro": 0.8680597014925373,
+        "macro": 0.8734190571821852,
+        "objective": 0.8707393793373612
+      },
+      "T84": {
+        "tp": 333,
+        "pred": 364,
+        "gold": 360,
+        "rows": 31,
+        "exact": 20,
+        "falseCut": 12,
+        "missingCut": 8,
+        "micro": 0.919889502762431,
+        "macro": 0.9276276819766268,
+        "objective": 0.9237585923695288
+      },
+      "T92": {
+        "tp": 944,
+        "pred": 1066,
+        "gold": 1033,
+        "rows": 84,
+        "exact": 35,
+        "falseCut": 54,
+        "missingCut": 21,
+        "micro": 0.8994759409242497,
+        "macro": 0.9004872349258046,
+        "objective": 0.8999815879250271
+      },
+      "T99": {
+        "tp": 483,
+        "pred": 568,
+        "gold": 544,
+        "rows": 44,
+        "exact": 17,
+        "falseCut": 39,
+        "missingCut": 15,
+        "micro": 0.8687050359712231,
+        "macro": 0.8704857166004137,
+        "objective": 0.8695953762858184
+      },
+      "T109": {
+        "tp": 533,
+        "pred": 607,
+        "gold": 589,
+        "rows": 65,
+        "exact": 32,
+        "falseCut": 33,
+        "missingCut": 15,
+        "micro": 0.8913043478260869,
+        "macro": 0.8895111936901468,
+        "objective": 0.8904077707581168
+      }
+    },
+    "fresh": 0.911689355122802,
+    "objective": 0.9012259830621564
+  },
+  "arms": [
+    {
+      "id": "ungated6101",
+      "bytes": 45820,
+      "scores": {
+        "old": {
+          "tp": 1232,
+          "pred": 1406,
+          "gold": 1387,
+          "rows": 165,
+          "exact": 95,
+          "falseCut": 72,
+          "missingCut": 53,
+          "micro": 0.8822055137844611,
+          "macro": 0.8724203449214182,
+          "objective": 0.8773129293529396
+        },
+        "T54": {
+          "tp": 481,
+          "pred": 535,
+          "gold": 548,
+          "rows": 55,
+          "exact": 25,
+          "falseCut": 16,
+          "missingCut": 29,
+          "micro": 0.8882733148661126,
+          "macro": 0.8870586039895532,
+          "objective": 0.8876659594278329
+        },
+        "T55": {
+          "tp": 255,
+          "pred": 265,
+          "gold": 274,
+          "rows": 36,
+          "exact": 28,
+          "falseCut": 1,
+          "missingCut": 10,
+          "micro": 0.9461966604823747,
+          "macro": 0.9665324985092427,
+          "objective": 0.9563645794958087
+        },
+        "T56": {
+          "tp": 162,
+          "pred": 169,
+          "gold": 168,
+          "rows": 23,
+          "exact": 19,
+          "falseCut": 3,
+          "missingCut": 2,
+          "micro": 0.9614243323442137,
+          "macro": 0.9673889844719821,
+          "objective": 0.9644066584080979
+        },
+        "T57": {
+          "tp": 69,
+          "pred": 72,
+          "gold": 72,
+          "rows": 11,
+          "exact": 9,
+          "falseCut": 1,
+          "missingCut": 1,
+          "micro": 0.9583333333333334,
+          "macro": 0.9583333333333334,
+          "objective": 0.9583333333333334
+        },
+        "T63": {
+          "tp": 647,
+          "pred": 705,
+          "gold": 698,
+          "rows": 69,
+          "exact": 44,
+          "falseCut": 23,
+          "missingCut": 16,
+          "micro": 0.9223093371347113,
+          "macro": 0.8902358465924195,
+          "objective": 0.9062725918635655
+        },
+        "T67": {
+          "tp": 533,
+          "pred": 574,
+          "gold": 572,
+          "rows": 86,
+          "exact": 62,
+          "falseCut": 15,
+          "missingCut": 13,
+          "micro": 0.9301919720767888,
+          "macro": 0.9197724979815574,
+          "objective": 0.9249822350291731
+        },
+        "T71": {
+          "tp": 708,
+          "pred": 821,
+          "gold": 818,
+          "rows": 116,
+          "exact": 57,
+          "falseCut": 44,
+          "missingCut": 41,
+          "micro": 0.863941427699817,
+          "macro": 0.8686990915111839,
+          "objective": 0.8663202596055004
+        },
+        "T84": {
+          "tp": 335,
+          "pred": 353,
+          "gold": 360,
+          "rows": 31,
+          "exact": 23,
+          "falseCut": 4,
+          "missingCut": 11,
+          "micro": 0.9396914446002805,
+          "macro": 0.9438876261184385,
+          "objective": 0.9417895353593595
+        },
+        "T92": {
+          "tp": 934,
+          "pred": 1041,
+          "gold": 1033,
+          "rows": 84,
+          "exact": 33,
+          "falseCut": 40,
+          "missingCut": 32,
+          "micro": 0.9006750241080038,
+          "macro": 0.9016954112910258,
+          "objective": 0.9011852176995148
+        },
+        "T99": {
+          "tp": 487,
+          "pred": 548,
+          "gold": 544,
+          "rows": 44,
+          "exact": 19,
+          "falseCut": 24,
+          "missingCut": 20,
+          "micro": 0.891941391941392,
+          "macro": 0.8914197622277202,
+          "objective": 0.8916805770845562
+        },
+        "T109": {
+          "tp": 508,
+          "pred": 585,
+          "gold": 589,
+          "rows": 65,
+          "exact": 25,
+          "falseCut": 27,
+          "missingCut": 31,
+          "micro": 0.8654173764906303,
+          "macro": 0.8681095198077586,
+          "objective": 0.8667634481491945
+        }
+      },
+      "fresh": 0.9150694904959944,
+      "objective": 0.896191209924467,
+      "parity": {
+        "zeroExact": 785,
+        "fitRowsN": 785,
+        "changedTexts": 149,
+        "flippedCuts": 186
+      }
+    },
+    {
+      "id": "gated6101",
+      "bytes": 45834,
+      "scores": {
+        "old": {
+          "tp": 1237,
+          "pred": 1408,
+          "gold": 1387,
+          "rows": 165,
+          "exact": 96,
+          "falseCut": 72,
+          "missingCut": 51,
+          "micro": 0.8851520572450805,
+          "macro": 0.8748421640205373,
+          "objective": 0.8799971106328088
+        },
+        "T54": {
+          "tp": 480,
+          "pred": 535,
+          "gold": 548,
+          "rows": 55,
+          "exact": 24,
+          "falseCut": 16,
+          "missingCut": 29,
+          "micro": 0.8864265927977839,
+          "macro": 0.8855051590554975,
+          "objective": 0.8859658759266407
+        },
+        "T55": {
+          "tp": 253,
+          "pred": 264,
+          "gold": 274,
+          "rows": 36,
+          "exact": 27,
+          "falseCut": 1,
+          "missingCut": 11,
+          "micro": 0.9405204460966543,
+          "macro": 0.9640693935541763,
+          "objective": 0.9522949198254154
+        },
+        "T56": {
+          "tp": 162,
+          "pred": 169,
+          "gold": 168,
+          "rows": 23,
+          "exact": 19,
+          "falseCut": 3,
+          "missingCut": 2,
+          "micro": 0.9614243323442137,
+          "macro": 0.9673889844719821,
+          "objective": 0.9644066584080979
+        },
+        "T57": {
+          "tp": 69,
+          "pred": 72,
+          "gold": 72,
+          "rows": 11,
+          "exact": 9,
+          "falseCut": 1,
+          "missingCut": 1,
+          "micro": 0.9583333333333334,
+          "macro": 0.9583333333333334,
+          "objective": 0.9583333333333334
+        },
+        "T63": {
+          "tp": 647,
+          "pred": 704,
+          "gold": 698,
+          "rows": 69,
+          "exact": 44,
+          "falseCut": 22,
+          "missingCut": 16,
+          "micro": 0.9229671897289586,
+          "macro": 0.8907071215786964,
+          "objective": 0.9068371556538275
+        },
+        "T67": {
+          "tp": 530,
+          "pred": 575,
+          "gold": 572,
+          "rows": 86,
+          "exact": 61,
+          "falseCut": 17,
+          "missingCut": 14,
+          "micro": 0.9241499564080209,
+          "macro": 0.9126347685901262,
+          "objective": 0.9183923624990735
+        },
+        "T71": {
+          "tp": 708,
+          "pred": 823,
+          "gold": 818,
+          "rows": 116,
+          "exact": 56,
+          "falseCut": 45,
+          "missingCut": 40,
+          "micro": 0.8628884826325411,
+          "macro": 0.8677173704762554,
+          "objective": 0.8653029265543983
+        },
+        "T84": {
+          "tp": 329,
+          "pred": 352,
+          "gold": 360,
+          "rows": 31,
+          "exact": 21,
+          "falseCut": 5,
+          "missingCut": 13,
+          "micro": 0.9241573033707865,
+          "macro": 0.9305973784734286,
+          "objective": 0.9273773409221076
+        },
+        "T92": {
+          "tp": 939,
+          "pred": 1041,
+          "gold": 1033,
+          "rows": 84,
+          "exact": 35,
+          "falseCut": 38,
+          "missingCut": 30,
+          "micro": 0.90549662487946,
+          "macro": 0.9065660463739064,
+          "objective": 0.9060313356266831
+        },
+        "T99": {
+          "tp": 487,
+          "pred": 550,
+          "gold": 544,
+          "rows": 44,
+          "exact": 19,
+          "falseCut": 26,
+          "missingCut": 20,
+          "micro": 0.8903107861060329,
+          "macro": 0.890014471722288,
+          "objective": 0.8901626289141604
+        },
+        "T109": {
+          "tp": 510,
+          "pred": 587,
+          "gold": 589,
+          "rows": 65,
+          "exact": 25,
+          "falseCut": 27,
+          "missingCut": 29,
+          "micro": 0.8673469387755102,
+          "macro": 0.8702296369060254,
+          "objective": 0.8687882878407678
+        }
+      },
+      "fresh": 0.913081165954955,
+      "objective": 0.8965391382938819,
+      "parity": {
+        "zeroExact": 785,
+        "fitRowsN": 785,
+        "changedTexts": 147,
+        "flippedCuts": 180
+      }
+    },
+    {
+      "id": "ungated7103",
+      "bytes": 45818,
+      "scores": {
+        "old": {
+          "tp": 1248,
+          "pred": 1416,
+          "gold": 1387,
+          "rows": 165,
+          "exact": 96,
+          "falseCut": 73,
+          "missingCut": 44,
+          "micro": 0.8904744916161256,
+          "macro": 0.8808247194594452,
+          "objective": 0.8856496055377854
+        },
+        "T54": {
+          "tp": 477,
+          "pred": 535,
+          "gold": 548,
+          "rows": 55,
+          "exact": 23,
+          "falseCut": 17,
+          "missingCut": 30,
+          "micro": 0.8808864265927978,
+          "macro": 0.8790032604869574,
+          "objective": 0.8799448435398776
+        },
+        "T55": {
+          "tp": 255,
+          "pred": 265,
+          "gold": 274,
+          "rows": 36,
+          "exact": 28,
+          "falseCut": 1,
+          "missingCut": 10,
+          "micro": 0.9461966604823747,
+          "macro": 0.9665324985092427,
+          "objective": 0.9563645794958087
+        },
+        "T56": {
+          "tp": 162,
+          "pred": 169,
+          "gold": 168,
+          "rows": 23,
+          "exact": 19,
+          "falseCut": 3,
+          "missingCut": 2,
+          "micro": 0.9614243323442137,
+          "macro": 0.9673889844719821,
+          "objective": 0.9644066584080979
+        },
+        "T57": {
+          "tp": 69,
+          "pred": 72,
+          "gold": 72,
+          "rows": 11,
+          "exact": 9,
+          "falseCut": 1,
+          "missingCut": 1,
+          "micro": 0.9583333333333334,
+          "macro": 0.9583333333333334,
+          "objective": 0.9583333333333334
+        },
+        "T63": {
+          "tp": 656,
+          "pred": 712,
+          "gold": 698,
+          "rows": 69,
+          "exact": 46,
+          "falseCut": 24,
+          "missingCut": 10,
+          "micro": 0.9304964539007092,
+          "macro": 0.8971484867141868,
+          "objective": 0.913822470307448
+        },
+        "T67": {
+          "tp": 526,
+          "pred": 571,
+          "gold": 572,
+          "rows": 86,
+          "exact": 60,
+          "falseCut": 16,
+          "missingCut": 17,
+          "micro": 0.9203849518810149,
+          "macro": 0.9078876640047898,
+          "objective": 0.9141363079429023
+        },
+        "T71": {
+          "tp": 715,
+          "pred": 829,
+          "gold": 818,
+          "rows": 116,
+          "exact": 58,
+          "falseCut": 46,
+          "missingCut": 35,
+          "micro": 0.8682452944748027,
+          "macro": 0.8734541680121147,
+          "objective": 0.8708497312434587
+        },
+        "T84": {
+          "tp": 332,
+          "pred": 353,
+          "gold": 360,
+          "rows": 31,
+          "exact": 22,
+          "falseCut": 5,
+          "missingCut": 12,
+          "micro": 0.9312762973352033,
+          "macro": 0.9371792312900412,
+          "objective": 0.9342277643126222
+        },
+        "T92": {
+          "tp": 935,
+          "pred": 1048,
+          "gold": 1033,
+          "rows": 84,
+          "exact": 33,
+          "falseCut": 45,
+          "missingCut": 30,
+          "micro": 0.8986064392119173,
+          "macro": 0.8996149020730767,
+          "objective": 0.899110670642497
+        },
+        "T99": {
+          "tp": 481,
+          "pred": 555,
+          "gold": 544,
+          "rows": 44,
+          "exact": 17,
+          "falseCut": 31,
+          "missingCut": 20,
+          "micro": 0.8753412192902639,
+          "macro": 0.8758652695256178,
+          "objective": 0.8756032444079409
+        },
+        "T109": {
+          "tp": 510,
+          "pred": 585,
+          "gold": 589,
+          "rows": 65,
+          "exact": 25,
+          "falseCut": 25,
+          "missingCut": 29,
+          "micro": 0.868824531516184,
+          "macro": 0.8725138738887311,
+          "objective": 0.8706692027024576
+        }
+      },
+      "fresh": 0.9124971642124039,
+      "objective": 0.8990733848750947,
+      "parity": {
+        "zeroExact": 785,
+        "fitRowsN": 785,
+        "changedTexts": 121,
+        "flippedCuts": 150
+      }
+    },
+    {
+      "id": "gated7103",
+      "bytes": 45831,
+      "scores": {
+        "old": {
+          "tp": 1239,
+          "pred": 1413,
+          "gold": 1387,
+          "rows": 165,
+          "exact": 93,
+          "falseCut": 74,
+          "missingCut": 48,
+          "micro": 0.885,
+          "macro": 0.8754646114379873,
+          "objective": 0.8802323057189936
+        },
+        "T54": {
+          "tp": 479,
+          "pred": 537,
+          "gold": 548,
+          "rows": 55,
+          "exact": 24,
+          "falseCut": 18,
+          "missingCut": 29,
+          "micro": 0.8829493087557604,
+          "macro": 0.8807033564658959,
+          "objective": 0.8818263326108282
+        },
+        "T55": {
+          "tp": 253,
+          "pred": 264,
+          "gold": 274,
+          "rows": 36,
+          "exact": 27,
+          "falseCut": 1,
+          "missingCut": 11,
+          "micro": 0.9405204460966543,
+          "macro": 0.9640693935541763,
+          "objective": 0.9522949198254154
+        },
+        "T56": {
+          "tp": 162,
+          "pred": 169,
+          "gold": 168,
+          "rows": 23,
+          "exact": 19,
+          "falseCut": 3,
+          "missingCut": 2,
+          "micro": 0.9614243323442137,
+          "macro": 0.9673889844719821,
+          "objective": 0.9644066584080979
+        },
+        "T57": {
+          "tp": 69,
+          "pred": 72,
+          "gold": 72,
+          "rows": 11,
+          "exact": 9,
+          "falseCut": 1,
+          "missingCut": 1,
+          "micro": 0.9583333333333334,
+          "macro": 0.9583333333333334,
+          "objective": 0.9583333333333334
+        },
+        "T63": {
+          "tp": 656,
+          "pred": 710,
+          "gold": 698,
+          "rows": 69,
+          "exact": 47,
+          "falseCut": 23,
+          "missingCut": 11,
+          "micro": 0.9318181818181818,
+          "macro": 0.8984182880190149,
+          "objective": 0.9151182349185983
+        },
+        "T67": {
+          "tp": 530,
+          "pred": 572,
+          "gold": 572,
+          "rows": 86,
+          "exact": 61,
+          "falseCut": 15,
+          "missingCut": 15,
+          "micro": 0.9265734265734266,
+          "macro": 0.915966740823691,
+          "objective": 0.9212700836985588
+        },
+        "T71": {
+          "tp": 712,
+          "pred": 823,
+          "gold": 818,
+          "rows": 116,
+          "exact": 55,
+          "falseCut": 43,
+          "missingCut": 38,
+          "micro": 0.8677635588056063,
+          "macro": 0.8727250035848011,
+          "objective": 0.8702442811952037
+        },
+        "T84": {
+          "tp": 332,
+          "pred": 353,
+          "gold": 360,
+          "rows": 31,
+          "exact": 22,
+          "falseCut": 5,
+          "missingCut": 12,
+          "micro": 0.9312762973352033,
+          "macro": 0.9371792312900412,
+          "objective": 0.9342277643126222
+        },
+        "T92": {
+          "tp": 938,
+          "pred": 1045,
+          "gold": 1033,
+          "rows": 84,
+          "exact": 34,
+          "falseCut": 42,
+          "missingCut": 30,
+          "micro": 0.9027911453320501,
+          "macro": 0.9033344796231457,
+          "objective": 0.9030628124775979
+        },
+        "T99": {
+          "tp": 485,
+          "pred": 548,
+          "gold": 544,
+          "rows": 44,
+          "exact": 18,
+          "falseCut": 25,
+          "missingCut": 21,
+          "micro": 0.8882783882783882,
+          "macro": 0.8880498504173981,
+          "objective": 0.8881641193478932
+        },
+        "T109": {
+          "tp": 511,
+          "pred": 585,
+          "gold": 589,
+          "rows": 65,
+          "exact": 26,
+          "falseCut": 25,
+          "missingCut": 29,
+          "micro": 0.8705281090289608,
+          "macro": 0.8730306643340318,
+          "objective": 0.8717793866814962
+        }
+      },
+      "fresh": 0.9146116297099677,
+      "objective": 0.8974219677144806,
+      "parity": {
+        "zeroExact": 785,
+        "fitRowsN": 785,
+        "changedTexts": 139,
+        "flippedCuts": 169
+      }
+    }
+  ],
+  "speed": {
+    "summary": {
+      "base": {
+        "cpuMs": 24.117,
+        "wallMs": 24.135481999999683
+      },
+      "ungated6101": {
+        "cpuMs": 42.452,
+        "wallMs": 42.48045199999979
+      },
+      "gated6101": {
+        "cpuMs": 42.425,
+        "wallMs": 42.439377000000604
+      },
+      "ungated7103": {
+        "cpuMs": 44.193,
+        "wallMs": 44.207157999999254
+      },
+      "gated7103": {
+        "cpuMs": 41.499,
+        "wallMs": 41.51572500000111
+      }
+    },
+    "rows": 100,
+    "chars": 7146
+  }
+}

@@ -1,0 +1,3 @@
+{
+  "scope": "Exact T170 train 375138 positions and frozen T184 OOF .2 targets; b18 3-bit p06 ep4 fixed scale .01432486979788792, threshold -.3 seeds6101/7103. Control archived exact T184 and treatment signed hashing: coordinate f & 0x3ffff; sign=+1 if XOR bits18 and19 is 0 else -1. Apply sign in forward and STE gradient, symmetric per contribution but same original asymmetric codebook unchanged, same optimizer updates. No extra lookup/weights. No held/official or promotion. Historical pre-T143 fit all four arms, exact integer-score/runtime and packed/plain parity, size cap60219, same warm/cold historical fit raw timing. Meaningful signal both seeds improve and mean>=.10pp, otherwise stop."
+}

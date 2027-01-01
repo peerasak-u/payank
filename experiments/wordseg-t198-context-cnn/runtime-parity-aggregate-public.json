@@ -1,0 +1,26 @@
+{
+  "ungated6101": {
+    "rows": 12391,
+    "zeroExact": 12391,
+    "changedRows": 1939,
+    "addedNonEGC": 0
+  },
+  "gated6101": {
+    "rows": 12391,
+    "zeroExact": 12391,
+    "changedRows": 1928,
+    "addedNonEGC": 0
+  },
+  "ungated7103": {
+    "rows": 12391,
+    "zeroExact": 12391,
+    "changedRows": 1776,
+    "addedNonEGC": 0
+  },
+  "gated7103": {
+    "rows": 12391,
+    "zeroExact": 12391,
+    "changedRows": 1940,
+    "addedNonEGC": 0
+  }
+}

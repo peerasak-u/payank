@@ -1,0 +1,78 @@
+{
+  "featureOccurrences": 11629278,
+  "distinctFeatureIDs": 872744,
+  "arms": {
+    "override0-6101-ep4": {
+      "bytes": 42152,
+      "baseRansBytes": 32588,
+      "overrideBytes": 0,
+      "sizeWeightBytes": 32596,
+      "featureWeightedSquaredError": 575501843,
+      "errorReductionPct": 0.0,
+      "remainingPositiveErrorIDs": 159490
+    },
+    "override4096-6101-ep4": {
+      "bytes": 50099,
+      "baseRansBytes": 32588,
+      "overrideBytes": 7947,
+      "sizeWeightBytes": 40543,
+      "featureWeightedSquaredError": 406156418,
+      "errorReductionPct": 29.425696383043555,
+      "remainingPositiveErrorIDs": 155394
+    },
+    "override8192-6101-ep4": {
+      "bytes": 57583,
+      "baseRansBytes": 32588,
+      "overrideBytes": 15431,
+      "sizeWeightBytes": 48027,
+      "featureWeightedSquaredError": 347272512,
+      "errorReductionPct": 39.657445719074786,
+      "remainingPositiveErrorIDs": 151298
+    },
+    "override16384-6101-ep4": {
+      "bytes": 71512,
+      "baseRansBytes": 32588,
+      "overrideBytes": 29360,
+      "sizeWeightBytes": 61956,
+      "featureWeightedSquaredError": 273456896,
+      "errorReductionPct": 52.48374973492483,
+      "remainingPositiveErrorIDs": 143106
+    },
+    "override0-7103-ep4": {
+      "bytes": 42068,
+      "baseRansBytes": 32504,
+      "overrideBytes": 0,
+      "sizeWeightBytes": 32512,
+      "featureWeightedSquaredError": 575852958,
+      "errorReductionPct": 0.0,
+      "remainingPositiveErrorIDs": 158956
+    },
+    "override4096-7103-ep4": {
+      "bytes": 50012,
+      "baseRansBytes": 32504,
+      "overrideBytes": 7944,
+      "sizeWeightBytes": 40456,
+      "featureWeightedSquaredError": 405903490,
+      "errorReductionPct": 29.512649998404626,
+      "remainingPositiveErrorIDs": 154860
+    },
+    "override8192-7103-ep4": {
+      "bytes": 57491,
+      "baseRansBytes": 32504,
+      "overrideBytes": 15423,
+      "sizeWeightBytes": 47935,
+      "featureWeightedSquaredError": 346723648,
+      "errorReductionPct": 39.78955162369766,
+      "remainingPositiveErrorIDs": 150764
+    },
+    "override16384-7103-ep4": {
+      "bytes": 71386,
+      "baseRansBytes": 32504,
+      "overrideBytes": 29318,
+      "sizeWeightBytes": 61830,
+      "featureWeightedSquaredError": 272472576,
+      "errorReductionPct": 52.68365435747228,
+      "remainingPositiveErrorIDs": 142572
+    }
+  }
+}

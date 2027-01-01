@@ -1,0 +1,21 @@
+{
+  "baseBytes": 42587,
+  "arms": {
+    "ungated6101": {
+      "bytes": 45820,
+      "extraBytes": 3233
+    },
+    "gated6101": {
+      "bytes": 45834,
+      "extraBytes": 3247
+    },
+    "ungated7103": {
+      "bytes": 45818,
+      "extraBytes": 3231
+    },
+    "gated7103": {
+      "bytes": 45831,
+      "extraBytes": 3244
+    }
+  }
+}

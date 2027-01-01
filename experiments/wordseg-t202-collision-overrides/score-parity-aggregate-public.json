@@ -1,0 +1,62 @@
+{
+  "b18-6101-ep4": {
+    "bits": 18,
+    "rows": 785,
+    "checked": 18714
+  },
+  "b18-7103-ep4": {
+    "bits": 18,
+    "rows": 785,
+    "checked": 18714
+  },
+  "b20-6101-ep4": {
+    "bits": 20,
+    "rows": 785,
+    "checked": 18714
+  },
+  "b20-7103-ep4": {
+    "bits": 20,
+    "rows": 785,
+    "checked": 18714
+  },
+  "override0-6101-ep4": {
+    "bits": 20,
+    "rows": 785,
+    "checked": 18714
+  },
+  "override0-7103-ep4": {
+    "bits": 20,
+    "rows": 785,
+    "checked": 18714
+  },
+  "override16384-6101-ep4": {
+    "bits": 20,
+    "rows": 785,
+    "checked": 18714
+  },
+  "override16384-7103-ep4": {
+    "bits": 20,
+    "rows": 785,
+    "checked": 18714
+  },
+  "override4096-6101-ep4": {
+    "bits": 20,
+    "rows": 785,
+    "checked": 18714
+  },
+  "override4096-7103-ep4": {
+    "bits": 20,
+    "rows": 785,
+    "checked": 18714
+  },
+  "override8192-6101-ep4": {
+    "bits": 20,
+    "rows": 785,
+    "checked": 18714
+  },
+  "override8192-7103-ep4": {
+    "bits": 20,
+    "rows": 785,
+    "checked": 18714
+  }
+}

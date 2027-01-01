@@ -1,0 +1,182 @@
+{
+  "ungated6101": {
+    "gradientMaxError": 6.433669477701187e-05,
+    "epochs": [
+      {
+        "epoch": 1,
+        "positions": 371764,
+        "accuracyOnline": 0.9888047255785929,
+        "flipsOnline": 2141,
+        "loss": 0.038251340634758386,
+        "seconds": 1.273393154144287
+      },
+      {
+        "epoch": 2,
+        "positions": 371764,
+        "accuracyOnline": 0.988869282663195,
+        "flipsOnline": 2009,
+        "loss": 0.03768900938361261,
+        "seconds": 1.2552216053009033
+      },
+      {
+        "epoch": 3,
+        "positions": 371764,
+        "accuracyOnline": 0.9888154850926932,
+        "flipsOnline": 1951,
+        "loss": 0.037378336163329376,
+        "seconds": 1.2599248886108398
+      }
+    ],
+    "floatTrain": {
+      "n": 371764,
+      "accuracy": 0.9889849474397736,
+      "baseAccuracy": 0.9878444389451372,
+      "flips": 1948,
+      "bce": 0.036835025676313325
+    },
+    "int8Train": {
+      "n": 371764,
+      "accuracy": 0.9889768778041984,
+      "baseAccuracy": 0.9878444389451372,
+      "flips": 1941,
+      "bce": 0.03683343956337378
+    },
+    "weightBytes": 1741,
+    "optimizerSteps": 1182
+  },
+  "gated6101": {
+    "gradientMaxError": 6.433669477701187e-05,
+    "epochs": [
+      {
+        "epoch": 1,
+        "positions": 130769,
+        "accuracyOnline": 0.9685322974099366,
+        "flipsOnline": 2121,
+        "loss": 0.10542195860665203,
+        "seconds": 1.3667047023773193
+      },
+      {
+        "epoch": 2,
+        "positions": 130769,
+        "accuracyOnline": 0.9688228861580344,
+        "flipsOnline": 2043,
+        "loss": 0.10405399759599365,
+        "seconds": 2.893880844116211
+      },
+      {
+        "epoch": 3,
+        "positions": 130769,
+        "accuracyOnline": 0.9686317093500754,
+        "flipsOnline": 1994,
+        "loss": 0.10336866722607431,
+        "seconds": 2.4444799423217773
+      }
+    ],
+    "floatTrain": {
+      "n": 371764,
+      "accuracy": 0.9891355806371784,
+      "baseAccuracy": 0.9878444389451372,
+      "flips": 1944,
+      "bce": 0.03717487834144586
+    },
+    "int8Train": {
+      "n": 371764,
+      "accuracy": 0.9891409603942286,
+      "baseAccuracy": 0.9878444389451372,
+      "flips": 1934,
+      "bce": 0.03717645439148011
+    },
+    "weightBytes": 1741,
+    "optimizerSteps": 1182
+  },
+  "ungated7103": {
+    "gradientMaxError": 6.433669477701187e-05,
+    "epochs": [
+      {
+        "epoch": 1,
+        "positions": 371764,
+        "accuracyOnline": 0.9889257701122217,
+        "flipsOnline": 2120,
+        "loss": 0.038228357063908786,
+        "seconds": 2.578782558441162
+      },
+      {
+        "epoch": 2,
+        "positions": 371764,
+        "accuracyOnline": 0.9888020357000677,
+        "flipsOnline": 2000,
+        "loss": 0.037622652355320745,
+        "seconds": 1.8107519149780273
+      },
+      {
+        "epoch": 3,
+        "positions": 371764,
+        "accuracyOnline": 0.9886998203161145,
+        "flipsOnline": 1864,
+        "loss": 0.03726590386295052,
+        "seconds": 3.687488555908203
+      }
+    ],
+    "floatTrain": {
+      "n": 371764,
+      "accuracy": 0.9888558332705695,
+      "baseAccuracy": 0.9878444389451372,
+      "flips": 1774,
+      "bce": 0.03684338804681234
+    },
+    "int8Train": {
+      "n": 371764,
+      "accuracy": 0.9888585231490946,
+      "baseAccuracy": 0.9878444389451372,
+      "flips": 1775,
+      "bce": 0.036848907920086785
+    },
+    "weightBytes": 1741,
+    "optimizerSteps": 1182
+  },
+  "gated7103": {
+    "gradientMaxError": 6.433669477701187e-05,
+    "epochs": [
+      {
+        "epoch": 1,
+        "positions": 130769,
+        "accuracyOnline": 0.968731121290214,
+        "flipsOnline": 2131,
+        "loss": 0.1053483193515667,
+        "seconds": 1.9536268711090088
+      },
+      {
+        "epoch": 2,
+        "positions": 130769,
+        "accuracyOnline": 0.968478767903708,
+        "flipsOnline": 2044,
+        "loss": 0.10396118603429623,
+        "seconds": 2.8176259994506836
+      },
+      {
+        "epoch": 3,
+        "positions": 130769,
+        "accuracyOnline": 0.9684099442528428,
+        "flipsOnline": 1927,
+        "loss": 0.1031179077515242,
+        "seconds": 4.857198238372803
+      }
+    ],
+    "floatTrain": {
+      "n": 371764,
+      "accuracy": 0.9889419093833722,
+      "baseAccuracy": 0.9878444389451372,
+      "flips": 1976,
+      "bce": 0.03718953830266871
+    },
+    "int8Train": {
+      "n": 371764,
+      "accuracy": 0.9889392195048472,
+      "baseAccuracy": 0.9878444389451372,
+      "flips": 1979,
+      "bce": 0.03719016497649319
+    },
+    "weightBytes": 1741,
+    "optimizerSteps": 1182
+  }
+}

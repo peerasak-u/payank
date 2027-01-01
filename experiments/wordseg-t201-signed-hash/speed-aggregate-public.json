@@ -1,0 +1,49 @@
+{
+  "scope": "Cold fresh Node process import + first tokenize, warm same process interleaved 100 raw texts, no labels. Stored size separate from expanded runtime memory. Timing under shared environment may fluctuate.",
+  "rows": 100,
+  "chars": 4328,
+  "cold": {
+    "crossfit-6101-ep4": {
+      "importMs": 41.77828600000001,
+      "firstMs": 25.96250999999998
+    },
+    "crossfit-7103-ep4": {
+      "importMs": 15.939208000000008,
+      "firstMs": 11.432049000000006
+    },
+    "signed-6101-ep4": {
+      "importMs": 15.970138000000006,
+      "firstMs": 10.267038999999997
+    },
+    "signed-7103-ep4": {
+      "importMs": 25.320419,
+      "firstMs": 11.49181999999999
+    }
+  },
+  "warm": {
+    "crossfit-6101-ep4": {
+      "cpuMs": 12.378,
+      "wallMs": 11.666862000000037,
+      "p50": 0.08176800000001094,
+      "p95": 0.30255399999987276
+    },
+    "crossfit-7103-ep4": {
+      "cpuMs": 17.477,
+      "wallMs": 13.115936000000147,
+      "p50": 0.08886999999958789,
+      "p95": 0.30693299999984447
+    },
+    "signed-6101-ep4": {
+      "cpuMs": 14.715,
+      "wallMs": 13.570263000000523,
+      "p50": 0.09544699999969453,
+      "p95": 0.3368239999999787
+    },
+    "signed-7103-ep4": {
+      "cpuMs": 16.139,
+      "wallMs": 14.419417000000067,
+      "p50": 0.09681000000000495,
+      "p95": 0.3462939999999435
+    }
+  }
+}
