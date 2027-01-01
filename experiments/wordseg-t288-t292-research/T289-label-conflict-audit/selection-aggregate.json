@@ -1,0 +1,57 @@
+{
+  "scope": "Strict train-only v13; each original fold independently scans only labels and roots in that fold. Review packs contain only raw text and opaque IDs. A held-outer model may consume only other original-fold packs. No benchmark or retired data.",
+  "inputRows": 10698,
+  "inputRoots": 9445,
+  "selectedAssignments": 96,
+  "uniqueForms": 14,
+  "uniqueRawRows": 96,
+  "reviewBatchCounts": [
+    32,
+    32,
+    32
+  ],
+  "folds": [
+    {
+      "originalFold": 0,
+      "trainingRows": 3578,
+      "hardDistinctRootConflictForms": 61,
+      "eligibleForms": 12,
+      "selectedForms": 8,
+      "selectedRows": 32,
+      "uniqueRoots": 32,
+      "mergeRows": 16,
+      "splitRows": 16,
+      "selectedTrainingFoldCounts": {
+        "0": 32
+      }
+    },
+    {
+      "originalFold": 1,
+      "trainingRows": 3595,
+      "hardDistinctRootConflictForms": 60,
+      "eligibleForms": 14,
+      "selectedForms": 8,
+      "selectedRows": 32,
+      "uniqueRoots": 32,
+      "mergeRows": 16,
+      "splitRows": 16,
+      "selectedTrainingFoldCounts": {
+        "1": 32
+      }
+    },
+    {
+      "originalFold": 2,
+      "trainingRows": 3525,
+      "hardDistinctRootConflictForms": 63,
+      "eligibleForms": 13,
+      "selectedForms": 8,
+      "selectedRows": 32,
+      "uniqueRoots": 32,
+      "mergeRows": 16,
+      "splitRows": 16,
+      "selectedTrainingFoldCounts": {
+        "2": 32
+      }
+    }
+  ]
+}

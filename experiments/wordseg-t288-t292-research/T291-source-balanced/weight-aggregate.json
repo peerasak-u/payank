@@ -1,0 +1,428 @@
+[
+  {
+    "outerFold": 0,
+    "positions": 216135,
+    "groups": 24,
+    "medianRoots": 13.0,
+    "minWeight": 0.7272275686264038,
+    "maxWeight": 4.534875392913818,
+    "classes": [
+      {
+        "label": 0,
+        "positions": 161635,
+        "mass": 161635.0
+      },
+      {
+        "label": 1,
+        "positions": 54500,
+        "mass": 54500.00000000001
+      }
+    ],
+    "sources": [
+      {
+        "source": "T72-broad",
+        "roots": 797,
+        "multiplier": 0.5
+      },
+      {
+        "source": "T73-coverage",
+        "roots": 2416,
+        "multiplier": 0.5
+      },
+      {
+        "source": "T97-localized",
+        "roots": 1,
+        "multiplier": 2.0
+      },
+      {
+        "source": "admin",
+        "roots": 13,
+        "multiplier": 1.0
+      },
+      {
+        "source": "authored-multiregister-v8",
+        "roots": 325,
+        "multiplier": 0.5
+      },
+      {
+        "source": "chat",
+        "roots": 15,
+        "multiplier": 0.9309493362512627
+      },
+      {
+        "source": "compound",
+        "roots": 31,
+        "multiplier": 0.6475761258027333
+      },
+      {
+        "source": "everyday",
+        "roots": 16,
+        "multiplier": 0.9013878188659973
+      },
+      {
+        "source": "foreign",
+        "roots": 11,
+        "multiplier": 1.087114613009218
+      },
+      {
+        "source": "formal",
+        "roots": 22,
+        "multiplier": 0.7687061147858074
+      },
+      {
+        "source": "homograph",
+        "roots": 12,
+        "multiplier": 1.0408329997330663
+      },
+      {
+        "source": "loans",
+        "roots": 14,
+        "multiplier": 0.9636241116594315
+      },
+      {
+        "source": "logistics",
+        "roots": 9,
+        "multiplier": 1.2018504251546631
+      },
+      {
+        "source": "long",
+        "roots": 11,
+        "multiplier": 1.087114613009218
+      },
+      {
+        "source": "mixed",
+        "roots": 11,
+        "multiplier": 1.087114613009218
+      },
+      {
+        "source": "names",
+        "roots": 10,
+        "multiplier": 1.140175425099138
+      },
+      {
+        "source": "org",
+        "roots": 10,
+        "multiplier": 1.140175425099138
+      },
+      {
+        "source": "orthography",
+        "roots": 13,
+        "multiplier": 1.0
+      },
+      {
+        "source": "person",
+        "roots": 9,
+        "multiplier": 1.2018504251546631
+      },
+      {
+        "source": "places",
+        "roots": 12,
+        "multiplier": 1.0408329997330663
+      },
+      {
+        "source": "talpco-weakword",
+        "roots": 301,
+        "multiplier": 0.5
+      },
+      {
+        "source": "tatoeba",
+        "roots": 926,
+        "multiplier": 0.5
+      },
+      {
+        "source": "technical",
+        "roots": 7,
+        "multiplier": 1.3627702877384937
+      },
+      {
+        "source": "wiki",
+        "roots": 1309,
+        "multiplier": 0.5
+      }
+    ]
+  },
+  {
+    "outerFold": 1,
+    "positions": 215683,
+    "groups": 24,
+    "medianRoots": 13.5,
+    "minWeight": 0.7250891923904419,
+    "maxWeight": 4.512003421783447,
+    "classes": [
+      {
+        "label": 0,
+        "positions": 160753,
+        "mass": 160752.99999999994
+      },
+      {
+        "label": 1,
+        "positions": 54930,
+        "mass": 54930.00000000001
+      }
+    ],
+    "sources": [
+      {
+        "source": "T72-broad",
+        "roots": 769,
+        "multiplier": 0.5
+      },
+      {
+        "source": "T73-coverage",
+        "roots": 2459,
+        "multiplier": 0.5
+      },
+      {
+        "source": "T97-localized",
+        "roots": 1,
+        "multiplier": 2.0
+      },
+      {
+        "source": "admin",
+        "roots": 13,
+        "multiplier": 1.0190493307301363
+      },
+      {
+        "source": "authored-multiregister-v8",
+        "roots": 294,
+        "multiplier": 0.5
+      },
+      {
+        "source": "chat",
+        "roots": 17,
+        "multiplier": 0.8911327886790068
+      },
+      {
+        "source": "compound",
+        "roots": 27,
+        "multiplier": 0.7071067811865476
+      },
+      {
+        "source": "everyday",
+        "roots": 16,
+        "multiplier": 0.9185586535436918
+      },
+      {
+        "source": "foreign",
+        "roots": 11,
+        "multiplier": 1.1078234188139946
+      },
+      {
+        "source": "formal",
+        "roots": 27,
+        "multiplier": 0.7071067811865476
+      },
+      {
+        "source": "homograph",
+        "roots": 11,
+        "multiplier": 1.1078234188139946
+      },
+      {
+        "source": "loans",
+        "roots": 10,
+        "multiplier": 1.161895003862225
+      },
+      {
+        "source": "logistics",
+        "roots": 11,
+        "multiplier": 1.1078234188139946
+      },
+      {
+        "source": "long",
+        "roots": 14,
+        "multiplier": 0.9819805060619657
+      },
+      {
+        "source": "mixed",
+        "roots": 13,
+        "multiplier": 1.0190493307301363
+      },
+      {
+        "source": "names",
+        "roots": 12,
+        "multiplier": 1.0606601717798212
+      },
+      {
+        "source": "org",
+        "roots": 11,
+        "multiplier": 1.1078234188139946
+      },
+      {
+        "source": "orthography",
+        "roots": 13,
+        "multiplier": 1.0190493307301363
+      },
+      {
+        "source": "person",
+        "roots": 7,
+        "multiplier": 1.3887301496588271
+      },
+      {
+        "source": "places",
+        "roots": 11,
+        "multiplier": 1.1078234188139946
+      },
+      {
+        "source": "talpco-weakword",
+        "roots": 304,
+        "multiplier": 0.5
+      },
+      {
+        "source": "tatoeba",
+        "roots": 905,
+        "multiplier": 0.5
+      },
+      {
+        "source": "technical",
+        "roots": 14,
+        "multiplier": 0.9819805060619657
+      },
+      {
+        "source": "wiki",
+        "roots": 1303,
+        "multiplier": 0.5
+      }
+    ]
+  },
+  {
+    "outerFold": 2,
+    "positions": 218014,
+    "groups": 24,
+    "medianRoots": 13.0,
+    "minWeight": 0.7287745475769043,
+    "maxWeight": 4.535217761993408,
+    "classes": [
+      {
+        "label": 0,
+        "positions": 162960,
+        "mass": 162960.0
+      },
+      {
+        "label": 1,
+        "positions": 55054,
+        "mass": 55054.0
+      }
+    ],
+    "sources": [
+      {
+        "source": "T72-broad",
+        "roots": 800,
+        "multiplier": 0.5
+      },
+      {
+        "source": "T73-coverage",
+        "roots": 2455,
+        "multiplier": 0.5
+      },
+      {
+        "source": "T97-localized",
+        "roots": 2,
+        "multiplier": 2.0
+      },
+      {
+        "source": "admin",
+        "roots": 10,
+        "multiplier": 1.140175425099138
+      },
+      {
+        "source": "authored-multiregister-v8",
+        "roots": 335,
+        "multiplier": 0.5
+      },
+      {
+        "source": "chat",
+        "roots": 16,
+        "multiplier": 0.9013878188659973
+      },
+      {
+        "source": "compound",
+        "roots": 22,
+        "multiplier": 0.7687061147858074
+      },
+      {
+        "source": "everyday",
+        "roots": 12,
+        "multiplier": 1.0408329997330663
+      },
+      {
+        "source": "foreign",
+        "roots": 8,
+        "multiplier": 1.2747548783981961
+      },
+      {
+        "source": "formal",
+        "roots": 29,
+        "multiplier": 0.6695340634119862
+      },
+      {
+        "source": "homograph",
+        "roots": 7,
+        "multiplier": 1.3627702877384937
+      },
+      {
+        "source": "loans",
+        "roots": 12,
+        "multiplier": 1.0408329997330663
+      },
+      {
+        "source": "logistics",
+        "roots": 10,
+        "multiplier": 1.140175425099138
+      },
+      {
+        "source": "long",
+        "roots": 11,
+        "multiplier": 1.087114613009218
+      },
+      {
+        "source": "mixed",
+        "roots": 12,
+        "multiplier": 1.0408329997330663
+      },
+      {
+        "source": "names",
+        "roots": 14,
+        "multiplier": 0.9636241116594315
+      },
+      {
+        "source": "org",
+        "roots": 9,
+        "multiplier": 1.2018504251546631
+      },
+      {
+        "source": "orthography",
+        "roots": 10,
+        "multiplier": 1.140175425099138
+      },
+      {
+        "source": "person",
+        "roots": 14,
+        "multiplier": 0.9636241116594315
+      },
+      {
+        "source": "places",
+        "roots": 7,
+        "multiplier": 1.3627702877384937
+      },
+      {
+        "source": "talpco-weakword",
+        "roots": 295,
+        "multiplier": 0.5
+      },
+      {
+        "source": "tatoeba",
+        "roots": 909,
+        "multiplier": 0.5
+      },
+      {
+        "source": "technical",
+        "roots": 15,
+        "multiplier": 0.9309493362512627
+      },
+      {
+        "source": "wiki",
+        "roots": 1322,
+        "multiplier": 0.5
+      }
+    ]
+  }
+]

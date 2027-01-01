@@ -1,0 +1,92 @@
+{
+  "scope": "Exact raw context windows in trusted train-only original group fold, distinct roots and differing S labels. No automatic relabel.",
+  "result": [
+    {
+      "width": 5,
+      "folds": [
+        {
+          "fold": 0,
+          "contexts": 95884,
+          "conflictingContexts": 48,
+          "affectedPositions": 150,
+          "label0": 68,
+          "label1": 82
+        },
+        {
+          "fold": 1,
+          "contexts": 95250,
+          "conflictingContexts": 47,
+          "affectedPositions": 192,
+          "label0": 92,
+          "label1": 100
+        },
+        {
+          "fold": 2,
+          "contexts": 95046,
+          "conflictingContexts": 65,
+          "affectedPositions": 189,
+          "label0": 97,
+          "label1": 92
+        }
+      ]
+    },
+    {
+      "width": 8,
+      "folds": [
+        {
+          "fold": 0,
+          "contexts": 103336,
+          "conflictingContexts": 15,
+          "affectedPositions": 44,
+          "label0": 17,
+          "label1": 27
+        },
+        {
+          "fold": 1,
+          "contexts": 103141,
+          "conflictingContexts": 17,
+          "affectedPositions": 52,
+          "label0": 26,
+          "label1": 26
+        },
+        {
+          "fold": 2,
+          "contexts": 102361,
+          "conflictingContexts": 19,
+          "affectedPositions": 45,
+          "label0": 23,
+          "label1": 22
+        }
+      ]
+    },
+    {
+      "width": 12,
+      "folds": [
+        {
+          "fold": 0,
+          "contexts": 105758,
+          "conflictingContexts": 10,
+          "affectedPositions": 24,
+          "label0": 10,
+          "label1": 14
+        },
+        {
+          "fold": 1,
+          "contexts": 105895,
+          "conflictingContexts": 5,
+          "affectedPositions": 13,
+          "label0": 7,
+          "label1": 6
+        },
+        {
+          "fold": 2,
+          "contexts": 104678,
+          "conflictingContexts": 8,
+          "affectedPositions": 17,
+          "label0": 9,
+          "label1": 8
+        }
+      ]
+    }
+  ]
+}

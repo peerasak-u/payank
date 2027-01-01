@@ -1,0 +1,57 @@
+{
+  "scope": "Predeclared strict reviewer agreement gate; focus-only agreement reported solely as exploratory audit, not training authorization. No held/official data.",
+  "folds": [
+    {
+      "fold": 0,
+      "rows": 32,
+      "valid": 32,
+      "strict": 2,
+      "strictChanged": 2,
+      "strictSChanged": 2,
+      "strictLChanged": 0,
+      "focusAgreementAuditOnly": 6,
+      "focusAgreementChangedAuditOnly": 6,
+      "focusAgreementJoinAuditOnly": 0,
+      "focusAgreementSplitAuditOnly": 6,
+      "fullHigh": 4,
+      "exactS": 18,
+      "exactL": 7,
+      "invalid": 0
+    },
+    {
+      "fold": 1,
+      "rows": 32,
+      "valid": 32,
+      "strict": 0,
+      "strictChanged": 0,
+      "strictSChanged": 0,
+      "strictLChanged": 0,
+      "focusAgreementAuditOnly": 0,
+      "focusAgreementChangedAuditOnly": 0,
+      "focusAgreementJoinAuditOnly": 0,
+      "focusAgreementSplitAuditOnly": 0,
+      "fullHigh": 0,
+      "exactS": 9,
+      "exactL": 16,
+      "invalid": 0
+    },
+    {
+      "fold": 2,
+      "rows": 32,
+      "valid": 32,
+      "strict": 6,
+      "strictChanged": 5,
+      "strictSChanged": 2,
+      "strictLChanged": 3,
+      "focusAgreementAuditOnly": 13,
+      "focusAgreementChangedAuditOnly": 8,
+      "focusAgreementJoinAuditOnly": 4,
+      "focusAgreementSplitAuditOnly": 9,
+      "fullHigh": 8,
+      "exactS": 18,
+      "exactL": 17,
+      "invalid": 0
+    }
+  ],
+  "strictChanged": 7
+}

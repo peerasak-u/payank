@@ -1,0 +1,253 @@
+{
+  "scope": "Descriptive only strict own-training conflicts within each original group fold; review metadata does not prove gold correctness.",
+  "folds": [
+    {
+      "fold": 0,
+      "forms": 86,
+      "counts": {
+        "0:unreviewed_metadata": 61,
+        "0:exact": 122,
+        "0:exact_consensus": 9,
+        "1:exact": 97,
+        "1:exact_consensus": 13,
+        "1:unreviewed_metadata": 40,
+        "1:other_review": 24,
+        "0:other_review": 23
+      },
+      "conflictTrust": {
+        "consensus_only_joined": 9,
+        "exact_both": 34,
+        "consensus_only_split": 11,
+        "unreviewed_both": 18
+      },
+      "topSources": [
+        [
+          0,
+          "T73-coverage",
+          88
+        ],
+        [
+          1,
+          "T73-coverage",
+          65
+        ],
+        [
+          0,
+          "wiki",
+          42
+        ],
+        [
+          0,
+          "authored-multiregister-v8",
+          32
+        ],
+        [
+          1,
+          "wiki",
+          26
+        ],
+        [
+          1,
+          "T72-broad",
+          21
+        ],
+        [
+          0,
+          "T72-broad",
+          18
+        ],
+        [
+          1,
+          "authored-multiregister-v8",
+          18
+        ],
+        [
+          1,
+          "tatoeba",
+          17
+        ],
+        [
+          1,
+          "talpco-weakword",
+          10
+        ],
+        [
+          0,
+          "tatoeba",
+          8
+        ],
+        [
+          0,
+          "talpco-weakword",
+          7
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "forms": 85,
+      "counts": {
+        "0:unreviewed_metadata": 60,
+        "0:exact": 128,
+        "0:other_review": 19,
+        "1:exact_consensus": 15,
+        "1:other_review": 39,
+        "1:unreviewed_metadata": 40,
+        "1:exact": 96,
+        "0:exact_consensus": 4
+      },
+      "conflictTrust": {
+        "consensus_only_split": 12,
+        "exact_both": 36,
+        "unreviewed_both": 14,
+        "consensus_only_joined": 1,
+        "consensus_both": 1
+      },
+      "topSources": [
+        [
+          1,
+          "T73-coverage",
+          80
+        ],
+        [
+          0,
+          "T73-coverage",
+          74
+        ],
+        [
+          0,
+          "wiki",
+          39
+        ],
+        [
+          0,
+          "authored-multiregister-v8",
+          36
+        ],
+        [
+          0,
+          "T72-broad",
+          28
+        ],
+        [
+          1,
+          "wiki",
+          25
+        ],
+        [
+          1,
+          "authored-multiregister-v8",
+          23
+        ],
+        [
+          1,
+          "T72-broad",
+          22
+        ],
+        [
+          1,
+          "tatoeba",
+          15
+        ],
+        [
+          0,
+          "tatoeba",
+          14
+        ],
+        [
+          1,
+          "talpco-weakword",
+          14
+        ],
+        [
+          0,
+          "talpco-weakword",
+          4
+        ]
+      ]
+    },
+    {
+      "fold": 2,
+      "forms": 87,
+      "counts": {
+        "0:unreviewed_metadata": 55,
+        "1:exact": 96,
+        "1:unreviewed_metadata": 48,
+        "0:exact": 113,
+        "1:other_review": 31,
+        "0:other_review": 22,
+        "0:exact_consensus": 6,
+        "1:exact_consensus": 12
+      },
+      "conflictTrust": {
+        "unreviewed_both": 21,
+        "exact_both": 35,
+        "consensus_only_joined": 1,
+        "consensus_only_split": 8,
+        "consensus_both": 1
+      },
+      "topSources": [
+        [
+          1,
+          "T73-coverage",
+          78
+        ],
+        [
+          0,
+          "T73-coverage",
+          71
+        ],
+        [
+          0,
+          "wiki",
+          38
+        ],
+        [
+          0,
+          "T72-broad",
+          29
+        ],
+        [
+          1,
+          "wiki",
+          26
+        ],
+        [
+          1,
+          "T72-broad",
+          21
+        ],
+        [
+          1,
+          "tatoeba",
+          18
+        ],
+        [
+          1,
+          "authored-multiregister-v8",
+          15
+        ],
+        [
+          0,
+          "tatoeba",
+          15
+        ],
+        [
+          0,
+          "authored-multiregister-v8",
+          9
+        ],
+        [
+          1,
+          "talpco-weakword",
+          9
+        ],
+        [
+          0,
+          "formal",
+          5
+        ]
+      ]
+    }
+  ]
+}

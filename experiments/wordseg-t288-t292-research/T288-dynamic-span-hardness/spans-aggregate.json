@@ -1,0 +1,36 @@
+{
+  "rows": 10698,
+  "positions": 324916,
+  "groups": 9445,
+  "replayExact": true,
+  "outerExcluded": true,
+  "folds": [
+    {
+      "fold": 0,
+      "eligible": 13254,
+      "invalid": 1673,
+      "empty": 0,
+      "positions": 86299,
+      "negative": 67933,
+      "positive": 18366
+    },
+    {
+      "fold": 1,
+      "eligible": 13292,
+      "invalid": 1584,
+      "empty": 0,
+      "positions": 86371,
+      "negative": 67781,
+      "positive": 18590
+    },
+    {
+      "fold": 2,
+      "eligible": 13492,
+      "invalid": 1561,
+      "empty": 0,
+      "positions": 87882,
+      "negative": 68992,
+      "positive": 18890
+    }
+  ]
+}
