@@ -1,0 +1,5 @@
+# T268 private browser runtime integration
+
+Freeze exact T212 b20 dense browser adapter, unchanged weight rANS, config, abbreviation/UI/demo assets. Version-specific source-only patch replaces dense decoder and weight accessor with lossless nibble indexing + signed codebook. Raw uncompressed browser assets99,023→99,756 bytes (+733 loader only); retained table1,048,576→524,296 bytes, all decoded original 1,048,576 weight values exact. No source-compressed buffer retention or dense table.
+
+Browser-compatible ESM through real local HTTP six model asset requests: old dense browser adapter, new nibble browser adapter and archived Node model exact token arrays on existing80 demos +785 historical development raw texts; 31,809 exact logits incl20,675 finite. Mock DOM contract smoke passed demo groups, output, clipboard and inspector. Actual Chromium binary unavailable, so no real-browser layout/speed claim. No held/official score, no raw test text or weights included, no live Pages update. Private staged candidate awaits explicit user selection of model; source helper alone is archive.
