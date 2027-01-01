@@ -1,0 +1,12 @@
+{
+  "id": "full-teacher-unweighted-ep1",
+  "bits": [
+    2,
+    3,
+    3
+  ],
+  "epoch": 1,
+  "target": "teacher-unweighted",
+  "biasCorrectionUnits": 8.523396492,
+  "rawBytes": 357854
+}

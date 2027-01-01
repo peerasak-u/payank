@@ -1,0 +1,192 @@
+{
+  "baseline": {
+    "macro": 0.9050110346266989,
+    "micro": 0.8846611177170036,
+    "objective": 0.8948360761718512,
+    "exact": 105,
+    "rows": 174
+  },
+  "arms": [
+    {
+      "id": "full-mixed-source-ep0",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 357854,
+      "threshold": 0.6,
+      "macro": 0.9038057448113468,
+      "micro": 0.8837902264600715,
+      "objective": 0.8937979856357092,
+      "exact": 101,
+      "rows": 174
+    },
+    {
+      "id": "full-mixed-source-ep1",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 357853,
+      "threshold": 0.6,
+      "macro": 0.9043595807857712,
+      "micro": 0.8830008931229533,
+      "objective": 0.8936802369543622,
+      "exact": 102,
+      "rows": 174
+    },
+    {
+      "id": "full-mixed-source-ep2",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 357850,
+      "threshold": 1,
+      "macro": 0.902294056140646,
+      "micro": 0.8833283087126922,
+      "objective": 0.8928111824266691,
+      "exact": 104,
+      "rows": 174
+    },
+    {
+      "id": "full-mixed-source-ep4",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 357851,
+      "threshold": 1,
+      "macro": 0.9028933980397231,
+      "micro": 0.8840012051822839,
+      "objective": 0.8934473016110035,
+      "exact": 104,
+      "rows": 174
+    },
+    {
+      "id": "full-teacher-source-ep0",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 357854,
+      "threshold": 0.6,
+      "macro": 0.9038057448113468,
+      "micro": 0.8837902264600715,
+      "objective": 0.8937979856357092,
+      "exact": 101,
+      "rows": 174
+    },
+    {
+      "id": "full-teacher-source-ep1",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 357854,
+      "threshold": 0.6,
+      "macro": 0.903112032682555,
+      "micro": 0.882335418528448,
+      "objective": 0.8927237256055015,
+      "exact": 102,
+      "rows": 174
+    },
+    {
+      "id": "full-teacher-source-ep2",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 357853,
+      "threshold": 0.4,
+      "macro": 0.897670283540508,
+      "micro": 0.8772969768820391,
+      "objective": 0.8874836302112736,
+      "exact": 99,
+      "rows": 174
+    },
+    {
+      "id": "full-teacher-source-ep4",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 357853,
+      "threshold": 0.6,
+      "macro": 0.9021617588257673,
+      "micro": 0.8827380952380952,
+      "objective": 0.8924499270319313,
+      "exact": 101,
+      "rows": 174
+    },
+    {
+      "id": "full-teacher-unweighted-ep0",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 357853,
+      "threshold": 0.6,
+      "macro": 0.9038057448113468,
+      "micro": 0.8837902264600715,
+      "objective": 0.8937979856357092,
+      "exact": 101,
+      "rows": 174
+    },
+    {
+      "id": "full-teacher-unweighted-ep1",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 357855,
+      "threshold": 0.75,
+      "macro": 0.9080446534731109,
+      "micro": 0.8866287765480108,
+      "objective": 0.8973367150105609,
+      "exact": 103,
+      "rows": 174
+    },
+    {
+      "id": "full-teacher-unweighted-ep2",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 357854,
+      "threshold": 0.75,
+      "macro": 0.9063075924269013,
+      "micro": 0.8857655502392344,
+      "objective": 0.8960365713330678,
+      "exact": 102,
+      "rows": 174
+    },
+    {
+      "id": "full-teacher-unweighted-ep4",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 357854,
+      "threshold": 0.75,
+      "macro": 0.909421283813117,
+      "micro": 0.8889554025740796,
+      "objective": 0.8991883431935983,
+      "exact": 105,
+      "rows": 174
+    }
+  ],
+  "scope": "Post-freeze audit; no tuning"
+}

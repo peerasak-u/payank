@@ -1,0 +1,15 @@
+full-teacher-unweighted ep 0 weightedMSE 865.076 biasInUnits 7.95482 changed 0
+full-teacher-unweighted ep 1 weightedMSE 716.616 biasInUnits 8.5234 changed 82012
+full-teacher-unweighted ep 2 weightedMSE 693.364 biasInUnits 8.94414 changed 49010
+full-teacher-unweighted ep 3 weightedMSE 676.742 biasInUnits 9.30615 changed 33114
+full-teacher-unweighted ep 4 weightedMSE 667.543 biasInUnits 9.59855 changed 23039
+full-teacher-source ep 0 weightedMSE 945.247 biasInUnits 8.10376 changed 0
+full-teacher-source ep 1 weightedMSE 715.783 biasInUnits 8.56498 changed 110738
+full-teacher-source ep 2 weightedMSE 689.398 biasInUnits 8.98934 changed 61306
+full-teacher-source ep 3 weightedMSE 668.063 biasInUnits 9.34609 changed 40789
+full-teacher-source ep 4 weightedMSE 657.399 biasInUnits 9.6443 changed 26884
+full-mixed-source ep 0 weightedMSE 1113.16 biasInUnits 8.20652 changed 0
+full-mixed-source ep 1 weightedMSE 783.99 biasInUnits 8.76126 changed 121478
+full-mixed-source ep 2 weightedMSE 748.141 biasInUnits 9.26443 changed 66003
+full-mixed-source ep 3 weightedMSE 722.789 biasInUnits 9.6745 changed 43253
+full-mixed-source ep 4 weightedMSE 711.131 biasInUnits 9.97984 changed 28690

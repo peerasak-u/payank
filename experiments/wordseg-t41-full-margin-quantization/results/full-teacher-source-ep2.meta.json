@@ -1,0 +1,12 @@
+{
+  "id": "full-teacher-source-ep2",
+  "bits": [
+    2,
+    3,
+    3
+  ],
+  "epoch": 2,
+  "target": "teacher-source",
+  "biasCorrectionUnits": 8.989337921,
+  "rawBytes": 357853
+}

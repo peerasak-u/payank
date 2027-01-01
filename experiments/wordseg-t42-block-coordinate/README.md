@@ -1,0 +1,2 @@
+# T42 — block-local coordinate updates
+Apply full-margin teacher or mixed source targets from T41 to T40's 2-bit block-local codebooks (128 and 1024), 4 sweeps, 16 arms. Teacher/fit-only procedure as T41. Highest fit objective and smallest fit-qualified artifact both occur at epoch 0 (train-only bias centering) instead of after sweeps. No improvement over T41's fit objective, so no official evaluation or promotion. Preserve selected bias-only and best trained fit arm, all fit/held aggregate results and reproducible code; no raw input rows.

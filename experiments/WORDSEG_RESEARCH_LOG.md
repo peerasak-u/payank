@@ -62,6 +62,10 @@ All official scores are frozen JS predictions across 40,073 texts / seven sets. 
 - [T37 smaller distilled backbone](wordseg-t37-tiny-backbone/): 32K–256K coefficients, no experts or router; 299,837 B / 77.4516 Word F1 / 17.320ms per 100, 168,782 B / 76.0396 / 16.821ms. Fit tolerance missed; diagnostic only.
 - [T38 sensitivity-aware packed quantization](wordseg-t38-sensitive-quantization/): 357,854 B / 77.8586 / 24.667ms (2-bit base) and 514,419 B / 79.8907 / 30.258ms (3-bit base plus 8,192 exact numeric residuals). Fit-only selection and frozen official diagnostic; no promotion.
 
+- [T39 discrete coordinate quantization](wordseg-t39-coordinate-quantization/): 2-bit base with unchanged 3-bit experts/router improved 357,853 B from T38 77.8586 to 79.8414 Word F1, 24.163ms/100. Train-only approximation of original base sums.
+- [T40 block-local codebooks](wordseg-t40-block-codebooks/): 554,925 B / 80.4919 Word F1 / 28.101ms, 55.71% smaller than T25 and only 0.1385pp lower; 362,414 B / 78.3448.
+- [T41 full-margin coordinate distillation](wordseg-t41-full-margin-quantization/): 357,854 B / 79.8929 Word F1 / 25.555ms. Preserve T25 logits accounting for quantized expert deltas. [T42 block coordinate](wordseg-t42-block-coordinate/): no fit gain from further coordinate sweeps; no official.
+
 ## Current direction
 Payank's structure should provide **probabilistic** priors rather than hard rules or mandatory etymology classes: native Thai-like syllable structure, Indic consonant sequences and silent/implicit vowel marks, Khmer-like weak presyllables and clusters, modern transliteration and adapted codas, plus mixed/unknown forms. Royal register is context, not one etymology. Common cues can cross word boundaries (45.3% of Pali-compatible grapheme-pair occurrences in one held diagnostic). A span-level type estimate should combine contextual evidence and phonology, with no forced origin label.
 

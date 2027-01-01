@@ -1,0 +1,11 @@
+{
+  "id": "block-2-10-0",
+  "bits": [
+    2,
+    3,
+    3
+  ],
+  "blockSize": 1024,
+  "importance": "uniform",
+  "rawBytes": 362414
+}

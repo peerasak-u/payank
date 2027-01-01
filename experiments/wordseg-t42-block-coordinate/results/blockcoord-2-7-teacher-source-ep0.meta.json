@@ -1,0 +1,13 @@
+{
+  "id": "blockcoord-2-7-teacher-source-ep0",
+  "bits": [
+    2,
+    3,
+    3
+  ],
+  "blockSize": 128,
+  "epoch": 0,
+  "target": "teacher-source",
+  "biasCorrectionUnits": -2.44733429,
+  "rawBytes": 391086
+}

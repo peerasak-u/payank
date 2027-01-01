@@ -1,0 +1,23 @@
+{
+  "T25": {
+    "runs": 3,
+    "medianMs": 27.065410000000043,
+    "p95Ms": 0.44680499999998347,
+    "chars": 7146,
+    "rows": 100
+  },
+  "full-mixed-source-ep2": {
+    "runs": 3,
+    "medianMs": 26.161870999999962,
+    "p95Ms": 0.4486989999999764,
+    "chars": 7146,
+    "rows": 100
+  },
+  "full-teacher-unweighted-ep2": {
+    "runs": 3,
+    "medianMs": 25.554606999999976,
+    "p95Ms": 0.4806469999999763,
+    "chars": 7146,
+    "rows": 100
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "coord-3-r2-ep1",
+  "bits": [
+    3,
+    3,
+    3
+  ],
+  "epoch": 1,
+  "priorRegularization": 2.0,
+  "biasCorrectionUnits": -38.55887985,
+  "rawBytes": 488930
+}

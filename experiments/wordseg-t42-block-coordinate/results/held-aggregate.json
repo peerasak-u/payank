@@ -1,0 +1,252 @@
+{
+  "baseline": {
+    "macro": 0.9050110346266989,
+    "micro": 0.8846611177170036,
+    "objective": 0.8948360761718512,
+    "exact": 105,
+    "rows": 174
+  },
+  "arms": [
+    {
+      "id": "blockcoord-2-10-mixed-source-ep0",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 362414,
+      "threshold": 0.75,
+      "macro": 0.9018577767346947,
+      "micro": 0.8850574712643678,
+      "objective": 0.8934576239995313,
+      "exact": 99,
+      "rows": 174
+    },
+    {
+      "id": "blockcoord-2-10-mixed-source-ep1",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 362412,
+      "threshold": 1.5,
+      "macro": 0.9035015026895264,
+      "micro": 0.8880733944954129,
+      "objective": 0.8957874485924697,
+      "exact": 101,
+      "rows": 174
+    },
+    {
+      "id": "blockcoord-2-10-mixed-source-ep2",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 362414,
+      "threshold": 0.75,
+      "macro": 0.904831304796778,
+      "micro": 0.8860986547085202,
+      "objective": 0.895464979752649,
+      "exact": 106,
+      "rows": 174
+    },
+    {
+      "id": "blockcoord-2-10-mixed-source-ep4",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 362414,
+      "threshold": 0.75,
+      "macro": 0.9061223858813717,
+      "micro": 0.8868318901164527,
+      "objective": 0.8964771379989123,
+      "exact": 105,
+      "rows": 174
+    },
+    {
+      "id": "blockcoord-2-10-teacher-source-ep0",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 362414,
+      "threshold": 0.75,
+      "macro": 0.9018577767346947,
+      "micro": 0.8850574712643678,
+      "objective": 0.8934576239995313,
+      "exact": 99,
+      "rows": 174
+    },
+    {
+      "id": "blockcoord-2-10-teacher-source-ep1",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 362413,
+      "threshold": 1.25,
+      "macro": 0.9049427528306573,
+      "micro": 0.8878107944208611,
+      "objective": 0.8963767736257592,
+      "exact": 105,
+      "rows": 174
+    },
+    {
+      "id": "blockcoord-2-10-teacher-source-ep2",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 362414,
+      "threshold": 0.75,
+      "macro": 0.908872870282597,
+      "micro": 0.8892867800656521,
+      "objective": 0.8990798251741245,
+      "exact": 108,
+      "rows": 174
+    },
+    {
+      "id": "blockcoord-2-10-teacher-source-ep4",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 362414,
+      "threshold": 0.75,
+      "macro": 0.907459069185927,
+      "micro": 0.8874962697702179,
+      "objective": 0.8974776694780724,
+      "exact": 106,
+      "rows": 174
+    },
+    {
+      "id": "blockcoord-2-7-mixed-source-ep0",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 391085,
+      "threshold": 0.6,
+      "macro": 0.8978172210467645,
+      "micro": 0.879284649776453,
+      "objective": 0.8885509354116088,
+      "exact": 98,
+      "rows": 174
+    },
+    {
+      "id": "blockcoord-2-7-mixed-source-ep1",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 391083,
+      "threshold": 1,
+      "macro": 0.9026495213714618,
+      "micro": 0.8848704038577456,
+      "objective": 0.8937599626146038,
+      "exact": 103,
+      "rows": 174
+    },
+    {
+      "id": "blockcoord-2-7-mixed-source-ep2",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 391085,
+      "threshold": 0.6,
+      "macro": 0.9032423611179758,
+      "micro": 0.8826682549136391,
+      "objective": 0.8929553080158075,
+      "exact": 105,
+      "rows": 174
+    },
+    {
+      "id": "blockcoord-2-7-mixed-source-ep4",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 391086,
+      "threshold": 0.75,
+      "macro": 0.9053102785852123,
+      "micro": 0.884304932735426,
+      "objective": 0.8948076056603191,
+      "exact": 104,
+      "rows": 174
+    },
+    {
+      "id": "blockcoord-2-7-teacher-source-ep0",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 391086,
+      "threshold": 0.6,
+      "macro": 0.8978172210467645,
+      "micro": 0.879284649776453,
+      "objective": 0.8885509354116088,
+      "exact": 98,
+      "rows": 174
+    },
+    {
+      "id": "blockcoord-2-7-teacher-source-ep1",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 391086,
+      "threshold": 0.6,
+      "macro": 0.9044231773972902,
+      "micro": 0.8843861740166865,
+      "objective": 0.8944046757069883,
+      "exact": 105,
+      "rows": 174
+    },
+    {
+      "id": "blockcoord-2-7-teacher-source-ep2",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 391085,
+      "threshold": 0.6,
+      "macro": 0.9037166807311683,
+      "micro": 0.8833184124142047,
+      "objective": 0.8935175465726866,
+      "exact": 104,
+      "rows": 174
+    },
+    {
+      "id": "blockcoord-2-7-teacher-source-ep4",
+      "bits": [
+        2,
+        3,
+        3
+      ],
+      "rawBytes": 391087,
+      "threshold": 0.75,
+      "macro": 0.9059929567864284,
+      "micro": 0.8852361028093245,
+      "objective": 0.8956145297978765,
+      "exact": 104,
+      "rows": 174
+    }
+  ],
+  "scope": "Post-freeze audit; no tuning"
+}

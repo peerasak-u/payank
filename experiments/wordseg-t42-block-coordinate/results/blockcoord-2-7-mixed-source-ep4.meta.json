@@ -1,0 +1,13 @@
+{
+  "id": "blockcoord-2-7-mixed-source-ep4",
+  "bits": [
+    2,
+    3,
+    3
+  ],
+  "blockSize": 128,
+  "epoch": 4,
+  "target": "mixed-source",
+  "biasCorrectionUnits": -2.599312782,
+  "rawBytes": 391085
+}

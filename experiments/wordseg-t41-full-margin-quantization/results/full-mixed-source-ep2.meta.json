@@ -1,0 +1,12 @@
+{
+  "id": "full-mixed-source-ep2",
+  "bits": [
+    2,
+    3,
+    3
+  ],
+  "epoch": 2,
+  "target": "mixed-source",
+  "biasCorrectionUnits": 9.264433861,
+  "rawBytes": 357852
+}
