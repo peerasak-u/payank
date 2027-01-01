@@ -1,0 +1,20 @@
+# T261–T266: independent contextual SHORT pairs and QAT ranking test
+
+## T261/T264: new contrast cohort and reviewer robustness
+Two independent author cohorts initially 24 high proposed pairs; six excluded by prior authored-target/family or cross-author duplicate guard, 18 pairs/36 raw rows retained, six author-uncertain pairs excluded separately. Identical contiguous target surfaces within pairs, genuine context-dependent SHORT focal differences. Two blinded rubric reviewers provided byte-identical files, all36 exact to author, all high. Structural integrity audit verified raw-only schema id,text, opaque IDs depend only on raw, original author/source mapping exact, distinct regular files/inodes, no symlink/shared inode/metadata leak. **Identical AI answers limit effective reviewer diversity**, not independent human gold or evidence of misconduct.
+A third blind robustness reviewer using alternate-parse prompt was preregistered before opening answers. All36 structural valid and exact S/L, 35 high/1 uncertain. Secondary conservative filter retains 17/18 strict whole and focal pairs, 34 rows, 17 SHORT and16 LONG contrasts, one pair excluded for uncertainty alone. Original A/B results unchanged. AI agreement cannot prove generalization.
+
+## T262/T265: raw-only overlap and feature novelty
+T258/T260 earlier partial contrast candidates22 pairs: full prior own/reserve/official raw-only guard and authored target-family audit excluded5 whole pairs for reused teaching target families, no contextual exact/near overlaps. Retained17 (11 actual SHORT,6 LONG-only), 778 unanimous positions; all11 actual SHORT pairs have novel active31 focal vectors. T261 robust17 pairs passed raw contextual/family guard, one excluded because a focal vector already known. Combined **27 distinct actual SHORT teaching families** (11 earlier+16 new), 54 pairwise distinct active31 focal vectors novel against original and prior substitution/candidate matrices, opposite S in each pair, S0/S1=27/27. Each pair one focus offset, L0/1=28/26. No teacher target copying. No raw/labels published.
+
+## T263/T266: controlled QAT pair-ranking experiment
+T32 previously tested pair ranking in earlier classifier; this is QAT-specific controlled test. Minimum20 clean families predeclared before selection. Original T250 b20 A baseline exact same1,500,552 updates per seed. B joint pair minibatch mean hard BCE. C .75 BCE + .25 softplus(1−(z+−z−)), margin1, quantized forward/STE. B/C common pre-update state, same 8 shuffled passes after each epoch, same separate RNG and 864 additional optimizer steps/1,728 forwards per arm; original base shuffle trace preserved. Zero inference parameters added. Baseline A has fewer total updates; B/C are exact matched comparison.
+
+| Seed | A historical Word F1 | B BCE | C rank | A OOV recall | B BCE OOV | C rank OOV |
+|---|---:|---:|---:|---:|---:|---:|
+| 6101 | 92.0885 | 92.0515 | 91.8146 | 61.333 | 60.800 | 54.667 |
+| 7103 | 91.8678 | 91.8434 | 91.6307 | 60.800 | 60.267 | 56.800 |
+
+B vs A historical −.0369/−.0243 pp; C vs B −.2369/−.2127, mean −.2248. Rank vs BCE OOV −6.133/−3.467 pp. False cuts/missed A→B→C seed6101 258/151→268/148→343/91; seed7103 243/171→244/178→307/123. Both treatments learned all 27 training pairs vs base6/27 and5/27; in-sample mean focal margin A/B/C .416/5.216/5.017 and .382/5.110/4.902. Ranking did not improve relative margin versus BCE, and training-pair success is not generalization. Stored B88,897/88,620B, C88,835/88,663B, cap pass. All six unpack/packed/plain token parity 785 and direct scores18,714 plus54 focal checks. A controls byte-identical T250 all checkpoints. Both treatments rejected; no fresh held/official evaluation.
+
+Aggregate only. No raw texts, labels, predicted examples, private identifiers/hashes or weights published. T226 retired; T250 prospective freeze and T212 verified compact challenger unchanged; no production change.
