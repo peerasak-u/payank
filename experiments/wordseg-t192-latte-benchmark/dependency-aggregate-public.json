@@ -1,0 +1,12 @@
+{
+  "ortVersion": "1.23.2",
+  "ortInstalledBytesExcludingPyc": 49636011,
+  "numpyVersion": "2.3.5",
+  "numpyInstalledBytesExcludingPyc": 51119392,
+  "directRuntimeCodeBytes": 27635,
+  "directDependencyPackageBytesExcludingPyc": {
+    "onnxruntime": 49636011,
+    "numpy": 51119392
+  },
+  "note": "Installed dist files (not distributable model asset bytes); transitive dependencies/platform-dependent, not counted in model size."
+}

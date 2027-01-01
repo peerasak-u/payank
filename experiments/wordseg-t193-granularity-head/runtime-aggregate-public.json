@@ -1,0 +1,54 @@
+{
+  "scope": "Own TRAIN raw rows only; masked positions excluded from long boundary diagnostics. Short compared with exact frozen current champion. Timing uses historical fit raw texts only.",
+  "agg": {
+    "4096": {
+      "rows": 12391,
+      "shortParity": 12391,
+      "roundtrip": 12391,
+      "nested": 12391,
+      "removed": 2078,
+      "baseNonEGC": 0,
+      "longNonEGC": 0,
+      "short": {
+        "tp": 126842,
+        "fp": 10239,
+        "fn": 943,
+        "f1": 0.95778242583042
+      },
+      "long": {
+        "tp": 126627,
+        "fp": 8853,
+        "fn": 1158,
+        "f1": 0.9619736767135776
+      }
+    },
+    "8192": {
+      "rows": 12391,
+      "shortParity": 12391,
+      "roundtrip": 12391,
+      "nested": 12391,
+      "removed": 2662,
+      "baseNonEGC": 0,
+      "longNonEGC": 0,
+      "short": {
+        "tp": 126842,
+        "fp": 10239,
+        "fn": 943,
+        "f1": 0.95778242583042
+      },
+      "long": {
+        "tp": 126627,
+        "fp": 8375,
+        "fn": 1158,
+        "f1": 0.9637234718612412
+      }
+    }
+  },
+  "warmMedianMs100": {
+    "base": 10.53410200000144,
+    "4096short": 9.772433999998611,
+    "4096long": 18.367966000001616,
+    "8192short": 9.734601000000112,
+    "8192long": 18.24716499999886
+  }
+}

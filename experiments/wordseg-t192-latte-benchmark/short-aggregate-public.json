@@ -1,0 +1,150 @@
+{
+  "revision": "d5f39bcfb592763845ad7a5048726b0f62fd47a2",
+  "version": "0.1.2",
+  "threads": 1,
+  "onnxruntime": "1.23.2",
+  "numpy": "2.3.5",
+  "cpuAffinity": [
+    8
+  ],
+  "sessionInitSec": 0.36692891000711825,
+  "unitRule": {
+    "tud": "short",
+    "pud": "long",
+    "ws160": "short",
+    "vistec": "long",
+    "bestdd": "short",
+    "orchidndd": "long",
+    "khm": "minimal"
+  },
+  "modes": {
+    "short": {
+      "sets": {
+        "tud": {
+          "rows": 363,
+          "chars": 31353,
+          "wordCounts": [
+            6882,
+            7562,
+            7683
+          ],
+          "boundaryCounts": [
+            6197,
+            6401,
+            6522
+          ],
+          "wordF1": 90.2853394555592,
+          "boundaryF1": 95.9065232531146,
+          "inferenceAndScoreSec": 0.8724559029942611
+        },
+        "pud": {
+          "rows": 1000,
+          "chars": 98318,
+          "wordCounts": [
+            19185,
+            22995,
+            22330
+          ],
+          "boundaryCounts": [
+            18260,
+            19839,
+            19174
+          ],
+          "wordF1": 84.65526751241038,
+          "boundaryF1": 93.60982236690334,
+          "inferenceAndScoreSec": 2.3614503429998877
+        },
+        "ws160": {
+          "rows": 160,
+          "chars": 13529,
+          "wordCounts": [
+            2985,
+            3382,
+            3374
+          ],
+          "boundaryCounts": [
+            2380,
+            2536,
+            2528
+          ],
+          "wordF1": 88.36589698046181,
+          "boundaryF1": 93.99684044233807,
+          "inferenceAndScoreSec": 0.3661779469985049
+        },
+        "vistec": {
+          "rows": 10000,
+          "chars": 2785171,
+          "wordCounts": [
+            615013,
+            721265,
+            677448
+          ],
+          "boundaryCounts": [
+            531464,
+            584549,
+            540732
+          ],
+          "wordF1": 87.93984184032036,
+          "boundaryF1": 94.4588951559655,
+          "inferenceAndScoreSec": 66.39152034500148
+        },
+        "bestdd": {
+          "rows": 13072,
+          "chars": 2010241,
+          "wordCounts": [
+            428429,
+            497861,
+            487396
+          ],
+          "boundaryCounts": [
+            391752,
+            420813,
+            410348
+          ],
+          "wordF1": 86.96796876347999,
+          "boundaryF1": 94.26621316447716,
+          "inferenceAndScoreSec": 47.93173645500792
+        },
+        "orchidndd": {
+          "rows": 1747,
+          "chars": 118003,
+          "wordCounts": [
+            20608,
+            27974,
+            24120
+          ],
+          "boundaryCounts": [
+            16886,
+            20915,
+            17061
+          ],
+          "wordF1": 79.1185165278151,
+          "boundaryF1": 88.92985043185169,
+          "inferenceAndScoreSec": 2.852873740004725
+        },
+        "khm": {
+          "rows": 13731,
+          "chars": 1649462,
+          "wordCounts": [
+            333922,
+            385460,
+            426196
+          ],
+          "boundaryCounts": [
+            289511,
+            294384,
+            335120
+          ],
+          "wordF1": 82.28165626817272,
+          "boundaryF1": 91.98067049613664,
+          "inferenceAndScoreSec": 38.44703302301059
+        }
+      },
+      "wordF1": 85.65921247831707,
+      "wordF1Pooled": 86.09376762796052,
+      "boundaryF1": 93.30697361582672,
+      "boundaryF1Pooled": 93.73267853372832
+    }
+  },
+  "scope": "Full independently measured default short mode; long and minimal not yet included."
+}

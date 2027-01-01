@@ -1,0 +1,16 @@
+{
+  "scope": "Stored package only, lossless original abbr float bytes and exact bundled JS compressed. Model parameter count and expanded RAM unchanged; builtin node:zlib only, no external runtime dependency.",
+  "base": 42587,
+  "abbrOriginalBytes": 5252,
+  "abbrBrotliBytes": 3761,
+  "codeExpandedBytes": 16174,
+  "codeBrotliBytes": 5655,
+  "arms": {
+    "4096": {
+      "bytes": 47221
+    },
+    "8192": {
+      "bytes": 51317
+    }
+  }
+}

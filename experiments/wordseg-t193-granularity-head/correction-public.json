@@ -1,0 +1,3 @@
+{
+  "scope": "Correction: initial zeroSparse-ep2 arm exploratory, not current public champion. Reuse same frozen learned heads (true S/L only), no retraining or tuning, on exact zeroBase-ep2 champion compact package reference payank-t175-lossless-assets/packages/full-br. Verify current champion SHORT exact on all own train rows, LONG nested and reconstructing, compare sizes and timing; optional separate pass accepted, not optimize if risky."
+}

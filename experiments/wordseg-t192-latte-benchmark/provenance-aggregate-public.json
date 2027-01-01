@@ -1,0 +1,19 @@
+{
+  "repo": "https://huggingface.co/iapp/OpenThai2.0-LATTE-WordSeg-Lite",
+  "revision": "d5f39bcfb592763845ad7a5048726b0f62fd47a2",
+  "version": "0.1.2",
+  "weightsDictionaryLicense": "CC BY-SA 4.0",
+  "codeLicense": "Apache-2.0",
+  "modelParameters": 1168771,
+  "dictionaryWords": 177385,
+  "size": {
+    "modelBytes": 2978130,
+    "dictionaryBytes": 844547,
+    "charclassBytes": 3752,
+    "manifestBytes": 943,
+    "assetsBytes": 3827372,
+    "wheelBytes": 3471506,
+    "wheelCodeIncluded": true
+  },
+  "runtimeInstalledWheelContentExact": true
+}
