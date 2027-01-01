@@ -1,0 +1,53 @@
+{
+  "scope": "Dedicated CPU0, 100 sentences, 3 fresh runs, 7 repeats; warm medians, first tokenize includes lazy decode; byte-identical weights and 100 identical predictions each. No raw sentences published.",
+  "models": {
+    "T91-46K-raw": {
+      "wall": 17.233490000000018,
+      "cpu": 17.25,
+      "initImportMs": 20.690414000000004,
+      "firstTokenMs": 10.082451000000006
+    },
+    "T91-46K-rans": {
+      "wall": 17.448307999999997,
+      "cpu": 17.458,
+      "initImportMs": 22.43898,
+      "firstTokenMs": 12.996821999999995
+    },
+    "T74-95K-raw": {
+      "wall": 17.02131300000002,
+      "cpu": 17.037,
+      "initImportMs": 21.58739,
+      "firstTokenMs": 9.880330999999998
+    },
+    "T74-95K-rans": {
+      "wall": 17.196617000000003,
+      "cpu": 17.207,
+      "initImportMs": 22.308653000000007,
+      "firstTokenMs": 14.89136400000001
+    },
+    "T87-291K-raw": {
+      "wall": 17.530317000000025,
+      "cpu": 17.54,
+      "initImportMs": 20.518347000000006,
+      "firstTokenMs": 10.512939000000003
+    },
+    "T87-291K-rans": {
+      "wall": 21.133488,
+      "cpu": 19.596,
+      "initImportMs": 21.638653000000005,
+      "firstTokenMs": 21.151569999999992
+    },
+    "T57-291K-raw": {
+      "wall": 17.402206000000035,
+      "cpu": 17.42,
+      "initImportMs": 21.727969,
+      "firstTokenMs": 10.061581000000004
+    },
+    "T57-291K-rans": {
+      "wall": 18.718328999999983,
+      "cpu": 18.693,
+      "initImportMs": 21.235172000000006,
+      "firstTokenMs": 22.822126999999995
+    }
+  }
+}

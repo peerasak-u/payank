@@ -1,0 +1,77 @@
+{
+  "scope": "Exact lossless static four-symbol rANS, disk package only, decode once; after load the original 2-bit array and runtime are unchanged. No lexical dictionary or training.",
+  "models": {
+    "T91-46K": {
+      "rawWeightBytes": 16389,
+      "packedWeightBytes": 10860,
+      "rawPackageBytes": 45949,
+      "packedPackageBytes": 41442,
+      "weightSha256": "f3f1e866e04510eab5d66ed9e28239022f7d316fca9f0aae1d093bb8405c219a",
+      "source": "payank-t91-nonwiki-distill/final/clean-b16-mix-ep4",
+      "symbols": 65536,
+      "frequency": [
+        3,
+        1102,
+        2493,
+        498
+      ],
+      "decodeFirstMs": 2.2513489999999905,
+      "decodeMedianMs": 0.6977389999999986,
+      "predictionParity100": true
+    },
+    "T74-95K": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 32797,
+      "rawPackageBytes": 95103,
+      "packedPackageBytes": 63381,
+      "weightSha256": "9b5a6554873b4798974c2e0b38113bbd9112c638fec28565a0caa86441a0f0e3",
+      "source": "payank-t74-clean-coverage-distill/final/clean-b18-mix-ep0",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        697,
+        3120,
+        278
+      ],
+      "decodeFirstMs": 3.6777099999999905,
+      "decodeMedianMs": 3.802913000000018,
+      "predictionParity100": true
+    },
+    "T87-291K": {
+      "rawWeightBytes": 262149,
+      "packedWeightBytes": 108497,
+      "rawPackageBytes": 291710,
+      "packedPackageBytes": 139080,
+      "weightSha256": "efea7a96712c40e8aa9a4a02446611bdc2811d25339092428411765abec71ca4",
+      "source": "payank-t87-context-distill/final/clean-b20-mix-ep0",
+      "symbols": 1048576,
+      "frequency": [
+        1,
+        412,
+        3398,
+        285
+      ],
+      "decodeFirstMs": 12.137890999999996,
+      "decodeMedianMs": 9.950495999999987,
+      "predictionParity100": true
+    },
+    "T57-291K": {
+      "rawWeightBytes": 262149,
+      "packedWeightBytes": 199946,
+      "rawPackageBytes": 291709,
+      "packedPackageBytes": 230528,
+      "weightSha256": "f3ee9eed7f3b91bf819d60b8f7e669135a6f2f6ba17250677c47929443e54846",
+      "source": "payank-t57-numeric-structure/packages/file-combo",
+      "symbols": 1048576,
+      "frequency": [
+        231,
+        1316,
+        2229,
+        320
+      ],
+      "decodeFirstMs": 9.837158000000045,
+      "decodeMedianMs": 11.662034000000006,
+      "predictionParity100": true
+    }
+  }
+}
