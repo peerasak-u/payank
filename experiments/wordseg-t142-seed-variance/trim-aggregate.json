@@ -1,0 +1,73 @@
+{
+  "scope": "Conservative source formatting trim: only leading space/tab, whole-line // comments; preserve line breaks (ASI) and skip possible multiline templates/escaped newlines. No grammar/parameter changes, weights remain lossless.",
+  "models": {
+    "seed20270101-ep2": {
+      "rawPackageBytes": 63493,
+      "trimmedPackageBytes": 60194,
+      "savedBytes": 3299,
+      "source": "payank-t142-seed-variance/packed/seed20270101-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "seed2718-ep2": {
+      "rawPackageBytes": 63431,
+      "trimmedPackageBytes": 60132,
+      "savedBytes": 3299,
+      "source": "payank-t142-seed-variance/packed/seed2718-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "seed31415-ep2": {
+      "rawPackageBytes": 63409,
+      "trimmedPackageBytes": 60110,
+      "savedBytes": 3299,
+      "source": "payank-t142-seed-variance/packed/seed31415-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "seed6101-ep2": {
+      "rawPackageBytes": 63518,
+      "trimmedPackageBytes": 60219,
+      "savedBytes": 3299,
+      "source": "payank-t142-seed-variance/packed/seed6101-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    }
+  }
+}

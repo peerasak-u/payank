@@ -1,0 +1,245 @@
+{
+  "scope": "Exact lossless static four-symbol rANS, disk package only, decode once; after load the original 2-bit array and runtime are unchanged. No lexical dictionary or training.",
+  "models": {
+    "hardS-mix-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 41441,
+      "rawPackageBytes": 95099,
+      "packedPackageBytes": 72021,
+      "weightSha256": "b853abbfb3cd7cf4a6aa1215cbe2fa697ddbad516638ca17a018c2d3ca0d3672",
+      "source": "payank-t127-isolated-active/combined-final/hardS-mix-ep0",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        806,
+        2702,
+        586
+      ]
+    },
+    "hardS-mix-ep1": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 47865,
+      "rawPackageBytes": 95098,
+      "packedPackageBytes": 78444,
+      "weightSha256": "cddc94d25e8ca1fb00fe05d604494eca31a3cc2680b175fe15d367daf216f223",
+      "source": "payank-t127-isolated-active/combined-final/hardS-mix-ep1",
+      "symbols": 262144,
+      "frequency": [
+        7,
+        1044,
+        2229,
+        816
+      ]
+    },
+    "hardS-mix-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 47990,
+      "rawPackageBytes": 95101,
+      "packedPackageBytes": 78572,
+      "weightSha256": "c3237db053e80ea3a444d7a05dc42b1488556fd9ec603a7d28689dadd23d92a9",
+      "source": "payank-t127-isolated-active/combined-final/hardS-mix-ep2",
+      "symbols": 262144,
+      "frequency": [
+        7,
+        1051,
+        2214,
+        824
+      ]
+    },
+    "hardS-mix-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 48191,
+      "rawPackageBytes": 95102,
+      "packedPackageBytes": 78774,
+      "weightSha256": "e453f9ff9b9cb545c5e509cb00885ba5262f54a00eb227afad676d616c429fab",
+      "source": "payank-t127-isolated-active/combined-final/hardS-mix-ep4",
+      "symbols": 262144,
+      "frequency": [
+        7,
+        1062,
+        2193,
+        834
+      ]
+    },
+    "hardS-teacher-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 41441,
+      "rawPackageBytes": 95102,
+      "packedPackageBytes": 72024,
+      "weightSha256": "b853abbfb3cd7cf4a6aa1215cbe2fa697ddbad516638ca17a018c2d3ca0d3672",
+      "source": "payank-t127-isolated-active/combined-final/hardS-teacher-ep0",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        806,
+        2702,
+        586
+      ]
+    },
+    "hardS-teacher-ep1": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 51994,
+      "rawPackageBytes": 95102,
+      "packedPackageBytes": 82577,
+      "weightSha256": "14651080f124ba0aa79aa9195592fa53be403eb5c6fceec590865782f2a9ecf1",
+      "source": "payank-t127-isolated-active/combined-final/hardS-teacher-ep1",
+      "symbols": 262144,
+      "frequency": [
+        27,
+        1160,
+        1845,
+        1064
+      ]
+    },
+    "hardS-teacher-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 51952,
+      "rawPackageBytes": 95103,
+      "packedPackageBytes": 82536,
+      "weightSha256": "2af89e0bd9434540f9744e9c94f207a04635f71b9be691fa8fe29bbd8cdbfe7c",
+      "source": "payank-t127-isolated-active/combined-final/hardS-teacher-ep2",
+      "symbols": 262144,
+      "frequency": [
+        25,
+        1166,
+        1841,
+        1064
+      ]
+    },
+    "hardS-teacher-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 52091,
+      "rawPackageBytes": 95102,
+      "packedPackageBytes": 82674,
+      "weightSha256": "06aa7be68da8f452521adcc86045c9bcbd5ffc9327921224e388e01c5bccd296",
+      "source": "payank-t127-isolated-active/combined-final/hardS-teacher-ep4",
+      "symbols": 262144,
+      "frequency": [
+        25,
+        1182,
+        1813,
+        1076
+      ]
+    },
+    "soft85-mix-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 41668,
+      "rawPackageBytes": 95102,
+      "packedPackageBytes": 72251,
+      "weightSha256": "962d83957a41d09bdd7f879481d77b5bbf9514babde50c86cabdce5ed056e748",
+      "source": "payank-t127-isolated-active/combined-final/soft85-mix-ep0",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        829,
+        2684,
+        581
+      ]
+    },
+    "soft85-mix-ep1": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 47996,
+      "rawPackageBytes": 95102,
+      "packedPackageBytes": 78579,
+      "weightSha256": "fca07e346749c4c1f6d9a2c04ff22f21f77675a3933badef95f1a126e1c09893",
+      "source": "payank-t127-isolated-active/combined-final/soft85-mix-ep1",
+      "symbols": 262144,
+      "frequency": [
+        8,
+        1062,
+        2215,
+        811
+      ]
+    },
+    "soft85-mix-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 48158,
+      "rawPackageBytes": 95101,
+      "packedPackageBytes": 78740,
+      "weightSha256": "75818eb5cd42afa1ad00d6c218b4f989f87922251a0f74ded6f3ac72ebdab504",
+      "source": "payank-t127-isolated-active/combined-final/soft85-mix-ep2",
+      "symbols": 262144,
+      "frequency": [
+        7,
+        1070,
+        2198,
+        821
+      ]
+    },
+    "soft85-mix-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 48380,
+      "rawPackageBytes": 95102,
+      "packedPackageBytes": 78963,
+      "weightSha256": "e1da32958b11dde953302bfd7e600b35460908be2fc821fb87d6068465f46a0f",
+      "source": "payank-t127-isolated-active/combined-final/soft85-mix-ep4",
+      "symbols": 262144,
+      "frequency": [
+        7,
+        1082,
+        2175,
+        832
+      ]
+    },
+    "soft85-teacher-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 41668,
+      "rawPackageBytes": 95102,
+      "packedPackageBytes": 72251,
+      "weightSha256": "962d83957a41d09bdd7f879481d77b5bbf9514babde50c86cabdce5ed056e748",
+      "source": "payank-t127-isolated-active/combined-final/soft85-teacher-ep0",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        829,
+        2684,
+        581
+      ]
+    },
+    "soft85-teacher-ep1": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 52113,
+      "rawPackageBytes": 95103,
+      "packedPackageBytes": 82697,
+      "weightSha256": "f8688133c3427e9af4a28dffc1d9b0f9d3259563f69752c417944848ef8420af",
+      "source": "payank-t127-isolated-active/combined-final/soft85-teacher-ep1",
+      "symbols": 262144,
+      "frequency": [
+        28,
+        1179,
+        1835,
+        1054
+      ]
+    },
+    "soft85-teacher-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 52074,
+      "rawPackageBytes": 95103,
+      "packedPackageBytes": 82658,
+      "weightSha256": "9c08e97356b043cf38e98fd6f4bfa1632cc1953077c0fa4f9b2ecd7472bae29d",
+      "source": "payank-t127-isolated-active/combined-final/soft85-teacher-ep2",
+      "symbols": 262144,
+      "frequency": [
+        27,
+        1186,
+        1827,
+        1056
+      ]
+    },
+    "soft85-teacher-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 52207,
+      "rawPackageBytes": 95102,
+      "packedPackageBytes": 82790,
+      "weightSha256": "52b1faa95136596fc6105dd44f28c3a57fb0abff7e02b84f998e931d47d5d4ca",
+      "source": "payank-t127-isolated-active/combined-final/soft85-teacher-ep4",
+      "symbols": 262144,
+      "frequency": [
+        26,
+        1202,
+        1799,
+        1069
+      ]
+    }
+  }
+}

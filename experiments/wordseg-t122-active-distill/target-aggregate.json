@@ -1,0 +1,42 @@
+{
+  "scope": "Fixed epoch-8 calibrated b18 own clean granularity teachers. Teacher-only + identical common 80/20 hard-label target mix. No held/official.",
+  "positions": 324916,
+  "arms": [
+    {
+      "bits": 18,
+      "variant": "hardS",
+      "teacherId": "hardS-ep8",
+      "teacherSha256": "f1f00dda0722016aab54a318260f69915053cb88fbaa4dd59ecc4e3d294eaa12",
+      "observedCoefficients": 262141,
+      "unobservedCoefficients": 3,
+      "levels": [
+        -127,
+        -33,
+        0,
+        34
+      ],
+      "scale": 0.014273243021946833,
+      "bias": -0.2938601613044739,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 65541
+    },
+    {
+      "bits": 18,
+      "variant": "soft85",
+      "teacherId": "soft85-ep8",
+      "teacherSha256": "213c1a6e88bc96337b83d9e473ef55bac87c46a19a61ee2d5c41183c5d9d8e45",
+      "observedCoefficients": 262141,
+      "unobservedCoefficients": 3,
+      "levels": [
+        -127,
+        -33,
+        0,
+        34
+      ],
+      "scale": 0.013968435005033544,
+      "bias": -0.3235588312149048,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 65541
+    }
+  ]
+}

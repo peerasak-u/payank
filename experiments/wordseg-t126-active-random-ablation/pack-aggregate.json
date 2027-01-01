@@ -1,0 +1,69 @@
+{
+  "scope": "Exact lossless static four-symbol rANS, disk package only, decode once; after load the original 2-bit array and runtime are unchanged. No lexical dictionary or training.",
+  "models": {
+    "active-mix-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 41879,
+      "rawPackageBytes": 95101,
+      "packedPackageBytes": 72461,
+      "weightSha256": "cec469ad1e942b4cc9a3a09677d2f54d55f79ad124960b10ace270a36c49ecfe",
+      "source": "payank-t126-active-random-ablation/final/active-mix-ep0",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        816,
+        2675,
+        603
+      ],
+      "roundtripSha256Verified": true
+    },
+    "active-teacher-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 41879,
+      "rawPackageBytes": 95101,
+      "packedPackageBytes": 72461,
+      "weightSha256": "cec469ad1e942b4cc9a3a09677d2f54d55f79ad124960b10ace270a36c49ecfe",
+      "source": "payank-t126-active-random-ablation/final/active-teacher-ep0",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        816,
+        2675,
+        603
+      ],
+      "roundtripSha256Verified": true
+    },
+    "random-mix-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 42207,
+      "rawPackageBytes": 95099,
+      "packedPackageBytes": 72787,
+      "weightSha256": "c842ff4ccf55c0a4fc3989eac03af05b3f66385c326defbdf3d117c307626286",
+      "source": "payank-t126-active-random-ablation/final/random-mix-ep0",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        809,
+        2656,
+        629
+      ],
+      "roundtripSha256Verified": true
+    },
+    "random-teacher-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 42207,
+      "rawPackageBytes": 95102,
+      "packedPackageBytes": 72790,
+      "weightSha256": "c842ff4ccf55c0a4fc3989eac03af05b3f66385c326defbdf3d117c307626286",
+      "source": "payank-t126-active-random-ablation/final/random-teacher-ep0",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        809,
+        2656,
+        629
+      ],
+      "roundtripSha256Verified": true
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "scope": "Conservative source formatting trim: only leading space/tab, whole-line // comments; preserve line breaks (ASI) and skip possible multiline templates/escaped newlines. No grammar/parameter changes, weights remain lossless.",
+  "models": {
+    "active-mix-ep0": {
+      "rawPackageBytes": 72461,
+      "trimmedPackageBytes": 69162,
+      "savedBytes": 3299,
+      "source": "payank-t126-active-random-ablation/packed/active-mix-ep0",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ],
+      "exactFitRawParity": 785
+    },
+    "active-teacher-ep0": {
+      "rawPackageBytes": 72461,
+      "trimmedPackageBytes": 69162,
+      "savedBytes": 3299,
+      "source": "payank-t126-active-random-ablation/packed/active-teacher-ep0",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ],
+      "exactFitRawParity": 785
+    },
+    "random-mix-ep0": {
+      "rawPackageBytes": 72787,
+      "trimmedPackageBytes": 69488,
+      "savedBytes": 3299,
+      "source": "payank-t126-active-random-ablation/packed/random-mix-ep0",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ],
+      "exactFitRawParity": 785
+    },
+    "random-teacher-ep0": {
+      "rawPackageBytes": 72790,
+      "trimmedPackageBytes": 69491,
+      "savedBytes": 3299,
+      "source": "payank-t126-active-random-ablation/packed/random-teacher-ep0",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ],
+      "exactFitRawParity": 785
+    }
+  }
+}

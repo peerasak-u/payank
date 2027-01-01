@@ -1,0 +1,52 @@
+{
+  "scope": "T141 fixed T136 adaptive-rate genuine QAT protocol, v13 dropPairs31, exact 2bit and zero idx2. Two predeclared T138 codebook shapes [-64,-16,0,32], [-64,16,0,48] x two T136 target caps, all eight epochs only; latent bounds actual min/max; compare archived T136 base-codebook rate arms at matched epochs and T138 no-rate arms. No held/official.",
+  "matrixSHA256": "c154a90d9afd7fe293b4bb008b320442f6a437ee16cf17fcb204d0cfad90e8e5",
+  "positions": 324916,
+  "features": 31,
+  "bits": 18,
+  "levels": {
+    "neg64": [
+      -64,
+      -16,
+      0,
+      32
+    ],
+    "posTwo": [
+      -64,
+      16,
+      0,
+      48
+    ]
+  },
+  "seed": 6101,
+  "scale": 0.01432486979788792,
+  "caps": [
+    60219,
+    67725
+  ],
+  "fixedPackageBytes": 27036,
+  "ransHeaderBytes": 21,
+  "safetyBytes": 24,
+  "controllerInterval": 16384,
+  "controller": "At interval and every epoch end, relative rate costs=max(0.25,log2((countZero+1)/(countCode+1))); zero cost=0. Minimize squared latent distance+lambda*rateCost; test lambda=0, else double upper and bisect for 16 iterations to satisfy rounded 12-bit static rANS cross-entropy estimate <= cap-24. Reproject entire table. Between interventions STE and current codes update every position. No fit feedback to rate controller.",
+  "baselineEpochs": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "extensionEpochs": [],
+  "thresholdGrid": [
+    -0.6,
+    -0.3,
+    0,
+    0.3,
+    0.6
+  ],
+  "control": {
+    "id": "T131-zeroBase-ep2",
+    "fit": 0.9012259830621564,
+    "trimmedBytes": 60219
+  },
+  "selection": "Within each actual size cap, best fit of all checkpoints 1,2,4,8 across four arms; separately report best per arm. No extensions planned. Exact package bytes determine eligibility; compare archived matched T136 and T138 arms."
+}

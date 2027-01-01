@@ -1,0 +1,84 @@
+{
+  "scope": "Strict nested annotation gate; evaluation requires three identical high labels, training masks all A/B/C disagreements without majority override; non-Thai disputed positions counted separately (only legal Thai positions trained); subjective uncertainty quarantined. AI agreement is not human gold; report acceptance to avoid obscuring evaluation selection bias.",
+  "stats": {
+    "bothLegal": 360,
+    "bothExact": 226,
+    "uncertainAB": 65,
+    "reject:evaluation not unanimous": 148,
+    "reject:review uncertainty": 67
+  },
+  "byPartition": {
+    "fit": {
+      "rows": 71,
+      "long80plus": 13,
+      "partial": 0
+    },
+    "held": {
+      "rows": 74,
+      "long80plus": 12,
+      "partial": 0
+    }
+  },
+  "acceptance": {
+    "fit:everyday:short": {
+      "total": 58,
+      "accepted": 34
+    },
+    "held:news:long": {
+      "total": 55,
+      "accepted": 11
+    },
+    "held:mixed:short": {
+      "total": 50,
+      "accepted": 25
+    },
+    "fit:mixed:short": {
+      "total": 57,
+      "accepted": 22
+    },
+    "fit:news:long": {
+      "total": 55,
+      "accepted": 11
+    },
+    "held:everyday:short": {
+      "total": 56,
+      "accepted": 37
+    },
+    "held:news:short": {
+      "total": 5,
+      "accepted": 0
+    },
+    "held:mixed:long": {
+      "total": 10,
+      "accepted": 0
+    },
+    "held:everyday:long": {
+      "total": 4,
+      "accepted": 1
+    },
+    "fit:news:short": {
+      "total": 5,
+      "accepted": 2
+    },
+    "fit:mixed:long": {
+      "total": 3,
+      "accepted": 1
+    },
+    "fit:everyday:long": {
+      "total": 2,
+      "accepted": 1
+    }
+  },
+  "nonThaiDisputes": 0,
+  "accepted": 145,
+  "quarantined": 215,
+  "third": 360,
+  "partialDiagnostic": {
+    "rows": 148,
+    "fit": 76,
+    "held": 72,
+    "long80plus": 71,
+    "scope": "Separate stable-position boundary diagnostic only; never train or whole-sentence Word F1."
+  },
+  "sha256": "9aa71f361394a9d2d68771e7ffa605a354c305c74bd8e0752ad883d530503bde"
+}

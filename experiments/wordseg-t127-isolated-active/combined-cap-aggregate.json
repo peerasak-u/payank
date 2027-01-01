@@ -1,0 +1,241 @@
+{
+  "scope": "T122 already frozen fit-optimal thresholds unchanged; lossless rANS and same source trim all candidates, then filter exact full package byte cap, no new fit or evaluation.",
+  "cap": 69034,
+  "arms": [
+    {
+      "id": "hardS-mix-ep0",
+      "objective": 0.8953526789560506,
+      "old": 0.881763569933556,
+      "fresh": 0.9089417879785452,
+      "T109": 0.86945625861755,
+      "threshold": 0,
+      "rawBytes": 95099,
+      "packedBytes": 68722,
+      "underCap": true
+    },
+    {
+      "id": "hardS-mix-ep1",
+      "objective": 0.8949096103009575,
+      "old": 0.8807832984659527,
+      "fresh": 0.9090359221359624,
+      "T109": 0.8683187922719624,
+      "threshold": 0,
+      "rawBytes": 95098,
+      "packedBytes": 75145,
+      "underCap": false
+    },
+    {
+      "id": "hardS-mix-ep2",
+      "objective": 0.8943531571422845,
+      "old": 0.8799185741756681,
+      "fresh": 0.9087877401089007,
+      "T109": 0.8688594795565029,
+      "threshold": -0.3,
+      "rawBytes": 95098,
+      "packedBytes": 75273,
+      "underCap": false
+    },
+    {
+      "id": "hardS-mix-ep4",
+      "objective": 0.8967609789217462,
+      "old": 0.8818160245726573,
+      "fresh": 0.9117059332708352,
+      "T109": 0.8733072842227128,
+      "threshold": -0.3,
+      "rawBytes": 95102,
+      "packedBytes": 75475,
+      "underCap": false
+    },
+    {
+      "id": "hardS-teacher-ep0",
+      "objective": 0.8950462777633409,
+      "old": 0.8824251075931746,
+      "fresh": 0.9076674479335072,
+      "T109": 0.8699104762755625,
+      "threshold": -0.3,
+      "rawBytes": 95102,
+      "packedBytes": 68725,
+      "underCap": true
+    },
+    {
+      "id": "hardS-teacher-ep1",
+      "objective": 0.8867527465510201,
+      "old": 0.8769809286874755,
+      "fresh": 0.8965245644145647,
+      "T109": 0.8559790670010083,
+      "threshold": 0.3,
+      "rawBytes": 95100,
+      "packedBytes": 79278,
+      "underCap": false
+    },
+    {
+      "id": "hardS-teacher-ep2",
+      "objective": 0.8895083357981821,
+      "old": 0.8731059608720289,
+      "fresh": 0.9059107107243354,
+      "T109": 0.8644029097824171,
+      "threshold": -0.6,
+      "rawBytes": 95100,
+      "packedBytes": 79237,
+      "underCap": false
+    },
+    {
+      "id": "hardS-teacher-ep4",
+      "objective": 0.8876826225146386,
+      "old": 0.8689680869688163,
+      "fresh": 0.9063971580604608,
+      "T109": 0.8727692045165399,
+      "threshold": -0.6,
+      "rawBytes": 95099,
+      "packedBytes": 79375,
+      "underCap": false
+    },
+    {
+      "id": "soft85-mix-ep0",
+      "objective": 0.8968239476080346,
+      "old": 0.8812808991677455,
+      "fresh": 0.9123669960483238,
+      "T109": 0.8545879457480965,
+      "threshold": -0.6,
+      "rawBytes": 95099,
+      "packedBytes": 68952,
+      "underCap": true
+    },
+    {
+      "id": "soft85-mix-ep1",
+      "objective": 0.8985985572907592,
+      "old": 0.8850658568201093,
+      "fresh": 0.9121312577614091,
+      "T109": 0.8675934361450253,
+      "threshold": -0.6,
+      "rawBytes": 95099,
+      "packedBytes": 75280,
+      "underCap": false
+    },
+    {
+      "id": "soft85-mix-ep2",
+      "objective": 0.9041123235226618,
+      "old": 0.89600520814633,
+      "fresh": 0.9122194388989935,
+      "T109": 0.8841643300084275,
+      "threshold": -0.3,
+      "rawBytes": 95101,
+      "packedBytes": 75441,
+      "underCap": false
+    },
+    {
+      "id": "soft85-mix-ep4",
+      "objective": 0.9016402878689866,
+      "old": 0.8901288656138833,
+      "fresh": 0.9131517101240899,
+      "T109": 0.8801064376469561,
+      "threshold": -0.3,
+      "rawBytes": 95099,
+      "packedBytes": 75664,
+      "underCap": false
+    },
+    {
+      "id": "soft85-teacher-ep0",
+      "objective": 0.8946043378014421,
+      "old": 0.8818644194808762,
+      "fresh": 0.907344256122008,
+      "T109": 0.871164834044313,
+      "threshold": -0.3,
+      "rawBytes": 95102,
+      "packedBytes": 68952,
+      "underCap": true
+    },
+    {
+      "id": "soft85-teacher-ep1",
+      "objective": 0.8892671209255414,
+      "old": 0.8734812443570621,
+      "fresh": 0.9050529974940207,
+      "T109": 0.8590322862236572,
+      "threshold": -0.6,
+      "rawBytes": 95100,
+      "packedBytes": 79398,
+      "underCap": false
+    },
+    {
+      "id": "soft85-teacher-ep2",
+      "objective": 0.8898263158305653,
+      "old": 0.8744122937953064,
+      "fresh": 0.905240337865824,
+      "T109": 0.8518374646797378,
+      "threshold": -0.6,
+      "rawBytes": 95100,
+      "packedBytes": 79359,
+      "underCap": false
+    },
+    {
+      "id": "soft85-teacher-ep4",
+      "objective": 0.887854137361662,
+      "old": 0.871220804756496,
+      "fresh": 0.904487469966828,
+      "T109": 0.8608285172062091,
+      "threshold": -0.6,
+      "rawBytes": 95099,
+      "packedBytes": 79491,
+      "underCap": false
+    }
+  ],
+  "bestCap": {
+    "id": "soft85-mix-ep0",
+    "objective": 0.8968239476080346,
+    "old": 0.8812808991677455,
+    "fresh": 0.9123669960483238,
+    "T109": 0.8545879457480965,
+    "threshold": -0.6,
+    "rawBytes": 95099,
+    "packedBytes": 68952,
+    "underCap": true
+  },
+  "capByPolicy": {
+    "hardS": {
+      "id": "hardS-mix-ep0",
+      "objective": 0.8953526789560506,
+      "old": 0.881763569933556,
+      "fresh": 0.9089417879785452,
+      "T109": 0.86945625861755,
+      "threshold": 0,
+      "rawBytes": 95099,
+      "packedBytes": 68722,
+      "underCap": true
+    },
+    "soft85": {
+      "id": "soft85-mix-ep0",
+      "objective": 0.8968239476080346,
+      "old": 0.8812808991677455,
+      "fresh": 0.9123669960483238,
+      "T109": 0.8545879457480965,
+      "threshold": -0.6,
+      "rawBytes": 95099,
+      "packedBytes": 68952,
+      "underCap": true
+    }
+  },
+  "bestByPolicy": {
+    "hardS": {
+      "id": "hardS-mix-ep4",
+      "objective": 0.8967609789217462,
+      "old": 0.8818160245726573,
+      "fresh": 0.9117059332708352,
+      "T109": 0.8733072842227128,
+      "threshold": -0.3,
+      "rawBytes": 95102,
+      "packedBytes": 75475,
+      "underCap": false
+    },
+    "soft85": {
+      "id": "soft85-mix-ep2",
+      "objective": 0.9041123235226618,
+      "old": 0.89600520814633,
+      "fresh": 0.9122194388989935,
+      "T109": 0.8841643300084275,
+      "threshold": -0.3,
+      "rawBytes": 95101,
+      "packedBytes": 75441,
+      "underCap": false
+    }
+  }
+}

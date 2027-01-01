@@ -1,0 +1,628 @@
+{
+  "scope": "Independent original T109 name family held: 67 unanimous triple high strict rows, 37 extra stable-boundary partial high rows. Partial has NO whole-word F1; selection bias acknowledged. OOV exact spans relative to full v12 train. Not official or selection.",
+  "arms": {
+    "T57": {
+      "unanimousHeld": {
+        "overall": {
+          "rows": 67,
+          "tp": 515,
+          "pred": 643,
+          "gold": 605,
+          "oovCorrect": 21,
+          "oovTotal": 57,
+          "wordF1": 0.8253205128205128
+        },
+        "bySource": {
+          "foreign": {
+            "rows": 15,
+            "tp": 93,
+            "pred": 123,
+            "gold": 111,
+            "oovCorrect": 6,
+            "oovTotal": 15,
+            "wordF1": 0.7948717948717948
+          },
+          "person": {
+            "rows": 13,
+            "tp": 71,
+            "pred": 86,
+            "gold": 79,
+            "oovCorrect": 10,
+            "oovTotal": 17,
+            "wordF1": 0.8606060606060606
+          },
+          "homograph": {
+            "rows": 10,
+            "tp": 77,
+            "pred": 96,
+            "gold": 89,
+            "oovCorrect": 2,
+            "oovTotal": 7,
+            "wordF1": 0.8324324324324325
+          },
+          "org": {
+            "rows": 10,
+            "tp": 84,
+            "pred": 108,
+            "gold": 104,
+            "oovCorrect": 1,
+            "oovTotal": 7,
+            "wordF1": 0.7924528301886793
+          },
+          "logistics": {
+            "rows": 12,
+            "tp": 138,
+            "pred": 160,
+            "gold": 158,
+            "oovCorrect": 2,
+            "oovTotal": 7,
+            "wordF1": 0.8679245283018868
+          },
+          "places": {
+            "rows": 7,
+            "tp": 52,
+            "pred": 70,
+            "gold": 64,
+            "oovCorrect": 0,
+            "oovTotal": 4,
+            "wordF1": 0.7761194029850746
+          }
+        }
+      },
+      "partialHeld": {
+        "rows": 37,
+        "long80plus": 0,
+        "positions": 1050,
+        "excluded": 29,
+        "tp": 271,
+        "pred": 300,
+        "gold": 282,
+        "boundaryF1": 0.9312714776632303
+      },
+      "strictAndPartialStable": {
+        "rows": 104,
+        "long80plus": 0,
+        "positions": 2690,
+        "excluded": 29,
+        "tp": 748,
+        "pred": 835,
+        "gold": 780,
+        "boundaryF1": 0.9263157894736842
+      }
+    },
+    "T74-95K": {
+      "unanimousHeld": {
+        "overall": {
+          "rows": 67,
+          "tp": 524,
+          "pred": 621,
+          "gold": 605,
+          "oovCorrect": 30,
+          "oovTotal": 57,
+          "wordF1": 0.8548123980424144
+        },
+        "bySource": {
+          "foreign": {
+            "rows": 15,
+            "tp": 96,
+            "pred": 108,
+            "gold": 111,
+            "oovCorrect": 11,
+            "oovTotal": 15,
+            "wordF1": 0.8767123287671232
+          },
+          "person": {
+            "rows": 13,
+            "tp": 67,
+            "pred": 82,
+            "gold": 79,
+            "oovCorrect": 10,
+            "oovTotal": 17,
+            "wordF1": 0.8322981366459627
+          },
+          "homograph": {
+            "rows": 10,
+            "tp": 80,
+            "pred": 100,
+            "gold": 89,
+            "oovCorrect": 1,
+            "oovTotal": 7,
+            "wordF1": 0.8465608465608465
+          },
+          "org": {
+            "rows": 10,
+            "tp": 88,
+            "pred": 108,
+            "gold": 104,
+            "oovCorrect": 3,
+            "oovTotal": 7,
+            "wordF1": 0.8301886792452831
+          },
+          "logistics": {
+            "rows": 12,
+            "tp": 135,
+            "pred": 158,
+            "gold": 158,
+            "oovCorrect": 3,
+            "oovTotal": 7,
+            "wordF1": 0.8544303797468354
+          },
+          "places": {
+            "rows": 7,
+            "tp": 58,
+            "pred": 65,
+            "gold": 64,
+            "oovCorrect": 2,
+            "oovTotal": 4,
+            "wordF1": 0.8992248062015504
+          }
+        }
+      },
+      "partialHeld": {
+        "rows": 37,
+        "long80plus": 0,
+        "positions": 1050,
+        "excluded": 29,
+        "tp": 273,
+        "pred": 293,
+        "gold": 282,
+        "boundaryF1": 0.9495652173913044
+      },
+      "strictAndPartialStable": {
+        "rows": 104,
+        "long80plus": 0,
+        "positions": 2690,
+        "excluded": 29,
+        "tp": 745,
+        "pred": 806,
+        "gold": 780,
+        "boundaryF1": 0.9394703656998739
+      }
+    },
+    "T91-95K": {
+      "unanimousHeld": {
+        "overall": {
+          "rows": 67,
+          "tp": 504,
+          "pred": 592,
+          "gold": 605,
+          "oovCorrect": 33,
+          "oovTotal": 57,
+          "wordF1": 0.8421052631578947
+        },
+        "bySource": {
+          "foreign": {
+            "rows": 15,
+            "tp": 94,
+            "pred": 104,
+            "gold": 111,
+            "oovCorrect": 10,
+            "oovTotal": 15,
+            "wordF1": 0.8744186046511628
+          },
+          "person": {
+            "rows": 13,
+            "tp": 64,
+            "pred": 78,
+            "gold": 79,
+            "oovCorrect": 11,
+            "oovTotal": 17,
+            "wordF1": 0.8152866242038217
+          },
+          "homograph": {
+            "rows": 10,
+            "tp": 82,
+            "pred": 94,
+            "gold": 89,
+            "oovCorrect": 3,
+            "oovTotal": 7,
+            "wordF1": 0.8961748633879781
+          },
+          "org": {
+            "rows": 10,
+            "tp": 82,
+            "pred": 99,
+            "gold": 104,
+            "oovCorrect": 3,
+            "oovTotal": 7,
+            "wordF1": 0.8078817733990148
+          },
+          "logistics": {
+            "rows": 12,
+            "tp": 130,
+            "pred": 153,
+            "gold": 158,
+            "oovCorrect": 4,
+            "oovTotal": 7,
+            "wordF1": 0.8360128617363344
+          },
+          "places": {
+            "rows": 7,
+            "tp": 52,
+            "pred": 64,
+            "gold": 64,
+            "oovCorrect": 2,
+            "oovTotal": 4,
+            "wordF1": 0.8125
+          }
+        }
+      },
+      "partialHeld": {
+        "rows": 37,
+        "long80plus": 0,
+        "positions": 1050,
+        "excluded": 29,
+        "tp": 256,
+        "pred": 270,
+        "gold": 282,
+        "boundaryF1": 0.927536231884058
+      },
+      "strictAndPartialStable": {
+        "rows": 104,
+        "long80plus": 0,
+        "positions": 2690,
+        "excluded": 29,
+        "tp": 710,
+        "pred": 754,
+        "gold": 780,
+        "boundaryF1": 0.9256844850065189
+      }
+    },
+    "T91-291K": {
+      "unanimousHeld": {
+        "overall": {
+          "rows": 67,
+          "tp": 534,
+          "pred": 628,
+          "gold": 605,
+          "oovCorrect": 28,
+          "oovTotal": 57,
+          "wordF1": 0.8661800486618005
+        },
+        "bySource": {
+          "foreign": {
+            "rows": 15,
+            "tp": 101,
+            "pred": 109,
+            "gold": 111,
+            "oovCorrect": 12,
+            "oovTotal": 15,
+            "wordF1": 0.9181818181818182
+          },
+          "person": {
+            "rows": 13,
+            "tp": 63,
+            "pred": 83,
+            "gold": 79,
+            "oovCorrect": 8,
+            "oovTotal": 17,
+            "wordF1": 0.7777777777777778
+          },
+          "homograph": {
+            "rows": 10,
+            "tp": 79,
+            "pred": 97,
+            "gold": 89,
+            "oovCorrect": 2,
+            "oovTotal": 7,
+            "wordF1": 0.8494623655913979
+          },
+          "org": {
+            "rows": 10,
+            "tp": 97,
+            "pred": 109,
+            "gold": 104,
+            "oovCorrect": 2,
+            "oovTotal": 7,
+            "wordF1": 0.9107981220657277
+          },
+          "logistics": {
+            "rows": 12,
+            "tp": 139,
+            "pred": 162,
+            "gold": 158,
+            "oovCorrect": 3,
+            "oovTotal": 7,
+            "wordF1": 0.86875
+          },
+          "places": {
+            "rows": 7,
+            "tp": 55,
+            "pred": 68,
+            "gold": 64,
+            "oovCorrect": 1,
+            "oovTotal": 4,
+            "wordF1": 0.8333333333333334
+          }
+        }
+      },
+      "partialHeld": {
+        "rows": 37,
+        "long80plus": 0,
+        "positions": 1050,
+        "excluded": 29,
+        "tp": 272,
+        "pred": 291,
+        "gold": 282,
+        "boundaryF1": 0.9493891797556719
+      },
+      "strictAndPartialStable": {
+        "rows": 104,
+        "long80plus": 0,
+        "positions": 2690,
+        "excluded": 29,
+        "tp": 751,
+        "pred": 811,
+        "gold": 780,
+        "boundaryF1": 0.9440603394091767
+      }
+    },
+    "T117": {
+      "unanimousHeld": {
+        "overall": {
+          "rows": 67,
+          "tp": 526,
+          "pred": 626,
+          "gold": 605,
+          "oovCorrect": 24,
+          "oovTotal": 57,
+          "wordF1": 0.8545897644191714
+        },
+        "bySource": {
+          "foreign": {
+            "rows": 15,
+            "tp": 98,
+            "pred": 108,
+            "gold": 111,
+            "oovCorrect": 11,
+            "oovTotal": 15,
+            "wordF1": 0.8949771689497716
+          },
+          "person": {
+            "rows": 13,
+            "tp": 64,
+            "pred": 84,
+            "gold": 79,
+            "oovCorrect": 6,
+            "oovTotal": 17,
+            "wordF1": 0.7852760736196319
+          },
+          "homograph": {
+            "rows": 10,
+            "tp": 77,
+            "pred": 98,
+            "gold": 89,
+            "oovCorrect": 0,
+            "oovTotal": 7,
+            "wordF1": 0.8235294117647058
+          },
+          "org": {
+            "rows": 10,
+            "tp": 92,
+            "pred": 109,
+            "gold": 104,
+            "oovCorrect": 2,
+            "oovTotal": 7,
+            "wordF1": 0.863849765258216
+          },
+          "logistics": {
+            "rows": 12,
+            "tp": 136,
+            "pred": 161,
+            "gold": 158,
+            "oovCorrect": 3,
+            "oovTotal": 7,
+            "wordF1": 0.8526645768025078
+          },
+          "places": {
+            "rows": 7,
+            "tp": 59,
+            "pred": 66,
+            "gold": 64,
+            "oovCorrect": 2,
+            "oovTotal": 4,
+            "wordF1": 0.9076923076923077
+          }
+        }
+      },
+      "partialHeld": {
+        "rows": 37,
+        "long80plus": 0,
+        "positions": 1050,
+        "excluded": 29,
+        "tp": 273,
+        "pred": 295,
+        "gold": 282,
+        "boundaryF1": 0.9462738301559792
+      },
+      "strictAndPartialStable": {
+        "rows": 104,
+        "long80plus": 0,
+        "positions": 2690,
+        "excluded": 29,
+        "tp": 749,
+        "pred": 813,
+        "gold": 780,
+        "boundaryF1": 0.9403640929064658
+      }
+    },
+    "T120-hardS": {
+      "unanimousHeld": {
+        "overall": {
+          "rows": 67,
+          "tp": 539,
+          "pred": 622,
+          "gold": 605,
+          "oovCorrect": 29,
+          "oovTotal": 57,
+          "wordF1": 0.8785656071719642
+        },
+        "bySource": {
+          "foreign": {
+            "rows": 15,
+            "tp": 101,
+            "pred": 108,
+            "gold": 111,
+            "oovCorrect": 11,
+            "oovTotal": 15,
+            "wordF1": 0.9223744292237442
+          },
+          "person": {
+            "rows": 13,
+            "tp": 68,
+            "pred": 83,
+            "gold": 79,
+            "oovCorrect": 9,
+            "oovTotal": 17,
+            "wordF1": 0.8395061728395061
+          },
+          "homograph": {
+            "rows": 10,
+            "tp": 80,
+            "pred": 98,
+            "gold": 89,
+            "oovCorrect": 1,
+            "oovTotal": 7,
+            "wordF1": 0.8556149732620321
+          },
+          "org": {
+            "rows": 10,
+            "tp": 95,
+            "pred": 109,
+            "gold": 104,
+            "oovCorrect": 2,
+            "oovTotal": 7,
+            "wordF1": 0.892018779342723
+          },
+          "logistics": {
+            "rows": 12,
+            "tp": 136,
+            "pred": 158,
+            "gold": 158,
+            "oovCorrect": 4,
+            "oovTotal": 7,
+            "wordF1": 0.8607594936708861
+          },
+          "places": {
+            "rows": 7,
+            "tp": 59,
+            "pred": 66,
+            "gold": 64,
+            "oovCorrect": 2,
+            "oovTotal": 4,
+            "wordF1": 0.9076923076923077
+          }
+        }
+      },
+      "partialHeld": {
+        "rows": 37,
+        "long80plus": 0,
+        "positions": 1050,
+        "excluded": 29,
+        "tp": 269,
+        "pred": 294,
+        "gold": 282,
+        "boundaryF1": 0.9340277777777778
+      },
+      "strictAndPartialStable": {
+        "rows": 104,
+        "long80plus": 0,
+        "positions": 2690,
+        "excluded": 29,
+        "tp": 747,
+        "pred": 808,
+        "gold": 780,
+        "boundaryF1": 0.9408060453400504
+      }
+    },
+    "T120-soft85": {
+      "unanimousHeld": {
+        "overall": {
+          "rows": 67,
+          "tp": 531,
+          "pred": 612,
+          "gold": 605,
+          "oovCorrect": 26,
+          "oovTotal": 57,
+          "wordF1": 0.8726376335250616
+        },
+        "bySource": {
+          "foreign": {
+            "rows": 15,
+            "tp": 102,
+            "pred": 108,
+            "gold": 111,
+            "oovCorrect": 10,
+            "oovTotal": 15,
+            "wordF1": 0.9315068493150684
+          },
+          "person": {
+            "rows": 13,
+            "tp": 66,
+            "pred": 80,
+            "gold": 79,
+            "oovCorrect": 10,
+            "oovTotal": 17,
+            "wordF1": 0.8301886792452831
+          },
+          "homograph": {
+            "rows": 10,
+            "tp": 81,
+            "pred": 95,
+            "gold": 89,
+            "oovCorrect": 0,
+            "oovTotal": 7,
+            "wordF1": 0.8804347826086957
+          },
+          "org": {
+            "rows": 10,
+            "tp": 93,
+            "pred": 109,
+            "gold": 104,
+            "oovCorrect": 2,
+            "oovTotal": 7,
+            "wordF1": 0.8732394366197183
+          },
+          "logistics": {
+            "rows": 12,
+            "tp": 134,
+            "pred": 155,
+            "gold": 158,
+            "oovCorrect": 2,
+            "oovTotal": 7,
+            "wordF1": 0.8562300319488818
+          },
+          "places": {
+            "rows": 7,
+            "tp": 55,
+            "pred": 65,
+            "gold": 64,
+            "oovCorrect": 2,
+            "oovTotal": 4,
+            "wordF1": 0.8527131782945736
+          }
+        }
+      },
+      "partialHeld": {
+        "rows": 37,
+        "long80plus": 0,
+        "positions": 1050,
+        "excluded": 29,
+        "tp": 269,
+        "pred": 294,
+        "gold": 282,
+        "boundaryF1": 0.9340277777777778
+      },
+      "strictAndPartialStable": {
+        "rows": 104,
+        "long80plus": 0,
+        "positions": 2690,
+        "excluded": 29,
+        "tp": 742,
+        "pred": 798,
+        "gold": 780,
+        "boundaryF1": 0.9404309252217997
+      }
+    }
+  }
+}

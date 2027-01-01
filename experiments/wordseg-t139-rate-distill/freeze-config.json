@@ -1,0 +1,49 @@
+{
+  "scope": "T139 identical T136 adaptive rate controller except T135 frozen own-clean v13 soft train targets. Same cap arms, epochs, seed, matrix and features. Fit only; no held/official.",
+  "matrixSHA256": "c154a90d9afd7fe293b4bb008b320442f6a437ee16cf17fcb204d0cfad90e8e5",
+  "positions": 324916,
+  "features": 31,
+  "bits": 18,
+  "levels": [
+    -127,
+    -32,
+    0,
+    33
+  ],
+  "seed": 6101,
+  "scale": 0.01432486979788792,
+  "caps": [
+    60219,
+    67725
+  ],
+  "fixedPackageBytes": 27036,
+  "ransHeaderBytes": 21,
+  "safetyBytes": 24,
+  "controllerInterval": 16384,
+  "controller": "At interval and every epoch end, relative rate costs=max(0.25,log2((countZero+1)/(countCode+1))); zero cost=0. Minimize squared latent distance+lambda*rateCost; test lambda=0, else double upper and bisect for 16 iterations to satisfy rounded 12-bit static rANS cross-entropy estimate <= cap-24. Reproject entire table. Between interventions STE and current codes update every position. No fit feedback to rate controller.",
+  "baselineEpochs": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "extensionEpochs": [
+    12,
+    16
+  ],
+  "thresholdGrid": [
+    -0.6,
+    -0.3,
+    0,
+    0.3,
+    0.6
+  ],
+  "control": {
+    "id": "T131-zeroBase-ep2",
+    "fit": 0.9012259830621564,
+    "trimmedBytes": 60219
+  },
+  "selection": "Within each cap, best fit of all baseline checkpoints and separate best among extension checkpoints; report any cross-cap candidates. Actual packaged bytes\u2014not entropy estimate\u2014determine eligibility.",
+  "targetSHA256": "0622549f9cc5ff98218a79393c6f74b36eb9a7239154e579b805864a20990a44",
+  "target": "0.75 hard S + 0.25 sigmoid(T135 frozen own-clean float teacher train logit /2)"
+}

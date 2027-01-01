@@ -1,0 +1,277 @@
+{
+  "scope": "Conservative source formatting trim: only leading space/tab, whole-line // comments; preserve line breaks (ASI) and skip possible multiline templates/escaped newlines. No grammar/parameter changes, weights remain lossless.",
+  "models": {
+    "neg64rate60-ep1": {
+      "rawPackageBytes": 63491,
+      "trimmedPackageBytes": 60192,
+      "savedBytes": 3299,
+      "source": "payank-t141-qat-codebook-rate/packed/neg64rate60-ep1",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "neg64rate60-ep2": {
+      "rawPackageBytes": 63492,
+      "trimmedPackageBytes": 60193,
+      "savedBytes": 3299,
+      "source": "payank-t141-qat-codebook-rate/packed/neg64rate60-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "neg64rate60-ep4": {
+      "rawPackageBytes": 63493,
+      "trimmedPackageBytes": 60194,
+      "savedBytes": 3299,
+      "source": "payank-t141-qat-codebook-rate/packed/neg64rate60-ep4",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "neg64rate60-ep8": {
+      "rawPackageBytes": 63493,
+      "trimmedPackageBytes": 60194,
+      "savedBytes": 3299,
+      "source": "payank-t141-qat-codebook-rate/packed/neg64rate60-ep8",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "neg64rate67-ep1": {
+      "rawPackageBytes": 69246,
+      "trimmedPackageBytes": 65947,
+      "savedBytes": 3299,
+      "source": "payank-t141-qat-codebook-rate/packed/neg64rate67-ep1",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "neg64rate67-ep2": {
+      "rawPackageBytes": 70999,
+      "trimmedPackageBytes": 67700,
+      "savedBytes": 3299,
+      "source": "payank-t141-qat-codebook-rate/packed/neg64rate67-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "neg64rate67-ep4": {
+      "rawPackageBytes": 70999,
+      "trimmedPackageBytes": 67700,
+      "savedBytes": 3299,
+      "source": "payank-t141-qat-codebook-rate/packed/neg64rate67-ep4",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "neg64rate67-ep8": {
+      "rawPackageBytes": 70997,
+      "trimmedPackageBytes": 67698,
+      "savedBytes": 3299,
+      "source": "payank-t141-qat-codebook-rate/packed/neg64rate67-ep8",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "posTworate60-ep1": {
+      "rawPackageBytes": 58058,
+      "trimmedPackageBytes": 54759,
+      "savedBytes": 3299,
+      "source": "payank-t141-qat-codebook-rate/packed/posTworate60-ep1",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "posTworate60-ep2": {
+      "rawPackageBytes": 63492,
+      "trimmedPackageBytes": 60193,
+      "savedBytes": 3299,
+      "source": "payank-t141-qat-codebook-rate/packed/posTworate60-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "posTworate60-ep4": {
+      "rawPackageBytes": 63492,
+      "trimmedPackageBytes": 60193,
+      "savedBytes": 3299,
+      "source": "payank-t141-qat-codebook-rate/packed/posTworate60-ep4",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "posTworate60-ep8": {
+      "rawPackageBytes": 63492,
+      "trimmedPackageBytes": 60193,
+      "savedBytes": 3299,
+      "source": "payank-t141-qat-codebook-rate/packed/posTworate60-ep8",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "posTworate67-ep1": {
+      "rawPackageBytes": 58058,
+      "trimmedPackageBytes": 54759,
+      "savedBytes": 3299,
+      "source": "payank-t141-qat-codebook-rate/packed/posTworate67-ep1",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "posTworate67-ep2": {
+      "rawPackageBytes": 64723,
+      "trimmedPackageBytes": 61424,
+      "savedBytes": 3299,
+      "source": "payank-t141-qat-codebook-rate/packed/posTworate67-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "posTworate67-ep4": {
+      "rawPackageBytes": 70998,
+      "trimmedPackageBytes": 67699,
+      "savedBytes": 3299,
+      "source": "payank-t141-qat-codebook-rate/packed/posTworate67-ep4",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "posTworate67-ep8": {
+      "rawPackageBytes": 70998,
+      "trimmedPackageBytes": 67699,
+      "savedBytes": 3299,
+      "source": "payank-t141-qat-codebook-rate/packed/posTworate67-ep8",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    }
+  }
+}

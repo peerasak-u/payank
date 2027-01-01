@@ -1,0 +1,29 @@
+{
+  "scope": "Raw v11 train only, all legal positions inc masked: independent raw extractor vs trusted matrix and every mapped matrix, 41 contribution sums vs compiled runtime for fit frozen size-selected packages. No held/official.",
+  "rows": 9513,
+  "legalRaw": 295630,
+  "trusted": 291820,
+  "positionsAll41": true,
+  "models": {
+    "all41-mix-ep0": {
+      "checked": 295630,
+      "exact": 295630,
+      "coefficients": 262144
+    },
+    "split17-mix-ep4": {
+      "checked": 295630,
+      "exact": 295630,
+      "coefficients": 262144
+    },
+    "split1716-mix-ep0": {
+      "checked": 295630,
+      "exact": 295630,
+      "coefficients": 196608
+    },
+    "split1617-mix-ep2": {
+      "checked": 295630,
+      "exact": 295630,
+      "coefficients": 196608
+    }
+  }
+}

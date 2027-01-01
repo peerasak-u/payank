@@ -1,0 +1,25 @@
+{
+  "scope": "No-drop audit T137 modified trainer at p=0 vs T131 zeroBase exact five checkpoints weight bytes and scalar configs. Confirms row order and optimizer unaffected.",
+  "checkpoints": {
+    "0": {
+      "bin": "eb7859d83f804ed56ba7879bc554f0d438a49c76d89b21fd11db854f97244923",
+      "json": "ed519a76587188a4076d526eb5da1404cf238f0bc9dec53043731b46291ffc66"
+    },
+    "1": {
+      "bin": "a0df847d9ebde8729c8a99e59bbbb0843c86a52710a7382dc649b0cad8d57c45",
+      "json": "1278dd0705cb6d07c5482e47aab6d3d28592df08b7160a7d431bdad726da8cda"
+    },
+    "2": {
+      "bin": "57c45dfe180936051dd943679894ead37d4f77f7937d8ef17b43b966cd202ef1",
+      "json": "c85699436edb0cf55eb75d7419202f8c2445f5138efb8c812dcef8b4a916c0a0"
+    },
+    "4": {
+      "bin": "7e471a6f058dfd02dff7803901d048d4e6755f02b0cc83f2b6a28212625a94dc",
+      "json": "ecd5ca194436193cab4f0e7b707c2f25bb52d21917fa964e1f5f32cec0c7f7c0"
+    },
+    "8": {
+      "bin": "c301996c19d0f1b75553869bd3ebe7d0daeb945d5588f8521a63fc2fead3bb90",
+      "json": "13c72e0aab96f73105eb222d571d52c7c4e4e035d35765f9f46f05a4691076cd"
+    }
+  }
+}

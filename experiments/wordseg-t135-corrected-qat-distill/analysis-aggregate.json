@@ -1,0 +1,122 @@
+{
+  "scope": "Predeclared best per arm, best unrestricted fit, and best fit among all checkpoints within 60219 bytes trimmed rANS package. Candidate thresholds selected on same frozen fit only. No held/official.",
+  "control": {
+    "id": "T131-zeroBase-ep2",
+    "objective": 0.9012259830621564,
+    "fitDeltaPP": null,
+    "rawBytes": 94854,
+    "packedBytes": null,
+    "trimmedBytes": 60219,
+    "threshold": -0.6,
+    "fitsCap": null
+  },
+  "controlFixedThreshold": -0.6,
+  "controlSameGrid": {
+    "threshold": -0.6,
+    "objective": 0.9012259830621564
+  },
+  "best": {
+    "id": "distill-ep4",
+    "objective": 0.9059046506249997,
+    "fitDeltaPP": 0.4678667562843297,
+    "rawBytes": 94854,
+    "packedBytes": 67577,
+    "trimmedBytes": 64278,
+    "threshold": -0.6,
+    "fitsCap": false
+  },
+  "bestWithin60219Bytes": {
+    "id": "distill-ep2",
+    "objective": 0.8999054901095636,
+    "fitDeltaPP": -0.13204929525928444,
+    "rawBytes": 94854,
+    "packedBytes": 60554,
+    "trimmedBytes": 57255,
+    "threshold": -0.3,
+    "fitsCap": true
+  },
+  "bestWithin67725Bytes": {
+    "id": "distill-ep4",
+    "objective": 0.9059046506249997,
+    "fitDeltaPP": 0.4678667562843297,
+    "rawBytes": 94854,
+    "packedBytes": 67577,
+    "trimmedBytes": 64278,
+    "threshold": -0.6,
+    "fitsCap": false
+  },
+  "reference": {
+    "id": "T133-v11-distill-ep4",
+    "objective": 0.9030673215397179,
+    "fitDeltaPP": null,
+    "rawBytes": 94854,
+    "packedBytes": null,
+    "trimmedBytes": 63381,
+    "threshold": -0.3,
+    "fitsCap": null
+  },
+  "bestByArm": {
+    "distill": {
+      "id": "distill-ep4",
+      "objective": 0.9059046506249997,
+      "fitDeltaPP": 0.4678667562843297,
+      "rawBytes": 94854,
+      "packedBytes": 67577,
+      "trimmedBytes": 64278,
+      "threshold": -0.6,
+      "fitsCap": false
+    }
+  },
+  "pareto": [
+    {
+      "id": "distill-ep1",
+      "objective": 0.8955249621498653,
+      "fitDeltaPP": -0.5701020912291077,
+      "rawBytes": 94854,
+      "packedBytes": 52945,
+      "trimmedBytes": 49646,
+      "threshold": -0.6,
+      "fitsCap": true
+    },
+    {
+      "id": "distill-ep2",
+      "objective": 0.8999054901095636,
+      "fitDeltaPP": -0.13204929525928444,
+      "rawBytes": 94854,
+      "packedBytes": 60554,
+      "trimmedBytes": 57255,
+      "threshold": -0.3,
+      "fitsCap": true
+    },
+    {
+      "id": "distill-ep4",
+      "objective": 0.9059046506249997,
+      "fitDeltaPP": 0.4678667562843297,
+      "rawBytes": 94854,
+      "packedBytes": 67577,
+      "trimmedBytes": 64278,
+      "threshold": -0.6,
+      "fitsCap": false
+    },
+    {
+      "id": "T131-zeroBase-ep2",
+      "objective": 0.9012259830621564,
+      "fitDeltaPP": null,
+      "rawBytes": 94854,
+      "packedBytes": null,
+      "trimmedBytes": 60219,
+      "threshold": -0.6,
+      "fitsCap": null
+    },
+    {
+      "id": "T133-v11-distill-ep4",
+      "objective": 0.9030673215397179,
+      "fitDeltaPP": null,
+      "rawBytes": 94854,
+      "packedBytes": null,
+      "trimmedBytes": 63381,
+      "threshold": -0.3,
+      "fitsCap": null
+    }
+  ]
+}

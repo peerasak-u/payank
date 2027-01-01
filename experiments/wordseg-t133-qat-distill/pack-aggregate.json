@@ -1,0 +1,65 @@
+{
+  "scope": "Exact lossless static four-symbol rANS, disk package only, decode once; after load the original 2-bit array and runtime are unchanged. No lexical dictionary or training.",
+  "models": {
+    "distill-ep1": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 21604,
+      "rawPackageBytes": 94853,
+      "packedPackageBytes": 51938,
+      "weightSha256": "146a4edd8d8409373b0e28560ff6a3ac66d1dca482d11d989ed5abd3f99dbf2c",
+      "source": "payank-t133-qat-distill/final/distill-ep1",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        322,
+        3588,
+        185
+      ]
+    },
+    "distill-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 29285,
+      "rawPackageBytes": 94853,
+      "packedPackageBytes": 59619,
+      "weightSha256": "9115e721c074a9f53a90d27df72bd997b08403a137ff589d7166b27858b341bf",
+      "source": "payank-t133-qat-distill/final/distill-ep2",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        486,
+        3308,
+        301
+      ]
+    },
+    "distill-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 36345,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 66680,
+      "weightSha256": "405ab37d7d5566ed8b307ed65fb861a05bffdedc9b6912f134e82156426a65a1",
+      "source": "payank-t133-qat-distill/final/distill-ep4",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        654,
+        2988,
+        453
+      ]
+    },
+    "distill-ep8": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 41445,
+      "rawPackageBytes": 94851,
+      "packedPackageBytes": 71777,
+      "weightSha256": "bdea563badb1da8ce8475390e7daa1e84b14e9a20bfe7238f71f46567aa95fc9",
+      "source": "payank-t133-qat-distill/final/distill-ep8",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        794,
+        2701,
+        600
+      ]
+    }
+  }
+}

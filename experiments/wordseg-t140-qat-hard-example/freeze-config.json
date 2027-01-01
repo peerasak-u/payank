@@ -1,0 +1,6 @@
+{
+ "scope":"T140 T131 exact from-zero QAT recipe with frozen train-only margin weights; hard iff S/L agreement and signed deployed logit margin <=1.0 around original T131 cap winner threshold. 1.5x or 1x control (fixed row count, normalize total mass to N). Stable training positions only; no oversampling, no changes to 31-feature runtime, 18-bit hash table, levels, seed, epochs, or teacher labels. Same SGD gradients weighted before AdaGrad, regularizer unchanged. Fit-only same cohorts, cap 60219.",
+ "matrixSHA256":"c154a90d9afd7fe293b4bb008b320442f6a437ee16cf17fcb204d0cfad90e8e5",
+ "positions":324916,"features":31,"droppedRuntimeColumns":[31,32,33,34,35,36,37,38,39,40],
+ "multiplier":[1,1.5],"marginCutoff":1.0,"sourceModel":"T131 zeroBase-ep2","seed":6101,"epochs":8,"bits":18,"levels":[-127,-32,0,33],"scale":0.01432486979788792,"penalty":0,"checkpoints":[1,2,4,8],"thresholdGrid":[-0.6,-0.3,0,0.3,0.6],"maxTrimmedBytes":60219
+}

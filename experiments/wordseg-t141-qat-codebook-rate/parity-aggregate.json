@@ -1,0 +1,22 @@
+{
+  "scope": "All 16 lossless restored weight SHA verified; raw/final vs trimmed output parity on same frozen fit only for selected per-arm and size winner; no held or official read.",
+  "models": {
+    "neg64rate60-ep8": {
+      "fitRows": 785,
+      "allExact": true
+    },
+    "neg64rate67-ep8": {
+      "fitRows": 785,
+      "allExact": true
+    },
+    "posTworate60-ep8": {
+      "fitRows": 785,
+      "allExact": true
+    },
+    "posTworate67-ep8": {
+      "fitRows": 785,
+      "allExact": true
+    }
+  },
+  "allWeightParity": 16
+}

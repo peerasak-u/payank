@@ -1,0 +1,14 @@
+{
+  "scope": "All 4 lossless restored weight SHA verified; raw/final vs trimmed output parity on same frozen fit only for selected per-arm and size winner; no held or official read.",
+  "models": {
+    "distill-ep4": {
+      "fitRows": 785,
+      "allExact": true
+    },
+    "distill-ep2": {
+      "fitRows": 785,
+      "allExact": true
+    }
+  },
+  "allWeightParity": 4
+}

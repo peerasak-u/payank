@@ -1,0 +1,213 @@
+{
+  "scope": "T127 isolated active own train only; legal positions with both criteria trusted, identical feature bytes across all arms; exclude either mask.",
+  "rows": 10390,
+  "legal": 321098,
+  "shortMasked": 2285,
+  "longMasked": 3408,
+  "eitherMasked": 4196,
+  "positions": 316902,
+  "Spositive": 79928,
+  "Lpositive": 75548,
+  "disagree": 4380,
+  "bySource": {
+    "T73-coverage": {
+      "rows": 4129,
+      "legal": 113105,
+      "shortMasked": 671,
+      "longMasked": 1194,
+      "eitherMasked": 1419,
+      "positions": 111686,
+      "Spositive": 29766,
+      "Lpositive": 28036,
+      "disagree": 1730
+    },
+    "T72-broad": {
+      "rows": 1183,
+      "legal": 29887,
+      "shortMasked": 55,
+      "longMasked": 151,
+      "eitherMasked": 166,
+      "positions": 29721,
+      "Spositive": 7817,
+      "Lpositive": 7417,
+      "disagree": 400
+    },
+    "wiki": {
+      "rows": 1973,
+      "legal": 93618,
+      "shortMasked": 977,
+      "longMasked": 1281,
+      "eitherMasked": 1706,
+      "positions": 91912,
+      "Spositive": 17964,
+      "Lpositive": 16318,
+      "disagree": 1646
+    },
+    "compound": {
+      "rows": 115,
+      "legal": 3876,
+      "shortMasked": 18,
+      "longMasked": 21,
+      "eitherMasked": 22,
+      "positions": 3854,
+      "Spositive": 1304,
+      "Lpositive": 1295,
+      "disagree": 9
+    },
+    "everyday": {
+      "rows": 53,
+      "legal": 1907,
+      "shortMasked": 14,
+      "longMasked": 10,
+      "eitherMasked": 15,
+      "positions": 1892,
+      "Spositive": 660,
+      "Lpositive": 646,
+      "disagree": 14
+    },
+    "formal": {
+      "rows": 106,
+      "legal": 4647,
+      "shortMasked": 26,
+      "longMasked": 41,
+      "eitherMasked": 50,
+      "positions": 4597,
+      "Spositive": 1030,
+      "Lpositive": 965,
+      "disagree": 65
+    },
+    "authored-multiregister-v8": {
+      "rows": 490,
+      "legal": 23054,
+      "shortMasked": 183,
+      "longMasked": 318,
+      "eitherMasked": 360,
+      "positions": 22694,
+      "Spositive": 5591,
+      "Lpositive": 5366,
+      "disagree": 225
+    },
+    "talpco-weakword": {
+      "rows": 450,
+      "legal": 7679,
+      "shortMasked": 27,
+      "longMasked": 24,
+      "eitherMasked": 33,
+      "positions": 7646,
+      "Spositive": 2540,
+      "Lpositive": 2523,
+      "disagree": 17
+    },
+    "tatoeba": {
+      "rows": 1371,
+      "legal": 20843,
+      "shortMasked": 102,
+      "longMasked": 114,
+      "eitherMasked": 131,
+      "positions": 20712,
+      "Spositive": 6806,
+      "Lpositive": 6748,
+      "disagree": 58
+    },
+    "names": {
+      "rows": 69,
+      "legal": 2029,
+      "shortMasked": 13,
+      "longMasked": 13,
+      "eitherMasked": 16,
+      "positions": 2013,
+      "Spositive": 559,
+      "Lpositive": 543,
+      "disagree": 16
+    },
+    "long": {
+      "rows": 65,
+      "legal": 5609,
+      "shortMasked": 59,
+      "longMasked": 77,
+      "eitherMasked": 82,
+      "positions": 5527,
+      "Spositive": 1683,
+      "Lpositive": 1642,
+      "disagree": 41
+    },
+    "mixed": {
+      "rows": 68,
+      "legal": 2342,
+      "shortMasked": 21,
+      "longMasked": 25,
+      "eitherMasked": 27,
+      "positions": 2315,
+      "Spositive": 722,
+      "Lpositive": 710,
+      "disagree": 12
+    },
+    "orthography": {
+      "rows": 67,
+      "legal": 1965,
+      "shortMasked": 26,
+      "longMasked": 21,
+      "eitherMasked": 31,
+      "positions": 1934,
+      "Spositive": 618,
+      "Lpositive": 604,
+      "disagree": 14
+    },
+    "chat": {
+      "rows": 70,
+      "legal": 2143,
+      "shortMasked": 26,
+      "longMasked": 26,
+      "eitherMasked": 28,
+      "positions": 2115,
+      "Spositive": 840,
+      "Lpositive": 838,
+      "disagree": 2
+    },
+    "technical": {
+      "rows": 56,
+      "legal": 2557,
+      "shortMasked": 22,
+      "longMasked": 35,
+      "eitherMasked": 41,
+      "positions": 2516,
+      "Spositive": 607,
+      "Lpositive": 535,
+      "disagree": 72
+    },
+    "admin": {
+      "rows": 57,
+      "legal": 2902,
+      "shortMasked": 23,
+      "longMasked": 27,
+      "eitherMasked": 37,
+      "positions": 2865,
+      "Spositive": 621,
+      "Lpositive": 574,
+      "disagree": 47
+    },
+    "loans": {
+      "rows": 66,
+      "legal": 2786,
+      "shortMasked": 10,
+      "longMasked": 18,
+      "eitherMasked": 20,
+      "positions": 2766,
+      "Spositive": 751,
+      "Lpositive": 739,
+      "disagree": 12
+    },
+    "T97-localized": {
+      "rows": 2,
+      "legal": 149,
+      "shortMasked": 12,
+      "longMasked": 12,
+      "eitherMasked": 12,
+      "positions": 137,
+      "Spositive": 49,
+      "Lpositive": 49,
+      "disagree": 0
+    }
+  },
+  "featureSha256": "50f87838f111c3fa620050bca30a29e23e8c06503bc9623c0bb8296e5d7736ed"
+}

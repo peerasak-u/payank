@@ -1,0 +1,102 @@
+{
+  "scope": "Predeclared best per arm, best unrestricted fit, and best fit among all checkpoints within 60219 bytes trimmed rANS package. Candidate thresholds selected on same frozen fit only. No held/official.",
+  "control": {
+    "id": "T117-hardS-frozen",
+    "objective": 0.8990586791595938,
+    "fitDeltaPP": null,
+    "rawBytes": 95100,
+    "packedBytes": null,
+    "trimmedBytes": 69034,
+    "threshold": -0.3,
+    "fitsCap": null
+  },
+  "controlFixedThreshold": -0.3,
+  "controlSameGrid": {
+    "threshold": -0.3,
+    "objective": 0.8990586791595938
+  },
+  "best": {
+    "id": "drop10-ep8",
+    "objective": 0.9033879817979741,
+    "fitDeltaPP": 0.43293026383802724,
+    "rawBytes": 94854,
+    "packedBytes": 78376,
+    "trimmedBytes": 75077,
+    "threshold": -0.6,
+    "fitsCap": false
+  },
+  "bestWithin60219Bytes": {
+    "id": "drop10-ep1",
+    "objective": 0.8933777536658948,
+    "fitDeltaPP": -0.5680925493699029,
+    "rawBytes": 94851,
+    "packedBytes": 55347,
+    "trimmedBytes": 52048,
+    "threshold": 0,
+    "fitsCap": true
+  },
+  "bestByArm": {
+    "drop10": {
+      "id": "drop10-ep8",
+      "objective": 0.9033879817979741,
+      "fitDeltaPP": 0.43293026383802724,
+      "rawBytes": 94854,
+      "packedBytes": 78376,
+      "trimmedBytes": 75077,
+      "threshold": -0.6,
+      "fitsCap": false
+    },
+    "drop20": {
+      "id": "drop20-ep8",
+      "objective": 0.902181472952343,
+      "fitDeltaPP": 0.31227937927491567,
+      "rawBytes": 94854,
+      "packedBytes": 78735,
+      "trimmedBytes": 75436,
+      "threshold": -0.6,
+      "fitsCap": false
+    }
+  },
+  "pareto": [
+    {
+      "id": "drop10-ep1",
+      "objective": 0.8933777536658948,
+      "fitDeltaPP": -0.5680925493699029,
+      "rawBytes": 94851,
+      "packedBytes": 55347,
+      "trimmedBytes": 52048,
+      "threshold": 0,
+      "fitsCap": true
+    },
+    {
+      "id": "drop10-ep2",
+      "objective": 0.8994032801374384,
+      "fitDeltaPP": 0.03446009778446113,
+      "rawBytes": 94851,
+      "packedBytes": 63944,
+      "trimmedBytes": 60645,
+      "threshold": 0,
+      "fitsCap": false
+    },
+    {
+      "id": "drop10-ep4",
+      "objective": 0.9001528865758388,
+      "fitDeltaPP": 0.10942074162449966,
+      "rawBytes": 94854,
+      "packedBytes": 72182,
+      "trimmedBytes": 68883,
+      "threshold": -0.3,
+      "fitsCap": false
+    },
+    {
+      "id": "drop10-ep8",
+      "objective": 0.9033879817979741,
+      "fitDeltaPP": 0.43293026383802724,
+      "rawBytes": 94854,
+      "packedBytes": 78376,
+      "trimmedBytes": 75077,
+      "threshold": -0.6,
+      "fitsCap": false
+    }
+  ]
+}

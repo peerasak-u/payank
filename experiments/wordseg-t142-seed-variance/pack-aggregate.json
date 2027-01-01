@@ -1,0 +1,65 @@
+{
+  "scope": "Exact lossless static four-symbol rANS, disk package only, decode once; after load the original 2-bit array and runtime are unchanged. No lexical dictionary or training.",
+  "models": {
+    "seed20270101-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 33158,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 63493,
+      "weightSha256": "0ac0e3411e63df64d569da4ecdbb2e5627e259a1df36994dcf7f0221e3d5d473",
+      "source": "payank-t142-seed-variance/final/seed20270101-ep2",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        611,
+        3136,
+        347
+      ]
+    },
+    "seed2718-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 33097,
+      "rawPackageBytes": 94853,
+      "packedPackageBytes": 63431,
+      "weightSha256": "6aa894839104885d94aabaf3dc046cb9566a9745f72cb1159f9a7daea8344016",
+      "source": "payank-t142-seed-variance/final/seed2718-ep2",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        613,
+        3137,
+        344
+      ]
+    },
+    "seed31415-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 33074,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 63409,
+      "weightSha256": "4fc35a8ad5a592f23103d189f948838d973c3e73b2dd308cffcf1eaf8ac47f3e",
+      "source": "payank-t142-seed-variance/final/seed31415-ep2",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        613,
+        3138,
+        343
+      ]
+    },
+    "seed6101-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 33183,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 63518,
+      "weightSha256": "57c45dfe180936051dd943679894ead37d4f77f7937d8ef17b43b966cd202ef1",
+      "source": "payank-t142-seed-variance/final/seed6101-ep2",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        614,
+        3134,
+        346
+      ]
+    }
+  }
+}

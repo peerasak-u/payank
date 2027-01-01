@@ -1,0 +1,4 @@
+{
+ "scope":"T128 predeclared namespace isolation: same trusted v11 hard S 291820 positions, same 41 feature contributions/seed and optimizer/epoch8, fit only. All41 b18 control and balanced split 17+17, lean split 17+16 and lean 16+17: structural/local namespaces 0..20 vs literal rolling 21..40. Exact runtime hash mapping, no contribution removed. Smaller unequal arrays are genuinely 196608 coefficients.",
+ "arms":{"all41":{"H":262144,"structural":18,"literal":18,"offset":0},"split17":{"H":262144,"structural":17,"literal":17,"offset":131072},"split1716":{"H":196608,"structural":17,"literal":16,"offset":131072},"split1617":{"H":196608,"structural":16,"literal":17,"offset":65536}}
+}

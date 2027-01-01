@@ -1,0 +1,65 @@
+{
+  "scope": "Exact lossless static four-symbol rANS, disk package only, decode once; after load the original 2-bit array and runtime are unchanged. No lexical dictionary or training.",
+  "models": {
+    "hardS-mix-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 41736,
+      "rawPackageBytes": 95101,
+      "packedPackageBytes": 72318,
+      "weightSha256": "f5d3c71ce92b0e059b55ebdb86bd3ef17932221be1343d5fe5719a7ea25920dd",
+      "source": "payank-t120-name-distill/final/hardS-mix-ep0",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        805,
+        2685,
+        604
+      ]
+    },
+    "hardS-teacher-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 41736,
+      "rawPackageBytes": 95102,
+      "packedPackageBytes": 72319,
+      "weightSha256": "f5d3c71ce92b0e059b55ebdb86bd3ef17932221be1343d5fe5719a7ea25920dd",
+      "source": "payank-t120-name-distill/final/hardS-teacher-ep0",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        805,
+        2685,
+        604
+      ]
+    },
+    "soft85-mix-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 48393,
+      "rawPackageBytes": 95101,
+      "packedPackageBytes": 78975,
+      "weightSha256": "d1a9dc0e44253197054435f85b5a53f9679def1edf403495727d60aed5879dc6",
+      "source": "payank-t120-name-distill/final/soft85-mix-ep2",
+      "symbols": 262144,
+      "frequency": [
+        7,
+        1081,
+        2170,
+        838
+      ]
+    },
+    "soft85-teacher-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 52398,
+      "rawPackageBytes": 95103,
+      "packedPackageBytes": 82982,
+      "weightSha256": "61d6a1d92d8977b6052b41caeb3d2d8f44afd134dd4a9a66aed068c1b8c927af",
+      "source": "payank-t120-name-distill/final/soft85-teacher-ep4",
+      "symbols": 262144,
+      "frequency": [
+        26,
+        1209,
+        1766,
+        1095
+      ]
+    }
+  }
+}

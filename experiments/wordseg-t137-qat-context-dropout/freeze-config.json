@@ -1,0 +1,7 @@
+{
+ "scope":"T137 dropout regularization using T131 v13 strict hard-S matrix and zeroBase QAT recipe. Training only independently masks each literal unilateral rolling ngram call 21–30 at rate 0.10 or 0.20, reuses mask for integer forward and STE update, inference all31. No inverted scaling (deployment score stays exact 2-bit integer sum; model learns directly in presence of absent context). All 21 other features always active. Separate RNG seed 1376101 ensures unchanged row shuffle seed 6101. Train-only selection, cap 60219; report alternate 67725.",
+ "matrixSHA256":"c154a90d9afd7fe293b4bb008b320442f6a437ee16cf17fcb204d0cfad90e8e5",
+ "positions":324916,"features":31,"droppedRuntimeColumns":[31,32,33,34,35,36,37,38,39,40],
+ "dropoutColumns":[21,22,23,24,25,26,27,28,29,30],"dropoutRates":[0.10,0.20],"dropRngSeed":1376101,
+ "bits":18,"levels":[-127,-32,0,33],"seed":6101,"epochs":8,"scale":0.01432486979788792,"penalty":0,"checkpoints":[1,2,4,8],"thresholdGrid":[-0.6,-0.3,0,0.3,0.6],"maxTrimmedBytes":60219
+}

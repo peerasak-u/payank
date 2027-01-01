@@ -1,0 +1,13 @@
+{
+  "rows": 9513,
+  "rawLegalPositions": 295630,
+  "trustedPositions": 291820,
+  "originalSHA256": "b223fb46d08a42a0a385eee9da240eea3354f2d436c1264d3768173d50c68b06",
+  "newSHA256": "0bbf53c114a62a979522f4ca98fee6d7861c3f0ef7d2847e1d1814a773d415fc",
+  "distinctNewFeatures": [
+    240,
+    11315,
+    20022,
+    1826
+  ]
+}

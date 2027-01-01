@@ -1,0 +1,141 @@
+{
+  "scope": "Conservative source formatting trim: only leading space/tab, whole-line // comments; preserve line breaks (ASI) and skip possible multiline templates/escaped newlines. No grammar/parameter changes, weights remain lossless.",
+  "models": {
+    "hard15-ep1": {
+      "rawPackageBytes": 55022,
+      "trimmedPackageBytes": 51723,
+      "savedBytes": 3299,
+      "source": "payank-t140-qat-hard-example/packed/hard15-ep1",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "hard15-ep2": {
+      "rawPackageBytes": 63752,
+      "trimmedPackageBytes": 60453,
+      "savedBytes": 3299,
+      "source": "payank-t140-qat-hard-example/packed/hard15-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "hard15-ep4": {
+      "rawPackageBytes": 72135,
+      "trimmedPackageBytes": 68836,
+      "savedBytes": 3299,
+      "source": "payank-t140-qat-hard-example/packed/hard15-ep4",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "hard15-ep8": {
+      "rawPackageBytes": 78396,
+      "trimmedPackageBytes": 75097,
+      "savedBytes": 3299,
+      "source": "payank-t140-qat-hard-example/packed/hard15-ep8",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "normal-ep1": {
+      "rawPackageBytes": 55006,
+      "trimmedPackageBytes": 51707,
+      "savedBytes": 3299,
+      "source": "payank-t140-qat-hard-example/packed/normal-ep1",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "normal-ep2": {
+      "rawPackageBytes": 63518,
+      "trimmedPackageBytes": 60219,
+      "savedBytes": 3299,
+      "source": "payank-t140-qat-hard-example/packed/normal-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "normal-ep4": {
+      "rawPackageBytes": 71768,
+      "trimmedPackageBytes": 68469,
+      "savedBytes": 3299,
+      "source": "payank-t140-qat-hard-example/packed/normal-ep4",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "normal-ep8": {
+      "rawPackageBytes": 78060,
+      "trimmedPackageBytes": 74761,
+      "savedBytes": 3299,
+      "source": "payank-t140-qat-hard-example/packed/normal-ep8",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    }
+  }
+}

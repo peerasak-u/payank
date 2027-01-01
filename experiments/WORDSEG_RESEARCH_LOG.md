@@ -161,6 +161,15 @@ All official scores are frozen JS predictions across 40,073 texts / seven sets. 
 - [T130 QAT with fewer literal features](wordseg-t130-qat-dropPairs/): **67,725B79.2897%**, exact all pinned raw prediction parity.
 - [T131 corrected QAT/dropPairs](wordseg-t131-corrected-qat-dropPairs/): **60,219B79.5136%**, current small champion; 31 active features, full40,073 parity. Warm CPU17.76ms/100, similar to previous17.51, no speedup claim.
  
+- [T109 name-context corpus](wordseg-t109-name-context/): 600 original; 308 strict train; T120 name-held85.46→87.86, overall fit not promoted. 
+- [T118 full hard-S](wordseg-t118-hardS-full/): all S-trusted v11 vs both S/L trusted, fit lower; no promotion.
+- [T119/T120 clean v12 name growth](wordseg-t119-name-growth/), [compact](wordseg-t120-name-distill/): 9821 clean rows, hardS name improvement but aggregate fit lower.
+- [T121/T122 active v13](wordseg-t121-active-growth/), [conventional compact](wordseg-t122-active-distill/): 10698 clean rows, best conventional within cap below incumbent.
+- [T126 active/random matched](wordseg-t126-active-random-ablation/): exact148 rows,4338 trusted positions each; active error enrichment does not improve matched compact fit.
+- [T127 isolated active growth](wordseg-t127-isolated-active/): omit T109, fit slight gain vs combined under69KB but below T117; no promotion.
+- [T128 split hash](wordseg-t128-split-hash/): zero cross-family collisions, compact fit loss, no promotion.
+- [T143 independent natural reserve](wordseg-t143-natural-reserve/) and [T144 independent original reserve](wordseg-t144-fresh-reserve/): 800/360 raw validation only, dev/sentinel frozen; NEVER train on these or near duplicates. [T146 robust selection preregistration](wordseg-t146-robust-selection/): equal prior fit cohorts + balanced independent dev; sentinel only after candidate selected. No labels/individual examples published; pending blind annotation.
+
 ## Current direction
 Payank's structure should provide **probabilistic** priors rather than hard rules or mandatory etymology classes: native Thai-like syllable structure, Indic consonant sequences and silent/implicit vowel marks, Khmer-like weak presyllables and clusters, modern transliteration and adapted codas, plus mixed/unknown forms. Royal register is context, not one etymology. Common cues can cross word boundaries (45.3% of Pali-compatible grapheme-pair occurrences in one held diagnostic). A span-level type estimate should combine contextual evidence and phonology, with no forced origin label.
 

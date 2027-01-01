@@ -1,0 +1,1193 @@
+{
+  "scope": "T138 identical architecture/data/rate/scale, only 4 integer levels varied. Exact control reproduction. Fit-only, no official/held.",
+  "controlCheckpointParity": {
+    "zeroBase-ep0.json": "ed519a76587188a4076d526eb5da1404cf238f0bc9dec53043731b46291ffc66",
+    "zeroBase-ep0.bin": "eb7859d83f804ed56ba7879bc554f0d438a49c76d89b21fd11db854f97244923",
+    "zeroBase-ep1.json": "1278dd0705cb6d07c5482e47aab6d3d28592df08b7160a7d431bdad726da8cda",
+    "zeroBase-ep1.bin": "a0df847d9ebde8729c8a99e59bbbb0843c86a52710a7382dc649b0cad8d57c45",
+    "zeroBase-ep2.json": "c85699436edb0cf55eb75d7419202f8c2445f5138efb8c812dcef8b4a916c0a0",
+    "zeroBase-ep2.bin": "57c45dfe180936051dd943679894ead37d4f77f7937d8ef17b43b966cd202ef1",
+    "zeroBase-ep4.json": "ecd5ca194436193cab4f0e7b707c2f25bb52d21917fa964e1f5f32cec0c7f7c0",
+    "zeroBase-ep4.bin": "7e471a6f058dfd02dff7803901d048d4e6755f02b0cc83f2b6a28212625a94dc",
+    "zeroBase-ep8.json": "13c72e0aab96f73105eb222d571d52c7c4e4e035d35765f9f46f05a4691076cd",
+    "zeroBase-ep8.bin": "c301996c19d0f1b75553869bd3ebe7d0daeb945d5588f8521a63fc2fead3bb90"
+  },
+  "control": {
+    "objective": 0.9012259830621564,
+    "trimmedBytes": 60219,
+    "threshold": -0.6,
+    "falseCut": 363,
+    "missingCut": 166,
+    "exactRows": 444
+  },
+  "models": {
+    "neg64-ep1": {
+      "objective": 0.890189565856118,
+      "trimmedBytes": 65947,
+      "threshold": -0.6,
+      "falseCut": 379,
+      "missingCut": 210,
+      "exactRows": 414,
+      "matchedEpochDeltaPP": -0.46589850242718667,
+      "matchedEpochDeltaBytes": 14240,
+      "vsT131CapWinnerDeltaPP": -1.103641720603843,
+      "cohortVsChampion": {
+        "old": {
+          "objectiveDeltaPP": -1.1915162404869006,
+          "extraCutDelta": 5,
+          "missingCutDelta": 9
+        },
+        "T54": {
+          "objectiveDeltaPP": -0.06175228526905663,
+          "extraCutDelta": 3,
+          "missingCutDelta": -2
+        },
+        "T55": {
+          "objectiveDeltaPP": -3.604572976182241,
+          "extraCutDelta": -1,
+          "missingCutDelta": 2
+        },
+        "T56": {
+          "objectiveDeltaPP": 1.2149063445217934,
+          "extraCutDelta": 0,
+          "missingCutDelta": -1
+        },
+        "T57": {
+          "objectiveDeltaPP": 2.0977011494252795,
+          "extraCutDelta": 0,
+          "missingCutDelta": -1
+        },
+        "T63": {
+          "objectiveDeltaPP": 0.27332084833692205,
+          "extraCutDelta": 0,
+          "missingCutDelta": 2
+        },
+        "T67": {
+          "objectiveDeltaPP": -2.5867252100359672,
+          "extraCutDelta": -1,
+          "missingCutDelta": 8
+        },
+        "T71": {
+          "objectiveDeltaPP": -1.8506669397770348,
+          "extraCutDelta": 2,
+          "missingCutDelta": 5
+        },
+        "T84": {
+          "objectiveDeltaPP": -1.7697397179049612,
+          "extraCutDelta": -1,
+          "missingCutDelta": 4
+        },
+        "T92": {
+          "objectiveDeltaPP": -2.3007797551422127,
+          "extraCutDelta": 8,
+          "missingCutDelta": 9
+        },
+        "T99": {
+          "objectiveDeltaPP": -1.9325872984326198,
+          "extraCutDelta": 3,
+          "missingCutDelta": 6
+        },
+        "T109": {
+          "objectiveDeltaPP": -0.652543367468339,
+          "extraCutDelta": -2,
+          "missingCutDelta": 3
+        }
+      }
+    },
+    "neg64-ep2": {
+      "objective": 0.9025833661085819,
+      "trimmedBytes": 72055,
+      "threshold": -0.3,
+      "falseCut": 295,
+      "missingCut": 216,
+      "exactRows": 455,
+      "matchedEpochDeltaPP": 0.135738304642552,
+      "matchedEpochDeltaBytes": 11836,
+      "vsT131CapWinnerDeltaPP": 0.135738304642552,
+      "cohortVsChampion": {
+        "old": {
+          "objectiveDeltaPP": -0.2572939569988275,
+          "extraCutDelta": -6,
+          "missingCutDelta": 12
+        },
+        "T54": {
+          "objectiveDeltaPP": 0.575091008601003,
+          "extraCutDelta": -2,
+          "missingCutDelta": -1
+        },
+        "T55": {
+          "objectiveDeltaPP": -0.5615632957598038,
+          "extraCutDelta": -2,
+          "missingCutDelta": 2
+        },
+        "T56": {
+          "objectiveDeltaPP": -0.714290631425929,
+          "extraCutDelta": 0,
+          "missingCutDelta": 1
+        },
+        "T57": {
+          "objectiveDeltaPP": 2.0977011494252795,
+          "extraCutDelta": 0,
+          "missingCutDelta": -1
+        },
+        "T63": {
+          "objectiveDeltaPP": 1.7370407829127799,
+          "extraCutDelta": -4,
+          "missingCutDelta": 1
+        },
+        "T67": {
+          "objectiveDeltaPP": -0.18194495036853997,
+          "extraCutDelta": -1,
+          "missingCutDelta": 2
+        },
+        "T71": {
+          "objectiveDeltaPP": -0.34115286643061626,
+          "extraCutDelta": -20,
+          "missingCutDelta": 18
+        },
+        "T84": {
+          "objectiveDeltaPP": 1.4413036775343446,
+          "extraCutDelta": -6,
+          "missingCutDelta": 2
+        },
+        "T92": {
+          "objectiveDeltaPP": 0.6109431010445365,
+          "extraCutDelta": -11,
+          "missingCutDelta": 4
+        },
+        "T99": {
+          "objectiveDeltaPP": -0.05071316074429788,
+          "extraCutDelta": -4,
+          "missingCutDelta": 6
+        },
+        "T109": {
+          "objectiveDeltaPP": 1.2040614143345563,
+          "extraCutDelta": -12,
+          "missingCutDelta": 4
+        }
+      }
+    },
+    "neg64-ep4": {
+      "objective": 0.9080087263371389,
+      "trimmedBytes": 78105,
+      "threshold": -0.6,
+      "falseCut": 319,
+      "missingCut": 178,
+      "exactRows": 460,
+      "matchedEpochDeltaPP": 0.795694565350058,
+      "matchedEpochDeltaBytes": 9636,
+      "vsT131CapWinnerDeltaPP": 0.6782743274982517,
+      "cohortVsChampion": {
+        "old": {
+          "objectiveDeltaPP": 1.2064602748407038,
+          "extraCutDelta": -11,
+          "missingCutDelta": -1
+        },
+        "T54": {
+          "objectiveDeltaPP": 0.44297985903487547,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T55": {
+          "objectiveDeltaPP": -0.5451665517834381,
+          "extraCutDelta": -1,
+          "missingCutDelta": 1
+        },
+        "T56": {
+          "objectiveDeltaPP": 0.3301502004701473,
+          "extraCutDelta": 0,
+          "missingCutDelta": -1
+        },
+        "T57": {
+          "objectiveDeltaPP": 0.0,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T63": {
+          "objectiveDeltaPP": 0.2000728839660737,
+          "extraCutDelta": -4,
+          "missingCutDelta": 2
+        },
+        "T67": {
+          "objectiveDeltaPP": -1.1935114888188103,
+          "extraCutDelta": 3,
+          "missingCutDelta": 0
+        },
+        "T71": {
+          "objectiveDeltaPP": 1.584293877190368,
+          "extraCutDelta": -19,
+          "missingCutDelta": 5
+        },
+        "T84": {
+          "objectiveDeltaPP": 0.8322489137366107,
+          "extraCutDelta": -2,
+          "missingCutDelta": -1
+        },
+        "T92": {
+          "objectiveDeltaPP": -0.309035538568192,
+          "extraCutDelta": -4,
+          "missingCutDelta": 3
+        },
+        "T99": {
+          "objectiveDeltaPP": 0.8175806052897139,
+          "extraCutDelta": -3,
+          "missingCutDelta": 2
+        },
+        "T109": {
+          "objectiveDeltaPP": -0.5086405788035098,
+          "extraCutDelta": -3,
+          "missingCutDelta": 2
+        }
+      }
+    },
+    "neg64-ep8": {
+      "objective": 0.9054755744575436,
+      "trimmedBytes": 83521,
+      "threshold": -0.6,
+      "falseCut": 287,
+      "missingCut": 199,
+      "exactRows": 468,
+      "matchedEpochDeltaPP": 0.2219078941138708,
+      "matchedEpochDeltaBytes": 8760,
+      "vsT131CapWinnerDeltaPP": 0.42495913953871645,
+      "cohortVsChampion": {
+        "old": {
+          "objectiveDeltaPP": 0.24927419891469516,
+          "extraCutDelta": -11,
+          "missingCutDelta": 8
+        },
+        "T54": {
+          "objectiveDeltaPP": -1.211426947609373,
+          "extraCutDelta": 0,
+          "missingCutDelta": 7
+        },
+        "T55": {
+          "objectiveDeltaPP": -0.078146582490346,
+          "extraCutDelta": -2,
+          "missingCutDelta": 0
+        },
+        "T56": {
+          "objectiveDeltaPP": -0.38234575131853576,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T57": {
+          "objectiveDeltaPP": 0.0,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T63": {
+          "objectiveDeltaPP": 2.3095722236985083,
+          "extraCutDelta": -7,
+          "missingCutDelta": 1
+        },
+        "T67": {
+          "objectiveDeltaPP": -0.051807033756934295,
+          "extraCutDelta": -1,
+          "missingCutDelta": 1
+        },
+        "T71": {
+          "objectiveDeltaPP": 2.738697587181582,
+          "extraCutDelta": -26,
+          "missingCutDelta": 5
+        },
+        "T84": {
+          "objectiveDeltaPP": 1.574587762796531,
+          "extraCutDelta": -4,
+          "missingCutDelta": 1
+        },
+        "T92": {
+          "objectiveDeltaPP": 1.0413262860453076,
+          "extraCutDelta": -11,
+          "missingCutDelta": 1
+        },
+        "T99": {
+          "objectiveDeltaPP": 2.5226977691192864,
+          "extraCutDelta": -12,
+          "missingCutDelta": 1
+        },
+        "T109": {
+          "objectiveDeltaPP": -1.8560704318757226,
+          "extraCutDelta": -2,
+          "missingCutDelta": 8
+        }
+      }
+    },
+    "neg96-ep1": {
+      "objective": 0.8917222216278426,
+      "trimmedBytes": 52472,
+      "threshold": -0.3,
+      "falseCut": 345,
+      "missingCut": 231,
+      "exactRows": 422,
+      "matchedEpochDeltaPP": -0.31263292525471886,
+      "matchedEpochDeltaBytes": 765,
+      "vsT131CapWinnerDeltaPP": -0.9503761434313751,
+      "cohortVsChampion": {
+        "old": {
+          "objectiveDeltaPP": -1.3038916642364895,
+          "extraCutDelta": -1,
+          "missingCutDelta": 11
+        },
+        "T54": {
+          "objectiveDeltaPP": 0.3461449078890122,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T55": {
+          "objectiveDeltaPP": -0.27950958969791273,
+          "extraCutDelta": -1,
+          "missingCutDelta": 1
+        },
+        "T56": {
+          "objectiveDeltaPP": 1.5744441588997682,
+          "extraCutDelta": -1,
+          "missingCutDelta": 0
+        },
+        "T57": {
+          "objectiveDeltaPP": 0.0,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T63": {
+          "objectiveDeltaPP": 0.5963334008415644,
+          "extraCutDelta": -3,
+          "missingCutDelta": 3
+        },
+        "T67": {
+          "objectiveDeltaPP": -1.2468640749288773,
+          "extraCutDelta": 0,
+          "missingCutDelta": 4
+        },
+        "T71": {
+          "objectiveDeltaPP": -2.7702299312588607,
+          "extraCutDelta": -3,
+          "missingCutDelta": 16
+        },
+        "T84": {
+          "objectiveDeltaPP": -0.8651971759212729,
+          "extraCutDelta": -2,
+          "missingCutDelta": 6
+        },
+        "T92": {
+          "objectiveDeltaPP": -0.5074280376758944,
+          "extraCutDelta": -4,
+          "missingCutDelta": 7
+        },
+        "T99": {
+          "objectiveDeltaPP": -1.33515669368649,
+          "extraCutDelta": -3,
+          "missingCutDelta": 9
+        },
+        "T109": {
+          "objectiveDeltaPP": -2.078003813349927,
+          "extraCutDelta": 0,
+          "missingCutDelta": 8
+        }
+      }
+    },
+    "neg96-ep2": {
+      "objective": 0.8988196780147013,
+      "trimmedBytes": 60988,
+      "threshold": -0.6,
+      "falseCut": 362,
+      "missingCut": 168,
+      "exactRows": 439,
+      "matchedEpochDeltaPP": -0.2406305047455093,
+      "matchedEpochDeltaBytes": 769,
+      "vsT131CapWinnerDeltaPP": -0.2406305047455093,
+      "cohortVsChampion": {
+        "old": {
+          "objectiveDeltaPP": -0.4987211841229522,
+          "extraCutDelta": 4,
+          "missingCutDelta": 1
+        },
+        "T54": {
+          "objectiveDeltaPP": 0.2771058540679716,
+          "extraCutDelta": -1,
+          "missingCutDelta": 0
+        },
+        "T55": {
+          "objectiveDeltaPP": -0.4044964872772283,
+          "extraCutDelta": 0,
+          "missingCutDelta": 1
+        },
+        "T56": {
+          "objectiveDeltaPP": 0.3301502004701473,
+          "extraCutDelta": 0,
+          "missingCutDelta": -1
+        },
+        "T57": {
+          "objectiveDeltaPP": 0.0,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T63": {
+          "objectiveDeltaPP": -0.150149711527503,
+          "extraCutDelta": -1,
+          "missingCutDelta": 1
+        },
+        "T67": {
+          "objectiveDeltaPP": -0.4471530150524261,
+          "extraCutDelta": 1,
+          "missingCutDelta": 1
+        },
+        "T71": {
+          "objectiveDeltaPP": 0.29078959705647334,
+          "extraCutDelta": -6,
+          "missingCutDelta": 2
+        },
+        "T84": {
+          "objectiveDeltaPP": 1.3927614469184335,
+          "extraCutDelta": -1,
+          "missingCutDelta": -2
+        },
+        "T92": {
+          "objectiveDeltaPP": 0.06464695941409415,
+          "extraCutDelta": 1,
+          "missingCutDelta": -2
+        },
+        "T99": {
+          "objectiveDeltaPP": -0.5869853469548936,
+          "extraCutDelta": 2,
+          "missingCutDelta": 0
+        },
+        "T109": {
+          "objectiveDeltaPP": -0.5746075761638436,
+          "extraCutDelta": 0,
+          "missingCutDelta": 1
+        }
+      }
+    },
+    "neg96-ep4": {
+      "objective": 0.9045878087298731,
+      "trimmedBytes": 69349,
+      "threshold": -0.6,
+      "falseCut": 327,
+      "missingCut": 173,
+      "exactRows": 454,
+      "matchedEpochDeltaPP": 0.45360280462347635,
+      "matchedEpochDeltaBytes": 880,
+      "vsT131CapWinnerDeltaPP": 0.33618256677167,
+      "cohortVsChampion": {
+        "old": {
+          "objectiveDeltaPP": 0.3253586657848806,
+          "extraCutDelta": -4,
+          "missingCutDelta": -1
+        },
+        "T54": {
+          "objectiveDeltaPP": 0.6952131549029961,
+          "extraCutDelta": -3,
+          "missingCutDelta": 0
+        },
+        "T55": {
+          "objectiveDeltaPP": -0.4044964872772283,
+          "extraCutDelta": 0,
+          "missingCutDelta": 1
+        },
+        "T56": {
+          "objectiveDeltaPP": -0.38234575131853576,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T57": {
+          "objectiveDeltaPP": 0.0,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T63": {
+          "objectiveDeltaPP": 0.8087158110562709,
+          "extraCutDelta": -5,
+          "missingCutDelta": 4
+        },
+        "T67": {
+          "objectiveDeltaPP": 0.5244786727353512,
+          "extraCutDelta": 2,
+          "missingCutDelta": -4
+        },
+        "T71": {
+          "objectiveDeltaPP": 1.1529955455799268,
+          "extraCutDelta": -12,
+          "missingCutDelta": 4
+        },
+        "T84": {
+          "objectiveDeltaPP": 1.181771998425396,
+          "extraCutDelta": -5,
+          "missingCutDelta": 1
+        },
+        "T92": {
+          "objectiveDeltaPP": 0.44074740149316893,
+          "extraCutDelta": -5,
+          "missingCutDelta": 0
+        },
+        "T99": {
+          "objectiveDeltaPP": 0.21038594021374202,
+          "extraCutDelta": 2,
+          "missingCutDelta": -3
+        },
+        "T109": {
+          "objectiveDeltaPP": -0.4103951404677897,
+          "extraCutDelta": -6,
+          "missingCutDelta": 5
+        }
+      }
+    },
+    "neg96-ep8": {
+      "objective": 0.9014741387642975,
+      "trimmedBytes": 75652,
+      "threshold": -0.6,
+      "falseCut": 285,
+      "missingCut": 215,
+      "exactRows": 458,
+      "matchedEpochDeltaPP": -0.17823567521073613,
+      "matchedEpochDeltaBytes": 891,
+      "vsT131CapWinnerDeltaPP": 0.024815570214109517,
+      "cohortVsChampion": {
+        "old": {
+          "objectiveDeltaPP": -0.4413150080470496,
+          "extraCutDelta": -8,
+          "missingCutDelta": 11
+        },
+        "T54": {
+          "objectiveDeltaPP": 0.28358989713417326,
+          "extraCutDelta": -5,
+          "missingCutDelta": 6
+        },
+        "T55": {
+          "objectiveDeltaPP": -3.5725585839107454,
+          "extraCutDelta": 0,
+          "missingCutDelta": 2
+        },
+        "T56": {
+          "objectiveDeltaPP": 0.49603332492699215,
+          "extraCutDelta": -1,
+          "missingCutDelta": 0
+        },
+        "T57": {
+          "objectiveDeltaPP": 2.0977011494252795,
+          "extraCutDelta": 0,
+          "missingCutDelta": -1
+        },
+        "T63": {
+          "objectiveDeltaPP": 2.8868076539429466,
+          "extraCutDelta": -12,
+          "missingCutDelta": 4
+        },
+        "T67": {
+          "objectiveDeltaPP": 0.44814700219275583,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T71": {
+          "objectiveDeltaPP": 0.008571279825786426,
+          "extraCutDelta": -17,
+          "missingCutDelta": 11
+        },
+        "T84": {
+          "objectiveDeltaPP": 1.5497168135352513,
+          "extraCutDelta": -5,
+          "missingCutDelta": 0
+        },
+        "T92": {
+          "objectiveDeltaPP": 1.339455736683659,
+          "extraCutDelta": -17,
+          "missingCutDelta": 4
+        },
+        "T99": {
+          "objectiveDeltaPP": 0.2660731089495716,
+          "extraCutDelta": -6,
+          "missingCutDelta": 4
+        },
+        "T109": {
+          "objectiveDeltaPP": -0.4031297494777153,
+          "extraCutDelta": -7,
+          "missingCutDelta": 8
+        }
+      }
+    },
+    "posTwo-ep1": {
+      "objective": 0.8781572752815621,
+      "trimmedBytes": 54759,
+      "threshold": -0.3,
+      "falseCut": 339,
+      "missingCut": 324,
+      "exactRows": 389,
+      "matchedEpochDeltaPP": -1.669127559882777,
+      "matchedEpochDeltaBytes": 3052,
+      "vsT131CapWinnerDeltaPP": -2.3068707780594333,
+      "cohortVsChampion": {
+        "old": {
+          "objectiveDeltaPP": -2.8362477288173205,
+          "extraCutDelta": 1,
+          "missingCutDelta": 29
+        },
+        "T54": {
+          "objectiveDeltaPP": -3.9530674415687916,
+          "extraCutDelta": 4,
+          "missingCutDelta": 11
+        },
+        "T55": {
+          "objectiveDeltaPP": -0.7018038343663657,
+          "extraCutDelta": -1,
+          "missingCutDelta": 1
+        },
+        "T56": {
+          "objectiveDeltaPP": 2.5800668174295827,
+          "extraCutDelta": -3,
+          "missingCutDelta": 0
+        },
+        "T57": {
+          "objectiveDeltaPP": 0.0,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T63": {
+          "objectiveDeltaPP": 0.3661910596268414,
+          "extraCutDelta": -3,
+          "missingCutDelta": 10
+        },
+        "T67": {
+          "objectiveDeltaPP": -3.9660231828717363,
+          "extraCutDelta": -3,
+          "missingCutDelta": 17
+        },
+        "T71": {
+          "objectiveDeltaPP": -3.2085168163812794,
+          "extraCutDelta": -2,
+          "missingCutDelta": 23
+        },
+        "T84": {
+          "objectiveDeltaPP": -1.117815122657717,
+          "extraCutDelta": -4,
+          "missingCutDelta": 5
+        },
+        "T92": {
+          "objectiveDeltaPP": -2.7202171543212805,
+          "extraCutDelta": -7,
+          "missingCutDelta": 26
+        },
+        "T99": {
+          "objectiveDeltaPP": -5.099882966280733,
+          "extraCutDelta": 3,
+          "missingCutDelta": 21
+        },
+        "T109": {
+          "objectiveDeltaPP": -1.7313634589253724,
+          "extraCutDelta": -9,
+          "missingCutDelta": 15
+        }
+      }
+    },
+    "posTwo-ep2": {
+      "objective": 0.8952087447097035,
+      "trimmedBytes": 61424,
+      "threshold": -0.6,
+      "falseCut": 389,
+      "missingCut": 175,
+      "exactRows": 429,
+      "matchedEpochDeltaPP": -0.6017238352452936,
+      "matchedEpochDeltaBytes": 1205,
+      "vsT131CapWinnerDeltaPP": -0.6017238352452936,
+      "cohortVsChampion": {
+        "old": {
+          "objectiveDeltaPP": -0.843545027605519,
+          "extraCutDelta": 10,
+          "missingCutDelta": -1
+        },
+        "T54": {
+          "objectiveDeltaPP": -0.58962437813177,
+          "extraCutDelta": 4,
+          "missingCutDelta": 0
+        },
+        "T55": {
+          "objectiveDeltaPP": 0.14781611150800344,
+          "extraCutDelta": 0,
+          "missingCutDelta": -1
+        },
+        "T56": {
+          "objectiveDeltaPP": 0.3301502004701473,
+          "extraCutDelta": 0,
+          "missingCutDelta": -1
+        },
+        "T57": {
+          "objectiveDeltaPP": 0.0,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T63": {
+          "objectiveDeltaPP": 0.9561550452424683,
+          "extraCutDelta": 7,
+          "missingCutDelta": -3
+        },
+        "T67": {
+          "objectiveDeltaPP": -1.0253666658301297,
+          "extraCutDelta": 2,
+          "missingCutDelta": 1
+        },
+        "T71": {
+          "objectiveDeltaPP": 0.26300111853675423,
+          "extraCutDelta": -6,
+          "missingCutDelta": 0
+        },
+        "T84": {
+          "objectiveDeltaPP": 0.3878635151004062,
+          "extraCutDelta": -1,
+          "missingCutDelta": 0
+        },
+        "T92": {
+          "objectiveDeltaPP": -0.922536445838984,
+          "extraCutDelta": -3,
+          "missingCutDelta": 10
+        },
+        "T99": {
+          "objectiveDeltaPP": -1.8417559753713952,
+          "extraCutDelta": 7,
+          "missingCutDelta": 3
+        },
+        "T109": {
+          "objectiveDeltaPP": -1.6646315974212067,
+          "extraCutDelta": 6,
+          "missingCutDelta": 1
+        }
+      }
+    },
+    "posTwo-ep4": {
+      "objective": 0.9046610703418261,
+      "trimmedBytes": 68566,
+      "threshold": -0.6,
+      "falseCut": 306,
+      "missingCut": 196,
+      "exactRows": 453,
+      "matchedEpochDeltaPP": 0.4609289658187743,
+      "matchedEpochDeltaBytes": 97,
+      "vsT131CapWinnerDeltaPP": 0.34350872796696796,
+      "cohortVsChampion": {
+        "old": {
+          "objectiveDeltaPP": 0.2663852606052952,
+          "extraCutDelta": -11,
+          "missingCutDelta": 6
+        },
+        "T54": {
+          "objectiveDeltaPP": 0.34595174575774434,
+          "extraCutDelta": -2,
+          "missingCutDelta": 2
+        },
+        "T55": {
+          "objectiveDeltaPP": -0.6864755567372427,
+          "extraCutDelta": -1,
+          "missingCutDelta": 2
+        },
+        "T56": {
+          "objectiveDeltaPP": 1.0224695924888505,
+          "extraCutDelta": -1,
+          "missingCutDelta": -1
+        },
+        "T57": {
+          "objectiveDeltaPP": 0.0,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T63": {
+          "objectiveDeltaPP": 1.7677548150092925,
+          "extraCutDelta": -7,
+          "missingCutDelta": 0
+        },
+        "T67": {
+          "objectiveDeltaPP": 0.5786388574113177,
+          "extraCutDelta": -1,
+          "missingCutDelta": -2
+        },
+        "T71": {
+          "objectiveDeltaPP": 0.6328753878375393,
+          "extraCutDelta": -13,
+          "missingCutDelta": 7
+        },
+        "T84": {
+          "objectiveDeltaPP": 1.4901588271881372,
+          "extraCutDelta": -3,
+          "missingCutDelta": -1
+        },
+        "T92": {
+          "objectiveDeltaPP": 0.23656926742040563,
+          "extraCutDelta": -12,
+          "missingCutDelta": 10
+        },
+        "T99": {
+          "objectiveDeltaPP": 0.7192258192317058,
+          "extraCutDelta": -7,
+          "missingCutDelta": 5
+        },
+        "T109": {
+          "objectiveDeltaPP": -1.4802146069925692,
+          "extraCutDelta": 1,
+          "missingCutDelta": 2
+        }
+      }
+    },
+    "posTwo-ep8": {
+      "objective": 0.9019618581408273,
+      "trimmedBytes": 75738,
+      "threshold": -0.6,
+      "falseCut": 285,
+      "missingCut": 203,
+      "exactRows": 458,
+      "matchedEpochDeltaPP": -0.12946373755775564,
+      "matchedEpochDeltaBytes": 977,
+      "vsT131CapWinnerDeltaPP": 0.07358750786709001,
+      "cohortVsChampion": {
+        "old": {
+          "objectiveDeltaPP": -0.7138095101986042,
+          "extraCutDelta": -7,
+          "missingCutDelta": 10
+        },
+        "T54": {
+          "objectiveDeltaPP": 1.3279169446210437,
+          "extraCutDelta": -5,
+          "missingCutDelta": 0
+        },
+        "T55": {
+          "objectiveDeltaPP": -3.3236515170648184,
+          "extraCutDelta": -1,
+          "missingCutDelta": 0
+        },
+        "T56": {
+          "objectiveDeltaPP": 1.9034824193708721,
+          "extraCutDelta": -2,
+          "missingCutDelta": -1
+        },
+        "T57": {
+          "objectiveDeltaPP": 0.0,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T63": {
+          "objectiveDeltaPP": 3.224006842139737,
+          "extraCutDelta": -9,
+          "missingCutDelta": 2
+        },
+        "T67": {
+          "objectiveDeltaPP": -0.010401979582552734,
+          "extraCutDelta": -3,
+          "missingCutDelta": 1
+        },
+        "T71": {
+          "objectiveDeltaPP": 1.319327341816745,
+          "extraCutDelta": -16,
+          "missingCutDelta": 8
+        },
+        "T84": {
+          "objectiveDeltaPP": 3.2442311370982635,
+          "extraCutDelta": -7,
+          "missingCutDelta": -1
+        },
+        "T92": {
+          "objectiveDeltaPP": 0.49152286178113513,
+          "extraCutDelta": -14,
+          "missingCutDelta": 8
+        },
+        "T99": {
+          "objectiveDeltaPP": 3.5395677431604655,
+          "extraCutDelta": -13,
+          "missingCutDelta": 0
+        },
+        "T109": {
+          "objectiveDeltaPP": -2.2451720080803206,
+          "extraCutDelta": -1,
+          "missingCutDelta": 10
+        }
+      }
+    },
+    "zeroBase-ep1": {
+      "objective": 0.8948485508803898,
+      "trimmedBytes": 51707,
+      "threshold": -0.3,
+      "falseCut": 314,
+      "missingCut": 246,
+      "exactRows": 423,
+      "matchedEpochDeltaPP": 0.0,
+      "matchedEpochDeltaBytes": 0,
+      "vsT131CapWinnerDeltaPP": -0.6377432181766562,
+      "cohortVsChampion": {
+        "old": {
+          "objectiveDeltaPP": -0.8371595731682224,
+          "extraCutDelta": -6,
+          "missingCutDelta": 11
+        },
+        "T54": {
+          "objectiveDeltaPP": 0.7632054266044186,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T55": {
+          "objectiveDeltaPP": -1.762822197774494,
+          "extraCutDelta": -1,
+          "missingCutDelta": 3
+        },
+        "T56": {
+          "objectiveDeltaPP": 0.884756144051646,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T57": {
+          "objectiveDeltaPP": 0.0,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T63": {
+          "objectiveDeltaPP": 1.3589014140113487,
+          "extraCutDelta": -5,
+          "missingCutDelta": 4
+        },
+        "T67": {
+          "objectiveDeltaPP": -1.5378150220048292,
+          "extraCutDelta": -1,
+          "missingCutDelta": 7
+        },
+        "T71": {
+          "objectiveDeltaPP": -2.125356784295529,
+          "extraCutDelta": -10,
+          "missingCutDelta": 20
+        },
+        "T84": {
+          "objectiveDeltaPP": -0.09813848231357003,
+          "extraCutDelta": -3,
+          "missingCutDelta": 5
+        },
+        "T92": {
+          "objectiveDeltaPP": 0.033294342343759276,
+          "extraCutDelta": -14,
+          "missingCutDelta": 13
+        },
+        "T99": {
+          "objectiveDeltaPP": 0.23390306340012046,
+          "extraCutDelta": -9,
+          "missingCutDelta": 8
+        },
+        "T109": {
+          "objectiveDeltaPP": -2.5715233990588726,
+          "extraCutDelta": 0,
+          "missingCutDelta": 9
+        }
+      }
+    },
+    "zeroBase-ep2": {
+      "objective": 0.9012259830621564,
+      "trimmedBytes": 60219,
+      "threshold": -0.6,
+      "falseCut": 363,
+      "missingCut": 166,
+      "exactRows": 444,
+      "matchedEpochDeltaPP": 0.0,
+      "matchedEpochDeltaBytes": 0,
+      "vsT131CapWinnerDeltaPP": 0.0,
+      "cohortVsChampion": {
+        "old": {
+          "objectiveDeltaPP": 0.0,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T54": {
+          "objectiveDeltaPP": 0.0,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T55": {
+          "objectiveDeltaPP": 0.0,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T56": {
+          "objectiveDeltaPP": 0.0,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T57": {
+          "objectiveDeltaPP": 0.0,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T63": {
+          "objectiveDeltaPP": 0.0,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T67": {
+          "objectiveDeltaPP": 0.0,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T71": {
+          "objectiveDeltaPP": 0.0,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T84": {
+          "objectiveDeltaPP": 0.0,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T92": {
+          "objectiveDeltaPP": 0.0,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T99": {
+          "objectiveDeltaPP": 0.0,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T109": {
+          "objectiveDeltaPP": 0.0,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        }
+      }
+    },
+    "zeroBase-ep4": {
+      "objective": 0.9000517806836383,
+      "trimmedBytes": 68469,
+      "threshold": -0.3,
+      "falseCut": 267,
+      "missingCut": 255,
+      "exactRows": 448,
+      "matchedEpochDeltaPP": 0.0,
+      "matchedEpochDeltaBytes": 0,
+      "vsT131CapWinnerDeltaPP": -0.11742023785180633,
+      "cohortVsChampion": {
+        "old": {
+          "objectiveDeltaPP": -0.5829591179538518,
+          "extraCutDelta": -10,
+          "missingCutDelta": 15
+        },
+        "T54": {
+          "objectiveDeltaPP": -0.3927639418659812,
+          "extraCutDelta": -6,
+          "missingCutDelta": 7
+        },
+        "T55": {
+          "objectiveDeltaPP": -0.8108235138689635,
+          "extraCutDelta": 0,
+          "missingCutDelta": 2
+        },
+        "T56": {
+          "objectiveDeltaPP": 1.1912204907024049,
+          "extraCutDelta": -1,
+          "missingCutDelta": 0
+        },
+        "T57": {
+          "objectiveDeltaPP": 0.0,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T63": {
+          "objectiveDeltaPP": 1.8932666227616357,
+          "extraCutDelta": -10,
+          "missingCutDelta": 7
+        },
+        "T67": {
+          "objectiveDeltaPP": -0.11543151064150603,
+          "extraCutDelta": -1,
+          "missingCutDelta": 5
+        },
+        "T71": {
+          "objectiveDeltaPP": -0.06545815510803354,
+          "extraCutDelta": -20,
+          "missingCutDelta": 18
+        },
+        "T84": {
+          "objectiveDeltaPP": 1.4023915967982803,
+          "extraCutDelta": -8,
+          "missingCutDelta": 4
+        },
+        "T92": {
+          "objectiveDeltaPP": 0.5489063052163345,
+          "extraCutDelta": -18,
+          "missingCutDelta": 12
+        },
+        "T99": {
+          "objectiveDeltaPP": 1.633189416877101,
+          "extraCutDelta": -15,
+          "missingCutDelta": 9
+        },
+        "T109": {
+          "objectiveDeltaPP": -1.4551922461184086,
+          "extraCutDelta": -7,
+          "missingCutDelta": 10
+        }
+      }
+    },
+    "zeroBase-ep8": {
+      "objective": 0.9032564955164049,
+      "trimmedBytes": 74761,
+      "threshold": -0.3,
+      "falseCut": 236,
+      "missingCut": 267,
+      "exactRows": 452,
+      "matchedEpochDeltaPP": 0.0,
+      "matchedEpochDeltaBytes": 0,
+      "vsT131CapWinnerDeltaPP": 0.20305124542484565,
+      "cohortVsChampion": {
+        "old": {
+          "objectiveDeltaPP": 0.20304266330311016,
+          "extraCutDelta": -21,
+          "missingCutDelta": 17
+        },
+        "T54": {
+          "objectiveDeltaPP": -0.8922024379145022,
+          "extraCutDelta": -7,
+          "missingCutDelta": 12
+        },
+        "T55": {
+          "objectiveDeltaPP": -3.731414512388298,
+          "extraCutDelta": -2,
+          "missingCutDelta": 3
+        },
+        "T56": {
+          "objectiveDeltaPP": 1.8647305702122474,
+          "extraCutDelta": -3,
+          "missingCutDelta": 1
+        },
+        "T57": {
+          "objectiveDeltaPP": 0.0,
+          "extraCutDelta": 0,
+          "missingCutDelta": 0
+        },
+        "T63": {
+          "objectiveDeltaPP": 2.5982574023593386,
+          "extraCutDelta": -15,
+          "missingCutDelta": 8
+        },
+        "T67": {
+          "objectiveDeltaPP": -0.4506372145601789,
+          "extraCutDelta": -1,
+          "missingCutDelta": 4
+        },
+        "T71": {
+          "objectiveDeltaPP": 0.11266648302072912,
+          "extraCutDelta": -27,
+          "missingCutDelta": 20
+        },
+        "T84": {
+          "objectiveDeltaPP": 0.10267664690983835,
+          "extraCutDelta": -7,
+          "missingCutDelta": 6
+        },
+        "T92": {
+          "objectiveDeltaPP": 0.8901632314856633,
+          "extraCutDelta": -19,
+          "missingCutDelta": 11
+        },
+        "T99": {
+          "objectiveDeltaPP": 1.8296289033205793,
+          "extraCutDelta": -12,
+          "missingCutDelta": 6
+        },
+        "T109": {
+          "objectiveDeltaPP": -0.09021096943317986,
+          "extraCutDelta": -13,
+          "missingCutDelta": 13
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "scope": "T126 matched active vs random addition fit only, old and eleven equal fresh cohorts include T109. Exact whole-row count and trusted position budget by stratum. Hard-S ep8 teacher + identical mixed/teacher 2bit. Fixed-threshold/checkpoint contrasts included. No official or held. Different labels/text/content within matched strata are treatment composition; active selection biased, not randomized intervention.",
+  "match": {
+    "scope": "T126 strict clean T116 active-extra vs random. Same v11 trusted S/L base (verified frozen T114 hash), all 148 random accepted rows and equally many deterministically matched active rows. Exact trusted legal position total in each source/length stratum, whole rows, matching only counts/length (no labels/outcomes). T114 hard-S trainer. No historical weak labels read. Active/random not randomized treatment: a selected matched subset; composition differences within stratum can remain, no universal causal claim.",
+    "baseRows": 9513,
+    "baseTrustedPositions": 291820,
+    "baseSHA256": "b223fb46d08a42a0a385eee9da240eea3354f2d436c1264d3768173d50c68b06",
+    "byStratum": {
+      "authored-multiregister-v8:1": {
+        "randomRows": 9,
+        "activePoolRows": 47,
+        "matchedRows": 9,
+        "randomPositions": 406,
+        "activePositions": 406,
+        "exactPositionCountPairs": 7,
+        "releasedGreedyPairs": 1,
+        "randomChars": 598,
+        "activeChars": 583,
+        "sumAbsPositionDifference": 6,
+        "randomSpositive": 95,
+        "activeSpositive": 95,
+        "randomLpositive": 95,
+        "activeLpositive": 93
+      },
+      "tatoeba:0": {
+        "randomRows": 59,
+        "activePoolRows": 287,
+        "matchedRows": 59,
+        "randomPositions": 790,
+        "activePositions": 790,
+        "exactPositionCountPairs": 56,
+        "releasedGreedyPairs": 0,
+        "randomChars": 1246,
+        "activeChars": 1246,
+        "sumAbsPositionDifference": 16,
+        "randomSpositive": 268,
+        "activeSpositive": 242,
+        "randomLpositive": 268,
+        "activeLpositive": 241
+      },
+      "wiki:0": {
+        "randomRows": 30,
+        "activePoolRows": 154,
+        "matchedRows": 30,
+        "randomPositions": 561,
+        "activePositions": 561,
+        "exactPositionCountPairs": 28,
+        "releasedGreedyPairs": 1,
+        "randomChars": 915,
+        "activeChars": 934,
+        "sumAbsPositionDifference": 6,
+        "randomSpositive": 101,
+        "activeSpositive": 85,
+        "randomLpositive": 89,
+        "activeLpositive": 55
+      },
+      "wiki:1": {
+        "randomRows": 25,
+        "activePoolRows": 120,
+        "matchedRows": 25,
+        "randomPositions": 832,
+        "activePositions": 832,
+        "exactPositionCountPairs": 23,
+        "releasedGreedyPairs": 1,
+        "randomChars": 1391,
+        "activeChars": 1402,
+        "sumAbsPositionDifference": 12,
+        "randomSpositive": 182,
+        "activeSpositive": 114,
+        "randomLpositive": 160,
+        "activeLpositive": 95
+      },
+      "wiki:2": {
+        "randomRows": 25,
+        "activePoolRows": 121,
+        "matchedRows": 25,
+        "randomPositions": 1749,
+        "activePositions": 1749,
+        "exactPositionCountPairs": 21,
+        "releasedGreedyPairs": 0,
+        "randomChars": 2954,
+        "activeChars": 2977,
+        "sumAbsPositionDifference": 46,
+        "randomSpositive": 425,
+        "activeSpositive": 371,
+        "randomLpositive": 406,
+        "activeLpositive": 338
+      }
+    },
+    "totals": {
+      "active": {
+        "addedRows": 148,
+        "addedPositions": 4338,
+        "totalRows": 9661,
+        "totalPositions": 296158,
+        "addedSpositive": 907,
+        "addedLpositive": 822,
+        "addedChars": 7142
+      },
+      "random": {
+        "addedRows": 148,
+        "addedPositions": 4338,
+        "totalRows": 9661,
+        "totalPositions": 296158,
+        "addedSpositive": 1071,
+        "addedLpositive": 1018,
+        "addedChars": 7104
+      }
+    },
+    "pairsExactPositions": 135
+  },
+  "teacher": {
+    "bestPerArm": {
+      "active": {
+        "id": "active-ep8",
+        "objective": 0.9061659014005468,
+        "threshold": -0.6,
+        "rawBytes": 1078041,
+        "old": 0.8910016011724946,
+        "fresh": 0.921330201628599
+      },
+      "random": {
+        "id": "random-ep8",
+        "objective": 0.9059231309689147,
+        "threshold": -0.6,
+        "rawBytes": 1078040,
+        "old": 0.8920199755356205,
+        "fresh": 0.919826286402209
+      }
+    },
+    "activeMinusRandomPP": 0.024277043163201117,
+    "oldDeltaPP": -0.10183743631259068,
+    "freshDeltaPP": 0.15039152263900402,
+    "frozenControl": {
+      "id": "T114-hardS-frozen",
+      "objective": 0.9068511560457366,
+      "rawBytes": 1078041,
+      "threshold": -0.6,
+      "old": 0.8936416764971624,
+      "fresh": 0.9200606355943107
+    },
+    "pairedCandidates": [
+      {
+        "recipe": "ep8",
+        "independentlySelectedThresholdDeltaPP": 0.024277043163201117,
+        "fixedThresholdDeltaPP": {
+          "-0.6": 0.024277043163201117,
+          "-0.3": -0.08288277605239536,
+          "0": -0.033560431653234524,
+          "0.3": -0.14687581396326532,
+          "0.6": 0.05307011659640981
+        }
+      }
+    ],
+    "byCohortPP": {
+      "old": -0.10183743631259068,
+      "T54": 0.7093050109526544,
+      "T55": -0.14081361851379093,
+      "T56": 0.0,
+      "T57": 0.0,
+      "T63": 0.1672645241431736,
+      "T67": 0.5767357599006595,
+      "T71": 0.051488174291103306,
+      "T84": 0.0,
+      "T92": 0.12170449047804732,
+      "T99": 0.16862240777727466,
+      "T109": 0.0
+    }
+  },
+  "student": {
+    "bestPerArm": {
+      "active": {
+        "id": "active-mix-ep0",
+        "objective": 0.8973073997632639,
+        "threshold": -0.3,
+        "rawBytes": 95101,
+        "old": 0.8869117885542916,
+        "fresh": 0.9077030109722362,
+        "diskBytes": 69162
+      },
+      "random": {
+        "id": "random-mix-ep0",
+        "objective": 0.8981453971467871,
+        "threshold": 0,
+        "rawBytes": 95099,
+        "old": 0.8877114790639715,
+        "fresh": 0.9085793152296027,
+        "diskBytes": 69488
+      }
+    },
+    "activeMinusRandomPP": -0.08379973835231924,
+    "oldDeltaPP": -0.07996905096798734,
+    "freshDeltaPP": -0.08763042573665114,
+    "frozenControl": {
+      "id": "T117-hardS-frozen",
+      "objective": 0.8990586791595938,
+      "rawBytes": 69034,
+      "threshold": -0.3,
+      "old": 0.889326446793675,
+      "fresh": 0.9087909115255127
+    },
+    "pairedCandidates": [
+      {
+        "recipe": "mix-ep0",
+        "independentlySelectedThresholdDeltaPP": -0.08379973835231924,
+        "fixedThresholdDeltaPP": {
+          "-0.6": -0.3943557407865672,
+          "-0.3": 0.060313443775239506,
+          "0": -0.3581842012151948,
+          "0.3": 0.35114225503067864,
+          "0.6": -0.385835400975143
+        }
+      },
+      {
+        "recipe": "mix-ep1",
+        "independentlySelectedThresholdDeltaPP": -0.23219547696375908,
+        "fixedThresholdDeltaPP": {
+          "-0.6": -0.42575603932786255,
+          "-0.3": -0.08115791894119928,
+          "0": -0.46655310886033474,
+          "0.3": 0.22938814849412514,
+          "0.6": -0.5463516061124496
+        }
+      },
+      {
+        "recipe": "mix-ep2",
+        "independentlySelectedThresholdDeltaPP": -0.4435685094778985,
+        "fixedThresholdDeltaPP": {
+          "-0.6": -0.7902043794420277,
+          "-0.3": -0.17800376076941848,
+          "0": -0.86261624395505,
+          "0.3": 0.87347014130148,
+          "0.6": 0.3068705290897311
+        }
+      },
+      {
+        "recipe": "mix-ep4",
+        "independentlySelectedThresholdDeltaPP": 0.05151285483436796,
+        "fixedThresholdDeltaPP": {
+          "-0.6": -0.4161842564683882,
+          "-0.3": -0.31447480023421015,
+          "0": -0.1495076532623152,
+          "0.3": 0.8152428912557963,
+          "0.6": -0.4276208153223604
+        }
+      },
+      {
+        "recipe": "teacher-ep0",
+        "independentlySelectedThresholdDeltaPP": -0.3608757611318292,
+        "fixedThresholdDeltaPP": {
+          "-0.6": -0.3608757611318292,
+          "-0.3": 0.2382413450929488,
+          "0": -0.385835400975143,
+          "0.3": -0.05094222891490752,
+          "0.6": 1.6760750053352202
+        }
+      },
+      {
+        "recipe": "teacher-ep1",
+        "independentlySelectedThresholdDeltaPP": -0.5523460018935222,
+        "fixedThresholdDeltaPP": {
+          "-0.6": -0.36246779693815956,
+          "-0.3": -0.5523460018935222,
+          "0": -0.5532510478554742,
+          "0.3": -0.5174803115646553,
+          "0.6": 0.0734019754922488
+        }
+      },
+      {
+        "recipe": "teacher-ep2",
+        "independentlySelectedThresholdDeltaPP": 0.21622468278864604,
+        "fixedThresholdDeltaPP": {
+          "-0.6": -0.17472602234188672,
+          "-0.3": -0.14910032715613752,
+          "0": 0.25615595493734267,
+          "0.3": 0.017425261140258108,
+          "0.6": 0.6826199323309079
+        }
+      },
+      {
+        "recipe": "teacher-ep4",
+        "independentlySelectedThresholdDeltaPP": 0.14476939145084966,
+        "fixedThresholdDeltaPP": {
+          "-0.6": 0.01380040035992014,
+          "-0.3": -0.04561029299986474,
+          "0": 0.14476939145084966,
+          "0.3": 0.15862939867307135,
+          "0.6": 0.6904260344404722
+        }
+      }
+    ],
+    "byCohortPP": {
+      "old": -0.07996905096798734,
+      "T54": -0.45668025115273014,
+      "T55": 0.5786358166281258,
+      "T56": -0.16588312445684483,
+      "T57": 0.0,
+      "T63": -0.675058056870459,
+      "T67": 0.9104524208204734,
+      "T71": 0.516275060064586,
+      "T84": 0.2043156209480812,
+      "T92": -1.1358137950647218,
+      "T99": -0.7596901090010877,
+      "T109": 0.019511734981469964
+    },
+    "activeDeltaFromFrozenControlPP": -0.17512793963299078,
+    "randomDeltaFromFrozenControlPP": -0.09132820128067154
+  }
+}

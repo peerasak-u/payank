@@ -1,0 +1,85 @@
+{
+  "scope": "Strict nested annotation gate; evaluation requires three identical high labels, training masks all A/B/C disagreements without majority override; non-Thai disputed positions counted separately (only legal Thai positions trained); subjective uncertainty quarantined. AI agreement is not human gold; report acceptance to avoid obscuring evaluation selection bias.",
+  "stats": {
+    "bothLegal": 798,
+    "bothExact": 532,
+    "uncertainAB": 66,
+    "invalidAB": 2,
+    "reject:review uncertainty": 92,
+    "reject:evaluation not unanimous": 285
+  },
+  "byPartition": {
+    "fit": {
+      "rows": 211,
+      "long80plus": 14,
+      "partial": 0
+    },
+    "held": {
+      "rows": 210,
+      "long80plus": 9,
+      "partial": 0
+    }
+  },
+  "acceptance": {
+    "fit:wiki:short": {
+      "total": 75,
+      "accepted": 31
+    },
+    "held:tatoeba:short": {
+      "total": 160,
+      "accepted": 135
+    },
+    "fit:tatoeba:short": {
+      "total": 160,
+      "accepted": 129
+    },
+    "held:wiki:long": {
+      "total": 60,
+      "accepted": 9
+    },
+    "held:authored-multiregister-v8:short": {
+      "total": 80,
+      "accepted": 32
+    },
+    "fit:authored-multiregister-v8:short": {
+      "total": 80,
+      "accepted": 30
+    },
+    "fit:syntheticNER:short": {
+      "total": 22,
+      "accepted": 7
+    },
+    "held:wiki:short": {
+      "total": 75,
+      "accepted": 25
+    },
+    "fit:wiki:long": {
+      "total": 60,
+      "accepted": 14
+    },
+    "fit:syntheticNER:long": {
+      "total": 3,
+      "accepted": 0
+    },
+    "held:syntheticNER:short": {
+      "total": 22,
+      "accepted": 9
+    },
+    "held:syntheticNER:long": {
+      "total": 3,
+      "accepted": 0
+    }
+  },
+  "nonThaiDisputes": 0,
+  "accepted": 421,
+  "quarantined": 379,
+  "third": 798,
+  "partialDiagnostic": {
+    "rows": 283,
+    "fit": 145,
+    "held": 138,
+    "long80plus": 69,
+    "scope": "Separate stable-position boundary diagnostic only; never train or whole-sentence Word F1."
+  },
+  "sha256": "eb0df323429dfea2fdc7bf43e5108d944f7cf113e63215448bf8fb2d16b52314"
+}

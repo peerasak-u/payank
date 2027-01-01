@@ -1,0 +1,141 @@
+{
+  "scope": "Conservative source formatting trim: only leading space/tab, whole-line // comments; preserve line breaks (ASI) and skip possible multiline templates/escaped newlines. No grammar/parameter changes, weights remain lossless.",
+  "models": {
+    "drop10-ep1": {
+      "rawPackageBytes": 55347,
+      "trimmedPackageBytes": 52048,
+      "savedBytes": 3299,
+      "source": "payank-t137-qat-context-dropout/packed/drop10-ep1",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "drop10-ep2": {
+      "rawPackageBytes": 63944,
+      "trimmedPackageBytes": 60645,
+      "savedBytes": 3299,
+      "source": "payank-t137-qat-context-dropout/packed/drop10-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "drop10-ep4": {
+      "rawPackageBytes": 72182,
+      "trimmedPackageBytes": 68883,
+      "savedBytes": 3299,
+      "source": "payank-t137-qat-context-dropout/packed/drop10-ep4",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "drop10-ep8": {
+      "rawPackageBytes": 78376,
+      "trimmedPackageBytes": 75077,
+      "savedBytes": 3299,
+      "source": "payank-t137-qat-context-dropout/packed/drop10-ep8",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "drop20-ep1": {
+      "rawPackageBytes": 55677,
+      "trimmedPackageBytes": 52378,
+      "savedBytes": 3299,
+      "source": "payank-t137-qat-context-dropout/packed/drop20-ep1",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "drop20-ep2": {
+      "rawPackageBytes": 64369,
+      "trimmedPackageBytes": 61070,
+      "savedBytes": 3299,
+      "source": "payank-t137-qat-context-dropout/packed/drop20-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "drop20-ep4": {
+      "rawPackageBytes": 72549,
+      "trimmedPackageBytes": 69250,
+      "savedBytes": 3299,
+      "source": "payank-t137-qat-context-dropout/packed/drop20-ep4",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "drop20-ep8": {
+      "rawPackageBytes": 78735,
+      "trimmedPackageBytes": 75436,
+      "savedBytes": 3299,
+      "source": "payank-t137-qat-context-dropout/packed/drop20-ep8",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    }
+  }
+}

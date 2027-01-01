@@ -1,0 +1,122 @@
+{
+  "scope": "Predeclared best per arm, best unrestricted fit, and best fit among all checkpoints within 67725 bytes trimmed rANS package. Candidate thresholds selected on same frozen fit only. No held/official.",
+  "control": {
+    "id": "T117-hardS-frozen",
+    "objective": 0.8990586791595938,
+    "fitDeltaPP": null,
+    "rawBytes": 95100,
+    "packedBytes": null,
+    "trimmedBytes": 69034,
+    "threshold": -0.3,
+    "fitsCap": null
+  },
+  "controlFixedThreshold": -0.3,
+  "controlSameGrid": {
+    "threshold": -0.3,
+    "objective": 0.8990586791595938
+  },
+  "best": {
+    "id": "pos120-ep8",
+    "objective": 0.903172056560754,
+    "fitDeltaPP": 0.41133774011602453,
+    "rawBytes": 94854,
+    "packedBytes": 77502,
+    "trimmedBytes": 74203,
+    "threshold": -0.3,
+    "fitsCap": false
+  },
+  "bestWithin67725Bytes": {
+    "id": "neg120-ep4",
+    "objective": 0.9025845768182567,
+    "fitDeltaPP": 0.35258976586628465,
+    "rawBytes": 94854,
+    "packedBytes": 70979,
+    "trimmedBytes": 67680,
+    "threshold": -0.6,
+    "fitsCap": true
+  },
+  "bestByArm": {
+    "neg120": {
+      "id": "neg120-ep4",
+      "objective": 0.9025845768182567,
+      "fitDeltaPP": 0.35258976586628465,
+      "rawBytes": 94854,
+      "packedBytes": 70979,
+      "trimmedBytes": 67680,
+      "threshold": -0.6,
+      "fitsCap": true
+    },
+    "pos120": {
+      "id": "pos120-ep8",
+      "objective": 0.903172056560754,
+      "fitDeltaPP": 0.41133774011602453,
+      "rawBytes": 94854,
+      "packedBytes": 77502,
+      "trimmedBytes": 74203,
+      "threshold": -0.3,
+      "fitsCap": false
+    },
+    "zeroBase": {
+      "id": "zeroBase-ep4",
+      "objective": 0.9007869670641122,
+      "fitDeltaPP": 0.17282879045183996,
+      "rawBytes": 94854,
+      "packedBytes": 71024,
+      "trimmedBytes": 67725,
+      "threshold": -0.6,
+      "fitsCap": true
+    }
+  },
+  "pareto": [
+    {
+      "id": "neg120-ep1",
+      "objective": 0.8926325882073756,
+      "fitDeltaPP": -0.6426090952218244,
+      "rawBytes": 94854,
+      "packedBytes": 53617,
+      "trimmedBytes": 50318,
+      "threshold": -0.6,
+      "fitsCap": true
+    },
+    {
+      "id": "neg120-ep2",
+      "objective": 0.8960735345264164,
+      "fitDeltaPP": -0.298514463317745,
+      "rawBytes": 94854,
+      "packedBytes": 62440,
+      "trimmedBytes": 59141,
+      "threshold": -0.3,
+      "fitsCap": true
+    },
+    {
+      "id": "neg120-ep4",
+      "objective": 0.9025845768182567,
+      "fitDeltaPP": 0.35258976586628465,
+      "rawBytes": 94854,
+      "packedBytes": 70979,
+      "trimmedBytes": 67680,
+      "threshold": -0.6,
+      "fitsCap": true
+    },
+    {
+      "id": "pos120-ep8",
+      "objective": 0.903172056560754,
+      "fitDeltaPP": 0.41133774011602453,
+      "rawBytes": 94854,
+      "packedBytes": 77502,
+      "trimmedBytes": 74203,
+      "threshold": -0.3,
+      "fitsCap": false
+    },
+    {
+      "id": "zeroBase-ep2",
+      "objective": 0.8974034551109473,
+      "fitDeltaPP": -0.16552240486464864,
+      "rawBytes": 94854,
+      "packedBytes": 62536,
+      "trimmedBytes": 59237,
+      "threshold": -0.3,
+      "fitsCap": true
+    }
+  ]
+}

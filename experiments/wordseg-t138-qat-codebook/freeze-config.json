@@ -1,0 +1,66 @@
+{
+  "scope": "T138 v13 corrected corpus T131 unchanged unweighted zero-init QAT seed/optimizer/rate/epochs/codebook scale and 31-feature runtime; only integer codebook shape changes, exact zero idx2. Four predeclared arms. Latent min/max from actual level minimum/maximum, nearest-code projection tie to zero preserved. Compare exact T131 zeroBase control, static rANS+trim caps 60,219 B and 67,725 B; fit-only old+T54..T109, no held/official.",
+  "matrixSHA256": "c154a90d9afd7fe293b4bb008b320442f6a437ee16cf17fcb204d0cfad90e8e5",
+  "positions": 324916,
+  "features": 31,
+  "removedFeatureColumns": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "bits": 18,
+  "levels": {
+    "zeroBase": [
+      -127,
+      -32,
+      0,
+      33
+    ],
+    "neg96": [
+      -96,
+      -32,
+      0,
+      32
+    ],
+    "neg64": [
+      -64,
+      -16,
+      0,
+      32
+    ],
+    "posTwo": [
+      -64,
+      16,
+      0,
+      48
+    ]
+  },
+  "seed": 6101,
+  "epochs": 8,
+  "scale": 0.01432486979788792,
+  "penalties": [
+    0
+  ],
+  "checkpoints": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "thresholdGrid": [
+    -0.6,
+    -0.3,
+    0,
+    0.3,
+    0.6
+  ],
+  "maxTrimmedBytes": 60219,
+  "historicCapBytes": 67725
+}

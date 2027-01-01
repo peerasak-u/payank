@@ -1,0 +1,22 @@
+{
+  "scope": "All 8 lossless restored weight SHA verified; raw/final vs trimmed output parity on same frozen fit only for selected per-arm and size winner; no held or official read.",
+  "models": {
+    "hard15-ep2": {
+      "fitRows": 785,
+      "allExact": true
+    },
+    "normal-ep8": {
+      "fitRows": 785,
+      "allExact": true
+    },
+    "normal-ep2": {
+      "fitRows": 785,
+      "allExact": true
+    },
+    "hard15-ep1": {
+      "fitRows": 785,
+      "allExact": true
+    }
+  },
+  "allWeightParity": 8
+}

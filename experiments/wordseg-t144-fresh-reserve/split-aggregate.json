@@ -1,0 +1,28 @@
+{
+  "scope": "Three independent original fresh-validation-only raw generators; freeze family split before annotation. Exact normalized and Jaccard 5gram >=.82 across prior corpora and different new families removed; within-family meaningful contrast permitted. No official examples used to construct data.",
+  "rows": 360,
+  "families": 90,
+  "partitions": {
+    "fit": 180,
+    "held": 180
+  },
+  "long80plus": {
+    "held": 69,
+    "fit": 60
+  },
+  "by_source": {
+    "everyday": 120,
+    "news": 120,
+    "mixed": 120
+  },
+  "groups": [
+    60,
+    60,
+    60,
+    60,
+    60,
+    60
+  ],
+  "dropped": 0,
+  "rawMapSha256": "99236c69d38941d9065af6b168155ca8f8b586947d095dcd9ee6bf1905c2969a"
+}

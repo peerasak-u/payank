@@ -1,0 +1,39 @@
+{
+  "scope": "Train-only trusted matrix, first 41 hashed columns map by namespace. Verify labels unchanged, mapping bounds and isolated ranges; corpus parity separately.",
+  "positions": 291820,
+  "sourceSha256": "b223fb46d08a42a0a385eee9da240eea3354f2d436c1264d3768173d50c68b06",
+  "arms": {
+    "all41": {
+      "coefficients": 262144,
+      "observed": 262137,
+      "structuralUnique": 259736,
+      "literalUnique": 260518,
+      "sharedBuckets": 258117,
+      "matrixSha256": "146f7650d28a11ea2f6b0064b9d33fd912bc9ede9ef1d809b502ba07b70bb504"
+    },
+    "split17": {
+      "coefficients": 262144,
+      "observed": 262134,
+      "structuralUnique": 131063,
+      "literalUnique": 131071,
+      "sharedBuckets": 0,
+      "matrixSha256": "44cee1a9b29bc4974d93723928fc5518e7f01489370c9faef570fd70e47431ac"
+    },
+    "split1716": {
+      "coefficients": 196608,
+      "observed": 196599,
+      "structuralUnique": 131063,
+      "literalUnique": 65536,
+      "sharedBuckets": 0,
+      "matrixSha256": "d3650c6c884bcc19eb4fb522738658f7d840a2e570a05ae10e294f2cb4458df9"
+    },
+    "split1617": {
+      "coefficients": 196608,
+      "observed": 196607,
+      "structuralUnique": 65536,
+      "literalUnique": 131071,
+      "sharedBuckets": 0,
+      "matrixSha256": "9b8a2b4f1750f1ac49dae5109e9b72cb26cfc83518a4ca81e9f11e24660738e6"
+    }
+  }
+}

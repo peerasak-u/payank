@@ -1,0 +1,22 @@
+{
+  "scope": "All 8 lossless restored weight SHA verified; raw/final vs trimmed output parity on same frozen fit only for selected per-arm and size winner; no held or official read.",
+  "models": {
+    "drop10-ep8": {
+      "fitRows": 785,
+      "allExact": true
+    },
+    "drop20-ep8": {
+      "fitRows": 785,
+      "allExact": true
+    },
+    "drop10-ep1": {
+      "fitRows": 785,
+      "allExact": true
+    },
+    "drop10-ep2": {
+      "fitRows": 785,
+      "allExact": true
+    }
+  },
+  "allWeightParity": 8
+}

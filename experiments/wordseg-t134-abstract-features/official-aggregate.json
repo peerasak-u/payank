@@ -1,0 +1,59 @@
+{
+  "scope": "T134 abstract orthographic features true QAT, fit-frozen source-only compact winner at 67,703B within prior T130 cap; no official tuning; no official/held used in training or selection.",
+  "baseline": {
+    "wordF1": 80.23043665709936,
+    "boundaryF1": 90.45384999499659,
+    "rawBytes": 291709
+  },
+  "arms": {
+    "zeroBase-ep4": {
+      "wordF1": 79.2619454297428,
+      "boundaryF1": 90.06312030179117,
+      "rawBytes": 95860,
+      "sets": {
+        "ws160": {
+          "rows": 160,
+          "wordF1": 81.4270724029381,
+          "boundaryF1": 90.17875075316329,
+          "predictionSha256": "0c6b31be48dd04d9af8ab9fee0089bdb86f046fae622ee9a3d74190bf6819faa"
+        },
+        "tud": {
+          "rows": 363,
+          "wordF1": 81.01956608545188,
+          "boundaryF1": 91.79785894206549,
+          "predictionSha256": "ddd7fb6fd9d4b0a07f06e6a0481f060b7fc9cd1b5148faf437eea96ca026e401"
+        },
+        "pud": {
+          "rows": 1000,
+          "wordF1": 78.53877164928718,
+          "boundaryF1": 90.8188715902229,
+          "predictionSha256": "57296a57b8afc00d4370ded564550b260e102cae7f1d681f8d38a2cd45e5213d"
+        },
+        "orchidndd": {
+          "rows": 1747,
+          "wordF1": 81.43520806563211,
+          "boundaryF1": 90.06499026517125,
+          "predictionSha256": "2f9b37b7adae20ef11aa73c4fdccb1a15e44f0eef8d21d7e3a17e2b63b98b4cd"
+        },
+        "khm": {
+          "rows": 13731,
+          "wordF1": 74.0454435435072,
+          "boundaryF1": 87.89126422035163,
+          "predictionSha256": "5ccdcd9c0cfe8d6e89950d95430b4af76334d5099d56dfdb688460175afd6929"
+        },
+        "bestdd": {
+          "rows": 13072,
+          "wordF1": 78.62306148437854,
+          "boundaryF1": 89.94062403550801,
+          "predictionSha256": "ac3220011a93251fb96994d682267152aa14f30f7e0b71765b245a370fd15a61"
+        },
+        "vistec": {
+          "rows": 10000,
+          "wordF1": 79.74449477700453,
+          "boundaryF1": 89.74948230605568,
+          "predictionSha256": "fed8a931c4a0293eb4a759c7c6ba39b59d14db6bf8b6376ed57d25316f904790"
+        }
+      }
+    }
+  }
+}

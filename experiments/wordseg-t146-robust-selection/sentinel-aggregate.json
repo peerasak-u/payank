@@ -1,0 +1,74 @@
+{
+  "scope": "One preregistered dev-selected candidate against incumbent on newly annotated independent sentinel. No tuning/re-ranking; paired family-cluster bootstrap. Strict word F1 and all high-agreement stable Thai boundary diagnostic separately.",
+  "incumbent": "incumbent-T131",
+  "candidate": "T139-rate60",
+  "base": {
+    "sources": {
+      "natural": {
+        "rows": 210,
+        "micro": 0.9425216316440049,
+        "macro": 0.925798594982393,
+        "objective": 0.9341601133131989
+      },
+      "fresh": {
+        "rows": 74,
+        "micro": 0.9195501730103807,
+        "macro": 0.9081202880291258,
+        "objective": 0.9138352305197532
+      }
+    },
+    "objective": 0.9239976719164761
+  },
+  "test": {
+    "sources": {
+      "natural": {
+        "rows": 210,
+        "micro": 0.9539514623522091,
+        "macro": 0.9386497626080775,
+        "objective": 0.9463006124801433
+      },
+      "fresh": {
+        "rows": 74,
+        "micro": 0.9183494293239683,
+        "macro": 0.9104316068280981,
+        "objective": 0.9143905180760332
+      }
+    },
+    "objective": 0.9303455652780883
+  },
+  "deltaPP": 0.6347893361612233,
+  "bootstrap95PP": [
+    -0.3968997712540001,
+    1.5272681897692042
+  ],
+  "stable": {
+    "incumbent-T131": {
+      "natural": {
+        "rows": 348,
+        "eligible": 10670,
+        "masked": 170,
+        "boundaryF1": 0.9704977375565611
+      },
+      "fresh": {
+        "rows": 146,
+        "eligible": 6884,
+        "masked": 74,
+        "boundaryF1": 0.9707978845711658
+      }
+    },
+    "T139-rate60": {
+      "natural": {
+        "rows": 348,
+        "eligible": 10670,
+        "masked": 170,
+        "boundaryF1": 0.9735931524312511
+      },
+      "fresh": {
+        "rows": 146,
+        "eligible": 6884,
+        "masked": 74,
+        "boundaryF1": 0.9697110904007455
+      }
+    }
+  }
+}

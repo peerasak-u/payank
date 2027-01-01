@@ -1,0 +1,125 @@
+{
+  "scope": "Exact lossless static four-symbol rANS, disk package only, decode once; after load the original 2-bit array and runtime are unchanged. No lexical dictionary or training.",
+  "models": {
+    "drop10-ep1": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 25015,
+      "rawPackageBytes": 94851,
+      "packedPackageBytes": 55347,
+      "weightSha256": "06fe46088cfbab0c9b47a6fa97462cbf1bb571f792b0a859c59514b5c6bf81b6",
+      "source": "payank-t137-qat-context-dropout/final/drop10-ep1",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        420,
+        3466,
+        209
+      ]
+    },
+    "drop10-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 33612,
+      "rawPackageBytes": 94851,
+      "packedPackageBytes": 63944,
+      "weightSha256": "9146b578af6b1f6dd725874e392c3df92194925d4c2df4b14f7e90370b5b12e6",
+      "source": "payank-t137-qat-context-dropout/final/drop10-ep2",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        631,
+        3112,
+        351
+      ]
+    },
+    "drop10-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 41847,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 72182,
+      "weightSha256": "6c08d5a83945b5e117dd1c6940b9b5a4b8c9df12ee3f336c626d2a17c40207b2",
+      "source": "payank-t137-qat-context-dropout/final/drop10-ep4",
+      "symbols": 262144,
+      "frequency": [
+        4,
+        875,
+        2668,
+        549
+      ]
+    },
+    "drop10-ep8": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 48041,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 78376,
+      "weightSha256": "0226b0160daa3deff3b90638c34fe4e0d6078bbabea445ab01e1cc4c3a486f9e",
+      "source": "payank-t137-qat-context-dropout/final/drop10-ep8",
+      "symbols": 262144,
+      "frequency": [
+        8,
+        1104,
+        2202,
+        782
+      ]
+    },
+    "drop20-ep1": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 25342,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 55677,
+      "weightSha256": "cfdc429c3d9a7352cd52c2824b45118cdcc98349f824ed4517f1b243cadc38b1",
+      "source": "payank-t137-qat-context-dropout/final/drop20-ep1",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        431,
+        3453,
+        211
+      ]
+    },
+    "drop20-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 34034,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 64369,
+      "weightSha256": "47d2fee8da4dc28748ba349fb1d3179ddb24f0bbf07c48ccd3e9b53cbeca82fa",
+      "source": "payank-t137-qat-context-dropout/final/drop20-ep2",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        646,
+        3092,
+        356
+      ]
+    },
+    "drop20-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 42214,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 72549,
+      "weightSha256": "00af574b2eccd89805bdb30159cf91b38c6c4815469be4f01779ea3fa53347b8",
+      "source": "payank-t137-qat-context-dropout/final/drop20-ep4",
+      "symbols": 262144,
+      "frequency": [
+        4,
+        894,
+        2643,
+        555
+      ]
+    },
+    "drop20-ep8": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 48400,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 78735,
+      "weightSha256": "1edb8aeabeac93d96216560a0ca49096eb4a694338b95abde02bac1ab500c256",
+      "source": "payank-t137-qat-context-dropout/final/drop20-ep8",
+      "symbols": 262144,
+      "frequency": [
+        9,
+        1130,
+        2167,
+        790
+      ]
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "scope": "T126 strict clean T116 active-extra vs random. Same v11 trusted S/L base (verified frozen T114 hash), all 148 random accepted rows and equally many deterministically matched active rows. Exact trusted legal position total in each source/length stratum, whole rows, matching only counts/length (no labels/outcomes). T114 hard-S trainer. No historical weak labels read. Active/random not randomized treatment: a selected matched subset; composition differences within stratum can remain, no universal causal claim.",
+  "baseRows": 9513,
+  "baseTrustedPositions": 291820,
+  "baseSHA256": "b223fb46d08a42a0a385eee9da240eea3354f2d436c1264d3768173d50c68b06",
+  "byStratum": {
+    "authored-multiregister-v8:1": {
+      "randomRows": 9,
+      "activePoolRows": 47,
+      "matchedRows": 9,
+      "randomPositions": 406,
+      "activePositions": 406,
+      "exactPositionCountPairs": 7,
+      "releasedGreedyPairs": 1,
+      "randomChars": 598,
+      "activeChars": 583,
+      "sumAbsPositionDifference": 6,
+      "randomSpositive": 95,
+      "activeSpositive": 95,
+      "randomLpositive": 95,
+      "activeLpositive": 93
+    },
+    "tatoeba:0": {
+      "randomRows": 59,
+      "activePoolRows": 287,
+      "matchedRows": 59,
+      "randomPositions": 790,
+      "activePositions": 790,
+      "exactPositionCountPairs": 56,
+      "releasedGreedyPairs": 0,
+      "randomChars": 1246,
+      "activeChars": 1246,
+      "sumAbsPositionDifference": 16,
+      "randomSpositive": 268,
+      "activeSpositive": 242,
+      "randomLpositive": 268,
+      "activeLpositive": 241
+    },
+    "wiki:0": {
+      "randomRows": 30,
+      "activePoolRows": 154,
+      "matchedRows": 30,
+      "randomPositions": 561,
+      "activePositions": 561,
+      "exactPositionCountPairs": 28,
+      "releasedGreedyPairs": 1,
+      "randomChars": 915,
+      "activeChars": 934,
+      "sumAbsPositionDifference": 6,
+      "randomSpositive": 101,
+      "activeSpositive": 85,
+      "randomLpositive": 89,
+      "activeLpositive": 55
+    },
+    "wiki:1": {
+      "randomRows": 25,
+      "activePoolRows": 120,
+      "matchedRows": 25,
+      "randomPositions": 832,
+      "activePositions": 832,
+      "exactPositionCountPairs": 23,
+      "releasedGreedyPairs": 1,
+      "randomChars": 1391,
+      "activeChars": 1402,
+      "sumAbsPositionDifference": 12,
+      "randomSpositive": 182,
+      "activeSpositive": 114,
+      "randomLpositive": 160,
+      "activeLpositive": 95
+    },
+    "wiki:2": {
+      "randomRows": 25,
+      "activePoolRows": 121,
+      "matchedRows": 25,
+      "randomPositions": 1749,
+      "activePositions": 1749,
+      "exactPositionCountPairs": 21,
+      "releasedGreedyPairs": 0,
+      "randomChars": 2954,
+      "activeChars": 2977,
+      "sumAbsPositionDifference": 46,
+      "randomSpositive": 425,
+      "activeSpositive": 371,
+      "randomLpositive": 406,
+      "activeLpositive": 338
+    }
+  },
+  "totals": {
+    "active": {
+      "addedRows": 148,
+      "addedPositions": 4338,
+      "totalRows": 9661,
+      "totalPositions": 296158,
+      "addedSpositive": 907,
+      "addedLpositive": 822,
+      "addedChars": 7142
+    },
+    "random": {
+      "addedRows": 148,
+      "addedPositions": 4338,
+      "totalRows": 9661,
+      "totalPositions": 296158,
+      "addedSpositive": 1071,
+      "addedLpositive": 1018,
+      "addedChars": 7104
+    }
+  },
+  "pairsExactPositions": 135
+}

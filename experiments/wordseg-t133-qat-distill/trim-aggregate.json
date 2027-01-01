@@ -1,0 +1,73 @@
+{
+  "scope": "Conservative source formatting trim: only leading space/tab, whole-line // comments; preserve line breaks (ASI) and skip possible multiline templates/escaped newlines. No grammar/parameter changes, weights remain lossless.",
+  "models": {
+    "distill-ep1": {
+      "rawPackageBytes": 51938,
+      "trimmedPackageBytes": 48639,
+      "savedBytes": 3299,
+      "source": "payank-t133-qat-distill/packed/distill-ep1",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "distill-ep2": {
+      "rawPackageBytes": 59619,
+      "trimmedPackageBytes": 56320,
+      "savedBytes": 3299,
+      "source": "payank-t133-qat-distill/packed/distill-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "distill-ep4": {
+      "rawPackageBytes": 66680,
+      "trimmedPackageBytes": 63381,
+      "savedBytes": 3299,
+      "source": "payank-t133-qat-distill/packed/distill-ep4",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "distill-ep8": {
+      "rawPackageBytes": 71777,
+      "trimmedPackageBytes": 68478,
+      "savedBytes": 3299,
+      "source": "payank-t133-qat-distill/packed/distill-ep8",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    }
+  }
+}

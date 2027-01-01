@@ -1,0 +1,261 @@
+{
+  "scope": "Predeclared fit only, actual byte cap, baseline and compute extension reported separately. No held/official.",
+  "control": {
+    "id": "zeroBase-ep2",
+    "epoch": 2,
+    "objective": 0.9012259830621564,
+    "fitDeltaPP": 0.0,
+    "rawBytes": 94854,
+    "packedBytes": 63518,
+    "trimmedBytes": 60219,
+    "threshold": -0.6,
+    "fitsCap": true,
+    "fresh": 0.911689355122802
+  },
+  "bestByArm": {
+    "rate60": {
+      "id": "rate60-ep4",
+      "epoch": 4,
+      "objective": 0.9032465338441326,
+      "fitDeltaPP": 0.20205507819761603,
+      "rawBytes": 94854,
+      "packedBytes": 63493,
+      "trimmedBytes": 60194,
+      "threshold": -0.3,
+      "fitsCap": true,
+      "fresh": 0.9143456097477596
+    },
+    "rate67": {
+      "id": "rate67-ep12",
+      "epoch": 12,
+      "objective": 0.9047665170479058,
+      "fitDeltaPP": 0.35405339857493834,
+      "rawBytes": 94855,
+      "packedBytes": 71000,
+      "trimmedBytes": 67701,
+      "threshold": -0.6,
+      "fitsCap": true,
+      "fresh": 0.9175347635874974
+    }
+  },
+  "capSelection": {
+    "60219-baseline": {
+      "id": "rate60-ep4",
+      "epoch": 4,
+      "objective": 0.9032465338441326,
+      "fitDeltaPP": 0.20205507819761603,
+      "rawBytes": 94854,
+      "packedBytes": 63493,
+      "trimmedBytes": 60194,
+      "threshold": -0.3,
+      "fitsCap": true,
+      "fresh": 0.9143456097477596
+    },
+    "60219-extension": {
+      "id": "rate60-ep16",
+      "epoch": 16,
+      "objective": 0.8868261427391191,
+      "fitDeltaPP": -1.4399840323037316,
+      "rawBytes": 94852,
+      "packedBytes": 63491,
+      "trimmedBytes": 60192,
+      "threshold": -0.6,
+      "fitsCap": true,
+      "fresh": 0.9036299493800605
+    },
+    "60219-all": {
+      "id": "rate60-ep4",
+      "epoch": 4,
+      "objective": 0.9032465338441326,
+      "fitDeltaPP": 0.20205507819761603,
+      "rawBytes": 94854,
+      "packedBytes": 63493,
+      "trimmedBytes": 60194,
+      "threshold": -0.3,
+      "fitsCap": true,
+      "fresh": 0.9143456097477596
+    },
+    "67725-baseline": {
+      "id": "rate60-ep4",
+      "epoch": 4,
+      "objective": 0.9032465338441326,
+      "fitDeltaPP": 0.20205507819761603,
+      "rawBytes": 94854,
+      "packedBytes": 63493,
+      "trimmedBytes": 60194,
+      "threshold": -0.3,
+      "fitsCap": true,
+      "fresh": 0.9143456097477596
+    },
+    "67725-extension": {
+      "id": "rate67-ep12",
+      "epoch": 12,
+      "objective": 0.9047665170479058,
+      "fitDeltaPP": 0.35405339857493834,
+      "rawBytes": 94855,
+      "packedBytes": 71000,
+      "trimmedBytes": 67701,
+      "threshold": -0.6,
+      "fitsCap": true,
+      "fresh": 0.9175347635874974
+    },
+    "67725-all": {
+      "id": "rate67-ep12",
+      "epoch": 12,
+      "objective": 0.9047665170479058,
+      "fitDeltaPP": 0.35405339857493834,
+      "rawBytes": 94855,
+      "packedBytes": 71000,
+      "trimmedBytes": 67701,
+      "threshold": -0.6,
+      "fitsCap": true,
+      "fresh": 0.9175347635874974
+    }
+  },
+  "all": [
+    {
+      "id": "rate60-ep1",
+      "epoch": 1,
+      "objective": 0.8948485508803898,
+      "fitDeltaPP": -0.6377432181766562,
+      "rawBytes": 94854,
+      "packedBytes": 55006,
+      "trimmedBytes": 51707,
+      "threshold": -0.3,
+      "fitsCap": true,
+      "fresh": 0.9073060864909511
+    },
+    {
+      "id": "rate60-ep12",
+      "epoch": 12,
+      "objective": 0.8847708979542643,
+      "fitDeltaPP": -1.6455085107892065,
+      "rawBytes": 94852,
+      "packedBytes": 62374,
+      "trimmedBytes": 59075,
+      "threshold": -0.6,
+      "fitsCap": true,
+      "fresh": 0.9005449842619723
+    },
+    {
+      "id": "rate60-ep16",
+      "epoch": 16,
+      "objective": 0.8868261427391191,
+      "fitDeltaPP": -1.4399840323037316,
+      "rawBytes": 94852,
+      "packedBytes": 63491,
+      "trimmedBytes": 60192,
+      "threshold": -0.6,
+      "fitsCap": true,
+      "fresh": 0.9036299493800605
+    },
+    {
+      "id": "rate60-ep2",
+      "epoch": 2,
+      "objective": 0.9010816381991373,
+      "fitDeltaPP": -0.014434486301906357,
+      "rawBytes": 94854,
+      "packedBytes": 63493,
+      "trimmedBytes": 60194,
+      "threshold": -0.6,
+      "fitsCap": true,
+      "fresh": 0.9114006653967639
+    },
+    {
+      "id": "rate60-ep4",
+      "epoch": 4,
+      "objective": 0.9032465338441326,
+      "fitDeltaPP": 0.20205507819761603,
+      "rawBytes": 94854,
+      "packedBytes": 63493,
+      "trimmedBytes": 60194,
+      "threshold": -0.3,
+      "fitsCap": true,
+      "fresh": 0.9143456097477596
+    },
+    {
+      "id": "rate60-ep8",
+      "epoch": 8,
+      "objective": 0.9007028211571437,
+      "fitDeltaPP": -0.05231619050126701,
+      "rawBytes": 94854,
+      "packedBytes": 63492,
+      "trimmedBytes": 60193,
+      "threshold": -0.6,
+      "fitsCap": true,
+      "fresh": 0.9154637719680607
+    },
+    {
+      "id": "rate67-ep1",
+      "epoch": 1,
+      "objective": 0.8948485508803898,
+      "fitDeltaPP": -0.6377432181766562,
+      "rawBytes": 94854,
+      "packedBytes": 55006,
+      "trimmedBytes": 51707,
+      "threshold": -0.3,
+      "fitsCap": true,
+      "fresh": 0.9073060864909511
+    },
+    {
+      "id": "rate67-ep12",
+      "epoch": 12,
+      "objective": 0.9047665170479058,
+      "fitDeltaPP": 0.35405339857493834,
+      "rawBytes": 94855,
+      "packedBytes": 71000,
+      "trimmedBytes": 67701,
+      "threshold": -0.6,
+      "fitsCap": true,
+      "fresh": 0.9175347635874974
+    },
+    {
+      "id": "rate67-ep16",
+      "epoch": 16,
+      "objective": 0.8987398441073392,
+      "fitDeltaPP": -0.24861389548171964,
+      "rawBytes": 94853,
+      "packedBytes": 70996,
+      "trimmedBytes": 67697,
+      "threshold": -0.6,
+      "fitsCap": true,
+      "fresh": 0.9134759755299879
+    },
+    {
+      "id": "rate67-ep2",
+      "epoch": 2,
+      "objective": 0.9012259830621564,
+      "fitDeltaPP": 0.0,
+      "rawBytes": 94854,
+      "packedBytes": 63518,
+      "trimmedBytes": 60219,
+      "threshold": -0.6,
+      "fitsCap": true,
+      "fresh": 0.911689355122802
+    },
+    {
+      "id": "rate67-ep4",
+      "epoch": 4,
+      "objective": 0.9016379077509529,
+      "fitDeltaPP": 0.041192468879647226,
+      "rawBytes": 94854,
+      "packedBytes": 70999,
+      "trimmedBytes": 67700,
+      "threshold": -0.3,
+      "fitsCap": true,
+      "fresh": 0.9157605452036433
+    },
+    {
+      "id": "rate67-ep8",
+      "epoch": 8,
+      "objective": 0.9020610208382027,
+      "fitDeltaPP": 0.08350377760463212,
+      "rawBytes": 94854,
+      "packedBytes": 70999,
+      "trimmedBytes": 67700,
+      "threshold": -0.6,
+      "fitsCap": true,
+      "fresh": 0.916679145006182
+    }
+  ]
+}

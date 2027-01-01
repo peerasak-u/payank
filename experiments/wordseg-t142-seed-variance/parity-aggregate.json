@@ -1,0 +1,22 @@
+{
+  "scope": "All four lossless restored weight SHA verified; raw/final vs trimmed output parity on same frozen fit only for selected per-arm and size winner; no held or official read.",
+  "models": {
+    "seed20270101-ep2": {
+      "fitRows": 785,
+      "allExact": true
+    },
+    "seed2718-ep2": {
+      "fitRows": 785,
+      "allExact": true
+    },
+    "seed31415-ep2": {
+      "fitRows": 785,
+      "allExact": true
+    },
+    "seed6101-ep2": {
+      "fitRows": 785,
+      "allExact": true
+    }
+  },
+  "allWeightParity": 4
+}

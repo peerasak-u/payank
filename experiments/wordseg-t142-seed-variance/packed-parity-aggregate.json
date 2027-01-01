@@ -1,0 +1,33 @@
+{
+  "scope": "All v13 own training rows, all legal positions (including masked diagnostic positions); independent raw feature extractor and static runtime weighted sums, same Float32 output; exact trusted matrix check for 41 columns and 2 labels. No held/official.",
+  "rows": 10698,
+  "legalRawPositions": 329189,
+  "trustedMatrixPositions": 324916,
+  "matrixSha256": "c154a90d9afd7fe293b4bb008b320442f6a437ee16cf17fcb204d0cfad90e8e5",
+  "models": {
+    "seed20270101-ep2": {
+      "checked": 329189,
+      "exact": 329189,
+      "maxAbs": 0,
+      "features": 31
+    },
+    "seed2718-ep2": {
+      "checked": 329189,
+      "exact": 329189,
+      "maxAbs": 0,
+      "features": 31
+    },
+    "seed31415-ep2": {
+      "checked": 329189,
+      "exact": 329189,
+      "maxAbs": 0,
+      "features": 31
+    },
+    "seed6101-ep2": {
+      "checked": 329189,
+      "exact": 329189,
+      "maxAbs": 0,
+      "features": 31
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "scope": "Verify exact shared trusted feature blocks against frozen T114 v11 and T122 combined v13; only T109 feature positions omitted, no old labels.",
+  "v11Positions": 291820,
+  "T116Positions": 25082,
+  "excludedT109Positions": 8014,
+  "isolatedPositions": 316902,
+  "combinedPositions": 324916,
+  "baseAndActiveByteIdentical": true
+}

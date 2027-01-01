@@ -1,0 +1,92 @@
+{
+  "scope": "Predeclared best per arm, best unrestricted fit, and best fit among all checkpoints within 60219 bytes trimmed rANS package. Candidate thresholds selected on same frozen fit only. No held/official.",
+  "control": {
+    "id": "T117-hardS-frozen",
+    "objective": 0.8990586791595938,
+    "fitDeltaPP": null,
+    "rawBytes": 95100,
+    "packedBytes": null,
+    "trimmedBytes": 69034,
+    "threshold": -0.3,
+    "fitsCap": null
+  },
+  "controlFixedThreshold": -0.3,
+  "controlSameGrid": {
+    "threshold": -0.3,
+    "objective": 0.8990586791595938
+  },
+  "best": {
+    "id": "hard15-ep2",
+    "objective": 0.9042393845248836,
+    "fitDeltaPP": 0.5180705365289806,
+    "rawBytes": 94854,
+    "packedBytes": 63752,
+    "trimmedBytes": 60453,
+    "threshold": -0.6,
+    "fitsCap": false
+  },
+  "bestWithin60219Bytes": {
+    "id": "normal-ep2",
+    "objective": 0.9012259830621564,
+    "fitDeltaPP": 0.21673039025625895,
+    "rawBytes": 94854,
+    "packedBytes": 63518,
+    "trimmedBytes": 60219,
+    "threshold": -0.6,
+    "fitsCap": true
+  },
+  "bestByArm": {
+    "hard15": {
+      "id": "hard15-ep2",
+      "objective": 0.9042393845248836,
+      "fitDeltaPP": 0.5180705365289806,
+      "rawBytes": 94854,
+      "packedBytes": 63752,
+      "trimmedBytes": 60453,
+      "threshold": -0.6,
+      "fitsCap": false
+    },
+    "normal": {
+      "id": "normal-ep8",
+      "objective": 0.9032564955164049,
+      "fitDeltaPP": 0.4197816356811046,
+      "rawBytes": 94854,
+      "packedBytes": 78060,
+      "trimmedBytes": 74761,
+      "threshold": -0.3,
+      "fitsCap": false
+    }
+  },
+  "pareto": [
+    {
+      "id": "hard15-ep2",
+      "objective": 0.9042393845248836,
+      "fitDeltaPP": 0.5180705365289806,
+      "rawBytes": 94854,
+      "packedBytes": 63752,
+      "trimmedBytes": 60453,
+      "threshold": -0.6,
+      "fitsCap": false
+    },
+    {
+      "id": "normal-ep1",
+      "objective": 0.8948485508803898,
+      "fitDeltaPP": -0.4210128279203973,
+      "rawBytes": 94854,
+      "packedBytes": 55006,
+      "trimmedBytes": 51707,
+      "threshold": -0.3,
+      "fitsCap": true
+    },
+    {
+      "id": "normal-ep2",
+      "objective": 0.9012259830621564,
+      "fitDeltaPP": 0.21673039025625895,
+      "rawBytes": 94854,
+      "packedBytes": 63518,
+      "trimmedBytes": 60219,
+      "threshold": -0.6,
+      "fitsCap": true
+    }
+  ]
+}

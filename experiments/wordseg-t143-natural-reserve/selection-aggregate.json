@@ -1,0 +1,75 @@
+{
+  "scope": "Raw-only seeded random source/length-stratified paired fit (dev) and held (sentinel) reserve; frozen before annotation. Never train on these rows or raw near duplicates. v13 clean train, all prior row indices T58/59/72/77/88/98/116, original raw maps T84/T92/T99/T109, and reviewed legacy rows excluded. NFC whitespace-stripped exact, Jaccard >=.80 or near-containment .95 with length ratio >=.60 and >=12 distinct grams. Raw similarity cannot guarantee paraphrase/family exclusion. Legacy mixed models may have seen these legacy raw rows, so reserve is valid for clean candidates only. No label/model predictions/benchmark access.",
+  "rows": 800,
+  "partition": {
+    "fit": 400,
+    "held": 400
+  },
+  "sources": {
+    "wiki": 270,
+    "tatoeba": 320,
+    "authored-multiregister-v8": 160,
+    "syntheticNER": 50
+  },
+  "lengthBands": {
+    "12-40": 394,
+    "41-79": 280,
+    "80-180": 126
+  },
+  "sourceLengthPartition": {
+    "authored-multiregister-v8|12-40|fit": 2,
+    "authored-multiregister-v8|12-40|held": 2,
+    "authored-multiregister-v8|41-79|fit": 78,
+    "authored-multiregister-v8|41-79|held": 78,
+    "syntheticNER|12-40|fit": 12,
+    "syntheticNER|12-40|held": 12,
+    "syntheticNER|41-79|fit": 10,
+    "syntheticNER|41-79|held": 10,
+    "syntheticNER|80-180|fit": 3,
+    "syntheticNER|80-180|held": 3,
+    "tatoeba|12-40|fit": 153,
+    "tatoeba|12-40|held": 153,
+    "tatoeba|41-79|fit": 7,
+    "tatoeba|41-79|held": 7,
+    "wiki|12-40|fit": 30,
+    "wiki|12-40|held": 30,
+    "wiki|41-79|fit": 45,
+    "wiki|41-79|held": 45,
+    "wiki|80-180|fit": 60,
+    "wiki|80-180|held": 60
+  },
+  "eligibleBeforeNear": {
+    "talpco-weakword:12-40": 1,
+    "syntheticNER:41-79": 2880,
+    "syntheticNER:12-40": 1038,
+    "syntheticNER:80-180": 269,
+    "tatoeba:12-40": 1924,
+    "tatoeba:41-79": 15,
+    "wiki:80-180": 6283,
+    "wiki:41-79": 4784,
+    "wiki:12-40": 5585,
+    "authored-multiregister-v8:41-79": 589,
+    "authored-multiregister-v8:12-40": 5
+  },
+  "exclusions": {
+    "other_source": 447,
+    "prior_row_index": 8395,
+    "previously_reviewed": 3750,
+    "format_or_short": 834,
+    "near_raw": 2,
+    "unpaired": 2
+  },
+  "priorRowIndices": 8395,
+  "v13UniqueNormalized": 10698,
+  "priorOriginalMapAdditionalNormalized": 1028,
+  "dedupeReferenceNormalized": 17059,
+  "groups": [
+    134,
+    134,
+    133,
+    133,
+    133,
+    133
+  ],
+  "rawMapSha256": "b2b7277d12666e0bce16e70e3231dc0ae5679f0c0edbfa559a969fe16281933c"
+}

@@ -1,0 +1,82 @@
+{
+  "scope": "Predeclared best per arm, best unrestricted fit, and best fit among all checkpoints within 67725 bytes trimmed rANS package. Candidate thresholds selected on same frozen fit only. No held/official.",
+  "control": {
+    "id": "T130-zeroBase-ep4",
+    "objective": 0.9007869670641122,
+    "fitDeltaPP": null,
+    "rawBytes": 94854,
+    "packedBytes": null,
+    "trimmedBytes": 67725,
+    "threshold": -0.6,
+    "fitsCap": null
+  },
+  "controlFixedThreshold": -0.6,
+  "controlSameGrid": {
+    "threshold": -0.6,
+    "objective": 0.9007869670641122
+  },
+  "best": {
+    "id": "distill-ep4",
+    "objective": 0.9030673215397179,
+    "fitDeltaPP": 0.2280354475605706,
+    "rawBytes": 94854,
+    "packedBytes": 66680,
+    "trimmedBytes": 63381,
+    "threshold": -0.3,
+    "fitsCap": true
+  },
+  "bestWithin67725Bytes": {
+    "id": "distill-ep4",
+    "objective": 0.9030673215397179,
+    "fitDeltaPP": 0.2280354475605706,
+    "rawBytes": 94854,
+    "packedBytes": 66680,
+    "trimmedBytes": 63381,
+    "threshold": -0.3,
+    "fitsCap": true
+  },
+  "bestByArm": {
+    "distill": {
+      "id": "distill-ep4",
+      "objective": 0.9030673215397179,
+      "fitDeltaPP": 0.2280354475605706,
+      "rawBytes": 94854,
+      "packedBytes": 66680,
+      "trimmedBytes": 63381,
+      "threshold": -0.3,
+      "fitsCap": true
+    }
+  },
+  "pareto": [
+    {
+      "id": "distill-ep1",
+      "objective": 0.8881676739891426,
+      "fitDeltaPP": -1.2619293074969562,
+      "rawBytes": 94853,
+      "packedBytes": 51938,
+      "trimmedBytes": 48639,
+      "threshold": -0.3,
+      "fitsCap": true
+    },
+    {
+      "id": "distill-ep2",
+      "objective": 0.8998347337931039,
+      "fitDeltaPP": -0.09522332710083514,
+      "rawBytes": 94853,
+      "packedBytes": 59619,
+      "trimmedBytes": 56320,
+      "threshold": -0.3,
+      "fitsCap": true
+    },
+    {
+      "id": "distill-ep4",
+      "objective": 0.9030673215397179,
+      "fitDeltaPP": 0.2280354475605706,
+      "rawBytes": 94854,
+      "packedBytes": 66680,
+      "trimmedBytes": 63381,
+      "threshold": -0.3,
+      "fitsCap": true
+    }
+  ]
+}

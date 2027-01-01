@@ -1,0 +1,29 @@
+{
+  "scope": "Six independent original name-context raw generators; freeze family split before annotation. Exact normalized and Jaccard 5gram >=.82 across prior corpora and different new families removed; within-family meaningful contrast permitted. No official examples used to construct data.",
+  "rows": 600,
+  "families": 150,
+  "partitions": {
+    "held": 120,
+    "train": 360,
+    "fit": 120
+  },
+  "long80plus": {},
+  "by_source": {
+    "foreign": 100,
+    "homograph": 100,
+    "logistics": 100,
+    "person": 100,
+    "org": 100,
+    "places": 100
+  },
+  "groups": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+  ],
+  "dropped": 0,
+  "rawMapSha256": "aa8e99b7bfb47dfbdd96072d2c7736a4f4ffd07a6bde39eb079123323fb0bace"
+}

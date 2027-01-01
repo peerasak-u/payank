@@ -1,0 +1,59 @@
+{
+  "scope": "T136 rate-aware QAT, predeclared strict 60,219B cap, fit-frozen rate60-ep4 at 60,194B; no official tuning.; no official/held used in training or selection.",
+  "baseline": {
+    "wordF1": 80.23043665709936,
+    "boundaryF1": 90.45384999499659,
+    "rawBytes": 291709
+  },
+  "arms": {
+    "rate60-ep4": {
+      "wordF1": 78.99328520438033,
+      "boundaryF1": 89.89137415815436,
+      "rawBytes": 94854,
+      "sets": {
+        "tud": {
+          "rows": 363,
+          "wordF1": 80.70175438596492,
+          "boundaryF1": 91.53187440532825,
+          "predictionSha256": "65910175c8c13c45de0b392dc43d20ec4fa00ea838b2fb0f9883ce6d07a88fe0"
+        },
+        "ws160": {
+          "rows": 160,
+          "wordF1": 81.12522686025409,
+          "boundaryF1": 89.8780487804878,
+          "predictionSha256": "73dc11afd41101ea68b032bdb24dbfc0f42916358db725ded751668277668787"
+        },
+        "pud": {
+          "rows": 1000,
+          "wordF1": 78.49372384937239,
+          "boundaryF1": 90.83186027491227,
+          "predictionSha256": "4cfe083660dd301bf35a332b87984549ea2397643be40283b0e615b607ffd6ac"
+        },
+        "orchidndd": {
+          "rows": 1747,
+          "wordF1": 81.63062687396993,
+          "boundaryF1": 90.0918798112739,
+          "predictionSha256": "3419e002f952599202e3e40dd4102385e53b2975fb7f8391e846e5896cac3f12"
+        },
+        "vistec": {
+          "rows": 10000,
+          "wordF1": 79.7067643159908,
+          "boundaryF1": 89.73567599559117,
+          "predictionSha256": "bd6f9120ff891c66c6b6c58bdc794b26d9fd581f209891fc091cd19b8e3e5342"
+        },
+        "bestdd": {
+          "rows": 13072,
+          "wordF1": 78.08781633180082,
+          "boundaryF1": 89.70363686412277,
+          "predictionSha256": "9462f29eba983069f9e44bb533794a76dbe2251f38921d9f28e002beeb553334"
+        },
+        "khm": {
+          "rows": 13731,
+          "wordF1": 73.20708381330937,
+          "boundaryF1": 87.46664297536434,
+          "predictionSha256": "1953133e6af7369a64a9c728b298c756055f4125cc09edea6cdc1c758fa3815b"
+        }
+      }
+    }
+  }
+}

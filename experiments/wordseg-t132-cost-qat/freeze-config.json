@@ -1,0 +1,59 @@
+{
+  "scope": "T132 fixed T130 dropPairs 31-feature QAT, v11 trusted hard-S, zero-init, seed 6101, same 8 epoch schedule; compare unweighted BCE against negative-only 1.2 and positive-only 1.2 weighted BCE, with mean sample weight 1 over all train positions. No other changes, no focal option to limit comparisons. Fit-only old+T54..T109, no held/official. Predeclared cap 67,725 bytes.",
+  "matrixSHA256": "b223fb46d08a42a0a385eee9da240eea3354f2d436c1264d3768173d50c68b06",
+  "positions": 291820,
+  "features": 31,
+  "removedFeatureColumns": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "bits": 18,
+  "levels": [
+    -127,
+    -32,
+    0,
+    33
+  ],
+  "seed": 6101,
+  "epochs": 8,
+  "scale": 0.01432486979788792,
+  "penalties": [
+    0
+  ],
+  "checkpoints": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "thresholdGrid": [
+    -0.6,
+    -0.3,
+    0,
+    0.3,
+    0.6
+  ],
+  "maxTrimmedBytes": 67725,
+  "classWeights": {
+    "zeroBase": [
+      1,
+      1
+    ],
+    "neg120": [
+      1.2,
+      1
+    ],
+    "pos120": [
+      1,
+      1.2
+    ]
+  }
+}

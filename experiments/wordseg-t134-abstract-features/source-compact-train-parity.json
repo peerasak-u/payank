@@ -1,0 +1,15 @@
+{
+  "scope": "All v11 own training rows, all legal positions (including masked diagnostic positions); independent raw feature extractor and static runtime weighted sums, same Float32 output; exact new matrix check for 41 stored columns (35 active) and 2 labels. No held/official.",
+  "rows": 9513,
+  "legalRawPositions": 295630,
+  "trustedMatrixPositions": 291820,
+  "matrixSha256": "0bbf53c114a62a979522f4ca98fee6d7861c3f0ef7d2847e1d1814a773d415fc",
+  "models": {
+    "zeroBase-ep4": {
+      "checked": 295630,
+      "exact": 295630,
+      "maxAbs": 0,
+      "features": 35
+    }
+  }
+}

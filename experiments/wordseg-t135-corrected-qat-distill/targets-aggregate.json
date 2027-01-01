@@ -1,0 +1,12 @@
+{
+  "positions": 324916,
+  "targetSha256": "0622549f9cc5ff98218a79393c6f74b36eb9a7239154e579b805864a20990a44",
+  "teacherBias": -0.9533722400665283,
+  "teacherLogitMin": -20.333301544189453,
+  "teacherLogitMax": 14.78633975982666,
+  "teacherDisagreeSign": 738,
+  "meanHardTarget": 0.25311772888992845,
+  "meanBlendedTarget": 0.25392064452171326,
+  "meanAbsSoftChange": 0.011375126742754546,
+  "scope": "only frozen v13 trusted train positions; no eval/held data; within each row float32 sum in training feature order"
+}

@@ -1,0 +1,489 @@
+{
+  "scope": "Fit-only; T136 base-codebook adaptive rate controller and T138 unregulated same shape are archived matched comparators, not newly rerun. Same seed, v13 trusted data, four predeclared controller\u00d7shape arms and 8 epochs. Actual trim size for selection.",
+  "T136strictWinner": {
+    "id": "rate60-ep4",
+    "objective": 0.9032465338441326,
+    "trimmedBytes": 60194,
+    "threshold": -0.3,
+    "extraCut": 335,
+    "missingCut": 185
+  },
+  "T138unrestrictedWinner": {
+    "id": "neg64-ep4",
+    "objective": 0.9080087263371389,
+    "trimmedBytes": 78105,
+    "threshold": -0.6,
+    "extraCut": 319,
+    "missingCut": 178
+  },
+  "matched": {
+    "neg64rate60-ep1": {
+      "id": "neg64rate60-ep1",
+      "objective": 0.8933966688476787,
+      "trimmedBytes": 60192,
+      "threshold": -0.6,
+      "extraCut": 397,
+      "missingCut": 173,
+      "vsT136Matched": {
+        "id": "rate60-ep1",
+        "objective": 0.8948485508803898,
+        "trimmedBytes": 51707,
+        "threshold": -0.3,
+        "extraCut": 314,
+        "missingCut": 246,
+        "deltaPP": -0.14518820327111825,
+        "deltaBytes": 8485
+      },
+      "vsT138Matched": {
+        "id": "neg64-ep1",
+        "objective": 0.890189565856118,
+        "trimmedBytes": 65947,
+        "threshold": -0.6,
+        "extraCut": 379,
+        "missingCut": 210,
+        "deltaPP": 0.3207102991560684,
+        "deltaBytes": -5755
+      }
+    },
+    "neg64rate60-ep2": {
+      "id": "neg64rate60-ep2",
+      "objective": 0.9001196138967245,
+      "trimmedBytes": 60193,
+      "threshold": -0.3,
+      "extraCut": 341,
+      "missingCut": 186,
+      "vsT136Matched": {
+        "id": "rate60-ep2",
+        "objective": 0.9010816381991373,
+        "trimmedBytes": 60194,
+        "threshold": -0.6,
+        "extraCut": 365,
+        "missingCut": 166,
+        "deltaPP": -0.09620243024128783,
+        "deltaBytes": -1
+      },
+      "vsT138Matched": {
+        "id": "neg64-ep2",
+        "objective": 0.9025833661085819,
+        "trimmedBytes": 72055,
+        "threshold": -0.3,
+        "extraCut": 295,
+        "missingCut": 216,
+        "deltaPP": -0.24637522118574617,
+        "deltaBytes": -11862
+      }
+    },
+    "neg64rate60-ep4": {
+      "id": "neg64rate60-ep4",
+      "objective": 0.899499755356734,
+      "trimmedBytes": 60194,
+      "threshold": -0.3,
+      "extraCut": 348,
+      "missingCut": 214,
+      "vsT136Matched": {
+        "id": "rate60-ep4",
+        "objective": 0.9032465338441326,
+        "trimmedBytes": 60194,
+        "threshold": -0.3,
+        "extraCut": 335,
+        "missingCut": 185,
+        "deltaPP": -0.3746778487398572,
+        "deltaBytes": 0
+      },
+      "vsT138Matched": {
+        "id": "neg64-ep4",
+        "objective": 0.9080087263371389,
+        "trimmedBytes": 78105,
+        "threshold": -0.6,
+        "extraCut": 319,
+        "missingCut": 178,
+        "deltaPP": -0.8508970980404928,
+        "deltaBytes": -17911
+      }
+    },
+    "neg64rate60-ep8": {
+      "id": "neg64rate60-ep8",
+      "objective": 0.9013557470685079,
+      "trimmedBytes": 60194,
+      "threshold": -0.6,
+      "extraCut": 322,
+      "missingCut": 229,
+      "vsT136Matched": {
+        "id": "rate60-ep8",
+        "objective": 0.9007028211571437,
+        "trimmedBytes": 60193,
+        "threshold": -0.6,
+        "extraCut": 314,
+        "missingCut": 197,
+        "deltaPP": 0.06529259113641217,
+        "deltaBytes": 1
+      },
+      "vsT138Matched": {
+        "id": "neg64-ep8",
+        "objective": 0.9054755744575436,
+        "trimmedBytes": 83521,
+        "threshold": -0.6,
+        "extraCut": 287,
+        "missingCut": 199,
+        "deltaPP": -0.4119827389035713,
+        "deltaBytes": -23327
+      }
+    },
+    "neg64rate67-ep1": {
+      "id": "neg64rate67-ep1",
+      "objective": 0.890189565856118,
+      "trimmedBytes": 65947,
+      "threshold": -0.6,
+      "extraCut": 379,
+      "missingCut": 210,
+      "vsT136Matched": {
+        "id": "rate67-ep1",
+        "objective": 0.8948485508803898,
+        "trimmedBytes": 51707,
+        "threshold": -0.3,
+        "extraCut": 314,
+        "missingCut": 246,
+        "deltaPP": -0.46589850242718667,
+        "deltaBytes": 14240
+      },
+      "vsT138Matched": {
+        "id": "neg64-ep1",
+        "objective": 0.890189565856118,
+        "trimmedBytes": 65947,
+        "threshold": -0.6,
+        "extraCut": 379,
+        "missingCut": 210,
+        "deltaPP": 0.0,
+        "deltaBytes": 0
+      }
+    },
+    "neg64rate67-ep2": {
+      "id": "neg64rate67-ep2",
+      "objective": 0.9030667843089673,
+      "trimmedBytes": 67700,
+      "threshold": -0.3,
+      "extraCut": 326,
+      "missingCut": 182,
+      "vsT136Matched": {
+        "id": "rate67-ep2",
+        "objective": 0.9012259830621564,
+        "trimmedBytes": 60219,
+        "threshold": -0.6,
+        "extraCut": 363,
+        "missingCut": 166,
+        "deltaPP": 0.18408012468108526,
+        "deltaBytes": 7481
+      },
+      "vsT138Matched": {
+        "id": "neg64-ep2",
+        "objective": 0.9025833661085819,
+        "trimmedBytes": 72055,
+        "threshold": -0.3,
+        "extraCut": 295,
+        "missingCut": 216,
+        "deltaPP": 0.04834182003853327,
+        "deltaBytes": -4355
+      }
+    },
+    "neg64rate67-ep4": {
+      "id": "neg64rate67-ep4",
+      "objective": 0.9016322525248067,
+      "trimmedBytes": 67700,
+      "threshold": -0.6,
+      "extraCut": 359,
+      "missingCut": 181,
+      "vsT136Matched": {
+        "id": "rate67-ep4",
+        "objective": 0.9016379077509529,
+        "trimmedBytes": 67700,
+        "threshold": -0.3,
+        "extraCut": 259,
+        "missingCut": 257,
+        "deltaPP": -0.000565522614615066,
+        "deltaBytes": 0
+      },
+      "vsT138Matched": {
+        "id": "neg64-ep4",
+        "objective": 0.9080087263371389,
+        "trimmedBytes": 78105,
+        "threshold": -0.6,
+        "extraCut": 319,
+        "missingCut": 178,
+        "deltaPP": -0.6376473812332195,
+        "deltaBytes": -10405
+      }
+    },
+    "neg64rate67-ep8": {
+      "id": "neg64rate67-ep8",
+      "objective": 0.9044774756901599,
+      "trimmedBytes": 67698,
+      "threshold": -0.6,
+      "extraCut": 306,
+      "missingCut": 204,
+      "vsT136Matched": {
+        "id": "rate67-ep8",
+        "objective": 0.9020610208382027,
+        "trimmedBytes": 67700,
+        "threshold": -0.6,
+        "extraCut": 284,
+        "missingCut": 208,
+        "deltaPP": 0.24164548519571838,
+        "deltaBytes": -2
+      },
+      "vsT138Matched": {
+        "id": "neg64-ep8",
+        "objective": 0.9054755744575436,
+        "trimmedBytes": 83521,
+        "threshold": -0.6,
+        "extraCut": 287,
+        "missingCut": 199,
+        "deltaPP": -0.09980987673836594,
+        "deltaBytes": -15823
+      }
+    },
+    "posTworate60-ep1": {
+      "id": "posTworate60-ep1",
+      "objective": 0.8781572752815621,
+      "trimmedBytes": 54759,
+      "threshold": -0.3,
+      "extraCut": 339,
+      "missingCut": 324,
+      "vsT136Matched": {
+        "id": "rate60-ep1",
+        "objective": 0.8948485508803898,
+        "trimmedBytes": 51707,
+        "threshold": -0.3,
+        "extraCut": 314,
+        "missingCut": 246,
+        "deltaPP": -1.669127559882777,
+        "deltaBytes": 3052
+      },
+      "vsT138Matched": {
+        "id": "posTwo-ep1",
+        "objective": 0.8781572752815621,
+        "trimmedBytes": 54759,
+        "threshold": -0.3,
+        "extraCut": 339,
+        "missingCut": 324,
+        "deltaPP": 0.0,
+        "deltaBytes": 0
+      }
+    },
+    "posTworate60-ep2": {
+      "id": "posTworate60-ep2",
+      "objective": 0.8925972579951735,
+      "trimmedBytes": 60193,
+      "threshold": -0.6,
+      "extraCut": 399,
+      "missingCut": 182,
+      "vsT136Matched": {
+        "id": "rate60-ep2",
+        "objective": 0.9010816381991373,
+        "trimmedBytes": 60194,
+        "threshold": -0.6,
+        "extraCut": 365,
+        "missingCut": 166,
+        "deltaPP": -0.8484380203963804,
+        "deltaBytes": -1
+      },
+      "vsT138Matched": {
+        "id": "posTwo-ep2",
+        "objective": 0.8952087447097035,
+        "trimmedBytes": 61424,
+        "threshold": -0.6,
+        "extraCut": 389,
+        "missingCut": 175,
+        "deltaPP": -0.26114867145299314,
+        "deltaBytes": -1231
+      }
+    },
+    "posTworate60-ep4": {
+      "id": "posTworate60-ep4",
+      "objective": 0.899388618441544,
+      "trimmedBytes": 60193,
+      "threshold": -0.3,
+      "extraCut": 324,
+      "missingCut": 211,
+      "vsT136Matched": {
+        "id": "rate60-ep4",
+        "objective": 0.9032465338441326,
+        "trimmedBytes": 60194,
+        "threshold": -0.3,
+        "extraCut": 335,
+        "missingCut": 185,
+        "deltaPP": -0.38579154025885076,
+        "deltaBytes": -1
+      },
+      "vsT138Matched": {
+        "id": "posTwo-ep4",
+        "objective": 0.9046610703418261,
+        "trimmedBytes": 68566,
+        "threshold": -0.6,
+        "extraCut": 306,
+        "missingCut": 196,
+        "deltaPP": -0.5272451900282027,
+        "deltaBytes": -8373
+      }
+    },
+    "posTworate60-ep8": {
+      "id": "posTworate60-ep8",
+      "objective": 0.9025062761621465,
+      "trimmedBytes": 60193,
+      "threshold": -0.6,
+      "extraCut": 291,
+      "missingCut": 203,
+      "vsT136Matched": {
+        "id": "rate60-ep8",
+        "objective": 0.9007028211571437,
+        "trimmedBytes": 60193,
+        "threshold": -0.6,
+        "extraCut": 314,
+        "missingCut": 197,
+        "deltaPP": 0.18034550050027853,
+        "deltaBytes": 0
+      },
+      "vsT138Matched": {
+        "id": "posTwo-ep8",
+        "objective": 0.9019618581408273,
+        "trimmedBytes": 75738,
+        "threshold": -0.6,
+        "extraCut": 285,
+        "missingCut": 203,
+        "deltaPP": 0.05444180213192151,
+        "deltaBytes": -15545
+      }
+    },
+    "posTworate67-ep1": {
+      "id": "posTworate67-ep1",
+      "objective": 0.8781572752815621,
+      "trimmedBytes": 54759,
+      "threshold": -0.3,
+      "extraCut": 339,
+      "missingCut": 324,
+      "vsT136Matched": {
+        "id": "rate67-ep1",
+        "objective": 0.8948485508803898,
+        "trimmedBytes": 51707,
+        "threshold": -0.3,
+        "extraCut": 314,
+        "missingCut": 246,
+        "deltaPP": -1.669127559882777,
+        "deltaBytes": 3052
+      },
+      "vsT138Matched": {
+        "id": "posTwo-ep1",
+        "objective": 0.8781572752815621,
+        "trimmedBytes": 54759,
+        "threshold": -0.3,
+        "extraCut": 339,
+        "missingCut": 324,
+        "deltaPP": 0.0,
+        "deltaBytes": 0
+      }
+    },
+    "posTworate67-ep2": {
+      "id": "posTworate67-ep2",
+      "objective": 0.8952087447097035,
+      "trimmedBytes": 61424,
+      "threshold": -0.6,
+      "extraCut": 389,
+      "missingCut": 175,
+      "vsT136Matched": {
+        "id": "rate67-ep2",
+        "objective": 0.9012259830621564,
+        "trimmedBytes": 60219,
+        "threshold": -0.6,
+        "extraCut": 363,
+        "missingCut": 166,
+        "deltaPP": -0.6017238352452936,
+        "deltaBytes": 1205
+      },
+      "vsT138Matched": {
+        "id": "posTwo-ep2",
+        "objective": 0.8952087447097035,
+        "trimmedBytes": 61424,
+        "threshold": -0.6,
+        "extraCut": 389,
+        "missingCut": 175,
+        "deltaPP": 0.0,
+        "deltaBytes": 0
+      }
+    },
+    "posTworate67-ep4": {
+      "id": "posTworate67-ep4",
+      "objective": 0.9038534279034671,
+      "trimmedBytes": 67699,
+      "threshold": -0.6,
+      "extraCut": 295,
+      "missingCut": 210,
+      "vsT136Matched": {
+        "id": "rate67-ep4",
+        "objective": 0.9016379077509529,
+        "trimmedBytes": 67700,
+        "threshold": -0.3,
+        "extraCut": 259,
+        "missingCut": 257,
+        "deltaPP": 0.22155201525142498,
+        "deltaBytes": -1
+      },
+      "vsT138Matched": {
+        "id": "posTwo-ep4",
+        "objective": 0.9046610703418261,
+        "trimmedBytes": 68566,
+        "threshold": -0.6,
+        "extraCut": 306,
+        "missingCut": 196,
+        "deltaPP": -0.08076424383589575,
+        "deltaBytes": -867
+      }
+    },
+    "posTworate67-ep8": {
+      "id": "posTworate67-ep8",
+      "objective": 0.905633065943847,
+      "trimmedBytes": 67699,
+      "threshold": -0.6,
+      "extraCut": 308,
+      "missingCut": 196,
+      "vsT136Matched": {
+        "id": "rate67-ep8",
+        "objective": 0.9020610208382027,
+        "trimmedBytes": 67700,
+        "threshold": -0.6,
+        "extraCut": 284,
+        "missingCut": 208,
+        "deltaPP": 0.3572045105644239,
+        "deltaBytes": -1
+      },
+      "vsT138Matched": {
+        "id": "posTwo-ep8",
+        "objective": 0.9019618581408273,
+        "trimmedBytes": 75738,
+        "threshold": -0.6,
+        "extraCut": 285,
+        "missingCut": 203,
+        "deltaPP": 0.36712078030196604,
+        "deltaBytes": -8039
+      }
+    }
+  },
+  "bestWithin60219": {
+    "id": "posTworate60-ep8",
+    "objective": 0.9025062761621465,
+    "trimmedBytes": 60193,
+    "threshold": -0.6,
+    "extraCut": 291,
+    "missingCut": 203,
+    "vsT136StrictWinnerPP": -0.07402576819860451,
+    "vsT136StrictWinnerBytes": -1
+  },
+  "bestWithin67725": {
+    "id": "posTworate67-ep8",
+    "objective": 0.905633065943847,
+    "trimmedBytes": 67699,
+    "threshold": -0.6,
+    "extraCut": 308,
+    "missingCut": 196,
+    "vsT136StrictWinnerPP": 0.23865320997144002,
+    "vsT136StrictWinnerBytes": 7505
+  }
+}

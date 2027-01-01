@@ -1,0 +1,40 @@
+{
+  "matrixSHA256": "c154a90d9afd7fe293b4bb008b320442f6a437ee16cf17fcb204d0cfad90e8e5",
+  "teacherSHA256": null,
+  "positions": 324916,
+  "teacher": "fresh v13 hard-S dropPairs float ep8 (same matrix, seed6101)",
+  "target": "0.75*S + 0.25*sigmoid(z_teacher/2)",
+  "temperature": 2,
+  "hardWeight": 0.75,
+  "distillWeight": 0.25,
+  "gradient": "plain binary cross-entropy to blended soft target, no student temperature or T^2 factor",
+  "seed": 6101,
+  "features": 31,
+  "bits": 18,
+  "scale": 0.01432486979788792,
+  "levels": [
+    -127,
+    -32,
+    0,
+    33
+  ],
+  "penalty": 0,
+  "epochs": 8,
+  "checkpoints": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "thresholdGrid": [
+    -0.6,
+    -0.3,
+    0,
+    0.3,
+    0.6
+  ],
+  "maxTrimmedBytes": 60219,
+  "control": "T131 zeroBase hard-only v13; same optimizer, seed, rows, features and checkpoints; T133 v11 secondary reference",
+  "scope": "fit-only, no held/official read or target generation",
+  "secondaryCapBytes": 67725
+}

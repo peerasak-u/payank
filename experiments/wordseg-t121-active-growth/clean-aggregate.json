@@ -1,0 +1,12 @@
+{
+  "scope": "Strict v13: preserve v12 control; add T116 active/raw-random strict own annotations; no old weak labels. No old weak labels.",
+  "rows": 10698,
+  "by_source": {
+    "T119-clean-v12": 9821,
+    "T116-active-correction": 877
+  },
+  "chars": 533871,
+  "shortMasked": 2448,
+  "longMasked": 3592,
+  "quarantined": {}
+}

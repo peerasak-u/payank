@@ -1,0 +1,125 @@
+{
+  "scope": "Exact lossless static four-symbol rANS, disk package only, decode once; after load the original 2-bit array and runtime are unchanged. No lexical dictionary or training.",
+  "models": {
+    "hard15-ep1": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 24687,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 55022,
+      "weightSha256": "9e2b5aebf82f79abece25d494b93c04f5126d723c32ec00a7b6cfcde139117d1",
+      "source": "payank-t140-qat-hard-example/final/hard15-ep1",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        395,
+        3482,
+        218
+      ]
+    },
+    "hard15-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 33417,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 63752,
+      "weightSha256": "f7f725fa792d8d5b2b78feaa499dfa1cba237bf29f5ba617f253b39494cfc378",
+      "source": "payank-t140-qat-hard-example/final/hard15-ep2",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        597,
+        3128,
+        369
+      ]
+    },
+    "hard15-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 41800,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 72135,
+      "weightSha256": "a6ede0ca8d030065b430b4d89c1eab1a81efc91d3dc0e4ac55ef308ac656afcd",
+      "source": "payank-t140-qat-hard-example/final/hard15-ep4",
+      "symbols": 262144,
+      "frequency": [
+        3,
+        840,
+        2679,
+        574
+      ]
+    },
+    "hard15-ep8": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 48061,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 78396,
+      "weightSha256": "6d09c769e7d582d3a17fb8f15f89b8edafa4a4015306b259a1bac2971a14c551",
+      "source": "payank-t140-qat-hard-example/final/hard15-ep8",
+      "symbols": 262144,
+      "frequency": [
+        8,
+        1067,
+        2209,
+        812
+      ]
+    },
+    "normal-ep1": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 24671,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 55006,
+      "weightSha256": "a0df847d9ebde8729c8a99e59bbbb0843c86a52710a7382dc649b0cad8d57c45",
+      "source": "payank-t140-qat-hard-example/final/normal-ep1",
+      "symbols": 262144,
+      "frequency": [
+        1,
+        408,
+        3479,
+        208
+      ]
+    },
+    "normal-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 33183,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 63518,
+      "weightSha256": "57c45dfe180936051dd943679894ead37d4f77f7937d8ef17b43b966cd202ef1",
+      "source": "payank-t140-qat-hard-example/final/normal-ep2",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        614,
+        3134,
+        346
+      ]
+    },
+    "normal-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 41433,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 71768,
+      "weightSha256": "7e471a6f058dfd02dff7803901d048d4e6755f02b0cc83f2b6a28212625a94dc",
+      "source": "payank-t140-qat-hard-example/final/normal-ep4",
+      "symbols": 262144,
+      "frequency": [
+        3,
+        853,
+        2696,
+        544
+      ]
+    },
+    "normal-ep8": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 47725,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 78060,
+      "weightSha256": "c301996c19d0f1b75553869bd3ebe7d0daeb945d5588f8521a63fc2fead3bb90",
+      "source": "payank-t140-qat-hard-example/final/normal-ep8",
+      "symbols": 262144,
+      "frequency": [
+        7,
+        1080,
+        2231,
+        778
+      ]
+    }
+  }
+}

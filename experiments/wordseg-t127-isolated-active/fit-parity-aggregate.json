@@ -1,0 +1,66 @@
+{
+  "scope": "Fit-only tokenizer parity raw versus lossless rANS+trim; no held or benchmark output. T127 all 16 candidate checkpoints and T122 cap-eligible references.",
+  "fitRows": 785,
+  "models": {
+    "T127-hardS-mix-ep0": {
+      "exactRows": 785
+    },
+    "T127-hardS-mix-ep1": {
+      "exactRows": 785
+    },
+    "T127-hardS-mix-ep2": {
+      "exactRows": 785
+    },
+    "T127-hardS-mix-ep4": {
+      "exactRows": 785
+    },
+    "T127-hardS-teacher-ep0": {
+      "exactRows": 785
+    },
+    "T127-hardS-teacher-ep1": {
+      "exactRows": 785
+    },
+    "T127-hardS-teacher-ep2": {
+      "exactRows": 785
+    },
+    "T127-hardS-teacher-ep4": {
+      "exactRows": 785
+    },
+    "T127-soft85-mix-ep0": {
+      "exactRows": 785
+    },
+    "T127-soft85-mix-ep1": {
+      "exactRows": 785
+    },
+    "T127-soft85-mix-ep2": {
+      "exactRows": 785
+    },
+    "T127-soft85-mix-ep4": {
+      "exactRows": 785
+    },
+    "T127-soft85-teacher-ep0": {
+      "exactRows": 785
+    },
+    "T127-soft85-teacher-ep1": {
+      "exactRows": 785
+    },
+    "T127-soft85-teacher-ep2": {
+      "exactRows": 785
+    },
+    "T127-soft85-teacher-ep4": {
+      "exactRows": 785
+    },
+    "T122-hardS-mix-ep0": {
+      "exactRows": 785
+    },
+    "T122-hardS-teacher-ep0": {
+      "exactRows": 785
+    },
+    "T122-soft85-mix-ep0": {
+      "exactRows": 785
+    },
+    "T122-soft85-teacher-ep0": {
+      "exactRows": 785
+    }
+  }
+}

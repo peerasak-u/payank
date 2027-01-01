@@ -1,0 +1,277 @@
+{
+  "scope": "Conservative source formatting trim: only leading space/tab, whole-line // comments; preserve line breaks (ASI) and skip possible multiline templates/escaped newlines. No grammar/parameter changes, weights remain lossless.",
+  "models": {
+    "hardS-mix-ep0": {
+      "rawPackageBytes": 72021,
+      "trimmedPackageBytes": 68722,
+      "savedBytes": 3299,
+      "source": "payank-t127-isolated-active/combined-packed/hardS-mix-ep0",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "hardS-mix-ep1": {
+      "rawPackageBytes": 78444,
+      "trimmedPackageBytes": 75145,
+      "savedBytes": 3299,
+      "source": "payank-t127-isolated-active/combined-packed/hardS-mix-ep1",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "hardS-mix-ep2": {
+      "rawPackageBytes": 78572,
+      "trimmedPackageBytes": 75273,
+      "savedBytes": 3299,
+      "source": "payank-t127-isolated-active/combined-packed/hardS-mix-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "hardS-mix-ep4": {
+      "rawPackageBytes": 78774,
+      "trimmedPackageBytes": 75475,
+      "savedBytes": 3299,
+      "source": "payank-t127-isolated-active/combined-packed/hardS-mix-ep4",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "hardS-teacher-ep0": {
+      "rawPackageBytes": 72024,
+      "trimmedPackageBytes": 68725,
+      "savedBytes": 3299,
+      "source": "payank-t127-isolated-active/combined-packed/hardS-teacher-ep0",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "hardS-teacher-ep1": {
+      "rawPackageBytes": 82577,
+      "trimmedPackageBytes": 79278,
+      "savedBytes": 3299,
+      "source": "payank-t127-isolated-active/combined-packed/hardS-teacher-ep1",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "hardS-teacher-ep2": {
+      "rawPackageBytes": 82536,
+      "trimmedPackageBytes": 79237,
+      "savedBytes": 3299,
+      "source": "payank-t127-isolated-active/combined-packed/hardS-teacher-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "hardS-teacher-ep4": {
+      "rawPackageBytes": 82674,
+      "trimmedPackageBytes": 79375,
+      "savedBytes": 3299,
+      "source": "payank-t127-isolated-active/combined-packed/hardS-teacher-ep4",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "soft85-mix-ep0": {
+      "rawPackageBytes": 72251,
+      "trimmedPackageBytes": 68952,
+      "savedBytes": 3299,
+      "source": "payank-t127-isolated-active/combined-packed/soft85-mix-ep0",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "soft85-mix-ep1": {
+      "rawPackageBytes": 78579,
+      "trimmedPackageBytes": 75280,
+      "savedBytes": 3299,
+      "source": "payank-t127-isolated-active/combined-packed/soft85-mix-ep1",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "soft85-mix-ep2": {
+      "rawPackageBytes": 78740,
+      "trimmedPackageBytes": 75441,
+      "savedBytes": 3299,
+      "source": "payank-t127-isolated-active/combined-packed/soft85-mix-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "soft85-mix-ep4": {
+      "rawPackageBytes": 78963,
+      "trimmedPackageBytes": 75664,
+      "savedBytes": 3299,
+      "source": "payank-t127-isolated-active/combined-packed/soft85-mix-ep4",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "soft85-teacher-ep0": {
+      "rawPackageBytes": 72251,
+      "trimmedPackageBytes": 68952,
+      "savedBytes": 3299,
+      "source": "payank-t127-isolated-active/combined-packed/soft85-teacher-ep0",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "soft85-teacher-ep1": {
+      "rawPackageBytes": 82697,
+      "trimmedPackageBytes": 79398,
+      "savedBytes": 3299,
+      "source": "payank-t127-isolated-active/combined-packed/soft85-teacher-ep1",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "soft85-teacher-ep2": {
+      "rawPackageBytes": 82658,
+      "trimmedPackageBytes": 79359,
+      "savedBytes": 3299,
+      "source": "payank-t127-isolated-active/combined-packed/soft85-teacher-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "soft85-teacher-ep4": {
+      "rawPackageBytes": 82790,
+      "trimmedPackageBytes": 79491,
+      "savedBytes": 3299,
+      "source": "payank-t127-isolated-active/combined-packed/soft85-teacher-ep4",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    }
+  }
+}

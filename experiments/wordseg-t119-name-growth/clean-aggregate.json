@@ -1,0 +1,12 @@
+{
+  "scope": "Strict v12: preserve v11 control; add T109 original name-context word segmentation clean train, no NER label. No old weak labels.",
+  "rows": 9821,
+  "by_source": {
+    "T103-clean-v11": 9513,
+    "T109-name-context": 308
+  },
+  "chars": 491624,
+  "shortMasked": 2213,
+  "longMasked": 3276,
+  "quarantined": {}
+}

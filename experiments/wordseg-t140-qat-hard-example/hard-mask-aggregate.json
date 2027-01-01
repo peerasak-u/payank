@@ -1,0 +1,21 @@
+{
+  "scope": "Frozen T131 cap winner train-only scores; hard iff trusted S/L stable agreement and signed calibrated score margin <=1.0, no evaluation consulted. Exact quantized integer sum with deployment Float32 rounding.",
+  "rows": 324916,
+  "stable": 320449,
+  "rawWeightSha256": "57c45dfe180936051dd943679894ead37d4f77f7937d8ef17b43b966cd202ef1",
+  "threshold": -0.6,
+  "hard": 6852,
+  "hardPositive": 1066,
+  "hardNegative": 5786,
+  "misclassifiedStable": 2974,
+  "marginCounts": {
+    "0": 2974,
+    "0.25": 3381,
+    "0.5": 4540,
+    "1": 6852,
+    "2": 15045
+  },
+  "hardMaskSha256": "850b7b4340b07117738fbdf15be39ff6a09a26190fbd4ff530973c05cac89377",
+  "multiplier": 1.5,
+  "normalization": 0.9895657576551279
+}

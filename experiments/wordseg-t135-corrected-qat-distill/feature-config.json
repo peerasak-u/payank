@@ -1,0 +1,24 @@
+{
+  "scope": "Predeclared fixed v11 joint-trusted hard-S training, same positions, seed 6101, 8 fixed teacher epochs, b18 shared table and exact-zero 2-bit student. Only dropped contributions vary; no hash bucket forced zero when shared by retained columns.",
+  "groups": {
+    "all41": [],
+    "dropPairs": [31,32,33,34,35,36,37,38,39,40],
+    "dropSingle": [21,22,23,24,25,26,27,28,29,30],
+    "dropContext": [2,3,4,5,14,15,16,17,18,19,20]
+  },
+  "namespaces": {
+    "0":"boundary position within syllable",
+    "1":"current syllable hash x[k] at p",
+    "2":"left syllable context x[k+1] at p",
+    "3":"right syllable context x[k+2] at p",
+    "4":"left-current syllable pair x[k+3] at p",
+    "5":"current-right syllable pair x[k+4] at p",
+    "6":"syllable geometry/shape x[k+5] at p",
+    "7-9":"local character hashes a,b and b with position",
+    "10-13":"local character hashes crossed with shape/current syllable",
+    "14-15":"previous/next syllable direct hash crossed with position",
+    "16-20":"local character hashes crossed with neighboring syllable/pair",
+    "21-30":"single-sided literal rolling character ngrams length1..5",
+    "31-40":"paired bilateral literal rolling ngrams; lengths defined in runtime pairs array"
+  }
+}

@@ -1,0 +1,1743 @@
+{
+  "scope": "Fix full short-trusted epoch-8 b18 float teachers; threshold grid fixed, only S+/L− target changes. Fit-only.",
+  "arms": [
+    {
+      "id": "hardS-ep8",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "tp": 1266,
+          "pred": 1431,
+          "gold": 1387,
+          "rows": 165,
+          "exact": 104,
+          "falseCut": 76,
+          "missingCut": 32,
+          "micro": 0.8985095812633073,
+          "macro": 0.8883871901536443,
+          "objective": 0.8934483857084758,
+          "bySource": {
+            "talpco-weakword": {
+              "tp": 422,
+              "pred": 448,
+              "gold": 441,
+              "rows": 59,
+              "exact": 47,
+              "falseCut": 13,
+              "missingCut": 6,
+              "f1": 0.9493813273340832
+            },
+            "syntheticNER": {
+              "tp": 198,
+              "pred": 264,
+              "gold": 250,
+              "rows": 23,
+              "exact": 6,
+              "falseCut": 31,
+              "missingCut": 17,
+              "f1": 0.7704280155642024
+            },
+            "tatoeba": {
+              "tp": 272,
+              "pred": 294,
+              "gold": 286,
+              "rows": 48,
+              "exact": 37,
+              "falseCut": 10,
+              "missingCut": 2,
+              "f1": 0.9379310344827586
+            },
+            "wiki": {
+              "tp": 374,
+              "pred": 425,
+              "gold": 410,
+              "rows": 35,
+              "exact": 14,
+              "falseCut": 22,
+              "missingCut": 7,
+              "f1": 0.895808383233533
+            }
+          },
+          "byCategory": {
+            "talpco-weakword": {
+              "tp": 422,
+              "pred": 448,
+              "gold": 441,
+              "rows": 59,
+              "exact": 47,
+              "falseCut": 13,
+              "missingCut": 6,
+              "f1": 0.9493813273340832
+            },
+            "syntheticNER": {
+              "tp": 198,
+              "pred": 264,
+              "gold": 250,
+              "rows": 23,
+              "exact": 6,
+              "falseCut": 31,
+              "missingCut": 17,
+              "f1": 0.7704280155642024
+            },
+            "tatoeba": {
+              "tp": 272,
+              "pred": 294,
+              "gold": 286,
+              "rows": 48,
+              "exact": 37,
+              "falseCut": 10,
+              "missingCut": 2,
+              "f1": 0.9379310344827586
+            },
+            "wiki": {
+              "tp": 374,
+              "pred": 425,
+              "gold": 410,
+              "rows": 35,
+              "exact": 14,
+              "falseCut": 22,
+              "missingCut": 7,
+              "f1": 0.895808383233533
+            }
+          }
+        },
+        "T54": {
+          "tp": 493,
+          "pred": 546,
+          "gold": 548,
+          "rows": 55,
+          "exact": 27,
+          "falseCut": 18,
+          "missingCut": 20,
+          "micro": 0.9012797074954296,
+          "macro": 0.9013917313216379,
+          "objective": 0.9013357194085337,
+          "bySource": {
+            "indic-royal": {
+              "tp": 78,
+              "pred": 83,
+              "gold": 85,
+              "rows": 8,
+              "exact": 5,
+              "falseCut": 1,
+              "missingCut": 3,
+              "f1": 0.9285714285714286
+            },
+            "context-grammar": {
+              "tp": 109,
+              "pred": 120,
+              "gold": 120,
+              "rows": 13,
+              "exact": 6,
+              "falseCut": 4,
+              "missingCut": 4,
+              "f1": 0.9083333333333333
+            },
+            "loan-names": {
+              "tp": 66,
+              "pred": 73,
+              "gold": 77,
+              "rows": 9,
+              "exact": 5,
+              "falseCut": 1,
+              "missingCut": 5,
+              "f1": 0.88
+            },
+            "everyday-domains": {
+              "tp": 98,
+              "pred": 106,
+              "gold": 108,
+              "rows": 9,
+              "exact": 4,
+              "falseCut": 2,
+              "missingCut": 4,
+              "f1": 0.9158878504672897
+            },
+            "compounds": {
+              "tp": 101,
+              "pred": 118,
+              "gold": 113,
+              "rows": 11,
+              "exact": 5,
+              "falseCut": 8,
+              "missingCut": 3,
+              "f1": 0.8744588744588745
+            },
+            "root-crossed": {
+              "tp": 41,
+              "pred": 46,
+              "gold": 45,
+              "rows": 5,
+              "exact": 2,
+              "falseCut": 2,
+              "missingCut": 1,
+              "f1": 0.9010989010989011
+            }
+          },
+          "byCategory": {
+            "orthography": {
+              "tp": 15,
+              "pred": 18,
+              "gold": 18,
+              "rows": 2,
+              "exact": 1,
+              "falseCut": 1,
+              "missingCut": 1,
+              "f1": 0.8333333333333334
+            },
+            "agentive role": {
+              "tp": 38,
+              "pred": 42,
+              "gold": 40,
+              "rows": 4,
+              "exact": 2,
+              "falseCut": 2,
+              "missingCut": 0,
+              "f1": 0.926829268292683
+            },
+            "loan-names": {
+              "tp": 66,
+              "pred": 73,
+              "gold": 77,
+              "rows": 9,
+              "exact": 5,
+              "falseCut": 1,
+              "missingCut": 5,
+              "f1": 0.88
+            },
+            "everyday-domain": {
+              "tp": 98,
+              "pred": 106,
+              "gold": 108,
+              "rows": 9,
+              "exact": 4,
+              "falseCut": 2,
+              "missingCut": 4,
+              "f1": 0.9158878504672897
+            },
+            "indic": {
+              "tp": 63,
+              "pred": 65,
+              "gold": 67,
+              "rows": 6,
+              "exact": 4,
+              "falseCut": 0,
+              "missingCut": 2,
+              "f1": 0.9545454545454546
+            },
+            "compound-context": {
+              "tp": 101,
+              "pred": 118,
+              "gold": 113,
+              "rows": 11,
+              "exact": 5,
+              "falseCut": 8,
+              "missingCut": 3,
+              "f1": 0.8744588744588745
+            },
+            "grammatical function": {
+              "tp": 40,
+              "pred": 45,
+              "gold": 44,
+              "rows": 5,
+              "exact": 2,
+              "falseCut": 2,
+              "missingCut": 1,
+              "f1": 0.898876404494382
+            },
+            "crossed-criterion": {
+              "tp": 41,
+              "pred": 46,
+              "gold": 45,
+              "rows": 5,
+              "exact": 2,
+              "falseCut": 2,
+              "missingCut": 1,
+              "f1": 0.9010989010989011
+            },
+            "context-dependent composition": {
+              "tp": 20,
+              "pred": 22,
+              "gold": 25,
+              "rows": 3,
+              "exact": 1,
+              "falseCut": 0,
+              "missingCut": 3,
+              "f1": 0.851063829787234
+            },
+            "nominalization": {
+              "tp": 11,
+              "pred": 11,
+              "gold": 11,
+              "rows": 1,
+              "exact": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            }
+          }
+        },
+        "T55": {
+          "tp": 256,
+          "pred": 265,
+          "gold": 274,
+          "rows": 36,
+          "exact": 28,
+          "falseCut": 0,
+          "missingCut": 9,
+          "micro": 0.9499072356215214,
+          "macro": 0.9650023169601483,
+          "objective": 0.9574547762908348,
+          "bySource": {
+            "english": {
+              "tp": 147,
+              "pred": 153,
+              "gold": 159,
+              "rows": 21,
+              "exact": 16,
+              "falseCut": 0,
+              "missingCut": 6,
+              "f1": 0.9423076923076923
+            },
+            "numbers": {
+              "tp": 40,
+              "pred": 41,
+              "gold": 42,
+              "rows": 7,
+              "exact": 6,
+              "falseCut": 0,
+              "missingCut": 1,
+              "f1": 0.963855421686747
+            },
+            "mixed-work": {
+              "tp": 62,
+              "pred": 64,
+              "gold": 66,
+              "rows": 7,
+              "exact": 5,
+              "falseCut": 0,
+              "missingCut": 2,
+              "f1": 0.9538461538461539
+            },
+            "root": {
+              "tp": 7,
+              "pred": 7,
+              "gold": 7,
+              "rows": 1,
+              "exact": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            }
+          },
+          "byCategory": {
+            "url": {
+              "tp": 10,
+              "pred": 11,
+              "gold": 12,
+              "rows": 2,
+              "exact": 1,
+              "falseCut": 0,
+              "missingCut": 1,
+              "f1": 0.8695652173913043
+            },
+            "name": {
+              "tp": 37,
+              "pred": 37,
+              "gold": 37,
+              "rows": 4,
+              "exact": 4,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "id": {
+              "tp": 9,
+              "pred": 9,
+              "gold": 9,
+              "rows": 2,
+              "exact": 2,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "switch": {
+              "tp": 37,
+              "pred": 38,
+              "gold": 39,
+              "rows": 5,
+              "exact": 4,
+              "falseCut": 0,
+              "missingCut": 1,
+              "f1": 0.961038961038961
+            },
+            "range": {
+              "tp": 15,
+              "pred": 15,
+              "gold": 15,
+              "rows": 2,
+              "exact": 2,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "email": {
+              "tp": 23,
+              "pred": 24,
+              "gold": 25,
+              "rows": 4,
+              "exact": 3,
+              "falseCut": 0,
+              "missingCut": 1,
+              "f1": 0.9387755102040817
+            },
+            "mixed-work": {
+              "tp": 62,
+              "pred": 64,
+              "gold": 66,
+              "rows": 7,
+              "exact": 5,
+              "falseCut": 0,
+              "missingCut": 2,
+              "f1": 0.9538461538461539
+            },
+            "identifier": {
+              "tp": 24,
+              "pred": 24,
+              "gold": 24,
+              "rows": 3,
+              "exact": 3,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "root-mixed": {
+              "tp": 7,
+              "pred": 7,
+              "gold": 7,
+              "rows": 1,
+              "exact": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "quantity": {
+              "tp": 5,
+              "pred": 5,
+              "gold": 5,
+              "rows": 1,
+              "exact": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "price": {
+              "tp": 11,
+              "pred": 12,
+              "gold": 13,
+              "rows": 2,
+              "exact": 1,
+              "falseCut": 0,
+              "missingCut": 1,
+              "f1": 0.88
+            },
+            "apostrophe": {
+              "tp": 6,
+              "pred": 7,
+              "gold": 8,
+              "rows": 1,
+              "exact": 0,
+              "falseCut": 0,
+              "missingCut": 1,
+              "f1": 0.8
+            },
+            "hyphen": {
+              "tp": 10,
+              "pred": 12,
+              "gold": 14,
+              "rows": 2,
+              "exact": 1,
+              "falseCut": 0,
+              "missingCut": 2,
+              "f1": 0.7692307692307693
+            }
+          }
+        },
+        "T56": {
+          "tp": 161,
+          "pred": 169,
+          "gold": 168,
+          "rows": 23,
+          "exact": 19,
+          "falseCut": 3,
+          "missingCut": 2,
+          "micro": 0.9554896142433235,
+          "macro": 0.951755485893417,
+          "objective": 0.9536225500683702,
+          "bySource": {
+            "pseudo-lotusdis-fresh": {
+              "tp": 36,
+              "pred": 37,
+              "gold": 38,
+              "rows": 4,
+              "exact": 3,
+              "falseCut": 0,
+              "missingCut": 1,
+              "f1": 0.96
+            },
+            "pseudo-massive-fresh": {
+              "tp": 68,
+              "pred": 73,
+              "gold": 72,
+              "rows": 10,
+              "exact": 8,
+              "falseCut": 2,
+              "missingCut": 1,
+              "f1": 0.9379310344827586
+            },
+            "pseudo-oasst2-fresh": {
+              "tp": 15,
+              "pred": 17,
+              "gold": 16,
+              "rows": 2,
+              "exact": 1,
+              "falseCut": 1,
+              "missingCut": 0,
+              "f1": 0.9090909090909091
+            },
+            "pseudo-tatoeba-fresh": {
+              "tp": 42,
+              "pred": 42,
+              "gold": 42,
+              "rows": 7,
+              "exact": 7,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            }
+          },
+          "byCategory": {
+            "source-real": {
+              "tp": 161,
+              "pred": 169,
+              "gold": 168,
+              "rows": 23,
+              "exact": 19,
+              "falseCut": 3,
+              "missingCut": 2,
+              "f1": 0.9554896142433235
+            }
+          }
+        },
+        "T57": {
+          "tp": 69,
+          "pred": 72,
+          "gold": 72,
+          "rows": 11,
+          "exact": 9,
+          "falseCut": 1,
+          "missingCut": 1,
+          "micro": 0.9583333333333334,
+          "macro": 0.9583333333333334,
+          "objective": 0.9583333333333334,
+          "bySource": {
+            "root": {
+              "tp": 69,
+              "pred": 72,
+              "gold": 72,
+              "rows": 11,
+              "exact": 9,
+              "falseCut": 1,
+              "missingCut": 1,
+              "f1": 0.9583333333333334
+            }
+          },
+          "byCategory": {
+            "numeric-contrast": {
+              "tp": 69,
+              "pred": 72,
+              "gold": 72,
+              "rows": 11,
+              "exact": 9,
+              "falseCut": 1,
+              "missingCut": 1,
+              "f1": 0.9583333333333334
+            }
+          }
+        },
+        "T63": {
+          "tp": 648,
+          "pred": 711,
+          "gold": 698,
+          "rows": 69,
+          "exact": 42,
+          "falseCut": 26,
+          "missingCut": 13,
+          "micro": 0.9198012775017743,
+          "macro": 0.8899413295955393,
+          "objective": 0.9048713035486569,
+          "bySource": {
+            "pseudo-massive-fresh": {
+              "tp": 115,
+              "pred": 123,
+              "gold": 122,
+              "rows": 16,
+              "exact": 12,
+              "falseCut": 3,
+              "missingCut": 2,
+              "f1": 0.9387755102040817
+            },
+            "pseudo-wiki-repaired": {
+              "tp": 216,
+              "pred": 234,
+              "gold": 231,
+              "rows": 10,
+              "exact": 3,
+              "falseCut": 7,
+              "missingCut": 4,
+              "f1": 0.9290322580645162
+            },
+            "pseudo-tatoeba-fresh": {
+              "tp": 129,
+              "pred": 137,
+              "gold": 137,
+              "rows": 21,
+              "exact": 16,
+              "falseCut": 3,
+              "missingCut": 3,
+              "f1": 0.9416058394160584
+            },
+            "pseudo-lotusdis-fresh": {
+              "tp": 175,
+              "pred": 199,
+              "gold": 191,
+              "rows": 20,
+              "exact": 10,
+              "falseCut": 11,
+              "missingCut": 3,
+              "f1": 0.8974358974358975
+            },
+            "pseudo-oasst2-fresh": {
+              "tp": 13,
+              "pred": 18,
+              "gold": 17,
+              "rows": 2,
+              "exact": 1,
+              "falseCut": 2,
+              "missingCut": 1,
+              "f1": 0.7428571428571429
+            }
+          },
+          "byCategory": {
+            "source-real": {
+              "tp": 648,
+              "pred": 711,
+              "gold": 698,
+              "rows": 69,
+              "exact": 42,
+              "falseCut": 26,
+              "missingCut": 13,
+              "f1": 0.9198012775017743
+            }
+          }
+        },
+        "T67": {
+          "tp": 542,
+          "pred": 579,
+          "gold": 572,
+          "rows": 86,
+          "exact": 65,
+          "falseCut": 15,
+          "missingCut": 8,
+          "micro": 0.9417897480451781,
+          "macro": 0.931985021363032,
+          "objective": 0.936887384704105,
+          "bySource": {
+            "longloan": {
+              "tp": 109,
+              "pred": 116,
+              "gold": 118,
+              "rows": 15,
+              "exact": 10,
+              "falseCut": 2,
+              "missingCut": 4,
+              "f1": 0.9316239316239316
+            },
+            "compound": {
+              "tp": 68,
+              "pred": 81,
+              "gold": 76,
+              "rows": 11,
+              "exact": 5,
+              "falseCut": 6,
+              "missingCut": 1,
+              "f1": 0.8662420382165605
+            },
+            "mixed": {
+              "tp": 176,
+              "pred": 179,
+              "gold": 182,
+              "rows": 21,
+              "exact": 18,
+              "falseCut": 0,
+              "missingCut": 3,
+              "f1": 0.9750692520775623
+            },
+            "punctuation": {
+              "tp": 145,
+              "pred": 155,
+              "gold": 150,
+              "rows": 25,
+              "exact": 20,
+              "falseCut": 5,
+              "missingCut": 0,
+              "f1": 0.9508196721311475
+            },
+            "terse": {
+              "tp": 44,
+              "pred": 48,
+              "gold": 46,
+              "rows": 14,
+              "exact": 12,
+              "falseCut": 2,
+              "missingCut": 0,
+              "f1": 0.9361702127659575
+            }
+          },
+          "byCategory": {
+            "productive_orthographic_control": {
+              "tp": 76,
+              "pred": 80,
+              "gold": 81,
+              "rows": 10,
+              "exact": 7,
+              "falseCut": 1,
+              "missingCut": 2,
+              "f1": 0.9440993788819876
+            },
+            "compound": {
+              "tp": 68,
+              "pred": 81,
+              "gold": 76,
+              "rows": 11,
+              "exact": 5,
+              "falseCut": 6,
+              "missingCut": 1,
+              "f1": 0.8662420382165605
+            },
+            "mixed_route": {
+              "tp": 27,
+              "pred": 27,
+              "gold": 27,
+              "rows": 4,
+              "exact": 4,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "punctuation": {
+              "tp": 145,
+              "pred": 155,
+              "gold": 150,
+              "rows": 25,
+              "exact": 20,
+              "falseCut": 5,
+              "missingCut": 0,
+              "f1": 0.9508196721311475
+            },
+            "mixed_punct": {
+              "tp": 43,
+              "pred": 44,
+              "gold": 45,
+              "rows": 6,
+              "exact": 5,
+              "falseCut": 0,
+              "missingCut": 1,
+              "f1": 0.9662921348314607
+            },
+            "terse": {
+              "tp": 44,
+              "pred": 48,
+              "gold": 46,
+              "rows": 14,
+              "exact": 12,
+              "falseCut": 2,
+              "missingCut": 0,
+              "f1": 0.9361702127659575
+            },
+            "long_transliteration": {
+              "tp": 20,
+              "pred": 21,
+              "gold": 22,
+              "rows": 3,
+              "exact": 2,
+              "falseCut": 0,
+              "missingCut": 1,
+              "f1": 0.9302325581395349
+            },
+            "mixed_plain": {
+              "tp": 16,
+              "pred": 16,
+              "gold": 16,
+              "rows": 2,
+              "exact": 2,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "mixed_product": {
+              "tp": 17,
+              "pred": 17,
+              "gold": 17,
+              "rows": 2,
+              "exact": 2,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "mixed_number": {
+              "tp": 41,
+              "pred": 41,
+              "gold": 41,
+              "rows": 4,
+              "exact": 4,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "indic_technical_lexeme": {
+              "tp": 6,
+              "pred": 8,
+              "gold": 8,
+              "rows": 1,
+              "exact": 0,
+              "falseCut": 1,
+              "missingCut": 1,
+              "f1": 0.75
+            },
+            "mixed_document": {
+              "tp": 32,
+              "pred": 34,
+              "gold": 36,
+              "rows": 3,
+              "exact": 1,
+              "falseCut": 0,
+              "missingCut": 2,
+              "f1": 0.9142857142857143
+            },
+            "long_technical_transliteration": {
+              "tp": 7,
+              "pred": 7,
+              "gold": 7,
+              "rows": 1,
+              "exact": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            }
+          }
+        },
+        "T71": {
+          "tp": 731,
+          "pred": 836,
+          "gold": 818,
+          "rows": 116,
+          "exact": 66,
+          "falseCut": 45,
+          "missingCut": 27,
+          "micro": 0.8839177750906893,
+          "macro": 0.8869580124005612,
+          "objective": 0.8854378937456252,
+          "bySource": {
+            "indic": {
+              "tp": 139,
+              "pred": 168,
+              "gold": 163,
+              "rows": 25,
+              "exact": 13,
+              "falseCut": 13,
+              "missingCut": 8,
+              "f1": 0.8398791540785498
+            },
+            "names": {
+              "tp": 143,
+              "pred": 178,
+              "gold": 170,
+              "rows": 29,
+              "exact": 12,
+              "falseCut": 15,
+              "missingCut": 7,
+              "f1": 0.8218390804597702
+            },
+            "punctuation": {
+              "tp": 125,
+              "pred": 133,
+              "gold": 131,
+              "rows": 17,
+              "exact": 13,
+              "falseCut": 4,
+              "missingCut": 2,
+              "f1": 0.946969696969697
+            },
+            "conversation": {
+              "tp": 160,
+              "pred": 169,
+              "gold": 169,
+              "rows": 22,
+              "exact": 16,
+              "falseCut": 3,
+              "missingCut": 3,
+              "f1": 0.9467455621301775
+            },
+            "compound": {
+              "tp": 164,
+              "pred": 188,
+              "gold": 185,
+              "rows": 23,
+              "exact": 12,
+              "falseCut": 10,
+              "missingCut": 7,
+              "f1": 0.8793565683646113
+            }
+          },
+          "byCategory": {
+            "indic_formal_orthography": {
+              "tp": 139,
+              "pred": 168,
+              "gold": 163,
+              "rows": 25,
+              "exact": 13,
+              "falseCut": 13,
+              "missingCut": 8,
+              "f1": 0.8398791540785498
+            },
+            "long_names_place": {
+              "tp": 53,
+              "pred": 64,
+              "gold": 63,
+              "rows": 10,
+              "exact": 4,
+              "falseCut": 4,
+              "missingCut": 3,
+              "f1": 0.8346456692913385
+            },
+            "long_names_foreign": {
+              "tp": 39,
+              "pred": 51,
+              "gold": 48,
+              "rows": 8,
+              "exact": 3,
+              "falseCut": 5,
+              "missingCut": 2,
+              "f1": 0.7878787878787878
+            },
+            "long_names_technical": {
+              "tp": 22,
+              "pred": 22,
+              "gold": 22,
+              "rows": 4,
+              "exact": 4,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "long_names_org": {
+              "tp": 6,
+              "pred": 6,
+              "gold": 6,
+              "rows": 1,
+              "exact": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "long_names_thai": {
+              "tp": 23,
+              "pred": 35,
+              "gold": 31,
+              "rows": 6,
+              "exact": 0,
+              "falseCut": 6,
+              "missingCut": 2,
+              "f1": 0.696969696969697
+            },
+            "date": {
+              "tp": 8,
+              "pred": 8,
+              "gold": 8,
+              "rows": 1,
+              "exact": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "dotted_abbreviation": {
+              "tp": 48,
+              "pred": 49,
+              "gold": 50,
+              "rows": 6,
+              "exact": 5,
+              "falseCut": 0,
+              "missingCut": 1,
+              "f1": 0.9696969696969697
+            },
+            "repetition_punctuation": {
+              "tp": 14,
+              "pred": 14,
+              "gold": 14,
+              "rows": 2,
+              "exact": 2,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "sentence_period": {
+              "tp": 13,
+              "pred": 13,
+              "gold": 13,
+              "rows": 2,
+              "exact": 2,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "colloquial_punctuation": {
+              "tp": 20,
+              "pred": 20,
+              "gold": 20,
+              "rows": 3,
+              "exact": 3,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "decimal": {
+              "tp": 9,
+              "pred": 10,
+              "gold": 11,
+              "rows": 1,
+              "exact": 0,
+              "falseCut": 0,
+              "missingCut": 1,
+              "f1": 0.8571428571428571
+            },
+            "mixed_identifier": {
+              "tp": 13,
+              "pred": 19,
+              "gold": 15,
+              "rows": 2,
+              "exact": 0,
+              "falseCut": 4,
+              "missingCut": 0,
+              "f1": 0.7647058823529411
+            },
+            "compound": {
+              "tp": 67,
+              "pred": 71,
+              "gold": 69,
+              "rows": 10,
+              "exact": 8,
+              "falseCut": 2,
+              "missingCut": 0,
+              "f1": 0.9571428571428572
+            },
+            "mixed": {
+              "tp": 48,
+              "pred": 49,
+              "gold": 50,
+              "rows": 6,
+              "exact": 5,
+              "falseCut": 0,
+              "missingCut": 1,
+              "f1": 0.9696969696969697
+            },
+            "function": {
+              "tp": 38,
+              "pred": 41,
+              "gold": 41,
+              "rows": 5,
+              "exact": 3,
+              "falseCut": 1,
+              "missingCut": 1,
+              "f1": 0.926829268292683
+            },
+            "name": {
+              "tp": 7,
+              "pred": 8,
+              "gold": 9,
+              "rows": 1,
+              "exact": 0,
+              "falseCut": 0,
+              "missingCut": 1,
+              "f1": 0.8235294117647058
+            },
+            "compound-context": {
+              "tp": 164,
+              "pred": 188,
+              "gold": 185,
+              "rows": 23,
+              "exact": 12,
+              "falseCut": 10,
+              "missingCut": 7,
+              "f1": 0.8793565683646113
+            }
+          }
+        },
+        "T84": {
+          "tp": 344,
+          "pred": 361,
+          "gold": 360,
+          "rows": 31,
+          "exact": 23,
+          "falseCut": 6,
+          "missingCut": 5,
+          "micro": 0.9542302357836339,
+          "macro": 0.9594050527080545,
+          "objective": 0.9568176442458443,
+          "bySource": {
+            "everyday": {
+              "tp": 157,
+              "pred": 168,
+              "gold": 167,
+              "rows": 12,
+              "exact": 8,
+              "falseCut": 4,
+              "missingCut": 3,
+              "f1": 0.9373134328358209
+            },
+            "compound": {
+              "tp": 130,
+              "pred": 135,
+              "gold": 134,
+              "rows": 12,
+              "exact": 9,
+              "falseCut": 2,
+              "missingCut": 1,
+              "f1": 0.966542750929368
+            },
+            "formal": {
+              "tp": 57,
+              "pred": 58,
+              "gold": 59,
+              "rows": 7,
+              "exact": 6,
+              "falseCut": 0,
+              "missingCut": 1,
+              "f1": 0.9743589743589743
+            }
+          },
+          "byCategory": {
+            "daily": {
+              "tp": 28,
+              "pred": 33,
+              "gold": 32,
+              "rows": 1,
+              "exact": 0,
+              "falseCut": 2,
+              "missingCut": 1,
+              "f1": 0.8615384615384616
+            },
+            "work": {
+              "tp": 62,
+              "pred": 63,
+              "gold": 64,
+              "rows": 4,
+              "exact": 3,
+              "falseCut": 0,
+              "missingCut": 1,
+              "f1": 0.9763779527559056
+            },
+            "function": {
+              "tp": 72,
+              "pred": 74,
+              "gold": 73,
+              "rows": 5,
+              "exact": 4,
+              "falseCut": 1,
+              "missingCut": 0,
+              "f1": 0.9795918367346939
+            },
+            "orthography": {
+              "tp": 10,
+              "pred": 11,
+              "gold": 12,
+              "rows": 2,
+              "exact": 1,
+              "falseCut": 0,
+              "missingCut": 1,
+              "f1": 0.8695652173913043
+            },
+            "khmer_influenced": {
+              "tp": 15,
+              "pred": 15,
+              "gold": 15,
+              "rows": 2,
+              "exact": 2,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "fictional_names": {
+              "tp": 9,
+              "pred": 9,
+              "gold": 9,
+              "rows": 1,
+              "exact": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "tech": {
+              "tp": 30,
+              "pred": 30,
+              "gold": 30,
+              "rows": 3,
+              "exact": 3,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "medical": {
+              "tp": 8,
+              "pred": 8,
+              "gold": 8,
+              "rows": 1,
+              "exact": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "pali_sanskrit": {
+              "tp": 18,
+              "pred": 18,
+              "gold": 18,
+              "rows": 2,
+              "exact": 2,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "academic": {
+              "tp": 7,
+              "pred": 8,
+              "gold": 9,
+              "rows": 1,
+              "exact": 0,
+              "falseCut": 0,
+              "missingCut": 1,
+              "f1": 0.8235294117647058
+            },
+            "shopping": {
+              "tp": 21,
+              "pred": 23,
+              "gold": 22,
+              "rows": 2,
+              "exact": 1,
+              "falseCut": 1,
+              "missingCut": 0,
+              "f1": 0.9333333333333333
+            },
+            "commerce": {
+              "tp": 8,
+              "pred": 11,
+              "gold": 11,
+              "rows": 1,
+              "exact": 0,
+              "falseCut": 1,
+              "missingCut": 1,
+              "f1": 0.7272727272727273
+            },
+            "compound": {
+              "tp": 38,
+              "pred": 40,
+              "gold": 39,
+              "rows": 4,
+              "exact": 3,
+              "falseCut": 1,
+              "missingCut": 0,
+              "f1": 0.9620253164556962
+            },
+            "context": {
+              "tp": 10,
+              "pred": 10,
+              "gold": 10,
+              "rows": 1,
+              "exact": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "delivery": {
+              "tp": 8,
+              "pred": 8,
+              "gold": 8,
+              "rows": 1,
+              "exact": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            }
+          }
+        },
+        "T92": {
+          "tp": 948,
+          "pred": 1063,
+          "gold": 1033,
+          "rows": 84,
+          "exact": 33,
+          "falseCut": 51,
+          "missingCut": 21,
+          "micro": 0.9045801526717557,
+          "macro": 0.9041610045336825,
+          "objective": 0.9043705786027192,
+          "bySource": {
+            "names": {
+              "tp": 149,
+              "pred": 184,
+              "gold": 172,
+              "rows": 19,
+              "exact": 4,
+              "falseCut": 17,
+              "missingCut": 5,
+              "f1": 0.8370786516853933
+            },
+            "compound": {
+              "tp": 120,
+              "pred": 143,
+              "gold": 139,
+              "rows": 13,
+              "exact": 2,
+              "falseCut": 9,
+              "missingCut": 5,
+              "f1": 0.851063829787234
+            },
+            "chat": {
+              "tp": 139,
+              "pred": 142,
+              "gold": 142,
+              "rows": 15,
+              "exact": 13,
+              "falseCut": 1,
+              "missingCut": 1,
+              "f1": 0.9788732394366197
+            },
+            "orthography": {
+              "tp": 165,
+              "pred": 183,
+              "gold": 179,
+              "rows": 16,
+              "exact": 9,
+              "falseCut": 8,
+              "missingCut": 4,
+              "f1": 0.9116022099447514
+            },
+            "long": {
+              "tp": 196,
+              "pred": 209,
+              "gold": 207,
+              "rows": 7,
+              "exact": 1,
+              "falseCut": 5,
+              "missingCut": 3,
+              "f1": 0.9423076923076923
+            },
+            "mixed": {
+              "tp": 179,
+              "pred": 202,
+              "gold": 194,
+              "rows": 14,
+              "exact": 4,
+              "falseCut": 11,
+              "missingCut": 3,
+              "f1": 0.9040404040404041
+            }
+          },
+          "byCategory": {
+            "place-thai": {
+              "tp": 65,
+              "pred": 81,
+              "gold": 76,
+              "rows": 9,
+              "exact": 1,
+              "falseCut": 8,
+              "missingCut": 3,
+              "f1": 0.8280254777070064
+            },
+            "predicate_object": {
+              "tp": 47,
+              "pred": 54,
+              "gold": 55,
+              "rows": 5,
+              "exact": 1,
+              "falseCut": 2,
+              "missingCut": 3,
+              "f1": 0.8623853211009175
+            },
+            "colloquial-chat": {
+              "tp": 139,
+              "pred": 142,
+              "gold": 142,
+              "rows": 15,
+              "exact": 13,
+              "falseCut": 1,
+              "missingCut": 1,
+              "f1": 0.9788732394366197
+            },
+            "orthography-native_short": {
+              "tp": 60,
+              "pred": 65,
+              "gold": 64,
+              "rows": 5,
+              "exact": 3,
+              "falseCut": 2,
+              "missingCut": 1,
+              "f1": 0.9302325581395349
+            },
+            "long-prose": {
+              "tp": 196,
+              "pred": 209,
+              "gold": 207,
+              "rows": 7,
+              "exact": 1,
+              "falseCut": 5,
+              "missingCut": 3,
+              "f1": 0.9423076923076923
+            },
+            "orthography-khmerlike_cluster": {
+              "tp": 31,
+              "pred": 36,
+              "gold": 33,
+              "rows": 3,
+              "exact": 2,
+              "falseCut": 3,
+              "missingCut": 0,
+              "f1": 0.8985507246376812
+            },
+            "idiom": {
+              "tp": 25,
+              "pred": 34,
+              "gold": 31,
+              "rows": 3,
+              "exact": 0,
+              "falseCut": 4,
+              "missingCut": 1,
+              "f1": 0.7692307692307693
+            },
+            "mixed_thai_structured": {
+              "tp": 179,
+              "pred": 202,
+              "gold": 194,
+              "rows": 14,
+              "exact": 4,
+              "falseCut": 11,
+              "missingCut": 3,
+              "f1": 0.9040404040404041
+            },
+            "person-thai": {
+              "tp": 31,
+              "pred": 44,
+              "gold": 39,
+              "rows": 4,
+              "exact": 0,
+              "falseCut": 6,
+              "missingCut": 1,
+              "f1": 0.7469879518072289
+            },
+            "foreign-place": {
+              "tp": 28,
+              "pred": 28,
+              "gold": 28,
+              "rows": 3,
+              "exact": 3,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "foreign-person": {
+              "tp": 25,
+              "pred": 31,
+              "gold": 29,
+              "rows": 3,
+              "exact": 0,
+              "falseCut": 3,
+              "missingCut": 1,
+              "f1": 0.8333333333333334
+            },
+            "orthography-indic_style": {
+              "tp": 55,
+              "pred": 63,
+              "gold": 63,
+              "rows": 6,
+              "exact": 2,
+              "falseCut": 3,
+              "missingCut": 3,
+              "f1": 0.873015873015873
+            },
+            "lexicalized": {
+              "tp": 48,
+              "pred": 55,
+              "gold": 53,
+              "rows": 5,
+              "exact": 1,
+              "falseCut": 3,
+              "missingCut": 1,
+              "f1": 0.8888888888888888
+            },
+            "orthography-leading_cluster": {
+              "tp": 19,
+              "pred": 19,
+              "gold": 19,
+              "rows": 2,
+              "exact": 2,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            }
+          }
+        },
+        "T99": {
+          "tp": 495,
+          "pred": 562,
+          "gold": 544,
+          "rows": 44,
+          "exact": 21,
+          "falseCut": 32,
+          "missingCut": 14,
+          "micro": 0.895117540687161,
+          "macro": 0.8953841401707205,
+          "objective": 0.8952508404289408,
+          "bySource": {
+            "technical": {
+              "tp": 123,
+              "pred": 153,
+              "gold": 143,
+              "rows": 12,
+              "exact": 4,
+              "falseCut": 16,
+              "missingCut": 6,
+              "f1": 0.831081081081081
+            },
+            "formal": {
+              "tp": 119,
+              "pred": 136,
+              "gold": 130,
+              "rows": 11,
+              "exact": 5,
+              "falseCut": 8,
+              "missingCut": 2,
+              "f1": 0.8947368421052632
+            },
+            "loans": {
+              "tp": 105,
+              "pred": 115,
+              "gold": 115,
+              "rows": 9,
+              "exact": 5,
+              "falseCut": 4,
+              "missingCut": 4,
+              "f1": 0.9130434782608695
+            },
+            "admin": {
+              "tp": 148,
+              "pred": 158,
+              "gold": 156,
+              "rows": 12,
+              "exact": 7,
+              "falseCut": 4,
+              "missingCut": 2,
+              "f1": 0.9426751592356688
+            }
+          },
+          "byCategory": {
+            "technical": {
+              "tp": 123,
+              "pred": 153,
+              "gold": 143,
+              "rows": 12,
+              "exact": 4,
+              "falseCut": 16,
+              "missingCut": 6,
+              "f1": 0.831081081081081
+            },
+            "education": {
+              "tp": 44,
+              "pred": 51,
+              "gold": 49,
+              "rows": 4,
+              "exact": 2,
+              "falseCut": 3,
+              "missingCut": 1,
+              "f1": 0.88
+            },
+            "science": {
+              "tp": 31,
+              "pred": 36,
+              "gold": 35,
+              "rows": 3,
+              "exact": 1,
+              "falseCut": 2,
+              "missingCut": 1,
+              "f1": 0.8732394366197183
+            },
+            "formal": {
+              "tp": 32,
+              "pred": 37,
+              "gold": 34,
+              "rows": 3,
+              "exact": 1,
+              "falseCut": 3,
+              "missingCut": 0,
+              "f1": 0.9014084507042254
+            },
+            "art_loan": {
+              "tp": 21,
+              "pred": 22,
+              "gold": 23,
+              "rows": 2,
+              "exact": 1,
+              "falseCut": 0,
+              "missingCut": 1,
+              "f1": 0.9333333333333333
+            },
+            "legal_formal": {
+              "tp": 35,
+              "pred": 37,
+              "gold": 36,
+              "rows": 3,
+              "exact": 2,
+              "falseCut": 1,
+              "missingCut": 0,
+              "f1": 0.958904109589041
+            },
+            "culture": {
+              "tp": 12,
+              "pred": 12,
+              "gold": 12,
+              "rows": 1,
+              "exact": 1,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "administrative": {
+              "tp": 89,
+              "pred": 93,
+              "gold": 94,
+              "rows": 7,
+              "exact": 4,
+              "falseCut": 1,
+              "missingCut": 2,
+              "f1": 0.9518716577540107
+            },
+            "food_loan": {
+              "tp": 39,
+              "pred": 39,
+              "gold": 39,
+              "rows": 3,
+              "exact": 3,
+              "falseCut": 0,
+              "missingCut": 0,
+              "f1": 1
+            },
+            "science_loan": {
+              "tp": 12,
+              "pred": 16,
+              "gold": 17,
+              "rows": 1,
+              "exact": 0,
+              "falseCut": 1,
+              "missingCut": 2,
+              "f1": 0.7272727272727273
+            },
+            "organizational": {
+              "tp": 24,
+              "pred": 28,
+              "gold": 26,
+              "rows": 2,
+              "exact": 1,
+              "falseCut": 2,
+              "missingCut": 0,
+              "f1": 0.8888888888888888
+            },
+            "geographic_loan": {
+              "tp": 22,
+              "pred": 23,
+              "gold": 24,
+              "rows": 2,
+              "exact": 1,
+              "falseCut": 0,
+              "missingCut": 1,
+              "f1": 0.9361702127659575
+            },
+            "medical_loan": {
+              "tp": 11,
+              "pred": 15,
+              "gold": 12,
+              "rows": 1,
+              "exact": 0,
+              "falseCut": 3,
+              "missingCut": 0,
+              "f1": 0.8148148148148148
+            }
+          }
+        }
+      },
+      "fresh": 0.9254382024376966,
+      "objective": 0.9094432940730862,
+      "rawBytes": 1078041,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.9094432940730862,
+          "old": 0.8934483857084758,
+          "fresh": 0.9254382024376966
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.9081970635746986,
+          "old": 0.8951044787019771,
+          "fresh": 0.9212896484474202
+        },
+        {
+          "threshold": 0,
+          "objective": 0.9042966692489851,
+          "old": 0.8919273513576405,
+          "fresh": 0.9166659871403298
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.9016985064510123,
+          "old": 0.8902862809299932,
+          "fresh": 0.9131107319720314
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.8996793054250334,
+          "old": 0.8876323052327291,
+          "fresh": 0.9117263056173378
+        }
+      ],
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "a69cc4048468ec07749535de06bb2cc1b64777dc7a6c85b80a8e47c5e22bda0f",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "1b14573930d184bfb23b5be134530c9cce93a7db7579520515e5c80197b97d09",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "377238846fcacbdbb10f0be275a2721a6dc2ebd0420f09ada9da17b8b53c0495"
+      }
+    }
+  ],
+  "selected": [
+    "hardS-ep8"
+  ],
+  "best": "hardS-ep8"
+}

@@ -1,0 +1,12 @@
+{
+  "scope": "T127 isolated active: preserve v11 control; add T116 active/raw-random strict own annotations; exclude T109 name-context training. No old weak labels.",
+  "rows": 10390,
+  "by_source": {
+    "T103-clean-v11": 9513,
+    "T116-active-correction": 877
+  },
+  "chars": 521568,
+  "shortMasked": 2385,
+  "longMasked": 3523,
+  "quarantined": {}
+}

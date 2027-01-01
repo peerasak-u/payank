@@ -1,0 +1,133 @@
+{
+  "scope": "Exact lossless static four-symbol rANS, disk package only, decode once; after load the original 2-bit array and runtime are unchanged. No lexical dictionary or training.",
+  "models": {
+    "all41-mix-ep0": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 41752,
+      "rawPackageBytes": 95100,
+      "packedPackageBytes": 72333,
+      "weightSha256": "e0f68584a1f268d69928ee1d4db6a5693e5ee77b9946640b2d85f8bd644c8b8d",
+      "source": "payank-t128-split-hash/final/all41-mix-ep0",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        809,
+        2683,
+        602
+      ],
+      "roundtripSha256Verified": true
+    },
+    "all41-teacher-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 52318,
+      "rawPackageBytes": 95098,
+      "packedPackageBytes": 82897,
+      "weightSha256": "e7bb3b79ed6f9d3bb932d6892ee657c06c5b4e05d69d508881e9a0e33a1d74d6",
+      "source": "payank-t128-split-hash/final/all41-teacher-ep4",
+      "symbols": 262144,
+      "frequency": [
+        25,
+        1199,
+        1769,
+        1103
+      ],
+      "roundtripSha256Verified": true
+    },
+    "split1617-mix-ep2": {
+      "rawWeightBytes": 49157,
+      "packedWeightBytes": 36232,
+      "rawPackageBytes": 78752,
+      "packedPackageBytes": 66849,
+      "weightSha256": "350a47f79ed4f7283c5668326b8bd2704445483e8b327de422e78e2094f2c61a",
+      "source": "payank-t128-split-hash/final/split1617-mix-ep2",
+      "symbols": 196608,
+      "frequency": [
+        8,
+        1156,
+        2158,
+        774
+      ],
+      "roundtripSha256Verified": true
+    },
+    "split1617-teacher-ep0": {
+      "rawWeightBytes": 49157,
+      "packedWeightBytes": 32659,
+      "rawPackageBytes": 78754,
+      "packedPackageBytes": 63278,
+      "weightSha256": "74b11c27e890ff5d3acde3bc65ff9b0e08c0f23a978028ddc6f09d190c6ee937",
+      "source": "payank-t128-split-hash/final/split1617-teacher-ep0",
+      "symbols": 196608,
+      "frequency": [
+        3,
+        960,
+        2544,
+        589
+      ],
+      "roundtripSha256Verified": true
+    },
+    "split17-mix-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 48777,
+      "rawPackageBytes": 95139,
+      "packedPackageBytes": 79397,
+      "weightSha256": "c4633ac298cbb58154324a1d67fb5d6e7f30be9869aba3181fbb10922d5fb743",
+      "source": "payank-t128-split-hash/final/split17-mix-ep4",
+      "symbols": 262144,
+      "frequency": [
+        7,
+        1100,
+        2131,
+        858
+      ],
+      "roundtripSha256Verified": true
+    },
+    "split17-teacher-ep4": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 52515,
+      "rawPackageBytes": 95139,
+      "packedPackageBytes": 83135,
+      "weightSha256": "5a89471a7fde631e968b1670c0065098c8daba97c53a48314ae238c3a1d7cb7b",
+      "source": "payank-t128-split-hash/final/split17-teacher-ep4",
+      "symbols": 262144,
+      "frequency": [
+        27,
+        1223,
+        1742,
+        1104
+      ],
+      "roundtripSha256Verified": true
+    },
+    "split1716-mix-ep0": {
+      "rawWeightBytes": 49157,
+      "packedWeightBytes": 31727,
+      "rawPackageBytes": 78754,
+      "packedPackageBytes": 62346,
+      "weightSha256": "0c603558ce62ace4e7b4e0721c572bcecb1a97c0e79bf4d030eb5a79fd3dab92",
+      "source": "payank-t128-split-hash/final/split1716-mix-ep0",
+      "symbols": 196608,
+      "frequency": [
+        2,
+        850,
+        2644,
+        600
+      ],
+      "roundtripSha256Verified": true
+    },
+    "split1716-teacher-ep0": {
+      "rawWeightBytes": 49157,
+      "packedWeightBytes": 31727,
+      "rawPackageBytes": 78754,
+      "packedPackageBytes": 62346,
+      "weightSha256": "0c603558ce62ace4e7b4e0721c572bcecb1a97c0e79bf4d030eb5a79fd3dab92",
+      "source": "payank-t128-split-hash/final/split1716-teacher-ep0",
+      "symbols": 196608,
+      "frequency": [
+        2,
+        850,
+        2644,
+        600
+      ],
+      "roundtripSha256Verified": true
+    }
+  }
+}

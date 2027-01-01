@@ -1,0 +1,152 @@
+{
+  "scope": "Predeclared best per arm, best unrestricted fit, and best fit among all checkpoints within 60219 bytes trimmed rANS package. Candidate thresholds selected on same frozen fit only. No held/official.",
+  "control": {
+    "id": "T117-hardS-frozen",
+    "objective": 0.8990586791595938,
+    "fitDeltaPP": null,
+    "rawBytes": 95100,
+    "packedBytes": null,
+    "trimmedBytes": 69034,
+    "threshold": -0.3,
+    "fitsCap": null
+  },
+  "controlFixedThreshold": -0.3,
+  "controlSameGrid": {
+    "threshold": -0.3,
+    "objective": 0.8990586791595938
+  },
+  "best": {
+    "id": "posTworate67-ep8",
+    "objective": 0.905633065943847,
+    "fitDeltaPP": 0.657438678425315,
+    "rawBytes": 94853,
+    "packedBytes": 70998,
+    "trimmedBytes": 67699,
+    "threshold": -0.6,
+    "fitsCap": false
+  },
+  "bestWithin60219Bytes": {
+    "id": "posTworate60-ep8",
+    "objective": 0.9025062761621465,
+    "fitDeltaPP": 0.3447597002552705,
+    "rawBytes": 94853,
+    "packedBytes": 63492,
+    "trimmedBytes": 60193,
+    "threshold": -0.6,
+    "fitsCap": true
+  },
+  "bestWithin67725Bytes": {
+    "id": "posTworate67-ep8",
+    "objective": 0.905633065943847,
+    "fitDeltaPP": 0.657438678425315,
+    "rawBytes": 94853,
+    "packedBytes": 70998,
+    "trimmedBytes": 67699,
+    "threshold": -0.6,
+    "fitsCap": false
+  },
+  "bestByArm": {
+    "neg64rate60": {
+      "id": "neg64rate60-ep8",
+      "objective": 0.9013557470685079,
+      "fitDeltaPP": 0.2297067908914041,
+      "rawBytes": 94854,
+      "packedBytes": 63493,
+      "trimmedBytes": 60194,
+      "threshold": -0.6,
+      "fitsCap": true
+    },
+    "neg64rate67": {
+      "id": "neg64rate67-ep8",
+      "objective": 0.9044774756901599,
+      "fitDeltaPP": 0.5418796530566095,
+      "rawBytes": 94854,
+      "packedBytes": 70997,
+      "trimmedBytes": 67698,
+      "threshold": -0.6,
+      "fitsCap": false
+    },
+    "posTworate60": {
+      "id": "posTworate60-ep8",
+      "objective": 0.9025062761621465,
+      "fitDeltaPP": 0.3447597002552705,
+      "rawBytes": 94853,
+      "packedBytes": 63492,
+      "trimmedBytes": 60193,
+      "threshold": -0.6,
+      "fitsCap": true
+    },
+    "posTworate67": {
+      "id": "posTworate67-ep8",
+      "objective": 0.905633065943847,
+      "fitDeltaPP": 0.657438678425315,
+      "rawBytes": 94853,
+      "packedBytes": 70998,
+      "trimmedBytes": 67699,
+      "threshold": -0.6,
+      "fitsCap": false
+    }
+  },
+  "pareto": [
+    {
+      "id": "neg64rate60-ep1",
+      "objective": 0.8933966688476787,
+      "fitDeltaPP": -0.5662010311915155,
+      "rawBytes": 94853,
+      "packedBytes": 63491,
+      "trimmedBytes": 60192,
+      "threshold": -0.6,
+      "fitsCap": true
+    },
+    {
+      "id": "neg64rate67-ep8",
+      "objective": 0.9044774756901599,
+      "fitDeltaPP": 0.5418796530566095,
+      "rawBytes": 94854,
+      "packedBytes": 70997,
+      "trimmedBytes": 67698,
+      "threshold": -0.6,
+      "fitsCap": false
+    },
+    {
+      "id": "posTworate60-ep1",
+      "objective": 0.8781572752815621,
+      "fitDeltaPP": -2.0901403878031743,
+      "rawBytes": 94853,
+      "packedBytes": 58058,
+      "trimmedBytes": 54759,
+      "threshold": -0.3,
+      "fitsCap": true
+    },
+    {
+      "id": "posTworate60-ep8",
+      "objective": 0.9025062761621465,
+      "fitDeltaPP": 0.3447597002552705,
+      "rawBytes": 94853,
+      "packedBytes": 63492,
+      "trimmedBytes": 60193,
+      "threshold": -0.6,
+      "fitsCap": true
+    },
+    {
+      "id": "posTworate67-ep1",
+      "objective": 0.8781572752815621,
+      "fitDeltaPP": -2.0901403878031743,
+      "rawBytes": 94853,
+      "packedBytes": 58058,
+      "trimmedBytes": 54759,
+      "threshold": -0.3,
+      "fitsCap": true
+    },
+    {
+      "id": "posTworate67-ep8",
+      "objective": 0.905633065943847,
+      "fitDeltaPP": 0.657438678425315,
+      "rawBytes": 94853,
+      "packedBytes": 70998,
+      "trimmedBytes": 67699,
+      "threshold": -0.6,
+      "fitsCap": false
+    }
+  ]
+}

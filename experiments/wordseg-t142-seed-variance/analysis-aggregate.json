@@ -1,0 +1,98 @@
+{
+  "scope": "All four predeclared seeds, fixed epoch2, calibrated fit thresholds and fixed control threshold sensitivity; no seed picked for promotion. No held/official.",
+  "controlParity": true,
+  "all": [
+    {
+      "id": "seed20270101-ep2",
+      "seed": 20270101,
+      "epoch": 2,
+      "objective": 0.897383235155401,
+      "fitDeltaPP": -0.3842747906755428,
+      "rawBytes": 94854,
+      "packedBytes": 63493,
+      "trimmedBytes": 60194,
+      "threshold": -0.6,
+      "fresh": 0.9114804178538823,
+      "fixedControlThresholdFit": 0.897383235155401
+    },
+    {
+      "id": "seed2718-ep2",
+      "seed": 2718,
+      "epoch": 2,
+      "objective": 0.8997397050505531,
+      "fitDeltaPP": -0.14862780116032814,
+      "rawBytes": 94853,
+      "packedBytes": 63431,
+      "trimmedBytes": 60132,
+      "threshold": -0.3,
+      "fresh": 0.9136860981316247,
+      "fixedControlThresholdFit": 0.89740939842198
+    },
+    {
+      "id": "seed31415-ep2",
+      "seed": 31415,
+      "epoch": 2,
+      "objective": 0.8943938519764596,
+      "fitDeltaPP": -0.6832131085696802,
+      "rawBytes": 94854,
+      "packedBytes": 63409,
+      "trimmedBytes": 60110,
+      "threshold": -0.3,
+      "fresh": 0.913147072896059,
+      "fixedControlThresholdFit": 0.8922862883147469
+    },
+    {
+      "id": "seed6101-ep2",
+      "seed": 6101,
+      "epoch": 2,
+      "objective": 0.9012259830621564,
+      "fitDeltaPP": 0.0,
+      "rawBytes": 94854,
+      "packedBytes": 63518,
+      "trimmedBytes": 60219,
+      "threshold": -0.6,
+      "fresh": 0.911689355122802,
+      "fixedControlThresholdFit": 0.9012259830621564
+    }
+  ],
+  "fitPercent": {
+    "mean": 89.81856938111426,
+    "sampleSD": 0.29821867846414557,
+    "populationSD": 0.25826495143297334,
+    "min": 89.43938519764596,
+    "max": 90.12259830621564,
+    "range": 0.6832131085696744
+  },
+  "fixedControlThresholdPercent": {
+    "mean": 89.7076226238571,
+    "sampleSD": 0.36682986604960743,
+    "populationSD": 0.3176839828658028,
+    "min": 89.2286288314747,
+    "max": 90.12259830621564,
+    "range": 0.8939694747409419
+  },
+  "oldFitPercent": {
+    "mean": 88.3870651621193,
+    "sampleSD": 0.6305307858913876,
+    "populationSD": 0.5460556784501083,
+    "min": 87.564063105686,
+    "max": 89.07626110015107,
+    "range": 1.512197994465069
+  },
+  "freshFitPercent": {
+    "mean": 91.2500736001092,
+    "sampleSD": 0.10835470784229358,
+    "populationSD": 0.09383792961106718,
+    "min": 91.14804178538823,
+    "max": 91.36860981316246,
+    "range": 0.22056802777423457
+  },
+  "trimmedPackageBytes": {
+    "mean": 60163.75,
+    "sampleSD": 51.201399720450354,
+    "populationSD": 44.34171286723146,
+    "min": 60110,
+    "max": 60219,
+    "range": 109
+  }
+}

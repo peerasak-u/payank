@@ -1,0 +1,41 @@
+{
+  "scope": "T126 matched active vs random hard-S epoch-8 calibrated b18 own clean teachers. Teacher-only + identical common 80/20 hard-label target mix. No held/official.",
+  "arms": [
+    {
+      "bits": 18,
+      "variant": "active",
+      "teacherId": "active-ep8",
+      "teacherSha256": "aa21f423aee1231cca5f6f40730441ddefb28f1c6dedf30ad62a8777dbffc5d3",
+      "observedCoefficients": 262138,
+      "unobservedCoefficients": 6,
+      "levels": [
+        -127,
+        -32,
+        0,
+        33
+      ],
+      "scale": 0.014299895065760286,
+      "bias": -0.29926481246948244,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 65541
+    },
+    {
+      "bits": 18,
+      "variant": "random",
+      "teacherId": "random-ep8",
+      "teacherSha256": "9bd8a528b16b03feb80f0d96a66c59d32954b77903d2ccbfa709f066848c546d",
+      "observedCoefficients": 262138,
+      "unobservedCoefficients": 6,
+      "levels": [
+        -127,
+        -32,
+        0,
+        32
+      ],
+      "scale": 0.014399885760020357,
+      "bias": -0.298160994052887,
+      "teacherFitFrozenThresholdIncluded": true,
+      "rawPackedBytes": 65541
+    }
+  ]
+}

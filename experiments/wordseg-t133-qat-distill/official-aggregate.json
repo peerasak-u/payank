@@ -1,0 +1,59 @@
+{
+  "scope": "T133 dropPairs QAT + train-only own float soft targets; single fit-frozen best under 67,725B (63,381B) selected before official; no official/held used in training or selection.",
+  "baseline": {
+    "wordF1": 80.23043665709936,
+    "boundaryF1": 90.45384999499659,
+    "rawBytes": 291709
+  },
+  "arms": {
+    "distill-ep4": {
+      "wordF1": 78.43952919558554,
+      "boundaryF1": 89.6178540849864,
+      "rawBytes": 94854,
+      "sets": {
+        "ws160": {
+          "rows": 160,
+          "wordF1": 79.8786959818044,
+          "boundaryF1": 89.33306139098511,
+          "predictionSha256": "66b1b84a0b3252d9a13ea0585200b293278ff626d3ba126d4983942d526276b7"
+        },
+        "tud": {
+          "rows": 363,
+          "wordF1": 80.71586567464307,
+          "boundaryF1": 91.5773596888148,
+          "predictionSha256": "6789ebab0d82db7fe542802a31dd6f50811d771b8fe9c12e8572b479643445cb"
+        },
+        "pud": {
+          "rows": 1000,
+          "wordF1": 77.93512604277953,
+          "boundaryF1": 90.48061357182665,
+          "predictionSha256": "223d8ebbc95dd097d9beb7bda9ee42b48e84aea5aa9dd0ba9db239b3f1973987"
+        },
+        "orchidndd": {
+          "rows": 1747,
+          "wordF1": 81.4888614354601,
+          "boundaryF1": 90.08539425529555,
+          "predictionSha256": "e9d89803b1b04bf81e76a82fdaa899d295f316f40f729ee484502fc3244417f7"
+        },
+        "bestdd": {
+          "rows": 13072,
+          "wordF1": 77.64948741079242,
+          "boundaryF1": 89.46759933333746,
+          "predictionSha256": "689713db8c75fc81d3b603de7aae2e5cf796ea50a664a59b442640a31f197fe7"
+        },
+        "vistec": {
+          "rows": 10000,
+          "wordF1": 78.91580094862003,
+          "boundaryF1": 89.34209319102163,
+          "predictionSha256": "cd4a4c91220f9fb0c9d18d710c29fac38a65278d5f489c45f89a26c000518fe1"
+        },
+        "khm": {
+          "rows": 13731,
+          "wordF1": 72.49286687499921,
+          "boundaryF1": 87.03885716362363,
+          "predictionSha256": "04d5a2387cfe1c5aadf772fa90de782b1e30ac8d487d87e07ac8dc80b626d48b"
+        }
+      }
+    }
+  }
+}

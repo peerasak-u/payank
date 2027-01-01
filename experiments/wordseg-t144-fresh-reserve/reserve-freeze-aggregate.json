@@ -1,0 +1,21 @@
+{
+  "scope": "Validation-only; strict triple consensus and separate partial stable-boundary diagnostic; dev/sentinel frozen, all rows excluded from training.",
+  "files": {
+    "dev-strict": {
+      "rows": 71,
+      "sha256": "8b2ce7de70967fa27e92a887fd9feaeb3621af38ec9188838eecb40aad937b36"
+    },
+    "dev-partial": {
+      "rows": 76,
+      "sha256": "dd2d7133c35e9e8a4ccd13d006a5dde1556d7e838a589db817703b24c52862b8"
+    },
+    "sentinel-strict": {
+      "rows": 74,
+      "sha256": "bef977bd06b9a0038507a1728c7df3773ed7d00e1bbeb5dc9cc68057734b036d"
+    },
+    "sentinel-partial": {
+      "rows": 72,
+      "sha256": "e14d38ee915887794602e6517d7df5cc0d9fda2b81b620182ad3b455c31a1efa"
+    }
+  }
+}
