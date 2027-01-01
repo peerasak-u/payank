@@ -1,0 +1,36 @@
+{
+  "schema": "payank-model-package-v1",
+  "bytes": 81560,
+  "files": [
+    {
+      "path": "abbr-model.br",
+      "bytes": 3761,
+      "sha256": "287af005ba5e3272d580c3c475458ab473756e8f23c1185202191a1df89b6e07"
+    },
+    {
+      "path": "node-loader.mjs",
+      "bytes": 37,
+      "sha256": "f493034a9ffb5a433166128e0f1aa21782ba533569b0b72cc60004efef3fa14c"
+    },
+    {
+      "path": "result.json",
+      "bytes": 64,
+      "sha256": "2b0fe52237e738336b7e14bf919bc47b069d7e9e2a8a68211a73dd72a89e6184"
+    },
+    {
+      "path": "runtime.br",
+      "bytes": 5156,
+      "sha256": "bd4795daa04ee45f1babf25cfa9d90ded61702570cbe74be41edda32e913f414"
+    },
+    {
+      "path": "runtime.mjs",
+      "bytes": 368,
+      "sha256": "dab5403a26aecfcf7642e6bc1d3deefd9e7f776142be74cc1a1adca718cfe755"
+    },
+    {
+      "path": "weights.rans",
+      "bytes": 72174,
+      "sha256": "5521416fc5bf55581e846488c89a6cf11e35500418da26dc364603afabd3911f"
+    }
+  ]
+}
