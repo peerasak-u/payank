@@ -1,0 +1,15 @@
+{
+  "baselinePositions": 324916,
+  "extraPositions": 32678,
+  "totalMatchedPositions": 357594,
+  "labelStrata": {
+    "00": 24504,
+    "10": 628,
+    "11": 7546
+  },
+  "newSHA256": "a3115b16cd44e520b33b7f2f3bb317c03b181251fa4e62675ff4712a5cea02dc",
+  "matrixHashes": {
+    "repeat-private.u32": "c8c74874ad9f1714b646767ad7e346b52e14e326f258436d57a499654a826143",
+    "new-private.u32": "2103438cf3c1e8971229ebbd157bee19125f2a371ff17903b9b380dd486424b2"
+  }
+}

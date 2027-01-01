@@ -1,0 +1,8 @@
+{
+  "scope": "Additional within-held raw near-containment filter only, no model or label inspection. Original reserve remains excluded forever. Paired row bootstrap, family/template disjointness not proven.",
+  "initialRows": 824,
+  "removedRows": 0,
+  "keptRows": 824,
+  "heldSHA256": "1f32cd9abf1d5f0b5216444732c5093988757413c32a524e52ce22f91f54bc64",
+  "parentSHA256": "1f32cd9abf1d5f0b5216444732c5093988757413c32a524e52ce22f91f54bc64"
+}

@@ -1,0 +1,36 @@
+{
+  "scope": "Frozen train-only raw selection from existing permitted sources; no inherited labels or model scores. Official raw only for exclusion. All registered reserves and v13/earlier reviewed/near duplicates excluded. No new held in this selection. 12 blind batches.",
+  "rows": 1000,
+  "bySourceBand": {
+    "wiki:12-40": 135,
+    "wiki:41-79": 166,
+    "wiki:80-180": 250,
+    "tatoeba:12-40": 327,
+    "tatoeba:41-79": 1,
+    "authored-multiregister-v8:12-40": 1,
+    "authored-multiregister-v8:41-79": 120
+  },
+  "candidateBeforeOfficialExclusion": 1202,
+  "officialRawExclusion": 11,
+  "officialRowsChecked": 40073,
+  "priorIndexed": 18958,
+  "excluded": {
+    "prior_or_reviewed": 12945,
+    "near_old_or_selected": 23
+  },
+  "batchSizes": [
+    84,
+    84,
+    84,
+    84,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83
+  ],
+  "mapSHA256": "bfae6bf36232d7c2510f935e58fdff7df4c365f995f0c3be6c0d4cb71448b3a0"
+}

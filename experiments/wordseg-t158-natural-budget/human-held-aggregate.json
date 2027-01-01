@@ -1,0 +1,36 @@
+{
+  "scope": "One preregistered seed 6101 candidate evaluated once on Wisesight-1000 external human-annotated rows after exact/near filtering. No tuning or reranking. Word F1 uses nonwhitespace token spans; paired row bootstrap 1000 (template-family independence not proven). Does not establish independence from all historical/third-party models. No training or public raw.",
+  "rows": 824,
+  "goldIllegalThai": 1,
+  "goldNonEGC": 0,
+  "metrics": {
+    "incumbent": {
+      "wordF1": 0.829052373105877,
+      "boundaryF1": 0.9071170084439083
+    },
+    "repeat": {
+      "wordF1": 0.8152933075384464,
+      "boundaryF1": 0.8990834055360482
+    },
+    "natural": {
+      "wordF1": 0.8205178501373087,
+      "boundaryF1": 0.9018165304268847
+    }
+  },
+  "comparison": {
+    "repeat": {
+      "deltaPP": 0.5224542598862292,
+      "bootstrap95PP": [
+        0.11048822638581868,
+        0.9230418324774892
+      ]
+    },
+    "incumbent": {
+      "deltaPP": -0.853452296856827,
+      "bootstrap95PP": [
+        -1.3105787693482807,
+        -0.42416939232226003
+      ]
+    }
+  }
+}

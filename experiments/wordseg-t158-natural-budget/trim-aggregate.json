@@ -1,0 +1,107 @@
+{
+  "scope": "Conservative source formatting trim: only leading space/tab, whole-line // comments; preserve line breaks (ASI) and skip possible multiline templates/escaped newlines. No grammar/parameter changes, weights remain lossless.",
+  "models": {
+    "base6101-ep2": {
+      "rawPackageBytes": 60035,
+      "trimmedPackageBytes": 56736,
+      "savedBytes": 3299,
+      "source": "payank-t158-natural-budget/packed/base6101-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "base7103-ep2": {
+      "rawPackageBytes": 60018,
+      "trimmedPackageBytes": 56719,
+      "savedBytes": 3299,
+      "source": "payank-t158-natural-budget/packed/base7103-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "natural6101-ep2": {
+      "rawPackageBytes": 60840,
+      "trimmedPackageBytes": 57541,
+      "savedBytes": 3299,
+      "source": "payank-t158-natural-budget/packed/natural6101-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "natural7103-ep2": {
+      "rawPackageBytes": 60836,
+      "trimmedPackageBytes": 57537,
+      "savedBytes": 3299,
+      "source": "payank-t158-natural-budget/packed/natural7103-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "repeat6101-ep2": {
+      "rawPackageBytes": 61402,
+      "trimmedPackageBytes": 58103,
+      "savedBytes": 3299,
+      "source": "payank-t158-natural-budget/packed/repeat6101-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    },
+    "repeat7103-ep2": {
+      "rawPackageBytes": 61407,
+      "trimmedPackageBytes": 58108,
+      "savedBytes": 3299,
+      "source": "payank-t158-natural-budget/packed/repeat7103-ep2",
+      "files": [
+        "unpack.mjs",
+        "abbr-candidates.mjs",
+        "learned-abbr.mjs",
+        "base/syllable-features.mjs",
+        "base/runtime.mjs",
+        "base/payank/dist/context.js",
+        "base/payank/dist/phonology.js",
+        "base/payank/dist/index.js",
+        "base/payank/dist/lexicon.js"
+      ]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "raw": 1000,
+  "additionalExclusion": 1,
+  "invalid": 14,
+  "unlocalizedUncertainty": 0,
+  "localizedUncertainty": 161,
+  "nonThaiDisagree": 32,
+  "tooMuchMask": 48,
+  "accepted": 905,
+  "strict": 446,
+  "partial": 459,
+  "legal": 33612,
+  "masked": 934,
+  "trusted": 32678,
+  "bySourceBand": {
+    "wiki:12-40": {
+      "raw": 135,
+      "accepted": 113,
+      "legal": 2238,
+      "masked": 65,
+      "trusted": 2173
+    },
+    "wiki:80-180": {
+      "raw": 250,
+      "accepted": 222,
+      "legal": 17088,
+      "masked": 545,
+      "trusted": 16543
+    },
+    "tatoeba:12-40": {
+      "raw": 327,
+      "accepted": 309,
+      "legal": 4052,
+      "masked": 51,
+      "trusted": 4001
+    },
+    "authored-multiregister-v8:41-79": {
+      "raw": 120,
+      "accepted": 118,
+      "legal": 5205,
+      "masked": 113,
+      "trusted": 5092
+    },
+    "wiki:41-79": {
+      "raw": 166,
+      "accepted": 141,
+      "legal": 4974,
+      "masked": 160,
+      "trusted": 4814
+    },
+    "authored-multiregister-v8:12-40": {
+      "raw": 1,
+      "accepted": 1,
+      "legal": 23,
+      "masked": 0,
+      "trusted": 23
+    },
+    "tatoeba:41-79": {
+      "raw": 1,
+      "accepted": 1,
+      "legal": 32,
+      "masked": 0,
+      "trusted": 32
+    }
+  },
+  "scope": "Three independent blind NECTEC-inspired reviews. Only jointly trusted legal EGC positions train; uncertainty and disagreements mask, invalid/unlocalized/non-Thai or >10% masked rows quarantined. No inherited labels, no reserve/official training. AI consensus is not human gold.",
+  "trainSha256": "4a0a7799d83fa71dc1d3becb8b2be0572595a1e2e2999e1a34b055a8dd6a407c"
+}

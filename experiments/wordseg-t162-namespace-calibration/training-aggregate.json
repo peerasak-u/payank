@@ -1,0 +1,54 @@
+{
+  "factorsQ6": [
+    65,
+    68,
+    68,
+    66,
+    69,
+    67,
+    65,
+    67,
+    66,
+    66,
+    68,
+    68,
+    68,
+    68,
+    68,
+    65,
+    69,
+    67,
+    69,
+    67,
+    69,
+    64,
+    66,
+    66,
+    65,
+    68,
+    67,
+    69,
+    68,
+    69,
+    68
+  ],
+  "optimizerSuccess": true,
+  "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+  "iterations": 6,
+  "positions": 324916,
+  "trainBaseline": {
+    "loss": 0.03640438108140074,
+    "objective": 0.03640438108140074,
+    "accuracy": 0.9904282953132502
+  },
+  "trainCalibrated": {
+    "loss": 0.0344368109167731,
+    "objective": 0.0353621038855231,
+    "accuracy": 0.9904621502172869
+  },
+  "baseConfig": {
+    "scale": 0.014324869961,
+    "bias": -0.51886427402,
+    "threshold": -0.3
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "scope": "T157 natural data train only; legal positions with both criteria trusted, identical feature bytes across all arms; exclude either mask.",
+  "rows": 905,
+  "legal": 33612,
+  "shortMasked": 673,
+  "longMasked": 729,
+  "eitherMasked": 934,
+  "positions": 32678,
+  "Spositive": 8174,
+  "Lpositive": 7546,
+  "disagree": 628,
+  "bySource": {
+    "wiki": {
+      "rows": 476,
+      "legal": 24300,
+      "shortMasked": 554,
+      "longMasked": 578,
+      "eitherMasked": 770,
+      "positions": 23530,
+      "Spositive": 5473,
+      "Lpositive": 4866,
+      "disagree": 607
+    },
+    "tatoeba": {
+      "rows": 310,
+      "legal": 4084,
+      "shortMasked": 45,
+      "longMasked": 48,
+      "eitherMasked": 51,
+      "positions": 4033,
+      "Spositive": 1380,
+      "Lpositive": 1377,
+      "disagree": 3
+    },
+    "authored-multiregister-v8": {
+      "rows": 119,
+      "legal": 5228,
+      "shortMasked": 74,
+      "longMasked": 103,
+      "eitherMasked": 113,
+      "positions": 5115,
+      "Spositive": 1321,
+      "Lpositive": 1303,
+      "disagree": 18
+    }
+  },
+  "featureSha256": "a3115b16cd44e520b33b7f2f3bb317c03b181251fa4e62675ff4712a5cea02dc"
+}

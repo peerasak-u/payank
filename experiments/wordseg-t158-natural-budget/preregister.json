@@ -1,0 +1,13 @@
+{
+  "scope": "T157 natural-source consensus train only; v13 unchanged. T159 human Wisesight-1000 held registered and excluded by exact/near gate from v13 and T157 (checked before any predictions). Fixed from-zero QAT 31 features b18 2bit, penalty .03, 2 epochs, threshold -.3, seeds 6101/7103. Same three conditions v13 baseline, v13+same-count repeated v13 positions matched S/L label strata, v13+all T157 jointly trusted legal EGC positions. Same updates for repeat/new, no tuning. Compare historical pre-T143 fit first. Only if both seeds improve natural vs repeat, mean >=.20 pp and both natural packages <=60219 B, open one predesignated seed 6101 on T159 human held strictly once against matched repeat and frozen T131. Never tune, select another seed or rerank after held. External human domain diagnostic only (no claim independent from all legacy models); no promotion if confidence interval includes zero or no incumbent improvement. T143/144/155 never opened, official remains eval-only.",
+  "seeds": [
+    6101,
+    7103
+  ],
+  "epochs": 2,
+  "penalty": 0.03,
+  "threshold": -0.3,
+  "sizeCap": 60219,
+  "repeatSeed": 1570,
+  "baselineFeatureSHA256": "c154a90d9afd7fe293b4bb008b320442f6a437ee16cf17fcb204d0cfad90e8e5"
+}

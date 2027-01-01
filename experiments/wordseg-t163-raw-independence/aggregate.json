@@ -1,0 +1,31 @@
+{
+  "T157": {
+    "rawRows": 1000,
+    "excluded": {
+      "historical-final": 1
+    },
+    "kept": 999,
+    "referenceCounts": {
+      "historical-final": 5136,
+      "historical-raw": 3725,
+      "historical-map": 2130,
+      "historical-legacy-index": 9195,
+      "registered-T159": 824
+    }
+  },
+  "T159": {
+    "rawRows": 824,
+    "excluded": {},
+    "kept": 824,
+    "referenceCounts": {
+      "historical-final": 5136,
+      "historical-raw": 3725,
+      "historical-map": 2130,
+      "historical-legacy-index": 9195,
+      "current-T157": 1000
+    },
+    "finalHeldSHA256": "1f32cd9abf1d5f0b5216444732c5093988757413c32a524e52ce22f91f54bc64"
+  },
+  "sourceSHA256": "38e14d3ec25dd44a57d5eff349536979425752e33c1de85dedb75b1bcbe7b9d2",
+  "scope": "Pre-model raw-only additional exclusion. Previously reserved original T159 rows remain evaluation-only forever; final scoring subset only narrows. No labels or predictions used for exclusions."
+}

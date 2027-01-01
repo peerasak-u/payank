@@ -1,0 +1,295 @@
+{
+  "scope": "Historical fit-only precision diagnostic using existing T135 float/PTQ and T131 true-QAT checkpoints. Same hard-S v13 inputs, 31 features, b18, seed 6101 and epochs, optimizer AdaGrad; float latent unconstrained, QAT clipped/projected. No new held or official, no model selection/promotion. Threshold grid identical across arms; fixed -.6 also reported.",
+  "arms": [
+    {
+      "id": "float-ep2",
+      "rawPackageBytes": 1077806,
+      "fixedObjective": 0.9091344435595548,
+      "bestFitObjective": 0.9091344435595548,
+      "bestThreshold": -0.6,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.9091344435595548
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.9061386260499851
+        },
+        {
+          "threshold": 0,
+          "objective": 0.9040177180345623
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.8999304847633824
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.8875865642643717
+        }
+      ]
+    },
+    {
+      "id": "float-ep4",
+      "rawPackageBytes": 1077806,
+      "fixedObjective": 0.9112276486383438,
+      "bestFitObjective": 0.9117504677858781,
+      "bestThreshold": -0.3,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.9112276486383438
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.9117504677858781
+        },
+        {
+          "threshold": 0,
+          "objective": 0.9116657937071196
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.906404003480234
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.8932568487229179
+        }
+      ]
+    },
+    {
+      "id": "float-ep8",
+      "rawPackageBytes": 1077806,
+      "fixedObjective": 0.9153265502758567,
+      "bestFitObjective": 0.9153265502758567,
+      "bestThreshold": -0.6,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.9153265502758567
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.9137079813102891
+        },
+        {
+          "threshold": 0,
+          "objective": 0.9119391022937571
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.9039627228142335
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.8948291629239411
+        }
+      ]
+    },
+    {
+      "id": "ptq-ep2",
+      "rawPackageBytes": 94853,
+      "fixedObjective": 0.8839284167300363,
+      "bestFitObjective": 0.8839284167300363,
+      "bestThreshold": -0.6,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.8839284167300363
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.8580003773253843
+        },
+        {
+          "threshold": 0,
+          "objective": 0.8285646037943802
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.7889581815769262
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.7266911104625378
+        }
+      ]
+    },
+    {
+      "id": "ptq-ep4",
+      "rawPackageBytes": 94852,
+      "fixedObjective": 0.8812966710038411,
+      "bestFitObjective": 0.8812966710038411,
+      "bestThreshold": -0.6,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.8812966710038411
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.8595291061272441
+        },
+        {
+          "threshold": 0,
+          "objective": 0.8350386751709769
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.8059335289388269
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.7695117842825648
+        }
+      ]
+    },
+    {
+      "id": "ptq-ep8",
+      "rawPackageBytes": 94853,
+      "fixedObjective": 0.8834707313151138,
+      "bestFitObjective": 0.8834707313151138,
+      "bestThreshold": -0.6,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.8834707313151138
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.8654919318982366
+        },
+        {
+          "threshold": 0,
+          "objective": 0.8488118946040196
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.8276692719119189
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.798513141098758
+        }
+      ]
+    },
+    {
+      "id": "qat-ep2",
+      "rawPackageBytes": 94854,
+      "fixedObjective": 0.9012259830621564,
+      "bestFitObjective": 0.9012259830621564,
+      "bestThreshold": -0.6,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.9012259830621564
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.8972159370446022
+        },
+        {
+          "threshold": 0,
+          "objective": 0.89715363085513
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.887078378478964
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.8709693345475047
+        }
+      ]
+    },
+    {
+      "id": "qat-ep4",
+      "rawPackageBytes": 94854,
+      "fixedObjective": 0.8997626451725195,
+      "bestFitObjective": 0.9000517806836383,
+      "bestThreshold": -0.3,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.8997626451725195
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.9000517806836383
+        },
+        {
+          "threshold": 0,
+          "objective": 0.9000517806836383
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.8921692085201225
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.8780006875934915
+        }
+      ]
+    },
+    {
+      "id": "qat-ep8",
+      "rawPackageBytes": 94854,
+      "fixedObjective": 0.9031208430072903,
+      "bestFitObjective": 0.9032564955164049,
+      "bestThreshold": -0.3,
+      "grid": [
+        {
+          "threshold": -0.6,
+          "objective": 0.9031208430072903
+        },
+        {
+          "threshold": -0.3,
+          "objective": 0.9032564955164049
+        },
+        {
+          "threshold": 0,
+          "objective": 0.900008289273668
+        },
+        {
+          "threshold": 0.3,
+          "objective": 0.8877262039882224
+        },
+        {
+          "threshold": 0.6,
+          "objective": 0.8836390401435197
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "epoch": 2,
+      "float": 0.9091344435595548,
+      "ptq": 0.8839284167300363,
+      "qat": 0.9012259830621564,
+      "floatVsQATPP": 0.7908460497398351,
+      "floatVsPTQPP": 2.5206026829518446,
+      "QATvsPTQPP": 1.7297566332120096
+    },
+    {
+      "epoch": 4,
+      "float": 0.9117504677858781,
+      "ptq": 0.8812966710038411,
+      "qat": 0.9000517806836383,
+      "floatVsQATPP": 1.1698687102239758,
+      "floatVsPTQPP": 3.045379678203697,
+      "QATvsPTQPP": 1.875510967979721
+    },
+    {
+      "epoch": 8,
+      "float": 0.9153265502758567,
+      "ptq": 0.8834707313151138,
+      "qat": 0.9032564955164049,
+      "floatVsQATPP": 1.2070054759451887,
+      "floatVsPTQPP": 3.1855818960742965,
+      "QATvsPTQPP": 1.9785764201291078
+    }
+  ]
+}

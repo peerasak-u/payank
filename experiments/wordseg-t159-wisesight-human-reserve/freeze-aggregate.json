@@ -1,0 +1,24 @@
+{
+  "scope": "Independent-of-current-train human annotation external domain holdout. Remove official raw overlaps, prior train/dev/held/reserve/current T157 overlaps and within-corpus duplicates. No model scores, no data use for training. Not proof of independence from all legacy models or external-model training. Never publish raw or labels.",
+  "source": "https://github.com/PyThaiNLP/wisesight-sentiment/tree/v1.1/word-tokenization",
+  "doi": "10.5281/zenodo.3457446",
+  "sourceRows": 993,
+  "keptRows": 824,
+  "excluded": {
+    "v13": 9,
+    "official-raw": 158,
+    "within-exact": 2
+  },
+  "references": {
+    "v13": 10698,
+    "prior": 10991,
+    "prior-or-current": 1400,
+    "prior-dev": 339,
+    "reserve-T143": 800,
+    "reserve-T144": 360,
+    "reserve-T155": 80,
+    "official-raw": 40073
+  },
+  "heldSHA256": "1f32cd9abf1d5f0b5216444732c5093988757413c32a524e52ce22f91f54bc64",
+  "mapSHA256": "a9e18693ddf39c02330a74bf52b793d1d926b0655b54a7fe598aec740c1d5945"
+}
