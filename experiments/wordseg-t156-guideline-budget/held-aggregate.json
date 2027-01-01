@@ -1,0 +1,24 @@
+{
+  "scope": "One predesignated seed 6101 data-vs-repeat comparison on strictly agreed original held family reserve. Stratified paired family bootstrap 1000. Not broad or human gold. Never train or tune here; no promotion.",
+  "control": "repeat6101-ep2",
+  "challenger": "guideline6101-ep2",
+  "rows": 54,
+  "families": 20,
+  "controlMetrics": {
+    "micro": 0.9057665260196905,
+    "macro": 0.9119307873730045,
+    "objective": 0.9088486566963475,
+    "rows": 54
+  },
+  "challengerMetrics": {
+    "micro": 0.8917018284106891,
+    "macro": 0.8962139860791624,
+    "objective": 0.8939579072449257,
+    "rows": 54
+  },
+  "deltaPP": -1.489074945142177,
+  "bootstrap95PP": [
+    -2.7442024406678422,
+    0.05302031181428912
+  ]
+}

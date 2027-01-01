@@ -1,0 +1,59 @@
+{
+  "scope": "T155 guideline data train only; legal positions with both criteria trusted, identical feature bytes across all arms; exclude either mask.",
+  "rows": 292,
+  "legal": 4998,
+  "shortMasked": 81,
+  "longMasked": 88,
+  "eitherMasked": 92,
+  "positions": 4906,
+  "Spositive": 1396,
+  "Lpositive": 1389,
+  "disagree": 7,
+  "bySource": {
+    "T155-prefix": {
+      "rows": 74,
+      "legal": 1199,
+      "shortMasked": 12,
+      "longMasked": 11,
+      "eitherMasked": 13,
+      "positions": 1186,
+      "Spositive": 395,
+      "Lpositive": 395,
+      "disagree": 0
+    },
+    "T155-compound": {
+      "rows": 70,
+      "legal": 1106,
+      "shortMasked": 17,
+      "longMasked": 17,
+      "eitherMasked": 17,
+      "positions": 1089,
+      "Spositive": 339,
+      "Lpositive": 339,
+      "disagree": 0
+    },
+    "T155-loan": {
+      "rows": 76,
+      "legal": 1574,
+      "shortMasked": 36,
+      "longMasked": 41,
+      "eitherMasked": 42,
+      "positions": 1532,
+      "Spositive": 377,
+      "Lpositive": 375,
+      "disagree": 2
+    },
+    "T155-mixed": {
+      "rows": 72,
+      "legal": 1119,
+      "shortMasked": 16,
+      "longMasked": 19,
+      "eitherMasked": 20,
+      "positions": 1099,
+      "Spositive": 285,
+      "Lpositive": 280,
+      "disagree": 5
+    }
+  },
+  "featureSha256": "b8905b0ebcbdf8d7409992a87035b29e2e4cb4d7e5c3f902fa3b19d60c2cf7ce"
+}

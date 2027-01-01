@@ -1,0 +1,95 @@
+{
+  "scope": "Exact lossless static four-symbol rANS, disk package only, decode once; after load the original 2-bit array and runtime are unchanged. No lexical dictionary or training.",
+  "models": {
+    "base6101-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 29700,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 60035,
+      "weightSha256": "ff3b782efbb1127a54675ca35f68dcfe26973afe2959ea2a99352524ef495c41",
+      "source": "payank-t156-guideline-budget/final/base6101-ep2",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        518,
+        3288,
+        288
+      ]
+    },
+    "base7103-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 29683,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 60018,
+      "weightSha256": "bceb5035f855b25162bac134bae28a56c28b8f660b215420ea37363ac02d8c12",
+      "source": "payank-t156-guideline-budget/final/base7103-ep2",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        520,
+        3289,
+        285
+      ]
+    },
+    "guideline6101-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 29883,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 60218,
+      "weightSha256": "c57117a183fb5a4ac3c6baddf974ad88c9d97237127d9a79a41a4a15ff515070",
+      "source": "payank-t156-guideline-budget/final/guideline6101-ep2",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        522,
+        3281,
+        291
+      ]
+    },
+    "guideline7103-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 29884,
+      "rawPackageBytes": 94853,
+      "packedPackageBytes": 60218,
+      "weightSha256": "377723dae485e6199533865e43a220924d737e7889048edc5dd80b4807aadfba",
+      "source": "payank-t156-guideline-budget/final/guideline7103-ep2",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        525,
+        3280,
+        289
+      ]
+    },
+    "repeat6101-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 29931,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 60266,
+      "weightSha256": "4e139150eca3c92da76a9a1b1cfe5bf7ee9489ce26404fb885c5e799955520ad",
+      "source": "payank-t156-guideline-budget/final/repeat6101-ep2",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        524,
+        3279,
+        291
+      ]
+    },
+    "repeat7103-ep2": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 29926,
+      "rawPackageBytes": 94854,
+      "packedPackageBytes": 60261,
+      "weightSha256": "6614ea17fa7c966525a7acabd41fe58589a0115e64ea5f24534444bdce85c847",
+      "source": "payank-t156-guideline-budget/final/repeat7103-ep2",
+      "symbols": 262144,
+      "frequency": [
+        2,
+        525,
+        3279,
+        290
+      ]
+    }
+  }
+}

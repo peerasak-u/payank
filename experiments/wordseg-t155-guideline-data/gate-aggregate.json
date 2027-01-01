@@ -1,0 +1,55 @@
+{
+  "raw": 400,
+  "invalid": 0,
+  "uncertain": 20,
+  "nonThaiDisagree": 2,
+  "trainAccepted": 292,
+  "trainStrict": 204,
+  "trainPartial": 88,
+  "heldStrict": 54,
+  "heldRejected": 26,
+  "masked": 92,
+  "legal": 4998,
+  "trusted": 4906,
+  "byAuthor": {
+    "prefix": {
+      "raw": 100,
+      "train": 74,
+      "held": 15,
+      "invalid": 0,
+      "uncertain": 8,
+      "masked": 13,
+      "trusted": 1186
+    },
+    "compound": {
+      "raw": 100,
+      "train": 70,
+      "held": 16,
+      "invalid": 0,
+      "uncertain": 7,
+      "masked": 17,
+      "trusted": 1089
+    },
+    "loan": {
+      "raw": 100,
+      "train": 76,
+      "held": 12,
+      "invalid": 0,
+      "uncertain": 1,
+      "masked": 42,
+      "trusted": 1532
+    },
+    "mixed": {
+      "raw": 100,
+      "train": 72,
+      "held": 11,
+      "invalid": 0,
+      "uncertain": 4,
+      "masked": 20,
+      "trusted": 1099
+    }
+  },
+  "scope": "A author plus B/C independent blind, both high; retain consensus legal positions only; mask differences across short/long, quarantine >10% or non-Thai. Held family strict only and never train. Not human gold.",
+  "trainSha256": "6a7a7d5e7ea002862845768451c3714f7b4e9f7a8b5491022acab18e587fa00f",
+  "heldSha256": "ac11fb05f3f57eedfc88a9d60aa7503795e719c852029d6de84d0f961bb53143"
+}

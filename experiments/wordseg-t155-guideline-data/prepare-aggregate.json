@@ -1,0 +1,29 @@
+{
+  "scope": "Original text families, frozen 80% train/20% held before blind review. Official raw read solely for exclusion, no labels accessed. No reserve or prior text used for authorship. Held family raw permanently excluded from future training. Raw maps/labels remain private.",
+  "inputRows": 400,
+  "acceptedRaw": 400,
+  "exclusions": {},
+  "referenceCounts": {
+    "v13-train": 10698,
+    "prior-raw": 10991,
+    "prior-dev": 339,
+    "reserve-T143": 800,
+    "reserve-T144": 360,
+    "official-raw": 40073
+  },
+  "partitions": {
+    "prefix:train": 80,
+    "prefix:held": 20,
+    "compound:train": 80,
+    "compound:held": 20,
+    "loan:train": 80,
+    "loan:held": 20,
+    "mixed:train": 80,
+    "mixed:held": 20
+  },
+  "families": {
+    "held": 20,
+    "train": 80
+  },
+  "mapSha256": "ad86c795fef5583c93fe254bfe1086432096c003b7b32eaae203f6565306c1a1"
+}
