@@ -1,0 +1,126 @@
+{
+  "scope": "One preselected T171 old6101 candidate against T131 and hard social control. T172 raw domain reserve frozen before label review, four equal domains; strict consensus word F1 primary equal-domain macro, stable partial boundaries diagnostic only. Paired stratified bootstrap by independent source-doc row; candidate requires >=.3pp macro vs incumbent, CI lower >0, each domain deficit <=1pp, <=60219 B and no material speed regression before any official evaluation. No reranking/tuning or additional seeds on held. AI consensus, not human gold. Original strict produced inadequate coverage, so a separately frozen pre-prediction D/E adjudication protocol added only exact mutually agreed labels consistent with stable original consensus. Combined macro primary, original strict separate. Original strict gate yielded 78/600 and fewer than 20 strict spoken/news; NO model scores opened. Freeze two extra independent reviewers D/E for every nonstrict raw row (522), neither saw that row before, only exact raw + same S/L rubric. Do not reveal old cuts or disagreement positions. Add adjudicated strict rows only when D/E both high, structurally valid, exact same S/L full tokens, and match every stable original consensus boundary where >=2 valid original reviewers agree unanimously with no localized uncertainty. If unresolved/garbled, don't force gold. Original strict remains separate. Combined strict+adjudicated macro primary only if >=20 per domain, report acceptance and original strict separate; stable partial diagnostic unchanged. All raw evaluation-only; no model predictions, no training, no retuning or rerank.",
+  "originalStrictRows": 78,
+  "adjudicatedRows": 102,
+  "combinedRows": 180,
+  "partialRows": 270,
+  "originalStrictMetrics": {
+    "incumbent": {
+      "micro": 0.9086130206227254,
+      "macro": 0.9060966986155777,
+      "domains": {
+        "wikipedia": 0.9094138543516874,
+        "social_media": 0.9168224299065421,
+        "spoken": 0.9209183673469388,
+        "news": 0.8772321428571429
+      }
+    },
+    "hardSocial": {
+      "micro": 0.9051689051689051,
+      "macro": 0.9003888865411013,
+      "domains": {
+        "wikipedia": 0.8924731182795699,
+        "social_media": 0.9223573433115061,
+        "spoken": 0.9214929214929215,
+        "news": 0.8652321630804077
+      }
+    },
+    "candidate": {
+      "micro": 0.9135452520753189,
+      "macro": 0.9092262040836683,
+      "domains": {
+        "wikipedia": 0.9047195013357079,
+        "social_media": 0.9286047596826879,
+        "spoken": 0.9256410256410257,
+        "news": 0.8779395296752519
+      }
+    }
+  },
+  "counts": {
+    "wikipedia": 51,
+    "social_media": 66,
+    "spoken": 22,
+    "news": 41
+  },
+  "metrics": {
+    "incumbent": {
+      "micro": 0.8946925021061499,
+      "macro": 0.8955126779650426,
+      "domains": {
+        "wikipedia": 0.8874907475943745,
+        "social_media": 0.9031456953642384,
+        "spoken": 0.9322314049586777,
+        "news": 0.8591828639428798
+      }
+    },
+    "hardSocial": {
+      "micro": 0.8990233545647558,
+      "macro": 0.8998708207246738,
+      "domains": {
+        "wikipedia": 0.89171974522293,
+        "social_media": 0.9066002490660025,
+        "spoken": 0.9358407079646017,
+        "news": 0.8653225806451613
+      }
+    },
+    "candidate": {
+      "micro": 0.9032258064516129,
+      "macro": 0.9029243671374882,
+      "domains": {
+        "wikipedia": 0.8979135618479881,
+        "social_media": 0.9139784946236559,
+        "spoken": 0.9331122166943062,
+        "news": 0.8666931953840031
+      }
+    }
+  },
+  "comparison": {
+    "incumbent": {
+      "macroDeltaPP": 0.7411689172445612,
+      "bootstrap95PP": [
+        0.1008086166728761,
+        1.383015908542129
+      ],
+      "domainDeltas": {
+        "wikipedia": 1.0422814253613577,
+        "social_media": 1.0832799259417492,
+        "spoken": 0.08808117356284839,
+        "news": 0.7510331441123341
+      }
+    },
+    "hardSocial": {
+      "macroDeltaPP": 0.3053546412814412,
+      "bootstrap95PP": [
+        -0.2629685050427155,
+        0.868970378495515
+      ],
+      "domainDeltas": {
+        "wikipedia": 0.6193816625058135,
+        "social_media": 0.7378245557653429,
+        "spoken": -0.2728491270295508,
+        "news": 0.13706147388418133
+      }
+    }
+  },
+  "stable": {
+    "incumbent": {
+      "rows": 450,
+      "eligible": 37135,
+      "masked": 837,
+      "boundaryF1": 0.9483102358375881
+    },
+    "hardSocial": {
+      "rows": 450,
+      "eligible": 37135,
+      "masked": 837,
+      "boundaryF1": 0.948442429022082
+    },
+    "candidate": {
+      "rows": 450,
+      "eligible": 37135,
+      "masked": 837,
+      "boundaryF1": 0.9528980190755686
+    }
+  },
+  "eligibleForOfficialPendingSpeed": true
+}

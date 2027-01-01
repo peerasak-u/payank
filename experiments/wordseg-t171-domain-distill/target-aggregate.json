@@ -1,0 +1,15 @@
+{
+  "scope": "Only own train positions and frozen own model logits; no official/held labels or predictions. Hard control same exact matrix; domain teacher selection only during target preparation.",
+  "oldTeacherSHA": "57c45dfe180936051dd943679894ead37d4f77f7937d8ef17b43b966cd202ef1",
+  "socialTeacherSHA": "0771c377ba1e6e40f494ade70029910c5953f278e628d4ab715441f548a0a1cd",
+  "positions": 375138,
+  "oldPositions": 357594,
+  "socialPositions": 17544,
+  "oldTeacherAgreement": 0.9894964680615447,
+  "socialTeacherAgreement": 0.9898540811673506,
+  "targetHashes": {
+    "old": "9192e1ecac24b7a1acf3d1c660e49b6e3daa1290b0bd45c3ed1bb863cdb7a288",
+    "dual": "a08df07e6a9b41c8d1eab2676da1f74402b08c1e0de7cd4e2666de73bee8d446",
+    "hard": "cf02fc7679a616f28d55e03e7bb4cce89074810d15e4540a108424e8c64a844a"
+  }
+}

@@ -1,0 +1,7 @@
+import pathlib,json,hashlib
+P=pathlib.Path.cwd();d=json.load(open('result-aggregate.json'));h=json.load(open('mixed-held-aggregate.json'));f=json.load(open('mixed-freeze.json'));speed=json.load(open('speed-aggregate.json'))['summary']
+assert d['candidate']=='old6101-ep2'and h['eligibleForOfficialPendingSpeed']
+assert speed['candidate']['cpuMs']<=1.15*speed['incumbent']['cpuMs'] and speed['candidate']['p95']<=1.20*speed['incumbent']['p95']
+m=f['models']['candidate'];assert m['bytes']<=60219
+a={'scope':'Single prospectively selected T171 old-preserve teacher candidate seed6101 passed matched fit, pre-prediction adjudicated mixed-domain held macro +.741pp CI>0 all four domains positive and paired speed guardrail. OpenThai evaluation-only; no training or tune, no alternate seed/rerank. Promote compact universal champion only if >=0.10 pp Word F1 over T131; otherwise retain T131. Original strict and combined AI-consensus coverage documented, not human gold.','candidate':'old6101-ep2','packageFiles':m['files'],'rawBytes':m['bytes'],'preregisterSHA256':hashlib.sha256((P/'preregister.json').read_bytes()).hexdigest(),'fitSHA256':hashlib.sha256((P/'result-aggregate.json').read_bytes()).hexdigest(),'heldSHA256':hashlib.sha256((P/'mixed-held-aggregate.json').read_bytes()).hexdigest(),'speedSHA256':hashlib.sha256((P/'speed-aggregate.json').read_bytes()).hexdigest()}
+p=P/'official-freeze.json';assert not p.exists();p.write_text(json.dumps(a,indent=2)+'\n');print(a['candidate'],a['rawBytes'])

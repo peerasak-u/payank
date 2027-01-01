@@ -1,0 +1,26 @@
+{
+  "scope": "Exact raw-only parity of original T171 frozen model vs T175-style lossless packed runtime, no scoring labels, no new model selection. Carries original T171 official score only if exact.",
+  "results": {
+    "official-raw-only": {
+      "rows": 40073,
+      "compactMismatch": 0
+    },
+    "own-train-raw-only": {
+      "rows": 12391,
+      "compactMismatch": 0
+    },
+    "historical-fit-raw-only": {
+      "rows": 785,
+      "compactMismatch": 0
+    },
+    "unicode-fuzz": {
+      "rows": 5000,
+      "compactMismatch": 0
+    }
+  },
+  "failures": {
+    "compact": 0
+  },
+  "originalBytes": 54409,
+  "compactBytes": 36777
+}

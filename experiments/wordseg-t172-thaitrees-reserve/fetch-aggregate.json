@@ -1,0 +1,254 @@
+{
+  "scope": "Public ThaiTrees raw/text field only; no tokenized/parsed fields retained or used. One short original contiguous excerpt per document. Eval-only pending raw dedupe and triple blind labels. No raw publication.",
+  "source": "https://huggingface.co/datasets/nlp-chula/ThaiTrees",
+  "paper": "https://arxiv.org/abs/2609.27558",
+  "license": "CC-BY-SA-4.0",
+  "byDomain": {
+    "news": {
+      "candidates": 259,
+      "requests": [
+        {
+          "offset": 37320,
+          "returned": 20
+        },
+        {
+          "offset": 100040,
+          "returned": 20
+        },
+        {
+          "offset": 99920,
+          "returned": 20
+        },
+        {
+          "offset": 20000,
+          "returned": 20
+        },
+        {
+          "offset": 76160,
+          "returned": 20
+        },
+        {
+          "offset": 48400,
+          "returned": 20
+        },
+        {
+          "offset": 10560,
+          "returned": 20
+        },
+        {
+          "offset": 32440,
+          "returned": 20
+        },
+        {
+          "offset": 5040,
+          "returned": 20
+        },
+        {
+          "offset": 4700,
+          "returned": 20
+        },
+        {
+          "offset": 24800,
+          "returned": 20
+        },
+        {
+          "offset": 82440,
+          "returned": 20
+        },
+        {
+          "offset": 2340,
+          "returned": 20
+        },
+        {
+          "offset": 56380,
+          "error": "HTTPError"
+        }
+      ]
+    },
+    "wikipedia": {
+      "candidates": 251,
+      "requests": [
+        {
+          "offset": 129560,
+          "returned": 20
+        },
+        {
+          "offset": 18160,
+          "returned": 20
+        },
+        {
+          "offset": 112420,
+          "returned": 20
+        },
+        {
+          "offset": 132700,
+          "returned": 20
+        },
+        {
+          "offset": 69300,
+          "returned": 20
+        },
+        {
+          "offset": 73400,
+          "returned": 20
+        },
+        {
+          "offset": 80100,
+          "returned": 20
+        },
+        {
+          "offset": 66600,
+          "returned": 20
+        },
+        {
+          "offset": 76780,
+          "returned": 20
+        },
+        {
+          "offset": 130900,
+          "returned": 20
+        },
+        {
+          "offset": 100200,
+          "returned": 20
+        },
+        {
+          "offset": 168740,
+          "returned": 20
+        },
+        {
+          "offset": 158140,
+          "returned": 20
+        },
+        {
+          "offset": 124240,
+          "error": "HTTPError"
+        }
+      ]
+    },
+    "spoken": {
+      "candidates": 232,
+      "requests": [
+        {
+          "offset": 840,
+          "returned": 20
+        },
+        {
+          "offset": 120,
+          "returned": 20
+        },
+        {
+          "offset": 660,
+          "returned": 20
+        },
+        {
+          "offset": 2260,
+          "returned": 20
+        },
+        {
+          "offset": 1880,
+          "returned": 20
+        },
+        {
+          "offset": 1460,
+          "returned": 20
+        },
+        {
+          "offset": 1140,
+          "returned": 20
+        },
+        {
+          "offset": 2480,
+          "returned": 20
+        },
+        {
+          "offset": 780,
+          "returned": 20
+        },
+        {
+          "offset": 1640,
+          "returned": 20
+        },
+        {
+          "offset": 420,
+          "returned": 20
+        },
+        {
+          "offset": 1420,
+          "returned": 20
+        },
+        {
+          "offset": 2360,
+          "error": "HTTPError"
+        },
+        {
+          "offset": 920,
+          "error": "HTTPError"
+        }
+      ]
+    },
+    "social_media": {
+      "candidates": 248,
+      "requests": [
+        {
+          "offset": 18680,
+          "returned": 20
+        },
+        {
+          "offset": 50280,
+          "returned": 20
+        },
+        {
+          "offset": 28740,
+          "returned": 20
+        },
+        {
+          "offset": 59380,
+          "returned": 20
+        },
+        {
+          "offset": 77340,
+          "returned": 20
+        },
+        {
+          "offset": 81220,
+          "returned": 20
+        },
+        {
+          "offset": 15260,
+          "returned": 20
+        },
+        {
+          "offset": 48260,
+          "returned": 20
+        },
+        {
+          "offset": 13180,
+          "returned": 20
+        },
+        {
+          "offset": 49280,
+          "returned": 20
+        },
+        {
+          "offset": 57940,
+          "returned": 20
+        },
+        {
+          "offset": 38320,
+          "returned": 20
+        },
+        {
+          "offset": 26580,
+          "returned": 20
+        },
+        {
+          "offset": 53820,
+          "error": "HTTPError"
+        }
+      ]
+    }
+  },
+  "candidates": 990,
+  "poolSHA256": "a9ba130eb122909ca76e736d6abd47dc9335fad65385601496bbe971a97a19da"
+}

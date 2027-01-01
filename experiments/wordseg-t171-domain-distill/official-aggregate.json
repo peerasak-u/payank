@@ -1,0 +1,58 @@
+{
+  "scope": "Single prospectively selected T171 old-preserve teacher candidate seed6101 passed matched fit, pre-prediction adjudicated mixed-domain held macro +.741pp CI>0 all four domains positive and paired speed guardrail. OpenThai evaluation-only; no training or tune, no alternate seed/rerank. Promote compact universal champion only if >=0.10 pp Word F1 over T131; otherwise retain T131. Original strict and combined AI-consensus coverage documented, not human gold.",
+  "incumbent": {
+    "wordF1": 79.5136147820046,
+    "boundaryF1": 90.19543341046142,
+    "rawBytes": 60219
+  },
+  "candidate": {
+    "wordF1": 79.48515915970201,
+    "boundaryF1": 90.18863357762842,
+    "rawBytes": 54409,
+    "sets": {
+      "tud": {
+        "rows": 363,
+        "wordF1": 80.39294306335205,
+        "boundaryF1": 91.42540737225123,
+        "predictionSha256": "9c506139eba912901d0c73bbc0bb0190ae5e7359e26e891ff30d02601e12fab4"
+      },
+      "pud": {
+        "rows": 1000,
+        "wordF1": 78.63575830079228,
+        "boundaryF1": 90.87415440499066,
+        "predictionSha256": "fb2f006d7ff898898d8b2d151df33f0dced2950e07f2ac32039f99f27363c75f"
+      },
+      "ws160": {
+        "rows": 160,
+        "wordF1": 83.20048127537976,
+        "boundaryF1": 91.2648779503732,
+        "predictionSha256": "d2027bfa79e8093c1afbb1b87d15a0b713946b1cc41b30f56d6e20515746e794"
+      },
+      "vistec": {
+        "rows": 10000,
+        "wordF1": 80.86225335103072,
+        "boundaryF1": 90.35007941166776,
+        "predictionSha256": "6e42e332f3a900ce3ff3ba9ece1ba42755a3bf79a302ca46b3c739eedee95be4"
+      },
+      "bestdd": {
+        "rows": 13072,
+        "wordF1": 78.51324418421945,
+        "boundaryF1": 89.8926804316391,
+        "predictionSha256": "2351f8761da347f1125a65746d60dac9cdab9943a3371c08bf2ecdd303d96b60"
+      },
+      "orchidndd": {
+        "rows": 1747,
+        "wordF1": 81.48338913211434,
+        "boundaryF1": 90.0030252193284,
+        "predictionSha256": "10a39d382e3eb543d08701db1c82f06f23ea6c0fbba103b6fa63a91dedcc6a2e"
+      },
+      "khm": {
+        "rows": 13731,
+        "wordF1": 73.30804481102543,
+        "boundaryF1": 87.51021025314854,
+        "predictionSha256": "2e0cbaeebcbb9f917509ad63b46dee7feb95c7ac30313183e005154629166181"
+      }
+    }
+  },
+  "deltaWordPP": -0.028455622302587358
+}

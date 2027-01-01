@@ -1,0 +1,27 @@
+{
+  "scope": "Single prospectively selected T171 old-preserve teacher candidate seed6101 passed matched fit, pre-prediction adjudicated mixed-domain held macro +.741pp CI>0 all four domains positive and paired speed guardrail. OpenThai evaluation-only; no training or tune, no alternate seed/rerank. Promote compact universal champion only if >=0.10 pp Word F1 over T131; otherwise retain T131. Original strict and combined AI-consensus coverage documented, not human gold.",
+  "candidate": "old6101-ep2",
+  "packageFiles": {
+    "abbr-candidates.mjs": "4ee08714f6b5f016e663f7187d80b50cee0054bb5b5500e1493bb7123f37dcd3",
+    "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+    "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+    "base/payank/dist/context.js": "19ac0973245032d0354d9f22391a26a05b21cf306904ef8da4cb3488cc9aff5c",
+    "base/payank/dist/index.js": "5dcc15b1f6f875d0f20d42f54101a2db1f5d531172fc2ba8b48d01983891f6bd",
+    "base/payank/dist/lexicon.js": "eb616eb07f5cfaec8c262e3726033dd5b5ace027b030e19172fc13ed8289fca1",
+    "base/payank/dist/phonology.js": "3bb73a9504f8b4c8c16e6a9c68182ed30144e99212e62a1f73c9d8f5ce37a6d3",
+    "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+    "base/runtime.mjs": "d96aab0c90be509c0a05c51738d50fb27e3e590103352ebce5fe599309a0ccd2",
+    "base/syllable-features.mjs": "ff05a234078d28bc018bff7aac0e4075caa5b6de96af5f01785bb1f1dc391af8",
+    "learned-abbr.mjs": "948b71e126da92095b479b6c2d69e9d4ffd9666bd1831189de58e1d471ce7f42",
+    "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+    "result.json": "f797b6d03d695cfbe6a0c1ed5b30d9aa672ba79543173ddfe23d248a8b35e130",
+    "runtime.mjs": "4d2815ed0eede93de7a100430812178e1cc9c8fab2b7d8f7b368a8d64f6a1ce6",
+    "unpack.mjs": "137f520053edbb33ad3fbc8a9a968ac6abe7b5a67148a042f8aea635cca4819a",
+    "weights.rans": "4164631eb47acf53beab37711f0b60f8354bd66d2b69d7150d737ab493bdbef3"
+  },
+  "rawBytes": 54409,
+  "preregisterSHA256": "0eff5635f63fe9a518d9995da2e15f6679d81af155eb8a798be8ff86b51bb928",
+  "fitSHA256": "4b86690668523bb547ab1a3e4b523e3dfd16e8ab43422921c666b98796a996d4",
+  "heldSHA256": "f8b7391747c849922e2ec70b1d55002e57db016dfed5bb87d5553357bb1848c1",
+  "speedSHA256": "f753006ee2794ad5154c6971dadc9cea7c229f0703864e80714fe2409b9f875c"
+}

@@ -1,0 +1,43 @@
+{
+  "nonstrict": 522,
+  "deHighExact": 117,
+  "insufficientOriginal": 0,
+  "conflictOriginalStable": 15,
+  "accepted": 102,
+  "bySource": {
+    "spoken": {
+      "nonstrict": 140,
+      "deHighExact": 13,
+      "accepted": 12
+    },
+    "wikipedia": {
+      "nonstrict": 128,
+      "deHighExact": 32,
+      "accepted": 29
+    },
+    "social_media": {
+      "nonstrict": 119,
+      "deHighExact": 41,
+      "accepted": 35
+    },
+    "news": {
+      "nonstrict": 135,
+      "deHighExact": 31,
+      "accepted": 26
+    }
+  },
+  "strictRows": 78,
+  "combinedRows": 180,
+  "combinedBySource": {
+    "wikipedia": 51,
+    "social_media": 66,
+    "spoken": 22,
+    "news": 41
+  },
+  "eligibleMinDomain": true,
+  "scope": "Original strict gate yielded 78/600 and fewer than 20 strict spoken/news; NO model scores opened. Freeze two extra independent reviewers D/E for every nonstrict raw row (522), neither saw that row before, only exact raw + same S/L rubric. Do not reveal old cuts or disagreement positions. Add adjudicated strict rows only when D/E both high, structurally valid, exact same S/L full tokens, and match every stable original consensus boundary where >=2 valid original reviewers agree unanimously with no localized uncertainty. If unresolved/garbled, don't force gold. Original strict remains separate. Combined strict+adjudicated macro primary only if >=20 per domain, report acceptance and original strict separate; stable partial diagnostic unchanged. All raw evaluation-only; no model predictions, no training, no retuning or rerank.",
+  "originalStrictSHA256": "048d09a961d722775005804c9ca759f2586e746387ca4f7b419575df417218c1",
+  "adjudicatedSHA256": "8b059bddb9e8a1f0b81caf8f87069dc85aa35a99af0215536b3e8b38784b6d12",
+  "combinedSHA256": "65dd6c7b428d92669182663eb1d0f495648eeadb2033dc37c954550c0a43e905",
+  "planSHA256": "a1c1da0d1f92c9f47be07ec61a1144f3821c84af62b30fb58f468213e0c04846"
+}
