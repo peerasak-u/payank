@@ -1,0 +1,53 @@
+{
+  "scope": "Lossless disk/package compression only; original 2-bit weights expanded once on model initialization; runtime arithmetic unchanged, no new model or accuracy tuning.",
+  "models": {
+    "T91-46K": {
+      "rawWeightBytes": 16389,
+      "packedWeightBytes": 12415,
+      "rawPackageBytes": 45949,
+      "packedPackageBytes": 43132,
+      "weightSha256": "f3f1e866e04510eab5d66ed9e28239022f7d316fca9f0aae1d093bb8405c219a",
+      "source": "payank-t91-nonwiki-distill/final/clean-b16-mix-ep4",
+      "symbols": 65536,
+      "decodeFirstMs": 2.425657000000001,
+      "decodeMedianMs": 0.6509519999999895,
+      "predictionParity100": true
+    },
+    "T74-95K": {
+      "rawWeightBytes": 65541,
+      "packedWeightBytes": 42822,
+      "rawPackageBytes": 95103,
+      "packedPackageBytes": 73541,
+      "weightSha256": "9b5a6554873b4798974c2e0b38113bbd9112c638fec28565a0caa86441a0f0e3",
+      "source": "payank-t74-clean-coverage-distill/final/clean-b18-mix-ep0",
+      "symbols": 262144,
+      "decodeFirstMs": 1.5291199999999776,
+      "decodeMedianMs": 2.0289319999999975,
+      "predictionParity100": true
+    },
+    "T87-291K": {
+      "rawWeightBytes": 262149,
+      "packedWeightBytes": 162587,
+      "rawPackageBytes": 291710,
+      "packedPackageBytes": 193305,
+      "weightSha256": "efea7a96712c40e8aa9a4a02446611bdc2811d25339092428411765abec71ca4",
+      "source": "payank-t87-context-distill/final/clean-b20-mix-ep0",
+      "symbols": 1048576,
+      "decodeFirstMs": 6.3005959999999845,
+      "decodeMedianMs": 5.566045000000003,
+      "predictionParity100": true
+    },
+    "T57-291K": {
+      "rawWeightBytes": 262149,
+      "packedWeightBytes": 208458,
+      "rawPackageBytes": 291709,
+      "packedPackageBytes": 239175,
+      "weightSha256": "f3ee9eed7f3b91bf819d60b8f7e669135a6f2f6ba17250677c47929443e54846",
+      "source": "payank-t57-numeric-structure/packages/file-combo",
+      "symbols": 1048576,
+      "decodeFirstMs": 5.703723000000025,
+      "decodeMedianMs": 5.84751799999998,
+      "predictionParity100": true
+    }
+  }
+}

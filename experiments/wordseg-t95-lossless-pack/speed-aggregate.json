@@ -1,0 +1,53 @@
+{
+  "scope": "Dedicated CPU0 100 sentences, 3 fresh runs, 7 repeats; warm medians, first tokenize includes lazy decode. No raw sentences published. Weight byte SHA and 100 predictions exactly identical for every package.",
+  "models": {
+    "T91-46K-raw": {
+      "wall": 17.117433000000005,
+      "cpu": 17.133,
+      "initImportMs": 22.646015000000006,
+      "firstTokenMs": 9.749099999999999
+    },
+    "T91-46K-prefix": {
+      "wall": 16.718984999999975,
+      "cpu": 16.716,
+      "initImportMs": 20.767089,
+      "firstTokenMs": 14.136916999999997
+    },
+    "T74-95K-raw": {
+      "wall": 17.00743699999998,
+      "cpu": 17.018,
+      "initImportMs": 20.999903000000003,
+      "firstTokenMs": 11.390107999999998
+    },
+    "T74-95K-prefix": {
+      "wall": 19.14670000000001,
+      "cpu": 19.274,
+      "initImportMs": 20.908855000000003,
+      "firstTokenMs": 16.493611
+    },
+    "T87-291K-raw": {
+      "wall": 17.865808000000015,
+      "cpu": 17.554,
+      "initImportMs": 22.778222,
+      "firstTokenMs": 9.932892999999993
+    },
+    "T87-291K-prefix": {
+      "wall": 17.75455999999997,
+      "cpu": 17.764,
+      "initImportMs": 21.140325000000004,
+      "firstTokenMs": 16.111558000000002
+    },
+    "T57-291K-raw": {
+      "wall": 17.834181,
+      "cpu": 17.963,
+      "initImportMs": 22.173062,
+      "firstTokenMs": 10.635232000000002
+    },
+    "T57-291K-prefix": {
+      "wall": 18.91252800000001,
+      "cpu": 19.105,
+      "initImportMs": 21.107326,
+      "firstTokenMs": 16.602987999999996
+    }
+  }
+}
