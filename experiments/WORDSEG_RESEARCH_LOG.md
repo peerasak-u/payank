@@ -59,6 +59,9 @@ All official scores are frozen JS predictions across 40,073 texts / seven sets. 
 
 - [T36 direct packed low-bit weights](wordseg-t36-packed-shrink/): T25 frozen 8-bit weights quantized via weight-only integer codebooks, 13 arms, direct random-access packed lookups (no full expansion), exact binary abbreviation MLP. 4-bit 638,458 B / OpenThai 80.3346 / 23.883 ms per 100; 3-bit 488,930 B / 79.7607 / 26.318 ms; T25 1,252,981 B / 80.6304 / 24.400 ms matched CPU. Fit-only selected 3-bit smallest qualified and 4-bit best fit. 2-bit 339,416 B loses independent accuracy. No Pages changes.
 
+- [T37 smaller distilled backbone](wordseg-t37-tiny-backbone/): 32K–256K coefficients, no experts or router; 299,837 B / 77.4516 Word F1 / 17.320ms per 100, 168,782 B / 76.0396 / 16.821ms. Fit tolerance missed; diagnostic only.
+- [T38 sensitivity-aware packed quantization](wordseg-t38-sensitive-quantization/): 357,854 B / 77.8586 / 24.667ms (2-bit base) and 514,419 B / 79.8907 / 30.258ms (3-bit base plus 8,192 exact numeric residuals). Fit-only selection and frozen official diagnostic; no promotion.
+
 ## Current direction
 Payank's structure should provide **probabilistic** priors rather than hard rules or mandatory etymology classes: native Thai-like syllable structure, Indic consonant sequences and silent/implicit vowel marks, Khmer-like weak presyllables and clusters, modern transliteration and adapted codas, plus mixed/unknown forms. Royal register is context, not one etymology. Common cues can cross word boundaries (45.3% of Pali-compatible grapheme-pair occurrences in one held diagnostic). A span-level type estimate should combine contextual evidence and phonology, with no forced origin label.
 

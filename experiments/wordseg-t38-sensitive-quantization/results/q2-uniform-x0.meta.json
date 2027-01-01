@@ -1,0 +1,14 @@
+{
+  "id": "q2-uniform-x0",
+  "bits": [
+    2,
+    3,
+    3
+  ],
+  "requestedOverrides": 0,
+  "exactOverrides": 0,
+  "importance": "uniform",
+  "rawBytes": 357854,
+  "baseBytes": 262149,
+  "scope": "T26 train-only 41-feature activation counts and T25 centered score; no official access"
+}

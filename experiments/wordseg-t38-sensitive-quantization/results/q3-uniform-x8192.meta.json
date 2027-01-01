@@ -1,0 +1,14 @@
+{
+  "id": "q3-uniform-x8192",
+  "bits": [
+    3,
+    3,
+    3
+  ],
+  "requestedOverrides": 8192,
+  "exactOverrides": 8192,
+  "importance": "uniform",
+  "rawBytes": 514421,
+  "baseBytes": 417804,
+  "scope": "T26 train-only 41-feature activation counts and T25 centered score; no official access"
+}

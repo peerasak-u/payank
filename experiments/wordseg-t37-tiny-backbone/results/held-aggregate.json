@@ -1,0 +1,516 @@
+{
+  "baseline": {
+    "macro": 0.9050110346266989,
+    "micro": 0.8846611177170036,
+    "objective": 0.8948360761718512,
+    "exact": 105,
+    "rows": 174
+  },
+  "arms": [
+    {
+      "id": "soft-15-ep2-q3",
+      "bits": [
+        15,
+        3
+      ],
+      "rawBytes": 49991,
+      "threshold": -0.25,
+      "macro": 0.8524993404990178,
+      "micro": 0.8370972598614875,
+      "objective": 0.8447983001802526,
+      "exact": 80,
+      "rows": 174
+    },
+    {
+      "id": "soft-15-ep2-q4",
+      "bits": [
+        15,
+        4
+      ],
+      "rawBytes": 54091,
+      "threshold": 0,
+      "macro": 0.8598099565409882,
+      "micro": 0.8440973265244818,
+      "objective": 0.851953641532735,
+      "exact": 80,
+      "rows": 174
+    },
+    {
+      "id": "soft-15-ep2-q8",
+      "bits": [
+        15,
+        8
+      ],
+      "rawBytes": 70461,
+      "threshold": 0.75,
+      "macro": 0.8570980922921919,
+      "micro": 0.8461538461538461,
+      "objective": 0.851625969223019,
+      "exact": 78,
+      "rows": 174
+    },
+    {
+      "id": "soft-15-ep4-q3",
+      "bits": [
+        15,
+        3
+      ],
+      "rawBytes": 49991,
+      "threshold": -0.25,
+      "macro": 0.8469031363388353,
+      "micro": 0.8352976730129948,
+      "objective": 0.8411004046759151,
+      "exact": 78,
+      "rows": 174
+    },
+    {
+      "id": "soft-15-ep4-q4",
+      "bits": [
+        15,
+        4
+      ],
+      "rawBytes": 54094,
+      "threshold": -0.5,
+      "macro": 0.8573471213439464,
+      "micro": 0.839893459603433,
+      "objective": 0.8486202904736897,
+      "exact": 80,
+      "rows": 174
+    },
+    {
+      "id": "soft-15-ep4-q8",
+      "bits": [
+        15,
+        8
+      ],
+      "rawBytes": 70460,
+      "threshold": 0.5,
+      "macro": 0.853875112706266,
+      "micro": 0.8404833836858006,
+      "objective": 0.8471792481960333,
+      "exact": 79,
+      "rows": 174
+    },
+    {
+      "id": "soft-15-ep6-q3",
+      "bits": [
+        15,
+        3
+      ],
+      "rawBytes": 49991,
+      "threshold": -0.25,
+      "macro": 0.848069505480664,
+      "micro": 0.8364514182257091,
+      "objective": 0.8422604618531866,
+      "exact": 77,
+      "rows": 174
+    },
+    {
+      "id": "soft-15-ep6-q4",
+      "bits": [
+        15,
+        4
+      ],
+      "rawBytes": 54091,
+      "threshold": 0,
+      "macro": 0.8559124422622597,
+      "micro": 0.8393719806763285,
+      "objective": 0.8476422114692941,
+      "exact": 80,
+      "rows": 174
+    },
+    {
+      "id": "soft-15-ep6-q8",
+      "bits": [
+        15,
+        8
+      ],
+      "rawBytes": 70460,
+      "threshold": 0.5,
+      "macro": 0.8614914504976124,
+      "micro": 0.8477141992128369,
+      "objective": 0.8546028248552247,
+      "exact": 83,
+      "rows": 174
+    },
+    {
+      "id": "soft-16-ep2-q3",
+      "bits": [
+        16,
+        3
+      ],
+      "rawBytes": 62275,
+      "threshold": 0,
+      "macro": 0.8647068837737857,
+      "micro": 0.8461769115442279,
+      "objective": 0.8554418976590068,
+      "exact": 83,
+      "rows": 174
+    },
+    {
+      "id": "soft-16-ep2-q4",
+      "bits": [
+        16,
+        4
+      ],
+      "rawBytes": 70478,
+      "threshold": 0.25,
+      "macro": 0.8762441450271056,
+      "micro": 0.8596333032762248,
+      "objective": 0.8679387241516652,
+      "exact": 91,
+      "rows": 174
+    },
+    {
+      "id": "soft-16-ep2-q8",
+      "bits": [
+        16,
+        8
+      ],
+      "rawBytes": 103228,
+      "threshold": 0.5,
+      "macro": 0.8741592550351152,
+      "micro": 0.8597230583985551,
+      "objective": 0.8669411567168351,
+      "exact": 88,
+      "rows": 174
+    },
+    {
+      "id": "soft-16-ep4-q3",
+      "bits": [
+        16,
+        3
+      ],
+      "rawBytes": 62275,
+      "threshold": 0,
+      "macro": 0.8706200592334732,
+      "micro": 0.8561973525872443,
+      "objective": 0.8634087059103588,
+      "exact": 87,
+      "rows": 174
+    },
+    {
+      "id": "soft-16-ep4-q4",
+      "bits": [
+        16,
+        4
+      ],
+      "rawBytes": 70477,
+      "threshold": 0.5,
+      "macro": 0.8779184346534967,
+      "micro": 0.863980611935777,
+      "objective": 0.8709495232946369,
+      "exact": 90,
+      "rows": 174
+    },
+    {
+      "id": "soft-16-ep4-q8",
+      "bits": [
+        16,
+        8
+      ],
+      "rawBytes": 103229,
+      "threshold": 0.75,
+      "macro": 0.8780563504902668,
+      "micro": 0.8636501670209535,
+      "objective": 0.8708532587556101,
+      "exact": 90,
+      "rows": 174
+    },
+    {
+      "id": "soft-16-ep6-q3",
+      "bits": [
+        16,
+        3
+      ],
+      "rawBytes": 62279,
+      "threshold": -0.25,
+      "macro": 0.8691959933576906,
+      "micro": 0.850520059435364,
+      "objective": 0.8598580263965273,
+      "exact": 88,
+      "rows": 174
+    },
+    {
+      "id": "soft-16-ep6-q4",
+      "bits": [
+        16,
+        4
+      ],
+      "rawBytes": 70477,
+      "threshold": 0.5,
+      "macro": 0.8809760594414565,
+      "micro": 0.865979381443299,
+      "objective": 0.8734777204423778,
+      "exact": 92,
+      "rows": 174
+    },
+    {
+      "id": "soft-16-ep6-q8",
+      "bits": [
+        16,
+        8
+      ],
+      "rawBytes": 103229,
+      "threshold": 0.75,
+      "macro": 0.8783031653085784,
+      "micro": 0.8639125151883353,
+      "objective": 0.8711078402484569,
+      "exact": 90,
+      "rows": 174
+    },
+    {
+      "id": "soft-17-ep2-q3",
+      "bits": [
+        17,
+        3
+      ],
+      "rawBytes": 86850,
+      "threshold": 0,
+      "macro": 0.8739708919124513,
+      "micro": 0.8587570621468926,
+      "objective": 0.8663639770296719,
+      "exact": 89,
+      "rows": 174
+    },
+    {
+      "id": "soft-17-ep2-q4",
+      "bits": [
+        17,
+        4
+      ],
+      "rawBytes": 103244,
+      "threshold": 0.5,
+      "macro": 0.890864732595231,
+      "micro": 0.8758683177287828,
+      "objective": 0.8833665251620069,
+      "exact": 100,
+      "rows": 174
+    },
+    {
+      "id": "soft-17-ep2-q8",
+      "bits": [
+        17,
+        8
+      ],
+      "rawBytes": 168763,
+      "threshold": 0.5,
+      "macro": 0.88842950205536,
+      "micro": 0.8739849624060151,
+      "objective": 0.8812072322306875,
+      "exact": 98,
+      "rows": 174
+    },
+    {
+      "id": "soft-17-ep4-q3",
+      "bits": [
+        17,
+        3
+      ],
+      "rawBytes": 86851,
+      "threshold": 0,
+      "macro": 0.8737729375404881,
+      "micro": 0.8572278405710886,
+      "objective": 0.8655003890557884,
+      "exact": 89,
+      "rows": 174
+    },
+    {
+      "id": "soft-17-ep4-q4",
+      "bits": [
+        17,
+        4
+      ],
+      "rawBytes": 103246,
+      "threshold": 0.25,
+      "macro": 0.8896766154658785,
+      "micro": 0.8738792588164973,
+      "objective": 0.8817779371411879,
+      "exact": 96,
+      "rows": 174
+    },
+    {
+      "id": "soft-17-ep4-q8",
+      "bits": [
+        17,
+        8
+      ],
+      "rawBytes": 168764,
+      "threshold": 0.5,
+      "macro": 0.8909869892074955,
+      "micro": 0.8767288033674083,
+      "objective": 0.8838578962874519,
+      "exact": 96,
+      "rows": 174
+    },
+    {
+      "id": "soft-17-ep6-q3",
+      "bits": [
+        17,
+        3
+      ],
+      "rawBytes": 86851,
+      "threshold": 0,
+      "macro": 0.8790606337153222,
+      "micro": 0.861904761904762,
+      "objective": 0.8704826978100421,
+      "exact": 93,
+      "rows": 174
+    },
+    {
+      "id": "soft-17-ep6-q4",
+      "bits": [
+        17,
+        4
+      ],
+      "rawBytes": 103245,
+      "threshold": 0.5,
+      "macro": 0.8889851116635438,
+      "micro": 0.8748869460355743,
+      "objective": 0.881936028849559,
+      "exact": 95,
+      "rows": 174
+    },
+    {
+      "id": "soft-17-ep6-q8",
+      "bits": [
+        17,
+        8
+      ],
+      "rawBytes": 168764,
+      "threshold": 0.5,
+      "macro": 0.8885365570714914,
+      "micro": 0.8746618575293057,
+      "objective": 0.8815992073003985,
+      "exact": 96,
+      "rows": 174
+    },
+    {
+      "id": "soft-18-ep2-q3",
+      "bits": [
+        18,
+        3
+      ],
+      "rawBytes": 136006,
+      "threshold": 0.25,
+      "macro": 0.8924677205933017,
+      "micro": 0.877989706327581,
+      "objective": 0.8852287134604413,
+      "exact": 96,
+      "rows": 174
+    },
+    {
+      "id": "soft-18-ep2-q4",
+      "bits": [
+        18,
+        4
+      ],
+      "rawBytes": 168782,
+      "threshold": 0.25,
+      "macro": 0.8931654381381904,
+      "micro": 0.8791340950090198,
+      "objective": 0.8861497665736051,
+      "exact": 98,
+      "rows": 174
+    },
+    {
+      "id": "soft-18-ep2-q8",
+      "bits": [
+        18,
+        8
+      ],
+      "rawBytes": 299834,
+      "threshold": 1,
+      "macro": 0.8949057589158105,
+      "micro": 0.8843912910150261,
+      "objective": 0.8896485249654182,
+      "exact": 95,
+      "rows": 174
+    },
+    {
+      "id": "soft-18-ep4-q3",
+      "bits": [
+        18,
+        3
+      ],
+      "rawBytes": 136006,
+      "threshold": 0.25,
+      "macro": 0.8909471721407589,
+      "micro": 0.8777676675765848,
+      "objective": 0.8843574198586719,
+      "exact": 93,
+      "rows": 174
+    },
+    {
+      "id": "soft-18-ep4-q4",
+      "bits": [
+        18,
+        4
+      ],
+      "rawBytes": 168779,
+      "threshold": 0,
+      "macro": 0.8858417188289525,
+      "micro": 0.8697204045211184,
+      "objective": 0.8777810616750354,
+      "exact": 95,
+      "rows": 174
+    },
+    {
+      "id": "soft-18-ep4-q8",
+      "bits": [
+        18,
+        8
+      ],
+      "rawBytes": 299837,
+      "threshold": 0.75,
+      "macro": 0.8987608828127642,
+      "micro": 0.8855751673767498,
+      "objective": 0.892168025094757,
+      "exact": 99,
+      "rows": 174
+    },
+    {
+      "id": "soft-18-ep6-q3",
+      "bits": [
+        18,
+        3
+      ],
+      "rawBytes": 136003,
+      "threshold": 0,
+      "macro": 0.8938557927224694,
+      "micro": 0.8786335031465388,
+      "objective": 0.8862446479345041,
+      "exact": 96,
+      "rows": 174
+    },
+    {
+      "id": "soft-18-ep6-q4",
+      "bits": [
+        18,
+        4
+      ],
+      "rawBytes": 168782,
+      "threshold": 0.75,
+      "macro": 0.8891551291268293,
+      "micro": 0.8792152053954629,
+      "objective": 0.884185167261146,
+      "exact": 94,
+      "rows": 174
+    },
+    {
+      "id": "soft-18-ep6-q8",
+      "bits": [
+        18,
+        8
+      ],
+      "rawBytes": 299837,
+      "threshold": 0.75,
+      "macro": 0.8992212590262086,
+      "micro": 0.8861911987860395,
+      "objective": 0.892706228906124,
+      "exact": 100,
+      "rows": 174
+    }
+  ],
+  "scope": "Post-freeze audit; no tuning"
+}

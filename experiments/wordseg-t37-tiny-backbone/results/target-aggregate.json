@@ -1,0 +1,10 @@
+{
+  "rows": 33991,
+  "positions": 1272941,
+  "reviewedPositions": 156503,
+  "weightsMean": 1.0,
+  "teacherMean": 0.2919057309627533,
+  "hardMean": 0.2929200828075409,
+  "softMean": 0.2908463478088379,
+  "partition": "T26 reserved families absent in student training; previous T25 teacher may have observed them, so not a clean teacher family-holdout. No benchmark data."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "q3-near-x0",
+  "bits": [
+    3,
+    3,
+    3
+  ],
+  "requestedOverrides": 0,
+  "exactOverrides": 0,
+  "importance": "near",
+  "rawBytes": 488930,
+  "baseBytes": 393225,
+  "scope": "T26 train-only 41-feature activation counts and T25 centered score; no official access"
+}

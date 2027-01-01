@@ -1,0 +1,9 @@
+{
+  "threshold": 0.75,
+  "scale": 0.008162785702803004,
+  "bias": -0.7822444438934326,
+  "tableBits": 18,
+  "weightBits": 8,
+  "epoch": 4,
+  "method": "soft"
+}

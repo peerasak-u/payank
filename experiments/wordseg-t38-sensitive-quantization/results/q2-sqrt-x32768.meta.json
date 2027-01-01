@@ -1,0 +1,14 @@
+{
+  "id": "q2-sqrt-x32768",
+  "bits": [
+    2,
+    3,
+    3
+  ],
+  "requestedOverrides": 32768,
+  "exactOverrides": 32768,
+  "importance": "sqrt",
+  "rawBytes": 432498,
+  "baseBytes": 335880,
+  "scope": "T26 train-only 41-feature activation counts and T25 centered score; no official access"
+}
