@@ -1,0 +1,26 @@
+{
+  "scope": "Cross-fit train-only candidate utility, distinct outer/fit/score group folds",
+  "counts": [
+    {
+      "outer": 0,
+      "n": 26950,
+      "good": 1259,
+      "deltaTPZero": 525,
+      "negative": 25166
+    },
+    {
+      "outer": 1,
+      "n": 27038,
+      "good": 1182,
+      "deltaTPZero": 548,
+      "negative": 25308
+    },
+    {
+      "outer": 2,
+      "n": 28123,
+      "good": 1416,
+      "deltaTPZero": 559,
+      "negative": 26148
+    }
+  ]
+}

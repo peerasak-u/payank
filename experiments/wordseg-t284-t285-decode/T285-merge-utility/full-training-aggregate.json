@@ -1,0 +1,12 @@
+{
+  "scope": "Full candidate train-only one cyclic cross-fit score per row, distinct fit/score folds",
+  "counts": [
+    {
+      "full": true,
+      "n": 41096,
+      "good": 1955,
+      "deltaTPZero": 776,
+      "negative": 38365
+    }
+  ]
+}

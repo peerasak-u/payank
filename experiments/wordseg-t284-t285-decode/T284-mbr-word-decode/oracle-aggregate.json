@@ -1,0 +1,26 @@
+{
+  "scope": "Own-source grouped OOF, strict zero-mask, raw-substring OOV long gold words",
+  "rows": 8445,
+  "oracle": [
+    {
+      "total": 3933,
+      "correct": 2246,
+      "blocked": 0,
+      "splitOnly": 1332,
+      "mergeOnly": 214,
+      "both": 141,
+      "splitOnlyInterior1": 1173,
+      "splitOnlyInterior2": 144
+    },
+    {
+      "total": 3933,
+      "correct": 2210,
+      "blocked": 0,
+      "splitOnly": 1372,
+      "mergeOnly": 216,
+      "both": 135,
+      "splitOnlyInterior1": 1196,
+      "splitOnlyInterior2": 158
+    }
+  ]
+}

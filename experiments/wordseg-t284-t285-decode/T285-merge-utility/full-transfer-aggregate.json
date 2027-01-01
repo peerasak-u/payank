@@ -1,0 +1,26 @@
+{
+  "outer0": {
+    "leaves": 15,
+    "positiveLeaves": 1,
+    "maximumLeafUtility": 0.14137931034482643,
+    "treeBytes": 1168
+  },
+  "outer1": {
+    "leaves": 15,
+    "positiveLeaves": 0,
+    "maximumLeafUtility": -0.19692671394799027,
+    "treeBytes": 1153
+  },
+  "outer2": {
+    "leaves": 16,
+    "positiveLeaves": 0,
+    "maximumLeafUtility": -0.07951582867784035,
+    "treeBytes": 1252
+  },
+  "full": {
+    "leaves": 16,
+    "positiveLeaves": 0,
+    "maximumLeafUtility": -0.22678936605316694,
+    "treeBytes": 1245
+  }
+}
