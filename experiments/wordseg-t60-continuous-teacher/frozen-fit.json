@@ -1,0 +1,2010 @@
+{
+  "scope": "T60 own training-only continuous teacher distillation, matched direct packed control and two strengths; all previous consensus fit sets. Old fit guard <=0.3pp loss, T54 and T55 fit guards <=0.5pp, mixed F1 <=0.3pp loss; select best equal-weight fresh fit across three sets. T54/T55 held repeatedly diagnostic; T56 held repeated diagnostic.",
+  "arms": [
+    {
+      "id": "T57",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.8826637183773456,
+          "micro": 0.8780146801817547,
+          "objective": 0.8803391992795502,
+          "exact": 94,
+          "mixed": 1,
+          "thai": 0.8733944954128441,
+          "by": {
+            "talpco-weakword": 0.9297658862876255,
+            "syntheticNER": 0.8976377952755905,
+            "tatoeba": 0.9119170984455959,
+            "wiki": 0.7913340935005702
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.8800316793498846,
+          "micro": 0.8918918918918919,
+          "objective": 0.8859617856208882,
+          "exact": 28,
+          "mixed": 1,
+          "thai": 0.8916967509025271,
+          "by": {
+            "chat": 0.9105058365758755,
+            "news": 0.8495575221238938
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9386783257679133,
+          "micro": 0.9387755102040817,
+          "objective": 0.9387269179859975,
+          "exact": 27,
+          "mixed": 1,
+          "thai": 0.9223529411764706,
+          "by": {
+            "news": 0.9377593360995851,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.9567247820672479,
+          "micro": 0.9557522123893806,
+          "objective": 0.9562384972283142,
+          "exact": 19,
+          "mixed": 0,
+          "thai": 0.9557522123893806,
+          "by": {
+            "pseudo-lotusdis-fresh": 1,
+            "pseudo-massive-fresh": 0.9178082191780822,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 1
+          }
+        }
+      },
+      "fresh": 0.9269757336117334,
+      "rawBytes": 291709,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "8c0e5a746e811c8ab58c5be017cfe84cb47be929e3624737c0b161363d2a1df3",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "f3ee9eed7f3b91bf819d60b8f7e669135a6f2f6ba17250677c47929443e54846"
+      }
+    },
+    {
+      "id": "direct-10-ep0",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.8784080650081991,
+          "micro": 0.8736842105263158,
+          "objective": 0.8760461377672575,
+          "exact": 94,
+          "mixed": 1,
+          "thai": 0.8691485440471802,
+          "by": {
+            "talpco-weakword": 0.9227323628219485,
+            "syntheticNER": 0.8932806324110671,
+            "tatoeba": 0.9081455805892548,
+            "wiki": 0.7894736842105263
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.8801022966603149,
+          "micro": 0.8886877828054298,
+          "objective": 0.8843950397328724,
+          "exact": 27,
+          "mixed": 1,
+          "thai": 0.8884859474161378,
+          "by": {
+            "chat": 0.9022164276401564,
+            "news": 0.8579881656804734
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9386783257679133,
+          "micro": 0.9387755102040817,
+          "objective": 0.9387269179859975,
+          "exact": 27,
+          "mixed": 1,
+          "thai": 0.9223529411764706,
+          "by": {
+            "news": 0.9377593360995851,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.9567247820672479,
+          "micro": 0.9557522123893806,
+          "objective": 0.9562384972283142,
+          "exact": 19,
+          "mixed": 0,
+          "thai": 0.9557522123893806,
+          "by": {
+            "pseudo-lotusdis-fresh": 1,
+            "pseudo-massive-fresh": 0.9178082191780822,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 1
+          }
+        }
+      },
+      "fresh": 0.9264534849823948,
+      "rawBytes": 291709,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "726dcecb2e9446acfc86223eb119bc4d6ca331716c1c14e3244c72bc42f8b7b5",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "f3ee9eed7f3b91bf819d60b8f7e669135a6f2f6ba17250677c47929443e54846"
+      }
+    },
+    {
+      "id": "direct-10-ep1",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.8782860059092873,
+          "micro": 0.8741675429372591,
+          "objective": 0.8762267744232732,
+          "exact": 93,
+          "mixed": 1,
+          "thai": 0.8696612665684831,
+          "by": {
+            "talpco-weakword": 0.9225589225589226,
+            "syntheticNER": 0.8814229249011858,
+            "tatoeba": 0.9150779896013865,
+            "wiki": 0.7940841865756542
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.8900379312606839,
+          "micro": 0.8969258589511754,
+          "objective": 0.8934818951059296,
+          "exact": 28,
+          "mixed": 1,
+          "thai": 0.8967391304347826,
+          "by": {
+            "chat": 0.9076723016905072,
+            "news": 0.8724035608308606
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9384179045800455,
+          "micro": 0.9385474860335196,
+          "objective": 0.9384826953067825,
+          "exact": 26,
+          "mixed": 1,
+          "thai": 0.9219858156028369,
+          "by": {
+            "news": 0.9372384937238494,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.961755485893417,
+          "micro": 0.9644970414201184,
+          "objective": 0.9631262636567677,
+          "exact": 19,
+          "mixed": 0,
+          "thai": 0.9644970414201184,
+          "by": {
+            "pseudo-lotusdis-fresh": 1,
+            "pseudo-massive-fresh": 0.9379310344827586,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 1
+          }
+        }
+      },
+      "fresh": 0.9316969513564933,
+      "rawBytes": 291708,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "98041069f8c0271d5cb0cb7d0ecc057410754893e9308a45fa11c5ca0bd15d9b",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "14a5721521fa3df0ce59797b13659187d7f963be179bcda3668002fbf04ed1ed"
+      }
+    },
+    {
+      "id": "direct-10-ep2",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.8763921148465603,
+          "micro": 0.8733777621887057,
+          "objective": 0.8748849385176329,
+          "exact": 94,
+          "mixed": 1,
+          "thai": 0.868828297715549,
+          "by": {
+            "talpco-weakword": 0.9325842696629213,
+            "syntheticNER": 0.8695652173913043,
+            "tatoeba": 0.9147826086956522,
+            "wiki": 0.7886363636363637
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.8840711915067057,
+          "micro": 0.8913043478260869,
+          "objective": 0.8876877696663963,
+          "exact": 28,
+          "mixed": 1,
+          "thai": 0.8911070780399274,
+          "by": {
+            "chat": 0.9024707412223667,
+            "news": 0.8656716417910447
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9384179045800455,
+          "micro": 0.9385474860335196,
+          "objective": 0.9384826953067825,
+          "exact": 26,
+          "mixed": 1,
+          "thai": 0.9219858156028369,
+          "by": {
+            "news": 0.9372384937238494,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.951755485893417,
+          "micro": 0.9554896142433235,
+          "objective": 0.9536225500683702,
+          "exact": 18,
+          "mixed": 0,
+          "thai": 0.9554896142433235,
+          "by": {
+            "pseudo-lotusdis-fresh": 0.96,
+            "pseudo-massive-fresh": 0.9379310344827586,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 1
+          }
+        }
+      },
+      "fresh": 0.9265976716805163,
+      "rawBytes": 291709,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "bf7c147f7294f1efb49ffe43e4b3c1db2620cb5765b0b357f7383b34811af8ae",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "424c5caafcf1c01fd1f7a227b1f8863db4d6cd5fae5f3a1b7b7811570b61ebd3"
+      }
+    },
+    {
+      "id": "direct-10-ep4",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.8783288293710412,
+          "micro": 0.8750877192982456,
+          "objective": 0.8767082743346434,
+          "exact": 95,
+          "mixed": 1,
+          "thai": 0.8706229266494655,
+          "by": {
+            "talpco-weakword": 0.936026936026936,
+            "syntheticNER": 0.8752475247524752,
+            "tatoeba": 0.9147826086956522,
+            "wiki": 0.7872582480091013
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.8785350738752783,
+          "micro": 0.8878842676311031,
+          "objective": 0.8832096707531907,
+          "exact": 28,
+          "mixed": 1,
+          "thai": 0.8876811594202898,
+          "by": {
+            "chat": 0.9024707412223667,
+            "news": 0.8545994065281899
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9384179045800455,
+          "micro": 0.9385474860335196,
+          "objective": 0.9384826953067825,
+          "exact": 26,
+          "mixed": 1,
+          "thai": 0.9219858156028369,
+          "by": {
+            "news": 0.9372384937238494,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.951755485893417,
+          "micro": 0.9554896142433235,
+          "objective": 0.9536225500683702,
+          "exact": 18,
+          "mixed": 0,
+          "thai": 0.9554896142433235,
+          "by": {
+            "pseudo-lotusdis-fresh": 0.96,
+            "pseudo-massive-fresh": 0.9379310344827586,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 1
+          }
+        }
+      },
+      "fresh": 0.9251049720427811,
+      "rawBytes": 291709,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "e4da31147f95da4e4e0faac36f22ebeaf6884b755c58566583038e9fa6d2fc60",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "cdfef1bd01246f816b7eecd4458517725cdaa99d230fdd010aaba85e8d252735"
+      }
+    },
+    {
+      "id": "direct-3-ep0",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.8797129472196221,
+          "micro": 0.8752627890679747,
+          "objective": 0.8774878681437984,
+          "exact": 94,
+          "mixed": 1,
+          "thai": 0.8708133971291866,
+          "by": {
+            "talpco-weakword": 0.9229050279329609,
+            "syntheticNER": 0.8932806324110671,
+            "tatoeba": 0.9081455805892548,
+            "wiki": 0.7945205479452054
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.8780255143087001,
+          "micro": 0.8890892696122633,
+          "objective": 0.8835573919604818,
+          "exact": 28,
+          "mixed": 1,
+          "thai": 0.8888888888888888,
+          "by": {
+            "chat": 0.9064935064935065,
+            "news": 0.8495575221238938
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9386783257679133,
+          "micro": 0.9387755102040817,
+          "objective": 0.9387269179859975,
+          "exact": 27,
+          "mixed": 1,
+          "thai": 0.9223529411764706,
+          "by": {
+            "news": 0.9377593360995851,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.9567247820672479,
+          "micro": 0.9557522123893806,
+          "objective": 0.9562384972283142,
+          "exact": 19,
+          "mixed": 0,
+          "thai": 0.9557522123893806,
+          "by": {
+            "pseudo-lotusdis-fresh": 1,
+            "pseudo-massive-fresh": 0.9178082191780822,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 1
+          }
+        }
+      },
+      "fresh": 0.9261742690582645,
+      "rawBytes": 291709,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "ff7e6dce4554a3f14095672d62f09401e3e7930aec2e21d0be4c47d75981f9cb",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "f3ee9eed7f3b91bf819d60b8f7e669135a6f2f6ba17250677c47929443e54846"
+      }
+    },
+    {
+      "id": "direct-3-ep1",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.880646549768916,
+          "micro": 0.876750700280112,
+          "objective": 0.878698625024514,
+          "exact": 95,
+          "mixed": 1,
+          "thai": 0.872379551305627,
+          "by": {
+            "talpco-weakword": 0.929608938547486,
+            "syntheticNER": 0.8893280632411067,
+            "tatoeba": 0.9100346020761245,
+            "wiki": 0.7936145952109465
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.8765015261254934,
+          "micro": 0.8896925858951176,
+          "objective": 0.8830970560103055,
+          "exact": 27,
+          "mixed": 1,
+          "thai": 0.8894927536231884,
+          "by": {
+            "chat": 0.9102730819245773,
+            "news": 0.8427299703264095
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9384179045800455,
+          "micro": 0.9385474860335196,
+          "objective": 0.9384826953067825,
+          "exact": 26,
+          "mixed": 1,
+          "thai": 0.9219858156028369,
+          "by": {
+            "news": 0.9372384937238494,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.961755485893417,
+          "micro": 0.9644970414201184,
+          "objective": 0.9631262636567677,
+          "exact": 19,
+          "mixed": 0,
+          "thai": 0.9644970414201184,
+          "by": {
+            "pseudo-lotusdis-fresh": 1,
+            "pseudo-massive-fresh": 0.9379310344827586,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 1
+          }
+        }
+      },
+      "fresh": 0.9282353383246186,
+      "rawBytes": 291709,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "b4bc32135c1c94285d9dd32b5fb9444730a102bbbde8966b701bec18458b607a",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "fa8e35b2d950b87a94c8e429482d13ddd588bba5b91b00684bee66f4163235f2"
+      }
+    },
+    {
+      "id": "direct-3-ep2",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.8828031807922422,
+          "micro": 0.8785439271963598,
+          "objective": 0.8806735539943009,
+          "exact": 97,
+          "mixed": 1,
+          "thai": 0.8742647058823529,
+          "by": {
+            "talpco-weakword": 0.929608938547486,
+            "syntheticNER": 0.8875739644970414,
+            "tatoeba": 0.9204152249134948,
+            "wiki": 0.7936145952109465
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.8765015261254934,
+          "micro": 0.8896925858951176,
+          "objective": 0.8830970560103055,
+          "exact": 27,
+          "mixed": 1,
+          "thai": 0.8894927536231884,
+          "by": {
+            "chat": 0.9102730819245773,
+            "news": 0.8427299703264095
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9384179045800455,
+          "micro": 0.9385474860335196,
+          "objective": 0.9384826953067825,
+          "exact": 26,
+          "mixed": 1,
+          "thai": 0.9219858156028369,
+          "by": {
+            "news": 0.9372384937238494,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.961755485893417,
+          "micro": 0.9644970414201184,
+          "objective": 0.9631262636567677,
+          "exact": 19,
+          "mixed": 0,
+          "thai": 0.9644970414201184,
+          "by": {
+            "pseudo-lotusdis-fresh": 1,
+            "pseudo-massive-fresh": 0.9379310344827586,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 1
+          }
+        }
+      },
+      "fresh": 0.9282353383246186,
+      "rawBytes": 291709,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "663ea52c53b9864cb4d901fb5dec5e448aa86e3714c4395b56c12ec2f5ffd70a",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "f29d4f987b4de39245df0fb508517ed3dff2140ce23a085aa4129ca988bbe1f5"
+      }
+    },
+    {
+      "id": "direct-3-ep4",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.8796525593378224,
+          "micro": 0.8754373687893632,
+          "objective": 0.8775449640635928,
+          "exact": 95,
+          "mixed": 1,
+          "thai": 0.8710033076074972,
+          "by": {
+            "talpco-weakword": 0.9263392857142857,
+            "syntheticNER": 0.8814229249011858,
+            "tatoeba": 0.9204152249134948,
+            "wiki": 0.7904328018223234
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.8811720439208686,
+          "micro": 0.8925022583559169,
+          "objective": 0.8868371511383928,
+          "exact": 28,
+          "mixed": 1,
+          "thai": 0.8923076923076924,
+          "by": {
+            "chat": 0.9102730819245773,
+            "news": 0.8520710059171598
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9384179045800455,
+          "micro": 0.9385474860335196,
+          "objective": 0.9384826953067825,
+          "exact": 26,
+          "mixed": 1,
+          "thai": 0.9219858156028369,
+          "by": {
+            "news": 0.9372384937238494,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.961755485893417,
+          "micro": 0.9644970414201184,
+          "objective": 0.9631262636567677,
+          "exact": 19,
+          "mixed": 0,
+          "thai": 0.9644970414201184,
+          "by": {
+            "pseudo-lotusdis-fresh": 1,
+            "pseudo-massive-fresh": 0.9379310344827586,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 1
+          }
+        }
+      },
+      "fresh": 0.9294820367006477,
+      "rawBytes": 291709,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "761ef59ea80d228019fe83cf0a2c2ae81b5fb720598c7c914c297f00550cd803",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "a20793d76a82450a41db53a49c23d0ba91c9f290a38680f550ce0801506efad9"
+      }
+    },
+    {
+      "id": "distill-10-t3-ep0",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.8784080650081991,
+          "micro": 0.8736842105263158,
+          "objective": 0.8760461377672575,
+          "exact": 94,
+          "mixed": 1,
+          "thai": 0.8691485440471802,
+          "by": {
+            "talpco-weakword": 0.9227323628219485,
+            "syntheticNER": 0.8932806324110671,
+            "tatoeba": 0.9081455805892548,
+            "wiki": 0.7894736842105263
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.8801022966603149,
+          "micro": 0.8886877828054298,
+          "objective": 0.8843950397328724,
+          "exact": 27,
+          "mixed": 1,
+          "thai": 0.8884859474161378,
+          "by": {
+            "chat": 0.9022164276401564,
+            "news": 0.8579881656804734
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9386783257679133,
+          "micro": 0.9387755102040817,
+          "objective": 0.9387269179859975,
+          "exact": 27,
+          "mixed": 1,
+          "thai": 0.9223529411764706,
+          "by": {
+            "news": 0.9377593360995851,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.9567247820672479,
+          "micro": 0.9557522123893806,
+          "objective": 0.9562384972283142,
+          "exact": 19,
+          "mixed": 0,
+          "thai": 0.9557522123893806,
+          "by": {
+            "pseudo-lotusdis-fresh": 1,
+            "pseudo-massive-fresh": 0.9178082191780822,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 1
+          }
+        }
+      },
+      "fresh": 0.9264534849823948,
+      "rawBytes": 291709,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "726dcecb2e9446acfc86223eb119bc4d6ca331716c1c14e3244c72bc42f8b7b5",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "f3ee9eed7f3b91bf819d60b8f7e669135a6f2f6ba17250677c47929443e54846"
+      }
+    },
+    {
+      "id": "distill-10-t3-ep1",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.8805937167558652,
+          "micro": 0.8775868116450368,
+          "objective": 0.879090264200451,
+          "exact": 94,
+          "mixed": 1,
+          "thai": 0.8732498157700811,
+          "by": {
+            "talpco-weakword": 0.9325842696629213,
+            "syntheticNER": 0.873015873015873,
+            "tatoeba": 0.9204152249134948,
+            "wiki": 0.7963594994311718
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.8915500621890547,
+          "micro": 0.899365367180417,
+          "objective": 0.8954577146847359,
+          "exact": 29,
+          "mixed": 1,
+          "thai": 0.8991825613079019,
+          "by": {
+            "chat": 0.9114583333333334,
+            "news": 0.8716417910447761
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9384179045800455,
+          "micro": 0.9385474860335196,
+          "objective": 0.9384826953067825,
+          "exact": 26,
+          "mixed": 1,
+          "thai": 0.9219858156028369,
+          "by": {
+            "news": 0.9372384937238494,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.961755485893417,
+          "micro": 0.9644970414201184,
+          "objective": 0.9631262636567677,
+          "exact": 19,
+          "mixed": 0,
+          "thai": 0.9644970414201184,
+          "by": {
+            "pseudo-lotusdis-fresh": 1,
+            "pseudo-massive-fresh": 0.9379310344827586,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 1
+          }
+        }
+      },
+      "fresh": 0.932355557882762,
+      "rawBytes": 291709,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "ae4b181730447604c13bc458f29d9f9c4a59fa8a7d1147f1f7196e0f81dd82d4",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "16619ebe8124e96867547c8f7d7a82bed95c309f1830fee7745954fee58b4008"
+      }
+    },
+    {
+      "id": "distill-10-t3-ep2",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.8801395981643898,
+          "micro": 0.8759635599159075,
+          "objective": 0.8780515790401486,
+          "exact": 93,
+          "mixed": 1,
+          "thai": 0.8715495031284505,
+          "by": {
+            "talpco-weakword": 0.9260089686098655,
+            "syntheticNER": 0.8809523809523809,
+            "tatoeba": 0.9204152249134948,
+            "wiki": 0.7931818181818182
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.8915500621890547,
+          "micro": 0.899365367180417,
+          "objective": 0.8954577146847359,
+          "exact": 29,
+          "mixed": 1,
+          "thai": 0.8991825613079019,
+          "by": {
+            "chat": 0.9114583333333334,
+            "news": 0.8716417910447761
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9384179045800455,
+          "micro": 0.9385474860335196,
+          "objective": 0.9384826953067825,
+          "exact": 26,
+          "mixed": 1,
+          "thai": 0.9219858156028369,
+          "by": {
+            "news": 0.9372384937238494,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.961755485893417,
+          "micro": 0.9644970414201184,
+          "objective": 0.9631262636567677,
+          "exact": 19,
+          "mixed": 0,
+          "thai": 0.9644970414201184,
+          "by": {
+            "pseudo-lotusdis-fresh": 1,
+            "pseudo-massive-fresh": 0.9379310344827586,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 1
+          }
+        }
+      },
+      "fresh": 0.932355557882762,
+      "rawBytes": 291709,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "190e2a76d91e23baa6a740c7a5226bd760ed15f6e3665488ef722cec7a8b939d",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "acbe1bb539f7d97d8abecf164abdfda9fb2acf0a870813b1954dbfe03e169a2e"
+      }
+    },
+    {
+      "id": "distill-10-t3-ep4",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.8840540226785901,
+          "micro": 0.8791593695271454,
+          "objective": 0.8816066961028677,
+          "exact": 96,
+          "mixed": 1,
+          "thai": 0.8749080206033848,
+          "by": {
+            "talpco-weakword": 0.9292929292929293,
+            "syntheticNER": 0.8928571428571429,
+            "tatoeba": 0.9204152249134948,
+            "wiki": 0.7936507936507936
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.8830288699307616,
+          "micro": 0.8941176470588236,
+          "objective": 0.8885732584947925,
+          "exact": 28,
+          "mixed": 1,
+          "thai": 0.8939256572982774,
+          "by": {
+            "chat": 0.9114583333333334,
+            "news": 0.8545994065281899
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9384179045800455,
+          "micro": 0.9385474860335196,
+          "objective": 0.9384826953067825,
+          "exact": 26,
+          "mixed": 1,
+          "thai": 0.9219858156028369,
+          "by": {
+            "news": 0.9372384937238494,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.9529319564816523,
+          "micro": 0.9557522123893806,
+          "objective": 0.9543420844355164,
+          "exact": 18,
+          "mixed": 0,
+          "thai": 0.9557522123893806,
+          "by": {
+            "pseudo-lotusdis-fresh": 1,
+            "pseudo-massive-fresh": 0.9379310344827586,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 0.9647058823529412
+          }
+        }
+      },
+      "fresh": 0.9271326794123639,
+      "rawBytes": 291709,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "1ca26bbfb431d67a6dafd670bb6b77f80f32223d83d1d20551dd6bfd23ba94e9",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "0945dd3038a51003c8ac4b09731a3e936645375cf21673a0358a9478b783c25a"
+      }
+    },
+    {
+      "id": "distill-10-t6-ep0",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.8784080650081991,
+          "micro": 0.8736842105263158,
+          "objective": 0.8760461377672575,
+          "exact": 94,
+          "mixed": 1,
+          "thai": 0.8691485440471802,
+          "by": {
+            "talpco-weakword": 0.9227323628219485,
+            "syntheticNER": 0.8932806324110671,
+            "tatoeba": 0.9081455805892548,
+            "wiki": 0.7894736842105263
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.8801022966603149,
+          "micro": 0.8886877828054298,
+          "objective": 0.8843950397328724,
+          "exact": 27,
+          "mixed": 1,
+          "thai": 0.8884859474161378,
+          "by": {
+            "chat": 0.9022164276401564,
+            "news": 0.8579881656804734
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9386783257679133,
+          "micro": 0.9387755102040817,
+          "objective": 0.9387269179859975,
+          "exact": 27,
+          "mixed": 1,
+          "thai": 0.9223529411764706,
+          "by": {
+            "news": 0.9377593360995851,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.9567247820672479,
+          "micro": 0.9557522123893806,
+          "objective": 0.9562384972283142,
+          "exact": 19,
+          "mixed": 0,
+          "thai": 0.9557522123893806,
+          "by": {
+            "pseudo-lotusdis-fresh": 1,
+            "pseudo-massive-fresh": 0.9178082191780822,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 1
+          }
+        }
+      },
+      "fresh": 0.9264534849823948,
+      "rawBytes": 291709,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "726dcecb2e9446acfc86223eb119bc4d6ca331716c1c14e3244c72bc42f8b7b5",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "f3ee9eed7f3b91bf819d60b8f7e669135a6f2f6ba17250677c47929443e54846"
+      }
+    },
+    {
+      "id": "distill-10-t6-ep1",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.8768798773503517,
+          "micro": 0.8732888732888733,
+          "objective": 0.8750843753196125,
+          "exact": 92,
+          "mixed": 1,
+          "thai": 0.8687315634218289,
+          "by": {
+            "talpco-weakword": 0.9248035914702581,
+            "syntheticNER": 0.8747514910536779,
+            "tatoeba": 0.9147826086956522,
+            "wiki": 0.7931818181818182
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.8898609031936128,
+          "micro": 0.8983666061705989,
+          "objective": 0.8941137546821059,
+          "exact": 29,
+          "mixed": 1,
+          "thai": 0.8981818181818182,
+          "by": {
+            "chat": 0.9114583333333334,
+            "news": 0.8682634730538922
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9384179045800455,
+          "micro": 0.9385474860335196,
+          "objective": 0.9384826953067825,
+          "exact": 26,
+          "mixed": 1,
+          "thai": 0.9219858156028369,
+          "by": {
+            "news": 0.9372384937238494,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.961755485893417,
+          "micro": 0.9644970414201184,
+          "objective": 0.9631262636567677,
+          "exact": 19,
+          "mixed": 0,
+          "thai": 0.9644970414201184,
+          "by": {
+            "pseudo-lotusdis-fresh": 1,
+            "pseudo-massive-fresh": 0.9379310344827586,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 1
+          }
+        }
+      },
+      "fresh": 0.9319075712152186,
+      "rawBytes": 291709,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "2e7835e9914b01dcf72c00406f132bf4f4d03f880ac591c9c0ccb099d0512704",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "704f722ae385ac0d553cd937b1173f0619ecd36d90914a5f13fa8a7637a92e40"
+      }
+    },
+    {
+      "id": "distill-10-t6-ep2",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.8781942275487236,
+          "micro": 0.8748685594111462,
+          "objective": 0.8765313934799348,
+          "exact": 96,
+          "mixed": 1,
+          "thai": 0.8703976435935199,
+          "by": {
+            "talpco-weakword": 0.9327354260089686,
+            "syntheticNER": 0.8752475247524752,
+            "tatoeba": 0.9147826086956522,
+            "wiki": 0.7900113507377979
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.889536671272062,
+          "micro": 0.896551724137931,
+          "objective": 0.8930441977049965,
+          "exact": 29,
+          "mixed": 1,
+          "thai": 0.8963636363636364,
+          "by": {
+            "chat": 0.9074315514993481,
+            "news": 0.8716417910447761
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9384179045800455,
+          "micro": 0.9385474860335196,
+          "objective": 0.9384826953067825,
+          "exact": 26,
+          "mixed": 1,
+          "thai": 0.9219858156028369,
+          "by": {
+            "news": 0.9372384937238494,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.9529319564816523,
+          "micro": 0.9557522123893806,
+          "objective": 0.9543420844355164,
+          "exact": 18,
+          "mixed": 0,
+          "thai": 0.9557522123893806,
+          "by": {
+            "pseudo-lotusdis-fresh": 1,
+            "pseudo-massive-fresh": 0.9379310344827586,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 0.9647058823529412
+          }
+        }
+      },
+      "fresh": 0.9286229924824317,
+      "rawBytes": 291709,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "29f87c6d7f03a0fcfd8dc291bf24f28453a099506cb47accce8c417a22fcce22",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "4589862544fc4b0ca7c5a3a5188a17179ebef91735e65c63d9e76cac0000a0e2"
+      }
+    },
+    {
+      "id": "distill-10-t6-ep4",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.877129828922917,
+          "micro": 0.872280701754386,
+          "objective": 0.8747052653386516,
+          "exact": 92,
+          "mixed": 1,
+          "thai": 0.867674161444895,
+          "by": {
+            "talpco-weakword": 0.9192825112107623,
+            "syntheticNER": 0.8849206349206349,
+            "tatoeba": 0.9147826086956522,
+            "wiki": 0.7895335608646189
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.8830288699307616,
+          "micro": 0.8941176470588236,
+          "objective": 0.8885732584947925,
+          "exact": 28,
+          "mixed": 1,
+          "thai": 0.8939256572982774,
+          "by": {
+            "chat": 0.9114583333333334,
+            "news": 0.8545994065281899
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9384179045800455,
+          "micro": 0.9385474860335196,
+          "objective": 0.9384826953067825,
+          "exact": 26,
+          "mixed": 1,
+          "thai": 0.9219858156028369,
+          "by": {
+            "news": 0.9372384937238494,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.961755485893417,
+          "micro": 0.9644970414201184,
+          "objective": 0.9631262636567677,
+          "exact": 19,
+          "mixed": 0,
+          "thai": 0.9644970414201184,
+          "by": {
+            "pseudo-lotusdis-fresh": 1,
+            "pseudo-massive-fresh": 0.9379310344827586,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 1
+          }
+        }
+      },
+      "fresh": 0.9300607391527809,
+      "rawBytes": 291709,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "a99e5653613a188e4c3c59e89df0b49e3eb102ec1cbb3b24af18bbb48de155c2",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "eaca25ce06e8d6f05493efb99da3c4259673bd64ed03df8540db18f04348e95b"
+      }
+    },
+    {
+      "id": "distill-3-t3-ep0",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.8797129472196221,
+          "micro": 0.8752627890679747,
+          "objective": 0.8774878681437984,
+          "exact": 94,
+          "mixed": 1,
+          "thai": 0.8708133971291866,
+          "by": {
+            "talpco-weakword": 0.9229050279329609,
+            "syntheticNER": 0.8932806324110671,
+            "tatoeba": 0.9081455805892548,
+            "wiki": 0.7945205479452054
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.8780255143087001,
+          "micro": 0.8890892696122633,
+          "objective": 0.8835573919604818,
+          "exact": 28,
+          "mixed": 1,
+          "thai": 0.8888888888888888,
+          "by": {
+            "chat": 0.9064935064935065,
+            "news": 0.8495575221238938
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9386783257679133,
+          "micro": 0.9387755102040817,
+          "objective": 0.9387269179859975,
+          "exact": 27,
+          "mixed": 1,
+          "thai": 0.9223529411764706,
+          "by": {
+            "news": 0.9377593360995851,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.9567247820672479,
+          "micro": 0.9557522123893806,
+          "objective": 0.9562384972283142,
+          "exact": 19,
+          "mixed": 0,
+          "thai": 0.9557522123893806,
+          "by": {
+            "pseudo-lotusdis-fresh": 1,
+            "pseudo-massive-fresh": 0.9178082191780822,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 1
+          }
+        }
+      },
+      "fresh": 0.9261742690582645,
+      "rawBytes": 291709,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "ff7e6dce4554a3f14095672d62f09401e3e7930aec2e21d0be4c47d75981f9cb",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "f3ee9eed7f3b91bf819d60b8f7e669135a6f2f6ba17250677c47929443e54846"
+      }
+    },
+    {
+      "id": "distill-3-t3-ep1",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.8852569248141569,
+          "micro": 0.8797202797202798,
+          "objective": 0.8824886022672183,
+          "exact": 98,
+          "mixed": 1,
+          "thai": 0.8755049577671685,
+          "by": {
+            "talpco-weakword": 0.929608938547486,
+            "syntheticNER": 0.9051383399209486,
+            "tatoeba": 0.9153713298791019,
+            "wiki": 0.7909090909090909
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.8824362442263836,
+          "micro": 0.8933092224231465,
+          "objective": 0.887872733324765,
+          "exact": 28,
+          "mixed": 1,
+          "thai": 0.8931159420289855,
+          "by": {
+            "chat": 0.9102730819245773,
+            "news": 0.8545994065281899
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9384179045800455,
+          "micro": 0.9385474860335196,
+          "objective": 0.9384826953067825,
+          "exact": 26,
+          "mixed": 1,
+          "thai": 0.9219858156028369,
+          "by": {
+            "news": 0.9372384937238494,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.961755485893417,
+          "micro": 0.9644970414201184,
+          "objective": 0.9631262636567677,
+          "exact": 19,
+          "mixed": 0,
+          "thai": 0.9644970414201184,
+          "by": {
+            "pseudo-lotusdis-fresh": 1,
+            "pseudo-massive-fresh": 0.9379310344827586,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 1
+          }
+        }
+      },
+      "fresh": 0.9298272307627716,
+      "rawBytes": 291708,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "a2bf3d7fe658c57513c40c4a6bb7b384293a1177ad058f862e883eec36f79d4f",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "24a25d7303261bad28272699dfc8192858421023737932cf9ee1c9fa79db8c6c"
+      }
+    },
+    {
+      "id": "distill-3-t3-ep2",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.8849630919294689,
+          "micro": 0.8798043326345213,
+          "objective": 0.8823837122819951,
+          "exact": 99,
+          "mixed": 1,
+          "thai": 0.8755963302752293,
+          "by": {
+            "talpco-weakword": 0.9297658862876255,
+            "syntheticNER": 0.8937007874015748,
+            "tatoeba": 0.925476603119584,
+            "wiki": 0.7909090909090909
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.8850776627218935,
+          "micro": 0.8933092224231465,
+          "objective": 0.88919344257252,
+          "exact": 28,
+          "mixed": 1,
+          "thai": 0.8931159420289855,
+          "by": {
+            "chat": 0.90625,
+            "news": 0.863905325443787
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9384179045800455,
+          "micro": 0.9385474860335196,
+          "objective": 0.9384826953067825,
+          "exact": 26,
+          "mixed": 1,
+          "thai": 0.9219858156028369,
+          "by": {
+            "news": 0.9372384937238494,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.961755485893417,
+          "micro": 0.9644970414201184,
+          "objective": 0.9631262636567677,
+          "exact": 19,
+          "mixed": 0,
+          "thai": 0.9644970414201184,
+          "by": {
+            "pseudo-lotusdis-fresh": 1,
+            "pseudo-massive-fresh": 0.9379310344827586,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 1
+          }
+        }
+      },
+      "fresh": 0.9302674671786901,
+      "rawBytes": 291709,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "0374a9c11eaabdd65d544b498337e9228b6c07dec0ce09400564a4619739e70b",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "fcd4dc7a96400034d69cb72c814a7ae110f7f0ce9b24d29d58b2d3efe1b2f0a2"
+      }
+    },
+    {
+      "id": "distill-3-t3-ep4",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.8857176289110749,
+          "micro": 0.8807275271073802,
+          "objective": 0.8832225780092275,
+          "exact": 99,
+          "mixed": 1,
+          "thai": 0.8765613519470977,
+          "by": {
+            "talpco-weakword": 0.929608938547486,
+            "syntheticNER": 0.8937007874015748,
+            "tatoeba": 0.925476603119584,
+            "wiki": 0.7940841865756542
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.8893267804154303,
+          "micro": 0.8959276018099548,
+          "objective": 0.8926271911126926,
+          "exact": 28,
+          "mixed": 1,
+          "thai": 0.8957388939256573,
+          "by": {
+            "chat": 0.90625,
+            "news": 0.8724035608308606
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9447986577181208,
+          "micro": 0.9442379182156134,
+          "objective": 0.9445182879668671,
+          "exact": 27,
+          "mixed": 1,
+          "thai": 0.9292452830188679,
+          "by": {
+            "news": 0.95,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.961755485893417,
+          "micro": 0.9644970414201184,
+          "objective": 0.9631262636567677,
+          "exact": 19,
+          "mixed": 0,
+          "thai": 0.9644970414201184,
+          "by": {
+            "pseudo-lotusdis-fresh": 1,
+            "pseudo-massive-fresh": 0.9379310344827586,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 1
+          }
+        }
+      },
+      "fresh": 0.9334239142454424,
+      "rawBytes": 291708,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "3da60f73a2811630777b1bf8311e82318a92444ed46ccaeed14f13a4151ed4ba",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "9557959dcfcc243f518497eca5c6f3f913b2f0632317c4be2083eff90ff5bd3e"
+      }
+    },
+    {
+      "id": "distill-3-t6-ep0",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.8797129472196221,
+          "micro": 0.8752627890679747,
+          "objective": 0.8774878681437984,
+          "exact": 94,
+          "mixed": 1,
+          "thai": 0.8708133971291866,
+          "by": {
+            "talpco-weakword": 0.9229050279329609,
+            "syntheticNER": 0.8932806324110671,
+            "tatoeba": 0.9081455805892548,
+            "wiki": 0.7945205479452054
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.8780255143087001,
+          "micro": 0.8890892696122633,
+          "objective": 0.8835573919604818,
+          "exact": 28,
+          "mixed": 1,
+          "thai": 0.8888888888888888,
+          "by": {
+            "chat": 0.9064935064935065,
+            "news": 0.8495575221238938
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9386783257679133,
+          "micro": 0.9387755102040817,
+          "objective": 0.9387269179859975,
+          "exact": 27,
+          "mixed": 1,
+          "thai": 0.9223529411764706,
+          "by": {
+            "news": 0.9377593360995851,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.9567247820672479,
+          "micro": 0.9557522123893806,
+          "objective": 0.9562384972283142,
+          "exact": 19,
+          "mixed": 0,
+          "thai": 0.9557522123893806,
+          "by": {
+            "pseudo-lotusdis-fresh": 1,
+            "pseudo-massive-fresh": 0.9178082191780822,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 1
+          }
+        }
+      },
+      "fresh": 0.9261742690582645,
+      "rawBytes": 291709,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "ff7e6dce4554a3f14095672d62f09401e3e7930aec2e21d0be4c47d75981f9cb",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "f3ee9eed7f3b91bf819d60b8f7e669135a6f2f6ba17250677c47929443e54846"
+      }
+    },
+    {
+      "id": "distill-3-t6-ep1",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.8825416901111354,
+          "micro": 0.8779293459251487,
+          "objective": 0.880235518018142,
+          "exact": 96,
+          "mixed": 1,
+          "thai": 0.8736223365172667,
+          "by": {
+            "talpco-weakword": 0.9263392857142857,
+            "syntheticNER": 0.8893280632411067,
+            "tatoeba": 0.9204152249134948,
+            "wiki": 0.7940841865756542
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.8811720439208686,
+          "micro": 0.8925022583559169,
+          "objective": 0.8868371511383928,
+          "exact": 28,
+          "mixed": 1,
+          "thai": 0.8923076923076924,
+          "by": {
+            "chat": 0.9102730819245773,
+            "news": 0.8520710059171598
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9384179045800455,
+          "micro": 0.9385474860335196,
+          "objective": 0.9384826953067825,
+          "exact": 26,
+          "mixed": 1,
+          "thai": 0.9219858156028369,
+          "by": {
+            "news": 0.9372384937238494,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.961755485893417,
+          "micro": 0.9644970414201184,
+          "objective": 0.9631262636567677,
+          "exact": 19,
+          "mixed": 0,
+          "thai": 0.9644970414201184,
+          "by": {
+            "pseudo-lotusdis-fresh": 1,
+            "pseudo-massive-fresh": 0.9379310344827586,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 1
+          }
+        }
+      },
+      "fresh": 0.9294820367006477,
+      "rawBytes": 291708,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "22bdef4f6edf00aa4a9bf3a814db92515ddaff777b187b197e13fc18adfd5df1",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "c49036c75f81a29b58d7925ecadbac962656f221a83285cc1422d10ea09a751b"
+      }
+    },
+    {
+      "id": "distill-3-t6-ep2",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.8805606134186635,
+          "micro": 0.8757437871893594,
+          "objective": 0.8781522003040114,
+          "exact": 95,
+          "mixed": 1,
+          "thai": 0.8713235294117647,
+          "by": {
+            "talpco-weakword": 0.9263392857142857,
+            "syntheticNER": 0.8831683168316832,
+            "tatoeba": 0.925476603119584,
+            "wiki": 0.7872582480091013
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.8858150070389849,
+          "micro": 0.8953068592057761,
+          "objective": 0.8905609331223805,
+          "exact": 28,
+          "mixed": 1,
+          "thai": 0.895117540687161,
+          "by": {
+            "chat": 0.9102730819245773,
+            "news": 0.8613569321533924
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9384179045800455,
+          "micro": 0.9385474860335196,
+          "objective": 0.9384826953067825,
+          "exact": 26,
+          "mixed": 1,
+          "thai": 0.9219858156028369,
+          "by": {
+            "news": 0.9372384937238494,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.961755485893417,
+          "micro": 0.9644970414201184,
+          "objective": 0.9631262636567677,
+          "exact": 19,
+          "mixed": 0,
+          "thai": 0.9644970414201184,
+          "by": {
+            "pseudo-lotusdis-fresh": 1,
+            "pseudo-massive-fresh": 0.9379310344827586,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 1
+          }
+        }
+      },
+      "fresh": 0.9307232973619769,
+      "rawBytes": 291709,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "c3405ea17562b291b73e237161191f01b5c3f82c5cb5544b48104d7a21637884",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "c73fdd1846cdf6f2e7cfdd78ede0b768d43116059a9286d747e2ec367063e22e"
+      }
+    },
+    {
+      "id": "distill-3-t6-ep4",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "macro": 0.8807661214633457,
+          "micro": 0.8757437871893594,
+          "objective": 0.8782549543263525,
+          "exact": 95,
+          "mixed": 1,
+          "thai": 0.8713235294117647,
+          "by": {
+            "talpco-weakword": 0.9263392857142857,
+            "syntheticNER": 0.8893280632411067,
+            "tatoeba": 0.9201388888888888,
+            "wiki": 0.7872582480091013
+          }
+        },
+        "T54": {
+          "rows": 55,
+          "macro": 0.8920540997464075,
+          "micro": 0.9007220216606499,
+          "objective": 0.8963880607035286,
+          "exact": 28,
+          "mixed": 1,
+          "thai": 0.9005424954792043,
+          "by": {
+            "chat": 0.9142857142857143,
+            "news": 0.8698224852071006
+          }
+        },
+        "T55": {
+          "rows": 36,
+          "macro": 0.9384179045800455,
+          "micro": 0.9385474860335196,
+          "objective": 0.9384826953067825,
+          "exact": 26,
+          "mixed": 1,
+          "thai": 0.9219858156028369,
+          "by": {
+            "news": 0.9372384937238494,
+            "chat": 0.9395973154362416
+          }
+        },
+        "T56": {
+          "rows": 23,
+          "macro": 0.961755485893417,
+          "micro": 0.9644970414201184,
+          "objective": 0.9631262636567677,
+          "exact": 19,
+          "mixed": 0,
+          "thai": 0.9644970414201184,
+          "by": {
+            "pseudo-lotusdis-fresh": 1,
+            "pseudo-massive-fresh": 0.9379310344827586,
+            "pseudo-oasst2-fresh": 0.9090909090909091,
+            "pseudo-tatoeba-fresh": 1
+          }
+        }
+      },
+      "fresh": 0.9326656732223597,
+      "rawBytes": 291709,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "a4e3ff61f17190f054bf89c2be6adceac38fdb6f088caa606f58bdbab528a531",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "8f20d7c73a3bce53f40b1dfa4e7c1d3e3d94b6157a6452bb07b10e3c144909ff"
+      }
+    }
+  ],
+  "selected": [
+    "T57",
+    "distill-3-t3-ep4"
+  ],
+  "promotable": true
+}

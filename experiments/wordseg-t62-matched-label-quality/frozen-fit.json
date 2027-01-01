@@ -1,0 +1,1554 @@
+{
+  "scope": "Zero-initialized sparse models, identical original texts and positions, corrected consensus short labels vs old weak short labels. Same architecture sizes and threshold grid. Fit objective equal weight previous reviewed set and four new own sets. Selected per regime/bits/format before held and official. No legacy labels or pretrained weights in clean arm, existing Payank grammar retained.",
+  "arms": [
+    {
+      "id": "T57",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8780146801817547,
+          "macro": 0.8826637183773456,
+          "objective": 0.8803391992795502,
+          "exact": 94
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8918918918918919,
+          "macro": 0.8982134109259517,
+          "objective": 0.8950526514089219,
+          "exact": 28
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9387755102040817,
+          "macro": 0.8948586061908526,
+          "objective": 0.9168170581974671,
+          "exact": 27
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9557522123893806,
+          "macro": 0.9567247820672479,
+          "objective": 0.9562384972283142,
+          "exact": 19
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9793103448275862,
+          "macro": 0.9793103448275862,
+          "objective": 0.9793103448275862,
+          "exact": 10
+        }
+      },
+      "fresh": 0.9368546379155722,
+      "objective": 0.9085969185975612,
+      "rawBytes": 291709
+    },
+    {
+      "id": "clean-b16-ep2-float",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8068792547474024,
+          "macro": 0.7990347583737323,
+          "objective": 0.8029570065605673,
+          "exact": 63
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.7422096317280453,
+          "macro": 0.7435025178954625,
+          "objective": 0.7428560748117539,
+          "exact": 4
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.8261682242990654,
+          "macro": 0.8538313698083067,
+          "objective": 0.8399997970536861,
+          "exact": 15
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9080118694362018,
+          "macro": 0.9177324973876698,
+          "objective": 0.9128721834119358,
+          "exact": 15
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.75177304964539,
+          "macro": 0.75177304964539,
+          "objective": 0.75177304964539,
+          "exact": 4
+        }
+      },
+      "fresh": 0.8118752762306914,
+      "objective": 0.8074161413956293,
+      "rawBytes": 291609
+    },
+    {
+      "id": "clean-b16-ep2-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.5845511482254697,
+          "macro": 0.5781440409502633,
+          "objective": 0.5813475945878666,
+          "exact": 18
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.41695303550973656,
+          "macro": 0.4187626428298041,
+          "objective": 0.4178578391697703,
+          "exact": 0
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.605427974947808,
+          "macro": 0.6429603238340076,
+          "objective": 0.6241941493909078,
+          "exact": 1
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.6075085324232082,
+          "macro": 0.5665759607088339,
+          "objective": 0.587042246566021,
+          "exact": 3
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.6615384615384615,
+          "macro": 0.6615384615384615,
+          "objective": 0.6615384615384615,
+          "exact": 2
+        }
+      },
+      "fresh": 0.5726581741662902,
+      "objective": 0.5770028843770784,
+      "rawBytes": 45935
+    },
+    {
+      "id": "clean-b16-ep4-float",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8038932948810382,
+          "macro": 0.7946045482374745,
+          "objective": 0.7992489215592564,
+          "exact": 62
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.7357414448669202,
+          "macro": 0.737490821174379,
+          "objective": 0.7366161330206495,
+          "exact": 5
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.832089552238806,
+          "macro": 0.856344546178344,
+          "objective": 0.844217049208575,
+          "exact": 16
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.8988095238095238,
+          "macro": 0.9072820469372194,
+          "objective": 0.9030457853733715,
+          "exact": 14
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.7943262411347518,
+          "macro": 0.7943262411347518,
+          "objective": 0.7943262411347518,
+          "exact": 4
+        }
+      },
+      "fresh": 0.819551302184337,
+      "objective": 0.8094001118717967,
+      "rawBytes": 291610,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "e5a147e23a14ab80f408a8d98163115f40a84e7bf140d4d632a9cda2dd571430",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "e92168566b8b074243c20b1043b9983484617eeeedb99ffc3b759b3244a78085",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "c07e86dc8895c856b1e3ebe49fcc23a366ccf9dc611f6cb8b75ee92519181ef2"
+      }
+    },
+    {
+      "id": "clean-b16-ep4-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.6188524590163934,
+          "macro": 0.614220950903631,
+          "objective": 0.6165367049600122,
+          "exact": 25
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.4509582863585118,
+          "macro": 0.44884412062617035,
+          "objective": 0.4499012034923411,
+          "exact": 0
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.6309278350515464,
+          "macro": 0.6717169639904947,
+          "objective": 0.6513223995210206,
+          "exact": 2
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.6622073578595318,
+          "macro": 0.6131264271321437,
+          "objective": 0.6376668924958377,
+          "exact": 5
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.5891472868217055,
+          "macro": 0.5891472868217055,
+          "objective": 0.5891472868217055,
+          "exact": 0
+        }
+      },
+      "fresh": 0.5820094455827262,
+      "objective": 0.5992730752713692,
+      "rawBytes": 45935
+    },
+    {
+      "id": "clean-b16-ep8-float",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8050816696914701,
+          "macro": 0.794071188177903,
+          "objective": 0.7995764289346865,
+          "exact": 63
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.7230769230769231,
+          "macro": 0.7290308832683183,
+          "objective": 0.7260539031726208,
+          "exact": 6
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.8195488721804511,
+          "macro": 0.8510332661290323,
+          "objective": 0.8352910691547417,
+          "exact": 15
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.8988095238095238,
+          "macro": 0.9072820469372194,
+          "objective": 0.9030457853733715,
+          "exact": 14
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.7714285714285715,
+          "macro": 0.7714285714285715,
+          "objective": 0.7714285714285715,
+          "exact": 4
+        }
+      },
+      "fresh": 0.8089548322823263,
+      "objective": 0.8042656306085064,
+      "rawBytes": 291609
+    },
+    {
+      "id": "clean-b16-ep8-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.6194762684124386,
+          "macro": 0.6156658446215948,
+          "objective": 0.6175710565170167,
+          "exact": 24
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.47032474804031354,
+          "macro": 0.4695011486597804,
+          "objective": 0.46991294835004693,
+          "exact": 0
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.6352459016393442,
+          "macro": 0.6700002445315127,
+          "objective": 0.6526230730854286,
+          "exact": 2
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.6666666666666666,
+          "macro": 0.6029635084691276,
+          "objective": 0.6348150875678971,
+          "exact": 4
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.5891472868217055,
+          "macro": 0.5891472868217055,
+          "objective": 0.5891472868217055,
+          "exact": 0
+        }
+      },
+      "fresh": 0.5866245989562695,
+      "objective": 0.6020978277366431,
+      "rawBytes": 45938,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "dd6b20b24c9b9c8942cb980d75944ac03ca7fc80ea0ab8f525771f85eb1c5546",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "7a594fd10f23eed6baa43114535cedd5a3761e362f11a82f2e973f48678ffaad",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "00f6f46e6b37ee9722c24127b70bebe3ea7780a2a0dcab2e7de4f08ed903e4fe"
+      }
+    },
+    {
+      "id": "clean-b18-ep2-float",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8337504469074007,
+          "macro": 0.828894600977088,
+          "objective": 0.8313225239422444,
+          "exact": 72
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8085106382978723,
+          "macro": 0.7989975481192864,
+          "objective": 0.8037540932085794,
+          "exact": 15
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.8507462686567164,
+          "macro": 0.8288487177476277,
+          "objective": 0.8397974932021721,
+          "exact": 15
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9203539823008849,
+          "macro": 0.9226687235090597,
+          "objective": 0.9215113529049723,
+          "exact": 16
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.8531468531468531,
+          "macro": 0.8531468531468531,
+          "objective": 0.8531468531468531,
+          "exact": 5
+        }
+      },
+      "fresh": 0.8545524481156443,
+      "objective": 0.8429374860289444,
+      "rawBytes": 1078041,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "a69cc4048468ec07749535de06bb2cc1b64777dc7a6c85b80a8e47c5e22bda0f",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "e9330de419074a9ade93c88dc04d3e6d0d5f483f05763e07f77e4bbad8a652ba",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "67a928d4e445be218aeae8994e4a7d7ea6144aa9c689c30cfdf3911ccb3ac195"
+      }
+    },
+    {
+      "id": "clean-b18-ep2-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.6188925081433225,
+          "macro": 0.6168633568064268,
+          "objective": 0.6178779324748747,
+          "exact": 17
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.46569178852643417,
+          "macro": 0.457889028745007,
+          "objective": 0.4617904086357206,
+          "exact": 0
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.6572008113590264,
+          "macro": 0.6233259589034861,
+          "objective": 0.6402633851312562,
+          "exact": 5
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.6666666666666666,
+          "macro": 0.6842025162337662,
+          "objective": 0.6754345914502164,
+          "exact": 6
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.6031746031746031,
+          "macro": 0.6031746031746031,
+          "objective": 0.6031746031746031,
+          "exact": 1
+        }
+      },
+      "fresh": 0.5951657470979491,
+      "objective": 0.6065218397864118,
+      "rawBytes": 95087
+    },
+    {
+      "id": "clean-b18-ep4-float",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8361419863750448,
+          "macro": 0.8301452383024992,
+          "objective": 0.833143612338772,
+          "exact": 71
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8022284122562674,
+          "macro": 0.7968236914037387,
+          "objective": 0.799526051830003,
+          "exact": 15
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.851782363977486,
+          "macro": 0.8293237250554324,
+          "objective": 0.8405530445164592,
+          "exact": 16
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9404761904761905,
+          "macro": 0.9358086688104194,
+          "objective": 0.938142429643305,
+          "exact": 17
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.8309859154929577,
+          "macro": 0.8309859154929577,
+          "objective": 0.8309859154929577,
+          "exact": 5
+        }
+      },
+      "fresh": 0.8523018603706813,
+      "objective": 0.8427227363547267,
+      "rawBytes": 1078039
+    },
+    {
+      "id": "clean-b18-ep4-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.6397415185783522,
+          "macro": 0.6362996323084941,
+          "objective": 0.6380205754434232,
+          "exact": 20
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.5066079295154186,
+          "macro": 0.5009446292477464,
+          "objective": 0.5037762793815825,
+          "exact": 1
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.6707317073170732,
+          "macro": 0.6312481836675385,
+          "objective": 0.6509899454923058,
+          "exact": 6
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.6710963455149501,
+          "macro": 0.6675193042314223,
+          "objective": 0.6693078248731862,
+          "exact": 6
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.6201550387596899,
+          "macro": 0.6201550387596899,
+          "objective": 0.6201550387596899,
+          "exact": 1
+        }
+      },
+      "fresh": 0.6110572721266911,
+      "objective": 0.6245389237850572,
+      "rawBytes": 95087
+    },
+    {
+      "id": "clean-b18-ep8-float",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8372428726091664,
+          "macro": 0.8289152661019561,
+          "objective": 0.8330790693555612,
+          "exact": 73
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.7849765258215963,
+          "macro": 0.7795396927629369,
+          "objective": 0.7822581092922666,
+          "exact": 11
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.8576779026217228,
+          "macro": 0.8870160327477401,
+          "objective": 0.8723469676847315,
+          "exact": 17
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9404761904761905,
+          "macro": 0.9358086688104194,
+          "objective": 0.938142429643305,
+          "exact": 17
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.8085106382978723,
+          "macro": 0.8085106382978723,
+          "objective": 0.8085106382978723,
+          "exact": 4
+        }
+      },
+      "fresh": 0.8503145362295439,
+      "objective": 0.8416968027925525,
+      "rawBytes": 1078040
+    },
+    {
+      "id": "clean-b18-ep8-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.6513872135102533,
+          "macro": 0.6472525168342377,
+          "objective": 0.6493198651722455,
+          "exact": 23
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.49336283185840707,
+          "macro": 0.48796185864666985,
+          "objective": 0.4906623452525385,
+          "exact": 2
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.6639511201629328,
+          "macro": 0.6234087330587232,
+          "objective": 0.643679926610828,
+          "exact": 7
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.6905537459283387,
+          "macro": 0.6958758073067284,
+          "objective": 0.6932147766175336,
+          "exact": 5
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.6046511627906976,
+          "macro": 0.6046511627906976,
+          "objective": 0.6046511627906976,
+          "exact": 1
+        }
+      },
+      "fresh": 0.6080520528178994,
+      "objective": 0.6286859589950724,
+      "rawBytes": 95090,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "33680a33b3d7922bd1c13fa6cc122df546a091e35df500ce8909edc5ad30c0f8",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "994258df1efa311f60b14d1728aff63262be73727072660c63bf5be47f7aac81",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "7a9edbfea846a6ec5d930d3a2b33839643693a077e216ba8b2cf442d49e09716"
+      }
+    },
+    {
+      "id": "clean-b20-ep2-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.7194744976816074,
+          "macro": 0.7110273149282775,
+          "objective": 0.7152509063049425,
+          "exact": 41
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.5686900958466453,
+          "macro": 0.5589366468464311,
+          "objective": 0.5638133713465382,
+          "exact": 2
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.7037773359840954,
+          "macro": 0.6592110370705829,
+          "objective": 0.6814941865273392,
+          "exact": 8
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.7692307692307693,
+          "macro": 0.7625919117647059,
+          "objective": 0.7659113404977376,
+          "exact": 8
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.7555555555555555,
+          "macro": 0.7555555555555555,
+          "objective": 0.7555555555555555,
+          "exact": 3
+        }
+      },
+      "fresh": 0.6916936134817926,
+      "objective": 0.7034722598933676,
+      "rawBytes": 291695
+    },
+    {
+      "id": "clean-b20-ep4-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.731651376146789,
+          "macro": 0.7254521446364592,
+          "objective": 0.7285517603916241,
+          "exact": 42
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.5821989528795811,
+          "macro": 0.5748601883064229,
+          "objective": 0.578529570593002,
+          "exact": 2
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.717948717948718,
+          "macro": 0.6484496849011538,
+          "objective": 0.683199201424936,
+          "exact": 9
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.7987421383647799,
+          "macro": 0.7925609872349132,
+          "objective": 0.7956515627998466,
+          "exact": 7
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.7703703703703704,
+          "macro": 0.7703703703703704,
+          "objective": 0.7703703703703704,
+          "exact": 4
+        }
+      },
+      "fresh": 0.7069376762970387,
+      "objective": 0.7177447183443314,
+      "rawBytes": 291695
+    },
+    {
+      "id": "clean-b20-ep8-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.7450532724505328,
+          "macro": 0.7381431482241539,
+          "objective": 0.7415982103373433,
+          "exact": 44
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.603537981269511,
+          "macro": 0.597551125835719,
+          "objective": 0.600544553552615,
+          "exact": 2
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.7524366471734892,
+          "macro": 0.6751555835468879,
+          "objective": 0.7137961153601886,
+          "exact": 12
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.7784810126582279,
+          "macro": 0.7769999065131857,
+          "objective": 0.7777404595857068,
+          "exact": 7
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.725925925925926,
+          "macro": 0.725925925925926,
+          "objective": 0.725925925925926,
+          "exact": 2
+        }
+      },
+      "fresh": 0.704501763606109,
+      "objective": 0.7230499869717262,
+      "rawBytes": 291697,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "e5197f86bab75db56f06ce97d0f1d137ab947da5f0c32600c38ae1ea62b7e810",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "bea24a57af61fb429dd1c5b04e9af9b0842d348a9975dc0fbb983fdb9ceb6da2"
+      }
+    },
+    {
+      "id": "weak-b16-ep2-float",
+      "threshold": -0.3,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.7082494969818913,
+          "macro": 0.710214553650448,
+          "objective": 0.7092320253161697,
+          "exact": 37
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.7126436781609196,
+          "macro": 0.7142007499175738,
+          "objective": 0.7134222140392467,
+          "exact": 5
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.8592321755027422,
+          "macro": 0.8880489079185463,
+          "objective": 0.8736405417106443,
+          "exact": 18
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.861271676300578,
+          "macro": 0.8679208257713249,
+          "objective": 0.8645962510359515,
+          "exact": 11
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.7947019867549668,
+          "macro": 0.7947019867549668,
+          "objective": 0.7947019867549668,
+          "exact": 4
+        }
+      },
+      "fresh": 0.8115902483852023,
+      "objective": 0.7604111368506861,
+      "rawBytes": 291609,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "e5a147e23a14ab80f408a8d98163115f40a84e7bf140d4d632a9cda2dd571430",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "01ab0306b0288c8dc870df98f7de63e66efe3f659cfb94a1678187d62da95e50",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "37c691592b188ece2fe170eec110f2d4e226353b36b4b24263c5238f38103d04"
+      }
+    },
+    {
+      "id": "weak-b16-ep2-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.6360655737704918,
+          "macro": 0.635453402130663,
+          "objective": 0.6357594879505775,
+          "exact": 21
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.5596868884540117,
+          "macro": 0.571016336419981,
+          "objective": 0.5653516124369964,
+          "exact": 1
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.7258382642998028,
+          "macro": 0.7991801547164868,
+          "objective": 0.7625092095081448,
+          "exact": 8
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.7283950617283951,
+          "macro": 0.7301867329186822,
+          "objective": 0.7292908973235386,
+          "exact": 7
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.656934306569343,
+          "macro": 0.656934306569343,
+          "objective": 0.656934306569343,
+          "exact": 1
+        }
+      },
+      "fresh": 0.6785215064595056,
+      "objective": 0.6571404972050415,
+      "rawBytes": 45935
+    },
+    {
+      "id": "weak-b16-ep4-float",
+      "threshold": -0.3,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.7106325706594886,
+          "macro": 0.7119270680371053,
+          "objective": 0.711279819348297,
+          "exact": 37
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.7154326494201606,
+          "macro": 0.719847607166542,
+          "objective": 0.7176401282933513,
+          "exact": 3
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.8461538461538461,
+          "macro": 0.864108612161423,
+          "objective": 0.8551312291576345,
+          "exact": 18
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.8604651162790697,
+          "macro": 0.8672629310344827,
+          "objective": 0.8638640236567763,
+          "exact": 11
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.7947019867549668,
+          "macro": 0.7947019867549668,
+          "objective": 0.7947019867549668,
+          "exact": 4
+        }
+      },
+      "fresh": 0.8078343419656823,
+      "objective": 0.7595570806569896,
+      "rawBytes": 291608
+    },
+    {
+      "id": "weak-b16-ep4-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.6483556198048428,
+          "macro": 0.645893949402287,
+          "objective": 0.6471247846035648,
+          "exact": 24
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.6027131782945736,
+          "macro": 0.6091669889241006,
+          "objective": 0.6059400836093372,
+          "exact": 1
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.7397260273972602,
+          "macro": 0.8009856922738279,
+          "objective": 0.770355859835544,
+          "exact": 9
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.774390243902439,
+          "macro": 0.7948693264314121,
+          "objective": 0.7846297851669255,
+          "exact": 7
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.6231884057971014,
+          "macro": 0.6231884057971014,
+          "objective": 0.6231884057971014,
+          "exact": 1
+        }
+      },
+      "fresh": 0.696028533602227,
+      "objective": 0.671576659102896,
+      "rawBytes": 45938,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "dd6b20b24c9b9c8942cb980d75944ac03ca7fc80ea0ab8f525771f85eb1c5546",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "8f763f1e4c21964a5c509be9d7b8fc1ec8048de96e8dd58ad87c1987ee51e838",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "495bad140b136ea4f2d925923842ad51d087d4bf4c3b9188a80039df8e809c37"
+      }
+    },
+    {
+      "id": "weak-b16-ep8-float",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.7046287046287046,
+          "macro": 0.7075968081511202,
+          "objective": 0.7061127563899124,
+          "exact": 36
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.7036059806508356,
+          "macro": 0.7097447102479415,
+          "objective": 0.7066753454493886,
+          "exact": 1
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.8524590163934426,
+          "macro": 0.8703495872033024,
+          "objective": 0.8614043017983725,
+          "exact": 18
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.8604651162790697,
+          "macro": 0.8672629310344827,
+          "objective": 0.8638640236567763,
+          "exact": 11
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.7894736842105263,
+          "macro": 0.7894736842105263,
+          "objective": 0.7894736842105263,
+          "exact": 4
+        }
+      },
+      "fresh": 0.805354338778766,
+      "objective": 0.7557335475843392,
+      "rawBytes": 291609
+    },
+    {
+      "id": "weak-b16-ep8-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.6349206349206349,
+          "macro": 0.6358113574641189,
+          "objective": 0.6353659961923769,
+          "exact": 22
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.5780795344325897,
+          "macro": 0.573925961347269,
+          "objective": 0.5760027478899294,
+          "exact": 1
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.7456310679611651,
+          "macro": 0.7980742225708669,
+          "objective": 0.7718526452660159,
+          "exact": 8
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.8253012048192772,
+          "macro": 0.8455940310537926,
+          "objective": 0.8354476179365349,
+          "exact": 10
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.6330935251798561,
+          "macro": 0.6330935251798561,
+          "objective": 0.6330935251798561,
+          "exact": 1
+        }
+      },
+      "fresh": 0.7040991340680841,
+      "objective": 0.6697325651302305,
+      "rawBytes": 45934
+    },
+    {
+      "id": "weak-b18-ep2-float",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.7165951831078852,
+          "macro": 0.7207737344608403,
+          "objective": 0.7186844587843627,
+          "exact": 40
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.7458803122289679,
+          "macro": 0.7475520573762267,
+          "objective": 0.7467161848025973,
+          "exact": 9
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.8920863309352518,
+          "macro": 0.9207829898128406,
+          "objective": 0.9064346603740462,
+          "exact": 22
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.8636363636363636,
+          "macro": 0.8899560117302053,
+          "objective": 0.8767961876832845,
+          "exact": 13
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.8104575163398693,
+          "macro": 0.8104575163398693,
+          "objective": 0.8104575163398693,
+          "exact": 4
+        }
+      },
+      "fresh": 0.8351011372999493,
+      "objective": 0.776892798042156,
+      "rawBytes": 1078042,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "a69cc4048468ec07749535de06bb2cc1b64777dc7a6c85b80a8e47c5e22bda0f",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "ad3188a3f47348fb3fafe588dd6647e27db681303b8aa677ecb3d6d51e5e8f66",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "c76c44de1f97f5af06875de3a188eacd5a4e03377be89e8eabec0e7ba906361e"
+      }
+    },
+    {
+      "id": "weak-b18-ep2-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.6614397719173201,
+          "macro": 0.6610708628852026,
+          "objective": 0.6612553174012613,
+          "exact": 22
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.6091173617846751,
+          "macro": 0.6129847979099818,
+          "objective": 0.6110510798473285,
+          "exact": 0
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.74373795761079,
+          "macro": 0.8281173458854618,
+          "objective": 0.785927651748126,
+          "exact": 9
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.7916666666666666,
+          "macro": 0.7881483745612449,
+          "objective": 0.7899075206139557,
+          "exact": 10
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.6906474820143885,
+          "macro": 0.6906474820143885,
+          "objective": 0.6906474820143885,
+          "exact": 1
+        }
+      },
+      "fresh": 0.7193834335559497,
+      "objective": 0.6903193754786054,
+      "rawBytes": 95086
+    },
+    {
+      "id": "weak-b18-ep4-float",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.7178807947019867,
+          "macro": 0.7201702053631105,
+          "objective": 0.7190255000325486,
+          "exact": 43
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.7454387489139879,
+          "macro": 0.7439582109560586,
+          "objective": 0.7446984799350232,
+          "exact": 9
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.8716094032549728,
+          "macro": 0.9016841359245029,
+          "objective": 0.8866467695897379,
+          "exact": 20
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.8710601719197708,
+          "macro": 0.8890641711229946,
+          "objective": 0.8800621715213828,
+          "exact": 12
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.8026315789473685,
+          "macro": 0.8026315789473685,
+          "objective": 0.8026315789473685,
+          "exact": 4
+        }
+      },
+      "fresh": 0.8285097499983781,
+      "objective": 0.7737676250154634,
+      "rawBytes": 1078039
+    },
+    {
+      "id": "weak-b18-ep4-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.6659536541889483,
+          "macro": 0.6650848333709448,
+          "objective": 0.6655192437799465,
+          "exact": 26
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.6102021174205967,
+          "macro": 0.6141549939749452,
+          "objective": 0.612178555697771,
+          "exact": 0
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.749034749034749,
+          "macro": 0.8218817204301075,
+          "objective": 0.7854582347324283,
+          "exact": 8
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.7916666666666666,
+          "macro": 0.8011463482308933,
+          "objective": 0.7964065074487799,
+          "exact": 8
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.6857142857142857,
+          "macro": 0.6857142857142857,
+          "objective": 0.6857142857142857,
+          "exact": 1
+        }
+      },
+      "fresh": 0.7199393958983162,
+      "objective": 0.6927293198391313,
+      "rawBytes": 95090,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "33680a33b3d7922bd1c13fa6cc122df546a091e35df500ce8909edc5ad30c0f8",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "845543dd4c7bca9b67a3046923d8aa7ac070b78994eb089e82b0cb7653037d80",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "13dbf6ea73f9b820890cea654bf8fc396b2df3f97399fa23f75ffd88dbb0386e"
+      }
+    },
+    {
+      "id": "weak-b18-ep8-float",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.7181028724114896,
+          "macro": 0.7207680243148916,
+          "objective": 0.7194354483631906,
+          "exact": 44
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.7346221441124781,
+          "macro": 0.7300915711401371,
+          "objective": 0.7323568576263075,
+          "exact": 9
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.8690909090909091,
+          "macro": 0.8970631890348139,
+          "objective": 0.8830770490628614,
+          "exact": 20
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.8710601719197708,
+          "macro": 0.8890641711229946,
+          "objective": 0.8800621715213828,
+          "exact": 12
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.7516778523489933,
+          "macro": 0.7516778523489933,
+          "objective": 0.7516778523489933,
+          "exact": 3
+        }
+      },
+      "fresh": 0.8117934826398863,
+      "objective": 0.7656144655015384,
+      "rawBytes": 1078040
+    },
+    {
+      "id": "weak-b18-ep8-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.6628693485226059,
+          "macro": 0.6633778290035969,
+          "objective": 0.6631235887631014,
+          "exact": 23
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.5990338164251208,
+          "macro": 0.5972924468745094,
+          "objective": 0.598163131649815,
+          "exact": 0
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.7692307692307693,
+          "macro": 0.8378103123664513,
+          "objective": 0.8035205407986103,
+          "exact": 10
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.7552870090634441,
+          "macro": 0.743878183457291,
+          "objective": 0.7495825962603675,
+          "exact": 8
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.6993006993006993,
+          "macro": 0.6993006993006993,
+          "objective": 0.6993006993006993,
+          "exact": 2
+        }
+      },
+      "fresh": 0.712641742002373,
+      "objective": 0.6878826653827372,
+      "rawBytes": 95086
+    },
+    {
+      "id": "weak-b20-ep2-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.7096551724137931,
+          "macro": 0.7117666924007849,
+          "objective": 0.710710932407289,
+          "exact": 43
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.7055606198723792,
+          "macro": 0.7169930621551487,
+          "objective": 0.711276841013764,
+          "exact": 5
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.822429906542056,
+          "macro": 0.8732273416008356,
+          "objective": 0.8478286240714459,
+          "exact": 14
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.8304093567251462,
+          "macro": 0.8337586343068673,
+          "objective": 0.8320839955160066,
+          "exact": 9
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.7724137931034483,
+          "macro": 0.7724137931034483,
+          "objective": 0.7724137931034483,
+          "exact": 4
+        }
+      },
+      "fresh": 0.7909008134261661,
+      "objective": 0.7508058729167275,
+      "rawBytes": 291698,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "d4fe08925d8f903fcd8d609996abe3345bdf759035a2b9f1c5fbff48329d3275",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "a5381c2ea56f8d4fc8999d4a548890f758cf47c29b9556b184d2d6ace18f8458"
+      }
+    },
+    {
+      "id": "weak-b20-ep4-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.7130554598691009,
+          "macro": 0.7143126024930018,
+          "objective": 0.7136840311810513,
+          "exact": 42
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.6993642143505904,
+          "macro": 0.7085754525521287,
+          "objective": 0.7039698334513596,
+          "exact": 5
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.8120300751879699,
+          "macro": 0.8517249342509572,
+          "objective": 0.8318775047194635,
+          "exact": 13
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.8538011695906432,
+          "macro": 0.8504491658980611,
+          "objective": 0.8521251677443522,
+          "exact": 10
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.7605633802816901,
+          "macro": 0.7605633802816901,
+          "objective": 0.7605633802816901,
+          "exact": 3
+        }
+      },
+      "fresh": 0.7871339715492163,
+      "objective": 0.7504090013651338,
+      "rawBytes": 291695
+    },
+    {
+      "id": "weak-b20-ep8-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.7084769124741558,
+          "macro": 0.7117419485312243,
+          "objective": 0.71010943050269,
+          "exact": 45
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.699909338168631,
+          "macro": 0.7084256394022063,
+          "objective": 0.7041674887854186,
+          "exact": 3
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.8060263653483992,
+          "macro": 0.8491751677235548,
+          "objective": 0.827600766535977,
+          "exact": 14
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.8538011695906432,
+          "macro": 0.8580610988895871,
+          "objective": 0.8559311342401152,
+          "exact": 10
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.75,
+          "macro": 0.75,
+          "objective": 0.75,
+          "exact": 3
+        }
+      },
+      "fresh": 0.7844248473903777,
+      "objective": 0.7472671389465338,
+      "rawBytes": 291695
+    }
+  ],
+  "selected": [
+    "clean-b16-ep4-float",
+    "clean-b16-ep8-packed",
+    "clean-b18-ep2-float",
+    "clean-b18-ep8-packed",
+    "clean-b20-ep8-packed",
+    "weak-b16-ep2-float",
+    "weak-b16-ep4-packed",
+    "weak-b18-ep2-float",
+    "weak-b18-ep4-packed",
+    "weak-b20-ep2-packed"
+  ],
+  "best": {
+    "clean": "clean-b18-ep2-float",
+    "weak": "weak-b18-ep2-float"
+  }
+}

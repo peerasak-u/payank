@@ -1,0 +1,6 @@
+# T61 — clean-room label corpus from zero
+No deletion of old corpus. 2,329 own two-pass train texts (982 fresh, 1,347 reannotated existing raw rows; 1,623 masked disagreement positions, 58,285 usable legal positions). Clean arm uses no legacy labels, pretrained weights or external logits. Mixed control uses exact same clean corpus plus old weak train at .15 loss weight, excludes 1,347 reannotated row IDs for no duplicate/conflicting labels. Zero-init same feature hash and AdaGrad, 16/18/20-bit tables, float and 2-bit, same fit-only epoch/threshold procedure. 
+- ~291 KB float clean old held82.44/new fresh91.53 vs mixed83.95/91.24; OpenThai75.4980 vs78.2501. Current T57 80.2304.
+- ~1.078 MB float clean old held83.79/fresh93.21 vs mixed86.46/fresh92.87; OpenThai76.0208 vs79.7420.
+- ~291 KB 2-bit clean OpenThai65.6865 vs mixed77.5150. Post-training compression is particularly difficult for clean-only sparse weights at this corpus size.
+- Existing larger corpus still improves broad coverage; quality dataset is highly data-efficient but too small to replace current train pool. No promotion; all official arms fit-frozen. Larger selected model artifacts archived privately, public 291 KB representative own packages + source/aggregate. No raw data.

@@ -1,0 +1,6 @@
+{
+  "scope": "Exact matched original existing train rows and legal positions, excludes dual-review disagreement mask in both arms. Clean consensus short labels vs old weak short labels only; same examples, same features, same SGD schedule and zero initialization. No fresh dataset in either arm.",
+  "rows": 1347,
+  "positions": 35178,
+  "labelsDiffer": 4126
+}

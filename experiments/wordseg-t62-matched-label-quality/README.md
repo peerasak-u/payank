@@ -1,0 +1,4 @@
+# T62 — same-row matched label-quality test
+Exact same 1,347 original raw training rows, same 35,178 agreed legal positions, same features, same zero-init architecture/optimizer; only short label changes (old weak vs independently reviewed own short consensus). 4,126 labels differ, disagreements masked identically. No fresh synthetic corpus or external teacher in either arm.
+- ~291 KB float old independent held72.76→77.74 with clean labels; fresh held79.06→77.18; official71.5045→71.3338. Quality helps many cases but not universally.
+- ~1.078 MB float old independent held73.41→80.83, fresh80.93→86.24; official73.5572→74.1118. Matched evidence supports improved annotation, not a claim that the tiny clean-only corpus already replaces 33k old rows. Larger selected weights privately archived; 291 KB own pair and source/aggregates public. No raw texts.

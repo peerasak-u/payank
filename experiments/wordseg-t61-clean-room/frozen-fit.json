@@ -1,0 +1,1554 @@
+{
+  "scope": "Zero-initialized sparse models, own consensus clean-only vs same plus low-weight old weak rows. Same architecture sizes and threshold grid. Fit objective equal weight previous reviewed set and four new own sets. Selected per regime/bits/format before held and official. No legacy labels or pretrained weights in clean arm, existing Payank grammar retained.",
+  "arms": [
+    {
+      "id": "T57",
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8780146801817547,
+          "macro": 0.8826637183773456,
+          "objective": 0.8803391992795502,
+          "exact": 94
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8918918918918919,
+          "macro": 0.8982134109259517,
+          "objective": 0.8950526514089219,
+          "exact": 28
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9387755102040817,
+          "macro": 0.8948586061908526,
+          "objective": 0.9168170581974671,
+          "exact": 27
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9557522123893806,
+          "macro": 0.9567247820672479,
+          "objective": 0.9562384972283142,
+          "exact": 19
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9793103448275862,
+          "macro": 0.9793103448275862,
+          "objective": 0.9793103448275862,
+          "exact": 10
+        }
+      },
+      "fresh": 0.9368546379155722,
+      "objective": 0.9085969185975612,
+      "rawBytes": 291709
+    },
+    {
+      "id": "clean-b16-ep2-float",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8323863636363636,
+          "macro": 0.8293545372905309,
+          "objective": 0.8308704504634472,
+          "exact": 66
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8294010889292196,
+          "macro": 0.8335171667405472,
+          "objective": 0.8314591278348834,
+          "exact": 17
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9365671641791045,
+          "macro": 0.9489921447109484,
+          "objective": 0.9427796544450264,
+          "exact": 26
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9473684210526315,
+          "macro": 0.9481789275906923,
+          "objective": 0.9477736743216619,
+          "exact": 17
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9154929577464789,
+          "macro": 0.9154929577464789,
+          "objective": 0.9154929577464789,
+          "exact": 7
+        }
+      },
+      "fresh": 0.9093763535870126,
+      "objective": 0.87012340202523,
+      "rawBytes": 291608
+    },
+    {
+      "id": "clean-b16-ep2-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.6995691343517431,
+          "macro": 0.6901381954154833,
+          "objective": 0.6948536648836132,
+          "exact": 33
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.6788247213779128,
+          "macro": 0.6796742260318407,
+          "objective": 0.6792494737048768,
+          "exact": 4
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.7819253438113949,
+          "macro": 0.7509765429765429,
+          "objective": 0.7664509433939689,
+          "exact": 11
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.8719512195121951,
+          "macro": 0.8800793351260399,
+          "objective": 0.8760152773191174,
+          "exact": 11
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.7555555555555555,
+          "macro": 0.7555555555555555,
+          "objective": 0.7555555555555555,
+          "exact": 4
+        }
+      },
+      "fresh": 0.7693178124933797,
+      "objective": 0.7320857386884965,
+      "rawBytes": 45935
+    },
+    {
+      "id": "clean-b16-ep4-float",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8325017818959373,
+          "macro": 0.8288021689413584,
+          "objective": 0.8306519754186479,
+          "exact": 66
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8389444949954504,
+          "macro": 0.8452739434464297,
+          "objective": 0.8421092192209401,
+          "exact": 20
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9365671641791045,
+          "macro": 0.9419598489365931,
+          "objective": 0.9392635065578487,
+          "exact": 27
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9473684210526315,
+          "macro": 0.9481789275906923,
+          "objective": 0.9477736743216619,
+          "exact": 17
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9154929577464789,
+          "macro": 0.9154929577464789,
+          "objective": 0.9154929577464789,
+          "exact": 7
+        }
+      },
+      "fresh": 0.9111598394617324,
+      "objective": 0.8709059074401901,
+      "rawBytes": 291609,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "e5a147e23a14ab80f408a8d98163115f40a84e7bf140d4d632a9cda2dd571430",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "9fda9707b468b5909519ba25795b2b92eb025b11bdf21677317ca10b6dc0fc49",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "54d3ba67d44181cb2b6241ac934a4bb9aa12388abec46e9b5323889a3bb0a1f7"
+      }
+    },
+    {
+      "id": "clean-b16-ep4-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.7216174183514774,
+          "macro": 0.7166531261939495,
+          "objective": 0.7191352722727135,
+          "exact": 34
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.6893787575150301,
+          "macro": 0.6938417655470611,
+          "objective": 0.6916102615310455,
+          "exact": 5
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.7747035573122529,
+          "macro": 0.7493260009389042,
+          "objective": 0.7620147791255786,
+          "exact": 10
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.8727272727272727,
+          "macro": 0.8672971125516649,
+          "objective": 0.8700121926394688,
+          "exact": 10
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.7555555555555555,
+          "macro": 0.7555555555555555,
+          "objective": 0.7555555555555555,
+          "exact": 4
+        }
+      },
+      "fresh": 0.7697981972129121,
+      "objective": 0.7444667347428128,
+      "rawBytes": 45935
+    },
+    {
+      "id": "clean-b16-ep8-float",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8344086021505376,
+          "macro": 0.829915570823943,
+          "objective": 0.8321620864872403,
+          "exact": 65
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8453796889295517,
+          "macro": 0.8539549697353156,
+          "objective": 0.8496673293324337,
+          "exact": 22
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.930841121495327,
+          "macro": 0.9359642094017093,
+          "objective": 0.9334026654485181,
+          "exact": 26
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9384164222873901,
+          "macro": 0.9381789275906923,
+          "objective": 0.9382976749390413,
+          "exact": 16
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9154929577464789,
+          "macro": 0.9154929577464789,
+          "objective": 0.9154929577464789,
+          "exact": 7
+        }
+      },
+      "fresh": 0.909215156866618,
+      "objective": 0.8706886216769292,
+      "rawBytes": 291608
+    },
+    {
+      "id": "clean-b16-ep8-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.7368421052631579,
+          "macro": 0.7292333027697981,
+          "objective": 0.7330377040164779,
+          "exact": 35
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.7007007007007007,
+          "macro": 0.7060722534242051,
+          "objective": 0.7033864770624529,
+          "exact": 5
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.79296875,
+          "macro": 0.7689866050388675,
+          "objective": 0.7809776775194337,
+          "exact": 10
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.8814589665653495,
+          "macro": 0.8909240839844873,
+          "objective": 0.8861915252749184,
+          "exact": 11
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.7794117647058824,
+          "macro": 0.7794117647058824,
+          "objective": 0.7794117647058824,
+          "exact": 5
+        }
+      },
+      "fresh": 0.7874918611406718,
+      "objective": 0.7602647825785749,
+      "rawBytes": 45938,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "dd6b20b24c9b9c8942cb980d75944ac03ca7fc80ea0ab8f525771f85eb1c5546",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "eb81068862a8e5ebba5582931c45bdadb67579eed35c0b253ce526f7f715508b",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "f4321e609f9010039bd805027b5ef16fe8a5bc5dff884d385f8713bcd1bcaf80"
+      }
+    },
+    {
+      "id": "clean-b18-ep2-float",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8487215909090909,
+          "macro": 0.8414613042024277,
+          "objective": 0.8450914475557594,
+          "exact": 74
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8712871287128713,
+          "macro": 0.8748050525834415,
+          "objective": 0.8730460906481564,
+          "exact": 22
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9422718808193669,
+          "macro": 0.9582486830594643,
+          "objective": 0.9502602819394156,
+          "exact": 27
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9473684210526315,
+          "macro": 0.9445247443586314,
+          "objective": 0.9459465827056315,
+          "exact": 17
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9154929577464789,
+          "macro": 0.9154929577464789,
+          "objective": 0.9154929577464789,
+          "exact": 8
+        }
+      },
+      "fresh": 0.9211864782599206,
+      "objective": 0.88313896290784,
+      "rawBytes": 1078040
+    },
+    {
+      "id": "clean-b18-ep2-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.7311154598825832,
+          "macro": 0.7256552832262309,
+          "objective": 0.7283853715544071,
+          "exact": 39
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.6632548618219037,
+          "macro": 0.6548286149982127,
+          "objective": 0.6590417384100582,
+          "exact": 6
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.7652859960552268,
+          "macro": 0.7571500978607455,
+          "objective": 0.7612180469579861,
+          "exact": 8
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.8411214953271028,
+          "macro": 0.8318681012996261,
+          "objective": 0.8364947983133644,
+          "exact": 11
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.7703703703703704,
+          "macro": 0.7703703703703704,
+          "objective": 0.7703703703703704,
+          "exact": 4
+        }
+      },
+      "fresh": 0.7567812385129449,
+      "objective": 0.742583305033676,
+      "rawBytes": 95087
+    },
+    {
+      "id": "clean-b18-ep4-float",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8524473026080743,
+          "macro": 0.8457266210508477,
+          "objective": 0.849086961829461,
+          "exact": 73
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8701180744777475,
+          "macro": 0.8758561868016077,
+          "objective": 0.8729871306396776,
+          "exact": 24
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9422718808193669,
+          "macro": 0.9582486830594643,
+          "objective": 0.9502602819394156,
+          "exact": 27
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9384164222873901,
+          "macro": 0.9354960165884536,
+          "objective": 0.9369562194379218,
+          "exact": 16
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9154929577464789,
+          "macro": 0.9154929577464789,
+          "objective": 0.9154929577464789,
+          "exact": 8
+        }
+      },
+      "fresh": 0.9189241474408735,
+      "objective": 0.8840055546351673,
+      "rawBytes": 1078040
+    },
+    {
+      "id": "clean-b18-ep4-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.7286882055274426,
+          "macro": 0.7233399918099299,
+          "objective": 0.7260140986686863,
+          "exact": 36
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.681586978636826,
+          "macro": 0.6726187115185787,
+          "objective": 0.6771028450777024,
+          "exact": 6
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.80078125,
+          "macro": 0.7994495073688379,
+          "objective": 0.800115378684419,
+          "exact": 11
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.852760736196319,
+          "macro": 0.8427301103368177,
+          "objective": 0.8477454232665683,
+          "exact": 11
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.7941176470588235,
+          "macro": 0.7941176470588235,
+          "objective": 0.7941176470588235,
+          "exact": 5
+        }
+      },
+      "fresh": 0.7797703235218783,
+      "objective": 0.7528922110952823,
+      "rawBytes": 95087
+    },
+    {
+      "id": "clean-b18-ep8-float",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8565264293419633,
+          "macro": 0.8492199991953053,
+          "objective": 0.8528732142686344,
+          "exact": 77
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8633879781420765,
+          "macro": 0.8669433180170047,
+          "objective": 0.8651656480795407,
+          "exact": 23
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9422718808193669,
+          "macro": 0.9582486830594643,
+          "objective": 0.9502602819394156,
+          "exact": 27
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9384164222873901,
+          "macro": 0.9354960165884536,
+          "objective": 0.9369562194379218,
+          "exact": 16
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9154929577464789,
+          "macro": 0.9154929577464789,
+          "objective": 0.9154929577464789,
+          "exact": 8
+        }
+      },
+      "fresh": 0.9169687768008393,
+      "objective": 0.8849209955347368,
+      "rawBytes": 1078041,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "a69cc4048468ec07749535de06bb2cc1b64777dc7a6c85b80a8e47c5e22bda0f",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "2933c92943e2b5e6ff00a4800bf233bae49cfcfa50e2ceccf9590dae2e1dc8b3",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "acd5238f30911f5af3c6210bb1582c9fade8a90d0cbd3e59aacb8bf60cd81c30"
+      }
+    },
+    {
+      "id": "clean-b18-ep8-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.7487495190457868,
+          "macro": 0.7438229431488865,
+          "objective": 0.7462862310973366,
+          "exact": 40
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.7001003009027081,
+          "macro": 0.6934448556271436,
+          "objective": 0.6967725782649259,
+          "exact": 9
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.8093385214007782,
+          "macro": 0.7992377992377993,
+          "objective": 0.8042881603192887,
+          "exact": 11
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.852760736196319,
+          "macro": 0.8427301103368177,
+          "objective": 0.8477454232665683,
+          "exact": 11
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.7941176470588235,
+          "macro": 0.7941176470588235,
+          "objective": 0.7941176470588235,
+          "exact": 5
+        }
+      },
+      "fresh": 0.7857309522274015,
+      "objective": 0.7660085916623691,
+      "rawBytes": 95090,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "33680a33b3d7922bd1c13fa6cc122df546a091e35df500ce8909edc5ad30c0f8",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "38d6be6340b5a836a8c581c0a6702980086d3441e47b5e18454cc8c04d314230",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "9a35c1446964572a29c0890e30a2ece94bed9b9eba421bf66473f9c7b8a314cb"
+      }
+    },
+    {
+      "id": "clean-b20-ep2-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.7698744769874477,
+          "macro": 0.7668629655437,
+          "objective": 0.7683687212655739,
+          "exact": 50
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.7281746031746031,
+          "macro": 0.7263195876433969,
+          "objective": 0.727247095409,
+          "exact": 12
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.8362235067437379,
+          "macro": 0.7418120749082782,
+          "objective": 0.7890177908260081,
+          "exact": 14
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.8807339449541285,
+          "macro": 0.8775921233238306,
+          "objective": 0.8791630341389796,
+          "exact": 12
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.8175182481751825,
+          "macro": 0.8175182481751825,
+          "objective": 0.8175182481751825,
+          "exact": 4
+        }
+      },
+      "fresh": 0.8032365421372925,
+      "objective": 0.7858026317014332,
+      "rawBytes": 291695
+    },
+    {
+      "id": "clean-b20-ep4-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.7719832508564903,
+          "macro": 0.7655462102155863,
+          "objective": 0.7687647305360383,
+          "exact": 52
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.7392156862745098,
+          "macro": 0.7390707232621482,
+          "objective": 0.7391432047683291,
+          "exact": 12
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.8604206500956023,
+          "macro": 0.8247599567078074,
+          "objective": 0.8425903034017048,
+          "exact": 16
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.8711656441717791,
+          "macro": 0.8664418885820465,
+          "objective": 0.8688037663769128,
+          "exact": 12
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.8633093525179856,
+          "macro": 0.8633093525179856,
+          "objective": 0.8633093525179856,
+          "exact": 6
+        }
+      },
+      "fresh": 0.8284616567662331,
+      "objective": 0.7986131936511357,
+      "rawBytes": 291695
+    },
+    {
+      "id": "clean-b20-ep8-packed",
+      "threshold": -0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.7895731016244806,
+          "macro": 0.7834703845098165,
+          "objective": 0.7865217430671485,
+          "exact": 59
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.7400194741966893,
+          "macro": 0.7391001248306347,
+          "objective": 0.739559799513662,
+          "exact": 9
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.8901515151515151,
+          "macro": 0.9002768137872295,
+          "objective": 0.8952141644693723,
+          "exact": 20
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.8821752265861027,
+          "macro": 0.8822738506473446,
+          "objective": 0.8822245386167237,
+          "exact": 12
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.8714285714285714,
+          "macro": 0.8714285714285714,
+          "objective": 0.8714285714285714,
+          "exact": 6
+        }
+      },
+      "fresh": 0.8471067685070823,
+      "objective": 0.8168142557871154,
+      "rawBytes": 291698,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "3aa8532cdcb9976d2c455022f4a5aead5890696a93f8d2f1798ac70f356cbdba",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "ab9be43e1bcbc90e914d7b462758da9fc8fba8269efbd10e7a134e93d61586be"
+      }
+    },
+    {
+      "id": "mixed-b16-ep2-float",
+      "threshold": 0.3,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8390684741049704,
+          "macro": 0.8425756511433162,
+          "objective": 0.8408220626241434,
+          "exact": 75
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.836036036036036,
+          "macro": 0.8469727774684198,
+          "objective": 0.8415044067522279,
+          "exact": 20
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.955719557195572,
+          "macro": 0.9642341427752142,
+          "objective": 0.9599768499853931,
+          "exact": 29
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9470588235294117,
+          "macro": 0.9443136254283007,
+          "objective": 0.9456862244788562,
+          "exact": 17
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9379310344827586,
+          "macro": 0.9379310344827586,
+          "objective": 0.9379310344827586,
+          "exact": 9
+        }
+      },
+      "fresh": 0.921274628924809,
+      "objective": 0.8810483457744762,
+      "rawBytes": 291608
+    },
+    {
+      "id": "mixed-b16-ep2-packed",
+      "threshold": 0.3,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8093550673281361,
+          "macro": 0.8093401073478385,
+          "objective": 0.8093475873379873,
+          "exact": 64
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.7867647058823529,
+          "macro": 0.7910740297763997,
+          "objective": 0.7889193678293763,
+          "exact": 13
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.896421845574388,
+          "macro": 0.8590034965034965,
+          "objective": 0.8777126710389422,
+          "exact": 22
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9281437125748503,
+          "macro": 0.9539424280350438,
+          "objective": 0.941043070304947,
+          "exact": 18
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.8951048951048951,
+          "macro": 0.8951048951048951,
+          "objective": 0.8951048951048951,
+          "exact": 7
+        }
+      },
+      "fresh": 0.8756950010695401,
+      "objective": 0.8425212942037636,
+      "rawBytes": 45935,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "dd6b20b24c9b9c8942cb980d75944ac03ca7fc80ea0ab8f525771f85eb1c5546",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "a56b9e96c1a5fa51b27b696096a9293f3c9ac59a17dd26ffc94c94bc55b6745a",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "3d985fa0846297f8bcc7db84994f54b5d3561461a3bdb106858870864491d578"
+      }
+    },
+    {
+      "id": "mixed-b16-ep4-float",
+      "threshold": 0,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8354080221300139,
+          "macro": 0.8399574460836845,
+          "objective": 0.8376827341068491,
+          "exact": 72
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8479427549194991,
+          "macro": 0.854629750101194,
+          "objective": 0.8512862525103466,
+          "exact": 22
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9558823529411765,
+          "macro": 0.9709196655761541,
+          "objective": 0.9634010092586653,
+          "exact": 29
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9470588235294117,
+          "macro": 0.9443136254283007,
+          "objective": 0.9456862244788562,
+          "exact": 17
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9379310344827586,
+          "macro": 0.9379310344827586,
+          "objective": 0.9379310344827586,
+          "exact": 9
+        }
+      },
+      "fresh": 0.9245761301826567,
+      "objective": 0.8811294321447529,
+      "rawBytes": 291606,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "e5a147e23a14ab80f408a8d98163115f40a84e7bf140d4d632a9cda2dd571430",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "3ad11af0e174e644be2839bb3aacd503bf200f13b4c52a7f9ef97a1ebcb29b0f",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "e7ef0097d318079bc23319a1582f22a3e204bb69d97d637c851c52093fd02186"
+      }
+    },
+    {
+      "id": "mixed-b16-ep4-packed",
+      "threshold": 0,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.7934744880249913,
+          "macro": 0.8012228813774713,
+          "objective": 0.7973486847012313,
+          "exact": 61
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.806131650135257,
+          "macro": 0.8067934378160664,
+          "objective": 0.8064625439756616,
+          "exact": 17
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9029850746268657,
+          "macro": 0.8626970699551345,
+          "objective": 0.8828410722910001,
+          "exact": 21
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.893491124260355,
+          "macro": 0.9091354723707665,
+          "objective": 0.9013132983155607,
+          "exact": 13
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.8951048951048951,
+          "macro": 0.8951048951048951,
+          "objective": 0.8951048951048951,
+          "exact": 7
+        }
+      },
+      "fresh": 0.8714304524217793,
+      "objective": 0.8343895685615053,
+      "rawBytes": 45934
+    },
+    {
+      "id": "mixed-b16-ep8-float",
+      "threshold": -0.3,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8192109777015437,
+          "macro": 0.8253481696785177,
+          "objective": 0.8222795736900307,
+          "exact": 68
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8568888888888889,
+          "macro": 0.8596270924491889,
+          "objective": 0.8582579906690389,
+          "exact": 22
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9558823529411765,
+          "macro": 0.9742210321324246,
+          "objective": 0.9650516925368006,
+          "exact": 29
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9442815249266863,
+          "macro": 0.9416405433646813,
+          "objective": 0.9429610341456838,
+          "exact": 17
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9379310344827586,
+          "macro": 0.9379310344827586,
+          "objective": 0.9379310344827586,
+          "exact": 9
+        }
+      },
+      "fresh": 0.9260504379585706,
+      "objective": 0.8741650058243007,
+      "rawBytes": 291608
+    },
+    {
+      "id": "mixed-b16-ep8-packed",
+      "threshold": 0.3,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.7888220728687655,
+          "macro": 0.7942253564609081,
+          "objective": 0.7915237146648368,
+          "exact": 55
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.7793167128347184,
+          "macro": 0.7831097584363375,
+          "objective": 0.7812132356355279,
+          "exact": 14
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.8733459357277883,
+          "macro": 0.8356108463371289,
+          "objective": 0.8544783910324586,
+          "exact": 17
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9112426035502958,
+          "macro": 0.9231175800943242,
+          "objective": 0.9171800918223101,
+          "exact": 15
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9154929577464789,
+          "macro": 0.9154929577464789,
+          "objective": 0.9154929577464789,
+          "exact": 7
+        }
+      },
+      "fresh": 0.8670911690591938,
+      "objective": 0.8293074418620153,
+      "rawBytes": 45934
+    },
+    {
+      "id": "mixed-b18-ep2-float",
+      "threshold": 0,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8475043029259897,
+          "macro": 0.8538891971737437,
+          "objective": 0.8506967500498667,
+          "exact": 79
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.872207327971403,
+          "macro": 0.8797688559101847,
+          "objective": 0.8759880919407939,
+          "exact": 25
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9537892791127541,
+          "macro": 0.9666865403800405,
+          "objective": 0.9602379097463973,
+          "exact": 29
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9557522123893806,
+          "macro": 0.9529319564816523,
+          "objective": 0.9543420844355164,
+          "exact": 18
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9793103448275862,
+          "macro": 0.9793103448275862,
+          "objective": 0.9793103448275862,
+          "exact": 10
+        }
+      },
+      "fresh": 0.9424696077375734,
+      "objective": 0.89658317889372,
+      "rawBytes": 1078038,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "a69cc4048468ec07749535de06bb2cc1b64777dc7a6c85b80a8e47c5e22bda0f",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "5c3cf58a1a2beddceb83d101be182699526863fac2f901635c51d0b0eb7663cb",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "febc3cc79aaa823ea34731a291ebfe13ccf852130709a482c2cb565ea73dd39f"
+      }
+    },
+    {
+      "id": "mixed-b18-ep2-packed",
+      "threshold": -0.3,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8292349726775956,
+          "macro": 0.8377882712471267,
+          "objective": 0.8335116219623612,
+          "exact": 74
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8525754884547069,
+          "macro": 0.8574376837025542,
+          "objective": 0.8550065860786306,
+          "exact": 24
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9426987060998152,
+          "macro": 0.9586125640527625,
+          "objective": 0.9506556350762889,
+          "exact": 27
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.935672514619883,
+          "macro": 0.9308968096859035,
+          "objective": 0.9332846621528932,
+          "exact": 16
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9387755102040817,
+          "macro": 0.9387755102040817,
+          "objective": 0.9387755102040817,
+          "exact": 9
+        }
+      },
+      "fresh": 0.9194305983779737,
+      "objective": 0.8764711101701674,
+      "rawBytes": 95086
+    },
+    {
+      "id": "mixed-b18-ep4-float",
+      "threshold": 0.6,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8500524292205522,
+          "macro": 0.856705953229088,
+          "objective": 0.8533791912248201,
+          "exact": 84
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8812330009066183,
+          "macro": 0.8862400838371313,
+          "objective": 0.8837365423718748,
+          "exact": 26
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.930841121495327,
+          "macro": 0.8912998370186407,
+          "objective": 0.9110704792569839,
+          "exact": 25
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9557522123893806,
+          "macro": 0.9529319564816523,
+          "objective": 0.9543420844355164,
+          "exact": 18
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9793103448275862,
+          "macro": 0.9793103448275862,
+          "objective": 0.9793103448275862,
+          "exact": 10
+        }
+      },
+      "fresh": 0.9321148627229903,
+      "objective": 0.8927470269739052,
+      "rawBytes": 1078039
+    },
+    {
+      "id": "mixed-b18-ep4-packed",
+      "threshold": 0,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8265835929387332,
+          "macro": 0.8345368258305625,
+          "objective": 0.8305602093846478,
+          "exact": 70
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8640864086408641,
+          "macro": 0.8697366761662266,
+          "objective": 0.8669115424035454,
+          "exact": 24
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9385474860335196,
+          "macro": 0.8875339139374097,
+          "objective": 0.9130406999854646,
+          "exact": 27
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9470588235294117,
+          "macro": 0.9431916967413925,
+          "objective": 0.9451252601354021,
+          "exact": 17
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.958904109589041,
+          "macro": 0.958904109589041,
+          "objective": 0.958904109589041,
+          "exact": 9
+        }
+      },
+      "fresh": 0.9209954030283632,
+      "objective": 0.8757778062065056,
+      "rawBytes": 95086
+    },
+    {
+      "id": "mixed-b18-ep8-float",
+      "threshold": 0.3,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8439986163957108,
+          "macro": 0.8522344448289572,
+          "objective": 0.8481165306123339,
+          "exact": 78
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8812949640287769,
+          "macro": 0.886219405462843,
+          "objective": 0.8837571847458099,
+          "exact": 27
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9385474860335196,
+          "macro": 0.8945923182448202,
+          "objective": 0.9165699021391699,
+          "exact": 26
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9557522123893806,
+          "macro": 0.9529319564816523,
+          "objective": 0.9543420844355164,
+          "exact": 18
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9793103448275862,
+          "macro": 0.9793103448275862,
+          "objective": 0.9793103448275862,
+          "exact": 10
+        }
+      },
+      "fresh": 0.9334948790370206,
+      "objective": 0.8908057048246772,
+      "rawBytes": 1078040
+    },
+    {
+      "id": "mixed-b18-ep8-packed",
+      "threshold": 0.3,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8332170272156315,
+          "macro": 0.8406413794132866,
+          "objective": 0.8369292033144591,
+          "exact": 74
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8563685636856369,
+          "macro": 0.8636239525986552,
+          "objective": 0.8599962581421461,
+          "exact": 22
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9176029962546817,
+          "macro": 0.8750667735042734,
+          "objective": 0.8963348848794775,
+          "exact": 25
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9557522123893806,
+          "macro": 0.9529319564816523,
+          "objective": 0.9543420844355164,
+          "exact": 18
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.958904109589041,
+          "macro": 0.958904109589041,
+          "objective": 0.958904109589041,
+          "exact": 9
+        }
+      },
+      "fresh": 0.9173943342615453,
+      "objective": 0.8771617687880022,
+      "rawBytes": 95088,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "33680a33b3d7922bd1c13fa6cc122df546a091e35df500ce8909edc5ad30c0f8",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "449db8ab5e321f8a5bdccc049463250104cf336d3e793d6c014c6c22c2cb9cba",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "c1a5dc72007bd891ff18734c69366edaf87f6befebef6266526783f22086bebf"
+      }
+    },
+    {
+      "id": "mixed-b20-ep2-packed",
+      "threshold": 0,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8452173913043478,
+          "macro": 0.8544019335553417,
+          "objective": 0.8498096624298448,
+          "exact": 82
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8772563176895307,
+          "macro": 0.8861178957242646,
+          "objective": 0.8816871067068976,
+          "exact": 27
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9291044776119403,
+          "macro": 0.8905475078901057,
+          "objective": 0.909825992751023,
+          "exact": 25
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9380530973451328,
+          "macro": 0.9379012526554832,
+          "objective": 0.937977175000308,
+          "exact": 16
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.958904109589041,
+          "macro": 0.958904109589041,
+          "objective": 0.958904109589041,
+          "exact": 10
+        }
+      },
+      "fresh": 0.9220985960118174,
+      "objective": 0.885954129220831,
+      "rawBytes": 291693
+    },
+    {
+      "id": "mixed-b20-ep4-packed",
+      "threshold": 0.3,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8456422821141057,
+          "macro": 0.8527884143267762,
+          "objective": 0.849215348220441,
+          "exact": 82
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.8832579185520362,
+          "macro": 0.8927737540323447,
+          "objective": 0.8880158362921904,
+          "exact": 26
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9213483146067416,
+          "macro": 0.8716981675473089,
+          "objective": 0.8965232410770252,
+          "exact": 25
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9380530973451328,
+          "macro": 0.9379012526554832,
+          "objective": 0.937977175000308,
+          "exact": 16
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.9793103448275862,
+          "macro": 0.9793103448275862,
+          "objective": 0.9793103448275862,
+          "exact": 10
+        }
+      },
+      "fresh": 0.9254566492992775,
+      "objective": 0.8873359987598592,
+      "rawBytes": 291696,
+      "files": {
+        "abbr-candidates.mjs": "d53b524ef86dec31f022e90d15f2712a91e14a1efb6b28232b9d4f5b02295ee2",
+        "abbr-model.bin": "7acd853b3be7489a7e2fd0da603172f3d5a86c845bee96de6f7fcc1a08293f1b",
+        "base/features.mjs": "a85d47e27b7e362fbdc77fe10ee7e1de32a7df129c7e7a694a73a6216337da09",
+        "base/payank/dist/context.js": "65acf7b076aefb82d6863e3058b70b11fa399a2d63dfb668e21e25c97a3b3ddc",
+        "base/payank/dist/index.js": "b4fce77cb2a475936fb7a9983412edd172028a230081ba4cfd33c35851ae0c46",
+        "base/payank/dist/lexicon.js": "54ef6fbde6e1b126a87372a844e7f5799d5c439e5629ddce92ae1c7777f0e2ae",
+        "base/payank/dist/phonology.js": "88c257a141b41ac008be98c8074d212238f417885ae28fd30ccf434b135a38e4",
+        "base/rules.mjs": "96f600dcfd3f5a82c90d79e929ec5ffec0a596064e12ebec970f7f8a6c7da294",
+        "base/runtime.mjs": "0084022eb4854fd89a7af3545e5c4fefb1d1b401685ee3380a301d8fff5031f2",
+        "base/syllable-features.mjs": "9c01487989b5a38ab61802cf5615cf3237342813f7c003de1d17e1905b9caba6",
+        "learned-abbr.mjs": "ae153836330491a9c348e67857b3a2c25fbbaa1ff10f63e9fe73e065fc34b279",
+        "node-loader.mjs": "3c9b6f4539175f84061f588e1e37b3a6f9f1f1e1e28bb77d1c301fba68765d5f",
+        "result.json": "9dcc7b77ee1e30c3802440a924977850047130094cb08719a885c98afd439dca",
+        "runtime.mjs": "b4812c6e345419bec11e9c2ca9baab5a829c4b774545f2c0a4eafeaf790b736e",
+        "weights.bin": "5cba937bcce2712a04729526b4d98410cfca1f2dfcb5279fd99a60be3f3db2ef"
+      }
+    },
+    {
+      "id": "mixed-b20-ep8-packed",
+      "threshold": 0,
+      "scores": {
+        "old": {
+          "rows": 165,
+          "micro": 0.8407908428720083,
+          "macro": 0.8490687010484965,
+          "objective": 0.8449297719602524,
+          "exact": 78
+        },
+        "T54": {
+          "rows": 55,
+          "micro": 0.889487870619946,
+          "macro": 0.8973973569843041,
+          "objective": 0.8934426138021251,
+          "exact": 27
+        },
+        "T55": {
+          "rows": 36,
+          "micro": 0.9348230912476723,
+          "macro": 0.8917449058776783,
+          "objective": 0.9132839985626753,
+          "exact": 26
+        },
+        "T56": {
+          "rows": 23,
+          "micro": 0.9470588235294117,
+          "macro": 0.9479012526554832,
+          "objective": 0.9474800380924475,
+          "exact": 17
+        },
+        "T57": {
+          "rows": 11,
+          "micro": 0.958904109589041,
+          "macro": 0.958904109589041,
+          "objective": 0.958904109589041,
+          "exact": 10
+        }
+      },
+      "fresh": 0.9282776900115722,
+      "objective": 0.8866037309859123,
+      "rawBytes": 291693
+    }
+  ],
+  "selected": [
+    "clean-b16-ep4-float",
+    "clean-b16-ep8-packed",
+    "clean-b18-ep8-float",
+    "clean-b18-ep8-packed",
+    "clean-b20-ep8-packed",
+    "mixed-b16-ep4-float",
+    "mixed-b16-ep2-packed",
+    "mixed-b18-ep2-float",
+    "mixed-b18-ep8-packed",
+    "mixed-b20-ep4-packed"
+  ],
+  "best": {
+    "clean": "clean-b18-ep8-float",
+    "mixed": "mixed-b18-ep2-float"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "scope": "Clean-room from own two-pass annotations only; existing source text can be reannotated but no weak label or pretrained weight is used. Mask all disputed positions. Mixed control uses same clean rows plus remaining old weak rows, excludes reannotated old row IDs to avoid duplicate/conflicting labels.",
+  "rows": 2329,
+  "by_source": {
+    "payank-t54-own-teacher": 456,
+    "payank-t55-mixed-teacher": 243,
+    "payank-t56-real-teacher": 283,
+    "payank-t58-label-repair": 492,
+    "payank-t59-scaled-repair": 855
+  },
+  "oldReannotatedIds": 1347,
+  "maskedPositions": 1623,
+  "chars": 98862
+}

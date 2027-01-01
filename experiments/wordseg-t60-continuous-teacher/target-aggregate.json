@@ -1,0 +1,21 @@
+{
+  "scope": "All own consensus training labels from T54/55/56 fresh + T58/59 repaired old train. Exact T57 packed raw anchors; corrected original positions adjusted in place, no duplicate old features. Continuous float teacher trained only offline then distilled to unchanged 2-bit base. No external teacher.",
+  "basePositions": 1272941,
+  "freshPositions": 23107,
+  "repairPositions": 4511,
+  "repairModelWrong": 1630,
+  "repairOldLabelWrong": 4126,
+  "freshModelWrong": 548,
+  "variants": [
+    {
+      "strength": 3.0,
+      "repairWeightMass": 10539.462890625,
+      "freshWeightMass": 39182.5625
+    },
+    {
+      "strength": 10.0,
+      "repairWeightMass": 35131.54296875,
+      "freshWeightMass": 130608.546875
+    }
+  ]
+}
