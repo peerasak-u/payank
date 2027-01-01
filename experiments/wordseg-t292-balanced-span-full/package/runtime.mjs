@@ -1,0 +1,1 @@
+import{readFileSync as r}from'node:fs';import{brotliDecompressSync as d}from'node:zlib';const s=d(r(new URL('./runtime.br',import.meta.url))).toString().replaceAll('__PAYANK_ASSET_BASE__',JSON.stringify(import.meta.url));const m=await import('data:text/javascript;base64,'+Buffer.from(s).toString('base64'));export const tokenize=m.tokenize,createModel=m.createModel;

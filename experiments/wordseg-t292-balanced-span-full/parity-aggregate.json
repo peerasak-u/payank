@@ -1,0 +1,21 @@
+{
+  "scope": "Exact raw-token/weight/Float32 parity only, no gold scores",
+  "arms": {
+    "full-s6101-ep4": {
+      "weightCount": 1048576,
+      "rows": 10698,
+      "scoreChecks": 329189,
+      "fullLogits": 504093,
+      "tokenMismatches": 0,
+      "scoreMismatches": 0
+    },
+    "full-s7103-ep4": {
+      "weightCount": 1048576,
+      "rows": 10698,
+      "scoreChecks": 329189,
+      "fullLogits": 504093,
+      "tokenMismatches": 0,
+      "scoreMismatches": 0
+    }
+  }
+}

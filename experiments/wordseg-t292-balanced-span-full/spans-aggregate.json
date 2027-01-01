@@ -1,0 +1,76 @@
+{
+  "rows": 10698,
+  "positions": 324916,
+  "groups": 9445,
+  "replayExact": true,
+  "full": {
+    "bins": [
+      {
+        "eligible": 11758,
+        "invalid": 237,
+        "empty": 257,
+        "positions": 25503,
+        "negative": 5500,
+        "positive": 20003
+      },
+      {
+        "eligible": 50207,
+        "invalid": 2515,
+        "empty": 48,
+        "positions": 145943,
+        "negative": 61957,
+        "positive": 83986
+      },
+      {
+        "eligible": 17556,
+        "invalid": 1517,
+        "empty": 0,
+        "positions": 79072,
+        "negative": 51638,
+        "positive": 27434
+      },
+      {
+        "eligible": 20019,
+        "invalid": 2409,
+        "empty": 0,
+        "positions": 130276,
+        "negative": 102353,
+        "positive": 27923
+      }
+    ],
+    "target": 20019,
+    "selected": [
+      {
+        "bin": 0,
+        "available": 11501,
+        "count": 3337,
+        "positive": 5788,
+        "negative": 1614
+      },
+      {
+        "bin": 1,
+        "available": 50159,
+        "count": 3337,
+        "positive": 5570,
+        "negative": 4144
+      },
+      {
+        "bin": 2,
+        "available": 17556,
+        "count": 3336,
+        "positive": 5144,
+        "negative": 9841
+      },
+      {
+        "bin": 3,
+        "available": 20019,
+        "count": 10009,
+        "positive": 13958,
+        "negative": 51499
+      }
+    ],
+    "positions": 97558,
+    "positive": 30460,
+    "negative": 67098
+  }
+}
