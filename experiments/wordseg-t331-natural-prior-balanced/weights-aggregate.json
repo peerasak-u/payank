@@ -1,0 +1,29 @@
+{
+  "folds": [
+    {
+      "fold": 0,
+      "baseCut": 0.25215721130371094,
+      "appendCut": 0.32697850465774536,
+      "cutWeight": 0.7711736559867859,
+      "joinWeight": 1.1111721992492676,
+      "differencePP": 7.482129096984863
+    },
+    {
+      "fold": 1,
+      "baseCut": 0.2546793222427368,
+      "appendCut": 0.32697850465774536,
+      "cutWeight": 0.7788870334625244,
+      "joinWeight": 1.1074247360229492,
+      "differencePP": 7.229918479919434
+    },
+    {
+      "fold": 2,
+      "baseCut": 0.25252506136894226,
+      "appendCut": 0.32697850465774536,
+      "cutWeight": 0.7722986340522766,
+      "joinWeight": 1.1106256246566772,
+      "differencePP": 7.4453444480896
+    }
+  ],
+  "weightedArmRequired": true
+}

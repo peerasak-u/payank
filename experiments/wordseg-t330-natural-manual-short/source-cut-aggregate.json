@@ -1,0 +1,20 @@
+{
+  "wiki": {
+    "rows": 133,
+    "positions": 7565,
+    "shortCut": 2202,
+    "mask": 1063
+  },
+  "wisesight": {
+    "rows": 157,
+    "positions": 5285,
+    "shortCut": 1912,
+    "mask": 546
+  },
+  "tatoeba": {
+    "rows": 123,
+    "positions": 2414,
+    "shortCut": 877,
+    "mask": 255
+  }
+}

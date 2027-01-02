@@ -1,0 +1,30 @@
+{
+  "rows": 429,
+  "valid": 429,
+  "quarantinedOverlap": 0,
+  "unlocalized": 3,
+  "lowCoverage": 13,
+  "accepted": 413,
+  "eligible": 17241,
+  "kept": 15264,
+  "acceptedEligible": 17128,
+  "masked": 1900,
+  "Spositive": 4991,
+  "Lpositive": 4991,
+  "byApp": {
+    "wiki": {
+      "rows": 133,
+      "positions": 7565
+    },
+    "wisesight": {
+      "rows": 157,
+      "positions": 5285
+    },
+    "tatoeba": {
+      "rows": 123,
+      "positions": 2414
+    }
+  },
+  "sourceRoots": 413,
+  "gate": true
+}

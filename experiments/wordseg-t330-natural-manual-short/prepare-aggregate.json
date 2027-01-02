@@ -1,0 +1,23 @@
+[
+  {
+    "fold": 0,
+    "basePositions": 216135,
+    "newPositions": 15264,
+    "sameSCounts": true,
+    "cutFraction": 0.3269785115303983
+  },
+  {
+    "fold": 1,
+    "basePositions": 215683,
+    "newPositions": 15264,
+    "sameSCounts": true,
+    "cutFraction": 0.3269785115303983
+  },
+  {
+    "fold": 2,
+    "basePositions": 218014,
+    "newPositions": 15264,
+    "sameSCounts": true,
+    "cutFraction": 0.3269785115303983
+  }
+]
