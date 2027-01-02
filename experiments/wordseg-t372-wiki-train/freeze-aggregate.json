@@ -1,0 +1,23 @@
+{
+  "reserve": 540,
+  "manualVeto": 304,
+  "frozen": 236,
+  "sourceExactReadback": 236,
+  "topics": {
+    "art-media": 33,
+    "general": 46,
+    "geography-nature": 39,
+    "history-culture": 41,
+    "science-tech": 48,
+    "society-institution": 29
+  },
+  "batches": [
+    59,
+    59,
+    59,
+    59
+  ],
+  "distinctArticleIds": 236,
+  "noForcedFill": true,
+  "status": "FROZEN private TRAIN-only candidate; pending parent sealed raw overlap veto and independent labels"
+}

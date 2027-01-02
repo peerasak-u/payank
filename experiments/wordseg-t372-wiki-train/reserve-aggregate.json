@@ -1,0 +1,37 @@
+{
+  "articles": {
+    "articles": 53240,
+    "article-sampling": 19130,
+    "eligible": 8092,
+    "article-format-topic": 15261,
+    "no-complete-paragraph": 10757
+  },
+  "sourcePools": {
+    "('art-media', 'long')": 363,
+    "('art-media', 'short')": 249,
+    "('general', 'long')": 909,
+    "('general', 'short')": 416,
+    "('geography-nature', 'long')": 2975,
+    "('geography-nature', 'short')": 1565,
+    "('history-culture', 'long')": 319,
+    "('history-culture', 'short')": 162,
+    "('science-tech', 'long')": 423,
+    "('science-tech', 'short')": 291,
+    "('society-institution', 'long')": 246,
+    "('society-institution', 'short')": 174
+  },
+  "reserve": 540,
+  "knownTrainRefs": 15506,
+  "knownPriorArticleIds": 611,
+  "nearRejected": 14,
+  "topics": {
+    "art-media": 90,
+    "general": 90,
+    "geography-nature": 90,
+    "history-culture": 90,
+    "science-tech": 90,
+    "society-institution": 90
+  },
+  "officialAccess": false,
+  "retiredRawAccess": false
+}
