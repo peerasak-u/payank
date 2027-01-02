@@ -1,0 +1,205 @@
+{
+  "groupExclusionVerified": true,
+  "outerPositionsNeverUsedInFitOrTargets": true,
+  "exactT278Replay": true,
+  "folds": [
+    {
+      "seed": 6101,
+      "outerFold": 0,
+      "positions": 216135,
+      "stable": 213906,
+      "cnnConfident": 191716,
+      "oppositeSparse": 3827,
+      "nearSparseMargin": 1263,
+      "selected": 590,
+      "selectedCut": 372,
+      "selectedJoin": 218,
+      "changed": 590,
+      "meanAbsDelta": 0.00014968599134590477,
+      "meanSelectedAbsDelta": 0.05483454838395119,
+      "exactUnselectedFallback": true,
+      "originalLongWeightsUntouched": true,
+      "sources": [
+        {
+          "fitFold": 1,
+          "scoreFold": 2,
+          "fitPositions": 109233,
+          "scorePositions": 106902,
+          "contextPositions": 105826
+        },
+        {
+          "fitFold": 2,
+          "scoreFold": 1,
+          "fitPositions": 106902,
+          "scorePositions": 109233,
+          "contextPositions": 108080
+        }
+      ]
+    },
+    {
+      "seed": 6101,
+      "outerFold": 1,
+      "positions": 215683,
+      "stable": 213462,
+      "cnnConfident": 191345,
+      "oppositeSparse": 3836,
+      "nearSparseMargin": 1252,
+      "selected": 573,
+      "selectedCut": 339,
+      "selectedJoin": 234,
+      "changed": 573,
+      "meanAbsDelta": 0.00014933750208001584,
+      "meanSelectedAbsDelta": 0.056212153285741806,
+      "exactUnselectedFallback": true,
+      "originalLongWeightsUntouched": true,
+      "sources": [
+        {
+          "fitFold": 0,
+          "scoreFold": 2,
+          "fitPositions": 108781,
+          "scorePositions": 106902,
+          "contextPositions": 105826
+        },
+        {
+          "fitFold": 2,
+          "scoreFold": 0,
+          "fitPositions": 106902,
+          "scorePositions": 108781,
+          "contextPositions": 107636
+        }
+      ]
+    },
+    {
+      "seed": 6101,
+      "outerFold": 2,
+      "positions": 218014,
+      "stable": 215716,
+      "cnnConfident": 192654,
+      "oppositeSparse": 3584,
+      "nearSparseMargin": 1142,
+      "selected": 531,
+      "selectedCut": 224,
+      "selectedJoin": 307,
+      "changed": 531,
+      "meanAbsDelta": 0.00014468947483692318,
+      "meanSelectedAbsDelta": 0.05940552428364754,
+      "exactUnselectedFallback": true,
+      "originalLongWeightsUntouched": true,
+      "sources": [
+        {
+          "fitFold": 0,
+          "scoreFold": 1,
+          "fitPositions": 108781,
+          "scorePositions": 109233,
+          "contextPositions": 108080
+        },
+        {
+          "fitFold": 1,
+          "scoreFold": 0,
+          "fitPositions": 109233,
+          "scorePositions": 108781,
+          "contextPositions": 107636
+        }
+      ]
+    },
+    {
+      "seed": 7103,
+      "outerFold": 0,
+      "positions": 216135,
+      "stable": 213906,
+      "cnnConfident": 193712,
+      "oppositeSparse": 4254,
+      "nearSparseMargin": 1437,
+      "selected": 622,
+      "selectedCut": 215,
+      "selectedJoin": 407,
+      "changed": 622,
+      "meanAbsDelta": 0.00017579286941327155,
+      "meanSelectedAbsDelta": 0.06108520179986954,
+      "exactUnselectedFallback": true,
+      "originalLongWeightsUntouched": true,
+      "sources": [
+        {
+          "fitFold": 1,
+          "scoreFold": 2,
+          "fitPositions": 109233,
+          "scorePositions": 106902,
+          "contextPositions": 105826
+        },
+        {
+          "fitFold": 2,
+          "scoreFold": 1,
+          "fitPositions": 106902,
+          "scorePositions": 109233,
+          "contextPositions": 108080
+        }
+      ]
+    },
+    {
+      "seed": 7103,
+      "outerFold": 1,
+      "positions": 215683,
+      "stable": 213462,
+      "cnnConfident": 194135,
+      "oppositeSparse": 4250,
+      "nearSparseMargin": 1444,
+      "selected": 663,
+      "selectedCut": 310,
+      "selectedJoin": 353,
+      "changed": 663,
+      "meanAbsDelta": 0.0001845044462243095,
+      "meanSelectedAbsDelta": 0.06002182140946388,
+      "exactUnselectedFallback": true,
+      "originalLongWeightsUntouched": true,
+      "sources": [
+        {
+          "fitFold": 0,
+          "scoreFold": 2,
+          "fitPositions": 108781,
+          "scorePositions": 106902,
+          "contextPositions": 105826
+        },
+        {
+          "fitFold": 2,
+          "scoreFold": 0,
+          "fitPositions": 106902,
+          "scorePositions": 108781,
+          "contextPositions": 107636
+        }
+      ]
+    },
+    {
+      "seed": 7103,
+      "outerFold": 2,
+      "positions": 218014,
+      "stable": 215716,
+      "cnnConfident": 194500,
+      "oppositeSparse": 4146,
+      "nearSparseMargin": 1310,
+      "selected": 590,
+      "selectedCut": 218,
+      "selectedJoin": 372,
+      "changed": 590,
+      "meanAbsDelta": 0.00015760981477797031,
+      "meanSelectedAbsDelta": 0.058239229023456573,
+      "exactUnselectedFallback": true,
+      "originalLongWeightsUntouched": true,
+      "sources": [
+        {
+          "fitFold": 0,
+          "scoreFold": 1,
+          "fitPositions": 108781,
+          "scorePositions": 109233,
+          "contextPositions": 108080
+        },
+        {
+          "fitFold": 1,
+          "scoreFold": 0,
+          "fitPositions": 109233,
+          "scorePositions": 108781,
+          "contextPositions": 107636
+        }
+      ]
+    }
+  ]
+}
