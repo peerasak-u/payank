@@ -1,0 +1,16 @@
+# T382 — descriptive residual context-window audit
+
+All 72 final whole-target mistakes from fixed T381 train-only synthetic family crossfit (244 rows); same exact model/route, no tuning, new fit or original held data. 25 true whole misses (23 existing reachable base errors, 2 regressions) and 47 false whole merges (45 remaining existing reachable base errors, 2 new errors); all 72 structurally reachable proposals. Compare full raw sentence against existing feature window ±12 UTF16 units excluding target. Single reviewer, target replaced by placeholder, classify whether useful semantic cue interpretable locally, partly/wholly outside, or full sentence remains ambiguous. Cue types explicit marker plurality/separation/choice words or explicit abbreviation nomenclature vs weaker entity/role context.
+
+| Residual error | Total | Local cue | Outside cue | Full sentence ambiguous |
+|---|---:|---:|---:|---:|
+|Positive miss|25|17|6|2|
+|Negative false whole|47|19|27|1|
+|All|72|36|33|3|
+
+All 27 negative outside cues are explicit marker/separation/multiple-item evidence, while positive outside cues are weaker entity/context. Existing base-error residuals: positive23 (local16/outside5/ambig2), negative45 (local19/outside25/ambig1); both new negative regressions have key outside cues. Positive regression2 (local1/outside1). This is plausible systematic window limitation **for negative contexts in these synthetic pairs**, 27/47 (57.45%) vs6/25 (24%) positive. Still 36/72 local evidence was available and missed, so longer context cannot solve everything. No causal inference or accuracy estimate; single reviewer, author-template correlation, no matched success audit, no direct test of context extension. No named cues/examples exported.
+
+## Single future hypothesis (no fit)
+Fresh independently authored train-only pair cohort varying explicit semantic cue distance and clause order; preserve same-shape positive/negative paired family, include cases where distant cue is irrelevant, true initial and marker syntax, clear local cue controls, and full-context ambiguity quarantine. Do not reuse or imitate inspected examples. Freeze short-context control vs one wider variant on same data/group folds: keep T371 exact 12-unit features and add only fixed far band 13–36 UTF16 outside target on each side, hashed 2–3grams tagged side + coarse fixed distance bucket, same 1024 coefficient budget/regularizer, same T381 reachability family selection and fixed confidence ±ln9. No literal candidate identities, no feature/distance sweep. Group by author template/paired family and source root; new cohort prospective held separate. Compare exact markers/scoped Word, >=70% reachable false-whole reduction, zero new FP and no pointwise whole regression; strict broad and package/runtime gates only after safety pass. Treat this as a prospective test of context coverage, not a correction to T381. Do not fit on audit labels or rescore T381 by tuning. More context could increase hash collisions or distract; matched control needed.
+
+Reproduce select.mjs + private manual classifications + aggregate.py. Safe code/aggregate only, private raw contexts/IDs/labels/route decisions never publish. No T367/T364/T362 or official/retired datasets.

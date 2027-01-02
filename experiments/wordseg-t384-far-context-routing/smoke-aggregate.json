@@ -1,0 +1,9 @@
+{
+  fixedDesign: true,
+  originalBins: 80,
+  widerBins: 160,
+  localExactInclusion: true,
+  innerIdentityInvariance: true,
+  noFarParity: true,
+  noFit: true
+}

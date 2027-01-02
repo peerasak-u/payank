@@ -1,0 +1,129 @@
+{
+  "totals": {
+    "positive|base-correct": {
+      "all": 92,
+      "reachable": 92,
+      "finalError": 2
+    },
+    "negative|base-error": {
+      "all": 73,
+      "reachable": 73,
+      "finalError": 45
+    },
+    "positive|base-error": {
+      "all": 30,
+      "reachable": 30,
+      "finalError": 23
+    },
+    "negative|base-correct": {
+      "all": 49,
+      "reachable": 49,
+      "finalError": 2
+    }
+  },
+  "errors": 72,
+  "contextAudit": {
+    "all": {
+      "count": 72,
+      "outside": 33,
+      "outside_context": 6,
+      "local": 36,
+      "local_explicit": 23,
+      "local_context": 13,
+      "ambiguous": 3,
+      "ambiguous_context": 3,
+      "outside_explicit": 27
+    },
+    "positive": {
+      "count": 25,
+      "outside": 6,
+      "outside_context": 6,
+      "local": 17,
+      "local_explicit": 4,
+      "local_context": 13,
+      "ambiguous": 2,
+      "ambiguous_context": 2
+    },
+    "positive|base-correct": {
+      "count": 2,
+      "outside": 1,
+      "outside_context": 1,
+      "local": 1,
+      "local_explicit": 1
+    },
+    "positive|T370": {
+      "count": 7,
+      "outside": 4,
+      "outside_context": 4,
+      "local": 3,
+      "local_explicit": 3
+    },
+    "positive|base-error": {
+      "count": 23,
+      "outside": 5,
+      "outside_context": 5,
+      "local": 16,
+      "local_explicit": 3,
+      "local_context": 13,
+      "ambiguous": 2,
+      "ambiguous_context": 2
+    },
+    "positive|T374": {
+      "count": 18,
+      "local": 14,
+      "local_context": 13,
+      "outside": 2,
+      "outside_context": 2,
+      "ambiguous": 2,
+      "ambiguous_context": 2,
+      "local_explicit": 1
+    },
+    "negative": {
+      "count": 47,
+      "outside": 27,
+      "outside_explicit": 27,
+      "local": 19,
+      "local_explicit": 19,
+      "ambiguous": 1,
+      "ambiguous_context": 1
+    },
+    "negative|base-error": {
+      "count": 45,
+      "outside": 25,
+      "outside_explicit": 25,
+      "local": 19,
+      "local_explicit": 19,
+      "ambiguous": 1,
+      "ambiguous_context": 1
+    },
+    "negative|T370": {
+      "count": 21,
+      "outside": 8,
+      "outside_explicit": 8,
+      "local": 13,
+      "local_explicit": 13
+    },
+    "negative|base-correct": {
+      "count": 2,
+      "outside": 2,
+      "outside_explicit": 2
+    },
+    "negative|T374": {
+      "count": 26,
+      "outside": 19,
+      "outside_explicit": 19,
+      "local": 6,
+      "local_explicit": 6,
+      "ambiguous": 1,
+      "ambiguous_context": 1
+    }
+  },
+  "meaning": {
+    "local": "cue reasonably interpretable inside existing 12 UTF16 each side",
+    "outside": "key disambiguating cue partly or wholly outside local context; full sentence supplies evidence",
+    "ambiguous": "even full sentence does not clearly determine target semantics for this reviewer",
+    "explicit": "marker count/separation or explicit abbreviation language",
+    "context": "weaker title/organization/role cue or contextual interpretation"
+  },
+  "caveat": "Manual one-reviewer attribution on all residual errors from training-only synthetic crossfit; not causal, no successful control sample, repeated author patterns; outside cue does not prove wider context improves, no test tuning."
+}
