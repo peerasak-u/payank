@@ -1,0 +1,144 @@
+{
+  "matched": true,
+  "tablesPerArm": 4,
+  "tableBits": 18,
+  "codeBits": 2,
+  "paddedCheckpointBytes": 262148,
+  "runs": [
+    {
+      "source": 0,
+      "independent": [
+        {
+          "epoch": 1,
+          "runs": 5546,
+          "known": 86579,
+          "featureOccurrences": 5448058,
+          "weightUpdates": 20291028,
+          "codeChanges": 48045,
+          "meanNLLPerRunKnown": 0.172197
+        },
+        {
+          "epoch": 2,
+          "runs": 5546,
+          "known": 86579,
+          "featureOccurrences": 5448058,
+          "weightUpdates": 20291028,
+          "codeChanges": 32676,
+          "meanNLLPerRunKnown": 0.0652669
+        }
+      ],
+      "joint": [
+        {
+          "epoch": 1,
+          "runs": 5546,
+          "known": 86579,
+          "featureOccurrences": 5448058,
+          "weightUpdates": 20291028,
+          "codeChanges": 37876,
+          "meanNLLPerRunKnown": 0.140749
+        },
+        {
+          "epoch": 2,
+          "runs": 5546,
+          "known": 86579,
+          "featureOccurrences": 5448058,
+          "weightUpdates": 20291028,
+          "codeChanges": 23804,
+          "meanNLLPerRunKnown": 0.0468997
+        }
+      ],
+      "sameInitialWeights": true,
+      "differentFinalWeights": true
+    },
+    {
+      "source": 1,
+      "independent": [
+        {
+          "epoch": 1,
+          "runs": 5730,
+          "known": 88059,
+          "featureOccurrences": 5547874,
+          "weightUpdates": 20652416,
+          "codeChanges": 46634,
+          "meanNLLPerRunKnown": 0.157958
+        },
+        {
+          "epoch": 2,
+          "runs": 5730,
+          "known": 88059,
+          "featureOccurrences": 5547874,
+          "weightUpdates": 20652416,
+          "codeChanges": 31625,
+          "meanNLLPerRunKnown": 0.0577509
+        }
+      ],
+      "joint": [
+        {
+          "epoch": 1,
+          "runs": 5730,
+          "known": 88059,
+          "featureOccurrences": 5547874,
+          "weightUpdates": 20652416,
+          "codeChanges": 37139,
+          "meanNLLPerRunKnown": 0.132022
+        },
+        {
+          "epoch": 2,
+          "runs": 5730,
+          "known": 88059,
+          "featureOccurrences": 5547874,
+          "weightUpdates": 20652416,
+          "codeChanges": 23960,
+          "meanNLLPerRunKnown": 0.0411215
+        }
+      ],
+      "sameInitialWeights": true,
+      "differentFinalWeights": true
+    },
+    {
+      "source": 2,
+      "independent": [
+        {
+          "epoch": 1,
+          "runs": 5520,
+          "known": 85182,
+          "featureOccurrences": 5367282,
+          "weightUpdates": 19986944,
+          "codeChanges": 46845,
+          "meanNLLPerRunKnown": 0.169156
+        },
+        {
+          "epoch": 2,
+          "runs": 5520,
+          "known": 85182,
+          "featureOccurrences": 5367282,
+          "weightUpdates": 19986944,
+          "codeChanges": 32358,
+          "meanNLLPerRunKnown": 0.0629167
+        }
+      ],
+      "joint": [
+        {
+          "epoch": 1,
+          "runs": 5520,
+          "known": 85182,
+          "featureOccurrences": 5367282,
+          "weightUpdates": 19986944,
+          "codeChanges": 36185,
+          "meanNLLPerRunKnown": 0.137356
+        },
+        {
+          "epoch": 2,
+          "runs": 5520,
+          "known": 85182,
+          "featureOccurrences": 5367282,
+          "weightUpdates": 19986944,
+          "codeChanges": 24516,
+          "meanNLLPerRunKnown": 0.0462237
+        }
+      ],
+      "sameInitialWeights": true,
+      "differentFinalWeights": true
+    }
+  ]
+}

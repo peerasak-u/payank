@@ -1,0 +1,308 @@
+{
+  "matrixExact": true,
+  "nativeLegalPositionsChecked": 329189,
+  "full": {
+    "rows": 10698,
+    "originalKnown": 324916,
+    "known": 321329,
+    "legal": 329189,
+    "units": 348269,
+    "fullyKnown": [
+      147810,
+      87377,
+      87375,
+      16794
+    ],
+    "internalTags": [
+      147810,
+      68326,
+      68505,
+      11875
+    ],
+    "tagRoots": [
+      9340,
+      9245,
+      9251,
+      5594
+    ],
+    "partial": 8854,
+    "unknown": 59,
+    "blockedGold": 0,
+    "fixedEdgeConflict": 2102,
+    "unsafeLegal": 3374,
+    "removedKnown": 3587,
+    "roots": 9445,
+    "retention": 0.9889602235654754
+  },
+  "folds": [
+    {
+      "rows": 3578,
+      "originalKnown": 108781,
+      "known": 107559,
+      "legal": 110106,
+      "units": 116397,
+      "fullyKnown": [
+        49191,
+        29405,
+        29420,
+        5591
+      ],
+      "internalTags": [
+        49191,
+        23144,
+        23198,
+        3916
+      ],
+      "tagRoots": [
+        3113,
+        3089,
+        3093,
+        1856
+      ],
+      "partial": 2776,
+      "unknown": 14,
+      "blockedGold": 0,
+      "fixedEdgeConflict": 742,
+      "unsafeLegal": 1145,
+      "removedKnown": 1222,
+      "roots": 3150,
+      "retention": 0.9887664206065397
+    },
+    {
+      "rows": 3595,
+      "originalKnown": 109233,
+      "known": 108022,
+      "legal": 110719,
+      "units": 117205,
+      "fullyKnown": [
+        50153,
+        29208,
+        29204,
+        5581
+      ],
+      "internalTags": [
+        50153,
+        22736,
+        22795,
+        3898
+      ],
+      "tagRoots": [
+        3149,
+        3099,
+        3099,
+        1881
+      ],
+      "partial": 3030,
+      "unknown": 29,
+      "blockedGold": 0,
+      "fixedEdgeConflict": 736,
+      "unsafeLegal": 1153,
+      "removedKnown": 1211,
+      "roots": 3179,
+      "retention": 0.9889136066939478
+    },
+    {
+      "rows": 3525,
+      "originalKnown": 106902,
+      "known": 105748,
+      "legal": 108364,
+      "units": 114667,
+      "fullyKnown": [
+        48466,
+        28764,
+        28751,
+        5622
+      ],
+      "internalTags": [
+        48466,
+        22446,
+        22512,
+        4061
+      ],
+      "tagRoots": [
+        3078,
+        3057,
+        3059,
+        1857
+      ],
+      "partial": 3048,
+      "unknown": 16,
+      "blockedGold": 0,
+      "fixedEdgeConflict": 624,
+      "unsafeLegal": 1076,
+      "removedKnown": 1154,
+      "roots": 3116,
+      "retention": 0.9892050663224261
+    }
+  ],
+  "sourceFit": [
+    {
+      "rows": 2882,
+      "originalKnown": 87578,
+      "known": 86579,
+      "legal": 88643,
+      "units": 93732,
+      "fullyKnown": [
+        39676,
+        23625,
+        23648,
+        4525
+      ],
+      "internalTags": [
+        39676,
+        18558,
+        18629,
+        3167
+      ],
+      "tagRoots": [
+        2507,
+        2485,
+        2487,
+        1488
+      ],
+      "partial": 2250,
+      "unknown": 8,
+      "blockedGold": 0,
+      "fixedEdgeConflict": 628,
+      "unsafeLegal": 931,
+      "removedKnown": 999,
+      "roots": 2537,
+      "retention": 0.98859302564571
+    },
+    {
+      "rows": 2923,
+      "originalKnown": 89046,
+      "known": 88059,
+      "legal": 90258,
+      "units": 95503,
+      "fullyKnown": [
+        40882,
+        23786,
+        23780,
+        4561
+      ],
+      "internalTags": [
+        40882,
+        18537,
+        18582,
+        3205
+      ],
+      "tagRoots": [
+        2549,
+        2514,
+        2514,
+        1530
+      ],
+      "partial": 2468,
+      "unknown": 26,
+      "blockedGold": 0,
+      "fixedEdgeConflict": 576,
+      "unsafeLegal": 939,
+      "removedKnown": 987,
+      "roots": 2574,
+      "retention": 0.9889158412505896
+    },
+    {
+      "rows": 2828,
+      "originalKnown": 86118,
+      "known": 85182,
+      "legal": 87280,
+      "units": 92334,
+      "fullyKnown": [
+        39002,
+        23185,
+        23185,
+        4515
+      ],
+      "internalTags": [
+        39002,
+        18116,
+        18172,
+        3272
+      ],
+      "tagRoots": [
+        2463,
+        2453,
+        2455,
+        1491
+      ],
+      "partial": 2436,
+      "unknown": 11,
+      "blockedGold": 0,
+      "fixedEdgeConflict": 506,
+      "unsafeLegal": 869,
+      "removedKnown": 936,
+      "roots": 2497,
+      "retention": 0.9891311920852783
+    }
+  ],
+  "certPools": [
+    {
+      "outer": 0,
+      "source": 1,
+      "strictRows": 1066,
+      "strictRoots": 961,
+      "longRawOOV": 685,
+      "pass": true
+    },
+    {
+      "outer": 0,
+      "source": 2,
+      "strictRows": 1066,
+      "strictRoots": 961,
+      "longRawOOV": 703,
+      "pass": true
+    },
+    {
+      "outer": 1,
+      "source": 0,
+      "strictRows": 1098,
+      "strictRoots": 981,
+      "longRawOOV": 713,
+      "pass": true
+    },
+    {
+      "outer": 1,
+      "source": 2,
+      "strictRows": 1098,
+      "strictRoots": 981,
+      "longRawOOV": 706,
+      "pass": true
+    },
+    {
+      "outer": 2,
+      "source": 0,
+      "strictRows": 1084,
+      "strictRoots": 966,
+      "longRawOOV": 696,
+      "pass": true
+    },
+    {
+      "outer": 2,
+      "source": 1,
+      "strictRows": 1084,
+      "strictRoots": 966,
+      "longRawOOV": 685,
+      "pass": true
+    }
+  ],
+  "certificateDistinctStrictRows": 1624,
+  "runCounts": [
+    5546,
+    5730,
+    5520
+  ],
+  "trainObserved": [
+    86579,
+    88059,
+    85182
+  ],
+  "checks": {
+    "overall": true,
+    "foldRetention": true,
+    "internalSupport": true,
+    "certSupport": true
+  },
+  "pass": true,
+  "scope": "Aggregate counts only; no source names, identifiers or group-level data."
+}
