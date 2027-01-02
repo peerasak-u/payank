@@ -1,0 +1,45 @@
+{
+  "scope": "Research JS CPU end-to-end int8 stored weights dequantized once, sparse baseline/shape/context direct tokenizer. 100 deterministic own-training strict rows; no user-device or fully integrated package claim.",
+  "audit": {
+    "compared": 4802,
+    "maxAbsLogitError": 0.00000762939453125,
+    "finiteMismatches": 0,
+    "tokenMismatch": 0,
+    "rows": 200
+  },
+  "speed": [
+    {
+      "seed": 6101,
+      "rows": 100,
+      "reps": 9,
+      "medianMs": [
+        12.631144999999833,
+        15.18955300000016,
+        121.41079500000001
+      ],
+      "pairedShapeRatio": 1.2494202035582194,
+      "pairedContextRatio": 9.995317843315187
+    },
+    {
+      "seed": 7103,
+      "rows": 100,
+      "reps": 9,
+      "medianMs": [
+        11.451004000000012,
+        15.495972000000165,
+        117.12877800000024
+      ],
+      "pairedShapeRatio": 1.3417334403073886,
+      "pairedContextRatio": 10.177176584596362
+    }
+  ],
+  "moduleSizes": {
+    "cnn32.mjs": 780,
+    "lattice.mjs": 2025
+  },
+  "coeffBytes": 156,
+  "estimatedComponentRange": [
+    85267,
+    85581
+  ]
+}

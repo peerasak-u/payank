@@ -1,0 +1,132 @@
+{
+  "seeds": [
+    6101,
+    7103
+  ],
+  "stats": [
+    [
+      [
+        {
+          "arm": "shape",
+          "arcs": 28459,
+          "runs": 4521,
+          "changedRuns": 60,
+          "changedRows": 60,
+          "addedCuts": 24,
+          "removedCuts": 38
+        },
+        {
+          "arm": "context",
+          "arcs": 28459,
+          "runs": 4521,
+          "changedRuns": 103,
+          "changedRows": 101,
+          "addedCuts": 40,
+          "removedCuts": 64
+        }
+      ],
+      [
+        {
+          "arm": "shape",
+          "arcs": 27664,
+          "runs": 4510,
+          "changedRuns": 63,
+          "changedRows": 62,
+          "addedCuts": 38,
+          "removedCuts": 26
+        },
+        {
+          "arm": "context",
+          "arcs": 27664,
+          "runs": 4510,
+          "changedRuns": 92,
+          "changedRows": 89,
+          "addedCuts": 54,
+          "removedCuts": 39
+        }
+      ],
+      [
+        {
+          "arm": "shape",
+          "arcs": 26874,
+          "runs": 4384,
+          "changedRuns": 50,
+          "changedRows": 49,
+          "addedCuts": 26,
+          "removedCuts": 24
+        },
+        {
+          "arm": "context",
+          "arcs": 26874,
+          "runs": 4384,
+          "changedRuns": 57,
+          "changedRows": 57,
+          "addedCuts": 22,
+          "removedCuts": 35
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "arm": "shape",
+          "arcs": 28645,
+          "runs": 4521,
+          "changedRuns": 44,
+          "changedRows": 44,
+          "addedCuts": 12,
+          "removedCuts": 34
+        },
+        {
+          "arm": "context",
+          "arcs": 28645,
+          "runs": 4521,
+          "changedRuns": 81,
+          "changedRows": 78,
+          "addedCuts": 38,
+          "removedCuts": 48
+        }
+      ],
+      [
+        {
+          "arm": "shape",
+          "arcs": 27779,
+          "runs": 4510,
+          "changedRuns": 48,
+          "changedRows": 48,
+          "addedCuts": 12,
+          "removedCuts": 37
+        },
+        {
+          "arm": "context",
+          "arcs": 27779,
+          "runs": 4510,
+          "changedRuns": 75,
+          "changedRows": 72,
+          "addedCuts": 19,
+          "removedCuts": 57
+        }
+      ],
+      [
+        {
+          "arm": "shape",
+          "arcs": 26879,
+          "runs": 4384,
+          "changedRuns": 54,
+          "changedRows": 53,
+          "addedCuts": 20,
+          "removedCuts": 37
+        },
+        {
+          "arm": "context",
+          "arcs": 26879,
+          "runs": 4384,
+          "changedRuns": 65,
+          "changedRows": 64,
+          "addedCuts": 28,
+          "removedCuts": 40
+        }
+      ]
+    ]
+  ]
+}
