@@ -1,0 +1,10 @@
+{
+  "designOnly": true,
+  "noFit": true,
+  "evidenceUnits": 18,
+  "featurePool10000CallsMs": 975.946283,
+  "coefficientConfigBytes": 3096,
+  "targetIdentityInvariant": true,
+  "balancedEmptyWeights": true,
+  "sink": 180000
+}
