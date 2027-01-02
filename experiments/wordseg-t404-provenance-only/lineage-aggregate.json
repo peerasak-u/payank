@@ -1,0 +1,136 @@
+{
+  "v13OriginalByteExact": true,
+  "archiveLineage": [
+    {
+      "version": "v2",
+      "rows": 2965,
+      "retainedPrevious": 0,
+      "added": 2965,
+      "dropped": 0,
+      "origin": "T65-quality",
+      "gateSource": null
+    },
+    {
+      "version": "v3",
+      "rows": 3573,
+      "retainedPrevious": 2965,
+      "added": 608,
+      "dropped": 0,
+      "origin": "T67-targeted",
+      "gateSource": "wordseg-t67-targeted-clean/consensus.py"
+    },
+    {
+      "version": "v4",
+      "rows": 4133,
+      "retainedPrevious": 3573,
+      "added": 560,
+      "dropped": 0,
+      "origin": "T71-coverage",
+      "gateSource": "wordseg-t71-coverage-repair/consensus.py"
+    },
+    {
+      "version": "v5",
+      "rows": 5318,
+      "retainedPrevious": 4133,
+      "added": 1185,
+      "dropped": 0,
+      "origin": "T72-broad",
+      "gateSource": "wordseg-t72-broad-reannotation/consensus.py"
+    },
+    {
+      "version": "v6",
+      "rows": 6571,
+      "retainedPrevious": 5312,
+      "added": 1259,
+      "dropped": 6,
+      "origin": "T77-Wiki",
+      "gateSource": "wordseg-t77-wiki-focus/consensus.py"
+    },
+    {
+      "version": "v7",
+      "rows": 6719,
+      "retainedPrevious": 6571,
+      "added": 148,
+      "dropped": 0,
+      "origin": "T84-context",
+      "gateSource": "wordseg-t84-context-diversity/gate.mjs"
+    },
+    {
+      "version": "v8",
+      "rows": 7819,
+      "retainedPrevious": 6719,
+      "added": 1100,
+      "dropped": 0,
+      "origin": "T88-nonwiki",
+      "gateSource": "wordseg-t88-nonwiki-quality/consensus.py"
+    },
+    {
+      "version": "v9",
+      "rows": 8222,
+      "retainedPrevious": 7819,
+      "added": 403,
+      "dropped": 0,
+      "origin": "T92-contrast",
+      "gateSource": "wordseg-t92-contrast-coverage/gate.mjs"
+    },
+    {
+      "version": "v10",
+      "rows": 9270,
+      "retainedPrevious": 8222,
+      "added": 1048,
+      "dropped": 0,
+      "origin": "T98-diverse",
+      "gateSource": "wordseg-t98-diverse-raw/consensus.py"
+    },
+    {
+      "version": "v11",
+      "rows": 9513,
+      "retainedPrevious": 9270,
+      "added": 243,
+      "dropped": 0,
+      "origin": "T99-long-lexical",
+      "gateSource": "wordseg-t99-long-lexical-coverage/gate.mjs"
+    },
+    {
+      "version": "v12",
+      "rows": 9821,
+      "retainedPrevious": 9513,
+      "added": 308,
+      "dropped": 0,
+      "origin": "T109-name-context",
+      "gateSource": "wordseg-t109-name-context/gate.mjs"
+    },
+    {
+      "version": "v13",
+      "rows": 10698,
+      "retainedPrevious": 9821,
+      "added": 877,
+      "dropped": 0,
+      "origin": "T116-active-correction",
+      "gateSource": "wordseg-t116-active-correction/consensus.py"
+    }
+  ],
+  "baseExplicit": 2961,
+  "additionalVerified": 7417,
+  "excluded": {
+    "stale_pipe": 318,
+    "localized_uncertainty": 2
+  },
+  "totalEligibleRows": 10378,
+  "verifiedByOrigin": {
+    "T67-targeted": 498,
+    "T71-coverage": 460,
+    "T72-broad": 1075,
+    "T77-Wiki": 1259,
+    "T84-context": 148,
+    "T88-nonwiki": 1100,
+    "T92-contrast": 403,
+    "T98-diverse": 1048,
+    "T99-long-lexical": 241,
+    "T109-name-context": 308,
+    "T116-active-correction": 877
+  },
+  "reviewerTranscriptCaveat": true,
+  "originalT403Unchanged": true,
+  "noOfficialRetiredAccess": true
+}

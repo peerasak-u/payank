@@ -1,0 +1,8 @@
+{
+  "rows": 10698,
+  "positions": 324916,
+  "exactLegacyFeatureParity": 13321556,
+  "labelsAndFoldParity": true,
+  "rowParity": true,
+  "distinctActivePrehashTuples": 1693554
+}

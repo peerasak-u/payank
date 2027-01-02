@@ -1,0 +1,51 @@
+{
+  "scope": "Own original v13 trusted Thai train positions, no model/held data",
+  "positions": 324916,
+  "roots": 9445,
+  "20bit": {
+    "classes": 255013,
+    "conflictingClasses": 272,
+    "unavoidableOccurrenceDisagreements": 400,
+    "unavoidableOccurrencePP": 0.12310874195176601,
+    "unavoidableRootBalancedMass": 10.480373835631632,
+    "unavoidableRootBalancedPP": 0.11096213695745508
+  },
+  "32bit": {
+    "classes": 255013,
+    "conflictingClasses": 272,
+    "unavoidableOccurrenceDisagreements": 400,
+    "unavoidableOccurrencePP": 0.12310874195176601,
+    "unavoidableRootBalancedMass": 10.480373835631632,
+    "unavoidableRootBalancedPP": 0.11096213695745508
+  },
+  "exactFinalMixerTuple": {
+    "classes": 255013,
+    "conflictingClasses": 272,
+    "unavoidableOccurrenceDisagreements": 400,
+    "unavoidableOccurrencePP": 0.12310874195176601,
+    "unavoidableRootBalancedMass": 10.480373835631632,
+    "unavoidableRootBalancedPP": 0.11096213695745508
+  },
+  "avoidable20to32RootBalancedPP": 0.0,
+  "avoidable32toTupleRootBalancedPP": 0.0,
+  "avoidableTotalRootBalancedPP": 0.0,
+  "avoidableTotalOccurrencePP": 0.0,
+  "positiveConflictLossGroups": 0,
+  "positiveLossGroupsWithDifferentRootAndFineOpposition": 0,
+  "impactedDistinctRoots": 0,
+  "impactedSourceCategoryCountsSorted": [],
+  "crossRootDifferentFineOppositeLabelRowPairs": 0,
+  "singleChangedSlotOppositeLabelRowPairs": 0,
+  "singleChangedSlotImpactedRoots": 0,
+  "singleChangedSlotPairCounts": {},
+  "bucketSharingDescriptive": {
+    "distinctTupleIds": 1693554,
+    "occupied20bitBuckets": 839816,
+    "multiTuple20bitBuckets": 503078,
+    "crossNamespace20bitBuckets": 484949,
+    "distinct32bitMixerIds": 1693300
+  },
+  "gatePass": false,
+  "refinementParity": true,
+  "sourceDiversityGate": false
+}
