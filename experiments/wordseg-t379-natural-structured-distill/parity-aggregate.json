@@ -1,0 +1,150 @@
+{
+  "rows": 10698,
+  "foldTotals": [
+    [
+      [
+        [
+          25062,
+          28479,
+          27600,
+          767,
+          1323
+        ],
+        [
+          24499,
+          27587,
+          26746,
+          784,
+          1308
+        ],
+        [
+          23954,
+          27072,
+          26350,
+          777,
+          1302
+        ]
+      ],
+      [
+        [
+          25139,
+          28511,
+          27600,
+          781,
+          1323
+        ],
+        [
+          24479,
+          27594,
+          26746,
+          780,
+          1308
+        ],
+        [
+          24010,
+          27169,
+          26350,
+          766,
+          1302
+        ]
+      ],
+      [
+        [
+          25128,
+          28525,
+          27600,
+          780,
+          1323
+        ],
+        [
+          24475,
+          27602,
+          26746,
+          772,
+          1308
+        ],
+        [
+          23868,
+          26969,
+          26350,
+          783,
+          1302
+        ]
+      ]
+    ]
+  ],
+  "parity": [
+    [
+      [
+        {
+          "mode": "rounded",
+          "arm": "base",
+          "fold": 0,
+          "scoreChecks": 110106,
+          "tokenChecks": 3578
+        },
+        {
+          "mode": "rounded",
+          "arm": "base",
+          "fold": 1,
+          "scoreChecks": 110719,
+          "tokenChecks": 3595
+        },
+        {
+          "mode": "rounded",
+          "arm": "base",
+          "fold": 2,
+          "scoreChecks": 108364,
+          "tokenChecks": 3525
+        }
+      ],
+      [
+        {
+          "mode": "rounded",
+          "arm": "plain",
+          "fold": 0,
+          "scoreChecks": 110106,
+          "tokenChecks": 3578
+        },
+        {
+          "mode": "rounded",
+          "arm": "plain",
+          "fold": 1,
+          "scoreChecks": 110719,
+          "tokenChecks": 3595
+        },
+        {
+          "mode": "rounded",
+          "arm": "plain",
+          "fold": 2,
+          "scoreChecks": 108364,
+          "tokenChecks": 3525
+        }
+      ],
+      [
+        {
+          "mode": "rounded",
+          "arm": "structured",
+          "fold": 0,
+          "scoreChecks": 110106,
+          "tokenChecks": 3578
+        },
+        {
+          "mode": "rounded",
+          "arm": "structured",
+          "fold": 1,
+          "scoreChecks": 110719,
+          "tokenChecks": 3595
+        },
+        {
+          "mode": "rounded",
+          "arm": "structured",
+          "fold": 2,
+          "scoreChecks": 108364,
+          "tokenChecks": 3525
+        }
+      ]
+    ]
+  ],
+  "allDenseArraysVerified": true
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "fold": 0,
+    "oldPositions": 216135,
+    "naturalPositions": 34639,
+    "oldMatrixExact": true,
+    "T378OldTargetsExact": true,
+    "naturalHardTargetsExact": true,
+    "originalWeightsExact": true
+  },
+  {
+    "fold": 1,
+    "oldPositions": 215683,
+    "naturalPositions": 34639,
+    "oldMatrixExact": true,
+    "T378OldTargetsExact": true,
+    "naturalHardTargetsExact": true,
+    "originalWeightsExact": true
+  },
+  {
+    "fold": 2,
+    "oldPositions": 218014,
+    "naturalPositions": 34639,
+    "oldMatrixExact": true,
+    "T378OldTargetsExact": true,
+    "naturalHardTargetsExact": true,
+    "originalWeightsExact": true
+  }
+]
