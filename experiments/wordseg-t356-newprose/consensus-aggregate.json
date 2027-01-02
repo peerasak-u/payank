@@ -1,0 +1,72 @@
+{
+  "rows": 32,
+  "valid": 32,
+  "quarantinedOverlap": 0,
+  "unlocalized": 0,
+  "lowCoverage": 0,
+  "accepted": 32,
+  "eligible": 1887,
+  "kept": 1807,
+  "acceptedEligible": 1887,
+  "masked": 80,
+  "Spositive": 646,
+  "Lpositive": 646,
+  "byApp": {
+    "guopai-ml-education": {
+      "rows": 32,
+      "positions": 1807
+    }
+  },
+  "byBlock": {
+    "ml-blog-A1.html": {
+      "rows": 1,
+      "positions": 92
+    },
+    "ml-blog06.html": {
+      "rows": 2,
+      "positions": 129
+    },
+    "ml-blog10.html": {
+      "rows": 2,
+      "positions": 142
+    },
+    "ml-blog01.html": {
+      "rows": 5,
+      "positions": 262
+    },
+    "ml-blog09.html": {
+      "rows": 5,
+      "positions": 312
+    },
+    "ml-blog04.html": {
+      "rows": 2,
+      "positions": 152
+    },
+    "ml-blog11.html": {
+      "rows": 3,
+      "positions": 165
+    },
+    "ml-blog02.html": {
+      "rows": 3,
+      "positions": 126
+    },
+    "ml-blog07.html": {
+      "rows": 3,
+      "positions": 139
+    },
+    "ml-blog14.html": {
+      "rows": 2,
+      "positions": 100
+    },
+    "ml-blog08.html": {
+      "rows": 2,
+      "positions": 112
+    },
+    "ml-blog12.html": {
+      "rows": 2,
+      "positions": 76
+    }
+  },
+  "sourceRoots": 12,
+  "gate": true
+}

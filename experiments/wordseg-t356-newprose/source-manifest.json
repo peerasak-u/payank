@@ -1,0 +1,106 @@
+{
+  "sourceFamily": "guopai-ml-education",
+  "author": "Chitpong Kittinaradorn (ชิตพงษ์ กิตตินราดร)",
+  "sourceTitle": "Machine Learning and Full-stack Python; selected Machine Learning theory chapters only",
+  "primaryHomepage": "https://guopai.github.io/",
+  "primaryRepo": "https://github.com/guopai/guopai.github.io",
+  "revision": "ddce3501208b3bd7a63c472132ae5c192da9ecfc",
+  "license": "CC BY 4.0 International",
+  "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+  "licenseProof": "Exact rel=license URL on pinned index and every fetched chapter; primary page text licenses work. Select author prose only; not code, figures, formulas, citations, third-party excerpts. Source author acknowledges learning resources but present text is attributed to author; do not claim certified original authorship beyond source statements.",
+  "files": [
+    {
+      "path": "index.html",
+      "url": "https://raw.githubusercontent.com/guopai/guopai.github.io/ddce3501208b3bd7a63c472132ae5c192da9ecfc/index.html",
+      "gitBlobSHA1": "9de570c030be7407c31d7b641507b9ea2768a3e1",
+      "sha256": "daba42293972be75ce8f18c58b36acbca1fe2a17ee9bedcdff4e36b96ed43e4d",
+      "bytes": 6946
+    },
+    {
+      "path": "ml-blog01.html",
+      "url": "https://raw.githubusercontent.com/guopai/guopai.github.io/ddce3501208b3bd7a63c472132ae5c192da9ecfc/ml-blog01.html",
+      "gitBlobSHA1": "910ccb51f89ff93026b6ceb6de0010ee14c7aa04",
+      "sha256": "785e840041e4eac93b9ec795a22957151c5dd7065c430c1e75364c832950752b",
+      "bytes": 11037
+    },
+    {
+      "path": "ml-blog02.html",
+      "url": "https://raw.githubusercontent.com/guopai/guopai.github.io/ddce3501208b3bd7a63c472132ae5c192da9ecfc/ml-blog02.html",
+      "gitBlobSHA1": "d771dcb553983f4a7b03fb40aa214358484e9def",
+      "sha256": "f083ffc9f3264375204300c38629b90c8bfe84c486bf230fdae45c532febc7a7",
+      "bytes": 23110
+    },
+    {
+      "path": "ml-blog04.html",
+      "url": "https://raw.githubusercontent.com/guopai/guopai.github.io/ddce3501208b3bd7a63c472132ae5c192da9ecfc/ml-blog04.html",
+      "gitBlobSHA1": "df8e2f2ff1e7fc0e8af8ce6a792ffd8ed10d6d4a",
+      "sha256": "f0dc3f5680af09b60db3a74d51dea2b9bee43361fe0eed01a390fcdb93f551ff",
+      "bytes": 39429
+    },
+    {
+      "path": "ml-blog06.html",
+      "url": "https://raw.githubusercontent.com/guopai/guopai.github.io/ddce3501208b3bd7a63c472132ae5c192da9ecfc/ml-blog06.html",
+      "gitBlobSHA1": "5a4242ce84e9e96ee245184a8d3515cabda4a136",
+      "sha256": "de18cb67124f7fab9bae88a5599e5c1dcaa16fe33300b3ae31f280009ffcb507",
+      "bytes": 14755
+    },
+    {
+      "path": "ml-blog07.html",
+      "url": "https://raw.githubusercontent.com/guopai/guopai.github.io/ddce3501208b3bd7a63c472132ae5c192da9ecfc/ml-blog07.html",
+      "gitBlobSHA1": "6a6dded24ae5cbe1dd6f63f232bfddb6d7cb64ba",
+      "sha256": "17a50fd0b871a5d15a7a62736c58cae0871539849b99728dafd999beb5d0dc79",
+      "bytes": 19097
+    },
+    {
+      "path": "ml-blog08.html",
+      "url": "https://raw.githubusercontent.com/guopai/guopai.github.io/ddce3501208b3bd7a63c472132ae5c192da9ecfc/ml-blog08.html",
+      "gitBlobSHA1": "a6f17ca125c20b6faeaa54f0bd486934f414c720",
+      "sha256": "cb7184fff74d75ad5e66e427f200b5aa4e2365794e0cc68768f652bb45ecd036",
+      "bytes": 26901
+    },
+    {
+      "path": "ml-blog09.html",
+      "url": "https://raw.githubusercontent.com/guopai/guopai.github.io/ddce3501208b3bd7a63c472132ae5c192da9ecfc/ml-blog09.html",
+      "gitBlobSHA1": "693f7b1555c7ff00c8edca2678a656c521291b35",
+      "sha256": "45227a2d1aaed37600cd386eb1aa4c7d0ea04119fe4425f1dd39b33e269a2229",
+      "bytes": 17028
+    },
+    {
+      "path": "ml-blog10.html",
+      "url": "https://raw.githubusercontent.com/guopai/guopai.github.io/ddce3501208b3bd7a63c472132ae5c192da9ecfc/ml-blog10.html",
+      "gitBlobSHA1": "214dc5f1158b71531d63d378e97faaf9fb4a16b9",
+      "sha256": "37792f505c4bd1ddac0234e6b1899bc6806173eaec64fb4d212d85d3c5e1e1ed",
+      "bytes": 22101
+    },
+    {
+      "path": "ml-blog11.html",
+      "url": "https://raw.githubusercontent.com/guopai/guopai.github.io/ddce3501208b3bd7a63c472132ae5c192da9ecfc/ml-blog11.html",
+      "gitBlobSHA1": "5297ea9b61ff7fe44ac0a4c3828883c638bcdbac",
+      "sha256": "c8fce43d43a9329ffc04e0b0c31e367f5a9444a847e43334a9a4273502645deb",
+      "bytes": 17664
+    },
+    {
+      "path": "ml-blog12.html",
+      "url": "https://raw.githubusercontent.com/guopai/guopai.github.io/ddce3501208b3bd7a63c472132ae5c192da9ecfc/ml-blog12.html",
+      "gitBlobSHA1": "86a6ce63a13e8d640453c0581b179200c1083705",
+      "sha256": "45458f54126c5b3306471229d2df448ee4f6a8a9f44ba3b5588a5278607cea54",
+      "bytes": 13150
+    },
+    {
+      "path": "ml-blog14.html",
+      "url": "https://raw.githubusercontent.com/guopai/guopai.github.io/ddce3501208b3bd7a63c472132ae5c192da9ecfc/ml-blog14.html",
+      "gitBlobSHA1": "bedbcdddb0b6e121b04c6729857ea45fec483543",
+      "sha256": "b63aa38615f64ab97eb72a78b7d34ea9c7c02bf3bb7d6bbb33a6fa92c1ca9d29",
+      "bytes": 38849
+    },
+    {
+      "path": "ml-blog-A1.html",
+      "url": "https://raw.githubusercontent.com/guopai/guopai.github.io/ddce3501208b3bd7a63c472132ae5c192da9ecfc/ml-blog-A1.html",
+      "gitBlobSHA1": "a6cc596d695cd83696aabee64df097927e8d3d0c",
+      "sha256": "7a078258f223653e63fa6747cb15bfa213256f58dfc95c1baa34235c86ad981c",
+      "bytes": 20622
+    }
+  ],
+  "selection": "12 theory chapters/appendix, exact visible node text; HTML entities parsed per renderer, no rewriting; max5 retained/chapter. Single author/technical ML domain, not broad educational/speech/news. Parent sealed official/retired raw veto required.",
+  "attribution": "Machine Learning guide, Chitpong Kittinaradorn, guopai.github.io, CC BY 4.0; selected short exact excerpts, no translated/reconstructed text."
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "fold": 0,
+    "matched": 186,
+    "exact": 186,
+    "agreement": 1,
+    "pass": true
+  },
+  {
+    "fold": 1,
+    "matched": 203,
+    "exact": 203,
+    "agreement": 1,
+    "pass": true
+  },
+  {
+    "fold": 2,
+    "matched": 201,
+    "exact": 201,
+    "agreement": 1,
+    "pass": true
+  }
+]

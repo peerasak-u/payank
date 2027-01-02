@@ -1,0 +1,14 @@
+# T358 — multigroup initial-shape guard
+
+Historical T23/T25 replaced a literal abbreviation list with 80 shape-input/16-hidden learned candidate merger; T55 introduced non-Thai URL/email/handle structure. Current native runtime enumerates existing contiguous Thai+dot token candidates, ending dot or ฯ, and merges only if neural probability ≥.3. Generic multi-dot recognition is therefore present statistically but not guaranteed; the model can decline obvious initial-shaped text. T358 adds one narrow deterministic override, no lexical identities: at text start or immediately after whitespace, 2–4 groups each comprising 1–2 Thai consonants and dot, followed by whitespace/end. Merge only full preexisting token sequences with exact matching endpoints; no splitting, no swallowing whitespace, no short single-dot overrides, no no-space attached forms. Rule is grounded in generic initial syntax (user's whitespace-before preference). Fixed preregistered, not fit or selected on T357 inspected examples; train-only support pre-gate verified (186/186,203/203,201/201 exact reference tokens, each fold). Reused frozen T342 rounded new, no fitting or threshold tuning.
+
+Grouped strict own-v13 OOF 8,445 rows, 7,513 roots:
+- Word F1 89.74328→90.44101% (+.69773pp), 10,000 paired source-root bootstrap 95% CI[+.61375,+.78488].
+- 7+ Thai raw OOV unchanged 59.19146% (2328/3933 exact).
+- Structural-pattern subset: 295 matches, all 295 corresponded to gold single token; recall 54/295→295/295 (18.305→100%). 241 strict rows changed, all gains within supported shape subset, not evidence of improvement in non-abbreviation word intelligence. 377 total changed.
+- Actual packed integrated runtime +314 bytes each, complete packages60,475–61,084B with bit-identical weights; warm 100 fixed fold0 source examples median13.603→14.096ms, ratio1.036 (5 warm +15 alternating rotations). Shared CPU timing not Mac performance.
+- All 10,698 rows exact packed/plain/wrapper parity, reconstruction, standalone whitespace, legal grapheme cuts. No new cuts added. Predeclared gate PASS.
+
+Important: own grouped development is reused, not an official improvement claim or strong evidence for all real-world abbreviations. The frequent multi-dot forms may repeat across source roots; production text could contain ambiguous punctuation. This is a structural, dictionary-free guard with narrow scope. Before any promotion, freeze and test a new full candidate on separately blinded independent sources with explicit dotted-initial negatives; no benchmark-based tuning. No official, retired or T343 opened.
+
+Reproduce train-support.mjs, package.mjs, score.mjs, aggregate.py. Safe public code and aggregates README.md, prereg.json, shape.mjs, train-support.mjs, package.mjs, score.mjs, aggregate.py, train-support-aggregate.json, package-aggregate.json, speed-aggregate.json, result-aggregate.json. No package weights or group/row-linked private outputs.

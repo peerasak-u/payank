@@ -1,0 +1,26 @@
+{
+  "sourceChaptersFetched": 12,
+  "sourceChaptersSelected": 12,
+  "candidateReserve": 84,
+  "chapterCounts": {
+    "ml-blog01.html": 7,
+    "ml-blog02.html": 7,
+    "ml-blog04.html": 7,
+    "ml-blog06.html": 7,
+    "ml-blog07.html": 7,
+    "ml-blog08.html": 7,
+    "ml-blog09.html": 7,
+    "ml-blog10.html": 7,
+    "ml-blog11.html": 7,
+    "ml-blog12.html": 7,
+    "ml-blog14.html": 7,
+    "ml-blog-A1.html": 7
+  },
+  "knownPriorRawUnique": 15680,
+  "filterCounts": {
+    "inline-external-or-code": 344
+  },
+  "sourceLicenseVerifiedEachFetchedChapter": true,
+  "officialRetiredAccess": false,
+  "status": "raw candidate before manual quality veto"
+}

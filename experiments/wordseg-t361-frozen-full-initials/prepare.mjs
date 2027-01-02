@@ -1,0 +1,12 @@
+import fs from 'node:fs';import crypto from 'node:crypto';import {brotliDecompressSync}from'node:zlib';
+const base='../T345-rounded-full-soup/',rule='../T358-dotted-initial-shape/',old=base+'package/',newRuntime=rule+'packages/f0/runtime.br';
+const same=(a,b)=>fs.readFileSync(a).equals(fs.readFileSync(b)),sha=f=>crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex');
+const freeze=JSON.parse(fs.readFileSync(base+'candidate-freeze-private.json'));for(const [f,h]of Object.entries(freeze.fileHashes))if(sha(base+f)!==h)throw Error('input full model freeze mismatch');
+if(!same(old+'runtime.br','../T342-seed-soup/packages/rounded-new-f0/runtime.br'))throw Error('baseline lineage');
+for(let k=1;k<3;k++)if(!same(newRuntime,rule+'packages/f'+k+'/runtime.br'))throw Error('T358 runtime identity');
+const plain=fs.readFileSync(rule+'plain/f0/runtime.mjs','utf8');if(brotliDecompressSync(fs.readFileSync(newRuntime)).toString()!==plain.replaceAll('import.meta.url','__PAYANK_ASSET_BASE__'))throw Error('T358 compressed source parity');
+fs.cpSync(old,'package',{recursive:true});fs.copyFileSync(newRuntime,'package/runtime.br');
+fs.cpSync('package','plain',{recursive:true});fs.writeFileSync('plain/runtime.mjs',plain);fs.unlinkSync('plain/runtime.br');
+const files=fs.readdirSync('package'),changed=files.filter(f=>!same(old+f,'package/'+f));if(files.length!==6||changed.join(',')!=='runtime.br')throw Error('non-rule file changed');
+const bytes=dir=>fs.readdirSync(dir).reduce((s,f)=>s+fs.statSync(dir+'/'+f).size,0);
+fs.writeFileSync('prepare-aggregate.json',JSON.stringify({inputFreezeVerified:true,baseRuntimeLineageIdentical:true,ruleRuntimeIdentical:true,byteIdenticalFiles:files.length-1,onlyChanged:'runtime.br',baseBytes:bytes(old),newBytes:bytes('package/'),delta:bytes('package/')-bytes(old)},null,2)+'\n');

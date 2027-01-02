@@ -1,0 +1,13 @@
+{
+  "scope": "Frozen own original + accepted train raw surface only, no gold scoring; exact base plus unchanged T358 rule wrapper parity",
+  "weightCount": 1048576,
+  "rows": 11706,
+  "changed": 377,
+  "removedCuts": 1147,
+  "scoreChecks": 367751,
+  "fullLogits": 564522,
+  "tokenMismatches": 0,
+  "scoreMismatches": 0,
+  "newCuts": 0,
+  "graphemeWhitespaceRoundtrip": true
+}

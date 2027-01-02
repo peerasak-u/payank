@@ -1,0 +1,26 @@
+[
+  {
+    "fold": 0,
+    "base": 60161,
+    "new": 60475,
+    "delta": 314,
+    "runtimeBr": 5470,
+    "weightsUnchanged": true
+  },
+  {
+    "fold": 1,
+    "base": 60770,
+    "new": 61084,
+    "delta": 314,
+    "runtimeBr": 5470,
+    "weightsUnchanged": true
+  },
+  {
+    "fold": 2,
+    "base": 60469,
+    "new": 60783,
+    "delta": 314,
+    "runtimeBr": 5470,
+    "weightsUnchanged": true
+  }
+]

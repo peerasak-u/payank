@@ -1,0 +1,29 @@
+{
+  "reserve": 84,
+  "manualVeto": 50,
+  "capVeto": 2,
+  "candidateRows": 32,
+  "distinctChapters": 12,
+  "chapterRows": {
+    "ml-blog-A1.html": 1,
+    "ml-blog01.html": 5,
+    "ml-blog02.html": 3,
+    "ml-blog04.html": 2,
+    "ml-blog06.html": 2,
+    "ml-blog07.html": 3,
+    "ml-blog08.html": 2,
+    "ml-blog09.html": 5,
+    "ml-blog10.html": 2,
+    "ml-blog11.html": 3,
+    "ml-blog12.html": 2,
+    "ml-blog14.html": 2
+  },
+  "batchRows": [
+    16,
+    16
+  ],
+  "exactSourceReadback": 32,
+  "originalSourceNoveltyOnlySurvivingMetadata": true,
+  "officialRetiredAccess": false,
+  "status": "training-only raw frozen, root sealed official and retired overlap veto required before annotation; no replacements"
+}
