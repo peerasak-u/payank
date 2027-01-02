@@ -1,0 +1,5 @@
+{
+ "experiment":"T337 combined independently reviewed S-label patch",
+ "scope":"Union immutable T303 v16 114 proposed corrections and T336 Wiki random length-matched blind 49 dual-reviewed missing S cuts. Exactly two overlapping identical indices expected; reject conflicts, deduplicate to 161. Only SHORT target column in original train outer complements changed. Original row order/features/L/held gold unchanged. Exact T274 b20 hard QAT p06 four epochs, fixed seeds 6101/7103 threshold -.3. Compare T274 unchanged baseline, and descriptively compare fixed existing T303/T336 single-patch outcomes; no new hyperparameter search. Primary broad gate: both seed Word F1 lifts >0, lower paired root bootstrap CI>0, each long raw OOV recall loss no >.1pp. No official or evaluation-only holdout data, no publication or full promotion.",
+ "seeds":[6101,7103],"bootstrapSeed":33701
+}

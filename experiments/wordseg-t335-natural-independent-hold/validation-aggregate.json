@@ -1,0 +1,37 @@
+{
+  "rows": 165,
+  "valid": 165,
+  "retained": 164,
+  "unlocalized": 1,
+  "strict": 77,
+  "bySource": {
+    "wisesight": {
+      "rows": 60,
+      "retained": 59,
+      "strict": 28,
+      "highA": 36,
+      "highB": 40,
+      "uncertainA": 35,
+      "uncertainB": 32
+    },
+    "wiki": {
+      "rows": 50,
+      "retained": 50,
+      "strict": 12,
+      "highA": 19,
+      "highB": 28,
+      "uncertainA": 56,
+      "uncertainB": 47
+    },
+    "tatoeba": {
+      "rows": 55,
+      "retained": 55,
+      "strict": 37,
+      "highA": 45,
+      "highB": 45,
+      "uncertainA": 17,
+      "uncertainB": 17
+    }
+  },
+  "strictGate": true
+}

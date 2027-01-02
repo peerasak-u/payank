@@ -1,0 +1,28 @@
+{
+  "pairedRows": 60,
+  "excluded": 0,
+  "counts": {
+    "oldPositions": 3607,
+    "keep": 3170,
+    "oldCuts": 747,
+    "reviewCuts": 796,
+    "add": 49,
+    "remove": 0,
+    "newPositions": 3208,
+    "newCuts": 932
+  },
+  "oldCutPct": 23.56466876971609,
+  "reviewedOldCutPct": 25.110410094637224,
+  "newCutPct": 29.052369077306732,
+  "reviewOldDeltaPP": 1.5457413249211356,
+  "newVersusReviewedOldPP": 3.941958982669508,
+  "reviewOldDeltaCI95": [
+    1.024381813501851,
+    2.1537425213129064
+  ],
+  "newVersusReviewedOldCI95": [
+    1.1305295276424039,
+    6.914270313514413
+  ],
+  "scope": "Matched length descriptive old-v13 training vs blind reviewed old same gaps and new natural wiki sample; no model or official data."
+}

@@ -1,0 +1,47 @@
+{
+  "v16Count": 114,
+  "wikiCount": 49,
+  "overlapIdentical": 2,
+  "conflicts": 0,
+  "uniqueCorrections": 161,
+  "oldToNewCounts": {
+    "0to1": 157,
+    "1to0": 4
+  },
+  "rowFoldIndexAlignment": true,
+  "outerComplements": [
+    {
+      "fold": 0,
+      "positions": 216135,
+      "modifiedS": 110,
+      "changes": {
+        "0to1": 107,
+        "1to0": 3
+      },
+      "otherColsIdentical": true,
+      "outerExcluded": true
+    },
+    {
+      "fold": 1,
+      "positions": 215683,
+      "modifiedS": 106,
+      "changes": {
+        "0to1": 103,
+        "1to0": 3
+      },
+      "otherColsIdentical": true,
+      "outerExcluded": true
+    },
+    {
+      "fold": 2,
+      "positions": 218014,
+      "modifiedS": 106,
+      "changes": {
+        "0to1": 104,
+        "1to0": 2
+      },
+      "otherColsIdentical": true,
+      "outerExcluded": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "pool": {
+    "wiki": 19657,
+    "tatoeba": 5579,
+    "wisesight": 15158
+  },
+  "knownTrainRawUnique": 13630,
+  "priorT329SourceDocsReserved": 540,
+  "holdOwnerDisjointPrior": true,
+  "trainOwnerDisjointHoldReserve": true,
+  "rejections": {
+    "('eval', 'wiki', 'wiki-not-complete-paragraph')": 69,
+    "('eval', 'wiki', 'wiki-person-roster-or-topic')": 5,
+    "('eval', 'wiki', 'near')": 4,
+    "('eval', 'tatoeba', 'near')": 77,
+    "('eval', 'tatoeba', 'sensitive_or_contact')": 2,
+    "('eval', 'wisesight', 'sensitive_or_contact')": 2,
+    "('train', 'wiki', 'wiki-not-complete-paragraph')": 240,
+    "('train', 'wiki', 'near')": 17,
+    "('train', 'wiki', 'wiki-person-roster-or-topic')": 19,
+    "('train', 'tatoeba', 'near')": 262,
+    "('train', 'tatoeba', 'sensitive_or_contact')": 8,
+    "('train', 'wisesight', 'near')": 1,
+    "('train', 'wisesight', 'sensitive_or_contact')": 11
+  },
+  "counts": {
+    "eval": {
+      "wiki": 100,
+      "tatoeba": 65,
+      "wisesight": 85
+    },
+    "train": {
+      "wiki": 300,
+      "tatoeba": 270,
+      "wisesight": 350
+    }
+  },
+  "noOfficialOrRetiredHeldAccess": true,
+  "status": "reserve raw only, manual quality/privacy pending"
+}

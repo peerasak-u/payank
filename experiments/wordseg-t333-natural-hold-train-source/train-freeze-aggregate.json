@@ -1,0 +1,72 @@
+{
+  "trainingReserve": 920,
+  "trainingManualVeto": 297,
+  "trainingRows": 623,
+  "trainingSourceCounts": {
+    "wisesight": 243,
+    "tatoeba": 229,
+    "wiki": 151
+  },
+  "trainingBatches": [
+    {
+      "wisesight": 30,
+      "tatoeba": 29,
+      "wiki": 19,
+      "rows": 78
+    },
+    {
+      "wiki": 19,
+      "wisesight": 30,
+      "tatoeba": 29,
+      "rows": 78
+    },
+    {
+      "wiki": 19,
+      "wisesight": 30,
+      "tatoeba": 29,
+      "rows": 78
+    },
+    {
+      "tatoeba": 29,
+      "wisesight": 30,
+      "wiki": 19,
+      "rows": 78
+    },
+    {
+      "tatoeba": 29,
+      "wiki": 18,
+      "wisesight": 31,
+      "rows": 78
+    },
+    {
+      "tatoeba": 28,
+      "wiki": 19,
+      "wisesight": 31,
+      "rows": 78
+    },
+    {
+      "tatoeba": 28,
+      "wisesight": 31,
+      "wiki": 19,
+      "rows": 78
+    },
+    {
+      "wiki": 19,
+      "wisesight": 30,
+      "tatoeba": 28,
+      "rows": 77
+    }
+  ],
+  "trainingDistinctWikiDocs": 151,
+  "trainingDistinctTatoebaOwners": 20,
+  "heldReserveDocsEntirelyExcluded": 250,
+  "holdoutTrainSourceDocIntersection": 0,
+  "holdoutTrainTatoebaOwnerIntersection": 0,
+  "exactRawReadbackBothSplits": {
+    "wiki": 201,
+    "tatoeba": 284,
+    "wisesight": 303
+  },
+  "status": "raw-only frozen, root sealed official and retired overlap veto pending; separate eval/training labels; no model/gold",
+  "officialOrRetiredHeldAccess": false
+}

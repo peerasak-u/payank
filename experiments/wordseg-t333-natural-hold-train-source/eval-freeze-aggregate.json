@@ -1,0 +1,34 @@
+{
+  "reserve": 250,
+  "manualVeto": 80,
+  "retainedBySource": {
+    "wisesight": 60,
+    "wiki": 50,
+    "tatoeba": 55
+  },
+  "rows": 165,
+  "batches": [
+    {
+      "wisesight": 20,
+      "wiki": 16,
+      "tatoeba": 19,
+      "rows": 55
+    },
+    {
+      "wiki": 17,
+      "tatoeba": 18,
+      "wisesight": 20,
+      "rows": 55
+    },
+    {
+      "wiki": 17,
+      "tatoeba": 18,
+      "wisesight": 20,
+      "rows": 55
+    }
+  ],
+  "wikiArticles": 50,
+  "tatoebaOwners": 24,
+  "status": "evaluation only, freeze before model; sealed official and retired raw veto still required",
+  "officialOrRetiredAccess": false
+}

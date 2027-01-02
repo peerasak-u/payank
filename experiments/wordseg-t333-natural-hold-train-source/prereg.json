@@ -1,0 +1,8 @@
+{
+ "experiment":"T333 independent natural hold/training source",
+ "source":"Same exact public artifacts verified in T329, new rows/documents only, no additional download.",
+ "holdout":"Evaluation only. 60 per source target, selected before training. Never enter train. All holdout reserve docs and raw strings excluded from train, also Tatoeba owners excluded. Prior T329 source docs and texts excluded. Holdout Tatoeba owner disjoint from T329 reserve owners where feasible.",
+ "training":"600–900 rows target after conservative manual QC, no forced fill. Source balance, one Wiki row per article, Tatoeba authors capped, Wisesight historical T164 ranges/q excluded.",
+ "selection":"No model, gold, benchmark, retired held access. Prior own train references exact/near guard with same NFC/casefold/alnum-mark and char5 rules as T329. Stronger Wiki complete paragraph requirement and privacy/noise exclusion. No backfill after manual QC except predeclared hold reserve sampling to 60/source. Parent separately performs sealed official and retired raw overlap veto; root must also keep eval and train labels and paths separate.",
+ "license":"Same source manifest as T329; no public raw IDs or attribution details in aggregate. Raw/provenance private."
+}

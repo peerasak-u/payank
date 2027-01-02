@@ -1,0 +1,38 @@
+# Separate quarantine-only pre-training integrity gate. Does not expose official labels or text to authors/trainers.
+import pathlib,json,hashlib,unicodedata
+from collections import defaultdict,Counter
+B=pathlib.Path('../official-eval-only');checks=json.loads((B/'checksums.json').read_text())
+def norm(x):return ''.join(c for c in unicodedata.normalize('NFC',x).casefold() if c.isalnum() or unicodedata.category(c).startswith('M'))
+def grams(s):return {s[i:i+5] for i in range(max(0,len(s)-4))}
+def overlap(s,g,t,h):
+ rat=min(len(s),len(t))/max(len(s),len(t)) if t and s else 0;inter=len(g&h);un=len(g|h);mn=min(len(g),len(h))
+ return s==t or (rat>=.6 and (s in t or t in s)) or (un and inter/un>=.8) or (rat>=.6 and mn and inter/mn>=.95)
+refs=[];counts={}
+for n in ['tud','pud','ws160','vistec','bestdd','orchidndd','khm']:
+ p=B/'data'/f'{n}.jsonl';bb=p.read_bytes();assert hashlib.sha256(bb).hexdigest()==checks[p.name]
+ r=[norm(json.loads(l)['text']) for l in bb.decode().split('\n') if l];counts[n]=len(r);refs.extend(r)
+assert sum(counts.values())==40073
+for p in pathlib.Path('../T294-natural-supplement').glob('raw-*.jsonl'):
+ refs.extend(norm(json.loads(l)['text']) for l in p.read_text().split('\n') if l)
+rg=[];lookup=defaultdict(list)
+for j,s in enumerate(refs):
+ g=grams(s);rg.append(g)
+ for x in g:lookup[x].append(j)
+rows=[json.loads(l) for l in pathlib.Path('../T333-natural-hold-train-source/eval-candidate-raw-private.jsonl').read_text().split('\n') if l]
+assert len(rows)==165
+quarantine=[]
+for r in rows:
+ t=norm(r['text']);g=grams(t)
+ # Exact inverted-count prefilter: common 5-grams determine Jaccard/containment.
+ hit=False; common=Counter()
+ for x in g:common.update(lookup[x])
+ for j,inter in common.items():
+  h=rg[j];u=len(g)+len(h)-inter;mn=min(len(g),len(h));rat=min(len(t),len(refs[j]))/max(len(t),len(refs[j]))
+  # Preserve every candidate that could satisfy original exact/near predicate.
+  if (u and inter/u>=.8) or (rat>=.6 and mn and inter/mn>=.95):
+   if overlap(t,g,refs[j],h):hit=True;break
+ if hit:quarantine.append(r['id'])
+pathlib.Path('overlap-quarantine-private.json').write_text(json.dumps(quarantine))
+a={'submitted':len(rows),'quarantined':len(quarantine),'retained':len(rows)-len(quarantine),'officialRawCounts':counts,'scope':'raw-only duplicate quarantine after source freeze; no labels, no model scores, no generation/tuning'}
+pathlib.Path('overlap-aggregate.json').write_text(json.dumps(a,indent=2)+'\n')
+print(a)

@@ -1,0 +1,13 @@
+{
+  "scope": "Exact raw-token/weight/Float32 parity only, no gold scores",
+  "arms": {
+    "b20-6101-ep4": {
+      "weightCount": 1048576,
+      "rows": 11111,
+      "scoreChecks": 346317,
+      "fullLogits": 530821,
+      "tokenMismatches": 0,
+      "scoreMismatches": 0
+    }
+  }
+}
