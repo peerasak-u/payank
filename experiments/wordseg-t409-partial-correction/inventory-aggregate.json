@@ -1,0 +1,46 @@
+{
+  "rows": 320,
+  "batches": [
+    80,
+    80,
+    80,
+    80
+  ],
+  "originalQualified": 27,
+  "originalJoint": 15755,
+  "targets": 531,
+  "controls": 531,
+  "remainingAgreed": 14177,
+  "reviewDisagree": 417,
+  "uncertain": 99,
+  "exactStateMatches": 531,
+  "secondaryExactMatches": {
+    "root": 466,
+    "rawBin": 509,
+    "sBin": 502,
+    "lBin": 498
+  },
+  "secondaryExactMatchPct": {
+    "root": 87.75894538606404,
+    "rawBin": 95.85687382297552,
+    "sBin": 94.53860640301318,
+    "lBin": 93.78531073446328
+  },
+  "targetTransitions": {
+    "00->10": 347,
+    "00->11": 54,
+    "10->11": 69,
+    "10->00": 4,
+    "11->10": 56,
+    "11->00": 1
+  },
+  "originalAgreedStateCounts": {
+    "10": 88,
+    "11": 4252,
+    "00": 10368
+  },
+  "targetRoots": 222,
+  "controlRoots": 225,
+  "newOpaqueIds": true,
+  "privateFreeze": true
+}

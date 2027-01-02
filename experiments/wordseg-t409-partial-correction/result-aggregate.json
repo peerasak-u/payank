@@ -1,0 +1,1112 @@
+{
+  "scope": "T409 frozen data-only C review; T406 unchanged; no fit",
+  "reviewCoverage": 320,
+  "originalCertified": 27,
+  "invalidC": {},
+  "summary": {
+    "targets": {
+      "n": 531,
+      "roots": 222,
+      "counts": {
+        "confirmed": 396,
+        "original": 75,
+        "third": 31,
+        "uncertain": 29,
+        "invalid": 0
+      },
+      "confirmationPct": 74.57627118644068,
+      "rootBalancedPct": 75.8506396006396,
+      "rawRootBootstrapCI": [
+        69.87060998151571,
+        79.13385826771653
+      ],
+      "balancedRootBootstrapCI": [
+        71.21825718923931,
+        80.29246184175761
+      ],
+      "byFold": {
+        "0": {
+          "n": 164,
+          "roots": 77,
+          "counts": {
+            "confirmed": 121,
+            "original": 18,
+            "third": 16,
+            "uncertain": 9,
+            "invalid": 0
+          },
+          "confirmationPct": 73.78048780487805,
+          "rootBalancedPct": 74.87012987012987
+        },
+        "1": {
+          "n": 192,
+          "roots": 70,
+          "counts": {
+            "confirmed": 138,
+            "original": 35,
+            "third": 8,
+            "uncertain": 11,
+            "invalid": 0
+          },
+          "confirmationPct": 71.875,
+          "rootBalancedPct": 76.00386518243661
+        },
+        "2": {
+          "n": 175,
+          "roots": 75,
+          "counts": {
+            "confirmed": 137,
+            "original": 22,
+            "third": 7,
+            "uncertain": 9,
+            "invalid": 0
+          },
+          "confirmationPct": 78.28571428571429,
+          "rootBalancedPct": 76.71428571428571
+        }
+      },
+      "byRawUTF16Bin": {
+        "1-39": {
+          "n": 107,
+          "roots": 78,
+          "counts": {
+            "confirmed": 80,
+            "original": 16,
+            "third": 2,
+            "uncertain": 9,
+            "invalid": 0
+          },
+          "confirmationPct": 74.76635514018692,
+          "rootBalancedPct": 75.42735042735042
+        },
+        "160+": {
+          "n": 169,
+          "roots": 41,
+          "counts": {
+            "confirmed": 111,
+            "original": 32,
+            "third": 15,
+            "uncertain": 11,
+            "invalid": 0
+          },
+          "confirmationPct": 65.68047337278107,
+          "rootBalancedPct": 63.48801604899166
+        },
+        "40-79": {
+          "n": 76,
+          "roots": 47,
+          "counts": {
+            "confirmed": 60,
+            "original": 8,
+            "third": 3,
+            "uncertain": 5,
+            "invalid": 0
+          },
+          "confirmationPct": 78.94736842105263,
+          "rootBalancedPct": 79.07801418439718
+        },
+        "80-159": {
+          "n": 179,
+          "roots": 57,
+          "counts": {
+            "confirmed": 145,
+            "original": 19,
+            "third": 11,
+            "uncertain": 4,
+            "invalid": 0
+          },
+          "confirmationPct": 81.00558659217877,
+          "rootBalancedPct": 83.08479532163742
+        }
+      },
+      "byOriginalSSpanBin": {
+        "1-2": {
+          "n": 1,
+          "roots": 1,
+          "counts": {
+            "confirmed": 0,
+            "original": 1,
+            "third": 0,
+            "uncertain": 0,
+            "invalid": 0
+          },
+          "confirmationPct": 0,
+          "rootBalancedPct": 0
+        },
+        "13+": {
+          "n": 25,
+          "roots": 19,
+          "counts": {
+            "confirmed": 21,
+            "original": 0,
+            "third": 0,
+            "uncertain": 4,
+            "invalid": 0
+          },
+          "confirmationPct": 84,
+          "rootBalancedPct": 86.84210526315789
+        },
+        "3-4": {
+          "n": 19,
+          "roots": 18,
+          "counts": {
+            "confirmed": 12,
+            "original": 6,
+            "third": 0,
+            "uncertain": 1,
+            "invalid": 0
+          },
+          "confirmationPct": 63.1578947368421,
+          "rootBalancedPct": 61.111111111111114
+        },
+        "5-6": {
+          "n": 137,
+          "roots": 105,
+          "counts": {
+            "confirmed": 98,
+            "original": 25,
+            "third": 11,
+            "uncertain": 3,
+            "invalid": 0
+          },
+          "confirmationPct": 71.53284671532846,
+          "rootBalancedPct": 71.87074829931974
+        },
+        "7-12": {
+          "n": 349,
+          "roots": 176,
+          "counts": {
+            "confirmed": 265,
+            "original": 43,
+            "third": 20,
+            "uncertain": 21,
+            "invalid": 0
+          },
+          "confirmationPct": 75.93123209169055,
+          "rootBalancedPct": 76.3271103896104
+        }
+      },
+      "byOriginalLSpanBin": {
+        "1-2": {
+          "n": 1,
+          "roots": 1,
+          "counts": {
+            "confirmed": 0,
+            "original": 1,
+            "third": 0,
+            "uncertain": 0,
+            "invalid": 0
+          },
+          "confirmationPct": 0,
+          "rootBalancedPct": 0
+        },
+        "13+": {
+          "n": 100,
+          "roots": 61,
+          "counts": {
+            "confirmed": 80,
+            "original": 11,
+            "third": 2,
+            "uncertain": 7,
+            "invalid": 0
+          },
+          "confirmationPct": 80,
+          "rootBalancedPct": 79.7814207650273
+        },
+        "3-4": {
+          "n": 12,
+          "roots": 11,
+          "counts": {
+            "confirmed": 7,
+            "original": 5,
+            "third": 0,
+            "uncertain": 0,
+            "invalid": 0
+          },
+          "confirmationPct": 58.333333333333336,
+          "rootBalancedPct": 54.54545454545455
+        },
+        "5-6": {
+          "n": 114,
+          "roots": 90,
+          "counts": {
+            "confirmed": 81,
+            "original": 21,
+            "third": 9,
+            "uncertain": 3,
+            "invalid": 0
+          },
+          "confirmationPct": 71.05263157894737,
+          "rootBalancedPct": 71.2962962962963
+        },
+        "7-12": {
+          "n": 304,
+          "roots": 162,
+          "counts": {
+            "confirmed": 228,
+            "original": 37,
+            "third": 20,
+            "uncertain": 19,
+            "invalid": 0
+          },
+          "confirmationPct": 75,
+          "rootBalancedPct": 75.97883597883597
+        }
+      }
+    },
+    "controls": {
+      "n": 531,
+      "roots": 225,
+      "counts": {
+        "confirmed": 510,
+        "original": 0,
+        "third": 11,
+        "uncertain": 10,
+        "invalid": 0
+      },
+      "confirmationPct": 96.045197740113,
+      "rootBalancedPct": 96.0883597883598,
+      "rawRootBootstrapCI": [
+        94.29097605893186,
+        97.61029411764706
+      ],
+      "balancedRootBootstrapCI": [
+        93.95144520690373,
+        97.9203216374269
+      ],
+      "byFold": {
+        "0": {
+          "n": 172,
+          "roots": 78,
+          "counts": {
+            "confirmed": 165,
+            "original": 0,
+            "third": 5,
+            "uncertain": 2,
+            "invalid": 0
+          },
+          "confirmationPct": 95.93023255813954,
+          "rootBalancedPct": 97.54273504273503
+        },
+        "1": {
+          "n": 190,
+          "roots": 73,
+          "counts": {
+            "confirmed": 182,
+            "original": 0,
+            "third": 3,
+            "uncertain": 5,
+            "invalid": 0
+          },
+          "confirmationPct": 95.78947368421052,
+          "rootBalancedPct": 93.94977168949771
+        },
+        "2": {
+          "n": 169,
+          "roots": 74,
+          "counts": {
+            "confirmed": 163,
+            "original": 0,
+            "third": 3,
+            "uncertain": 3,
+            "invalid": 0
+          },
+          "confirmationPct": 96.44970414201184,
+          "rootBalancedPct": 96.66505791505793
+        }
+      },
+      "byRawUTF16Bin": {
+        "1-39": {
+          "n": 119,
+          "roots": 86,
+          "counts": {
+            "confirmed": 114,
+            "original": 0,
+            "third": 1,
+            "uncertain": 4,
+            "invalid": 0
+          },
+          "confirmationPct": 95.7983193277311,
+          "rootBalancedPct": 95.93023255813954
+        },
+        "160+": {
+          "n": 179,
+          "roots": 42,
+          "counts": {
+            "confirmed": 176,
+            "original": 0,
+            "third": 1,
+            "uncertain": 2,
+            "invalid": 0
+          },
+          "confirmationPct": 98.32402234636872,
+          "rootBalancedPct": 98.63095238095238
+        },
+        "40-79": {
+          "n": 65,
+          "roots": 41,
+          "counts": {
+            "confirmed": 60,
+            "original": 0,
+            "third": 4,
+            "uncertain": 1,
+            "invalid": 0
+          },
+          "confirmationPct": 92.3076923076923,
+          "rootBalancedPct": 93.90243902439025
+        },
+        "80-159": {
+          "n": 168,
+          "roots": 57,
+          "counts": {
+            "confirmed": 160,
+            "original": 0,
+            "third": 5,
+            "uncertain": 3,
+            "invalid": 0
+          },
+          "confirmationPct": 95.23809523809524,
+          "rootBalancedPct": 96.09440267335005
+        }
+      },
+      "byOriginalSSpanBin": {
+        "13+": {
+          "n": 22,
+          "roots": 16,
+          "counts": {
+            "confirmed": 21,
+            "original": 0,
+            "third": 0,
+            "uncertain": 1,
+            "invalid": 0
+          },
+          "confirmationPct": 95.45454545454545,
+          "rootBalancedPct": 96.875
+        },
+        "3-4": {
+          "n": 31,
+          "roots": 26,
+          "counts": {
+            "confirmed": 29,
+            "original": 0,
+            "third": 0,
+            "uncertain": 2,
+            "invalid": 0
+          },
+          "confirmationPct": 93.54838709677419,
+          "rootBalancedPct": 94.23076923076923
+        },
+        "5-6": {
+          "n": 148,
+          "roots": 110,
+          "counts": {
+            "confirmed": 142,
+            "original": 0,
+            "third": 3,
+            "uncertain": 3,
+            "invalid": 0
+          },
+          "confirmationPct": 95.94594594594595,
+          "rootBalancedPct": 95.22727272727273
+        },
+        "7-12": {
+          "n": 330,
+          "roots": 167,
+          "counts": {
+            "confirmed": 318,
+            "original": 0,
+            "third": 8,
+            "uncertain": 4,
+            "invalid": 0
+          },
+          "confirmationPct": 96.36363636363636,
+          "rootBalancedPct": 96.45708582834332
+        }
+      },
+      "byOriginalLSpanBin": {
+        "13+": {
+          "n": 78,
+          "roots": 52,
+          "counts": {
+            "confirmed": 65,
+            "original": 0,
+            "third": 7,
+            "uncertain": 6,
+            "invalid": 0
+          },
+          "confirmationPct": 83.33333333333333,
+          "rootBalancedPct": 83.01282051282053
+        },
+        "3-4": {
+          "n": 15,
+          "roots": 14,
+          "counts": {
+            "confirmed": 15,
+            "original": 0,
+            "third": 0,
+            "uncertain": 0,
+            "invalid": 0
+          },
+          "confirmationPct": 100,
+          "rootBalancedPct": 100
+        },
+        "5-6": {
+          "n": 114,
+          "roots": 89,
+          "counts": {
+            "confirmed": 113,
+            "original": 0,
+            "third": 1,
+            "uncertain": 0,
+            "invalid": 0
+          },
+          "confirmationPct": 99.12280701754386,
+          "rootBalancedPct": 98.87640449438203
+        },
+        "7-12": {
+          "n": 324,
+          "roots": 172,
+          "counts": {
+            "confirmed": 317,
+            "original": 0,
+            "third": 3,
+            "uncertain": 4,
+            "invalid": 0
+          },
+          "confirmationPct": 97.8395061728395,
+          "rootBalancedPct": 97.20376522702104
+        }
+      }
+    },
+    "remaining": {
+      "n": 14177,
+      "roots": 313,
+      "counts": {
+        "confirmed": 14088,
+        "original": 0,
+        "third": 77,
+        "uncertain": 12,
+        "invalid": 0
+      },
+      "confirmationPct": 99.37222261409325,
+      "rootBalancedPct": 99.40183409883369,
+      "rawRootBootstrapCI": [
+        99.2202462380301,
+        99.5126304228446
+      ],
+      "balancedRootBootstrapCI": [
+        99.22127325539454,
+        99.56475149499063
+      ],
+      "byFold": {
+        "0": {
+          "n": 4825,
+          "roots": 103,
+          "counts": {
+            "confirmed": 4797,
+            "original": 0,
+            "third": 26,
+            "uncertain": 2,
+            "invalid": 0
+          },
+          "confirmationPct": 99.41968911917098,
+          "rootBalancedPct": 99.37313772892006
+        },
+        "1": {
+          "n": 4911,
+          "roots": 114,
+          "counts": {
+            "confirmed": 4884,
+            "original": 0,
+            "third": 24,
+            "uncertain": 3,
+            "invalid": 0
+          },
+          "confirmationPct": 99.45021380574221,
+          "rootBalancedPct": 99.51305388755162
+        },
+        "2": {
+          "n": 4441,
+          "roots": 96,
+          "counts": {
+            "confirmed": 4407,
+            "original": 0,
+            "third": 27,
+            "uncertain": 7,
+            "invalid": 0
+          },
+          "confirmationPct": 99.23440666516551,
+          "rootBalancedPct": 99.30054941328417
+        }
+      },
+      "byRawUTF16Bin": {
+        "1-39": {
+          "n": 2532,
+          "roots": 152,
+          "counts": {
+            "confirmed": 2515,
+            "original": 0,
+            "third": 11,
+            "uncertain": 6,
+            "invalid": 0
+          },
+          "confirmationPct": 99.32859399684044,
+          "rootBalancedPct": 99.43566181782425
+        },
+        "160+": {
+          "n": 5408,
+          "roots": 44,
+          "counts": {
+            "confirmed": 5377,
+            "original": 0,
+            "third": 29,
+            "uncertain": 2,
+            "invalid": 0
+          },
+          "confirmationPct": 99.42677514792899,
+          "rootBalancedPct": 99.45378294514549
+        },
+        "40-79": {
+          "n": 1620,
+          "roots": 59,
+          "counts": {
+            "confirmed": 1608,
+            "original": 0,
+            "third": 10,
+            "uncertain": 2,
+            "invalid": 0
+          },
+          "confirmationPct": 99.25925925925925,
+          "rootBalancedPct": 99.2192858171535
+        },
+        "80-159": {
+          "n": 4617,
+          "roots": 60,
+          "counts": {
+            "confirmed": 4588,
+            "original": 0,
+            "third": 27,
+            "uncertain": 2,
+            "invalid": 0
+          },
+          "confirmationPct": 99.37188650638943,
+          "rootBalancedPct": 99.42035446410173
+        }
+      },
+      "byOriginalSSpanBin": {
+        "1-2": {
+          "n": 395,
+          "roots": 141,
+          "counts": {
+            "confirmed": 394,
+            "original": 0,
+            "third": 1,
+            "uncertain": 0,
+            "invalid": 0
+          },
+          "confirmationPct": 99.74683544303798,
+          "rootBalancedPct": 99.88179669030733
+        },
+        "13+": {
+          "n": 359,
+          "roots": 38,
+          "counts": {
+            "confirmed": 352,
+            "original": 0,
+            "third": 4,
+            "uncertain": 3,
+            "invalid": 0
+          },
+          "confirmationPct": 98.05013927576601,
+          "rootBalancedPct": 98.37193143114196
+        },
+        "3-4": {
+          "n": 5408,
+          "roots": 306,
+          "counts": {
+            "confirmed": 5392,
+            "original": 0,
+            "third": 14,
+            "uncertain": 2,
+            "invalid": 0
+          },
+          "confirmationPct": 99.70414201183432,
+          "rootBalancedPct": 99.81843143380367
+        },
+        "5-6": {
+          "n": 3268,
+          "roots": 246,
+          "counts": {
+            "confirmed": 3241,
+            "original": 0,
+            "third": 26,
+            "uncertain": 1,
+            "invalid": 0
+          },
+          "confirmationPct": 99.17380660954713,
+          "rootBalancedPct": 99.14225381840477
+        },
+        "7-12": {
+          "n": 4747,
+          "roots": 253,
+          "counts": {
+            "confirmed": 4709,
+            "original": 0,
+            "third": 32,
+            "uncertain": 6,
+            "invalid": 0
+          },
+          "confirmationPct": 99.19949441752686,
+          "rootBalancedPct": 99.1973708402777
+        }
+      },
+      "byOriginalLSpanBin": {
+        "1-2": {
+          "n": 383,
+          "roots": 136,
+          "counts": {
+            "confirmed": 382,
+            "original": 0,
+            "third": 1,
+            "uncertain": 0,
+            "invalid": 0
+          },
+          "confirmationPct": 99.73890339425587,
+          "rootBalancedPct": 99.87745098039215
+        },
+        "13+": {
+          "n": 1243,
+          "roots": 100,
+          "counts": {
+            "confirmed": 1232,
+            "original": 0,
+            "third": 6,
+            "uncertain": 5,
+            "invalid": 0
+          },
+          "confirmationPct": 99.11504424778761,
+          "rootBalancedPct": 99.16124713493133
+        },
+        "3-4": {
+          "n": 5073,
+          "roots": 299,
+          "counts": {
+            "confirmed": 5058,
+            "original": 0,
+            "third": 14,
+            "uncertain": 1,
+            "invalid": 0
+          },
+          "confirmationPct": 99.7043169722058,
+          "rootBalancedPct": 99.79676001727684
+        },
+        "5-6": {
+          "n": 2816,
+          "roots": 223,
+          "counts": {
+            "confirmed": 2792,
+            "original": 0,
+            "third": 23,
+            "uncertain": 1,
+            "invalid": 0
+          },
+          "confirmationPct": 99.14772727272727,
+          "rootBalancedPct": 99.15778960262499
+        },
+        "7-12": {
+          "n": 4662,
+          "roots": 256,
+          "counts": {
+            "confirmed": 4624,
+            "original": 0,
+            "third": 33,
+            "uncertain": 5,
+            "invalid": 0
+          },
+          "confirmationPct": 99.18489918489918,
+          "rootBalancedPct": 99.22383756071262
+        }
+      }
+    },
+    "agreed": {
+      "n": 14708,
+      "roots": 313,
+      "counts": {
+        "confirmed": 14598,
+        "original": 0,
+        "third": 88,
+        "uncertain": 22,
+        "invalid": 0
+      },
+      "confirmationPct": 99.2521076964917,
+      "rootBalancedPct": 99.2290473686038,
+      "rawRootBootstrapCI": [
+        99.09904028203957,
+        99.39734561213434
+      ],
+      "balancedRootBootstrapCI": [
+        99.02881264315133,
+        99.41110162008536
+      ],
+      "byFold": {
+        "0": {
+          "n": 4997,
+          "roots": 103,
+          "counts": {
+            "confirmed": 4962,
+            "original": 0,
+            "third": 31,
+            "uncertain": 4,
+            "invalid": 0
+          },
+          "confirmationPct": 99.29957974784871,
+          "rootBalancedPct": 99.24405769582857
+        },
+        "1": {
+          "n": 5101,
+          "roots": 114,
+          "counts": {
+            "confirmed": 5066,
+            "original": 0,
+            "third": 27,
+            "uncertain": 8,
+            "invalid": 0
+          },
+          "confirmationPct": 99.3138600274456,
+          "rootBalancedPct": 99.26606615860733
+        },
+        "2": {
+          "n": 4610,
+          "roots": 96,
+          "counts": {
+            "confirmed": 4570,
+            "original": 0,
+            "third": 30,
+            "uncertain": 10,
+            "invalid": 0
+          },
+          "confirmationPct": 99.13232104121475,
+          "rootBalancedPct": 99.16898272522299
+        }
+      },
+      "byRawUTF16Bin": {
+        "1-39": {
+          "n": 2651,
+          "roots": 152,
+          "counts": {
+            "confirmed": 2629,
+            "original": 0,
+            "third": 12,
+            "uncertain": 10,
+            "invalid": 0
+          },
+          "confirmationPct": 99.1701244813278,
+          "rootBalancedPct": 99.24983985754785
+        },
+        "160+": {
+          "n": 5587,
+          "roots": 44,
+          "counts": {
+            "confirmed": 5553,
+            "original": 0,
+            "third": 30,
+            "uncertain": 4,
+            "invalid": 0
+          },
+          "confirmationPct": 99.39144442455701,
+          "rootBalancedPct": 99.41888793116118
+        },
+        "40-79": {
+          "n": 1685,
+          "roots": 59,
+          "counts": {
+            "confirmed": 1668,
+            "original": 0,
+            "third": 14,
+            "uncertain": 3,
+            "invalid": 0
+          },
+          "confirmationPct": 98.99109792284867,
+          "rootBalancedPct": 98.98187066164472
+        },
+        "80-159": {
+          "n": 4785,
+          "roots": 60,
+          "counts": {
+            "confirmed": 4748,
+            "original": 0,
+            "third": 32,
+            "uncertain": 5,
+            "invalid": 0
+          },
+          "confirmationPct": 99.22675026123302,
+          "rootBalancedPct": 99.25220647415621
+        }
+      },
+      "byOriginalSSpanBin": {
+        "1-2": {
+          "n": 395,
+          "roots": 141,
+          "counts": {
+            "confirmed": 394,
+            "original": 0,
+            "third": 1,
+            "uncertain": 0,
+            "invalid": 0
+          },
+          "confirmationPct": 99.74683544303798,
+          "rootBalancedPct": 99.88179669030733
+        },
+        "13+": {
+          "n": 381,
+          "roots": 38,
+          "counts": {
+            "confirmed": 373,
+            "original": 0,
+            "third": 4,
+            "uncertain": 4,
+            "invalid": 0
+          },
+          "confirmationPct": 97.9002624671916,
+          "rootBalancedPct": 98.18275657091448
+        },
+        "3-4": {
+          "n": 5439,
+          "roots": 306,
+          "counts": {
+            "confirmed": 5421,
+            "original": 0,
+            "third": 14,
+            "uncertain": 4,
+            "invalid": 0
+          },
+          "confirmationPct": 99.66905681191396,
+          "rootBalancedPct": 99.79040392498555
+        },
+        "5-6": {
+          "n": 3416,
+          "roots": 246,
+          "counts": {
+            "confirmed": 3383,
+            "original": 0,
+            "third": 29,
+            "uncertain": 4,
+            "invalid": 0
+          },
+          "confirmationPct": 99.03395784543325,
+          "rootBalancedPct": 99.02055324857693
+        },
+        "7-12": {
+          "n": 5077,
+          "roots": 253,
+          "counts": {
+            "confirmed": 5027,
+            "original": 0,
+            "third": 40,
+            "uncertain": 10,
+            "invalid": 0
+          },
+          "confirmationPct": 99.01516643687216,
+          "rootBalancedPct": 99.00233643512037
+        }
+      },
+      "byOriginalLSpanBin": {
+        "1-2": {
+          "n": 383,
+          "roots": 136,
+          "counts": {
+            "confirmed": 382,
+            "original": 0,
+            "third": 1,
+            "uncertain": 0,
+            "invalid": 0
+          },
+          "confirmationPct": 99.73890339425587,
+          "rootBalancedPct": 99.87745098039215
+        },
+        "13+": {
+          "n": 1321,
+          "roots": 100,
+          "counts": {
+            "confirmed": 1297,
+            "original": 0,
+            "third": 13,
+            "uncertain": 11,
+            "invalid": 0
+          },
+          "confirmationPct": 98.18319454958365,
+          "rootBalancedPct": 98.29300454418873
+        },
+        "3-4": {
+          "n": 5088,
+          "roots": 299,
+          "counts": {
+            "confirmed": 5073,
+            "original": 0,
+            "third": 14,
+            "uncertain": 1,
+            "invalid": 0
+          },
+          "confirmationPct": 99.70518867924528,
+          "rootBalancedPct": 99.79711660447049
+        },
+        "5-6": {
+          "n": 2930,
+          "roots": 223,
+          "counts": {
+            "confirmed": 2905,
+            "original": 0,
+            "third": 24,
+            "uncertain": 1,
+            "invalid": 0
+          },
+          "confirmationPct": 99.1467576791809,
+          "rootBalancedPct": 99.1858033670903
+        },
+        "7-12": {
+          "n": 4986,
+          "roots": 257,
+          "counts": {
+            "confirmed": 4941,
+            "original": 0,
+            "third": 36,
+            "uncertain": 9,
+            "invalid": 0
+          },
+          "confirmationPct": 99.09747292418773,
+          "rootBalancedPct": 99.03219462090921
+        }
+      }
+    }
+  },
+  "transitions": {
+    "00->10": {
+      "n": 347,
+      "roots": 175,
+      "counts": {
+        "confirmed": 268,
+        "original": 41,
+        "third": 17,
+        "uncertain": 21,
+        "invalid": 0
+      },
+      "confirmationPct": 77.23342939481267,
+      "rootBalancedPct": 78.2251700680272
+    },
+    "00->11": {
+      "n": 54,
+      "roots": 43,
+      "counts": {
+        "confirmed": 37,
+        "original": 4,
+        "third": 13,
+        "uncertain": 0,
+        "invalid": 0
+      },
+      "confirmationPct": 68.51851851851852,
+      "rootBalancedPct": 68.9922480620155
+    },
+    "10->00": {
+      "n": 4,
+      "roots": 4,
+      "counts": {
+        "confirmed": 2,
+        "original": 0,
+        "third": 0,
+        "uncertain": 2,
+        "invalid": 0
+      },
+      "confirmationPct": 50,
+      "rootBalancedPct": 50
+    },
+    "10->11": {
+      "n": 69,
+      "roots": 46,
+      "counts": {
+        "confirmed": 56,
+        "original": 10,
+        "third": 1,
+        "uncertain": 2,
+        "invalid": 0
+      },
+      "confirmationPct": 81.15942028985508,
+      "rootBalancedPct": 78.26086956521739
+    },
+    "11->00": {
+      "n": 1,
+      "roots": 1,
+      "counts": {
+        "confirmed": 0,
+        "original": 1,
+        "third": 0,
+        "uncertain": 0,
+        "invalid": 0
+      },
+      "confirmationPct": 0,
+      "rootBalancedPct": 0
+    },
+    "11->10": {
+      "n": 56,
+      "roots": 46,
+      "counts": {
+        "confirmed": 33,
+        "original": 19,
+        "third": 0,
+        "uncertain": 4,
+        "invalid": 0
+      },
+      "confirmationPct": 58.92857142857143,
+      "rootBalancedPct": 56.52173913043478
+    }
+  },
+  "pairedRootBalancedDifferenceCI": [
+    -25.338230580121746,
+    -15.363982449348327
+  ],
+  "bootstrap": {
+    "seed": 40901,
+    "reps": 10000,
+    "roots": 313
+  },
+  "mask": {
+    "revisedRows": 293,
+    "nativeNum": 15475,
+    "legalNativeNum": 15282,
+    "baseAmbiguousNative": 980,
+    "ambiguousNonnative": 6,
+    "bufferMarkedNative": 1831,
+    "masked": 2747,
+    "reasonCounts": {
+      "one_gap_buffer": 1831,
+      "review_uncertainty": 157,
+      "review_disagreement": 671,
+      "outside_original_joint": 225,
+      "original_mask": 32
+    },
+    "retainedChanged": 349,
+    "retainedUnchanged": 12379,
+    "changedRoots": 184,
+    "foldChanged": [
+      105,
+      122,
+      122
+    ],
+    "foldChangedRoots": [
+      65,
+      58,
+      61
+    ]
+  },
+  "gates": {
+    "inventory": true,
+    "changed": true,
+    "granularity00to10": true,
+    "controls": true,
+    "remainingOriginal": true,
+    "retainedChanged": true,
+    "foldSupport": true,
+    "retainedUnchanged": true
+  },
+  "gatePass": true,
+  "materialization": "Requires separate root approval and explicit second invocation; no original corpus edits"
+}
