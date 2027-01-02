@@ -1,0 +1,33 @@
+{
+  "scope": "Router candidate+selection overhead only on 100 fixed own-source held Thai runs, seed6101. Margins precomputed, all other tokenizer and CNN work excluded; not end-to-end latency. CNN still must run to know disagreement.",
+  "sample": 100,
+  "utf16Units": 3868,
+  "candidateCount": 148,
+  "selectedCount": 2,
+  "medianRouterMs100Runs": 0.3703764999999066,
+  "p90RouterMs100Runs": 1.0776080000000547,
+  "routerSourceBytes": 1392,
+  "coefficientBytes": 40,
+  "allMs100Runs": [
+    0.10145699999998214,
+    0.10359699999980876,
+    0.10633099999995466,
+    0.12014099999987593,
+    0.12116800000012518,
+    0.2022429999999531,
+    0.20804799999996249,
+    0.2170779999999013,
+    0.3213469999998324,
+    0.3590189999999893,
+    0.38173399999982394,
+    0.47305499999993117,
+    0.531840000000102,
+    0.5523789999999735,
+    0.5897889999998824,
+    0.5902849999999944,
+    0.767620000000079,
+    1.0776080000000547,
+    1.8233789999999317,
+    1.8462509999999384
+  ]
+}

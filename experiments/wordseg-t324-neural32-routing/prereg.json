@@ -1,0 +1,5 @@
+{
+ "experiment":"T324 inner single-fold compact contextual expert",
+ "scope":"T323 width32 expansion64 exact architecture, T308 single-fold calibration crossfit. Train only fold fit and score other two folds, quantize all tensors symmetrically int8 before held inference. Same 8 epochs and seed mapping as T308/T323. No official data or threshold tuning.",
+ "width":32,"expansion":64,"vocab":96,"dilations":[1,2,4,8],"epochs":8,"seedBase":6101,"lr":0.004,"batchRuns":64
+}

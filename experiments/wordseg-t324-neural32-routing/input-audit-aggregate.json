@@ -1,0 +1,17 @@
+[
+  {
+    "fitFold": 0,
+    "inputPositions": 108781,
+    "rowsAndHardSExactSingleFold": true
+  },
+  {
+    "fitFold": 1,
+    "inputPositions": 109233,
+    "rowsAndHardSExactSingleFold": true
+  },
+  {
+    "fitFold": 2,
+    "inputPositions": 106902,
+    "rowsAndHardSExactSingleFold": true
+  }
+]

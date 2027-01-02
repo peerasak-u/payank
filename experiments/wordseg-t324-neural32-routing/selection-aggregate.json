@@ -1,0 +1,54 @@
+{
+  "seeds": [
+    6101,
+    7103
+  ],
+  "routed": [
+    [
+      {
+        "candidates": 3333,
+        "selected": 65,
+        "add": 18,
+        "remove": 47,
+        "rowsWithFlip": 64
+      },
+      {
+        "candidates": 3265,
+        "selected": 82,
+        "add": 62,
+        "remove": 20,
+        "rowsWithFlip": 80
+      },
+      {
+        "candidates": 3448,
+        "selected": 19,
+        "add": 3,
+        "remove": 16,
+        "rowsWithFlip": 19
+      }
+    ],
+    [
+      {
+        "candidates": 3184,
+        "selected": 34,
+        "add": 15,
+        "remove": 19,
+        "rowsWithFlip": 34
+      },
+      {
+        "candidates": 3096,
+        "selected": 45,
+        "add": 1,
+        "remove": 44,
+        "rowsWithFlip": 44
+      },
+      {
+        "candidates": 2996,
+        "selected": 25,
+        "add": 6,
+        "remove": 19,
+        "rowsWithFlip": 25
+      }
+    ]
+  ]
+}

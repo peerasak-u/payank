@@ -1,0 +1,148 @@
+{
+  "rows": 8445,
+  "clusters": 7513,
+  "seeds": [
+    6101,
+    7103
+  ],
+  "arms": [
+    "T274-b18",
+    "selective_CNN32"
+  ],
+  "counts": [
+    [
+      [
+        72645,
+        82419,
+        80696,
+        2274,
+        3933
+      ],
+      [
+        72675,
+        82419,
+        80696,
+        2295,
+        3933
+      ]
+    ],
+    [
+      [
+        72957,
+        82890,
+        80696,
+        2214,
+        3933
+      ],
+      [
+        72962,
+        82830,
+        80696,
+        2230,
+        3933
+      ]
+    ]
+  ],
+  "wordF1": [
+    [
+      0.8907212702694418,
+      0.8910891089108911
+    ],
+    [
+      0.8919711955790838,
+      0.8923596247691499
+    ]
+  ],
+  "longRawOOVRecall": [
+    [
+      0.5781845919145691,
+      0.5835240274599542
+    ],
+    [
+      0.562929061784897,
+      0.5669972031528095
+    ]
+  ],
+  "wordDeltaPP": [
+    [
+      0.03678386414492918
+    ],
+    [
+      0.038842919006609744
+    ]
+  ],
+  "oovDeltaPP": [
+    [
+      0.5339435545385185
+    ],
+    [
+      0.4068141367912559
+    ]
+  ],
+  "meanPairedClusterBootstrap95PP": [
+    [
+      0.01112002065879844,
+      0.23935198747228628
+    ],
+    [
+      0.06337876306336906,
+      0.7079047835503222
+    ]
+  ],
+  "exactB18BaselineWordAndLongOOVCounts": true,
+  "gate": true,
+  "routeSelection": {
+    "seeds": [
+      6101,
+      7103
+    ],
+    "routed": [
+      [
+        {
+          "candidates": 3333,
+          "selected": 65,
+          "add": 18,
+          "remove": 47,
+          "rowsWithFlip": 64
+        },
+        {
+          "candidates": 3265,
+          "selected": 82,
+          "add": 62,
+          "remove": 20,
+          "rowsWithFlip": 80
+        },
+        {
+          "candidates": 3448,
+          "selected": 19,
+          "add": 3,
+          "remove": 16,
+          "rowsWithFlip": 19
+        }
+      ],
+      [
+        {
+          "candidates": 3184,
+          "selected": 34,
+          "add": 15,
+          "remove": 19,
+          "rowsWithFlip": 34
+        },
+        {
+          "candidates": 3096,
+          "selected": 45,
+          "add": 1,
+          "remove": 44,
+          "rowsWithFlip": 44
+        },
+        {
+          "candidates": 2996,
+          "selected": 25,
+          "add": 6,
+          "remove": 19,
+          "rowsWithFlip": 25
+        }
+      ]
+    ]
+  }
+}
