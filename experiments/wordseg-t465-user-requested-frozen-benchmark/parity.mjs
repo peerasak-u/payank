@@ -1,0 +1,7 @@
+import fs from'node:fs';import crypto from'node:crypto';import{performance}from'node:perf_hooks';import{createModel}from'../T342-seed-soup/runtime-rounded/runtime.mjs';import{tokenize}from'./package/runtime.mjs';
+const J=p=>JSON.parse(fs.readFileSync(p)),manifest=J('model-manifest.json'),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+for(const f of manifest.files){const b=fs.readFileSync('package/'+f.path);if(b.length!==f.bytes||sha(b)!==f.sha256)throw Error('manifest');}
+const b=fs.readFileSync('A-s6101-ep16.bin'),levels=new Int8Array(b.buffer,b.byteOffset,8),w=Int8Array.from(b.subarray(8),i=>levels[i]),m=createModel(J('package/result.json'),w),raw=fs.readFileSync('../rebuild/v13-private.jsonl','utf8').trimEnd().split('\n'),texts=J('../T446-capacity-ceiling/rows-private.json').map(r=>JSON.parse(raw[r.i]).text).concat(fs.readFileSync('../T456-short-only-authoring/short-train-private.jsonl','utf8').trimEnd().split('\n').map(s=>JSON.parse(s).text));
+for(const s of texts){const a=m.tokenize(s),p=tokenize(s);if(a.join('')!==s||JSON.stringify(a)!==JSON.stringify(p))throw Error('parity');}
+const sample=texts.slice(0,100),run=()=>{let t=performance.now();for(const s of sample)tokenize(s);return performance.now()-t};for(let i=0;i<5;i++)run();let ms=Array.from({length:15},run).sort((a,b)=>a-b);
+fs.writeFileSync('parity-aggregate.json',JSON.stringify({texts:texts.length,packedNativeTokenParity:true,bytes:manifest.bytes,warm100MedianMs:ms[7]},null,2)+'\n',{flag:'wx'});

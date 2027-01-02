@@ -1,0 +1,48 @@
+{
+  "scope": "reverse transfer original FIT source-family grouped OOF; not independent",
+  "support": [
+    {
+      "held": 0,
+      "heldRows": 631,
+      "heldStrictRows": 506,
+      "heldStrictRoots": 449,
+      "longOOV": 369,
+      "shortWords": 2081,
+      "newTrusted": 15481,
+      "classes": [
+        9528,
+        5953
+      ],
+      "fitPositions": 37018
+    },
+    {
+      "held": 1,
+      "heldRows": 588,
+      "heldStrictRows": 451,
+      "heldStrictRoots": 400,
+      "longOOV": 341,
+      "shortWords": 1976,
+      "newTrusted": 15481,
+      "classes": [
+        9528,
+        5953
+      ],
+      "fitPositions": 36861
+    },
+    {
+      "held": 2,
+      "heldRows": 602,
+      "heldStrictRows": 449,
+      "heldStrictRoots": 406,
+      "longOOV": 386,
+      "shortWords": 1797,
+      "newTrusted": 15481,
+      "classes": [
+        9528,
+        5953
+      ],
+      "fitPositions": 36607
+    }
+  ],
+  "pass": true
+}

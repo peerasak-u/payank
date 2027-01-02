@@ -1,0 +1,116 @@
+{
+  "scope": "fresh synthetic SHORT-only triple independent local agreement; no external cert",
+  "schemaVersion": "T460-short-triple-v1",
+  "rows": 287,
+  "admitted": 266,
+  "roots": 96,
+  "strict": 96,
+  "partial": 170,
+  "quarantined": 21,
+  "reasons": {
+    "coverage": 21
+  },
+  "eligibleNative": 23448,
+  "trusted": 21036,
+  "coverage": 0.8971340839303992,
+  "fullLegalDisagreeCount": 260,
+  "byRegister": {
+    "C-biology": {
+      "rows": 24,
+      "retainedRows": 24,
+      "strict": 12,
+      "partial": 12,
+      "eligibleGaps": 1823,
+      "trusted": 1784
+    },
+    "B-businessformal": {
+      "rows": 23,
+      "retainedRows": 20,
+      "strict": 4,
+      "partial": 16,
+      "eligibleGaps": 2112,
+      "trusted": 1776
+    },
+    "D-translation": {
+      "rows": 24,
+      "retainedRows": 23,
+      "strict": 13,
+      "partial": 10,
+      "eligibleGaps": 1926,
+      "trusted": 1801
+    },
+    "D-computing": {
+      "rows": 24,
+      "retainedRows": 23,
+      "strict": 11,
+      "partial": 12,
+      "eligibleGaps": 1915,
+      "trusted": 1792
+    },
+    "A-art": {
+      "rows": 24,
+      "retainedRows": 22,
+      "strict": 3,
+      "partial": 19,
+      "eligibleGaps": 1960,
+      "trusted": 1721
+    },
+    "A-history": {
+      "rows": 24,
+      "retainedRows": 18,
+      "strict": 4,
+      "partial": 14,
+      "eligibleGaps": 1989,
+      "trusted": 1456
+    },
+    "C-astronomy": {
+      "rows": 24,
+      "retainedRows": 23,
+      "strict": 6,
+      "partial": 17,
+      "eligibleGaps": 1828,
+      "trusted": 1675
+    },
+    "C-materials": {
+      "rows": 24,
+      "retainedRows": 24,
+      "strict": 12,
+      "partial": 12,
+      "eligibleGaps": 1825,
+      "trusted": 1778
+    },
+    "B-adminformal": {
+      "rows": 24,
+      "retainedRows": 23,
+      "strict": 8,
+      "partial": 15,
+      "eligibleGaps": 2092,
+      "trusted": 1951
+    },
+    "B-literature": {
+      "rows": 24,
+      "retainedRows": 21,
+      "strict": 11,
+      "partial": 10,
+      "eligibleGaps": 2068,
+      "trusted": 1769
+    },
+    "D-international": {
+      "rows": 24,
+      "retainedRows": 22,
+      "strict": 5,
+      "partial": 17,
+      "eligibleGaps": 1982,
+      "trusted": 1758
+    },
+    "A-geography": {
+      "rows": 24,
+      "retainedRows": 23,
+      "strict": 7,
+      "partial": 16,
+      "eligibleGaps": 1928,
+      "trusted": 1775
+    }
+  },
+  "pass": false
+}

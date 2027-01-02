@@ -1,0 +1,117 @@
+{
+  "model": "T465 full eligible FIT + accepted T456 U16 seed6101",
+  "modelManifestSha256": "5678b1bb7a100e9856fef014e741c3c377f414e69293bbf9d66741ae7532702e",
+  "modelPackageSource": "private frozen artifact (single requested diagnostic)",
+  "benchmarkRevision": "08fb0d91d870da6ed3acb7bf2a5f676e88697ea0",
+  "scope": "official-seven-set-eval-only",
+  "unit": "fixed short, no tuning",
+  "sets": {
+    "tud": {
+      "rows": 363,
+      "wordF1": 81.20995971204016,
+      "boundaryF1": 91.75442702238864,
+      "wordCounts": [
+        6148,
+        7458,
+        7683
+      ],
+      "boundaryCounts": [
+        5881,
+        6297,
+        6522
+      ]
+    },
+    "pud": {
+      "rows": 1000,
+      "wordF1": 77.50670241286863,
+      "boundaryF1": 90.25176862255513,
+      "wordCounts": [
+        17346,
+        22430,
+        22330
+      ],
+      "boundaryCounts": [
+        17350,
+        19274,
+        19174
+      ]
+    },
+    "ws160": {
+      "rows": 160,
+      "wordF1": 80.83895131086142,
+      "boundaryF1": 89.7049969897652,
+      "wordCounts": [
+        2698,
+        3301,
+        3374
+      ],
+      "boundaryCounts": [
+        2235,
+        2455,
+        2528
+      ]
+    },
+    "vistec": {
+      "rows": 10000,
+      "wordF1": 79.43963178728647,
+      "boundaryF1": 89.60667438118364,
+      "wordCounts": [
+        558604,
+        728913,
+        677448
+      ],
+      "boundaryCounts": [
+        507590,
+        592197,
+        540732
+      ]
+    },
+    "bestdd": {
+      "rows": 13072,
+      "wordF1": 78.6266440138779,
+      "boundaryF1": 89.92003882788327,
+      "wordCounts": [
+        384581,
+        490850,
+        487396
+      ],
+      "boundaryCounts": [
+        370538,
+        413802,
+        410348
+      ]
+    },
+    "orchidndd": {
+      "rows": 1747,
+      "wordF1": 78.82652063367885,
+      "boundaryF1": 88.44699016535178,
+      "wordCounts": [
+        20152,
+        27010,
+        24120
+      ],
+      "boundaryCounts": [
+        16368,
+        19951,
+        17061
+      ]
+    },
+    "khm": {
+      "rows": 13731,
+      "wordF1": 76.55669168136654,
+      "boundaryF1": 89.0401820244418,
+      "wordCounts": [
+        307271,
+        376532,
+        426196
+      ],
+      "boundaryCounts": [
+        276281,
+        285456,
+        335120
+      ]
+    }
+  },
+  "wordF1": 79.00072879314,
+  "boundaryF1": 89.81786829050992
+}
