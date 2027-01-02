@@ -1,0 +1,26 @@
+[
+  {
+    "fold": 0,
+    "oldPositions": 216135,
+    "appendPositions": 34639,
+    "wholeOldPrefixExact": true,
+    "unchangedTargetsAndWeights": true,
+    "oldOnlySpans": 13254
+  },
+  {
+    "fold": 1,
+    "oldPositions": 215683,
+    "appendPositions": 34639,
+    "wholeOldPrefixExact": true,
+    "unchangedTargetsAndWeights": true,
+    "oldOnlySpans": 13292
+  },
+  {
+    "fold": 2,
+    "oldPositions": 218014,
+    "appendPositions": 34639,
+    "wholeOldPrefixExact": true,
+    "unchangedTargetsAndWeights": true,
+    "oldOnlySpans": 13492
+  }
+]

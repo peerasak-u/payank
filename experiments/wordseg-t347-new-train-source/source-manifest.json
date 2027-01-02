@@ -1,0 +1,21 @@
+{
+  "family": "lotusdis",
+  "publisher": "CAI/NECTEC",
+  "revision": "b6c7e81498a92003761ac856348d764c287ee02c",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "primaryREADME": "https://github.com/CAI-NECTEC/LOTUSDIS/blob/b6c7e81498a92003761ac856348d764c287ee02c/README.md",
+  "primaryREADMEGitBlobSHA1": "ffe9e7a0a0c7591a0b8f6200bc962d56ca9d7f14",
+  "paper": "https://arxiv.org/abs/2509.18722",
+  "officialPublicDownload": "https://drive.google.com/file/d/1ut44pgT1tJRd30clNp-IPx6nJiW7co-z/view?usp=sharing",
+  "archiveSHA256": "f32717d5c39d1940a4f65f6c6dc2ee41f5154802073194ce47bb5be4c1b9c10a",
+  "archiveBytes": 4589254,
+  "trainMember": "annotation/train.csv",
+  "trainMemberSHA256": "a36912f67ee92104377e5713a9d193142b9e3ea05bab19335f72be4d2f3f0428",
+  "trainRows": 120245,
+  "canonicalMicRows": 24049,
+  "uniqueTranscriptCountAllTrainBeforeNormalization": 22596,
+  "consent": "Primary corpus documentation states research ethics approval, written informed consent for recording/transcription/data release, PII removed/anonymized; further conservative manual reject. No participant identifiers retained or consulted for selection.",
+  "splitPolicy": "Only annotation/train.csv opened. Archive contains separate dev/test members, never read. No audio accessed. Only sentence+canonical mic+CSV record index retained; source provenance private.",
+  "attribution": "LOTUSDIS: A Thai Far-field Meeting Corpus for Robust Conversational ASR, Pattara Tipaksorn, Sumonmas Thatphithakkul, Vataya Chunwijitra, Kwanchiva Thangthai; CAI-NECTEC. CC BY-SA 4.0. Keep attribution; review share-alike/model output licensing before public weights redistribution."
+}

@@ -1,0 +1,44 @@
+{
+  "reserve": 600,
+  "manualVeto": 266,
+  "candidateRows": 334,
+  "sourceFamily": "lotusdis-spontaneous-meeting",
+  "sourceBlocksCovered": 24,
+  "sourceBlockMinMax": [
+    9,
+    21
+  ],
+  "lengthBands": {
+    "41-79": 148,
+    "14-40": 136,
+    "80-180": 50
+  },
+  "batches": [
+    {
+      "rows": 67,
+      "blockCoverage": 24
+    },
+    {
+      "rows": 67,
+      "blockCoverage": 24
+    },
+    {
+      "rows": 67,
+      "blockCoverage": 24
+    },
+    {
+      "rows": 67,
+      "blockCoverage": 24
+    },
+    {
+      "rows": 66,
+      "blockCoverage": 24
+    }
+  ],
+  "exactSourceReadback": 334,
+  "otherSourceSplitAccess": false,
+  "audioAccess": false,
+  "speakerIDUse": false,
+  "officialRetiredAccess": false,
+  "status": "training-only raw frozen, root sealed official and retired overlap veto required before annotations, no replacements"
+}
