@@ -1,0 +1,22 @@
+import fs from 'node:fs';import {brotliCompressSync,constants} from 'node:zlib';
+import {features,permit} from './features.mjs';import {gatedInitials}from './gate.mjs';
+import {initialSpans}from '../T358-dotted-initial-shape/shape.mjs';
+const W=new Int8Array(1024),off={scale:1,bias:0},on={scale:1,bias:3};
+const s='ขออ่าน ก.ง. ตอนนี้',t=['ขอ','อ่าน',' ','ก','.','ง','.',' ','ตอน','นี้'],span=initialSpans(s)[0];
+if(!span||permit(off,W,s,...span)||!permit(on,W,s,...span))throw Error('threshold smoke');
+const f=features(s,...span);if(f.some((x,i)=>i>0&&x<=f[i-1]))throw Error('feature sorting');
+if(JSON.stringify(gatedInitials(s,t,off,W))!==JSON.stringify(t))throw Error('off parity');
+const p=gatedInitials(s,t,on,W);if(p.join('')!==s||p.length!==t.length-3||p.includes('ก'))throw Error('on parity');
+const alt=s.replace('ก.ง.','ต.ว.');if(JSON.stringify([...f])!==JSON.stringify([...features(alt,...span)]))throw Error('candidate identity leakage');
+const noAlign=['ขอ','อ่าน',' ','ก.ง. ','ตอน','นี้'];if(JSON.stringify(gatedInitials(s,noAlign,on,W))!==JSON.stringify(noAlign))throw Error('must not split');
+const runtime=fs.readFileSync('../T342-seed-soup/runtime-rounded/runtime.mjs','utf8');
+const base=fs.readFileSync('../T358-dotted-initial-shape/shape.mjs','utf8').split('export function protectInitials')[0].replace('export function','function');
+const fe=fs.readFileSync('features.mjs','utf8').replace(/export /g,'');
+const ga=fs.readFileSync('gate.mjs','utf8').replace(/^import .*;$/gm,'').replace(/export /g,'');
+const wrap='\nimport{readFileSync as initRead}from"node:fs";const gateAsset=initRead(new URL("./initial-gate.bin",import.meta.url));if(gateAsset.length!==1032)throw Error("gate byte size");const gateView=new DataView(gateAsset.buffer,gateAsset.byteOffset,gateAsset.byteLength),gateConfig={scale:gateView.getFloat32(1024,true),bias:gateView.getFloat32(1028,true)},gateWeight=new Int8Array(gateAsset.buffer,gateAsset.byteOffset,1024);function Q2(cfg,w){const m=Q(cfg,w);return{boundary:m.boundary,tokenize:t=>gatedInitials(t,m.tokenize(t),gateConfig,gateWeight)}}\n';
+if(!runtime.includes('I=Q(JSON.parse')||!runtime.includes('export{Q as createModel,T as tokenize}'))throw Error('native runtime');
+const edited=runtime.replace('I=Q(JSON.parse','I=Q2(JSON.parse').replace('export{Q as createModel,T as tokenize}',base+'\n'+fe+'\n'+ga+'\n'+wrap+'export{Q2 as createModel,T as tokenize}');
+const br=brotliCompressSync(edited.replaceAll('import.meta.url','__PAYANK_ASSET_BASE__'),{params:{[constants.BROTLI_PARAM_QUALITY]:11}});
+const old=fs.statSync('../T342-seed-soup/runtime-rounded/runtime.br').size;
+const out={designOnly:true,noFit:true,weightBytes:1024,scaleBiasBytes:8,baseRuntimeBr:old,newRuntimeBr:br.length,estimatedIncrementalStoredBytes:br.length-old+1032,smokeIdentityInvariance:true,smokeThresholdNoSplit:true,scope:'Code feasibility only; no fit, no actual trained package or performance measurement.'};
+fs.writeFileSync('runtime-template.mjs',edited);fs.writeFileSync('feasibility-aggregate.json',JSON.stringify(out,null,2)+'\n');console.log(out)

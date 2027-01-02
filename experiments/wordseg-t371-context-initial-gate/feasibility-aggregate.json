@@ -1,0 +1,12 @@
+{
+  "designOnly": true,
+  "noFit": true,
+  "weightBytes": 1024,
+  "scaleBiasBytes": 8,
+  "baseRuntimeBr": 5156,
+  "newRuntimeBr": 6428,
+  "estimatedIncrementalStoredBytes": 2304,
+  "smokeIdentityInvariance": true,
+  "smokeThresholdNoSplit": true,
+  "scope": "Code feasibility only; no fit, no actual trained package or performance measurement."
+}
