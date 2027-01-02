@@ -1,0 +1,11 @@
+{
+  "reserve": 85,
+  "manualRejected": 65,
+  "frozen": 20,
+  "distinctShapes": 20,
+  "exactReadback": 20,
+  "manualGenuineNegative": 0,
+  "manualWholeAbbreviationCandidates": 20,
+  "noForcedFill": true,
+  "pendingSealedVetoAndBlindReview": true
+}

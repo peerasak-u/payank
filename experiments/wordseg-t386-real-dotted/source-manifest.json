@@ -1,0 +1,12 @@
+{
+  "revision": "3e1f92c331f318af862b87e2319ed5dc26d80f5d",
+  "sourceURL": "https://huggingface.co/datasets/wikimedia/wikipedia/blob/3e1f92c331f318af862b87e2319ed5dc26d80f5d/20231101.th/train-00001-of-00003.parquet",
+  "snapshot": "20231101.th",
+  "sha256": "2c97c743300a28358833eb4d4ce679260f4d656afd1a53a5c51d4a7fcb8bbcd8",
+  "originalArticlesInShard": 53240,
+  "license": "CC BY-SA 3.0/GFDL as pinned upstream dataset card; article-level attribution, revisions and exceptions must be respected",
+  "terms": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+  "previousLocalShard": "20231101.th/train-00002-of-00003.parquet",
+  "novelFamily": false,
+  "rawPrivate": true
+}

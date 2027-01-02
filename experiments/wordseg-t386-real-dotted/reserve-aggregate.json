@@ -1,0 +1,23 @@
+{
+  "counts": {
+    "articles": 53240,
+    "articlesWithShape": 33685,
+    "paragraphsWithShape": 120538,
+    "qualityRejected": 72719,
+    "multiShapeRejected": 29965,
+    "commonFormRejected": 14297,
+    "fragmentRejected": 3361,
+    "priorDocExcluded": 540,
+    "qualityCandidate": 195,
+    "negativeCueCandidate": 26,
+    "positiveCueCandidate": 30,
+    "nearRejected": 1
+  },
+  "allRawDistinctForms": 390,
+  "selected": 85,
+  "selectedDistinctForms": 66,
+  "selectedNegativeCue": 21,
+  "selectedPositiveCue": 23,
+  "knownTrainRefs": 16146,
+  "priorDocIds": 1151
+}

@@ -1,0 +1,10 @@
+{
+  "designOnly": true,
+  "noFit": true,
+  "features": 80,
+  "innerIdentityInvariant": true,
+  "neighborShapeIdentityInvariant": true,
+  "unalignedAbstentionRequired": true,
+  "featureOnly10000CallsMs": 620.1913229999999,
+  "sink": 800000
+}
