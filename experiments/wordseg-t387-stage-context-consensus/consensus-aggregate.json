@@ -1,0 +1,26 @@
+{
+  "rows": 200,
+  "valid": 200,
+  "eligible": 200,
+  "authorMismatch": 0,
+  "reviewMismatch": 3,
+  "uncertaintyTarget": 39,
+  "unlocalized": 0,
+  "overlap": 0,
+  "totalFamilies": 100,
+  "acceptedFamilies": 61,
+  "acceptedRows": 122,
+  "positives": 61,
+  "negatives": 61,
+  "byCohort": {
+    "a": {
+      "rows": 46,
+      "families": 23
+    },
+    "b": {
+      "rows": 76,
+      "families": 38
+    }
+  },
+  "gate": true
+}

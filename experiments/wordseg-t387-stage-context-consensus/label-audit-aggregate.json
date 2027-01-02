@@ -1,0 +1,36 @@
+{
+  "pool": {
+    "T387": {
+      "pairs": 61,
+      "positive": 61,
+      "negative": 61,
+      "negativeBothExact": 56,
+      "negativeAuthorExact": 61,
+      "negativeReviewerExact": 56,
+      "negativeBothSameOther": 0,
+      "negativeAgreementMismatch": 5,
+      "individualMarkerShapeUnits": 176,
+      "bothExactIndividualShapeUnits": 163,
+      "authorExactIndividualShapeUnits": 176,
+      "reviewerExactIndividualShapeUnits": 163,
+      "positiveBothExact": 61
+    }
+  },
+  "total": {
+    "pairs": 61,
+    "positive": 61,
+    "negative": 61,
+    "negativeBothExact": 56,
+    "negativeAuthorExact": 61,
+    "negativeReviewerExact": 56,
+    "negativeBothSameOther": 0,
+    "negativeAgreementMismatch": 5,
+    "individualMarkerShapeUnits": 176,
+    "bothExactIndividualShapeUnits": 163,
+    "authorExactIndividualShapeUnits": 176,
+    "reviewerExactIndividualShapeUnits": 163,
+    "positiveBothExact": 61
+  },
+  "acceptedPairs": 56,
+  "gate": true
+}
