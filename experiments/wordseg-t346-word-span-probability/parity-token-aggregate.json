@@ -1,0 +1,32 @@
+{
+  "word-f0-s6101-ep4": {
+    "heldTrainSourceRows": 3578,
+    "packageBytes": 73880,
+    "exactTokens": true
+  },
+  "word-f0-s7103-ep4": {
+    "heldTrainSourceRows": 3578,
+    "packageBytes": 74034,
+    "exactTokens": true
+  },
+  "word-f1-s6101-ep4": {
+    "heldTrainSourceRows": 3595,
+    "packageBytes": 75077,
+    "exactTokens": true
+  },
+  "word-f1-s7103-ep4": {
+    "heldTrainSourceRows": 3595,
+    "packageBytes": 74978,
+    "exactTokens": true
+  },
+  "word-f2-s6101-ep4": {
+    "heldTrainSourceRows": 3525,
+    "packageBytes": 74433,
+    "exactTokens": true
+  },
+  "word-f2-s7103-ep4": {
+    "heldTrainSourceRows": 3525,
+    "packageBytes": 74703,
+    "exactTokens": true
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "rows": 8445,
+  "clusters": 7513,
+  "arms": [
+    "T278-rounded",
+    "T346-rounded"
+  ],
+  "counts": [
+    [
+      73690,
+      84043,
+      80696,
+      2145,
+      3933
+    ],
+    [
+      72831,
+      81911,
+      80696,
+      2416,
+      3933
+    ]
+  ],
+  "wordF1": [
+    0.8946272588761617,
+    0.8957916940845105
+  ],
+  "longRawOOVRecall": [
+    0.5453852021357742,
+    0.6142893465547927
+  ],
+  "wordDeltaPP": 0.11644352083488574,
+  "oovDeltaPP": 6.890414441901848,
+  "pairedClusterBootstrap95PP": [
+    [
+      -0.04406108484755422,
+      5.783592295958387
+    ],
+    [
+      0.27899243172970056,
+      7.983209200810191
+    ]
+  ],
+  "packageSizeRanges": {
+    "base": [
+      53898,
+      54786
+    ],
+    "word": [
+      59138,
+      60327
+    ]
+  },
+  "allFoldCap": true,
+  "T342BaseExact": true,
+  "gate": false,
+  "descriptiveT342RoundedNaturalWordF1": 0.897432767313256,
+  "descriptiveT342RoundedNaturalOOV": 0.5919145690312738
+}
