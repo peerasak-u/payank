@@ -1,0 +1,596 @@
+{
+  "reference": {
+    "rawRows": 24,
+    "rawPairs": 12,
+    "referenceKnown": 24,
+    "referenceSupportedCases": 23,
+    "eligibleRows": 22,
+    "eligiblePairs": 11,
+    "eligiblePairStrata": {
+      "productive": 3,
+      "syntactic": 4,
+      "anchor": 4
+    },
+    "eligibleContrastPairs": {
+      "10": 5,
+      "11": 6
+    },
+    "sameSurfacePairs": 3,
+    "refUnknownReasons": {},
+    "gatePass": true
+  },
+  "reviewers": {
+    "r0": {
+      "overall": {
+        "n": 22,
+        "known": 22,
+        "unknown": 0,
+        "jointExact": 22,
+        "jointPct": 100,
+        "short": {
+          "match": 22,
+          "extra": 0,
+          "missed": 0,
+          "matchPct": 100
+        },
+        "long": {
+          "match": 22,
+          "extra": 0,
+          "missed": 0,
+          "matchPct": 100
+        },
+        "pairs": 11,
+        "bothMemberExact": 11,
+        "pairPct": 100,
+        "pairWilson95": [
+          74.11670330319684,
+          100
+        ]
+      },
+      "strata": {
+        "productive": {
+          "n": 6,
+          "known": 6,
+          "unknown": 0,
+          "jointExact": 6,
+          "jointPct": 100,
+          "short": {
+            "match": 6,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "long": {
+            "match": 6,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "pairs": 3,
+          "bothMemberExact": 3,
+          "pairPct": 100,
+          "pairWilson95": [
+            43.85029682449546,
+            100
+          ]
+        },
+        "syntactic": {
+          "n": 8,
+          "known": 8,
+          "unknown": 0,
+          "jointExact": 8,
+          "jointPct": 100,
+          "short": {
+            "match": 8,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "long": {
+            "match": 8,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "pairs": 4,
+          "bothMemberExact": 4,
+          "pairPct": 100,
+          "pairWilson95": [
+            51.01091635454027,
+            100
+          ]
+        },
+        "anchor": {
+          "n": 8,
+          "known": 8,
+          "unknown": 0,
+          "jointExact": 8,
+          "jointPct": 100,
+          "short": {
+            "match": 8,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "long": {
+            "match": 8,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "pairs": 4,
+          "bothMemberExact": 4,
+          "pairPct": 100,
+          "pairWilson95": [
+            51.01091635454027,
+            100
+          ]
+        }
+      },
+      "byCategory": {
+        "productive": {
+          "n": 6,
+          "known": 6,
+          "unknown": 0,
+          "jointExact": 6,
+          "jointPct": 100,
+          "short": {
+            "match": 6,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "long": {
+            "match": 6,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "pairs": 3,
+          "bothMemberExact": 3,
+          "pairPct": 100,
+          "pairWilson95": [
+            43.85029682449546,
+            100
+          ]
+        },
+        "syntactic": {
+          "n": 8,
+          "known": 8,
+          "unknown": 0,
+          "jointExact": 8,
+          "jointPct": 100,
+          "short": {
+            "match": 8,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "long": {
+            "match": 8,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "pairs": 4,
+          "bothMemberExact": 4,
+          "pairPct": 100,
+          "pairWilson95": [
+            51.01091635454027,
+            100
+          ]
+        },
+        "anchor-product": {
+          "n": 4,
+          "known": 4,
+          "unknown": 0,
+          "jointExact": 4,
+          "jointPct": 100,
+          "short": {
+            "match": 4,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "long": {
+            "match": 4,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "pairs": 2,
+          "bothMemberExact": 2,
+          "pairPct": 100,
+          "pairWilson95": [
+            34.2380227506653,
+            100
+          ]
+        },
+        "anchor-syntax": {
+          "n": 4,
+          "known": 4,
+          "unknown": 0,
+          "jointExact": 4,
+          "jointPct": 100,
+          "short": {
+            "match": 4,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "long": {
+            "match": 4,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "pairs": 2,
+          "bothMemberExact": 2,
+          "pairPct": 100,
+          "pairWilson95": [
+            34.2380227506653,
+            100
+          ]
+        }
+      },
+      "byState": {
+        "10": {
+          "n": 5,
+          "known": 5,
+          "unknown": 0,
+          "jointExact": 5,
+          "jointPct": 100,
+          "short": {
+            "match": 5,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "long": {
+            "match": 5,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          }
+        },
+        "11": {
+          "n": 6,
+          "known": 6,
+          "unknown": 0,
+          "jointExact": 6,
+          "jointPct": 100,
+          "short": {
+            "match": 6,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "long": {
+            "match": 6,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          }
+        },
+        "00": {
+          "n": 11,
+          "known": 11,
+          "unknown": 0,
+          "jointExact": 11,
+          "jointPct": 100,
+          "short": {
+            "match": 11,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "long": {
+            "match": 11,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          }
+        }
+      },
+      "pass": true,
+      "ineligibleDescriptive": {
+        "n": 2,
+        "known": 2,
+        "knownMatchingUnconfirmedAuthorState": 2
+      }
+    },
+    "r1": {
+      "overall": {
+        "n": 22,
+        "known": 22,
+        "unknown": 0,
+        "jointExact": 22,
+        "jointPct": 100,
+        "short": {
+          "match": 22,
+          "extra": 0,
+          "missed": 0,
+          "matchPct": 100
+        },
+        "long": {
+          "match": 22,
+          "extra": 0,
+          "missed": 0,
+          "matchPct": 100
+        },
+        "pairs": 11,
+        "bothMemberExact": 11,
+        "pairPct": 100,
+        "pairWilson95": [
+          74.11670330319684,
+          100
+        ]
+      },
+      "strata": {
+        "productive": {
+          "n": 6,
+          "known": 6,
+          "unknown": 0,
+          "jointExact": 6,
+          "jointPct": 100,
+          "short": {
+            "match": 6,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "long": {
+            "match": 6,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "pairs": 3,
+          "bothMemberExact": 3,
+          "pairPct": 100,
+          "pairWilson95": [
+            43.85029682449546,
+            100
+          ]
+        },
+        "syntactic": {
+          "n": 8,
+          "known": 8,
+          "unknown": 0,
+          "jointExact": 8,
+          "jointPct": 100,
+          "short": {
+            "match": 8,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "long": {
+            "match": 8,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "pairs": 4,
+          "bothMemberExact": 4,
+          "pairPct": 100,
+          "pairWilson95": [
+            51.01091635454027,
+            100
+          ]
+        },
+        "anchor": {
+          "n": 8,
+          "known": 8,
+          "unknown": 0,
+          "jointExact": 8,
+          "jointPct": 100,
+          "short": {
+            "match": 8,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "long": {
+            "match": 8,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "pairs": 4,
+          "bothMemberExact": 4,
+          "pairPct": 100,
+          "pairWilson95": [
+            51.01091635454027,
+            100
+          ]
+        }
+      },
+      "byCategory": {
+        "productive": {
+          "n": 6,
+          "known": 6,
+          "unknown": 0,
+          "jointExact": 6,
+          "jointPct": 100,
+          "short": {
+            "match": 6,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "long": {
+            "match": 6,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "pairs": 3,
+          "bothMemberExact": 3,
+          "pairPct": 100,
+          "pairWilson95": [
+            43.85029682449546,
+            100
+          ]
+        },
+        "syntactic": {
+          "n": 8,
+          "known": 8,
+          "unknown": 0,
+          "jointExact": 8,
+          "jointPct": 100,
+          "short": {
+            "match": 8,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "long": {
+            "match": 8,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "pairs": 4,
+          "bothMemberExact": 4,
+          "pairPct": 100,
+          "pairWilson95": [
+            51.01091635454027,
+            100
+          ]
+        },
+        "anchor-product": {
+          "n": 4,
+          "known": 4,
+          "unknown": 0,
+          "jointExact": 4,
+          "jointPct": 100,
+          "short": {
+            "match": 4,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "long": {
+            "match": 4,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "pairs": 2,
+          "bothMemberExact": 2,
+          "pairPct": 100,
+          "pairWilson95": [
+            34.2380227506653,
+            100
+          ]
+        },
+        "anchor-syntax": {
+          "n": 4,
+          "known": 4,
+          "unknown": 0,
+          "jointExact": 4,
+          "jointPct": 100,
+          "short": {
+            "match": 4,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "long": {
+            "match": 4,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "pairs": 2,
+          "bothMemberExact": 2,
+          "pairPct": 100,
+          "pairWilson95": [
+            34.2380227506653,
+            100
+          ]
+        }
+      },
+      "byState": {
+        "10": {
+          "n": 5,
+          "known": 5,
+          "unknown": 0,
+          "jointExact": 5,
+          "jointPct": 100,
+          "short": {
+            "match": 5,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "long": {
+            "match": 5,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          }
+        },
+        "11": {
+          "n": 6,
+          "known": 6,
+          "unknown": 0,
+          "jointExact": 6,
+          "jointPct": 100,
+          "short": {
+            "match": 6,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "long": {
+            "match": 6,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          }
+        },
+        "00": {
+          "n": 11,
+          "known": 11,
+          "unknown": 0,
+          "jointExact": 11,
+          "jointPct": 100,
+          "short": {
+            "match": 11,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          },
+          "long": {
+            "match": 11,
+            "extra": 0,
+            "missed": 0,
+            "matchPct": 100
+          }
+        }
+      },
+      "pass": true,
+      "ineligibleDescriptive": {
+        "n": 2,
+        "known": 2,
+        "knownMatchingUnconfirmedAuthorState": 2
+      }
+    }
+  },
+  "pairwiseAgreement": [
+    {
+      "reviewers": [
+        "r0",
+        "r1"
+      ],
+      "known": 22,
+      "eligible": 22,
+      "equal": 22,
+      "pct": 100
+    }
+  ],
+  "ready": true,
+  "diagnosticOnly": true
+}

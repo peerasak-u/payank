@@ -1,0 +1,20 @@
+{
+  "rawRows": 24,
+  "rawPairs": 12,
+  "referenceKnown": 24,
+  "referenceSupportedCases": 23,
+  "eligibleRows": 22,
+  "eligiblePairs": 11,
+  "eligiblePairStrata": {
+    "productive": 3,
+    "syntactic": 4,
+    "anchor": 4
+  },
+  "eligibleContrastPairs": {
+    "10": 5,
+    "11": 6
+  },
+  "sameSurfacePairs": 3,
+  "refUnknownReasons": {},
+  "gatePass": true
+}
