@@ -1,0 +1,15 @@
+{
+  "downloadedVerifiedDocs": 119,
+  "allEligibleDocs": 119,
+  "candidateRows": 65,
+  "rootsWithCandidates": 36,
+  "possibleMax2PerRoot": 52,
+  "rejectCounts": {
+    "markupOrRisk": 1203,
+    "nonThai": 41,
+    "firstProseSkipped": 90,
+    "length": 49,
+    "incompleteOrProblem": 32
+  },
+  "preManualPass": false
+}
