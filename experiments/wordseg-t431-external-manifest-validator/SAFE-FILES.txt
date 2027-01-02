@@ -1,0 +1,7 @@
+README.md
+SCHEMA.md
+schema-freeze.sha256
+validator.mjs
+test.mjs
+test-aggregate.json
+SAFE-FILES.txt
