@@ -1,0 +1,311 @@
+{
+  "scope": "Both matched heads fixed 64 coefficients, frozen pair preferences, no outer predictions or labels. Same training rows/means/comparison weights/optimizer, finite differences verified. Fit-only.",
+  "pools": {
+    "fit-6101-outer0": {
+      "stats": {
+        "rows": 5166,
+        "rootsWithComparisons": 3013,
+        "arcs": 58742,
+        "distinctPairFeatures": 31964,
+        "comparisons": 13288,
+        "positiveComparisons": 4411,
+        "weightMass": [
+          0.5,
+          0.5
+        ]
+      },
+      "fits": {
+        "pair": {
+          "before": 0.7197063888582639,
+          "after": 0.7059146828184016,
+          "iterations": 10,
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "gradientCheckMaxAbs": 1.007033519073719e-11
+        },
+        "arc": {
+          "before": 0.7197063888582639,
+          "after": 0.6935560507323459,
+          "iterations": 10,
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "gradientCheckMaxAbs": 8.84810974488559e-12
+        }
+      }
+    },
+    "fit-6101-outer1": {
+      "stats": {
+        "rows": 5196,
+        "rootsWithComparisons": 3024,
+        "arcs": 59785,
+        "distinctPairFeatures": 33066,
+        "comparisons": 13781,
+        "positiveComparisons": 4609,
+        "weightMass": [
+          0.5,
+          0.5
+        ]
+      },
+      "fits": {
+        "pair": {
+          "before": 0.7197626071798585,
+          "after": 0.7051992780124701,
+          "iterations": 9,
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "gradientCheckMaxAbs": 1.0354699736536688e-11
+        },
+        "arc": {
+          "before": 0.7197626071798585,
+          "after": 0.6939719859974958,
+          "iterations": 10,
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "gradientCheckMaxAbs": 8.834245834865584e-12
+        }
+      }
+    },
+    "fit-6101-outer2": {
+      "stats": {
+        "rows": 5260,
+        "rootsWithComparisons": 3014,
+        "arcs": 60267,
+        "distinctPairFeatures": 33092,
+        "comparisons": 13744,
+        "positiveComparisons": 4549,
+        "weightMass": [
+          0.5,
+          0.5
+        ]
+      },
+      "fits": {
+        "pair": {
+          "before": 0.7168394841830881,
+          "after": 0.7017015765468246,
+          "iterations": 10,
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "gradientCheckMaxAbs": 1.0086561794131477e-11
+        },
+        "arc": {
+          "before": 0.7168394841830881,
+          "after": 0.6963233015686779,
+          "iterations": 10,
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "gradientCheckMaxAbs": 1.1490604691702377e-11
+        }
+      }
+    },
+    "fit-7103-outer0": {
+      "stats": {
+        "rows": 5166,
+        "rootsWithComparisons": 3014,
+        "arcs": 59192,
+        "distinctPairFeatures": 32153,
+        "comparisons": 13332,
+        "positiveComparisons": 4536,
+        "weightMass": [
+          0.5,
+          0.5
+        ]
+      },
+      "fits": {
+        "pair": {
+          "before": 0.7201829088019013,
+          "after": 0.7005586898186104,
+          "iterations": 10,
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "gradientCheckMaxAbs": 9.778698684126397e-12
+        },
+        "arc": {
+          "before": 0.7201829088019013,
+          "after": 0.6877033489762284,
+          "iterations": 10,
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "gradientCheckMaxAbs": 1.0636811310221761e-11
+        }
+      }
+    },
+    "fit-7103-outer1": {
+      "stats": {
+        "rows": 5196,
+        "rootsWithComparisons": 2987,
+        "arcs": 59866,
+        "distinctPairFeatures": 32887,
+        "comparisons": 13655,
+        "positiveComparisons": 4500,
+        "weightMass": [
+          0.5,
+          0.5
+        ]
+      },
+      "fits": {
+        "pair": {
+          "before": 0.720942787102197,
+          "after": 0.7016328459700242,
+          "iterations": 10,
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "gradientCheckMaxAbs": 1.1556439832860477e-11
+        },
+        "arc": {
+          "before": 0.720942787102197,
+          "after": 0.6878779751149877,
+          "iterations": 10,
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "gradientCheckMaxAbs": 1.3281126198805282e-11
+        }
+      }
+    },
+    "fit-7103-outer2": {
+      "stats": {
+        "rows": 5260,
+        "rootsWithComparisons": 2988,
+        "arcs": 61063,
+        "distinctPairFeatures": 32796,
+        "comparisons": 13596,
+        "positiveComparisons": 4452,
+        "weightMass": [
+          0.5,
+          0.5
+        ]
+      },
+      "fits": {
+        "pair": {
+          "before": 0.7209930949796899,
+          "after": 0.6927438698228219,
+          "iterations": 10,
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "gradientCheckMaxAbs": 1.0658945948094356e-11
+        },
+        "arc": {
+          "before": 0.7209930949796899,
+          "after": 0.6762079229613361,
+          "iterations": 10,
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "gradientCheckMaxAbs": 1.981700914477358e-11
+        }
+      }
+    },
+    "fit-rounded-outer0": {
+      "stats": {
+        "rows": 5166,
+        "rootsWithComparisons": 3233,
+        "arcs": 60640,
+        "distinctPairFeatures": 36016,
+        "comparisons": 15188,
+        "positiveComparisons": 4814,
+        "weightMass": [
+          0.5,
+          0.4999999999999999
+        ]
+      },
+      "fits": {
+        "pair": {
+          "before": 0.7144153282189372,
+          "after": 0.6990178282796113,
+          "iterations": 9,
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "gradientCheckMaxAbs": 1.0578112604603396e-11
+        },
+        "arc": {
+          "before": 0.7144153282189372,
+          "after": 0.6919697210747783,
+          "iterations": 10,
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "gradientCheckMaxAbs": 1.0577060061134347e-11
+        }
+      }
+    },
+    "fit-rounded-outer1": {
+      "stats": {
+        "rows": 5196,
+        "rootsWithComparisons": 3196,
+        "arcs": 62025,
+        "distinctPairFeatures": 36877,
+        "comparisons": 15582,
+        "positiveComparisons": 4810,
+        "weightMass": [
+          0.5000000000000001,
+          0.5
+        ]
+      },
+      "fits": {
+        "pair": {
+          "before": 0.7141603200852558,
+          "after": 0.6921666801942978,
+          "iterations": 9,
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "gradientCheckMaxAbs": 1.0007258910427197e-11
+        },
+        "arc": {
+          "before": 0.7141603200852558,
+          "after": 0.6825263037592092,
+          "iterations": 9,
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "gradientCheckMaxAbs": 8.921464261790746e-12
+        }
+      }
+    },
+    "fit-rounded-outer2": {
+      "stats": {
+        "rows": 5260,
+        "rootsWithComparisons": 3228,
+        "arcs": 62419,
+        "distinctPairFeatures": 37263,
+        "comparisons": 15633,
+        "positiveComparisons": 4970,
+        "weightMass": [
+          0.4999999999999999,
+          0.5
+        ]
+      },
+      "fits": {
+        "pair": {
+          "before": 0.7126779534115666,
+          "after": 0.6933730933960294,
+          "iterations": 9,
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "gradientCheckMaxAbs": 9.879614487617872e-12
+        },
+        "arc": {
+          "before": 0.7126779534115666,
+          "after": 0.6885080580279279,
+          "iterations": 10,
+          "success": true,
+          "status": 0,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "gradientCheckMaxAbs": 9.805375261739968e-12
+        }
+      }
+    }
+  }
+}

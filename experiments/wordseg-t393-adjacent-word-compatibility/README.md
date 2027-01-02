@@ -1,0 +1,29 @@
+# T393 — adjacent chosen-word compatibility
+
+Frozen design SHA-256 71b8c6cd22342a904921ee063ce4d4586cc12f37010f385ced6e32990003620f, copied byte-for-byte from T391. This is not an abbreviation experiment, new training data, lexical lookup, or another unary boundary head. It is a bounded second-order segment-graph interaction between complete neighboring candidate words, trained on local exact-span path preferences rather than each gap separately. Matched current incumbent is T342 rounded natural (T341 weighted recipe), not weaker T308 hard models. No official, retired, independent held datasets; only original grouped own-source nested calibration and fixed outer diagnostic.
+
+## Matched inner reconstruction and oracle
+Original T278 nested soft vectors, T277 normalized old weights, T341 matrix/target/weight concatenations and T342 rounded equal-seed integer arrays/configs reproduced byte-for-byte from original training ingredients. Source-only students rebuilt: each source fold split by existing T378 family-root hash half assignment; T278 original b18 2-bit teacher ep2 seed6101 trains on one half/scores the other. Soft targets .8 hard S + .2 sigmoid((logit+.3)/2), T277 long position weights recalculated within source fold class, same 34,639 vetted natural suffix positions with T338 source-prior weight. Fixed b20 3-bit student penalty .06, scale .01432486979788792, ep4 seeds6101 and7103; exact T342 rounding. No score from source model's own rows included in its calibration predictions.
+
+All nine nested calibration oracle pools pass predeclared feasibility. Rounded source-only oracle Word gains +6.23 to +6.43 pp, OOV +22.10 to +22.80 pp. Recoverable split OOV 47.2–49.2%, missed boundaries 58.9–61.4%, hundreds of independent roots in each. This is oracle headroom, explicitly not learned model performance, not release evidence. Native direct integer score parity 1,384,962 checks across source-only policy models, 50,670 crossfit tokenizations checked for reconstruction and baseline graph parity. Exact T315 candidate arcs retained (dot/ฯ bypass, <=4 incoming/outgoing arcs, nonbaseline max24 UTF16). Oracle objective 2TP−0.90pred. No fitting until all frozen gates passed.
+
+## Matched preference training
+All 9 pools use identical local 3-baseline-arc windows, max32 legal candidate paths, positive-vs-baseline and harmful-vs-baseline comparisons. Same 64 float32 coefficients +16 descriptor means, same root/row/category-mass weights, original frozen unary energy, fixed ridge .01 and L-BFGS-B. Pair head cross-span outer product, arc-only head independent per-span outer product averaged across each junction; both .5 tanh(2·score) bounds. Exact training candidate graph signatures verified against T315 reference. Both fits per pool converged or completed same fixed budget; finite differences passed. Exact dynamic programming versus enumeration: 600 synthetic cases, 3,720 legal paths, zero score error. Zero-head tie baseline verified. Actual runtime graph uses O(nodes) arcs and <=16 transitions/node; no quadratic path enumeration in inference.
+
+Safe code, design and aggregate files only; all raw input matrices, private fit records, group rows/counts and model weights/packages private. Do not publish without parent direction. Reproduction: `python prepare.py; bash train-inner.sh; node oracle.mjs; node extract-fit.mjs; OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python fit.py; node test-head.mjs; python package.py; node wire-runtime.mjs; node score.mjs; OPENBLAS_NUM_THREADS=1 python aggregate.py`. Requires authorized private training ingredients. No main edits.
+
+## Frozen grouped diagnostic outcome — reject
+
+Original 8,445 strict rows / 7,513 grouped roots; all T341 seed and T342 rounded base counts reproduced exactly. Paired root bootstrap 10,000 replicates, fixed seed39101.
+
+| Policy | Base Word F1 | Pair Word F1 | Arc-only Word F1 | Base long raw-OOV recall | Pair OOV | Arc-only OOV |
+|---|---:|---:|---:|---:|---:|---:|
+| seed6101 | 89.54120% | 89.63278% | 89.67885% | 54.66565% | 55.53013% | 55.80981% |
+| seed7103 | 89.92101% | 89.71745% | 89.75937% | 58.68294% | 59.72540% | 61.12382% |
+| rounded | 89.74328% | 89.71667% | 89.75076% | 59.19146% | 60.10679% | 60.84414% |
+
+Pair vs rounded incumbent: Word −0.02660pp (95% CI −.13071,+.07743), OOV +.91533pp (CI +.28203,+1.55781). Pair vs matched arc-only: Word −.03408pp (CI −.13484,+.06786), OOV −.73735pp (CI −1.42234,−.02687). The hypothesized joint compatibility is not supported over independent-span evidence. Extra cuts 4,446→4,165, missed cuts 2,004→2,283; short 1–3 exact recall −.64873pp (CI −.77784,−.52950). The attempted compatibility still produces merge drift, despite large oracle room. Seed7103 and two of three rounded Word folds regress. No threshold/feature/weight sweep or transfer.
+
+Actual rounded pair packages 63,377–63,971 B (added 3,201–3,216 B); all policies meet exact size cap. Warm CPU100 actual package paired median ratios 1.380× / 1.314× / 1.383× for 6101/7103/rounded, above 1.25× gate. Actual package/dense/plain token parity 96,282 checks, zero-head exact 64,188, native base score 987,567, dot/ฯ passthrough 5,844. All controls passed parity; gate fails seed positivity, rounded point/CI gain, rounded vs arc, short guard, fold stability and speed. Size alone passes. No official or independent held access, no release/push.
+
+The main research inference: the T315 restricted legal graph has substantial potential in both directions, so candidate reach is not the immediate bottleneck. A 64-coefficient abstract shape interaction trained on local exact-word preferences did not discriminate genuine syntactic junctions from internal OOV fragments well enough, and independent shape evidence is stronger on these same candidates. Do not confuse large oracle potential with a deployable accuracy increase.

@@ -1,0 +1,59 @@
+{
+  "scope": "Train-only source matrix preparation. Outer ingredients formula bytes verified, no scores or predictions on held outer labels.",
+  "folds": [
+    {
+      "sourceFold": 0,
+      "oldPositions": 108781,
+      "naturalPositions": 34639,
+      "halves": [
+        {
+          "half": 0,
+          "positions": 57758,
+          "roots": 1601
+        },
+        {
+          "half": 1,
+          "positions": 51023,
+          "roots": 1549
+        }
+      ],
+      "outerFormulaParity": true
+    },
+    {
+      "sourceFold": 1,
+      "oldPositions": 109233,
+      "naturalPositions": 34639,
+      "halves": [
+        {
+          "half": 0,
+          "positions": 55272,
+          "roots": 1623
+        },
+        {
+          "half": 1,
+          "positions": 53961,
+          "roots": 1556
+        }
+      ],
+      "outerFormulaParity": true
+    },
+    {
+      "sourceFold": 2,
+      "oldPositions": 106902,
+      "naturalPositions": 34639,
+      "halves": [
+        {
+          "half": 0,
+          "positions": 54284,
+          "roots": 1539
+        },
+        {
+          "half": 1,
+          "positions": 52618,
+          "roots": 1577
+        }
+      ],
+      "outerFormulaParity": true
+    }
+  ]
+}

@@ -1,0 +1,567 @@
+{
+  "scope": "Only train-source strict nested crossfit calibration pools. No actual outer incumbent predictions/labels scored, no separate held/official. Fixed T315 legal graph and U=2TP-.90pred oracle, dot/ฯ passthrough. OOV source-model training fold raw-substring absence as preregistered. Feasibility only, no fitting.",
+  "rowsStrict": 8445,
+  "calibrationPools": [
+    {
+      "rows": 5580,
+      "roots": 4967,
+      "base": [
+        47598,
+        55363,
+        53096,
+        1787,
+        3316
+      ],
+      "oracle": [
+        50415,
+        54650,
+        53096,
+        2475,
+        3316
+      ],
+      "internalSplitOOV": 1296,
+      "internalSplitOOVRecovered": 583,
+      "internalSplitOOVRecoveredRoots": 490,
+      "missedCuts": 1387,
+      "missedCutsRecovered": 827,
+      "missedCutsRecoveredRoots": 700,
+      "runs": 8894,
+      "arcs": 58742,
+      "maxIn": 4,
+      "maxOut": 4,
+      "changed": 1735,
+      "fitFolds": [
+        0,
+        2761,
+        2819
+      ],
+      "scoreFolds": [
+        0,
+        2819,
+        2761
+      ],
+      "policy": "6101",
+      "outerFoldExcluded": 0,
+      "baseWord": 87.77141592675574,
+      "oracleWord": 93.58120023017096,
+      "wordDeltaPP": 5.809784303415228,
+      "baseOOV": 53.890229191797346,
+      "oracleOOV": 74.63811821471653,
+      "oovDeltaPP": 20.747889022919182,
+      "oovRecovery": 0.4498456790123457,
+      "missRecovery": 0.5962509012256669,
+      "gate": {
+        "word": true,
+        "oov": true,
+        "internalSplitOOVRecovery": true,
+        "missRecovery": true,
+        "internalSplitRoots": true,
+        "missRoots": true
+      },
+      "pass": true
+    },
+    {
+      "rows": 5626,
+      "roots": 5011,
+      "base": [
+        48194,
+        56362,
+        53950,
+        1796,
+        3367
+      ],
+      "oracle": [
+        51106,
+        55652,
+        53950,
+        2478,
+        3367
+      ],
+      "internalSplitOOV": 1343,
+      "internalSplitOOVRecovered": 586,
+      "internalSplitOOVRecoveredRoots": 497,
+      "missedCuts": 1452,
+      "missedCutsRecovered": 861,
+      "missedCutsRecoveredRoots": 730,
+      "runs": 8905,
+      "arcs": 59785,
+      "maxIn": 4,
+      "maxOut": 4,
+      "changed": 1766,
+      "fitFolds": [
+        2761,
+        0,
+        2865
+      ],
+      "scoreFolds": [
+        2865,
+        0,
+        2761
+      ],
+      "policy": "6101",
+      "outerFoldExcluded": 1,
+      "baseWord": 87.37761984190297,
+      "oracleWord": 93.25742230981186,
+      "wordDeltaPP": 5.879802467908888,
+      "baseOOV": 53.34125334125334,
+      "oracleOOV": 73.5966735966736,
+      "oovDeltaPP": 20.255420255420255,
+      "oovRecovery": 0.43633655994043186,
+      "missRecovery": 0.5929752066115702,
+      "gate": {
+        "word": true,
+        "oov": true,
+        "internalSplitOOVRecovery": true,
+        "missRecovery": true,
+        "internalSplitRoots": true,
+        "missRoots": true
+      },
+      "pass": true
+    },
+    {
+      "rows": 5684,
+      "roots": 5048,
+      "base": [
+        48625,
+        56375,
+        54346,
+        1832,
+        3337
+      ],
+      "oracle": [
+        51554,
+        55882,
+        54346,
+        2489,
+        3337
+      ],
+      "internalSplitOOV": 1239,
+      "internalSplitOOVRecovered": 534,
+      "internalSplitOOVRecoveredRoots": 454,
+      "missedCuts": 1564,
+      "missedCutsRecovered": 944,
+      "missedCutsRecoveredRoots": 771,
+      "runs": 9031,
+      "arcs": 60267,
+      "maxIn": 4,
+      "maxOut": 4,
+      "changed": 1737,
+      "fitFolds": [
+        2819,
+        2865,
+        0
+      ],
+      "scoreFolds": [
+        2865,
+        2819,
+        0
+      ],
+      "policy": "6101",
+      "outerFoldExcluded": 2,
+      "baseWord": 87.83338300774018,
+      "oracleWord": 93.54066117501905,
+      "wordDeltaPP": 5.707278167278872,
+      "baseOOV": 54.89961042852862,
+      "oracleOOV": 74.58795325142343,
+      "oovDeltaPP": 19.68834282289481,
+      "oovRecovery": 0.43099273607748184,
+      "missRecovery": 0.6035805626598465,
+      "gate": {
+        "word": true,
+        "oov": true,
+        "internalSplitOOVRecovery": true,
+        "missRecovery": true,
+        "internalSplitRoots": true,
+        "missRoots": true
+      },
+      "pass": true
+    },
+    {
+      "rows": 5580,
+      "roots": 4967,
+      "base": [
+        47618,
+        56008,
+        53096,
+        1655,
+        3316
+      ],
+      "oracle": [
+        50380,
+        54882,
+        53096,
+        2400,
+        3316
+      ],
+      "internalSplitOOV": 1470,
+      "internalSplitOOVRecovered": 656,
+      "internalSplitOOVRecoveredRoots": 539,
+      "missedCuts": 1168,
+      "missedCutsRecovered": 666,
+      "missedCutsRecoveredRoots": 585,
+      "runs": 8894,
+      "arcs": 59192,
+      "maxIn": 4,
+      "maxOut": 4,
+      "changed": 1802,
+      "fitFolds": [
+        0,
+        2761,
+        2819
+      ],
+      "scoreFolds": [
+        0,
+        2819,
+        2761
+      ],
+      "policy": "7103",
+      "outerFoldExcluded": 0,
+      "baseWord": 87.28919196363103,
+      "oracleWord": 93.31530496953083,
+      "wordDeltaPP": 6.026113005899802,
+      "baseOOV": 49.90952955367913,
+      "oracleOOV": 72.37635705669481,
+      "oovDeltaPP": 22.466827503015686,
+      "oovRecovery": 0.44625850340136053,
+      "missRecovery": 0.5702054794520548,
+      "gate": {
+        "word": true,
+        "oov": true,
+        "internalSplitOOVRecovery": true,
+        "missRecovery": true,
+        "internalSplitRoots": true,
+        "missRoots": true
+      },
+      "pass": true
+    },
+    {
+      "rows": 5626,
+      "roots": 5011,
+      "base": [
+        48294,
+        56584,
+        53950,
+        1756,
+        3367
+      ],
+      "oracle": [
+        51068,
+        55654,
+        53950,
+        2460,
+        3367
+      ],
+      "internalSplitOOV": 1398,
+      "internalSplitOOVRecovered": 604,
+      "internalSplitOOVRecoveredRoots": 509,
+      "missedCuts": 1340,
+      "missedCutsRecovered": 735,
+      "missedCutsRecoveredRoots": 623,
+      "runs": 8905,
+      "arcs": 59866,
+      "maxIn": 4,
+      "maxOut": 4,
+      "changed": 1711,
+      "fitFolds": [
+        2761,
+        0,
+        2865
+      ],
+      "scoreFolds": [
+        2865,
+        0,
+        2761
+      ],
+      "policy": "7103",
+      "outerFoldExcluded": 1,
+      "baseWord": 87.38306765339172,
+      "oracleWord": 93.18638005912193,
+      "wordDeltaPP": 5.80331240573021,
+      "baseOOV": 52.153252153252154,
+      "oracleOOV": 73.06207306207307,
+      "oovDeltaPP": 20.908820908820914,
+      "oovRecovery": 0.43204577968526464,
+      "missRecovery": 0.5485074626865671,
+      "gate": {
+        "word": true,
+        "oov": true,
+        "internalSplitOOVRecovery": true,
+        "missRecovery": true,
+        "internalSplitRoots": true,
+        "missRoots": true
+      },
+      "pass": true
+    },
+    {
+      "rows": 5684,
+      "roots": 5048,
+      "base": [
+        48955,
+        57527,
+        54346,
+        1685,
+        3337
+      ],
+      "oracle": [
+        51575,
+        56351,
+        54346,
+        2358,
+        3337
+      ],
+      "internalSplitOOV": 1476,
+      "internalSplitOOVRecovered": 595,
+      "internalSplitOOVRecoveredRoots": 505,
+      "missedCuts": 1078,
+      "missedCutsRecovered": 610,
+      "missedCutsRecoveredRoots": 531,
+      "runs": 9031,
+      "arcs": 61063,
+      "maxIn": 4,
+      "maxOut": 4,
+      "changed": 1717,
+      "fitFolds": [
+        2819,
+        2865,
+        0
+      ],
+      "scoreFolds": [
+        2865,
+        2819,
+        0
+      ],
+      "policy": "7103",
+      "outerFoldExcluded": 2,
+      "baseWord": 87.51888301913777,
+      "oracleWord": 93.18229039630704,
+      "wordDeltaPP": 5.663407377169264,
+      "baseOOV": 50.49445609829188,
+      "oracleOOV": 70.66227150134851,
+      "oovDeltaPP": 20.167815403056636,
+      "oovRecovery": 0.40311653116531165,
+      "missRecovery": 0.5658627087198516,
+      "gate": {
+        "word": true,
+        "oov": true,
+        "internalSplitOOVRecovery": true,
+        "missRecovery": true,
+        "internalSplitRoots": true,
+        "missRoots": true
+      },
+      "pass": true
+    },
+    {
+      "rows": 5580,
+      "roots": 4967,
+      "base": [
+        47489,
+        55448,
+        53096,
+        1795,
+        3316
+      ],
+      "oracle": [
+        50547,
+        54530,
+        53096,
+        2531,
+        3316
+      ],
+      "internalSplitOOV": 1291,
+      "internalSplitOOVRecovered": 635,
+      "internalSplitOOVRecoveredRoots": 529,
+      "missedCuts": 1394,
+      "missedCutsRecovered": 840,
+      "missedCutsRecoveredRoots": 717,
+      "runs": 8894,
+      "arcs": 60640,
+      "maxIn": 4,
+      "maxOut": 4,
+      "changed": 1863,
+      "fitFolds": [
+        0,
+        2761,
+        2819
+      ],
+      "scoreFolds": [
+        0,
+        2819,
+        2761
+      ],
+      "policy": "rounded",
+      "outerFoldExcluded": 0,
+      "baseWord": 87.50184257075472,
+      "oracleWord": 93.93083455670563,
+      "wordDeltaPP": 6.4289919859509155,
+      "baseOOV": 54.13148371531966,
+      "oracleOOV": 76.32689987937273,
+      "oovDeltaPP": 22.19541616405307,
+      "oovRecovery": 0.4918667699457785,
+      "missRecovery": 0.6025824964131994,
+      "gate": {
+        "word": true,
+        "oov": true,
+        "internalSplitOOVRecovery": true,
+        "missRecovery": true,
+        "internalSplitRoots": true,
+        "missRoots": true
+      },
+      "pass": true
+    },
+    {
+      "rows": 5626,
+      "roots": 5011,
+      "base": [
+        48280,
+        56764,
+        53950,
+        1774,
+        3367
+      ],
+      "oracle": [
+        51232,
+        55706,
+        53950,
+        2518,
+        3367
+      ],
+      "internalSplitOOV": 1382,
+      "internalSplitOOVRecovered": 652,
+      "internalSplitOOVRecoveredRoots": 546,
+      "missedCuts": 1291,
+      "missedCutsRecovered": 760,
+      "missedCutsRecoveredRoots": 665,
+      "runs": 8905,
+      "arcs": 62025,
+      "maxIn": 4,
+      "maxOut": 4,
+      "changed": 1830,
+      "fitFolds": [
+        2761,
+        0,
+        2865
+      ],
+      "scoreFolds": [
+        2865,
+        0,
+        2761
+      ],
+      "policy": "rounded",
+      "outerFoldExcluded": 1,
+      "baseWord": 87.21570894376502,
+      "oracleWord": 93.4413073612023,
+      "wordDeltaPP": 6.225598417437283,
+      "baseOOV": 52.68785268785269,
+      "oracleOOV": 74.78467478467479,
+      "oovDeltaPP": 22.096822096822102,
+      "oovRecovery": 0.4717800289435601,
+      "missRecovery": 0.5886909372579395,
+      "gate": {
+        "word": true,
+        "oov": true,
+        "internalSplitOOVRecovery": true,
+        "missRecovery": true,
+        "internalSplitRoots": true,
+        "missRoots": true
+      },
+      "pass": true
+    },
+    {
+      "rows": 5684,
+      "roots": 5048,
+      "base": [
+        48641,
+        56781,
+        54346,
+        1777,
+        3337
+      ],
+      "oracle": [
+        51742,
+        55911,
+        54346,
+        2538,
+        3337
+      ],
+      "internalSplitOOV": 1314,
+      "internalSplitOOVRecovered": 637,
+      "internalSplitOOVRecoveredRoots": 527,
+      "missedCuts": 1425,
+      "missedCutsRecovered": 875,
+      "missedCutsRecoveredRoots": 726,
+      "runs": 9031,
+      "arcs": 62419,
+      "maxIn": 4,
+      "maxOut": 4,
+      "changed": 1826,
+      "fitFolds": [
+        2819,
+        2865,
+        0
+      ],
+      "scoreFolds": [
+        2865,
+        2819,
+        0
+      ],
+      "policy": "rounded",
+      "outerFoldExcluded": 2,
+      "baseWord": 87.54128159673166,
+      "oracleWord": 93.85707936911035,
+      "wordDeltaPP": 6.315797772378687,
+      "baseOOV": 53.25142343422235,
+      "oracleOOV": 76.05633802816901,
+      "oovDeltaPP": 22.804914593946656,
+      "oovRecovery": 0.484779299847793,
+      "missRecovery": 0.6140350877192983,
+      "gate": {
+        "word": true,
+        "oov": true,
+        "internalSplitOOVRecovery": true,
+        "missRecovery": true,
+        "internalSplitRoots": true,
+        "missRoots": true
+      },
+      "pass": true
+    }
+  ],
+  "modelParity": [
+    {
+      "scoreChecks": 151946,
+      "tokenChecks": 5580
+    },
+    {
+      "scoreChecks": 153954,
+      "tokenChecks": 5626
+    },
+    {
+      "scoreChecks": 155754,
+      "tokenChecks": 5684
+    },
+    {
+      "scoreChecks": 151946,
+      "tokenChecks": 5580
+    },
+    {
+      "scoreChecks": 153954,
+      "tokenChecks": 5626
+    },
+    {
+      "scoreChecks": 155754,
+      "tokenChecks": 5684
+    },
+    {
+      "scoreChecks": 151946,
+      "tokenChecks": 5580
+    },
+    {
+      "scoreChecks": 153954,
+      "tokenChecks": 5626
+    },
+    {
+      "scoreChecks": 155754,
+      "tokenChecks": 5684
+    }
+  ],
+  "allGatesPass": true
+}

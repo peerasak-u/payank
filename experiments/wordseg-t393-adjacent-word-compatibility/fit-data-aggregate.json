@@ -1,0 +1,169 @@
+{
+  "scope": "Frozen local 3-baseline-arc windows, <=32 exact graph paths, matching positive and harmful preferences, exact T315 graph parity, train-only nested calibration.",
+  "policy": [
+    "6101",
+    "7103",
+    "rounded"
+  ],
+  "stats": [
+    [
+      {
+        "rows": 5166,
+        "arcs": 58742,
+        "comparisons": 13288,
+        "positives": 4411,
+        "fitFolds": [
+          0,
+          2551,
+          2615
+        ],
+        "scoreFolds": [
+          0,
+          2615,
+          2551
+        ],
+        "graphChecks": 8894
+      },
+      {
+        "rows": 5196,
+        "arcs": 59785,
+        "comparisons": 13781,
+        "positives": 4609,
+        "fitFolds": [
+          2551,
+          0,
+          2645
+        ],
+        "scoreFolds": [
+          2645,
+          0,
+          2551
+        ],
+        "graphChecks": 8905
+      },
+      {
+        "rows": 5260,
+        "arcs": 60267,
+        "comparisons": 13744,
+        "positives": 4549,
+        "fitFolds": [
+          2615,
+          2645,
+          0
+        ],
+        "scoreFolds": [
+          2645,
+          2615,
+          0
+        ],
+        "graphChecks": 9031
+      }
+    ],
+    [
+      {
+        "rows": 5166,
+        "arcs": 59192,
+        "comparisons": 13332,
+        "positives": 4536,
+        "fitFolds": [
+          0,
+          2551,
+          2615
+        ],
+        "scoreFolds": [
+          0,
+          2615,
+          2551
+        ],
+        "graphChecks": 8894
+      },
+      {
+        "rows": 5196,
+        "arcs": 59866,
+        "comparisons": 13655,
+        "positives": 4500,
+        "fitFolds": [
+          2551,
+          0,
+          2645
+        ],
+        "scoreFolds": [
+          2645,
+          0,
+          2551
+        ],
+        "graphChecks": 8905
+      },
+      {
+        "rows": 5260,
+        "arcs": 61063,
+        "comparisons": 13596,
+        "positives": 4452,
+        "fitFolds": [
+          2615,
+          2645,
+          0
+        ],
+        "scoreFolds": [
+          2645,
+          2615,
+          0
+        ],
+        "graphChecks": 9031
+      }
+    ],
+    [
+      {
+        "rows": 5166,
+        "arcs": 60640,
+        "comparisons": 15188,
+        "positives": 4814,
+        "fitFolds": [
+          0,
+          2551,
+          2615
+        ],
+        "scoreFolds": [
+          0,
+          2615,
+          2551
+        ],
+        "graphChecks": 8894
+      },
+      {
+        "rows": 5196,
+        "arcs": 62025,
+        "comparisons": 15582,
+        "positives": 4810,
+        "fitFolds": [
+          2551,
+          0,
+          2645
+        ],
+        "scoreFolds": [
+          2645,
+          0,
+          2551
+        ],
+        "graphChecks": 8905
+      },
+      {
+        "rows": 5260,
+        "arcs": 62419,
+        "comparisons": 15633,
+        "positives": 4970,
+        "fitFolds": [
+          2615,
+          2645,
+          0
+        ],
+        "scoreFolds": [
+          2645,
+          2615,
+          0
+        ],
+        "graphChecks": 9031
+      }
+    ]
+  ]
+}

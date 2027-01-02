@@ -1,0 +1,53 @@
+{
+  "scope": "Actual compact package warm serial CPU 100 deterministic original train-source rows, 15 interleaved pairs per arm and policy, no production hardware claim.",
+  "speed": [
+    {
+      "policy": "6101",
+      "arm": "pair",
+      "pairs": 15,
+      "baselineMs": 16.521810999998706,
+      "candidateMs": 21.60768500000995,
+      "pairedMedianRatio": 1.3797432223566723
+    },
+    {
+      "policy": "6101",
+      "arm": "arc",
+      "pairs": 15,
+      "baselineMs": 17.059911999996984,
+      "candidateMs": 23.632058999995934,
+      "pairedMedianRatio": 1.3852392087368395
+    },
+    {
+      "policy": "7103",
+      "arm": "pair",
+      "pairs": 15,
+      "baselineMs": 17.749284999998054,
+      "candidateMs": 22.78480499998841,
+      "pairedMedianRatio": 1.3139677936969836
+    },
+    {
+      "policy": "7103",
+      "arm": "arc",
+      "pairs": 15,
+      "baselineMs": 17.631227999998373,
+      "candidateMs": 24.251076000000467,
+      "pairedMedianRatio": 1.3796478874988307
+    },
+    {
+      "policy": "rounded",
+      "arm": "pair",
+      "pairs": 15,
+      "baselineMs": 17.837524000002304,
+      "candidateMs": 24.85011799998756,
+      "pairedMedianRatio": 1.3828385205702147
+    },
+    {
+      "policy": "rounded",
+      "arm": "arc",
+      "pairs": 15,
+      "baselineMs": 19.774124000003212,
+      "candidateMs": 24.71628399999463,
+      "pairedMedianRatio": 1.2390991378426626
+    }
+  ]
+}

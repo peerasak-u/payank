@@ -1,0 +1,544 @@
+{
+  "total": {
+    "rows": 338,
+    "positives": 169,
+    "negatives": 169,
+    "exactRows": 286,
+    "exactKnownReachableFP": 92,
+    "nativeFP": 135,
+    "exactKnownFP": 92,
+    "unknownMarkerUnits": 145,
+    "A0UnreachableUnits": 0,
+    "arms": [
+      {
+        "tp": 170,
+        "pred": 538,
+        "gold": 610,
+        "positiveWhole": 130,
+        "negativeWhole": 135,
+        "A0": 20,
+        "A1": 0,
+        "A0n": 113,
+        "A1n": 215,
+        "interKnown": 608,
+        "interCorrect": 294,
+        "reachableFPRemoved": 0,
+        "newFP": 0,
+        "lostTP": 0
+      },
+      {
+        "tp": 281,
+        "pred": 469,
+        "gold": 610,
+        "positiveWhole": 156,
+        "negativeWhole": 98,
+        "A0": 17,
+        "A1": 91,
+        "A0n": 113,
+        "A1n": 215,
+        "interKnown": 608,
+        "interCorrect": 401,
+        "reachableFPRemoved": 29,
+        "newFP": 0,
+        "lostTP": 0
+      },
+      {
+        "tp": 252,
+        "pred": 596,
+        "gold": 610,
+        "positiveWhole": 130,
+        "negativeWhole": 100,
+        "A0": 32,
+        "A1": 58,
+        "A0n": 113,
+        "A1n": 215,
+        "interKnown": 608,
+        "interCorrect": 359,
+        "reachableFPRemoved": 24,
+        "newFP": 0,
+        "lostTP": 0
+      }
+    ]
+  },
+  "byFold": [
+    {
+      "rows": 150,
+      "positives": 75,
+      "negatives": 75,
+      "exactRows": 126,
+      "exactKnownReachableFP": 45,
+      "nativeFP": 68,
+      "exactKnownFP": 45,
+      "unknownMarkerUnits": 68,
+      "A0UnreachableUnits": 0,
+      "arms": [
+        {
+          "tp": 82,
+          "pred": 197,
+          "gold": 280,
+          "positiveWhole": 64,
+          "negativeWhole": 68,
+          "A0": 9,
+          "A1": 0,
+          "A0n": 57,
+          "A1n": 91,
+          "interKnown": 282,
+          "interCorrect": 133,
+          "reachableFPRemoved": 0,
+          "newFP": 0,
+          "lostTP": 0
+        },
+        {
+          "tp": 117,
+          "pred": 204,
+          "gold": 280,
+          "positiveWhole": 67,
+          "negativeWhole": 54,
+          "A0": 9,
+          "A1": 32,
+          "A0n": 57,
+          "A1n": 91,
+          "interKnown": 282,
+          "interCorrect": 164,
+          "reachableFPRemoved": 11,
+          "newFP": 0,
+          "lostTP": 0
+        },
+        {
+          "tp": 123,
+          "pred": 226,
+          "gold": 280,
+          "positiveWhole": 64,
+          "negativeWhole": 51,
+          "A0": 15,
+          "A1": 29,
+          "A0n": 57,
+          "A1n": 91,
+          "interKnown": 282,
+          "interCorrect": 166,
+          "reachableFPRemoved": 12,
+          "newFP": 0,
+          "lostTP": 0
+        }
+      ]
+    },
+    {
+      "rows": 84,
+      "positives": 42,
+      "negatives": 42,
+      "exactRows": 72,
+      "exactKnownReachableFP": 22,
+      "nativeFP": 30,
+      "exactKnownFP": 22,
+      "unknownMarkerUnits": 34,
+      "A0UnreachableUnits": 0,
+      "arms": [
+        {
+          "tp": 39,
+          "pred": 151,
+          "gold": 154,
+          "positiveWhole": 29,
+          "negativeWhole": 30,
+          "A0": 5,
+          "A1": 0,
+          "A0n": 29,
+          "A1n": 54,
+          "interKnown": 150,
+          "interCorrect": 73,
+          "reachableFPRemoved": 0,
+          "newFP": 0,
+          "lostTP": 0
+        },
+        {
+          "tp": 65,
+          "pred": 123,
+          "gold": 154,
+          "positiveWhole": 40,
+          "negativeWhole": 20,
+          "A0": 2,
+          "A1": 21,
+          "A0n": 29,
+          "A1n": 54,
+          "interKnown": 150,
+          "interCorrect": 110,
+          "reachableFPRemoved": 8,
+          "newFP": 0,
+          "lostTP": 0
+        },
+        {
+          "tp": 61,
+          "pred": 168,
+          "gold": 154,
+          "positiveWhole": 29,
+          "negativeWhole": 23,
+          "A0": 9,
+          "A1": 14,
+          "A0n": 29,
+          "A1n": 54,
+          "interKnown": 150,
+          "interCorrect": 89,
+          "reachableFPRemoved": 5,
+          "newFP": 0,
+          "lostTP": 0
+        }
+      ]
+    },
+    {
+      "rows": 104,
+      "positives": 52,
+      "negatives": 52,
+      "exactRows": 88,
+      "exactKnownReachableFP": 25,
+      "nativeFP": 37,
+      "exactKnownFP": 25,
+      "unknownMarkerUnits": 43,
+      "A0UnreachableUnits": 0,
+      "arms": [
+        {
+          "tp": 49,
+          "pred": 190,
+          "gold": 176,
+          "positiveWhole": 37,
+          "negativeWhole": 37,
+          "A0": 6,
+          "A1": 0,
+          "A0n": 27,
+          "A1n": 70,
+          "interKnown": 176,
+          "interCorrect": 88,
+          "reachableFPRemoved": 0,
+          "newFP": 0,
+          "lostTP": 0
+        },
+        {
+          "tp": 99,
+          "pred": 142,
+          "gold": 176,
+          "positiveWhole": 49,
+          "negativeWhole": 24,
+          "A0": 6,
+          "A1": 38,
+          "A0n": 27,
+          "A1n": 70,
+          "interKnown": 176,
+          "interCorrect": 127,
+          "reachableFPRemoved": 10,
+          "newFP": 0,
+          "lostTP": 0
+        },
+        {
+          "tp": 68,
+          "pred": 202,
+          "gold": 176,
+          "positiveWhole": 37,
+          "negativeWhole": 26,
+          "A0": 8,
+          "A1": 15,
+          "A0n": 27,
+          "A1n": 70,
+          "interKnown": 176,
+          "interCorrect": 104,
+          "reachableFPRemoved": 7,
+          "newFP": 0,
+          "lostTP": 0
+        }
+      ]
+    }
+  ],
+  "byPool": {
+    "T392": {
+      "rows": 190,
+      "positives": 95,
+      "negatives": 95,
+      "exactRows": 149,
+      "exactKnownReachableFP": 42,
+      "nativeFP": 76,
+      "exactKnownFP": 42,
+      "unknownMarkerUnits": 114,
+      "A0UnreachableUnits": 0,
+      "arms": [
+        {
+          "tp": 113,
+          "pred": 285,
+          "gold": 357,
+          "positiveWhole": 73,
+          "negativeWhole": 76,
+          "A0": 20,
+          "A1": 0,
+          "A0n": 113,
+          "A1n": 36,
+          "interKnown": 336,
+          "interCorrect": 162,
+          "reachableFPRemoved": 0,
+          "newFP": 0,
+          "lostTP": 0
+        },
+        {
+          "tp": 130,
+          "pred": 247,
+          "gold": 357,
+          "positiveWhole": 85,
+          "negativeWhole": 63,
+          "A0": 17,
+          "A1": 11,
+          "A0n": 113,
+          "A1n": 36,
+          "interKnown": 336,
+          "interCorrect": 204,
+          "reachableFPRemoved": 8,
+          "newFP": 0,
+          "lostTP": 0
+        },
+        {
+          "tp": 145,
+          "pred": 310,
+          "gold": 357,
+          "positiveWhole": 73,
+          "negativeWhole": 60,
+          "A0": 32,
+          "A1": 8,
+          "A0n": 113,
+          "A1n": 36,
+          "interKnown": 336,
+          "interCorrect": 191,
+          "reachableFPRemoved": 7,
+          "newFP": 0,
+          "lostTP": 0
+        }
+      ],
+      "metrics": {
+        "groups": 95,
+        "wordF1": [
+          0.35202492211838005,
+          0.4304635761589404,
+          0.43478260869565216
+        ],
+        "wordPPVsBase": [
+          7.843865404056033,
+          8.275768657727212
+        ],
+        "factorMinusControlPP": 0.43190325367117866,
+        "pairedCI95PP": [
+          [
+            1.196399049938111,
+            2.4815349564330815,
+            -8.330873557101096
+          ],
+          [
+            14.590056050777237,
+            15.068961206607517,
+            9.697844455656954
+          ]
+        ],
+        "ciColumns": [
+          "control-base",
+          "factor-base",
+          "factor-control"
+        ],
+        "exactReachableFPReduction": [
+          0.0,
+          0.19047619047619047,
+          0.16666666666666666
+        ],
+        "allFPReduction": [
+          0.0,
+          0.17105263157894737,
+          0.21052631578947367
+        ],
+        "A0Accuracy": [
+          0.17699115044247787,
+          0.1504424778761062,
+          0.2831858407079646
+        ],
+        "A1Accuracy": [
+          0.0,
+          0.3055555555555556,
+          0.2222222222222222
+        ],
+        "interAccuracy": [
+          0.48214285714285715,
+          0.6071428571428571,
+          0.5684523809523809
+        ]
+      }
+    },
+    "T394": {
+      "rows": 148,
+      "positives": 74,
+      "negatives": 74,
+      "exactRows": 137,
+      "exactKnownReachableFP": 50,
+      "nativeFP": 59,
+      "exactKnownFP": 50,
+      "unknownMarkerUnits": 31,
+      "A0UnreachableUnits": 0,
+      "arms": [
+        {
+          "tp": 57,
+          "pred": 253,
+          "gold": 253,
+          "positiveWhole": 57,
+          "negativeWhole": 59,
+          "A0": 0,
+          "A1": 0,
+          "A0n": 0,
+          "A1n": 179,
+          "interKnown": 272,
+          "interCorrect": 132,
+          "reachableFPRemoved": 0,
+          "newFP": 0,
+          "lostTP": 0
+        },
+        {
+          "tp": 151,
+          "pred": 222,
+          "gold": 253,
+          "positiveWhole": 71,
+          "negativeWhole": 35,
+          "A0": 0,
+          "A1": 80,
+          "A0n": 0,
+          "A1n": 179,
+          "interKnown": 272,
+          "interCorrect": 197,
+          "reachableFPRemoved": 21,
+          "newFP": 0,
+          "lostTP": 0
+        },
+        {
+          "tp": 107,
+          "pred": 286,
+          "gold": 253,
+          "positiveWhole": 57,
+          "negativeWhole": 40,
+          "A0": 0,
+          "A1": 50,
+          "A0n": 0,
+          "A1n": 179,
+          "interKnown": 272,
+          "interCorrect": 168,
+          "reachableFPRemoved": 17,
+          "newFP": 0,
+          "lostTP": 0
+        }
+      ],
+      "metrics": {
+        "groups": 74,
+        "wordF1": [
+          0.22529644268774704,
+          0.6357894736842106,
+          0.3970315398886827
+        ],
+        "wordPPVsBase": [
+          41.04930309964635,
+          17.17350972009357
+        ],
+        "factorMinusControlPP": -23.875793379552785,
+        "pairedCI95PP": [
+          [
+            31.794078630866757,
+            10.377196139978405,
+            -34.81571061416802
+          ],
+          [
+            50.298501052769105,
+            24.668417211701325,
+            -12.45778245913454
+          ]
+        ],
+        "ciColumns": [
+          "control-base",
+          "factor-base",
+          "factor-control"
+        ],
+        "exactReachableFPReduction": [
+          0.0,
+          0.42,
+          0.34
+        ],
+        "allFPReduction": [
+          0.0,
+          0.4067796610169492,
+          0.3220338983050847
+        ],
+        "A0Accuracy": [
+          null,
+          null,
+          null
+        ],
+        "A1Accuracy": [
+          0.0,
+          0.44692737430167595,
+          0.27932960893854747
+        ],
+        "interAccuracy": [
+          0.4852941176470588,
+          0.7242647058823529,
+          0.6176470588235294
+        ]
+      }
+    }
+  },
+  "routes": {
+    "abstain-S": 212,
+    "abstain-A": 18,
+    "repair": 35,
+    "native": 73
+  },
+  "freshMetrics": {
+    "groups": 168,
+    "wordF1": [
+      0.2961672473867596,
+      0.5208526413345691,
+      0.417910447761194
+    ],
+    "wordPPVsBase": [
+      22.46853939478095,
+      12.174320037443442
+    ],
+    "factorMinusControlPP": -10.294219357337509,
+    "pairedCI95PP": [
+      [
+        16.237912064101334,
+        7.6767654875153,
+        -17.71797503767786
+      ],
+      [
+        28.891187191811664,
+        17.031967564151344,
+        -2.7986754494737047
+      ]
+    ],
+    "ciColumns": [
+      "control-base",
+      "factor-base",
+      "factor-control"
+    ],
+    "exactReachableFPReduction": [
+      0.0,
+      0.31521739130434784,
+      0.2608695652173913
+    ],
+    "allFPReduction": [
+      0.0,
+      0.2740740740740741,
+      0.25925925925925924
+    ],
+    "A0Accuracy": [
+      0.17699115044247787,
+      0.1504424778761062,
+      0.2831858407079646
+    ],
+    "A1Accuracy": [
+      0.0,
+      0.4232558139534884,
+      0.26976744186046514
+    ],
+    "interAccuracy": [
+      0.48355263157894735,
+      0.6595394736842105,
+      0.5904605263157895
+    ]
+  },
+  "gate": false
+}

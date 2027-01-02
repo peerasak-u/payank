@@ -1,0 +1,113 @@
+{
+  "scope": "Actual compact base packages and integrated pair/arc head source+config bytes.",
+  "packages": {
+    "6101-f0-arc": {
+      "bytes": 78561,
+      "addedBytes": 3192
+    },
+    "6101-f0-base": {
+      "bytes": 75369,
+      "addedBytes": 0
+    },
+    "6101-f0-pair": {
+      "bytes": 78568,
+      "addedBytes": 3199
+    },
+    "6101-f1-arc": {
+      "bytes": 79137,
+      "addedBytes": 3206
+    },
+    "6101-f1-base": {
+      "bytes": 75931,
+      "addedBytes": 0
+    },
+    "6101-f1-pair": {
+      "bytes": 79139,
+      "addedBytes": 3208
+    },
+    "6101-f2-arc": {
+      "bytes": 78864,
+      "addedBytes": 3198
+    },
+    "6101-f2-base": {
+      "bytes": 75666,
+      "addedBytes": 0
+    },
+    "6101-f2-pair": {
+      "bytes": 78866,
+      "addedBytes": 3200
+    },
+    "7103-f0-arc": {
+      "bytes": 78648,
+      "addedBytes": 3198
+    },
+    "7103-f0-base": {
+      "bytes": 75450,
+      "addedBytes": 0
+    },
+    "7103-f0-pair": {
+      "bytes": 78651,
+      "addedBytes": 3201
+    },
+    "7103-f1-arc": {
+      "bytes": 79067,
+      "addedBytes": 3191
+    },
+    "7103-f1-base": {
+      "bytes": 75876,
+      "addedBytes": 0
+    },
+    "7103-f1-pair": {
+      "bytes": 79083,
+      "addedBytes": 3207
+    },
+    "7103-f2-arc": {
+      "bytes": 79056,
+      "addedBytes": 3201
+    },
+    "7103-f2-base": {
+      "bytes": 75855,
+      "addedBytes": 0
+    },
+    "7103-f2-pair": {
+      "bytes": 79059,
+      "addedBytes": 3204
+    },
+    "rounded-f0-arc": {
+      "bytes": 63362,
+      "addedBytes": 3201
+    },
+    "rounded-f0-base": {
+      "bytes": 60161,
+      "addedBytes": 0
+    },
+    "rounded-f0-pair": {
+      "bytes": 63377,
+      "addedBytes": 3216
+    },
+    "rounded-f1-arc": {
+      "bytes": 63976,
+      "addedBytes": 3206
+    },
+    "rounded-f1-base": {
+      "bytes": 60770,
+      "addedBytes": 0
+    },
+    "rounded-f1-pair": {
+      "bytes": 63971,
+      "addedBytes": 3201
+    },
+    "rounded-f2-arc": {
+      "bytes": 63679,
+      "addedBytes": 3210
+    },
+    "rounded-f2-base": {
+      "bytes": 60469,
+      "addedBytes": 0
+    },
+    "rounded-f2-pair": {
+      "bytes": 63679,
+      "addedBytes": 3210
+    }
+  }
+}

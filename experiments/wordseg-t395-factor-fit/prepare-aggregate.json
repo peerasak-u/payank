@@ -1,0 +1,26 @@
+[
+  {
+    "fold": 0,
+    "sepPos": 155,
+    "sepNeg": 155,
+    "A1": 203,
+    "A0": 56,
+    "controlPairs": 74
+  },
+  {
+    "fold": 1,
+    "sepPos": 186,
+    "sepNeg": 186,
+    "A1": 232,
+    "A0": 84,
+    "controlPairs": 82
+  },
+  {
+    "fold": 2,
+    "sepPos": 177,
+    "sepNeg": 177,
+    "A1": 227,
+    "A0": 86,
+    "controlPairs": 80
+  }
+]
