@@ -1,0 +1,160 @@
+{
+  "scope": "T417 FIT-only prior-source readiness; exact active31 bag audit on new FIT only, no weight/score/diagnostic features",
+  "priorCertRootCounts": [
+    1837,
+    1495,
+    1224,
+    1216,
+    1198
+  ],
+  "oldUnion": 6970,
+  "excludedRows": 7877,
+  "remainingRows": 2821,
+  "remainingRoots": 2475,
+  "fit": {
+    "rows": 2254,
+    "roots": 1984,
+    "foldRows": [
+      780,
+      716,
+      758
+    ],
+    "foldRoots": [
+      681,
+      636,
+      667
+    ]
+  },
+  "diagnostic": {
+    "rows": 567,
+    "roots": 491,
+    "foldRows": [
+      182,
+      195,
+      190
+    ],
+    "foldRoots": [
+      157,
+      173,
+      161
+    ]
+  },
+  "diagnosticLabelSupport": {
+    "strictRows": 442,
+    "roots": 386,
+    "oov": 308,
+    "short": 1967,
+    "goldCuts": 4363
+  },
+  "diagnosticOriginalFoldSupport": [
+    {
+      "strictRows": 144,
+      "roots": 129,
+      "oov": 104,
+      "short": 652,
+      "goldCuts": 1547
+    },
+    {
+      "strictRows": 151,
+      "roots": 133,
+      "oov": 112,
+      "short": 700,
+      "goldCuts": 1552
+    },
+    {
+      "strictRows": 147,
+      "roots": 124,
+      "oov": 92,
+      "short": 615,
+      "goldCuts": 1264
+    }
+  ],
+  "fitMatrixPositions": 68279,
+  "fitNativeLegalPositions": 69211,
+  "exact41FeatureSLOrderAndNativeParity": true,
+  "classes": [
+    51013,
+    17266
+  ],
+  "classRoots": [
+    1984,
+    1938
+  ],
+  "exactSignatures": 60852,
+  "orderedSameLabelUniqueTotal": 60881,
+  "pure": {
+    "groups": 60823,
+    "repeatedGroups": 4011,
+    "singletons": 56812,
+    "repeatedOccurrences": 11340,
+    "duplicateExcess": 7329,
+    "crossRootExcess": 6613,
+    "withinRootExcess": 716,
+    "orderedSameLabelUnique": 60823,
+    "orderedSameLabelExcess": 7329,
+    "bagDifferentOrderedGroups": 0,
+    "classes": [
+      {
+        "groups": 44695,
+        "positions": 50947,
+        "repeatedOccurrences": 9632,
+        "excess": 6252,
+        "roots": 1477,
+        "excessFractionAllClass": 0.12255699527571404
+      },
+      {
+        "groups": 16128,
+        "positions": 17205,
+        "repeatedOccurrences": 1708,
+        "excess": 1077,
+        "roots": 681,
+        "excessFractionAllClass": 0.062376925750028955
+      }
+    ],
+    "roots": 1485,
+    "foldRoots": [
+      492,
+      490,
+      503
+    ],
+    "crossRootGroups": 3633,
+    "crossRootRoots": 1471,
+    "duplicateExcessFraction": 0.10733900613658665,
+    "crossRootExcessFraction": 0.09685261939981546,
+    "maxRootShare": 0.009171075837742505
+  },
+  "mixed": {
+    "groups": 29,
+    "positions": 127,
+    "classes": [
+      66,
+      61
+    ],
+    "minorityCount": 38,
+    "roots": 115,
+    "orderedSameLabelUnique": 58
+  },
+  "controlPotential": {
+    "pureRootClassMarkStrata": 6748,
+    "variedStrata": 2862,
+    "positions": 42250,
+    "roots": 1481,
+    "classes": [
+      36401,
+      5849
+    ],
+    "noWeightsComputed": true
+  },
+  "gates": {
+    "FIT": true,
+    "diagnostic": true,
+    "allThreeFolds": true,
+    "duplicateExcess": true,
+    "eachClass": true,
+    "rootSupport": true,
+    "crossRootSupport": true,
+    "maxRootShare": true,
+    "controlPotential": true
+  },
+  "pass": true
+}

@@ -1,0 +1,142 @@
+{
+  "arms": {
+    "D": [
+      {
+        "epoch": 1,
+        "weightedBCE": 0.16577,
+        "trainAccuracyDescriptive": 0.93386,
+        "changes": 23197,
+        "updates": 68279,
+        "slotUpdates": 2116649
+      },
+      {
+        "epoch": 2,
+        "weightedBCE": 0.0860511,
+        "trainAccuracyDescriptive": 0.97087,
+        "changes": 19786,
+        "updates": 68279,
+        "slotUpdates": 2116649
+      },
+      {
+        "epoch": 3,
+        "weightedBCE": 0.0599628,
+        "trainAccuracyDescriptive": 0.981678,
+        "changes": 19764,
+        "updates": 68279,
+        "slotUpdates": 2116649
+      },
+      {
+        "epoch": 4,
+        "weightedBCE": 0.0426945,
+        "trainAccuracyDescriptive": 0.989045,
+        "changes": 17146,
+        "updates": 68279,
+        "slotUpdates": 2116649
+      }
+    ],
+    "D0": [
+      {
+        "epoch": 1,
+        "weightedBCE": 0.16577,
+        "trainAccuracyDescriptive": 0.93386,
+        "changes": 23197,
+        "updates": 68279,
+        "slotUpdates": 2116649
+      },
+      {
+        "epoch": 2,
+        "weightedBCE": 0.0860511,
+        "trainAccuracyDescriptive": 0.97087,
+        "changes": 19786,
+        "updates": 68279,
+        "slotUpdates": 2116649
+      },
+      {
+        "epoch": 3,
+        "weightedBCE": 0.0599628,
+        "trainAccuracyDescriptive": 0.981678,
+        "changes": 19764,
+        "updates": 68279,
+        "slotUpdates": 2116649
+      },
+      {
+        "epoch": 4,
+        "weightedBCE": 0.0426945,
+        "trainAccuracyDescriptive": 0.989045,
+        "changes": 17146,
+        "updates": 68279,
+        "slotUpdates": 2116649
+      }
+    ],
+    "U": [
+      {
+        "epoch": 1,
+        "weightedBCE": 0.167936,
+        "trainAccuracyDescriptive": 0.934035,
+        "changes": 23063,
+        "updates": 68279,
+        "slotUpdates": 2116649
+      },
+      {
+        "epoch": 2,
+        "weightedBCE": 0.088342,
+        "trainAccuracyDescriptive": 0.970562,
+        "changes": 19608,
+        "updates": 68279,
+        "slotUpdates": 2116649
+      },
+      {
+        "epoch": 3,
+        "weightedBCE": 0.0612758,
+        "trainAccuracyDescriptive": 0.981898,
+        "changes": 19680,
+        "updates": 68279,
+        "slotUpdates": 2116649
+      },
+      {
+        "epoch": 4,
+        "weightedBCE": 0.0437138,
+        "trainAccuracyDescriptive": 0.988781,
+        "changes": 17026,
+        "updates": 68279,
+        "slotUpdates": 2116649
+      }
+    ],
+    "S": [
+      {
+        "epoch": 1,
+        "weightedBCE": 0.170241,
+        "trainAccuracyDescriptive": 0.933991,
+        "changes": 23058,
+        "updates": 68279,
+        "slotUpdates": 2116649
+      },
+      {
+        "epoch": 2,
+        "weightedBCE": 0.0898217,
+        "trainAccuracyDescriptive": 0.970957,
+        "changes": 19666,
+        "updates": 68279,
+        "slotUpdates": 2116649
+      },
+      {
+        "epoch": 3,
+        "weightedBCE": 0.0628041,
+        "trainAccuracyDescriptive": 0.981693,
+        "changes": 19697,
+        "updates": 68279,
+        "slotUpdates": 2116649
+      },
+      {
+        "epoch": 4,
+        "weightedBCE": 0.0449414,
+        "trainAccuracyDescriptive": 0.988781,
+        "changes": 17123,
+        "updates": 68279,
+        "slotUpdates": 2116649
+      }
+    ]
+  },
+  "sameArchitectureInitRowsOrderAndUpdates": true,
+  "pass": true
+}

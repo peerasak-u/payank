@@ -1,0 +1,25 @@
+{
+  "scope": "FIT only actual package/direct/native score and token parity; no diagnostic score",
+  "arms": [
+    {
+      "arm": "D",
+      "scoreChecks": 69211,
+      "tokenChecks": 2254,
+      "packedDenseExact": true
+    },
+    {
+      "arm": "U",
+      "scoreChecks": 69211,
+      "tokenChecks": 2254,
+      "packedDenseExact": true
+    },
+    {
+      "arm": "S",
+      "scoreChecks": 69211,
+      "tokenChecks": 2254,
+      "packedDenseExact": true
+    }
+  ],
+  "pass": true,
+  "unchangedRuntime": true
+}

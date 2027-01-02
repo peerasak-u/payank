@@ -1,0 +1,1 @@
+Before membership/data access root requested diagnostic support no weaker than T429. Original-fold strict row minimum raised from80 to100, v1 archived. Other scope, density gates, control and split unchanged. No readiness labels or membership accessed yet.
