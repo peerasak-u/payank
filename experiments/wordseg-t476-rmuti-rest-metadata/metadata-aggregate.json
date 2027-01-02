@@ -1,0 +1,39 @@
+{
+  "scope": "one fixed public metadata query only; no full files, descriptions, authors, IDs retained",
+  "totalReported": 2068,
+  "pageRows": 100,
+  "uniqueRoots": 100,
+  "potentialEligibleRoots": 100,
+  "counts": {
+    "thai": 100,
+    "BY4": 100,
+    "candidateType": 100,
+    "publicRecordFiles": 100,
+    "fileEnabled": 100,
+    "descriptionPresent": 100
+  },
+  "typeCounts": {
+    "publication-thesis": 46,
+    "publication-technicalnote": 54
+  },
+  "publicationYears": {
+    "2021": 9,
+    "2017": 7,
+    "2019": 8,
+    "2023": 7,
+    "2015": 10,
+    "2020": 5,
+    "2003": 1,
+    "2022": 13,
+    "2024": 7,
+    "2025": 4,
+    "2018": 13,
+    "2016": 5,
+    "2013": 2,
+    "2012": 1,
+    "2014": 6,
+    "2005": 1,
+    "2010": 1
+  },
+  "metadataPotential": true
+}

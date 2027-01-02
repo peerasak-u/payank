@@ -1,0 +1,134 @@
+{
+  "scope": "fresh held synthetic SHORT triple local agreement; no training or external cert",
+  "schemaVersion": "T473-short-triple-v1",
+  "rows": 187,
+  "admitted": 135,
+  "roots": 85,
+  "strict": 54,
+  "partial": 81,
+  "quarantined": 52,
+  "reasons": {
+    "coverage": 52
+  },
+  "eligibleNative": 9932,
+  "trusted": 6913,
+  "coverage": 0.696033024567056,
+  "fullLegalDisagreeCount": 140,
+  "byRegister": {
+    "A-household": {
+      "rows": 16,
+      "retainedRows": 15,
+      "strict": 6,
+      "partial": 9,
+      "eligibleGaps": 744,
+      "trusted": 669
+    },
+    "A-retail": {
+      "rows": 16,
+      "retainedRows": 14,
+      "strict": 6,
+      "partial": 8,
+      "eligibleGaps": 758,
+      "trusted": 632
+    },
+    "B-workplace": {
+      "rows": 16,
+      "retainedRows": 11,
+      "strict": 5,
+      "partial": 6,
+      "eligibleGaps": 898,
+      "trusted": 601
+    },
+    "D-hobby": {
+      "rows": 14,
+      "retainedRows": 13,
+      "strict": 6,
+      "partial": 7,
+      "eligibleGaps": 755,
+      "trusted": 686
+    },
+    "D-class": {
+      "rows": 16,
+      "retainedRows": 10,
+      "strict": 2,
+      "partial": 8,
+      "eligibleGaps": 888,
+      "trusted": 538
+    },
+    "D-tech": {
+      "rows": 16,
+      "retainedRows": 11,
+      "strict": 3,
+      "partial": 8,
+      "eligibleGaps": 901,
+      "trusted": 598
+    },
+    "C-community": {
+      "rows": 16,
+      "retainedRows": 11,
+      "strict": 6,
+      "partial": 5,
+      "eligibleGaps": 811,
+      "trusted": 550
+    },
+    "C-arts": {
+      "rows": 16,
+      "retainedRows": 10,
+      "strict": 7,
+      "partial": 3,
+      "eligibleGaps": 836,
+      "trusted": 523
+    },
+    "B-support": {
+      "rows": 15,
+      "retainedRows": 13,
+      "strict": 3,
+      "partial": 10,
+      "eligibleGaps": 850,
+      "trusted": 710
+    },
+    "A-travel": {
+      "rows": 16,
+      "retainedRows": 11,
+      "strict": 5,
+      "partial": 6,
+      "eligibleGaps": 777,
+      "trusted": 512
+    },
+    "C-localnews": {
+      "rows": 14,
+      "retainedRows": 5,
+      "strict": 1,
+      "partial": 4,
+      "eligibleGaps": 742,
+      "trusted": 251
+    },
+    "B-notice": {
+      "rows": 16,
+      "retainedRows": 11,
+      "strict": 4,
+      "partial": 7,
+      "eligibleGaps": 972,
+      "trusted": 643
+    }
+  },
+  "strictAuthor": {
+    "A": {
+      "rows": 17,
+      "roots": 15
+    },
+    "B": {
+      "rows": 12,
+      "roots": 11
+    },
+    "C": {
+      "rows": 14,
+      "roots": 11
+    },
+    "D": {
+      "rows": 11,
+      "roots": 9
+    }
+  },
+  "pass": false
+}

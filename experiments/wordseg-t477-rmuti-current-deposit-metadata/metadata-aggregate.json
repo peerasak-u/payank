@@ -1,0 +1,20 @@
+{
+  "scope": "one public metadata-only query current published and deposited era, no body or identifiers retained",
+  "totalReported": 5,
+  "pageRows": 5,
+  "counts": {
+    "fullRecentPublicationDate": 5,
+    "createdAfterCutoff": 5,
+    "mainThaiBY4": 5,
+    "publicFiles": 5,
+    "type": 5,
+    "translationOrVersionRelation": 0,
+    "customRightsAssertionFieldPresent": 0
+  },
+  "types": {
+    "publication-technicalnote": 5
+  },
+  "potentialRecentRoots": 5,
+  "metadataCapacityPass": false,
+  "actualGrantAuthorityVerified": false
+}

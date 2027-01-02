@@ -1,0 +1,37 @@
+{
+  "submitted": 128,
+  "roots": 128,
+  "byAuthor": {
+    "A": {
+      "rows": 32,
+      "roots": 32,
+      "registers": {
+        "A-house": 32
+      }
+    },
+    "B": {
+      "rows": 32,
+      "roots": 32,
+      "registers": {
+        "B-work": 32
+      }
+    },
+    "C": {
+      "rows": 32,
+      "roots": 32,
+      "registers": {
+        "C-community": 32
+      }
+    },
+    "D": {
+      "rows": 32,
+      "roots": 32,
+      "registers": {
+        "D-practical": 32
+      }
+    }
+  },
+  "autoVetoed": 0,
+  "eligible": 128,
+  "duplicateCount": 0
+}

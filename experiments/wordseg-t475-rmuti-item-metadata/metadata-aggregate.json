@@ -1,0 +1,33 @@
+{
+  "scope": "metadata only; no titles, creators, abstract, IDs or raw response stored",
+  "metadataFormats": [
+    "marcxml",
+    "oai_dc",
+    "dcat",
+    "marc21",
+    "datacite",
+    "oai_datacite",
+    "datacite4",
+    "oai_datacite4"
+  ],
+  "format": "datacite",
+  "pageRecords": 10,
+  "uniqueRecords": 10,
+  "counts": {
+    "withMetadata": 10,
+    "thaiLanguage": 8,
+    "exactPermissiveRights": 10,
+    "eligibleResourceType": 8,
+    "thaiRightsType": 8,
+    "accessIndication": 0
+  },
+  "languageTags": {
+    "tha": 8
+  },
+  "licenseCounts": {
+    "other": 10,
+    "explicit-permissive": 20
+  },
+  "resumptionTokenPresent": true,
+  "metadataPotential": false
+}
