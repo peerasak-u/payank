@@ -1,0 +1,14 @@
+{
+  "rows": 287,
+  "reviewerCounts": {
+    "rA": 215,
+    "rB": 216,
+    "rC": 215,
+    "rD": 215
+  },
+  "nativeLegal": 23760,
+  "excludedUnsafe": 312,
+  "nativeSafe": 23448,
+  "shortOnly": true,
+  "localizedMaskPolicy": true
+}

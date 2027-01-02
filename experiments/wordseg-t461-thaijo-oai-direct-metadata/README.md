@@ -1,0 +1,2 @@
+# Bounded ThaiJo metadata probe
+One official OAI ListRecords page per documented host (sc01, li01, so02). Each returned 100 record elements and a resumption token; zero metadata children were observed by the configured OAI namespace parser. This may reflect header-only/deleted records or a schema difference. It is not evidence that ThaiJo lacks useful records. This bounded route produced no qualifying metadata evidence, so no article content was acquired. No training/eval or contact.

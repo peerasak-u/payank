@@ -1,0 +1,35 @@
+{
+  "scope": "one OAI metadata page per three documented ThaiJo hosts; no text/abstracts/raw retained",
+  "hosts": [
+    {
+      "host": "sc01",
+      "status": "ok",
+      "pageRecords": 100,
+      "counts": {},
+      "languageTags": {},
+      "licenseLinks": {},
+      "types": {},
+      "hasResumption": true
+    },
+    {
+      "host": "li01",
+      "status": "ok",
+      "pageRecords": 100,
+      "counts": {},
+      "languageTags": {},
+      "licenseLinks": {},
+      "types": {},
+      "hasResumption": true
+    },
+    {
+      "host": "so02",
+      "status": "ok",
+      "pageRecords": 100,
+      "counts": {},
+      "languageTags": {},
+      "licenseLinks": {},
+      "types": {},
+      "hasResumption": true
+    }
+  ]
+}

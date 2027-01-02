@@ -1,0 +1,7 @@
+{
+  "scope": "official ThaiJo OAI exact set discovery and bounded recent metadata only",
+  "setCountOnePage": 100,
+  "matchingJFA": 0,
+  "resumptionTokenPresent": true,
+  "stop": "target set not uniquely present on first page, no substitution or pagination"
+}

@@ -1,0 +1,22 @@
+{
+  "submitted": 288,
+  "autoVetoed": 0,
+  "manualVetoed": 1,
+  "retained": 287,
+  "roots": 96,
+  "registers": {
+    "C-biology": 24,
+    "B-businessformal": 23,
+    "D-translation": 24,
+    "D-computing": 24,
+    "A-art": 24,
+    "A-history": 24,
+    "C-astronomy": 24,
+    "C-materials": 24,
+    "B-adminformal": 24,
+    "B-literature": 24,
+    "D-international": 24,
+    "A-geography": 24
+  },
+  "pass": true
+}

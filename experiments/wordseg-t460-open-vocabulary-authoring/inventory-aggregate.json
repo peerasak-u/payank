@@ -1,0 +1,45 @@
+{
+  "submitted": 288,
+  "roots": 96,
+  "byAuthor": {
+    "A": {
+      "rows": 72,
+      "roots": 24,
+      "registers": {
+        "A-history": 24,
+        "A-art": 24,
+        "A-geography": 24
+      }
+    },
+    "B": {
+      "rows": 72,
+      "roots": 24,
+      "registers": {
+        "B-adminformal": 24,
+        "B-businessformal": 24,
+        "B-literature": 24
+      }
+    },
+    "C": {
+      "rows": 72,
+      "roots": 24,
+      "registers": {
+        "C-astronomy": 24,
+        "C-biology": 24,
+        "C-materials": 24
+      }
+    },
+    "D": {
+      "rows": 72,
+      "roots": 24,
+      "registers": {
+        "D-translation": 24,
+        "D-computing": 24,
+        "D-international": 24
+      }
+    }
+  },
+  "autoVetoed": 0,
+  "eligible": 288,
+  "duplicateCount": 0
+}
