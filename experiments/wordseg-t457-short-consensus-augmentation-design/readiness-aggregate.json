@@ -1,0 +1,66 @@
+{
+  "scope": "T456 authorized synthetic leave-author-out only; no held prediction",
+  "support": [
+    {
+      "held": "A",
+      "heldRows": 66,
+      "heldStrictRows": 36,
+      "heldStrictRoots": 21,
+      "longOOV": 5,
+      "fitRows": 202,
+      "fitRoots": 72,
+      "newTrusted": 11618,
+      "heldTrusted": 3863,
+      "classes": [
+        7187,
+        4431
+      ]
+    },
+    {
+      "held": "B",
+      "heldRows": 67,
+      "heldStrictRows": 29,
+      "heldStrictRoots": 20,
+      "longOOV": 6,
+      "fitRows": 201,
+      "fitRoots": 72,
+      "newTrusted": 11476,
+      "heldTrusted": 4005,
+      "classes": [
+        7002,
+        4474
+      ]
+    },
+    {
+      "held": "C",
+      "heldRows": 68,
+      "heldStrictRows": 48,
+      "heldStrictRoots": 23,
+      "longOOV": 4,
+      "fitRows": 200,
+      "fitRoots": 72,
+      "newTrusted": 11858,
+      "heldTrusted": 3623,
+      "classes": [
+        7357,
+        4501
+      ]
+    },
+    {
+      "held": "D",
+      "heldRows": 67,
+      "heldStrictRows": 36,
+      "heldStrictRoots": 18,
+      "longOOV": 1,
+      "fitRows": 201,
+      "fitRoots": 72,
+      "newTrusted": 11491,
+      "heldTrusted": 3990,
+      "classes": [
+        7038,
+        4453
+      ]
+    }
+  ],
+  "pass": false
+}

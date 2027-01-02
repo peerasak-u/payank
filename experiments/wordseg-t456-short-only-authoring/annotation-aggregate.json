@@ -1,0 +1,116 @@
+{
+  "scope": "fresh synthetic SHORT-only triple independent local agreement; no external cert",
+  "schemaVersion": "T456-short-triple-v1",
+  "rows": 286,
+  "admitted": 268,
+  "roots": 96,
+  "strict": 149,
+  "partial": 119,
+  "quarantined": 18,
+  "reasons": {
+    "coverage": 18
+  },
+  "eligibleNative": 16914,
+  "trusted": 15481,
+  "coverage": 0.9152772850892752,
+  "fullLegalDisagreeCount": 154,
+  "byRegister": {
+    "D-events": {
+      "rows": 24,
+      "retainedRows": 21,
+      "strict": 6,
+      "partial": 15,
+      "eligibleGaps": 1511,
+      "trusted": 1279
+    },
+    "A-transit": {
+      "rows": 24,
+      "retainedRows": 21,
+      "strict": 10,
+      "partial": 11,
+      "eligibleGaps": 1425,
+      "trusted": 1227
+    },
+    "A-shared": {
+      "rows": 24,
+      "retainedRows": 23,
+      "strict": 11,
+      "partial": 12,
+      "eligibleGaps": 1478,
+      "trusted": 1376
+    },
+    "B-admin": {
+      "rows": 23,
+      "retainedRows": 22,
+      "strict": 11,
+      "partial": 11,
+      "eligibleGaps": 1422,
+      "trusted": 1326
+    },
+    "A-care": {
+      "rows": 24,
+      "retainedRows": 22,
+      "strict": 15,
+      "partial": 7,
+      "eligibleGaps": 1395,
+      "trusted": 1260
+    },
+    "C-craft": {
+      "rows": 24,
+      "retainedRows": 23,
+      "strict": 14,
+      "partial": 9,
+      "eligibleGaps": 1302,
+      "trusted": 1222
+    },
+    "D-time": {
+      "rows": 24,
+      "retainedRows": 24,
+      "strict": 17,
+      "partial": 7,
+      "eligibleGaps": 1401,
+      "trusted": 1377
+    },
+    "B-study": {
+      "rows": 24,
+      "retainedRows": 23,
+      "strict": 9,
+      "partial": 14,
+      "eligibleGaps": 1491,
+      "trusted": 1379
+    },
+    "C-environment": {
+      "rows": 24,
+      "retainedRows": 21,
+      "strict": 14,
+      "partial": 7,
+      "eligibleGaps": 1404,
+      "trusted": 1220
+    },
+    "C-garden": {
+      "rows": 24,
+      "retainedRows": 24,
+      "strict": 20,
+      "partial": 4,
+      "eligibleGaps": 1193,
+      "trusted": 1181
+    },
+    "D-reflect": {
+      "rows": 24,
+      "retainedRows": 22,
+      "strict": 13,
+      "partial": 9,
+      "eligibleGaps": 1483,
+      "trusted": 1334
+    },
+    "B-service": {
+      "rows": 23,
+      "retainedRows": 22,
+      "strict": 9,
+      "partial": 13,
+      "eligibleGaps": 1409,
+      "trusted": 1300
+    }
+  },
+  "pass": true
+}

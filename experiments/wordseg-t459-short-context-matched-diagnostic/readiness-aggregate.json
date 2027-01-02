@@ -1,0 +1,74 @@
+{
+  "scope": "separate short-context synthetic leave-author-out diagnostic; no held prediction",
+  "support": [
+    {
+      "held": "A",
+      "heldRows": 66,
+      "heldStrictRows": 36,
+      "heldStrictRoots": 21,
+      "longOOV": 5,
+      "shortWords": 531,
+      "goldCuts": 923,
+      "fitRows": 202,
+      "fitRoots": 72,
+      "newTrusted": 11618,
+      "heldTrusted": 3863,
+      "classes": [
+        7187,
+        4431
+      ]
+    },
+    {
+      "held": "B",
+      "heldRows": 67,
+      "heldStrictRows": 29,
+      "heldStrictRoots": 20,
+      "longOOV": 6,
+      "shortWords": 393,
+      "goldCuts": 734,
+      "fitRows": 201,
+      "fitRoots": 72,
+      "newTrusted": 11476,
+      "heldTrusted": 4005,
+      "classes": [
+        7002,
+        4474
+      ]
+    },
+    {
+      "held": "C",
+      "heldRows": 68,
+      "heldStrictRows": 48,
+      "heldStrictRoots": 23,
+      "longOOV": 4,
+      "shortWords": 647,
+      "goldCuts": 1130,
+      "fitRows": 200,
+      "fitRoots": 72,
+      "newTrusted": 11858,
+      "heldTrusted": 3623,
+      "classes": [
+        7357,
+        4501
+      ]
+    },
+    {
+      "held": "D",
+      "heldRows": 67,
+      "heldStrictRows": 36,
+      "heldStrictRoots": 18,
+      "longOOV": 1,
+      "shortWords": 506,
+      "goldCuts": 921,
+      "fitRows": 201,
+      "fitRoots": 72,
+      "newTrusted": 11491,
+      "heldTrusted": 3990,
+      "classes": [
+        7038,
+        4453
+      ]
+    }
+  ],
+  "pass": true
+}
