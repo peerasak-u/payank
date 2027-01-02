@@ -1,0 +1,8 @@
+import {constrained,predict} from './anchor.mjs';
+import {forward} from './teacher.mjs';
+let seed=41501;function rng(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/2**32}
+let cases=0,maxZ=0,maxP=0;for(let k=0;k<2000;k++){const n=1+Math.floor(rng()*10),v=Array.from({length:n},()=>Array.from({length:4},()=>16*rng()-8)),C=[1,...Array.from({length:n-1},()=>k%3===0?-1:k%3===1?Math.floor(2*rng()):Math.floor(3*rng())-1),1],r=constrained(v,C);let z=0,p=Array(n-1).fill(0);for(let m=0;m<2**(n-1);m++){const bits=[1,...Array.from({length:n-1},(_,i)=>(m>>i)&1),1];if(bits.some((x,i)=>C[i]>=0&&C[i]!==x))continue;const w=Math.exp(v.reduce((a,V,i)=>a+V[2*bits[i]+bits[i+1]],0));z+=w;p=p.map((x,i)=>x+w*bits[i+1]);}maxZ=Math.max(maxZ,Math.abs(Math.log(z)-r.Z));for(let i=0;i<p.length;i++)maxP=Math.max(maxP,Math.abs(p[i]/z-1/(1+Math.exp(-r.logits[i]))));if(k%3===0&&JSON.stringify(forward(v))!==JSON.stringify(r))throw Error('no-lock');cases++}
+let invalid=false;try{constrained([[0,0,0,0]],[0,1])}catch{invalid=true}if(!invalid||maxZ>1e-9||maxP>1e-9)throw Error('math gate');
+const model=(mode,bias)=>({w:Array.from({length:4},()=>new Int8Array(1<<18)),c:{mode,scale:.01432486979788792,bias}});
+let synthetic=0;for(const I of [model('independent',[0,0,0,0]),model('independent',[-1,2,0,1])])for(const J of [model('joint',[2,0,0,1]),model('joint',[0,0,0,0])])for(const text of ['มาแล้ว','แมวกำลังนอน','ก.ข. มาแล้ว','ภาษาไทยฯ','ข้าว 120.5kg','ไทยABCอีก','ก้เแใ','สวัสดี 😊','ไทย\u200bไทย','ก่ำกั๊ก','ก','']){predict(I,J,text);synthetic++}
+console.log(JSON.stringify({cases,maxZ,maxP,invalid,synthetic,pass:true}));
