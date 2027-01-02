@@ -1,0 +1,164 @@
+[
+  {
+    "domain": "wiki",
+    "fold": 0,
+    "arm": "excluded",
+    "positions": 144205,
+    "excludedGroups": 1595,
+    "excludedPositions": 71930,
+    "heldRows": 568
+  },
+  {
+    "domain": "wiki",
+    "fold": 0,
+    "arm": "matched",
+    "positions": 144205,
+    "excludedGroups": 2330,
+    "excludedPositions": 71930,
+    "heldRows": 568
+  },
+  {
+    "domain": "wiki",
+    "fold": 1,
+    "arm": "excluded",
+    "positions": 144336,
+    "excludedGroups": 1578,
+    "excludedPositions": 71347,
+    "heldRows": 547
+  },
+  {
+    "domain": "wiki",
+    "fold": 1,
+    "arm": "matched",
+    "positions": 144338,
+    "excludedGroups": 2309,
+    "excludedPositions": 71345,
+    "heldRows": 547
+  },
+  {
+    "domain": "wiki",
+    "fold": 2,
+    "arm": "excluded",
+    "positions": 146345,
+    "excludedGroups": 1591,
+    "excludedPositions": 71669,
+    "heldRows": 566
+  },
+  {
+    "domain": "wiki",
+    "fold": 2,
+    "arm": "matched",
+    "positions": 146346,
+    "excludedGroups": 2344,
+    "excludedPositions": 71668,
+    "heldRows": 566
+  },
+  {
+    "domain": "tatoeba",
+    "fold": 0,
+    "arm": "excluded",
+    "positions": 198024,
+    "excludedGroups": 1158,
+    "excludedPositions": 18111,
+    "heldRows": 509
+  },
+  {
+    "domain": "tatoeba",
+    "fold": 0,
+    "arm": "matched",
+    "positions": 198026,
+    "excludedGroups": 474,
+    "excludedPositions": 18109,
+    "heldRows": 509
+  },
+  {
+    "domain": "tatoeba",
+    "fold": 1,
+    "arm": "excluded",
+    "positions": 198669,
+    "excludedGroups": 1116,
+    "excludedPositions": 17014,
+    "heldRows": 547
+  },
+  {
+    "domain": "tatoeba",
+    "fold": 1,
+    "arm": "matched",
+    "positions": 198671,
+    "excludedGroups": 411,
+    "excludedPositions": 17012,
+    "heldRows": 547
+  },
+  {
+    "domain": "tatoeba",
+    "fold": 2,
+    "arm": "excluded",
+    "positions": 200503,
+    "excludedGroups": 1138,
+    "excludedPositions": 17511,
+    "heldRows": 526
+  },
+  {
+    "domain": "tatoeba",
+    "fold": 2,
+    "arm": "matched",
+    "positions": 200503,
+    "excludedGroups": 451,
+    "excludedPositions": 17511,
+    "heldRows": 526
+  },
+  {
+    "domain": "chat",
+    "fold": 0,
+    "arm": "excluded",
+    "positions": 202112,
+    "excludedGroups": 398,
+    "excludedPositions": 14023,
+    "heldRows": 237
+  },
+  {
+    "domain": "chat",
+    "fold": 0,
+    "arm": "matched",
+    "positions": 202114,
+    "excludedGroups": 412,
+    "excludedPositions": 14021,
+    "heldRows": 237
+  },
+  {
+    "domain": "chat",
+    "fold": 1,
+    "arm": "excluded",
+    "positions": 200923,
+    "excludedGroups": 397,
+    "excludedPositions": 14760,
+    "heldRows": 232
+  },
+  {
+    "domain": "chat",
+    "fold": 1,
+    "arm": "matched",
+    "positions": 200926,
+    "excludedGroups": 442,
+    "excludedPositions": 14757,
+    "heldRows": 232
+  },
+  {
+    "domain": "chat",
+    "fold": 2,
+    "arm": "excluded",
+    "positions": 201543,
+    "excludedGroups": 427,
+    "excludedPositions": 16471,
+    "heldRows": 197
+  },
+  {
+    "domain": "chat",
+    "fold": 2,
+    "arm": "matched",
+    "positions": 201543,
+    "excludedGroups": 461,
+    "excludedPositions": 16471,
+    "heldRows": 197
+  }
+]

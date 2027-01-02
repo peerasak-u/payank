@@ -1,0 +1,28 @@
+{
+  "scope": "Exact own v13 both-trusted matrix replay; EGC-stable Thai positions contextual only; original group folds",
+  "rows": 10698,
+  "runs": 20870,
+  "totalPositions": 324916,
+  "stable": 321542,
+  "counts": [
+    107636,
+    108080,
+    105826
+  ],
+  "fullCounts": [
+    108781,
+    109233,
+    106902
+  ],
+  "rowCounts": [
+    3578,
+    3595,
+    3525
+  ],
+  "groups": 9445,
+  "excluded": [
+    1145,
+    1153,
+    1076
+  ]
+}

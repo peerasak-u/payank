@@ -1,0 +1,7 @@
+{
+ "experiment": "T303-v16-oof",
+ "scope": "One predeclared fixed two-seed comparison of cumulative independently reviewed v16 114 short-boundary corrections against original v13 on immutable grouped outer folds. Only training rows patched. Original gold held-out rows remain untouched, even if independently reviewed. Same b20 hard objective and fixed threshold as T300. No official benchmark data or scores used.",
+ "baseline": "T274 b20 hard seed6101/7103, same as T300",
+ "gate": "Both seeds strict original-gold Word F1 delta > 0, lower 95% paired cluster bootstrap bound > 0 and both long raw OOV recall deltas >= -0.1pp",
+ "note": "This independent audit follows user continuation request; T301 auditOnly meant no promotion or automatic training by itself, not an inference that corrections improve target performance."
+}
