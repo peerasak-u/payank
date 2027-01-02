@@ -1,0 +1,113 @@
+{
+  "scope": "Actual compact packaged base and nonzero synthetic/runtime integrated, no extrapolation.",
+  "packages": {
+    "6101-source0-base": {
+      "bytes": 61267,
+      "addedBytes": 0
+    },
+    "6101-source0-outer1-candidate": {
+      "bytes": 63833,
+      "addedBytes": 2566
+    },
+    "6101-source0-outer2-candidate": {
+      "bytes": 63834,
+      "addedBytes": 2567
+    },
+    "6101-source1-base": {
+      "bytes": 60201,
+      "addedBytes": 0
+    },
+    "6101-source1-outer0-candidate": {
+      "bytes": 62768,
+      "addedBytes": 2567
+    },
+    "6101-source1-outer2-candidate": {
+      "bytes": 62768,
+      "addedBytes": 2567
+    },
+    "6101-source2-base": {
+      "bytes": 60339,
+      "addedBytes": 0
+    },
+    "6101-source2-outer0-candidate": {
+      "bytes": 62906,
+      "addedBytes": 2567
+    },
+    "6101-source2-outer1-candidate": {
+      "bytes": 62905,
+      "addedBytes": 2566
+    },
+    "7103-source0-base": {
+      "bytes": 61005,
+      "addedBytes": 0
+    },
+    "7103-source0-outer1-candidate": {
+      "bytes": 63570,
+      "addedBytes": 2565
+    },
+    "7103-source0-outer2-candidate": {
+      "bytes": 63569,
+      "addedBytes": 2564
+    },
+    "7103-source1-base": {
+      "bytes": 60181,
+      "addedBytes": 0
+    },
+    "7103-source1-outer0-candidate": {
+      "bytes": 62751,
+      "addedBytes": 2570
+    },
+    "7103-source1-outer2-candidate": {
+      "bytes": 62745,
+      "addedBytes": 2564
+    },
+    "7103-source2-base": {
+      "bytes": 60592,
+      "addedBytes": 0
+    },
+    "7103-source2-outer0-candidate": {
+      "bytes": 63162,
+      "addedBytes": 2570
+    },
+    "7103-source2-outer1-candidate": {
+      "bytes": 63157,
+      "addedBytes": 2565
+    },
+    "rounded-source0-base": {
+      "bytes": 49350,
+      "addedBytes": 0
+    },
+    "rounded-source0-outer1-candidate": {
+      "bytes": 51919,
+      "addedBytes": 2569
+    },
+    "rounded-source0-outer2-candidate": {
+      "bytes": 51914,
+      "addedBytes": 2564
+    },
+    "rounded-source1-base": {
+      "bytes": 48414,
+      "addedBytes": 0
+    },
+    "rounded-source1-outer0-candidate": {
+      "bytes": 50981,
+      "addedBytes": 2567
+    },
+    "rounded-source1-outer2-candidate": {
+      "bytes": 50978,
+      "addedBytes": 2564
+    },
+    "rounded-source2-base": {
+      "bytes": 48893,
+      "addedBytes": 0
+    },
+    "rounded-source2-outer0-candidate": {
+      "bytes": 51460,
+      "addedBytes": 2567
+    },
+    "rounded-source2-outer1-candidate": {
+      "bytes": 51462,
+      "addedBytes": 2569
+    }
+  }
+}

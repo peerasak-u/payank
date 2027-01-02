@@ -1,0 +1,113 @@
+{
+  "scope": "Strict train-source nonouter fit roots only means and exact T315-restricted graph parity; cert roots untouched except split counters. Fixed source-only T393 models. No labels scored; prefit benchmark sample frozen.",
+  "pools": [
+    {
+      "policy": "6101",
+      "outer": 0,
+      "fitRows": 4373,
+      "fitRoots": 3889,
+      "certRows": 1207,
+      "certRoots": 1078,
+      "arcs": 44840,
+      "graphChecks": 15098,
+      "fitCertDisjoint": true,
+      "sampleCount": 100
+    },
+    {
+      "policy": "6101",
+      "outer": 1,
+      "fitRows": 4471,
+      "fitRoots": 3964,
+      "certRows": 1155,
+      "certRoots": 1047,
+      "arcs": 46388,
+      "graphChecks": 15520,
+      "fitCertDisjoint": true,
+      "sampleCount": 100
+    },
+    {
+      "policy": "6101",
+      "outer": 2,
+      "fitRows": 4524,
+      "fitRoots": 4013,
+      "certRows": 1160,
+      "certRoots": 1035,
+      "arcs": 46685,
+      "graphChecks": 15638,
+      "fitCertDisjoint": true,
+      "sampleCount": 100
+    },
+    {
+      "policy": "7103",
+      "outer": 0,
+      "fitRows": 4373,
+      "fitRoots": 3889,
+      "certRows": 1207,
+      "certRoots": 1078,
+      "arcs": 45148,
+      "graphChecks": 15252,
+      "fitCertDisjoint": true,
+      "sampleCount": 100
+    },
+    {
+      "policy": "7103",
+      "outer": 1,
+      "fitRows": 4471,
+      "fitRoots": 3964,
+      "certRows": 1155,
+      "certRoots": 1047,
+      "arcs": 46485,
+      "graphChecks": 15564,
+      "fitCertDisjoint": true,
+      "sampleCount": 100
+    },
+    {
+      "policy": "7103",
+      "outer": 2,
+      "fitRows": 4524,
+      "fitRoots": 4013,
+      "certRows": 1160,
+      "certRoots": 1035,
+      "arcs": 47293,
+      "graphChecks": 15866,
+      "fitCertDisjoint": true,
+      "sampleCount": 100
+    },
+    {
+      "policy": "rounded",
+      "outer": 0,
+      "fitRows": 4373,
+      "fitRoots": 3889,
+      "certRows": 1207,
+      "certRoots": 1078,
+      "arcs": 46013,
+      "graphChecks": 15115,
+      "fitCertDisjoint": true,
+      "sampleCount": 100
+    },
+    {
+      "policy": "rounded",
+      "outer": 1,
+      "fitRows": 4471,
+      "fitRoots": 3964,
+      "certRows": 1155,
+      "certRoots": 1047,
+      "arcs": 48066,
+      "graphChecks": 15614,
+      "fitCertDisjoint": true,
+      "sampleCount": 100
+    },
+    {
+      "policy": "rounded",
+      "outer": 2,
+      "fitRows": 4524,
+      "fitRoots": 4013,
+      "certRows": 1160,
+      "certRoots": 1035,
+      "arcs": 47989,
+      "graphChecks": 15731,
+      "fitCertDisjoint": true,
+      "sampleCount": 100
+    }
+  ]
+}

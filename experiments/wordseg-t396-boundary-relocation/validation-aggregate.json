@@ -1,0 +1,15 @@
+{
+  "rows": 80,
+  "pairs": 40,
+  "wholeCandidates": 39,
+  "relocation": 1,
+  "long": 19,
+  "highPairs": 18,
+  "highLong": 8,
+  "highRelocation": 1,
+  "preReviewFeasibilityGatePossible": false,
+  "batches": [
+    40,
+    40
+  ]
+}

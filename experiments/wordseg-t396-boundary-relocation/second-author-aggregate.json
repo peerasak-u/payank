@@ -1,0 +1,10 @@
+{
+  "scope": "Independent author feasibility only; raw focus exact, manual high candidates but independent blind agreement and full runtime legal-gap checks not performed. No model/evaluation reads. Do not use as training until gate. Stop below quota, no fabrication.",
+  "families": 7,
+  "rows": 14,
+  "equalRelocation": 7,
+  "longCandidates": 5,
+  "minimumIndependentRelocationRequested": 15,
+  "feasibilityGate": "failed",
+  "possibleNearVariantGroupingCount": 2
+}

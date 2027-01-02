@@ -1,0 +1,195 @@
+{
+  "scope": "Actual packed nonzero synthetic candidate and native, strict fit-root source-only calibration raw text sample, no score or cert/held access. 4 warmup and 15 alternating pairs, no retest.",
+  "pools": [
+    {
+      "policy": "6101",
+      "outerExcluded": 0,
+      "baseMs": 12.701589999999896,
+      "candidateMs": 19.71763799999985,
+      "pairedMedianRatio": 1.3252903600487926,
+      "packages": [
+        {
+          "source": 1,
+          "bytes": 62768,
+          "addedBytes": 2567
+        },
+        {
+          "source": 2,
+          "bytes": 62906,
+          "addedBytes": 2567
+        }
+      ],
+      "parity": 100,
+      "pass": false
+    },
+    {
+      "policy": "6101",
+      "outerExcluded": 1,
+      "baseMs": 15.274932000000035,
+      "candidateMs": 19.07216900000003,
+      "pairedMedianRatio": 1.161532579058091,
+      "packages": [
+        {
+          "source": 0,
+          "bytes": 63833,
+          "addedBytes": 2566
+        },
+        {
+          "source": 2,
+          "bytes": 62905,
+          "addedBytes": 2566
+        }
+      ],
+      "parity": 100,
+      "pass": true
+    },
+    {
+      "policy": "6101",
+      "outerExcluded": 2,
+      "baseMs": 15.440665999999965,
+      "candidateMs": 17.84862499999963,
+      "pairedMedianRatio": 1.2060871762882204,
+      "packages": [
+        {
+          "source": 0,
+          "bytes": 63834,
+          "addedBytes": 2567
+        },
+        {
+          "source": 1,
+          "bytes": 62768,
+          "addedBytes": 2567
+        }
+      ],
+      "parity": 100,
+      "pass": true
+    },
+    {
+      "policy": "7103",
+      "outerExcluded": 0,
+      "baseMs": 14.045116999999664,
+      "candidateMs": 17.4494109999996,
+      "pairedMedianRatio": 1.1841179055326718,
+      "packages": [
+        {
+          "source": 1,
+          "bytes": 62751,
+          "addedBytes": 2570
+        },
+        {
+          "source": 2,
+          "bytes": 63162,
+          "addedBytes": 2570
+        }
+      ],
+      "parity": 100,
+      "pass": true
+    },
+    {
+      "policy": "7103",
+      "outerExcluded": 1,
+      "baseMs": 15.350334999999177,
+      "candidateMs": 18.40194100000008,
+      "pairedMedianRatio": 1.2211119586235841,
+      "packages": [
+        {
+          "source": 0,
+          "bytes": 63570,
+          "addedBytes": 2565
+        },
+        {
+          "source": 2,
+          "bytes": 63157,
+          "addedBytes": 2565
+        }
+      ],
+      "parity": 100,
+      "pass": true
+    },
+    {
+      "policy": "7103",
+      "outerExcluded": 2,
+      "baseMs": 14.556807000000845,
+      "candidateMs": 17.04650700000002,
+      "pairedMedianRatio": 1.2508254093780318,
+      "packages": [
+        {
+          "source": 0,
+          "bytes": 63569,
+          "addedBytes": 2564
+        },
+        {
+          "source": 1,
+          "bytes": 62745,
+          "addedBytes": 2564
+        }
+      ],
+      "parity": 100,
+      "pass": false
+    },
+    {
+      "policy": "rounded",
+      "outerExcluded": 0,
+      "baseMs": 14.713514000000032,
+      "candidateMs": 17.19430100000045,
+      "pairedMedianRatio": 1.2625303348972163,
+      "packages": [
+        {
+          "source": 1,
+          "bytes": 50981,
+          "addedBytes": 2567
+        },
+        {
+          "source": 2,
+          "bytes": 51460,
+          "addedBytes": 2567
+        }
+      ],
+      "parity": 100,
+      "pass": false
+    },
+    {
+      "policy": "rounded",
+      "outerExcluded": 1,
+      "baseMs": 16.042451999999685,
+      "candidateMs": 20.793582000000242,
+      "pairedMedianRatio": 1.2150147853922626,
+      "packages": [
+        {
+          "source": 0,
+          "bytes": 51919,
+          "addedBytes": 2569
+        },
+        {
+          "source": 2,
+          "bytes": 51462,
+          "addedBytes": 2569
+        }
+      ],
+      "parity": 100,
+      "pass": true
+    },
+    {
+      "policy": "rounded",
+      "outerExcluded": 2,
+      "baseMs": 14.251117999998314,
+      "candidateMs": 18.417263999999705,
+      "pairedMedianRatio": 1.3589132273626647,
+      "packages": [
+        {
+          "source": 0,
+          "bytes": 51914,
+          "addedBytes": 2564
+        },
+        {
+          "source": 1,
+          "bytes": 50978,
+          "addedBytes": 2564
+        }
+      ],
+      "parity": 100,
+      "pass": false
+    }
+  ],
+  "allPass": false
+}
