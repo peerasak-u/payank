@@ -1,0 +1,420 @@
+{
+  "total": {
+    "rows": 544,
+    "positive": 272,
+    "negative": 272,
+    "reason": {
+      "no-certificate": 334,
+      "whole-definition": 27,
+      "not-reachable-selected": 182,
+      "typed-certificate": 1
+    },
+    "typed": {
+      "native": 543,
+      "code": 1
+    },
+    "arms": [
+      {
+        "tp": 193,
+        "pred": 1373,
+        "gold": 1058,
+        "positiveWhole": 193,
+        "negativeWhole": 169,
+        "negativeMarkerTP": 0,
+        "negativeMarkerGold": 786,
+        "exactNegative": 0
+      },
+      {
+        "tp": 195,
+        "pred": 1374,
+        "gold": 1058,
+        "positiveWhole": 193,
+        "negativeWhole": 168,
+        "negativeMarkerTP": 2,
+        "negativeMarkerGold": 786,
+        "exactNegative": 1
+      }
+    ],
+    "reachableFP": 169,
+    "allNativeFP": 169,
+    "fixedReachableFP": 1,
+    "newFP": 0,
+    "lostTrue": 0,
+    "lostExactMarker": 0,
+    "wordF1Pct": [
+      15.878239407651174,
+      16.036184210526315
+    ],
+    "wordDeltaPP": 0.15794480287514112,
+    "pairedWordCI95PP": [
+      0.0,
+      0.4906052013909294
+    ],
+    "reachableFPCorrectionPct": 0.591715976331361,
+    "allNativeFPCorrectionPct": 0.591715976331361,
+    "negativeMarkerRecallPct": [
+      0.0,
+      0.2544529262086514
+    ]
+  },
+  "byPool": {
+    "T370": {
+      "rows": 84,
+      "positive": 42,
+      "negative": 42,
+      "reason": {
+        "no-certificate": 50,
+        "whole-definition": 11,
+        "not-reachable-selected": 23
+      },
+      "typed": {
+        "native": 84
+      },
+      "arms": [
+        {
+          "tp": 34,
+          "pred": 193,
+          "gold": 161,
+          "positiveWhole": 34,
+          "negativeWhole": 27,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 119,
+          "exactNegative": 0
+        },
+        {
+          "tp": 34,
+          "pred": 193,
+          "gold": 161,
+          "positiveWhole": 34,
+          "negativeWhole": 27,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 119,
+          "exactNegative": 0
+        }
+      ],
+      "reachableFP": 27,
+      "allNativeFP": 27,
+      "fixedReachableFP": 0,
+      "newFP": 0,
+      "lostTrue": 0,
+      "lostExactMarker": 0
+    },
+    "T374": {
+      "rows": 160,
+      "positive": 80,
+      "negative": 80,
+      "reason": {
+        "no-certificate": 100,
+        "not-reachable-selected": 56,
+        "whole-definition": 4
+      },
+      "typed": {
+        "native": 160
+      },
+      "arms": [
+        {
+          "tp": 58,
+          "pred": 410,
+          "gold": 322,
+          "positiveWhole": 58,
+          "negativeWhole": 46,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 242,
+          "exactNegative": 0
+        },
+        {
+          "tp": 58,
+          "pred": 410,
+          "gold": 322,
+          "positiveWhole": 58,
+          "negativeWhole": 46,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 242,
+          "exactNegative": 0
+        }
+      ],
+      "reachableFP": 46,
+      "allNativeFP": 46,
+      "fixedReachableFP": 0,
+      "newFP": 0,
+      "lostTrue": 0,
+      "lostExactMarker": 0
+    },
+    "T383": {
+      "rows": 104,
+      "positive": 52,
+      "negative": 52,
+      "reason": {
+        "whole-definition": 4,
+        "no-certificate": 39,
+        "not-reachable-selected": 60,
+        "typed-certificate": 1
+      },
+      "typed": {
+        "native": 103,
+        "code": 1
+      },
+      "arms": [
+        {
+          "tp": 27,
+          "pred": 409,
+          "gold": 198,
+          "positiveWhole": 27,
+          "negativeWhole": 17,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 146,
+          "exactNegative": 0
+        },
+        {
+          "tp": 29,
+          "pred": 410,
+          "gold": 198,
+          "positiveWhole": 27,
+          "negativeWhole": 16,
+          "negativeMarkerTP": 2,
+          "negativeMarkerGold": 146,
+          "exactNegative": 1
+        }
+      ],
+      "reachableFP": 17,
+      "allNativeFP": 17,
+      "fixedReachableFP": 1,
+      "newFP": 0,
+      "lostTrue": 0,
+      "lostExactMarker": 0
+    },
+    "T387": {
+      "rows": 112,
+      "positive": 56,
+      "negative": 56,
+      "reason": {
+        "no-certificate": 95,
+        "not-reachable-selected": 16,
+        "whole-definition": 1
+      },
+      "typed": {
+        "native": 112
+      },
+      "arms": [
+        {
+          "tp": 48,
+          "pred": 176,
+          "gold": 219,
+          "positiveWhole": 48,
+          "negativeWhole": 48,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 163,
+          "exactNegative": 0
+        },
+        {
+          "tp": 48,
+          "pred": 176,
+          "gold": 219,
+          "positiveWhole": 48,
+          "negativeWhole": 48,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 163,
+          "exactNegative": 0
+        }
+      ],
+      "reachableFP": 48,
+      "allNativeFP": 48,
+      "fixedReachableFP": 0,
+      "newFP": 0,
+      "lostTrue": 0,
+      "lostExactMarker": 0
+    },
+    "T389": {
+      "rows": 84,
+      "positive": 42,
+      "negative": 42,
+      "reason": {
+        "not-reachable-selected": 27,
+        "no-certificate": 50,
+        "whole-definition": 7
+      },
+      "typed": {
+        "native": 84
+      },
+      "arms": [
+        {
+          "tp": 26,
+          "pred": 185,
+          "gold": 158,
+          "positiveWhole": 26,
+          "negativeWhole": 31,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 116,
+          "exactNegative": 0
+        },
+        {
+          "tp": 26,
+          "pred": 185,
+          "gold": 158,
+          "positiveWhole": 26,
+          "negativeWhole": 31,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 116,
+          "exactNegative": 0
+        }
+      ],
+      "reachableFP": 31,
+      "allNativeFP": 31,
+      "fixedReachableFP": 0,
+      "newFP": 0,
+      "lostTrue": 0,
+      "lostExactMarker": 0,
+      "wordF1Pct": [
+        15.160349854227405,
+        15.160349854227405
+      ],
+      "wordDeltaPP": 0.0,
+      "pairedWordCI95PP": [
+        0.0,
+        0.0
+      ],
+      "reachableFPCorrectionPct": 0.0,
+      "allNativeFPCorrectionPct": 0.0,
+      "negativeMarkerRecallPct": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "byFold": [
+    {
+      "rows": 198,
+      "positive": 99,
+      "negative": 99,
+      "reason": {
+        "no-certificate": 132,
+        "whole-definition": 9,
+        "not-reachable-selected": 56,
+        "typed-certificate": 1
+      },
+      "typed": {
+        "native": 197,
+        "code": 1
+      },
+      "arms": [
+        {
+          "tp": 75,
+          "pred": 446,
+          "gold": 373,
+          "positiveWhole": 75,
+          "negativeWhole": 67,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 274,
+          "exactNegative": 0
+        },
+        {
+          "tp": 77,
+          "pred": 447,
+          "gold": 373,
+          "positiveWhole": 75,
+          "negativeWhole": 66,
+          "negativeMarkerTP": 2,
+          "negativeMarkerGold": 274,
+          "exactNegative": 1
+        }
+      ],
+      "reachableFP": 67,
+      "allNativeFP": 67,
+      "fixedReachableFP": 1,
+      "newFP": 0,
+      "lostTrue": 0,
+      "lostExactMarker": 0
+    },
+    {
+      "rows": 180,
+      "positive": 90,
+      "negative": 90,
+      "reason": {
+        "no-certificate": 109,
+        "not-reachable-selected": 61,
+        "whole-definition": 10
+      },
+      "typed": {
+        "native": 180
+      },
+      "arms": [
+        {
+          "tp": 65,
+          "pred": 458,
+          "gold": 346,
+          "positiveWhole": 65,
+          "negativeWhole": 54,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 256,
+          "exactNegative": 0
+        },
+        {
+          "tp": 65,
+          "pred": 458,
+          "gold": 346,
+          "positiveWhole": 65,
+          "negativeWhole": 54,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 256,
+          "exactNegative": 0
+        }
+      ],
+      "reachableFP": 54,
+      "allNativeFP": 54,
+      "fixedReachableFP": 0,
+      "newFP": 0,
+      "lostTrue": 0,
+      "lostExactMarker": 0
+    },
+    {
+      "rows": 166,
+      "positive": 83,
+      "negative": 83,
+      "reason": {
+        "not-reachable-selected": 65,
+        "no-certificate": 93,
+        "whole-definition": 8
+      },
+      "typed": {
+        "native": 166
+      },
+      "arms": [
+        {
+          "tp": 53,
+          "pred": 469,
+          "gold": 339,
+          "positiveWhole": 53,
+          "negativeWhole": 48,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 256,
+          "exactNegative": 0
+        },
+        {
+          "tp": 53,
+          "pred": 469,
+          "gold": 339,
+          "positiveWhole": 53,
+          "negativeWhole": 48,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 256,
+          "exactNegative": 0
+        }
+      ],
+      "reachableFP": 48,
+      "allNativeFP": 48,
+      "fixedReachableFP": 0,
+      "newFP": 0,
+      "lostTrue": 0,
+      "lostExactMarker": 0
+    }
+  ],
+  "pairs": 272,
+  "groups": 272,
+  "oldRows": 460,
+  "freshRows": 84,
+  "pooledGate": false,
+  "freshGate": false,
+  "supportPass": false,
+  "gate": false,
+  "runtimeMeasured": false
+}
