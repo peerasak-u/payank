@@ -1,0 +1,87 @@
+{
+  "initialRawSelection": 540,
+  "manualVeto": {
+    "wiki": 77,
+    "tatoeba": 10,
+    "wisesight": 22
+  },
+  "candidateRows": 431,
+  "sourceCounts": {
+    "wiki": 133,
+    "tatoeba": 130,
+    "wisesight": 168
+  },
+  "sourceLengthCounts": {
+    "('wiki', '41-79')": 65,
+    "('wiki', '80-180')": 68,
+    "('tatoeba', '14-40')": 78,
+    "('tatoeba', '41-79')": 50,
+    "('tatoeba', '80-180')": 2,
+    "('wisesight', '14-40')": 58,
+    "('wisesight', '41-79')": 60,
+    "('wisesight', '80-180')": 50
+  },
+  "wikiTopics": {
+    "geography-nature": 28,
+    "science-tech": 22,
+    "history-culture": 24,
+    "society-institution": 21,
+    "art-media": 19,
+    "general": 19
+  },
+  "wikiDistinctArticles": 133,
+  "tatoebaDistinctAttributedOwners": 21,
+  "tatoebaOriginal": 23,
+  "exactRawSourceReadback": {
+    "wiki": 133,
+    "tatoeba": 130,
+    "wisesight": 168
+  },
+  "batches": [
+    {
+      "wiki": 19,
+      "wisesight": 24,
+      "tatoeba": 19,
+      "rows": 62
+    },
+    {
+      "tatoeba": 19,
+      "wisesight": 24,
+      "wiki": 19,
+      "rows": 62
+    },
+    {
+      "wiki": 19,
+      "wisesight": 24,
+      "tatoeba": 19,
+      "rows": 62
+    },
+    {
+      "tatoeba": 19,
+      "wisesight": 24,
+      "wiki": 19,
+      "rows": 62
+    },
+    {
+      "tatoeba": 18,
+      "wisesight": 24,
+      "wiki": 19,
+      "rows": 61
+    },
+    {
+      "wisesight": 24,
+      "wiki": 19,
+      "tatoeba": 18,
+      "rows": 61
+    },
+    {
+      "wiki": 19,
+      "tatoeba": 18,
+      "wisesight": 24,
+      "rows": 61
+    }
+  ],
+  "status": "frozen raw-only candidate; no labels, requires root sealed official/retired raw overlap veto before annotation",
+  "officialBenchmarkAccess": false,
+  "retiredHeldAccess": false
+}

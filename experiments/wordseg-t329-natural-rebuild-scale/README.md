@@ -1,0 +1,21 @@
+# T329 — new natural-domain training corpus
+
+This is a new raw-only rebuild intended to restore some *domain coverage* absent from the recovered v13 checkpoint. It is not the lost historical T157/T164 corpus, does not reproduce their exact labels and cannot inherit any historical score.
+
+## Primary sources
+
+- **Wiki: 133 independent articles** from Thai Wikimedia 20231101.th, exact HF dataset revision 3e1f92c331f318af862b87e2319ed5dc26d80f5d, third Parquet shard verified against its upstream LFS SHA-256. Source card identifies CC BY-SA 3.0 / GFDL and applicable Wikimedia terms; preserve attribution and review share-alike/derivative obligations before distribution. No Wikimedia API scraping or rate-limit circumvention. One contextual paragraph/excerpt per distinct article; broad geographic/nature, science/tech, history/culture, institutions/society, art/media and general topics.
+- **Tatoeba: 130 sentences** from official Thai detailed and base weekly exports. Default CC BY 2.0 France grant verified in official downloads and terms, private provenance contains original sentence URL and contributor attribution. 21 attributed source owners, 23 actual original-language rows (base=0); the rest translations. Some data is also available under CC0, but no per-sentence CC0 membership assumed here, so all retained rows carry default attribution terms.
+- **Wisesight: 168 real public social messages** from the exact v1.1 primary source at 79d280456097021e5e18fb308f4107190ce7d666, CC0 1.0. Primary docs explicitly state private/protected messages excluded and personally identifiable information removed or masked; additional stringent raw-only regex and manual privacy veto applied. Excluded the entire historical T164 line windows (1,350 raw lines across three original source files), plus all q file not downloaded. No source sentiment or word segmentation label used. Pooled all remaining raw rows by length, not sentiment categories. Real social text has informal spellings and commercial/product bias, not representative of all spontaneous Thai chat.
+
+## Frozen raw quality gate
+
+- Initial deterministic 540 candidate target across three sources, selected independently of models/gold. Overlap veto against 13,090 unique normalized recovered v13 and earlier training/raw source strings: exact, normalized containment, char-five Jaccard and near-containment; same gate against within-cohort rows. Not proof of semantic uniqueness or known missing historical rows.
+- Initial source-only Wiki pilot found short category/list fragments; before annotation or any model feedback, tightened minimum to 41 normalized characters, early expository paragraphs, verbal predicate heuristics, and mid/long quotas while retaining six topic groups. No official/retired data used here.
+- Manual post-selection source-quality and privacy review eliminated 109 rows (77 Wiki, 10 Tatoeba, 22 Wisesight). Rejected damaged markup/missing formulae, dangling cutoffs, malformed translations, visible names/contact-like details/specific personal events and extreme repetition. No forced fill. Conservative filter reduces variety; do not interpret this as a guarantee that every public raw text is free of all residual PII.
+- **431 rows frozen**: Wiki 133, Tatoeba 130, Wisesight 168. Exact source readback verified for all 431 (original doc offsets/line IDs/sentence IDs and source contributor provenance). Seven blind batches 62/62/62/62/61/61/61, each 19 Wiki, 24 Wisesight and 18–19 Tatoeba.
+- No source segmentation labels, annotator output, official benchmark rows or scores, or retired evaluation material accessed. Root must run independent sealed official and retired held raw overlap veto before blind annotation; any rejected rows remain excluded without replacement. No training or accuracy claim yet.
+
+## Publication boundary
+
+Public-safe: this README, source-manifest.json (primary public source URLs, licenses and public corpus artifact digests), prereg.json, selection-aggregate.json, freeze-aggregate.json, reproducible extraction code. Do not publish raw source material, raw candidate/provenance/labels, private source row positions, individual IDs, freeze hashes, manual rejection maps, or any derivative weights without separate source-license review. All textual artifacts remain in private research storage.

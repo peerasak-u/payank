@@ -1,0 +1,26 @@
+{
+  "experiment": "T329 natural training rebuild scale",
+  "scope": "New raw-only corpus to approximate missing historical natural-domain coverage, not restoration of old exact rows/labels. No benchmark data, model score, source segmentation labels, retired held data used here. Root's sealed official and retired raw veto required before annotation.",
+  "target": 540,
+  "sources": [
+    {
+      "family": "wiki",
+      "target": 210,
+      "source": "Pinned 20231101.th shard #2 at HF exact revision; one excerpt per article, 6 coarse topic buckets (35 each) and length strata; public attribution and CC BY-SA/GFDL provenance"
+    },
+    {
+      "family": "tatoeba",
+      "target": 140,
+      "source": "Official current Thai detailed/base export CC BY 2.0 FR, owner attribution required; prefer actual original where available, otherwise translation; length strata and owner caps"
+    },
+    {
+      "family": "wisesight",
+      "target": 190,
+      "source": "Primary v1.1 exact commit, source-only plain raw files, CC0 1.0. Exclude entire historical T164 source-line ranges (q entirely excluded), no sentiment/wordseg labels used, pool all remaining categories and length strata."
+    }
+  ],
+  "rawQC": "Keep exact visible source text (boundary trim only), 14\u2013180 normalized characters, Thai majority, reject malformed Unicode, markup/list-like fragments, URLs/contact/address-like/social account identifiers, numeric sequences >=9 digits, handles/hashtags in social text. Wisesight source itself removes/masks PII but further conservative rejection required; manual privacy screening before annotation. No model/pseudo-label selection.",
+  "dedup": "Against recovered v13, known prior training/raw author cohorts and recent train-source pools; NFC, casefold, alnum/marks; exact; containment when shorter length >=12; char5 Jaccard>=.8; or overlap>=.95 of smaller with length ratio>=.6. Within-cohort same gate. Source-specific stable hash ranks and no near duplicates. Parent sealed veto independently.",
+  "frozenBatches": "8 blind groups, balance source and length strata, 60\u201390 rows each; provenance kept separately.",
+  "sourceQCRevision": "Initial blind source-only pilot displayed numerous short Wikipedia category/heading strings; before any annotation/model exposure, revise Wiki floor to 41 normalized chars and prefer first coherent expository paragraph/matched excerpt; 6 topic buckets \u00d7 35 remain. Wiki length targets 17 mid (41\u201379) and 18 long (80\u2013180) each. Raw social and Tatoeba criteria unchanged; manual privacy/quality veto may reduce count."
+}

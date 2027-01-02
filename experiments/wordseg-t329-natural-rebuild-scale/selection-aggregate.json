@@ -1,0 +1,105 @@
+{
+  "candidatePool": {
+    "wiki": 13677,
+    "tatoeba": 5579,
+    "wisesight": 15158
+  },
+  "sourceRefCounts": {
+    "../rebuild/v13-private.jsonl": 10698,
+    "../T275-author-tech/author.private.jsonl": 60,
+    "../T275-author-daily/author.private.jsonl": 60,
+    "../T288-author-daily/candidate.private.jsonl": 179,
+    "../T288-author-technical/author.private.jsonl": 144,
+    "../T293-context-data/author-map-private.jsonl": 120,
+    "../T295-targeted-pair-qa/map-private.jsonl": 118,
+    "../T305-fresh-data/raw-private.jsonl": 154,
+    "../T305-fresh-data/formal-ccby46-provenance-private.jsonl": 46,
+    "../T305-fresh-data/wikibooks-raw-private.jsonl": 16,
+    "../T305-fresh-data/journal-expanded-raw-private.jsonl": 62,
+    "../T311-vistec-train-source/cohort-raw-private.jsonl": 1600,
+    "../T312-human-long-anchored-silver/raw-b0.jsonl": 30,
+    "../T312-human-long-anchored-silver/raw-b1.jsonl": 30,
+    "../T312-human-long-anchored-silver/raw-b2.jsonl": 30,
+    "../T314-active-source-hard/raw-b0.jsonl": 90,
+    "../T314-active-source-hard/raw-b1.jsonl": 90,
+    "../T314-active-source-hard/raw-b2.jsonl": 90,
+    "../T316-heterogeneous-silver/raw-b0.jsonl": 30,
+    "../T316-heterogeneous-silver/raw-b1.jsonl": 30,
+    "../T319-active-random-control/raw-random.jsonl": 60,
+    "../T322-manual-short-prose/raw-b0.jsonl": 30,
+    "../T322-manual-short-prose/raw-b1.jsonl": 30,
+    "../T322-manual-short-prose/raw-b2.jsonl": 30
+  },
+  "normalizedUniqueTrainRefs": 13090,
+  "filterCounts": {
+    "wiki": {
+      "doc-sample": 31835,
+      "wiki-no-predicate": 7962,
+      "doc-eligible": 13677,
+      "format": 5473,
+      "length": 18493,
+      "thai-low": 5561,
+      "biography-skip": 5013,
+      "wiki-quality": 6108,
+      "doc-format": 484,
+      "wiki-dangling": 2509,
+      "wiki-heading": 763,
+      "wiki-paren": 905,
+      "no-eligible-doc": 2230,
+      "privacy": 298,
+      "malformed-mark": 29,
+      "wiki-category-like": 9
+    },
+    "tatoeba": {
+      "eligible": 5579,
+      "length": 1214,
+      "owner-unavailable": 67,
+      "thai-low": 3,
+      "malformed-mark": 2
+    },
+    "wisesight": {
+      "length": 7219,
+      "historical-window-excluded": 1350,
+      "eligible": 15158,
+      "thai-low": 796,
+      "privacy": 1320,
+      "format": 321,
+      "malformed-mark": 11
+    }
+  },
+  "nearRejectedDuringSelection": {
+    "wiki": 4,
+    "tatoeba": 180
+  },
+  "selected": 540,
+  "sourceCounts": {
+    "wiki": 210,
+    "tatoeba": 140,
+    "wisesight": 190
+  },
+  "sourceLengthCounts": {
+    "('wiki', '41-79')": 102,
+    "('wiki', '80-180')": 108,
+    "('tatoeba', '14-40')": 80,
+    "('tatoeba', '41-79')": 55,
+    "('tatoeba', '80-180')": 5,
+    "('wisesight', '14-40')": 60,
+    "('wisesight', '41-79')": 65,
+    "('wisesight', '80-180')": 65
+  },
+  "wikiTopics": {
+    "geography-nature": 35,
+    "science-tech": 35,
+    "history-culture": 35,
+    "society-institution": 35,
+    "art-media": 35,
+    "general": 35
+  },
+  "wikiUniqueArticles": 210,
+  "tatoebaDistinctOwners": 24,
+  "tatoebaOriginal": 26,
+  "tatoebaMaxRowsPerOwner": 35,
+  "officialBenchmarkAccess": false,
+  "retiredHeldAccess": false,
+  "status": "raw candidates before manual privacy/quality QC and sealed root veto; no labels"
+}
