@@ -1,0 +1,29 @@
+[
+  {
+    "matchedOldPairs": 2218,
+    "fold": 0,
+    "oldPositions": 216135,
+    "appendPositions": 34639,
+    "wholeOldPrefixExact": true,
+    "unchangedTargetsAndWeights": true,
+    "oldOnlySpans": 13254
+  },
+  {
+    "matchedOldPairs": 2293,
+    "fold": 1,
+    "oldPositions": 215683,
+    "appendPositions": 34639,
+    "wholeOldPrefixExact": true,
+    "unchangedTargetsAndWeights": true,
+    "oldOnlySpans": 13292
+  },
+  {
+    "matchedOldPairs": 2255,
+    "fold": 2,
+    "oldPositions": 218014,
+    "appendPositions": 34639,
+    "wholeOldPrefixExact": true,
+    "unchangedTargetsAndWeights": true,
+    "oldOnlySpans": 13492
+  }
+]
