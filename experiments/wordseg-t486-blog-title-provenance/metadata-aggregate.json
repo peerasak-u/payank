@@ -1,0 +1,6 @@
+{
+  "scope": "one projected title/URL/date metadata request only; no bodies retained",
+  "errorType": "AssertionError",
+  "reason": "partial metadata request failed or projection not proven",
+  "metadataPass": false
+}

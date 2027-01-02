@@ -1,0 +1,14 @@
+{
+  "scope": "pinned pre-2022-11-01 GitHub metadata and governance docs only, no editorial bodies",
+  "commit": "ef32f61bbbd3be0ac16df1935b22b4c8d890c1b8",
+  "tree": "7a7565e7aae923ff4ab0455130a3362e1b3a481b",
+  "dateUTC": "2022-08-03T12:35:51Z",
+  "totalDistinctPaths": 133,
+  "distinctBlobs": 133,
+  "sizeAtLeast1500": 119,
+  "size600to1499": 11,
+  "size200to599": 3,
+  "license": "CC BY 4.0 International",
+  "governanceBlobHashVerified": true,
+  "metadataPass": true
+}

@@ -1,0 +1,2 @@
+# T486 — Blogger partial metadata not established
+One bounded GData title/link/published/updated partial-response request failed a strict assertion (projection, geometry or size could not be established); no raw posts, summaries or title inventory retained. Stop this route, no full feed or article acquisition. T484 site-level license and archive inventory remain metadata pass, but title-first screening still unqualified. Do not infer that source is unsuitable or that titles are absent. No training or evaluation.

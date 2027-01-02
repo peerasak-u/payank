@@ -1,0 +1,8 @@
+{
+  "scope": "zero-row publisher metadata and URL-only sitemap; no article bodies or author identities",
+  "feedPreCutoffCount": 143,
+  "sitemapPostCount": 146,
+  "sitemapPreCutoffCount": 143,
+  "siteScopeLicenseDeclarationPresent": true,
+  "metadataPass": true
+}
