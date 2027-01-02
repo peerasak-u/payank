@@ -1,0 +1,22 @@
+{
+  "scope": "exact T446 eligible historic FIT only",
+  "rows": 1821,
+  "roots": 1610,
+  "hardPositions": 55243,
+  "classes": [
+    {
+      "class": 0,
+      "n": 41298,
+      "rawMass": 51054.0,
+      "weightSum": 41298.0
+    },
+    {
+      "class": 1,
+      "n": 13945,
+      "rawMass": 16296.0,
+      "weightSum": 13944.999999999998
+    }
+  ],
+  "exactOriginalMatrixAndMarks": true,
+  "excludedOldCertRoots": true
+}

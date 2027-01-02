@@ -1,0 +1,22 @@
+{
+  "source": "IoT Engineering Education pinned project; extracted paragraphs not final accepted",
+  "pagesSelected": 89,
+  "pageStatusCount": 89,
+  "rows": 420,
+  "roots": 86,
+  "byCategory": {
+    "esp32": 105,
+    "fpga": 65,
+    "electronics": 167,
+    "arduino": 79,
+    "sensors": 4
+  },
+  "rejectCounts": {
+    "nonprose": 2319,
+    "length": 1399,
+    "metadata_or_risky": 949,
+    "thai_ratio": 561
+  },
+  "candidateRootCap": 8,
+  "preManualPass": true
+}

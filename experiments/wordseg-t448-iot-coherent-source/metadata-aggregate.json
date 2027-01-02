@@ -1,0 +1,14 @@
+{
+  "source": "same pinned IoT source, disjoint T447 root inventory, eval-only",
+  "excludedT447Roots": 80,
+  "selected": 89,
+  "byCategory": {
+    "esp32": 23,
+    "fpga": 14,
+    "electronics": 32,
+    "arduino": 19,
+    "sensors": 1
+  },
+  "noPriorRoots": true,
+  "pass": true
+}

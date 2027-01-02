@@ -1,0 +1,13 @@
+{
+  "candidates": 420,
+  "selected": 153,
+  "roots": 72,
+  "categoryCounts": {
+    "arduino": 32,
+    "electronics": 59,
+    "esp32": 38,
+    "fpga": 23,
+    "sensors": 1
+  },
+  "pass": true
+}

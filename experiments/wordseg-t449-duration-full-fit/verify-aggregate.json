@@ -1,0 +1,25 @@
+{
+  "scope": "exact own FIT raw; no scoring or labels",
+  "packages": 4,
+  "tokenChecks": 7284,
+  "timing100": {
+    "C-s6101-ep4": {
+      "medianMs": 16.322497000000112,
+      "runs": 15
+    },
+    "C-s6101-ep16": {
+      "medianMs": 15.783468999999968,
+      "runs": 15
+    },
+    "C-s7103-ep4": {
+      "medianMs": 17.147711000000527,
+      "runs": 15
+    },
+    "C-s7103-ep16": {
+      "medianMs": 16.322359999999208,
+      "runs": 15
+    }
+  },
+  "sampleRows": 100,
+  "exact": true
+}
