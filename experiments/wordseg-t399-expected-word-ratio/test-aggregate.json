@@ -1,0 +1,7 @@
+{
+  "syntheticRuns": 100,
+  "maxFiniteDifferenceAbs": 1.8128276657591869e-10,
+  "maxEnumerationAbs": 6.661338147750939e-16,
+  "maxRatioOfExpectationsVsExpectedRatioDifference": 0.01104180322057191,
+  "maskAndFixedAccounting": "Verified in separate extractor; fixed constants included in synthetic tests."
+}

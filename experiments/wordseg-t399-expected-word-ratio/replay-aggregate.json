@@ -1,0 +1,41 @@
+{
+  "scope": "Original T341 replay unchanged arithmetic/RNG; latent and AdaGrad serialized at ep4, every saved checkpoint/config byte exact. No score/evaluation.",
+  "models": [
+    {
+      "fold": 0,
+      "seed": 6101,
+      "exactCheckpointFiles": 8,
+      "stateBytes": 9437196
+    },
+    {
+      "fold": 0,
+      "seed": 7103,
+      "exactCheckpointFiles": 8,
+      "stateBytes": 9437196
+    },
+    {
+      "fold": 1,
+      "seed": 6101,
+      "exactCheckpointFiles": 8,
+      "stateBytes": 9437196
+    },
+    {
+      "fold": 1,
+      "seed": 7103,
+      "exactCheckpointFiles": 8,
+      "stateBytes": 9437196
+    },
+    {
+      "fold": 2,
+      "seed": 6101,
+      "exactCheckpointFiles": 8,
+      "stateBytes": 9437196
+    },
+    {
+      "fold": 2,
+      "seed": 7103,
+      "exactCheckpointFiles": 8,
+      "stateBytes": 9437196
+    }
+  ]
+}
