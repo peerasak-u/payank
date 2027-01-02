@@ -1,0 +1,207 @@
+{
+  "strictRows": 8445,
+  "sourceRows": {
+    "coverage": 4256,
+    "wiki": 1350,
+    "authored_other": 1158,
+    "sentence_corpora": 1681
+  },
+  "sourceLengthStats": {
+    "coverage|7+other": {
+      "goldSpans": 5142,
+      "exactSpans": 4408,
+      "spansWithFalseCuts": 548,
+      "falseCuts": 610,
+      "goldBoundaries": 8041,
+      "missedCuts": 188
+    },
+    "coverage|1-3": {
+      "goldSpans": 17645,
+      "exactSpans": 16854,
+      "spansWithFalseCuts": 46,
+      "falseCuts": 52,
+      "goldBoundaries": 9391,
+      "missedCuts": 184
+    },
+    "coverage|4-6": {
+      "goldSpans": 13636,
+      "exactSpans": 12351,
+      "spansWithFalseCuts": 608,
+      "falseCuts": 810,
+      "goldBoundaries": 16828,
+      "missedCuts": 425
+    },
+    "coverage|7+ThaiOOV": {
+      "goldSpans": 1434,
+      "exactSpans": 769,
+      "spansWithFalseCuts": 557,
+      "falseCuts": 624,
+      "goldBoundaries": 2311,
+      "missedCuts": 159
+    },
+    "wiki|1-3": {
+      "goldSpans": 7038,
+      "exactSpans": 6717,
+      "spansWithFalseCuts": 6,
+      "falseCuts": 8,
+      "goldBoundaries": 5093,
+      "missedCuts": 60
+    },
+    "wiki|7+other": {
+      "goldSpans": 3189,
+      "exactSpans": 2757,
+      "spansWithFalseCuts": 260,
+      "falseCuts": 313,
+      "goldBoundaries": 5257,
+      "missedCuts": 151
+    },
+    "wiki|4-6": {
+      "goldSpans": 5991,
+      "exactSpans": 5174,
+      "spansWithFalseCuts": 368,
+      "falseCuts": 712,
+      "goldBoundaries": 7822,
+      "missedCuts": 227
+    },
+    "wiki|7+ThaiOOV": {
+      "goldSpans": 1885,
+      "exactSpans": 1280,
+      "spansWithFalseCuts": 468,
+      "falseCuts": 526,
+      "goldBoundaries": 3175,
+      "missedCuts": 165
+    },
+    "authored_other|1-3": {
+      "goldSpans": 5689,
+      "exactSpans": 5421,
+      "spansWithFalseCuts": 8,
+      "falseCuts": 9,
+      "goldBoundaries": 2395,
+      "missedCuts": 63
+    },
+    "authored_other|4-6": {
+      "goldSpans": 5383,
+      "exactSpans": 5025,
+      "spansWithFalseCuts": 130,
+      "falseCuts": 136,
+      "goldBoundaries": 6365,
+      "missedCuts": 153
+    },
+    "authored_other|7+other": {
+      "goldSpans": 2321,
+      "exactSpans": 2116,
+      "spansWithFalseCuts": 155,
+      "falseCuts": 176,
+      "goldBoundaries": 3641,
+      "missedCuts": 48
+    },
+    "authored_other|7+ThaiOOV": {
+      "goldSpans": 495,
+      "exactSpans": 231,
+      "spansWithFalseCuts": 233,
+      "falseCuts": 260,
+      "goldBoundaries": 800,
+      "missedCuts": 56
+    },
+    "sentence_corpora|4-6": {
+      "goldSpans": 3606,
+      "exactSpans": 3427,
+      "spansWithFalseCuts": 70,
+      "falseCuts": 70,
+      "goldBoundaries": 4519,
+      "missedCuts": 66
+    },
+    "sentence_corpora|1-3": {
+      "goldSpans": 6161,
+      "exactSpans": 6052,
+      "spansWithFalseCuts": 4,
+      "falseCuts": 6,
+      "goldBoundaries": 3206,
+      "missedCuts": 31
+    },
+    "sentence_corpora|7+other": {
+      "goldSpans": 962,
+      "exactSpans": 885,
+      "spansWithFalseCuts": 66,
+      "falseCuts": 67,
+      "goldBoundaries": 1527,
+      "missedCuts": 12
+    },
+    "sentence_corpora|7+ThaiOOV": {
+      "goldSpans": 119,
+      "exactSpans": 48,
+      "spansWithFalseCuts": 58,
+      "falseCuts": 67,
+      "goldBoundaries": 183,
+      "missedCuts": 16
+    }
+  },
+  "errorPopulation": {
+    "false|coverage|7+other": 610,
+    "miss|coverage|4-6": 425,
+    "miss|coverage|7+other": 188,
+    "miss|coverage|1-3": 184,
+    "false|coverage|4-6": 810,
+    "false|coverage|7+ThaiOOV": 624,
+    "miss|coverage|7+ThaiOOV": 159,
+    "false|coverage|1-3": 52,
+    "false|wiki|7+other": 313,
+    "false|wiki|4-6": 712,
+    "miss|wiki|4-6": 227,
+    "miss|wiki|7+ThaiOOV": 165,
+    "false|wiki|7+ThaiOOV": 526,
+    "miss|wiki|7+other": 151,
+    "miss|wiki|1-3": 60,
+    "false|wiki|1-3": 8,
+    "miss|authored_other|4-6": 153,
+    "false|authored_other|7+other": 176,
+    "false|authored_other|7+ThaiOOV": 260,
+    "miss|authored_other|1-3": 63,
+    "miss|authored_other|7+other": 48,
+    "false|authored_other|4-6": 136,
+    "miss|authored_other|7+ThaiOOV": 56,
+    "false|authored_other|1-3": 9,
+    "false|sentence_corpora|7+other": 67,
+    "false|sentence_corpora|4-6": 70,
+    "false|sentence_corpora|7+ThaiOOV": 67,
+    "miss|sentence_corpora|4-6": 66,
+    "miss|sentence_corpora|1-3": 31,
+    "miss|sentence_corpora|7+other": 12,
+    "miss|sentence_corpora|7+ThaiOOV": 16,
+    "false|sentence_corpora|1-3": 6
+  },
+  "sampleCounts": {
+    "false|authored_other|1-3": 4,
+    "false|authored_other|4-6": 4,
+    "false|authored_other|7+ThaiOOV": 3,
+    "false|authored_other|7+other": 3,
+    "false|coverage|1-3": 3,
+    "false|coverage|4-6": 3,
+    "false|coverage|7+ThaiOOV": 3,
+    "false|coverage|7+other": 3,
+    "false|sentence_corpora|1-3": 3,
+    "false|sentence_corpora|4-6": 3,
+    "false|sentence_corpora|7+ThaiOOV": 3,
+    "false|sentence_corpora|7+other": 3,
+    "false|wiki|1-3": 3,
+    "false|wiki|4-6": 3,
+    "false|wiki|7+ThaiOOV": 3,
+    "false|wiki|7+other": 3,
+    "miss|authored_other|1-3": 4,
+    "miss|authored_other|4-6": 4,
+    "miss|authored_other|7+ThaiOOV": 3,
+    "miss|authored_other|7+other": 3,
+    "miss|coverage|1-3": 3,
+    "miss|coverage|4-6": 3,
+    "miss|coverage|7+ThaiOOV": 3,
+    "miss|coverage|7+other": 3,
+    "miss|sentence_corpora|1-3": 3,
+    "miss|sentence_corpora|4-6": 3,
+    "miss|sentence_corpora|7+ThaiOOV": 3,
+    "miss|sentence_corpora|7+other": 3,
+    "miss|wiki|1-3": 3,
+    "miss|wiki|4-6": 3,
+    "miss|wiki|7+ThaiOOV": 3,
+    "miss|wiki|7+other": 3
+  }
+}

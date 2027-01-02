@@ -1,0 +1,371 @@
+{
+  "strictRows": 8445,
+  "sourceRows": {
+    "coverage": 4256,
+    "wiki": 1350,
+    "authored_other": 1158,
+    "sentence_corpora": 1681
+  },
+  "sourceLengthStats": {
+    "coverage|7+other": {
+      "goldSpans": 5142,
+      "exactSpans": 4408,
+      "spansWithFalseCuts": 548,
+      "falseCuts": 610,
+      "goldBoundaries": 8041,
+      "missedCuts": 188
+    },
+    "coverage|1-3": {
+      "goldSpans": 17645,
+      "exactSpans": 16854,
+      "spansWithFalseCuts": 46,
+      "falseCuts": 52,
+      "goldBoundaries": 9391,
+      "missedCuts": 184
+    },
+    "coverage|4-6": {
+      "goldSpans": 13636,
+      "exactSpans": 12351,
+      "spansWithFalseCuts": 608,
+      "falseCuts": 810,
+      "goldBoundaries": 16828,
+      "missedCuts": 425
+    },
+    "coverage|7+ThaiOOV": {
+      "goldSpans": 1434,
+      "exactSpans": 769,
+      "spansWithFalseCuts": 557,
+      "falseCuts": 624,
+      "goldBoundaries": 2311,
+      "missedCuts": 159
+    },
+    "wiki|1-3": {
+      "goldSpans": 7038,
+      "exactSpans": 6717,
+      "spansWithFalseCuts": 6,
+      "falseCuts": 8,
+      "goldBoundaries": 5093,
+      "missedCuts": 60
+    },
+    "wiki|7+other": {
+      "goldSpans": 3189,
+      "exactSpans": 2757,
+      "spansWithFalseCuts": 260,
+      "falseCuts": 313,
+      "goldBoundaries": 5257,
+      "missedCuts": 151
+    },
+    "wiki|4-6": {
+      "goldSpans": 5991,
+      "exactSpans": 5174,
+      "spansWithFalseCuts": 368,
+      "falseCuts": 712,
+      "goldBoundaries": 7822,
+      "missedCuts": 227
+    },
+    "wiki|7+ThaiOOV": {
+      "goldSpans": 1885,
+      "exactSpans": 1280,
+      "spansWithFalseCuts": 468,
+      "falseCuts": 526,
+      "goldBoundaries": 3175,
+      "missedCuts": 165
+    },
+    "authored_other|1-3": {
+      "goldSpans": 5689,
+      "exactSpans": 5421,
+      "spansWithFalseCuts": 8,
+      "falseCuts": 9,
+      "goldBoundaries": 2395,
+      "missedCuts": 63
+    },
+    "authored_other|4-6": {
+      "goldSpans": 5383,
+      "exactSpans": 5025,
+      "spansWithFalseCuts": 130,
+      "falseCuts": 136,
+      "goldBoundaries": 6365,
+      "missedCuts": 153
+    },
+    "authored_other|7+other": {
+      "goldSpans": 2321,
+      "exactSpans": 2116,
+      "spansWithFalseCuts": 155,
+      "falseCuts": 176,
+      "goldBoundaries": 3641,
+      "missedCuts": 48
+    },
+    "authored_other|7+ThaiOOV": {
+      "goldSpans": 495,
+      "exactSpans": 231,
+      "spansWithFalseCuts": 233,
+      "falseCuts": 260,
+      "goldBoundaries": 800,
+      "missedCuts": 56
+    },
+    "sentence_corpora|4-6": {
+      "goldSpans": 3606,
+      "exactSpans": 3427,
+      "spansWithFalseCuts": 70,
+      "falseCuts": 70,
+      "goldBoundaries": 4519,
+      "missedCuts": 66
+    },
+    "sentence_corpora|1-3": {
+      "goldSpans": 6161,
+      "exactSpans": 6052,
+      "spansWithFalseCuts": 4,
+      "falseCuts": 6,
+      "goldBoundaries": 3206,
+      "missedCuts": 31
+    },
+    "sentence_corpora|7+other": {
+      "goldSpans": 962,
+      "exactSpans": 885,
+      "spansWithFalseCuts": 66,
+      "falseCuts": 67,
+      "goldBoundaries": 1527,
+      "missedCuts": 12
+    },
+    "sentence_corpora|7+ThaiOOV": {
+      "goldSpans": 119,
+      "exactSpans": 48,
+      "spansWithFalseCuts": 58,
+      "falseCuts": 67,
+      "goldBoundaries": 183,
+      "missedCuts": 16
+    }
+  },
+  "errorPopulation": {
+    "false|coverage|7+other": 610,
+    "miss|coverage|4-6": 425,
+    "miss|coverage|7+other": 188,
+    "miss|coverage|1-3": 184,
+    "false|coverage|4-6": 810,
+    "false|coverage|7+ThaiOOV": 624,
+    "miss|coverage|7+ThaiOOV": 159,
+    "false|coverage|1-3": 52,
+    "false|wiki|7+other": 313,
+    "false|wiki|4-6": 712,
+    "miss|wiki|4-6": 227,
+    "miss|wiki|7+ThaiOOV": 165,
+    "false|wiki|7+ThaiOOV": 526,
+    "miss|wiki|7+other": 151,
+    "miss|wiki|1-3": 60,
+    "false|wiki|1-3": 8,
+    "miss|authored_other|4-6": 153,
+    "false|authored_other|7+other": 176,
+    "false|authored_other|7+ThaiOOV": 260,
+    "miss|authored_other|1-3": 63,
+    "miss|authored_other|7+other": 48,
+    "false|authored_other|4-6": 136,
+    "miss|authored_other|7+ThaiOOV": 56,
+    "false|authored_other|1-3": 9,
+    "false|sentence_corpora|7+other": 67,
+    "false|sentence_corpora|4-6": 70,
+    "false|sentence_corpora|7+ThaiOOV": 67,
+    "miss|sentence_corpora|4-6": 66,
+    "miss|sentence_corpora|1-3": 31,
+    "miss|sentence_corpora|7+other": 12,
+    "miss|sentence_corpora|7+ThaiOOV": 16,
+    "false|sentence_corpora|1-3": 6
+  },
+  "sampleCounts": {
+    "false|authored_other|1-3": 4,
+    "false|authored_other|4-6": 4,
+    "false|authored_other|7+ThaiOOV": 3,
+    "false|authored_other|7+other": 3,
+    "false|coverage|1-3": 3,
+    "false|coverage|4-6": 3,
+    "false|coverage|7+ThaiOOV": 3,
+    "false|coverage|7+other": 3,
+    "false|sentence_corpora|1-3": 3,
+    "false|sentence_corpora|4-6": 3,
+    "false|sentence_corpora|7+ThaiOOV": 3,
+    "false|sentence_corpora|7+other": 3,
+    "false|wiki|1-3": 3,
+    "false|wiki|4-6": 3,
+    "false|wiki|7+ThaiOOV": 3,
+    "false|wiki|7+other": 3,
+    "miss|authored_other|1-3": 4,
+    "miss|authored_other|4-6": 4,
+    "miss|authored_other|7+ThaiOOV": 3,
+    "miss|authored_other|7+other": 3,
+    "miss|coverage|1-3": 3,
+    "miss|coverage|4-6": 3,
+    "miss|coverage|7+ThaiOOV": 3,
+    "miss|coverage|7+other": 3,
+    "miss|sentence_corpora|1-3": 3,
+    "miss|sentence_corpora|4-6": 3,
+    "miss|sentence_corpora|7+ThaiOOV": 3,
+    "miss|sentence_corpora|7+other": 3,
+    "miss|wiki|1-3": 3,
+    "miss|wiki|4-6": 3,
+    "miss|wiki|7+ThaiOOV": 3,
+    "miss|wiki|7+other": 3
+  },
+  "lengthTotals": {
+    "1-3": {
+      "goldSpans": 36533,
+      "exactSpans": 35044,
+      "spansWithFalseCuts": 64,
+      "falseCuts": 75,
+      "goldBoundaries": 20085,
+      "missedCuts": 338,
+      "exactRecall": 0.9592423288533655,
+      "falseCutSpanRate": 0.0017518408014671667,
+      "missedGapRate": 0.016828478964401296
+    },
+    "4-6": {
+      "goldSpans": 28616,
+      "exactSpans": 25977,
+      "spansWithFalseCuts": 1176,
+      "falseCuts": 1728,
+      "goldBoundaries": 35534,
+      "missedCuts": 871,
+      "exactRecall": 0.9077788649706457,
+      "falseCutSpanRate": 0.0410958904109589,
+      "missedGapRate": 0.02451173523948894
+    },
+    "7+other": {
+      "goldSpans": 11614,
+      "exactSpans": 10166,
+      "spansWithFalseCuts": 1029,
+      "falseCuts": 1166,
+      "goldBoundaries": 18466,
+      "missedCuts": 399,
+      "exactRecall": 0.8753228861718615,
+      "falseCutSpanRate": 0.08859996555880834,
+      "missedGapRate": 0.021607278241091737
+    },
+    "7+ThaiOOV": {
+      "goldSpans": 3933,
+      "exactSpans": 2328,
+      "spansWithFalseCuts": 1316,
+      "falseCuts": 1477,
+      "goldBoundaries": 6469,
+      "missedCuts": 396,
+      "exactRecall": 0.5919145690312738,
+      "falseCutSpanRate": 0.334604627510806,
+      "missedGapRate": 0.06121502550626063
+    }
+  },
+  "sourceTotals": {
+    "coverage": {
+      "goldSpans": 37857,
+      "exactSpans": 34382,
+      "spansWithFalseCuts": 1759,
+      "falseCuts": 2096,
+      "goldBoundaries": 36571,
+      "missedCuts": 956,
+      "exactRecall": 0.9082072007818898,
+      "falseCutSpanRate": 0.04646432628047653,
+      "missedGapRate": 0.02614093133903913
+    },
+    "wiki": {
+      "goldSpans": 18103,
+      "exactSpans": 15928,
+      "spansWithFalseCuts": 1102,
+      "falseCuts": 1559,
+      "goldBoundaries": 21347,
+      "missedCuts": 603,
+      "exactRecall": 0.8798541678174888,
+      "falseCutSpanRate": 0.060873888305805667,
+      "missedGapRate": 0.02824752892678128
+    },
+    "authored_other": {
+      "goldSpans": 13888,
+      "exactSpans": 12793,
+      "spansWithFalseCuts": 526,
+      "falseCuts": 581,
+      "goldBoundaries": 13201,
+      "missedCuts": 320,
+      "exactRecall": 0.9211549539170507,
+      "falseCutSpanRate": 0.03787442396313364,
+      "missedGapRate": 0.024240587834254982
+    },
+    "sentence_corpora": {
+      "goldSpans": 10848,
+      "exactSpans": 10412,
+      "spansWithFalseCuts": 198,
+      "falseCuts": 210,
+      "goldBoundaries": 9435,
+      "missedCuts": 125,
+      "exactRecall": 0.9598082595870207,
+      "falseCutSpanRate": 0.01825221238938053,
+      "missedGapRate": 0.013248542660307366
+    }
+  },
+  "overall": {
+    "goldSpans": 80696,
+    "exactSpans": 73515,
+    "spansWithFalseCuts": 3585,
+    "falseCuts": 4446,
+    "goldBoundaries": 80554,
+    "missedCuts": 2004,
+    "exactRecall": 0.9110116982254387,
+    "falseCutSpanRate": 0.04442599385347477,
+    "missedGapRate": 0.02487772177669638
+  },
+  "manualAudit": {
+    "false": {
+      "sampleCounts": {
+        "compound_ambiguity": 18,
+        "particles_function": 9,
+        "native_orthography": 4,
+        "indic_khmer_spelling": 0,
+        "names_loan_mixed": 3,
+        "whitespace_numeric": 16,
+        "ambiguous_label": 0
+      },
+      "sampleJudgment": {
+        "avoidable": 18,
+        "ambiguous": 32
+      },
+      "stratumWeightedCategoryShare": {
+        "compound_ambiguity": 0.3866396761133602,
+        "particles_function": 0.2805518068675963,
+        "native_orthography": 0.0281526465736992,
+        "indic_khmer_spelling": 0.0,
+        "names_loan_mixed": 0.07055030739241265,
+        "whitespace_numeric": 0.2341055630529314,
+        "ambiguous_label": 0.0
+      },
+      "stratumWeightedJudgmentShare": {
+        "avoidable": 0.21524966261808362,
+        "ambiguous": 0.7847503373819164
+      },
+      "population": 4446
+    },
+    "miss": {
+      "sampleCounts": {
+        "compound_ambiguity": 11,
+        "particles_function": 13,
+        "native_orthography": 11,
+        "indic_khmer_spelling": 1,
+        "names_loan_mixed": 12,
+        "whitespace_numeric": 0,
+        "ambiguous_label": 2
+      },
+      "sampleJudgment": {
+        "avoidable": 29,
+        "ambiguous": 21
+      },
+      "stratumWeightedCategoryShare": {
+        "compound_ambiguity": 0.21432135728542914,
+        "particles_function": 0.3195276114437791,
+        "native_orthography": 0.16957751164337995,
+        "indic_khmer_spelling": 0.03127079174983367,
+        "names_loan_mixed": 0.21823020625415837,
+        "whitespace_numeric": 0.0,
+        "ambiguous_label": 0.047072521623419836
+      },
+      "stratumWeightedJudgmentShare": {
+        "avoidable": 0.5187125748502994,
+        "ambiguous": 0.48128742514970063
+      },
+      "population": 2004
+    }
+  },
+  "caveat": "Deterministic balanced position sample; repeated spans or source roots may cluster. Weighted category shares account for unequal sampling strata, are descriptive not confidence estimates. Avoidable means contextual boundary distinction plausible with better model or generic rule, not known achievable. Ambiguous means lexical granularity/name extent or consistency unclear, not permission to adjust gold."
+}
