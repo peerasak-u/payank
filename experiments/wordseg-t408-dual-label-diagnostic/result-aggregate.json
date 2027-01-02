@@ -1,0 +1,1417 @@
+{
+  "scope": "T406 frozen independently reviewed original TRAIN rows only; no labels changed",
+  "parity": {
+    "rows": 320,
+    "qualified": 27,
+    "joint": 15755
+  },
+  "rows": {
+    "rows": 320,
+    "roots": 313,
+    "qualified": 27,
+    "defectBins": {
+      "0": 27,
+      "1": 79,
+      "2": 69,
+      "3-5": 80,
+      "6-10": 56,
+      "11+": 9
+    },
+    "rootBalancedDefectBinPct": {
+      "0": 8.626198083067095,
+      "1": 24.28115015974437,
+      "2": 21.56549520766771,
+      "3-5": 24.760383386581438,
+      "6-10": 17.89137380191693,
+      "11+": 2.8753993610223643
+    },
+    "zeroNativeDefectYetOutsideUncertain": 0,
+    "rowsWithOutsideNativeUncertainty": 0,
+    "rowsWithNativeUncertainty": 92,
+    "rowsWithNativeMismatch": 290,
+    "nativeDefectPositions": 1054,
+    "nativeMismatchPositionsIgnoringUncertainty": 1022,
+    "nativeUncertaintyPositions": 101,
+    "outsideNativeUncertaintyPositions": 0
+  },
+  "tasks": {
+    "S": {
+      "overall": {
+        "n": 15771,
+        "roots": 313,
+        "counts": {
+          "bothOriginal": 14983,
+          "bothOther": 459,
+          "reviewDisagree": 228,
+          "uncertain": 101
+        },
+        "allPct": {
+          "bothOriginal": 95.00348741360726,
+          "bothOther": 2.910405174053643,
+          "reviewDisagree": 1.4456914590070382,
+          "uncertain": 0.6404159533320651
+        },
+        "rootBalancedAllPct": {
+          "bothOriginal": 94.34069458884935,
+          "bothOther": 3.334598848069708,
+          "reviewDisagree": 1.3564187031316361,
+          "uncertain": 0.9682878599470373
+        },
+        "knownN": 15670,
+        "knownRoots": 313,
+        "knownPct": {
+          "bothOriginal": 95.61582641991066,
+          "bothOther": 2.929164007657945,
+          "reviewDisagree": 1.4550095724313976
+        },
+        "rootBalancedKnownPct": {
+          "bothOriginal": 95.27509322338796,
+          "bothOther": 3.35317543034541,
+          "reviewDisagree": 1.371731346264857
+        }
+      },
+      "byRawUTF16Length": {
+        "1-39": {
+          "n": 2876,
+          "roots": 152,
+          "counts": {
+            "bothOriginal": 2700,
+            "bothOther": 103,
+            "reviewDisagree": 36,
+            "uncertain": 37
+          },
+          "allPct": {
+            "bothOriginal": 93.88038942976355,
+            "bothOther": 3.5813630041724616,
+            "reviewDisagree": 1.2517385257301807,
+            "uncertain": 1.2865090403337969
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 93.65968874082077,
+            "bothOther": 3.8110805104372822,
+            "reviewDisagree": 1.243087849316521,
+            "uncertain": 1.2861428994251731
+          },
+          "knownN": 2839,
+          "knownRoots": 152,
+          "knownPct": {
+            "bothOriginal": 95.10390982740401,
+            "bothOther": 3.628038041563931,
+            "reviewDisagree": 1.2680521310320536
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 94.90386466997491,
+            "bothOther": 3.83216268493849,
+            "reviewDisagree": 1.2639726450869002
+          }
+        },
+        "160+": {
+          "n": 5926,
+          "roots": 44,
+          "counts": {
+            "bothOriginal": 5665,
+            "bothOther": 157,
+            "reviewDisagree": 87,
+            "uncertain": 17
+          },
+          "allPct": {
+            "bothOriginal": 95.59568005399933,
+            "bothOther": 2.6493418832264597,
+            "reviewDisagree": 1.4681066486668917,
+            "uncertain": 0.28687141410732364
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 95.6086113796298,
+            "bothOther": 2.643001649941414,
+            "reviewDisagree": 1.463596036653223,
+            "uncertain": 0.284790933772946
+          },
+          "knownN": 5909,
+          "knownRoots": 44,
+          "knownPct": {
+            "bothOriginal": 95.87070570316466,
+            "bothOther": 2.656963953291589,
+            "reviewDisagree": 1.472330343543747
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 95.8806424163775,
+            "bothOther": 2.6503670689802576,
+            "reviewDisagree": 1.4689905146436906
+          }
+        },
+        "40-79": {
+          "n": 1842,
+          "roots": 59,
+          "counts": {
+            "bothOriginal": 1745,
+            "bothOther": 54,
+            "reviewDisagree": 23,
+            "uncertain": 20
+          },
+          "allPct": {
+            "bothOriginal": 94.73398479913138,
+            "bothOther": 2.9315960912052117,
+            "reviewDisagree": 1.248642779587405,
+            "uncertain": 1.0857763300760044
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 94.51251765913197,
+            "bothOther": 3.0533444573388198,
+            "reviewDisagree": 1.3724109443490573,
+            "uncertain": 1.0617269391814776
+          },
+          "knownN": 1822,
+          "knownRoots": 59,
+          "knownPct": {
+            "bothOriginal": 95.77387486278815,
+            "bothOther": 2.96377607025247,
+            "reviewDisagree": 1.2623490669593853
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 95.53728243406695,
+            "bothOther": 3.071381501379875,
+            "reviewDisagree": 1.3913360645537332
+          }
+        },
+        "80-159": {
+          "n": 5127,
+          "roots": 60,
+          "counts": {
+            "bothOriginal": 4873,
+            "bothOther": 145,
+            "reviewDisagree": 82,
+            "uncertain": 27
+          },
+          "allPct": {
+            "bothOriginal": 95.04583577140627,
+            "bothOther": 2.828164618685391,
+            "reviewDisagree": 1.5993758533255316,
+            "uncertain": 0.5266237565827969
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 94.87543023332485,
+            "bothOther": 2.9109705574022713,
+            "reviewDisagree": 1.6302470580240398,
+            "uncertain": 0.5833521512520632
+          },
+          "knownN": 5100,
+          "knownRoots": 60,
+          "knownPct": {
+            "bothOriginal": 95.54901960784314,
+            "bothOther": 2.843137254901961,
+            "reviewDisagree": 1.607843137254902
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 95.43003638082601,
+            "bothOther": 2.93028820824187,
+            "reviewDisagree": 1.639675410932948
+          }
+        }
+      },
+      "byOriginalBoundary": {
+        "0": {
+          "n": 11082,
+          "roots": 313,
+          "counts": {
+            "bothOriginal": 10368,
+            "bothOther": 454,
+            "reviewDisagree": 217,
+            "uncertain": 43
+          },
+          "allPct": {
+            "bothOriginal": 93.55711965349215,
+            "bothOther": 4.096733441617037,
+            "reviewDisagree": 1.958130301389641,
+            "uncertain": 0.38801660350117306
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 93.17100368368449,
+            "bothOther": 4.486970294051826,
+            "reviewDisagree": 1.7136857683550561,
+            "uncertain": 0.6283402539054413
+          },
+          "knownN": 11039,
+          "knownRoots": 313,
+          "knownPct": {
+            "bothOriginal": 93.9215508651146,
+            "bothOther": 4.112691366971646,
+            "reviewDisagree": 1.9657577679137603
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 93.7756320328084,
+            "bothOther": 4.5006293179438135,
+            "reviewDisagree": 1.7237386492424982
+          }
+        },
+        "1": {
+          "n": 4689,
+          "roots": 313,
+          "counts": {
+            "bothOriginal": 4615,
+            "bothOther": 5,
+            "reviewDisagree": 11,
+            "uncertain": 58
+          },
+          "allPct": {
+            "bothOriginal": 98.42183834506291,
+            "bothOther": 0.10663254425250586,
+            "reviewDisagree": 0.2345915973555129,
+            "uncertain": 1.236937513329068
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 97.14519292565323,
+            "bothOther": 0.22904705854092097,
+            "reviewDisagree": 0.38702413854768275,
+            "uncertain": 2.238735877256817
+          },
+          "knownN": 4631,
+          "knownRoots": 313,
+          "knownPct": {
+            "bothOriginal": 99.65450226732887,
+            "bothOther": 0.10796804145972792,
+            "reviewDisagree": 0.2375296912114014
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 99.36795436201609,
+            "bothOther": 0.24502149943548962,
+            "reviewDisagree": 0.38702413854768275
+          }
+        }
+      },
+      "byAnonymousSource": {
+        "source0": {
+          "n": 15771,
+          "roots": 313,
+          "counts": {
+            "bothOriginal": 14983,
+            "bothOther": 459,
+            "reviewDisagree": 228,
+            "uncertain": 101
+          },
+          "allPct": {
+            "bothOriginal": 95.00348741360726,
+            "bothOther": 2.910405174053643,
+            "reviewDisagree": 1.4456914590070382,
+            "uncertain": 0.6404159533320651
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 94.34069458884935,
+            "bothOther": 3.334598848069708,
+            "reviewDisagree": 1.3564187031316361,
+            "uncertain": 0.9682878599470373
+          },
+          "knownN": 15670,
+          "knownRoots": 313,
+          "knownPct": {
+            "bothOriginal": 95.61582641991066,
+            "bothOther": 2.929164007657945,
+            "reviewDisagree": 1.4550095724313976
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 95.27509322338796,
+            "bothOther": 3.35317543034541,
+            "reviewDisagree": 1.371731346264857
+          }
+        }
+      },
+      "byOriginalSpanUTF16Length": {
+        "1-2": {
+          "n": 399,
+          "roots": 141,
+          "counts": {
+            "bothOriginal": 399,
+            "bothOther": 0,
+            "reviewDisagree": 0,
+            "uncertain": 0
+          },
+          "allPct": {
+            "bothOriginal": 100,
+            "bothOther": 0,
+            "reviewDisagree": 0,
+            "uncertain": 0
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 100,
+            "bothOther": 0,
+            "reviewDisagree": 0,
+            "uncertain": 0
+          },
+          "knownN": 399,
+          "knownRoots": 141,
+          "knownPct": {
+            "bothOriginal": 100,
+            "bothOther": 0,
+            "reviewDisagree": 0
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 100,
+            "bothOther": 0,
+            "reviewDisagree": 0
+          }
+        },
+        "13+": {
+          "n": 427,
+          "roots": 38,
+          "counts": {
+            "bothOriginal": 387,
+            "bothOther": 20,
+            "reviewDisagree": 7,
+            "uncertain": 13
+          },
+          "allPct": {
+            "bothOriginal": 90.63231850117096,
+            "bothOther": 4.68384074941452,
+            "reviewDisagree": 1.639344262295082,
+            "uncertain": 3.0444964871194378
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 90.1050999709973,
+            "bothOther": 4.996050150175873,
+            "reviewDisagree": 1.6727631001086378,
+            "uncertain": 3.226086778718358
+          },
+          "knownN": 414,
+          "knownRoots": 38,
+          "knownPct": {
+            "bothOriginal": 93.47826086956522,
+            "bothOther": 4.830917874396135,
+            "reviewDisagree": 1.6908212560386473
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 93.24679015216108,
+            "bothOther": 5.0565233027542895,
+            "reviewDisagree": 1.6966865450847144
+          }
+        },
+        "3-4": {
+          "n": 5538,
+          "roots": 306,
+          "counts": {
+            "bothOriginal": 5515,
+            "bothOther": 0,
+            "reviewDisagree": 13,
+            "uncertain": 10
+          },
+          "allPct": {
+            "bothOriginal": 99.58468761285663,
+            "bothOther": 0,
+            "reviewDisagree": 0.2347417840375587,
+            "uncertain": 0.18057060310581438
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 99.3941662292893,
+            "bothOther": 0,
+            "reviewDisagree": 0.31972948112100125,
+            "uncertain": 0.28610428958726175
+          },
+          "knownN": 5528,
+          "knownRoots": 306,
+          "knownPct": {
+            "bothOriginal": 99.76483357452966,
+            "bothOther": 0,
+            "reviewDisagree": 0.23516642547033284
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 99.67871434085002,
+            "bothOther": 0,
+            "reviewDisagree": 0.3212856591477675
+          }
+        },
+        "5-6": {
+          "n": 3695,
+          "roots": 247,
+          "counts": {
+            "bothOriginal": 3494,
+            "bothOther": 121,
+            "reviewDisagree": 57,
+            "uncertain": 23
+          },
+          "allPct": {
+            "bothOriginal": 94.56021650879568,
+            "bothOther": 3.2746955345060895,
+            "reviewDisagree": 1.5426251691474966,
+            "uncertain": 0.6224627875507442
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 93.4575622264294,
+            "bothOther": 4.194050198347912,
+            "reviewDisagree": 1.397529462880981,
+            "uncertain": 0.9508581123419333
+          },
+          "knownN": 3672,
+          "knownRoots": 247,
+          "knownPct": {
+            "bothOriginal": 95.1525054466231,
+            "bothOther": 3.29520697167756,
+            "reviewDisagree": 1.5522875816993464
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 94.28490600068702,
+            "bothOther": 4.225714875744062,
+            "reviewDisagree": 1.4893791235684284
+          }
+        },
+        "7-12": {
+          "n": 5712,
+          "roots": 253,
+          "counts": {
+            "bothOriginal": 5188,
+            "bothOther": 318,
+            "reviewDisagree": 151,
+            "uncertain": 55
+          },
+          "allPct": {
+            "bothOriginal": 90.82633053221288,
+            "bothOther": 5.567226890756302,
+            "reviewDisagree": 2.6435574229691876,
+            "uncertain": 0.9628851540616247
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 90.01035652775165,
+            "bothOther": 6.3183026691116435,
+            "reviewDisagree": 2.518252494218857,
+            "uncertain": 1.1530883089172956
+          },
+          "knownN": 5657,
+          "knownRoots": 253,
+          "knownPct": {
+            "bothOriginal": 91.70938660067173,
+            "bothOther": 5.621354074597844,
+            "reviewDisagree": 2.6692593247304224
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 91.11420741074028,
+            "bothOther": 6.345131786809507,
+            "reviewDisagree": 2.5406608024500605
+          }
+        }
+      },
+      "consensusKnownTransitionCounts": {
+        "0->0": 10368,
+        "1->1": 4615,
+        "0->1": 454,
+        "1->0": 5
+      }
+    },
+    "L": {
+      "overall": {
+        "n": 15759,
+        "roots": 313,
+        "counts": {
+          "bothOriginal": 15249,
+          "bothOther": 182,
+          "reviewDisagree": 229,
+          "uncertain": 99
+        },
+        "allPct": {
+          "bothOriginal": 96.76375404530744,
+          "bothOther": 1.1548956152040104,
+          "reviewDisagree": 1.4531378894599911,
+          "uncertain": 0.6282124500285551
+        },
+        "rootBalancedAllPct": {
+          "bothOriginal": 95.99706409846901,
+          "bothOther": 1.216271982021388,
+          "reviewDisagree": 1.8252336274946093,
+          "uncertain": 0.9614302920136502
+        },
+        "knownN": 15660,
+        "knownRoots": 313,
+        "knownPct": {
+          "bothOriginal": 97.37547892720306,
+          "bothOther": 1.1621966794380587,
+          "reviewDisagree": 1.462324393358876
+        },
+        "rootBalancedKnownPct": {
+          "bothOriginal": 96.93144729863907,
+          "bothOther": 1.2270361653326591,
+          "reviewDisagree": 1.8415165360259038
+        }
+      },
+      "byRawUTF16Length": {
+        "1-39": {
+          "n": 2872,
+          "roots": 152,
+          "counts": {
+            "bothOriginal": 2752,
+            "bothOther": 30,
+            "reviewDisagree": 53,
+            "uncertain": 37
+          },
+          "allPct": {
+            "bothOriginal": 95.82172701949861,
+            "bothOther": 1.0445682451253482,
+            "reviewDisagree": 1.8454038997214484,
+            "uncertain": 1.2883008356545962
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 95.68145237907854,
+            "bothOther": 0.9577418923244858,
+            "reviewDisagree": 2.0716723985497474,
+            "uncertain": 1.2891333300471828
+          },
+          "knownN": 2835,
+          "knownRoots": 152,
+          "knownPct": {
+            "bothOriginal": 97.07231040564373,
+            "bothOther": 1.0582010582010581,
+            "reviewDisagree": 1.8694885361552027
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 96.94456670905032,
+            "bothOther": 0.9659958410473297,
+            "reviewDisagree": 2.0894374499027206
+          }
+        },
+        "160+": {
+          "n": 5919,
+          "roots": 44,
+          "counts": {
+            "bothOriginal": 5785,
+            "bothOther": 47,
+            "reviewDisagree": 71,
+            "uncertain": 16
+          },
+          "allPct": {
+            "bothOriginal": 97.73610407163372,
+            "bothOther": 0.794053049501605,
+            "reviewDisagree": 1.1995269471194459,
+            "uncertain": 0.2703159317452272
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 97.73297261720678,
+            "bothOther": 0.7958779555633377,
+            "reviewDisagree": 1.203446668438678,
+            "uncertain": 0.2677027587900342
+          },
+          "knownN": 5903,
+          "knownRoots": 44,
+          "knownPct": {
+            "bothOriginal": 98.00101643232254,
+            "bothOther": 0.7962053193291546,
+            "reviewDisagree": 1.2027782483482974
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 97.99381583904197,
+            "bothOther": 0.7976699133525428,
+            "reviewDisagree": 1.2085142476080675
+          }
+        },
+        "40-79": {
+          "n": 1840,
+          "roots": 59,
+          "counts": {
+            "bothOriginal": 1745,
+            "bothOther": 38,
+            "reviewDisagree": 37,
+            "uncertain": 20
+          },
+          "allPct": {
+            "bothOriginal": 94.83695652173913,
+            "bothOther": 2.0652173913043477,
+            "reviewDisagree": 2.010869565217391,
+            "uncertain": 1.0869565217391304
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 94.89618869861606,
+            "bothOther": 1.9761751576216473,
+            "reviewDisagree": 2.0629742863927403,
+            "uncertain": 1.064661857370633
+          },
+          "knownN": 1820,
+          "knownRoots": 59,
+          "knownPct": {
+            "bothOriginal": 95.87912087912088,
+            "bothOther": 2.087912087912088,
+            "reviewDisagree": 2.032967032967033
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 95.9060023709871,
+            "bothOther": 2.002008088362791,
+            "reviewDisagree": 2.0919895406505464
+          }
+        },
+        "80-159": {
+          "n": 5128,
+          "roots": 60,
+          "counts": {
+            "bothOriginal": 4967,
+            "bothOther": 67,
+            "reviewDisagree": 68,
+            "uncertain": 26
+          },
+          "allPct": {
+            "bothOriginal": 96.8603744149766,
+            "bothOther": 1.3065522620904837,
+            "reviewDisagree": 1.326053042121685,
+            "uncertain": 0.5070202808112324
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 96.63334503460383,
+            "bothOther": 1.3917233065818087,
+            "reviewDisagree": 1.4252835857583068,
+            "uncertain": 0.5496480730586017
+          },
+          "knownN": 5102,
+          "knownRoots": 60,
+          "knownPct": {
+            "bothOriginal": 97.35397883183066,
+            "bothOther": 1.3132105056840455,
+            "reviewDisagree": 1.3328106624852998
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 97.16452709081095,
+            "bothOther": 1.4002499751502,
+            "reviewDisagree": 1.435222934039526
+          }
+        }
+      },
+      "byOriginalBoundary": {
+        "0": {
+          "n": 11328,
+          "roots": 313,
+          "counts": {
+            "bothOriginal": 10997,
+            "bothOther": 124,
+            "reviewDisagree": 118,
+            "uncertain": 89
+          },
+          "allPct": {
+            "bothOriginal": 97.07803672316385,
+            "bothOther": 1.094632768361582,
+            "reviewDisagree": 1.0416666666666667,
+            "uncertain": 0.7856638418079096
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 96.4361435597621,
+            "bothOther": 1.0738410163481242,
+            "reviewDisagree": 1.3649959326742602,
+            "uncertain": 1.1250194912130784
+          },
+          "knownN": 11239,
+          "knownRoots": 313,
+          "knownPct": {
+            "bothOriginal": 97.84678352166563,
+            "bothOther": 1.1033010054275292,
+            "reviewDisagree": 1.0499154729068423
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 97.53736854641983,
+            "bothOther": 1.0847931375276167,
+            "reviewDisagree": 1.3778383160502226
+          }
+        },
+        "1": {
+          "n": 4431,
+          "roots": 310,
+          "counts": {
+            "bothOriginal": 4252,
+            "bothOther": 58,
+            "reviewDisagree": 111,
+            "uncertain": 10
+          },
+          "allPct": {
+            "bothOriginal": 95.96027984653577,
+            "bothOther": 1.3089596027984653,
+            "reviewDisagree": 2.5050778605280977,
+            "uncertain": 0.22568269013766645
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 94.76302890333764,
+            "bothOther": 1.4921663929753115,
+            "reviewDisagree": 3.232589663034373,
+            "uncertain": 0.5122150406530712
+          },
+          "knownN": 4421,
+          "knownRoots": 310,
+          "knownPct": {
+            "bothOriginal": 96.17733544446958,
+            "bothOther": 1.3119203800045238,
+            "reviewDisagree": 2.510744175525899
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 95.25696952263526,
+            "bothOther": 1.5087542881710165,
+            "reviewDisagree": 3.2342761891939613
+          }
+        }
+      },
+      "byAnonymousSource": {
+        "source0": {
+          "n": 15759,
+          "roots": 313,
+          "counts": {
+            "bothOriginal": 15249,
+            "bothOther": 182,
+            "reviewDisagree": 229,
+            "uncertain": 99
+          },
+          "allPct": {
+            "bothOriginal": 96.76375404530744,
+            "bothOther": 1.1548956152040104,
+            "reviewDisagree": 1.4531378894599911,
+            "uncertain": 0.6282124500285551
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 95.99706409846901,
+            "bothOther": 1.216271982021388,
+            "reviewDisagree": 1.8252336274946093,
+            "uncertain": 0.9614302920136502
+          },
+          "knownN": 15660,
+          "knownRoots": 313,
+          "knownPct": {
+            "bothOriginal": 97.37547892720306,
+            "bothOther": 1.1621966794380587,
+            "reviewDisagree": 1.462324393358876
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 96.93144729863907,
+            "bothOther": 1.2270361653326591,
+            "reviewDisagree": 1.8415165360259038
+          }
+        }
+      },
+      "byOriginalSpanUTF16Length": {
+        "1-2": {
+          "n": 385,
+          "roots": 136,
+          "counts": {
+            "bothOriginal": 383,
+            "bothOther": 1,
+            "reviewDisagree": 1,
+            "uncertain": 0
+          },
+          "allPct": {
+            "bothOriginal": 99.48051948051948,
+            "bothOther": 0.2597402597402597,
+            "reviewDisagree": 0.2597402597402597,
+            "uncertain": 0
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 99.44852941176475,
+            "bothOther": 0.18382352941176472,
+            "reviewDisagree": 0.36764705882352944,
+            "uncertain": 0
+          },
+          "knownN": 385,
+          "knownRoots": 136,
+          "knownPct": {
+            "bothOriginal": 99.48051948051948,
+            "bothOther": 0.2597402597402597,
+            "reviewDisagree": 0.2597402597402597
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 99.44852941176475,
+            "bothOther": 0.18382352941176472,
+            "reviewDisagree": 0.36764705882352944
+          }
+        },
+        "13+": {
+          "n": 1505,
+          "roots": 100,
+          "counts": {
+            "bothOriginal": 1391,
+            "bothOther": 54,
+            "reviewDisagree": 17,
+            "uncertain": 43
+          },
+          "allPct": {
+            "bothOriginal": 92.42524916943522,
+            "bothOther": 3.5880398671096345,
+            "reviewDisagree": 1.1295681063122924,
+            "uncertain": 2.857142857142857
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 92.64521971119397,
+            "bothOther": 3.068197024233551,
+            "reviewDisagree": 1.1029839074973715,
+            "uncertain": 3.1835993570757224
+          },
+          "knownN": 1462,
+          "knownRoots": 100,
+          "knownPct": {
+            "bothOriginal": 95.14363885088919,
+            "bothOther": 3.6935704514363885,
+            "reviewDisagree": 1.1627906976744187
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 95.73227713608706,
+            "bothOther": 3.1431144611080315,
+            "reviewDisagree": 1.1246084028060772
+          }
+        },
+        "3-4": {
+          "n": 5161,
+          "roots": 299,
+          "counts": {
+            "bothOriginal": 5089,
+            "bothOther": 13,
+            "reviewDisagree": 55,
+            "uncertain": 4
+          },
+          "allPct": {
+            "bothOriginal": 98.60492152683588,
+            "bothOther": 0.2518891687657431,
+            "reviewDisagree": 1.0656849447781438,
+            "uncertain": 0.07750435962022864
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 98.15062827972494,
+            "bothOther": 0.25467772453032284,
+            "reviewDisagree": 1.5280758689251248,
+            "uncertain": 0.06661812681879573
+          },
+          "knownN": 5157,
+          "knownRoots": 299,
+          "knownPct": {
+            "bothOriginal": 98.68140391700601,
+            "bothOther": 0.2520845452782626,
+            "reviewDisagree": 1.0665115377157262
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 98.21540270904757,
+            "bothOther": 0.25467772453032284,
+            "reviewDisagree": 1.5299195664209964
+          }
+        },
+        "5-6": {
+          "n": 3151,
+          "roots": 224,
+          "counts": {
+            "bothOriginal": 3030,
+            "bothOther": 53,
+            "reviewDisagree": 58,
+            "uncertain": 10
+          },
+          "allPct": {
+            "bothOriginal": 96.15994922246905,
+            "bothOther": 1.682005712472231,
+            "reviewDisagree": 1.8406854966677246,
+            "uncertain": 0.317359568390987
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 95.4524361062141,
+            "bothOther": 2.335094784852274,
+            "reviewDisagree": 1.808590601788923,
+            "uncertain": 0.40387850714448464
+          },
+          "knownN": 3141,
+          "knownRoots": 224,
+          "knownPct": {
+            "bothOriginal": 96.46609360076408,
+            "bothOther": 1.6873607131486787,
+            "reviewDisagree": 1.8465456860872334
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 95.844694767387,
+            "bothOther": 2.3409185524241627,
+            "reviewDisagree": 1.8143866801883852
+          }
+        },
+        "7-12": {
+          "n": 5557,
+          "roots": 257,
+          "counts": {
+            "bothOriginal": 5356,
+            "bothOther": 61,
+            "reviewDisagree": 98,
+            "uncertain": 42
+          },
+          "allPct": {
+            "bothOriginal": 96.38294043548677,
+            "bothOther": 1.0977145942055067,
+            "reviewDisagree": 1.763541479215404,
+            "uncertain": 0.755803491092316
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 95.46860434473886,
+            "bothOther": 1.2033404775377263,
+            "reviewDisagree": 2.2440337194266085,
+            "uncertain": 1.0840214582978138
+          },
+          "knownN": 5515,
+          "knownRoots": 257,
+          "knownPct": {
+            "bothOriginal": 97.116953762466,
+            "bothOther": 1.1060743427017226,
+            "reviewDisagree": 1.7769718948322757
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 96.54147759325332,
+            "bothOther": 1.2042108138299157,
+            "reviewDisagree": 2.2543115929175457
+          }
+        }
+      },
+      "consensusKnownTransitionCounts": {
+        "0->0": 10997,
+        "1->1": 4252,
+        "1->0": 58,
+        "0->1": 124
+      }
+    },
+    "joint": {
+      "overall": {
+        "n": 15755,
+        "roots": 313,
+        "counts": {
+          "bothOriginal": 14708,
+          "bothOther": 531,
+          "reviewDisagree": 417,
+          "uncertain": 99
+        },
+        "allPct": {
+          "bothOriginal": 93.35449063789274,
+          "bothOther": 3.3703586163122816,
+          "reviewDisagree": 2.6467788003808317,
+          "uncertain": 0.6283719454141542
+        },
+        "rootBalancedAllPct": {
+          "bothOriginal": 92.48415162825404,
+          "bothOther": 3.7081194693719577,
+          "reviewDisagree": 2.846298610356737,
+          "uncertain": 0.9614302920136502
+        },
+        "knownN": 15656,
+        "knownRoots": 313,
+        "knownPct": {
+          "bothOriginal": 93.94481349003577,
+          "bothOther": 3.391670924885028,
+          "reviewDisagree": 2.6635155850792027
+        },
+        "rootBalancedKnownPct": {
+          "bothOriginal": 93.39544261775093,
+          "bothOther": 3.7313964191435143,
+          "reviewDisagree": 2.873160963100422
+        }
+      },
+      "byRawUTF16Length": {
+        "1-39": {
+          "n": 2872,
+          "roots": 152,
+          "counts": {
+            "bothOriginal": 2651,
+            "bothOther": 107,
+            "reviewDisagree": 77,
+            "uncertain": 37
+          },
+          "allPct": {
+            "bothOriginal": 92.3050139275766,
+            "bothOther": 3.7256267409470754,
+            "reviewDisagree": 2.681058495821727,
+            "uncertain": 1.2883008356545962
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 92.0626900159964,
+            "bothOther": 3.8297003521814967,
+            "reviewDisagree": 2.818476301775024,
+            "uncertain": 1.2891333300471828
+          },
+          "knownN": 2835,
+          "knownRoots": 152,
+          "knownPct": {
+            "bothOriginal": 93.50970017636685,
+            "bothOther": 3.7742504409171076,
+            "reviewDisagree": 2.7160493827160495
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 93.29923849494578,
+            "bothOther": 3.852932509482842,
+            "reviewDisagree": 2.8478289955719553
+          }
+        },
+        "160+": {
+          "n": 5919,
+          "roots": 44,
+          "counts": {
+            "bothOriginal": 5587,
+            "bothOther": 169,
+            "reviewDisagree": 147,
+            "uncertain": 16
+          },
+          "allPct": {
+            "bothOriginal": 94.39094441628653,
+            "bothOther": 2.8552120290589627,
+            "reviewDisagree": 2.4835276229092753,
+            "uncertain": 0.2703159317452272
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 94.41752674754675,
+            "bothOther": 2.836945175726566,
+            "reviewDisagree": 2.4778253179352383,
+            "uncertain": 0.2677027587900342
+          },
+          "knownN": 5903,
+          "knownRoots": 44,
+          "knownPct": {
+            "bothOriginal": 94.64678976791463,
+            "bothOther": 2.8629510418431305,
+            "reviewDisagree": 2.4902591902422495
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 94.66876903396893,
+            "bothOther": 2.843938086868887,
+            "reviewDisagree": 2.487292879163895
+          }
+        },
+        "40-79": {
+          "n": 1840,
+          "roots": 59,
+          "counts": {
+            "bothOriginal": 1685,
+            "bothOther": 76,
+            "reviewDisagree": 59,
+            "uncertain": 20
+          },
+          "allPct": {
+            "bothOriginal": 91.57608695652173,
+            "bothOther": 4.130434782608695,
+            "reviewDisagree": 3.2065217391304346,
+            "uncertain": 1.0869565217391304
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 91.47623290753111,
+            "bothOther": 4.094341473284182,
+            "reviewDisagree": 3.3647637618152433,
+            "uncertain": 1.064661857370633
+          },
+          "knownN": 1820,
+          "knownRoots": 59,
+          "knownPct": {
+            "bothOriginal": 92.58241758241758,
+            "bothOther": 4.175824175824176,
+            "reviewDisagree": 3.241758241758242
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 92.46027794664211,
+            "bothOther": 4.130088415729698,
+            "reviewDisagree": 3.409633637628746
+          }
+        },
+        "80-159": {
+          "n": 5124,
+          "roots": 60,
+          "counts": {
+            "bothOriginal": 4785,
+            "bothOther": 179,
+            "reviewDisagree": 134,
+            "uncertain": 26
+          },
+          "allPct": {
+            "bothOriginal": 93.38407494145198,
+            "bothOther": 3.4933645589383295,
+            "reviewDisagree": 2.6151444184231067,
+            "uncertain": 0.507416081186573
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 93.09533662771787,
+            "bothOther": 3.6266807064270075,
+            "reviewDisagree": 2.7283345927995035,
+            "uncertain": 0.5496480730586017
+          },
+          "knownN": 5098,
+          "knownRoots": 60,
+          "knownPct": {
+            "bothOriginal": 93.86033738721068,
+            "bothOther": 3.511180855237348,
+            "reviewDisagree": 2.628481757551981
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 93.60400692457895,
+            "bothOther": 3.6484525623160673,
+            "reviewDisagree": 2.7475405131056587
+          }
+        }
+      },
+      "byOriginalBoundary": {
+        "10": {
+          "n": 244,
+          "roots": 136,
+          "counts": {
+            "bothOriginal": 88,
+            "bothOther": 73,
+            "reviewDisagree": 37,
+            "uncertain": 46
+          },
+          "allPct": {
+            "bothOriginal": 36.0655737704918,
+            "bothOther": 29.918032786885245,
+            "reviewDisagree": 15.163934426229508,
+            "uncertain": 18.852459016393443
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 39.124649859943986,
+            "bothOther": 23.476890756302513,
+            "reviewDisagree": 17.07282913165266,
+            "uncertain": 20.32563025210084
+          },
+          "knownN": 198,
+          "knownRoots": 121,
+          "knownPct": {
+            "bothOriginal": 44.44444444444444,
+            "bothOther": 36.86868686868687,
+            "reviewDisagree": 18.68686868686869
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 48.126721763085406,
+            "bothOther": 30.02754820936639,
+            "reviewDisagree": 21.845730027548207
+          }
+        },
+        "11": {
+          "n": 4431,
+          "roots": 310,
+          "counts": {
+            "bothOriginal": 4252,
+            "bothOther": 57,
+            "reviewDisagree": 112,
+            "uncertain": 10
+          },
+          "allPct": {
+            "bothOriginal": 95.96027984653577,
+            "bothOther": 1.2863913337846986,
+            "reviewDisagree": 2.527646129541864,
+            "uncertain": 0.22568269013766645
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 94.76302890333764,
+            "bothOther": 1.411521231684989,
+            "reviewDisagree": 3.313234824324696,
+            "uncertain": 0.5122150406530712
+          },
+          "knownN": 4421,
+          "knownRoots": 310,
+          "knownPct": {
+            "bothOriginal": 96.17733544446958,
+            "bothOther": 1.289301063107894,
+            "reviewDisagree": 2.533363492422529
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 95.25696952263526,
+            "bothOther": 1.428109126880694,
+            "reviewDisagree": 3.3149213504842847
+          }
+        },
+        "00": {
+          "n": 11080,
+          "roots": 313,
+          "counts": {
+            "bothOriginal": 10368,
+            "bothOther": 401,
+            "reviewDisagree": 268,
+            "uncertain": 43
+          },
+          "allPct": {
+            "bothOriginal": 93.5740072202166,
+            "bothOther": 3.61913357400722,
+            "reviewDisagree": 2.4187725631768955,
+            "uncertain": 0.388086642599278
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 93.18215838291702,
+            "bothOther": 3.830717450725504,
+            "reviewDisagree": 2.358783912448654,
+            "uncertain": 0.6283402539054413
+          },
+          "knownN": 11037,
+          "knownRoots": 313,
+          "knownPct": {
+            "bothOriginal": 93.9385702636586,
+            "bothOther": 3.633233668569358,
+            "reviewDisagree": 2.4281960677720393
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 93.78678673204095,
+            "bothOther": 3.8434546730780053,
+            "reviewDisagree": 2.369758594875583
+          }
+        }
+      },
+      "byAnonymousSource": {
+        "source0": {
+          "n": 15755,
+          "roots": 313,
+          "counts": {
+            "bothOriginal": 14708,
+            "bothOther": 531,
+            "reviewDisagree": 417,
+            "uncertain": 99
+          },
+          "allPct": {
+            "bothOriginal": 93.35449063789274,
+            "bothOther": 3.3703586163122816,
+            "reviewDisagree": 2.6467788003808317,
+            "uncertain": 0.6283719454141542
+          },
+          "rootBalancedAllPct": {
+            "bothOriginal": 92.48415162825404,
+            "bothOther": 3.7081194693719577,
+            "reviewDisagree": 2.846298610356737,
+            "uncertain": 0.9614302920136502
+          },
+          "knownN": 15656,
+          "knownRoots": 313,
+          "knownPct": {
+            "bothOriginal": 93.94481349003577,
+            "bothOther": 3.391670924885028,
+            "reviewDisagree": 2.6635155850792027
+          },
+          "rootBalancedKnownPct": {
+            "bothOriginal": 93.39544261775093,
+            "bothOther": 3.7313964191435143,
+            "reviewDisagree": 2.873160963100422
+          }
+        }
+      },
+      "consensusKnownTransitionCounts": {
+        "00->00": 10368,
+        "11->11": 4252,
+        "00->10": 347,
+        "00->11": 54,
+        "10->10": 88,
+        "10->11": 69,
+        "10->00": 4,
+        "11->10": 56,
+        "11->00": 1
+      }
+    }
+  },
+  "rowsByLength": {
+    "40-79": {
+      "rows": 61,
+      "roots": 59,
+      "qualified": 5,
+      "defectBins": {
+        "0": 5,
+        "1": 11,
+        "2": 15,
+        "3-5": 28,
+        "6-10": 2
+      },
+      "rootBalancedDefectBinPct": {
+        "0": 8.47457627118644,
+        "1": 16.949152542372875,
+        "2": 25.42372881355931,
+        "3-5": 45.76271186440676,
+        "6-10": 3.389830508474576
+      },
+      "zeroNativeDefectYetOutsideUncertain": 0,
+      "rowsWithOutsideNativeUncertainty": 0,
+      "rowsWithNativeUncertainty": 19,
+      "rowsWithNativeMismatch": 56,
+      "nativeDefectPositions": 155,
+      "nativeMismatchPositionsIgnoringUncertainty": 149,
+      "nativeUncertaintyPositions": 20,
+      "outsideNativeUncertaintyPositions": 0
+    },
+    "1-39": {
+      "rows": 155,
+      "roots": 152,
+      "qualified": 22,
+      "defectBins": {
+        "0": 22,
+        "1": 66,
+        "2": 48,
+        "3-5": 19
+      },
+      "rootBalancedDefectBinPct": {
+        "0": 14.473684210526326,
+        "1": 42.43421052631578,
+        "2": 30.921052631578977,
+        "3-5": 12.171052631578954
+      },
+      "zeroNativeDefectYetOutsideUncertain": 0,
+      "rowsWithOutsideNativeUncertainty": 0,
+      "rowsWithNativeUncertainty": 37,
+      "rowsWithNativeMismatch": 130,
+      "nativeDefectPositions": 221,
+      "nativeMismatchPositionsIgnoringUncertainty": 208,
+      "nativeUncertaintyPositions": 37,
+      "outsideNativeUncertaintyPositions": 0
+    },
+    "80-159": {
+      "rows": 60,
+      "roots": 60,
+      "qualified": 0,
+      "defectBins": {
+        "1": 2,
+        "2": 5,
+        "3-5": 21,
+        "6-10": 30,
+        "11+": 2
+      },
+      "rootBalancedDefectBinPct": {
+        "1": 3.3333333333333335,
+        "2": 8.333333333333334,
+        "3-5": 35.00000000000001,
+        "6-10": 49.999999999999986,
+        "11+": 3.3333333333333335
+      },
+      "zeroNativeDefectYetOutsideUncertain": 0,
+      "rowsWithOutsideNativeUncertainty": 0,
+      "rowsWithNativeUncertainty": 20,
+      "rowsWithNativeMismatch": 60,
+      "nativeDefectPositions": 344,
+      "nativeMismatchPositionsIgnoringUncertainty": 336,
+      "nativeUncertaintyPositions": 27,
+      "outsideNativeUncertaintyPositions": 0
+    },
+    "160+": {
+      "rows": 44,
+      "roots": 44,
+      "qualified": 0,
+      "defectBins": {
+        "2": 1,
+        "11+": 7,
+        "6-10": 24,
+        "3-5": 12
+      },
+      "rootBalancedDefectBinPct": {
+        "2": 2.272727272727273,
+        "11+": 15.909090909090912,
+        "6-10": 54.545454545454554,
+        "3-5": 27.272727272727277
+      },
+      "zeroNativeDefectYetOutsideUncertain": 0,
+      "rowsWithOutsideNativeUncertainty": 0,
+      "rowsWithNativeUncertainty": 16,
+      "rowsWithNativeMismatch": 44,
+      "nativeDefectPositions": 334,
+      "nativeMismatchPositionsIgnoringUncertainty": 329,
+      "nativeUncertaintyPositions": 17,
+      "outsideNativeUncertaintyPositions": 0
+    }
+  },
+  "rowsByAnonymousSource": {
+    "source0": {
+      "rows": 320,
+      "roots": 313,
+      "qualified": 27,
+      "defectBins": {
+        "0": 27,
+        "1": 79,
+        "2": 69,
+        "3-5": 80,
+        "6-10": 56,
+        "11+": 9
+      },
+      "rootBalancedDefectBinPct": {
+        "0": 8.626198083067095,
+        "1": 24.28115015974437,
+        "2": 21.56549520766771,
+        "3-5": 24.760383386581438,
+        "6-10": 17.89137380191693,
+        "11+": 2.8753993610223643
+      },
+      "zeroNativeDefectYetOutsideUncertain": 0,
+      "rowsWithOutsideNativeUncertainty": 0,
+      "rowsWithNativeUncertainty": 92,
+      "rowsWithNativeMismatch": 290,
+      "nativeDefectPositions": 1054,
+      "nativeMismatchPositionsIgnoringUncertainty": 1022,
+      "nativeUncertaintyPositions": 101,
+      "outsideNativeUncertaintyPositions": 0
+    }
+  }
+}

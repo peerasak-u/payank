@@ -1,0 +1,69 @@
+{
+  "support": [
+    {
+      "outerExcluded": 0,
+      "fitRows": 5541,
+      "certificateRows": 1385,
+      "strictCertificateRows": 1063,
+      "strictRoots": 936,
+      "longOOV": 541,
+      "optionalFit": 2210,
+      "sourceFitOptional": [
+        1104,
+        1106
+      ],
+      "pass": true
+    },
+    {
+      "outerExcluded": 1,
+      "fitRows": 5518,
+      "certificateRows": 1391,
+      "strictCertificateRows": 1089,
+      "strictRoots": 961,
+      "longOOV": 575,
+      "optionalFit": 2248,
+      "sourceFitOptional": [
+        1142,
+        1106
+      ],
+      "pass": true
+    },
+    {
+      "outerExcluded": 2,
+      "fitRows": 5607,
+      "certificateRows": 1368,
+      "strictCertificateRows": 1056,
+      "strictRoots": 933,
+      "longOOV": 552,
+      "optionalFit": 2246,
+      "sourceFitOptional": [
+        1142,
+        1104
+      ],
+      "pass": true
+    }
+  ],
+  "pass": true,
+  "rootHash": "T407-cert-40701:",
+  "folds": [
+    {
+      "trainRows": 2792,
+      "certRows": 687,
+      "known": 82346,
+      "optional": 1142
+    },
+    {
+      "trainRows": 2815,
+      "certRows": 681,
+      "known": 83122,
+      "optional": 1104
+    },
+    {
+      "trainRows": 2726,
+      "certRows": 704,
+      "known": 80973,
+      "optional": 1106
+    }
+  ],
+  "independentNoScore": true
+}
