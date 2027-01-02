@@ -1,0 +1,41 @@
+[
+  {
+    "fold": 0,
+    "oldPositions": 216135,
+    "suffixPositions": 34639,
+    "replaced": 9626,
+    "replacedCuts": 4030,
+    "replacedJoins": 5596,
+    "oldPrefixExact": true,
+    "unchangedSlotsExact": true,
+    "allLabelsExact": true,
+    "targetsWeightsReused": true,
+    "effectiveChangedRows": 9626
+  },
+  {
+    "fold": 1,
+    "oldPositions": 215683,
+    "suffixPositions": 34639,
+    "replaced": 9626,
+    "replacedCuts": 4030,
+    "replacedJoins": 5596,
+    "oldPrefixExact": true,
+    "unchangedSlotsExact": true,
+    "allLabelsExact": true,
+    "targetsWeightsReused": true,
+    "effectiveChangedRows": 9626
+  },
+  {
+    "fold": 2,
+    "oldPositions": 218014,
+    "suffixPositions": 34639,
+    "replaced": 9626,
+    "replacedCuts": 4030,
+    "replacedJoins": 5596,
+    "oldPrefixExact": true,
+    "unchangedSlotsExact": true,
+    "allLabelsExact": true,
+    "targetsWeightsReused": true,
+    "effectiveChangedRows": 9626
+  }
+]

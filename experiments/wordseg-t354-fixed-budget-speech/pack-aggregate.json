@@ -1,0 +1,68 @@
+{
+  "rounded-replace-f0": {
+    "arm": "replace",
+    "mode": "rounded",
+    "fold": 0,
+    "bytes": 59393,
+    "weightBytes": 50007,
+    "decodedBytes": 1048576,
+    "alphabetLevels": 8,
+    "counts": [
+      2,
+      27,
+      820,
+      27264,
+      992574,
+      21796,
+      5935,
+      158
+    ],
+    "rawWeightIntegerRoundtrip": true,
+    "nonzeroMeanQuantErrorBins": 51732,
+    "meanAbsCodeQuantError": 0.48897361755371094
+  },
+  "rounded-replace-f1": {
+    "arm": "replace",
+    "mode": "rounded",
+    "fold": 1,
+    "bytes": 60025,
+    "weightBytes": 50638,
+    "decodedBytes": 1048576,
+    "alphabetLevels": 8,
+    "counts": [
+      3,
+      30,
+      818,
+      27961,
+      991643,
+      21962,
+      5998,
+      161
+    ],
+    "rawWeightIntegerRoundtrip": true,
+    "nonzeroMeanQuantErrorBins": 51367,
+    "meanAbsCodeQuantError": 0.48574304580688477
+  },
+  "rounded-replace-f2": {
+    "arm": "replace",
+    "mode": "rounded",
+    "fold": 2,
+    "bytes": 59810,
+    "weightBytes": 50424,
+    "decodedBytes": 1048576,
+    "alphabetLevels": 8,
+    "counts": [
+      3,
+      31,
+      853,
+      28025,
+      991973,
+      21561,
+      5966,
+      164
+    ],
+    "rawWeightIntegerRoundtrip": true,
+    "nonzeroMeanQuantErrorBins": 51920,
+    "meanAbsCodeQuantError": 0.4917020797729492
+  }
+}
