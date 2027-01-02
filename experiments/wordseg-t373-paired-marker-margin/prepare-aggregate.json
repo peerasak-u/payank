@@ -1,0 +1,55 @@
+{
+  "families": 131,
+  "familyCounts": {
+    "T370": 49,
+    "T374": 82
+  },
+  "coarsestGroups": 131,
+  "contrastRows": 262,
+  "oldPos": 295,
+  "folds": [
+    {
+      "fold": 0,
+      "trainContrastPos": 83,
+      "trainContrastNeg": 83,
+      "heldPos": 48,
+      "heldNeg": 48,
+      "heldByPool": {
+        "T370": 21,
+        "T374": 27
+      },
+      "trainOldPositive": 186,
+      "trainOldRoots": 174,
+      "pass": true
+    },
+    {
+      "fold": 1,
+      "trainContrastPos": 93,
+      "trainContrastNeg": 93,
+      "heldPos": 38,
+      "heldNeg": 38,
+      "heldByPool": {
+        "T370": 17,
+        "T374": 21
+      },
+      "trainOldPositive": 203,
+      "trainOldRoots": 193,
+      "pass": true
+    },
+    {
+      "fold": 2,
+      "trainContrastPos": 86,
+      "trainContrastNeg": 86,
+      "heldPos": 45,
+      "heldNeg": 45,
+      "heldByPool": {
+        "T370": 11,
+        "T374": 34
+      },
+      "trainOldPositive": 201,
+      "trainOldRoots": 185,
+      "pass": true
+    }
+  ],
+  "gate": true
+}

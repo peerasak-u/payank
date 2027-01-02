@@ -1,0 +1,103 @@
+{
+  "folds": [
+    {
+      "positive": 48,
+      "negative": 48,
+      "baseTP": 38,
+      "ruleTP": 48,
+      "gateTP": 40,
+      "baseFP": 31,
+      "ruleFP": 48,
+      "gateFP": 31,
+      "gateAddedTP": 2,
+      "ruleAddedTP": 10,
+      "gateAddedFP": 0,
+      "ruleAddedFP": 17,
+      "confidenceTP": 13,
+      "confidenceFP": 1
+    },
+    {
+      "positive": 38,
+      "negative": 38,
+      "baseTP": 31,
+      "ruleTP": 38,
+      "gateTP": 32,
+      "baseFP": 24,
+      "ruleFP": 38,
+      "gateFP": 24,
+      "gateAddedTP": 1,
+      "ruleAddedTP": 7,
+      "gateAddedFP": 0,
+      "ruleAddedFP": 14,
+      "confidenceTP": 12,
+      "confidenceFP": 0
+    },
+    {
+      "positive": 45,
+      "negative": 45,
+      "baseTP": 32,
+      "ruleTP": 45,
+      "gateTP": 32,
+      "baseFP": 26,
+      "ruleFP": 45,
+      "gateFP": 26,
+      "gateAddedTP": 0,
+      "ruleAddedTP": 13,
+      "gateAddedFP": 0,
+      "ruleAddedFP": 19,
+      "confidenceTP": 4,
+      "confidenceFP": 1
+    }
+  ],
+  "total": {
+    "positive": 131,
+    "negative": 131,
+    "baseTP": 101,
+    "ruleTP": 131,
+    "gateTP": 104,
+    "baseFP": 81,
+    "ruleFP": 131,
+    "gateFP": 81,
+    "gateAddedTP": 3,
+    "ruleAddedTP": 30,
+    "gateAddedFP": 0,
+    "ruleAddedFP": 50,
+    "confidenceTP": 29,
+    "confidenceFP": 2
+  },
+  "byPool": {
+    "T370": {
+      "positive": 49,
+      "negative": 49,
+      "baseTP": 41,
+      "ruleTP": 49,
+      "gateTP": 42,
+      "baseFP": 33,
+      "ruleFP": 49,
+      "gateFP": 33,
+      "gateAddedTP": 1,
+      "ruleAddedTP": 8,
+      "gateAddedFP": 0,
+      "ruleAddedFP": 16,
+      "confidenceTP": 15,
+      "confidenceFP": 0
+    },
+    "T374": {
+      "positive": 82,
+      "negative": 82,
+      "baseTP": 60,
+      "ruleTP": 82,
+      "gateTP": 62,
+      "baseFP": 48,
+      "ruleFP": 82,
+      "gateFP": 48,
+      "gateAddedTP": 2,
+      "ruleAddedTP": 22,
+      "gateAddedFP": 0,
+      "ruleAddedFP": 34,
+      "confidenceTP": 14,
+      "confidenceFP": 2
+    }
+  },
+  "gate": false
+}

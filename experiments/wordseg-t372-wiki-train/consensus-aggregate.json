@@ -1,0 +1,48 @@
+{
+  "rows": 236,
+  "valid": 236,
+  "quarantinedOverlap": 0,
+  "unlocalized": 0,
+  "lowCoverage": 0,
+  "accepted": 236,
+  "eligible": 16368,
+  "kept": 15163,
+  "acceptedEligible": 16368,
+  "masked": 1205,
+  "Spositive": 4160,
+  "Lpositive": 4160,
+  "byApp": {
+    "wiki": {
+      "rows": 236,
+      "positions": 15163
+    }
+  },
+  "byBlock": {
+    "art-media": {
+      "rows": 33,
+      "positions": 2145
+    },
+    "general": {
+      "rows": 46,
+      "positions": 2906
+    },
+    "geography-nature": {
+      "rows": 39,
+      "positions": 2517
+    },
+    "history-culture": {
+      "rows": 41,
+      "positions": 2602
+    },
+    "science-tech": {
+      "rows": 48,
+      "positions": 3165
+    },
+    "society-institution": {
+      "rows": 29,
+      "positions": 1828
+    }
+  },
+  "sourceRoots": 236,
+  "gate": true
+}
