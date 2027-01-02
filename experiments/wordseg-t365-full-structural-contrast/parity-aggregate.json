@@ -1,0 +1,11 @@
+{
+  "scope": "Frozen raw-token/weight/Float32 export parity only on all original and accepted training raw rows; no gold scoring or independent source data.",
+  "weightCount": 1048576,
+  "parentRoundedWeightParity": true,
+  "rows": 11794,
+  "scoreChecks": 369388,
+  "fullLogits": 566989,
+  "tokenMismatches": 0,
+  "scoreMismatches": 0,
+  "freezeIdentityVerified": true
+}

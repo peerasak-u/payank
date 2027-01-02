@@ -1,0 +1,18 @@
+{
+  "scope": "Exact T345 frozen full matrix and targets; class-matched T363 suffix replacement, no changes to base or remaining natural slots",
+  "fullPositions": 359555,
+  "basePositions": 324916,
+  "suffixPositions": 34639,
+  "replaced": 1572,
+  "replacedCuts": 504,
+  "replacedJoins": 1068,
+  "allLabelsExact": true,
+  "unchangedRowsExact": true,
+  "allOldPrefixExact": true,
+  "allFoldReplacementSuffixExact": true,
+  "softTargetsByteIdentical": true,
+  "weightsByteIdentical": true,
+  "effectiveChangedRows": 1572,
+  "rawParityRows": 11794,
+  "contrastRawRows": 88
+}
