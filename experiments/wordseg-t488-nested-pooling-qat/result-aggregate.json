@@ -1,0 +1,98 @@
+{
+  "scope": "exact historical FIT only; no independent or official score",
+  "results": {
+    "D-s6101-ep16": {
+      "strictWordF1": 98.22928490351873,
+      "shortRecall": 99.36795353604373,
+      "extra": 194,
+      "miss": 30,
+      "weightedBCE": 0.006165457643814315,
+      "tokenParity": 1821,
+      "allLegalScoreParity": 56031,
+      "knownGaps": 55243,
+      "bytes": 96450,
+      "medianMs": 18.702187999999296
+    },
+    "R-s6101-ep16": {
+      "strictWordF1": 98.05865657521286,
+      "shortRecall": 99.21421250427058,
+      "extra": 199,
+      "miss": 40,
+      "weightedBCE": 0.009108112975605568,
+      "tokenParity": 1821,
+      "allLegalScoreParity": 56031,
+      "knownGaps": 55243,
+      "bytes": 102880,
+      "medianMs": 18.8188480000008
+    },
+    "S-s6101-ep16": {
+      "strictWordF1": 98.03550475036906,
+      "shortRecall": 99.23129484113427,
+      "extra": 197,
+      "miss": 44,
+      "weightedBCE": 0.009276056071562053,
+      "tokenParity": 1821,
+      "allLegalScoreParity": 56031,
+      "knownGaps": 55243,
+      "bytes": 103970,
+      "medianMs": 20.46454200000153
+    },
+    "D-s7103-ep16": {
+      "strictWordF1": 98.23326901978588,
+      "shortRecall": 99.45336522036214,
+      "extra": 196,
+      "miss": 29,
+      "weightedBCE": 0.006098144322562888,
+      "tokenParity": 1821,
+      "allLegalScoreParity": 56031,
+      "knownGaps": 55243,
+      "bytes": 96341,
+      "medianMs": 17.997423999999228
+    },
+    "R-s7103-ep16": {
+      "strictWordF1": 98.04826386262198,
+      "shortRecall": 99.41920054663478,
+      "extra": 206,
+      "miss": 34,
+      "weightedBCE": 0.009079477793851884,
+      "tokenParity": 1821,
+      "allLegalScoreParity": 56031,
+      "knownGaps": 55243,
+      "bytes": 102701,
+      "medianMs": 18.661865999998554
+    },
+    "S-s7103-ep16": {
+      "strictWordF1": 98.02541988197912,
+      "shortRecall": 99.36795353604373,
+      "extra": 206,
+      "miss": 36,
+      "weightedBCE": 0.009184805096618672,
+      "tokenParity": 1821,
+      "allLegalScoreParity": 56031,
+      "knownGaps": 55243,
+      "bytes": 103840,
+      "medianMs": 18.03403900000012
+    }
+  },
+  "totalParity": 10926,
+  "totalGaps": 336186,
+  "gate": {
+    "6101": {
+      "caps": false,
+      "speed": true,
+      "word": false,
+      "cutSafety": false,
+      "bce": true,
+      "mechanism": false
+    },
+    "7103": {
+      "caps": false,
+      "speed": true,
+      "word": false,
+      "cutSafety": false,
+      "bce": true,
+      "mechanism": false
+    }
+  },
+  "pass": false
+}

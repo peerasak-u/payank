@@ -1,0 +1,59 @@
+{
+  "scope": "known original eligible FIT feature indices and frozen code tables only; no label read, predictions, or new fit",
+  "checkpointHashParity": true,
+  "groups": {
+    "left": [
+      21,
+      23,
+      25,
+      27,
+      29
+    ],
+    "right": [
+      22,
+      24,
+      26,
+      28,
+      30
+    ]
+  },
+  "records": [
+    {
+      "seed": 6101,
+      "epoch": 4,
+      "gaps": 55243,
+      "sameSignAtLeastTwoFraction": 0.926253099940264,
+      "literalAbsCodeMass": 9732060,
+      "redundantAbsoluteFraction": 0.4023920937602111,
+      "pass": true
+    },
+    {
+      "seed": 6101,
+      "epoch": 16,
+      "gaps": 55243,
+      "sameSignAtLeastTwoFraction": 0.9792552902630197,
+      "literalAbsCodeMass": 12411646,
+      "redundantAbsoluteFraction": 0.4500579536348362,
+      "pass": true
+    },
+    {
+      "seed": 7103,
+      "epoch": 4,
+      "gaps": 55243,
+      "sameSignAtLeastTwoFraction": 0.9343808265300582,
+      "literalAbsCodeMass": 9970264,
+      "redundantAbsoluteFraction": 0.41145149215707827,
+      "pass": true
+    },
+    {
+      "seed": 7103,
+      "epoch": 16,
+      "gaps": 55243,
+      "sameSignAtLeastTwoFraction": 0.9815904277465018,
+      "literalAbsCodeMass": 12692553,
+      "redundantAbsoluteFraction": 0.45524560740459385,
+      "pass": true
+    }
+  ],
+  "pass": true
+}
