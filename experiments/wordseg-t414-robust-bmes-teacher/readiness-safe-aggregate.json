@@ -1,0 +1,716 @@
+{
+  "matrixExact": true,
+  "nativeLegalPositionsChecked": 329189,
+  "full": {
+    "rows": 10698,
+    "originalKnown": 324916,
+    "known": 321329,
+    "legal": 329189,
+    "units": 348269,
+    "fullyKnown": [
+      147810,
+      87377,
+      87375,
+      16794
+    ],
+    "internalTags": [
+      147810,
+      68326,
+      68505,
+      11875
+    ],
+    "tagRoots": [
+      9340,
+      9245,
+      9251,
+      5594
+    ],
+    "partial": 8854,
+    "unknown": 59,
+    "blockedGold": 0,
+    "fixedEdgeConflict": 2102,
+    "unsafeLegal": 3374,
+    "removedKnown": 3587,
+    "roots": 9445,
+    "retention": 0.9889602235654754
+  },
+  "folds": [
+    {
+      "rows": 3578,
+      "originalKnown": 108781,
+      "known": 107559,
+      "legal": 110106,
+      "units": 116397,
+      "fullyKnown": [
+        49191,
+        29405,
+        29420,
+        5591
+      ],
+      "internalTags": [
+        49191,
+        23144,
+        23198,
+        3916
+      ],
+      "tagRoots": [
+        3113,
+        3089,
+        3093,
+        1856
+      ],
+      "partial": 2776,
+      "unknown": 14,
+      "blockedGold": 0,
+      "fixedEdgeConflict": 742,
+      "unsafeLegal": 1145,
+      "removedKnown": 1222,
+      "roots": 3150,
+      "retention": 0.9887664206065397
+    },
+    {
+      "rows": 3595,
+      "originalKnown": 109233,
+      "known": 108022,
+      "legal": 110719,
+      "units": 117205,
+      "fullyKnown": [
+        50153,
+        29208,
+        29204,
+        5581
+      ],
+      "internalTags": [
+        50153,
+        22736,
+        22795,
+        3898
+      ],
+      "tagRoots": [
+        3149,
+        3099,
+        3099,
+        1881
+      ],
+      "partial": 3030,
+      "unknown": 29,
+      "blockedGold": 0,
+      "fixedEdgeConflict": 736,
+      "unsafeLegal": 1153,
+      "removedKnown": 1211,
+      "roots": 3179,
+      "retention": 0.9889136066939478
+    },
+    {
+      "rows": 3525,
+      "originalKnown": 106902,
+      "known": 105748,
+      "legal": 108364,
+      "units": 114667,
+      "fullyKnown": [
+        48466,
+        28764,
+        28751,
+        5622
+      ],
+      "internalTags": [
+        48466,
+        22446,
+        22512,
+        4061
+      ],
+      "tagRoots": [
+        3078,
+        3057,
+        3059,
+        1857
+      ],
+      "partial": 3048,
+      "unknown": 16,
+      "blockedGold": 0,
+      "fixedEdgeConflict": 624,
+      "unsafeLegal": 1076,
+      "removedKnown": 1154,
+      "roots": 3116,
+      "retention": 0.9892050663224261
+    }
+  ],
+  "sourceFit": [
+    {
+      "rows": 2314,
+      "originalKnown": 70023,
+      "known": 69242,
+      "legal": 70857,
+      "units": 74962,
+      "fullyKnown": [
+        31665,
+        18955,
+        18974,
+        3600
+      ],
+      "internalTags": [
+        31665,
+        14879,
+        14941,
+        2516
+      ],
+      "tagRoots": [
+        2012,
+        1996,
+        1996,
+        1184
+      ],
+      "partial": 1764,
+      "unknown": 4,
+      "blockedGold": 0,
+      "fixedEdgeConflict": 485,
+      "unsafeLegal": 729,
+      "removedKnown": 781,
+      "roots": 2037,
+      "retention": 0.9888465218571041
+    },
+    {
+      "rows": 2331,
+      "originalKnown": 71560,
+      "known": 70767,
+      "legal": 72546,
+      "units": 76779,
+      "fullyKnown": [
+        33002,
+        19033,
+        19035,
+        3672
+      ],
+      "internalTags": [
+        33002,
+        14840,
+        14866,
+        2548
+      ],
+      "tagRoots": [
+        2033,
+        2000,
+        1998,
+        1215
+      ],
+      "partial": 2018,
+      "unknown": 19,
+      "blockedGold": 0,
+      "fixedEdgeConflict": 487,
+      "unsafeLegal": 751,
+      "removedKnown": 793,
+      "roots": 2055,
+      "retention": 0.9889183901621017
+    },
+    {
+      "rows": 2298,
+      "originalKnown": 69710,
+      "known": 68965,
+      "legal": 70659,
+      "units": 74762,
+      "fullyKnown": [
+        31669,
+        18746,
+        18758,
+        3587
+      ],
+      "internalTags": [
+        31669,
+        14629,
+        14681,
+        2607
+      ],
+      "tagRoots": [
+        1998,
+        1987,
+        1987,
+        1179
+      ],
+      "partial": 1994,
+      "unknown": 8,
+      "blockedGold": 0,
+      "fixedEdgeConflict": 410,
+      "unsafeLegal": 689,
+      "removedKnown": 745,
+      "roots": 2021,
+      "retention": 0.9893128675943194
+    }
+  ],
+  "certPools": [
+    {
+      "outer": 0,
+      "source": 1,
+      "strictRows": 895,
+      "strictRoots": 799,
+      "longRawOOV": 580,
+      "pass": true
+    },
+    {
+      "outer": 0,
+      "source": 2,
+      "strictRows": 895,
+      "strictRoots": 799,
+      "longRawOOV": 560,
+      "pass": true
+    },
+    {
+      "outer": 1,
+      "source": 0,
+      "strictRows": 863,
+      "strictRoots": 770,
+      "longRawOOV": 606,
+      "pass": true
+    },
+    {
+      "outer": 1,
+      "source": 2,
+      "strictRows": 863,
+      "strictRoots": 770,
+      "longRawOOV": 610,
+      "pass": true
+    },
+    {
+      "outer": 2,
+      "source": 0,
+      "strictRows": 934,
+      "strictRoots": 825,
+      "longRawOOV": 601,
+      "pass": true
+    },
+    {
+      "outer": 2,
+      "source": 1,
+      "strictRows": 934,
+      "strictRoots": 825,
+      "longRawOOV": 594,
+      "pass": true
+    }
+  ],
+  "certificateDistinctStrictRows": 1346,
+  "runCounts": [
+    4457,
+    4599,
+    4477
+  ],
+  "trainObserved": [
+    69242,
+    70767,
+    68965
+  ],
+  "groupSupport": [
+    {
+      "source": 0,
+      "axes": [
+        [
+          {
+            "key": 1,
+            "runs": 1492,
+            "known": 23558,
+            "partiallyObserved": 232,
+            "qualifiedSpans": 7624,
+            "roots": 799,
+            "maxRootShare": 0.006032171581769437,
+            "supported": true
+          },
+          {
+            "key": 0,
+            "runs": 410,
+            "known": 6176,
+            "partiallyObserved": 22,
+            "qualifiedSpans": 2071,
+            "roots": 250,
+            "maxRootShare": 0.01707317073170732,
+            "supported": true
+          },
+          {
+            "key": 3,
+            "runs": 1682,
+            "known": 19572,
+            "partiallyObserved": 244,
+            "qualifiedSpans": 5210,
+            "roots": 426,
+            "maxRootShare": 0.0089179548156956,
+            "supported": true
+          },
+          {
+            "key": 4,
+            "runs": 560,
+            "known": 15889,
+            "partiallyObserved": 105,
+            "qualifiedSpans": 4931,
+            "roots": 278,
+            "maxRootShare": 0.023214285714285715,
+            "supported": true
+          },
+          {
+            "key": 2,
+            "runs": 313,
+            "known": 4047,
+            "partiallyObserved": 25,
+            "qualifiedSpans": 1680,
+            "roots": 286,
+            "maxRootShare": 0.012779552715654952,
+            "supported": true
+          }
+        ],
+        [
+          {
+            "key": 2,
+            "runs": 2343,
+            "known": 57418,
+            "partiallyObserved": 478,
+            "qualifiedSpans": 17367,
+            "roots": 1647,
+            "maxRootShare": 0.0034144259496372174,
+            "supported": true
+          },
+          {
+            "key": 1,
+            "runs": 1493,
+            "known": 10499,
+            "partiallyObserved": 127,
+            "qualifiedSpans": 3442,
+            "roots": 829,
+            "maxRootShare": 0.008707300736771601,
+            "supported": true
+          },
+          {
+            "key": 0,
+            "runs": 621,
+            "known": 1325,
+            "partiallyObserved": 23,
+            "qualifiedSpans": 707,
+            "roots": 390,
+            "maxRootShare": 0.00966183574879227,
+            "supported": true
+          }
+        ],
+        [
+          {
+            "key": 3,
+            "runs": 1821,
+            "known": 45466,
+            "partiallyObserved": 282,
+            "qualifiedSpans": 13526,
+            "roots": 1319,
+            "maxRootShare": 0.0032948929159802307,
+            "supported": true
+          },
+          {
+            "key": 2,
+            "runs": 1244,
+            "known": 13856,
+            "partiallyObserved": 179,
+            "qualifiedSpans": 5918,
+            "roots": 899,
+            "maxRootShare": 0.005627009646302251,
+            "supported": true
+          },
+          {
+            "key": 1,
+            "runs": 815,
+            "known": 7578,
+            "partiallyObserved": 43,
+            "qualifiedSpans": 1484,
+            "roots": 499,
+            "maxRootShare": 0.013496932515337423,
+            "supported": true
+          },
+          {
+            "key": 0,
+            "runs": 577,
+            "known": 2342,
+            "partiallyObserved": 124,
+            "qualifiedSpans": 588,
+            "roots": 378,
+            "maxRootShare": 0.006932409012131715,
+            "supported": true
+          }
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "source": 1,
+      "axes": [
+        [
+          {
+            "key": 1,
+            "runs": 1529,
+            "known": 23745,
+            "partiallyObserved": 260,
+            "qualifiedSpans": 7553,
+            "roots": 765,
+            "maxRootShare": 0.007194244604316547,
+            "supported": true
+          },
+          {
+            "key": 0,
+            "runs": 430,
+            "known": 6250,
+            "partiallyObserved": 40,
+            "qualifiedSpans": 2016,
+            "roots": 251,
+            "maxRootShare": 0.018604651162790697,
+            "supported": true
+          },
+          {
+            "key": 3,
+            "runs": 1739,
+            "known": 20656,
+            "partiallyObserved": 266,
+            "qualifiedSpans": 5423,
+            "roots": 448,
+            "maxRootShare": 0.009200690051753882,
+            "supported": true
+          },
+          {
+            "key": 4,
+            "runs": 564,
+            "known": 15443,
+            "partiallyObserved": 108,
+            "qualifiedSpans": 4715,
+            "roots": 289,
+            "maxRootShare": 0.01950354609929078,
+            "supported": true
+          },
+          {
+            "key": 2,
+            "runs": 337,
+            "known": 4673,
+            "partiallyObserved": 25,
+            "qualifiedSpans": 1842,
+            "roots": 303,
+            "maxRootShare": 0.01483679525222552,
+            "supported": true
+          }
+        ],
+        [
+          {
+            "key": 2,
+            "runs": 2381,
+            "known": 58979,
+            "partiallyObserved": 537,
+            "qualifiedSpans": 17497,
+            "roots": 1686,
+            "maxRootShare": 0.0033599328013439733,
+            "supported": true
+          },
+          {
+            "key": 1,
+            "runs": 1519,
+            "known": 10289,
+            "partiallyObserved": 143,
+            "qualifiedSpans": 3267,
+            "roots": 814,
+            "maxRootShare": 0.007899934167215274,
+            "supported": true
+          },
+          {
+            "key": 0,
+            "runs": 699,
+            "known": 1499,
+            "partiallyObserved": 19,
+            "qualifiedSpans": 785,
+            "roots": 448,
+            "maxRootShare": 0.012875536480686695,
+            "supported": true
+          }
+        ],
+        [
+          {
+            "key": 3,
+            "runs": 1796,
+            "known": 46213,
+            "partiallyObserved": 299,
+            "qualifiedSpans": 13610,
+            "roots": 1301,
+            "maxRootShare": 0.0033407572383073497,
+            "supported": true
+          },
+          {
+            "key": 2,
+            "runs": 1228,
+            "known": 13982,
+            "partiallyObserved": 214,
+            "qualifiedSpans": 5736,
+            "roots": 899,
+            "maxRootShare": 0.006514657980456026,
+            "supported": true
+          },
+          {
+            "key": 1,
+            "runs": 852,
+            "known": 7484,
+            "partiallyObserved": 42,
+            "qualifiedSpans": 1452,
+            "roots": 518,
+            "maxRootShare": 0.007042253521126761,
+            "supported": true
+          },
+          {
+            "key": 0,
+            "runs": 723,
+            "known": 3088,
+            "partiallyObserved": 144,
+            "qualifiedSpans": 751,
+            "roots": 437,
+            "maxRootShare": 0.009681881051175657,
+            "supported": true
+          }
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "source": 2,
+      "axes": [
+        [
+          {
+            "key": 1,
+            "runs": 1487,
+            "known": 22706,
+            "partiallyObserved": 252,
+            "qualifiedSpans": 7286,
+            "roots": 782,
+            "maxRootShare": 0.010087424344317418,
+            "supported": true
+          },
+          {
+            "key": 0,
+            "runs": 395,
+            "known": 6242,
+            "partiallyObserved": 29,
+            "qualifiedSpans": 2007,
+            "roots": 255,
+            "maxRootShare": 0.015189873417721518,
+            "supported": true
+          },
+          {
+            "key": 3,
+            "runs": 1676,
+            "known": 19982,
+            "partiallyObserved": 273,
+            "qualifiedSpans": 5267,
+            "roots": 425,
+            "maxRootShare": 0.008353221957040573,
+            "supported": true
+          },
+          {
+            "key": 4,
+            "runs": 594,
+            "known": 15800,
+            "partiallyObserved": 119,
+            "qualifiedSpans": 5014,
+            "roots": 270,
+            "maxRootShare": 0.020202020202020204,
+            "supported": true
+          },
+          {
+            "key": 2,
+            "runs": 325,
+            "known": 4235,
+            "partiallyObserved": 21,
+            "qualifiedSpans": 1694,
+            "roots": 292,
+            "maxRootShare": 0.012307692307692308,
+            "supported": true
+          }
+        ],
+        [
+          {
+            "key": 2,
+            "runs": 2317,
+            "known": 57051,
+            "partiallyObserved": 535,
+            "qualifiedSpans": 17148,
+            "roots": 1634,
+            "maxRootShare": 0.003884333189469141,
+            "supported": true
+          },
+          {
+            "key": 1,
+            "runs": 1523,
+            "known": 10574,
+            "partiallyObserved": 130,
+            "qualifiedSpans": 3411,
+            "roots": 798,
+            "maxRootShare": 0.007879185817465528,
+            "supported": true
+          },
+          {
+            "key": 0,
+            "runs": 637,
+            "known": 1340,
+            "partiallyObserved": 29,
+            "qualifiedSpans": 709,
+            "roots": 388,
+            "maxRootShare": 0.01098901098901099,
+            "supported": true
+          }
+        ],
+        [
+          {
+            "key": 3,
+            "runs": 1805,
+            "known": 45726,
+            "partiallyObserved": 319,
+            "qualifiedSpans": 13591,
+            "roots": 1307,
+            "maxRootShare": 0.004986149584487534,
+            "supported": true
+          },
+          {
+            "key": 2,
+            "runs": 1222,
+            "known": 13352,
+            "partiallyObserved": 177,
+            "qualifiedSpans": 5660,
+            "roots": 895,
+            "maxRootShare": 0.0057283142389525366,
+            "supported": true
+          },
+          {
+            "key": 1,
+            "runs": 808,
+            "known": 6956,
+            "partiallyObserved": 39,
+            "qualifiedSpans": 1351,
+            "roots": 459,
+            "maxRootShare": 0.009900990099009901,
+            "supported": true
+          },
+          {
+            "key": 0,
+            "runs": 642,
+            "known": 2931,
+            "partiallyObserved": 159,
+            "qualifiedSpans": 666,
+            "roots": 403,
+            "maxRootShare": 0.009345794392523364,
+            "supported": true
+          }
+        ]
+      ],
+      "pass": true
+    }
+  ],
+  "oldCertExcludedRows": [
+    696,
+    672,
+    697
+  ],
+  "oldCertRoots": 1837,
+  "fitRoots": 6113,
+  "certRoots": 1495,
+  "rootDisjoint": true,
+  "checks": {
+    "overall": true,
+    "foldRetention": true,
+    "internalSupport": true,
+    "certSupport": true,
+    "groupSupport": true
+  },
+  "pass": true,
+  "scope": "Aggregate counts only; anonymous group IDs, no source identities or individual root records."
+}

@@ -1,0 +1,650 @@
+{
+  "scope": "New root-disjoint T414 own-source teacher certificate. No T413 certificate roots in any new fit/cert. No external/official/outer.",
+  "metrics": [
+    "Word F1 %",
+    "Long raw OOV recall %",
+    "Short 1-3 recall %",
+    "Extra cuts",
+    "Missed cuts"
+  ],
+  "arms": [
+    "ordinary-independent",
+    "ordinary-joint",
+    "robust-independent",
+    "robust-joint"
+  ],
+  "pooled": [
+    [
+      82.92649863958093,
+      51.14052379611377,
+      89.77058722821435,
+      3615.0,
+      3226.0
+    ],
+    [
+      84.73426675064192,
+      54.519853562376795,
+      90.68224619072076,
+      3210.0,
+      2893.0
+    ],
+    [
+      82.9228035768032,
+      50.858912982258516,
+      89.58226331107687,
+      3452.0,
+      3343.0
+    ],
+    [
+      84.70252482599959,
+      55.13939735285835,
+      90.47680191747989,
+      3115.0,
+      2986.0
+    ]
+  ],
+  "comparisons": {
+    "robustJoint_vs_robustIndependent": {
+      "delta": [
+        1.7797212491963847,
+        4.2804843705998366,
+        0.8945386064030174,
+        -337.0,
+        -357.0
+      ],
+      "ci95": [
+        [
+          1.396993434538535,
+          2.1672301529831968
+        ],
+        [
+          2.572340450669718,
+          6.010202895746055
+        ],
+        [
+          0.3678353064864545,
+          1.4180705521276546
+        ],
+        [
+          -439.0,
+          -236.0
+        ],
+        [
+          -478.0,
+          -237.0
+        ]
+      ],
+      "pools": [
+        {
+          "outer": 0,
+          "source": 1,
+          "strictRows": 895,
+          "delta": [
+            2.179736291771462,
+            2.931034482758619,
+            2.4961793173713716,
+            36.0,
+            -184.0
+          ],
+          "originalNonloss": true
+        },
+        {
+          "outer": 0,
+          "source": 2,
+          "strictRows": 895,
+          "delta": [
+            0.6821159465819022,
+            8.75,
+            -2.7763627101375477,
+            -213.0,
+            153.0
+          ],
+          "originalNonloss": false
+        },
+        {
+          "outer": 1,
+          "source": 0,
+          "strictRows": 863,
+          "delta": [
+            2.243729906338089,
+            1.4851485148514811,
+            2.446642373763666,
+            8.0,
+            -123.0
+          ],
+          "originalNonloss": true
+        },
+        {
+          "outer": 1,
+          "source": 2,
+          "strictRows": 863,
+          "delta": [
+            0.6757464048367439,
+            8.852459016393446,
+            -2.5767829255596126,
+            -205.0,
+            145.0
+          ],
+          "originalNonloss": false
+        },
+        {
+          "outer": 2,
+          "source": 0,
+          "strictRows": 934,
+          "delta": [
+            2.303366209193655,
+            1.4975041597337793,
+            2.503832396525297,
+            8.0,
+            -143.0
+          ],
+          "originalNonloss": true
+        },
+        {
+          "outer": 2,
+          "source": 1,
+          "strictRows": 934,
+          "delta": [
+            2.5893129973309357,
+            2.356902356902353,
+            3.244762391415435,
+            29.0,
+            -205.0
+          ],
+          "originalNonloss": true
+        }
+      ],
+      "originalGates": {
+        "word": true,
+        "oov": true,
+        "allPools": false
+      },
+      "originalPass": false,
+      "poolPass": 4
+    },
+    "robustJoint_vs_ordinaryIndependent": {
+      "delta": [
+        1.7760261864186617,
+        3.9988735567445843,
+        0.7062146892655363,
+        -500.0,
+        -240.0
+      ],
+      "ci95": [
+        [
+          1.4119538012389072,
+          2.1470889417447707
+        ],
+        [
+          2.234593448307441,
+          5.776177346847133
+        ],
+        [
+          0.19054133928810696,
+          1.2067859597367832
+        ],
+        [
+          -606.0,
+          -395.0
+        ],
+        [
+          -357.0,
+          -125.0
+        ]
+      ],
+      "pools": [
+        {
+          "outer": 0,
+          "source": 1,
+          "strictRows": 895,
+          "delta": [
+            2.296352224953864,
+            2.5862068965517224,
+            2.317880794701992,
+            -3.0,
+            -161.0
+          ],
+          "originalNonloss": true
+        },
+        {
+          "outer": 0,
+          "source": 2,
+          "strictRows": 895,
+          "delta": [
+            0.6985028998970222,
+            6.785714285714292,
+            -2.368823229750376,
+            -216.0,
+            151.0
+          ],
+          "originalNonloss": false
+        },
+        {
+          "outer": 1,
+          "source": 0,
+          "strictRows": 863,
+          "delta": [
+            2.127551599381718,
+            2.9702970297029694,
+            1.691827173347221,
+            -37.0,
+            -87.0
+          ],
+          "originalNonloss": true
+        },
+        {
+          "outer": 1,
+          "source": 2,
+          "strictRows": 863,
+          "delta": [
+            0.7153839734186818,
+            6.557377049180332,
+            -2.3165018219677336,
+            -209.0,
+            142.0
+          ],
+          "originalNonloss": false
+        },
+        {
+          "outer": 2,
+          "source": 0,
+          "strictRows": 934,
+          "delta": [
+            2.2222852720783806,
+            2.163061564059902,
+            1.9417475728155438,
+            -39.0,
+            -105.0
+          ],
+          "originalNonloss": true
+        },
+        {
+          "outer": 2,
+          "source": 1,
+          "strictRows": 934,
+          "delta": [
+            2.584501334858885,
+            3.030303030303024,
+            2.9381706693919227,
+            4.0,
+            -180.0
+          ],
+          "originalNonloss": true
+        }
+      ],
+      "originalGates": {
+        "word": true,
+        "oov": true,
+        "allPools": false
+      },
+      "originalPass": false,
+      "poolPass": 4
+    },
+    "robustJoint_vs_ordinaryJoint": {
+      "delta": [
+        -0.03174192464233272,
+        0.6195437904815577,
+        -0.20544427324087167,
+        -95.0,
+        93.0
+      ],
+      "ci95": [
+        [
+          -0.22080255232661586,
+          0.1484626239072642
+        ],
+        [
+          -0.23414810268508057,
+          1.469318397747201
+        ],
+        [
+          -0.4279340865963977,
+          0.017588296636251836
+        ],
+        [
+          -141.0,
+          -50.0
+        ],
+        [
+          34.0,
+          153.0
+        ]
+      ],
+      "pools": [
+        {
+          "outer": 0,
+          "source": 1,
+          "strictRows": 895,
+          "delta": [
+            -0.21578997256123955,
+            -1.0344827586206904,
+            -0.02547121752419912,
+            10.0,
+            2.0
+          ],
+          "originalNonloss": false
+        },
+        {
+          "outer": 0,
+          "source": 2,
+          "strictRows": 895,
+          "delta": [
+            -0.10529054649498448,
+            1.25,
+            -0.38206826286295836,
+            -26.0,
+            26.0
+          ],
+          "originalNonloss": false
+        },
+        {
+          "outer": 1,
+          "source": 0,
+          "strictRows": 863,
+          "delta": [
+            -0.23188605281818297,
+            -0.4950495049505008,
+            -0.41644976574700365,
+            -16.0,
+            30.0
+          ],
+          "originalNonloss": false
+        },
+        {
+          "outer": 1,
+          "source": 2,
+          "strictRows": 863,
+          "delta": [
+            0.18391013256224653,
+            1.4754098360655732,
+            0.05205622071837013,
+            -26.0,
+            11.0
+          ],
+          "originalNonloss": false
+        },
+        {
+          "outer": 2,
+          "source": 0,
+          "strictRows": 934,
+          "delta": [
+            0.0008128448201603078,
+            0.49916805324459546,
+            -0.5109862033724966,
+            -30.0,
+            27.0
+          ],
+          "originalNonloss": false
+        },
+        {
+          "outer": 2,
+          "source": 1,
+          "strictRows": 934,
+          "delta": [
+            0.16638151591513406,
+            2.0202020202020137,
+            0.05109862033725676,
+            -7.0,
+            -3.0
+          ],
+          "originalNonloss": true
+        }
+      ],
+      "originalGates": {
+        "word": false,
+        "oov": false,
+        "allPools": false
+      },
+      "originalPass": false,
+      "poolPass": 1
+    },
+    "ordinaryJoint_vs_ordinaryIndependent": {
+      "delta": [
+        1.8077681110609944,
+        3.3793297662630266,
+        0.911658962506408,
+        -405.0,
+        -333.0
+      ],
+      "ci95": [
+        [
+          1.4358692313091392,
+          2.177967314226975
+        ],
+        [
+          1.5548251499472607,
+          5.195623811370909
+        ],
+        [
+          0.4037019565203306,
+          1.4058075339492575
+        ],
+        [
+          -513.0,
+          -299.0
+        ],
+        [
+          -449.0,
+          -219.0
+        ]
+      ],
+      "pools": [
+        {
+          "outer": 0,
+          "source": 1,
+          "strictRows": 895,
+          "delta": [
+            2.5121421975151037,
+            3.620689655172413,
+            2.343352012226191,
+            -13.0,
+            -163.0
+          ],
+          "originalNonloss": true
+        },
+        {
+          "outer": 0,
+          "source": 2,
+          "strictRows": 895,
+          "delta": [
+            0.8037934463920067,
+            5.535714285714292,
+            -1.9867549668874176,
+            -190.0,
+            125.0
+          ],
+          "originalNonloss": false
+        },
+        {
+          "outer": 1,
+          "source": 0,
+          "strictRows": 863,
+          "delta": [
+            2.359437652199901,
+            3.46534653465347,
+            2.1082769390942246,
+            -21.0,
+            -117.0
+          ],
+          "originalNonloss": true
+        },
+        {
+          "outer": 1,
+          "source": 2,
+          "strictRows": 863,
+          "delta": [
+            0.5314738408564352,
+            5.081967213114758,
+            -2.3685580426861037,
+            -183.0,
+            131.0
+          ],
+          "originalNonloss": false
+        },
+        {
+          "outer": 2,
+          "source": 0,
+          "strictRows": 934,
+          "delta": [
+            2.2214724272582203,
+            1.6638935108153063,
+            2.4527337761880403,
+            -9.0,
+            -132.0
+          ],
+          "originalNonloss": true
+        },
+        {
+          "outer": 2,
+          "source": 1,
+          "strictRows": 934,
+          "delta": [
+            2.418119818943751,
+            1.0101010101010104,
+            2.887072049054666,
+            11.0,
+            -177.0
+          ],
+          "originalNonloss": true
+        }
+      ],
+      "originalGates": {
+        "word": true,
+        "oov": true,
+        "allPools": false
+      },
+      "originalPass": false,
+      "poolPass": 4
+    },
+    "robustIndependent_vs_ordinaryIndependent": {
+      "delta": [
+        -0.003695062777723024,
+        -0.2816108138552522,
+        -0.1883239171374811,
+        -163.0,
+        117.0
+      ],
+      "ci95": [
+        [
+          -0.22637069910969637,
+          0.20824953082891356
+        ],
+        [
+          -1.238947801990234,
+          0.6878811125923963
+        ],
+        [
+          -0.4650250057115855,
+          0.07473285453337855
+        ],
+        [
+          -222.0,
+          -103.0
+        ],
+        [
+          55.0,
+          181.0
+        ]
+      ],
+      "pools": [
+        {
+          "outer": 0,
+          "source": 1,
+          "strictRows": 895,
+          "delta": [
+            0.11661593318240193,
+            -0.3448275862068968,
+            -0.17829852266937962,
+            -39.0,
+            23.0
+          ],
+          "originalNonloss": false
+        },
+        {
+          "outer": 0,
+          "source": 2,
+          "strictRows": 895,
+          "delta": [
+            0.016386953315119968,
+            -1.9642857142857082,
+            0.4075394803871717,
+            -3.0,
+            -2.0
+          ],
+          "originalNonloss": false
+        },
+        {
+          "outer": 1,
+          "source": 0,
+          "strictRows": 863,
+          "delta": [
+            -0.1161783069563711,
+            1.4851485148514882,
+            -0.754815200416445,
+            -45.0,
+            36.0
+          ],
+          "originalNonloss": false
+        },
+        {
+          "outer": 1,
+          "source": 2,
+          "strictRows": 863,
+          "delta": [
+            0.0396375685819379,
+            -2.2950819672131146,
+            0.26028110359187906,
+            -4.0,
+            -3.0
+          ],
+          "originalNonloss": false
+        },
+        {
+          "outer": 2,
+          "source": 0,
+          "strictRows": 934,
+          "delta": [
+            -0.08108093711527431,
+            0.6655574043261225,
+            -0.5620848237097533,
+            -47.0,
+            38.0
+          ],
+          "originalNonloss": false
+        },
+        {
+          "outer": 2,
+          "source": 1,
+          "strictRows": 934,
+          "delta": [
+            -0.004811662472050671,
+            0.6734006734006712,
+            -0.30659172202351215,
+            -25.0,
+            25.0
+          ],
+          "originalNonloss": false
+        }
+      ],
+      "originalGates": {
+        "word": false,
+        "oov": false,
+        "allPools": false
+      },
+      "originalPass": false,
+      "poolPass": 0
+    }
+  },
+  "gates": {
+    "vsRobustIndependent": false,
+    "vsOrdinaryIndependent": false,
+    "ordinaryJointRetention": false,
+    "robustBenefit": false
+  },
+  "passGate": false,
+  "rootCount": 1197,
+  "decoderChecks": 5384,
+  "tokenChecks": 21536,
+  "bootstrap": 10000,
+  "seed": 41401
+}
