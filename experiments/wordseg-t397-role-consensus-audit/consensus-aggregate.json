@@ -1,0 +1,240 @@
+{
+  "scope": "Data-only T397 role readiness; fixed reference pretoken projection, no score",
+  "rawRows": 120,
+  "quarantinedRows": 0,
+  "duplicateNonQuarantined": 0,
+  "groups": {
+    "validGeneratedPairs": 60,
+    "eligiblePairs": 59,
+    "quarantinedPairs": 0,
+    "failedPairs": 1,
+    "malformedPairs": 0,
+    "rowsWithoutFamily": 0,
+    "coarsestGroups": 60,
+    "byCohort": {
+      "a": {
+        "generatedPairs": 30,
+        "eligiblePairs": 29,
+        "quarantinedPairs": 0,
+        "failedPairs": 1
+      },
+      "b": {
+        "generatedPairs": 30,
+        "eligiblePairs": 30,
+        "quarantinedPairs": 0,
+        "failedPairs": 0
+      }
+    }
+  },
+  "total": {
+    "nonQuarantined": 120,
+    "eligibleRows": 118,
+    "primaryAgreed": 38,
+    "dotDenominator": 109,
+    "dotAgreed": 62,
+    "dotExplicitAttachedNegative": 25,
+    "dotExplicitLiteralNegative": 21,
+    "dotDualVisibleAttachedNegative": 11,
+    "dotDualVisibleLiteralNegative": 2,
+    "dotMixedVisible": 0,
+    "dotUnknownBoth": 11,
+    "roles": {
+      "owner": {
+        "rows": 120,
+        "dualHigh": 116,
+        "sameType": 118,
+        "visible": 80,
+        "sameProjection": 112,
+        "agreed": 76,
+        "unknown": 2,
+        "uncertain": 4,
+        "missing": 0,
+        "ineligible": 2
+      },
+      "relationship": {
+        "rows": 120,
+        "dualHigh": 118,
+        "sameType": 119,
+        "visible": 87,
+        "sameProjection": 70,
+        "agreed": 62,
+        "unknown": 1,
+        "uncertain": 2,
+        "missing": 0,
+        "ineligible": 2
+      },
+      "dotFunction": {
+        "rows": 120,
+        "dualHigh": 104,
+        "sameType": 115,
+        "visible": 72,
+        "sameProjection": 103,
+        "agreed": 62,
+        "unknown": 16,
+        "uncertain": 16,
+        "missing": 0,
+        "ineligible": 2
+      }
+    },
+    "primaryRate": 0.31666666666666665,
+    "dotRate": 0.5688073394495413
+  },
+  "byCohort": {
+    "a": {
+      "nonQuarantined": 60,
+      "eligibleRows": 58,
+      "primaryAgreed": 17,
+      "dotDenominator": 59,
+      "dotAgreed": 32,
+      "dotExplicitAttachedNegative": 12,
+      "dotExplicitLiteralNegative": 11,
+      "dotDualVisibleAttachedNegative": 6,
+      "dotDualVisibleLiteralNegative": 0,
+      "dotMixedVisible": 0,
+      "dotUnknownBoth": 1,
+      "roles": {
+        "owner": {
+          "rows": 60,
+          "dualHigh": 57,
+          "sameType": 58,
+          "visible": 44,
+          "sameProjection": 53,
+          "agreed": 41,
+          "unknown": 2,
+          "uncertain": 3,
+          "missing": 0,
+          "ineligible": 2
+        },
+        "relationship": {
+          "rows": 60,
+          "dualHigh": 58,
+          "sameType": 59,
+          "visible": 41,
+          "sameProjection": 31,
+          "agreed": 25,
+          "unknown": 1,
+          "uncertain": 2,
+          "missing": 0,
+          "ineligible": 2
+        },
+        "dotFunction": {
+          "rows": 60,
+          "dualHigh": 55,
+          "sameType": 56,
+          "visible": 41,
+          "sameProjection": 47,
+          "agreed": 32,
+          "unknown": 5,
+          "uncertain": 5,
+          "missing": 0,
+          "ineligible": 2
+        }
+      },
+      "primaryRate": 0.2833333333333333,
+      "dotRate": 0.5423728813559322,
+      "generatedPairs": 30,
+      "styles": [
+        "admin",
+        "dialogue",
+        "explanation",
+        "instructions",
+        "other"
+      ],
+      "distinctStyles": 5,
+      "coverageVerified": 60,
+      "coverageRequired": 60,
+      "distantIndependent": 3,
+      "authoredDistanceAvailable": 0,
+      "authoredDistant": 0,
+      "authorRelationPre": 57,
+      "authorRelationPost": 35,
+      "dualVisibleRelationPre": 25,
+      "dualVisibleRelationPost": 4,
+      "diversityPass": false
+    },
+    "b": {
+      "nonQuarantined": 60,
+      "eligibleRows": 60,
+      "primaryAgreed": 21,
+      "dotDenominator": 50,
+      "dotAgreed": 30,
+      "dotExplicitAttachedNegative": 13,
+      "dotExplicitLiteralNegative": 10,
+      "dotDualVisibleAttachedNegative": 5,
+      "dotDualVisibleLiteralNegative": 2,
+      "dotMixedVisible": 0,
+      "dotUnknownBoth": 10,
+      "roles": {
+        "owner": {
+          "rows": 60,
+          "dualHigh": 59,
+          "sameType": 60,
+          "visible": 36,
+          "sameProjection": 59,
+          "agreed": 35,
+          "unknown": 0,
+          "uncertain": 1,
+          "missing": 0,
+          "ineligible": 0
+        },
+        "relationship": {
+          "rows": 60,
+          "dualHigh": 60,
+          "sameType": 60,
+          "visible": 46,
+          "sameProjection": 39,
+          "agreed": 37,
+          "unknown": 0,
+          "uncertain": 0,
+          "missing": 0,
+          "ineligible": 0
+        },
+        "dotFunction": {
+          "rows": 60,
+          "dualHigh": 49,
+          "sameType": 59,
+          "visible": 31,
+          "sameProjection": 56,
+          "agreed": 30,
+          "unknown": 11,
+          "uncertain": 11,
+          "missing": 0,
+          "ineligible": 0
+        }
+      },
+      "primaryRate": 0.35,
+      "dotRate": 0.6,
+      "generatedPairs": 30,
+      "styles": [
+        "admin",
+        "dialogue",
+        "explanation",
+        "instructions",
+        "other"
+      ],
+      "distinctStyles": 5,
+      "coverageVerified": 60,
+      "coverageRequired": 60,
+      "distantIndependent": 18,
+      "authoredDistanceAvailable": 60,
+      "authoredDistant": 24,
+      "authorRelationPre": 50,
+      "authorRelationPost": 23,
+      "dualVisibleRelationPre": 28,
+      "dualVisibleRelationPost": 9,
+      "diversityPass": true
+    }
+  },
+  "failReasons": {
+    "inter/whole disagreement": 1
+  },
+  "gates": {
+    "generation": true,
+    "primary": false,
+    "dot": false,
+    "dotSupport": false,
+    "diversity": false,
+    "overlap": true
+  },
+  "gate": false
+}

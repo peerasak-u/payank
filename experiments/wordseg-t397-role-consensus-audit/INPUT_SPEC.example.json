@@ -1,0 +1,8 @@
+{
+ "raw":"../T397-role-consensus/candidate-raw-private.jsonl",
+ "author":"../T397-role-consensus/combined-author-private.jsonl",
+ "reviewFiles":["../T397-role-consensus/review-b0-private.jsonl","../T397-role-consensus/review-b1-private.jsonl","../T397-role-consensus/review-b2-private.jsonl","../T397-role-consensus/review-b3-private.jsonl"],
+ "quarantine":"../T397-role-consensus/overlap-quarantine-private.json",
+ "metadata":"../T397-role-consensus/independent-coverage-private.jsonl",
+ "pretokenReference":"T342-rounded-fold0"
+}
