@@ -1,0 +1,1231 @@
+{
+  "scope": "Strict dot-free original-source auxiliary certificate roots only, excluded from auxiliary updates but seen by native base BCE. OOV is auxiliary-fit-root raw novelty, NOT independent or base OOV. No actual outer-fold rows scored by their excluded fold model, no official/retired/independent held. All same-row arms.",
+  "pools": [
+    {
+      "policy": "6101",
+      "outerExcluded": 0,
+      "rows": 1033,
+      "roots": 929,
+      "arms": {
+        "native": {
+          "counts": [
+            8900,
+            9279,
+            9140,
+            420,
+            472,
+            4143,
+            4187,
+            178,
+            39
+          ],
+          "changedRoots": 0,
+          "Word": 96.6393398121505,
+          "OOV": 88.98305084745763,
+          "short": 98.9491282541199,
+          "extras": 178,
+          "misses": 39
+        },
+        "bce": {
+          "counts": [
+            8863,
+            9207,
+            9140,
+            430,
+            472,
+            4107,
+            4187,
+            143,
+            76
+          ],
+          "changedRoots": 115,
+          "Word": 96.6152504496648,
+          "OOV": 91.10169491525424,
+          "short": 98.08932409839981,
+          "extras": 143,
+          "misses": 76
+        },
+        "plain": {
+          "counts": [
+            8837,
+            9187,
+            9140,
+            432,
+            472,
+            4096,
+            4187,
+            138,
+            91
+          ],
+          "changedRoots": 127,
+          "Word": 96.43695094669067,
+          "OOV": 91.52542372881356,
+          "short": 97.82660616192979,
+          "extras": 138,
+          "misses": 91
+        },
+        "protected": {
+          "counts": [
+            8792,
+            9229,
+            9140,
+            406,
+            472,
+            4095,
+            4187,
+            181,
+            92
+          ],
+          "changedRoots": 135,
+          "Word": 95.72649572649573,
+          "OOV": 86.01694915254237,
+          "short": 97.80272271315978,
+          "extras": 181,
+          "misses": 92
+        }
+      },
+      "delta": {
+        "Word": -0.9128440856547684,
+        "OOV": -2.9661016949152668,
+        "short": -1.1464055409601173,
+        "miss": 53
+      },
+      "gate": {
+        "support": true,
+        "changedRoots": true,
+        "Word": false,
+        "OOV": false,
+        "short": false,
+        "miss": false
+      },
+      "pass": false
+    },
+    {
+      "policy": "6101",
+      "outerExcluded": 1,
+      "rows": 1084,
+      "roots": 965,
+      "arms": {
+        "native": {
+          "counts": [
+            9362,
+            9672,
+            9604,
+            456,
+            497,
+            4357,
+            4412,
+            131,
+            63
+          ],
+          "changedRoots": 0,
+          "Word": 97.13633533928201,
+          "OOV": 91.75050301810865,
+          "short": 98.75339981867634,
+          "extras": 131,
+          "misses": 63
+        },
+        "bce": {
+          "counts": [
+            9328,
+            9697,
+            9604,
+            443,
+            497,
+            4349,
+            4412,
+            160,
+            67
+          ],
+          "changedRoots": 95,
+          "Word": 96.65820423812238,
+          "OOV": 89.13480885311871,
+          "short": 98.57207615593835,
+          "extras": 160,
+          "misses": 67
+        },
+        "plain": {
+          "counts": [
+            9256,
+            9624,
+            9604,
+            437,
+            497,
+            4314,
+            4412,
+            136,
+            116
+          ],
+          "changedRoots": 108,
+          "Word": 96.27626378198461,
+          "OOV": 87.92756539235413,
+          "short": 97.77878513145966,
+          "extras": 136,
+          "misses": 116
+        },
+        "protected": {
+          "counts": [
+            9255,
+            9720,
+            9604,
+            422,
+            497,
+            4336,
+            4412,
+            201,
+            85
+          ],
+          "changedRoots": 130,
+          "Word": 95.78762161043262,
+          "OOV": 84.90945674044265,
+          "short": 98.27742520398913,
+          "extras": 201,
+          "misses": 85
+        }
+      },
+      "delta": {
+        "Word": -1.3487137288493898,
+        "OOV": -6.8410462776659955,
+        "short": -0.47597461468721747,
+        "miss": 22
+      },
+      "gate": {
+        "support": true,
+        "changedRoots": true,
+        "Word": false,
+        "OOV": false,
+        "short": false,
+        "miss": false
+      },
+      "pass": false
+    },
+    {
+      "policy": "6101",
+      "outerExcluded": 2,
+      "rows": 1047,
+      "roots": 940,
+      "arms": {
+        "native": {
+          "counts": [
+            9272,
+            9641,
+            9494,
+            387,
+            448,
+            4318,
+            4341,
+            175,
+            28
+          ],
+          "changedRoots": 0,
+          "Word": 96.91141886595244,
+          "OOV": 86.38392857142857,
+          "short": 99.47016816401751,
+          "extras": 175,
+          "misses": 28
+        },
+        "bce": {
+          "counts": [
+            9237,
+            9527,
+            9494,
+            406,
+            448,
+            4278,
+            4341,
+            110,
+            77
+          ],
+          "changedRoots": 130,
+          "Word": 97.1242311129804,
+          "OOV": 90.625,
+          "short": 98.54872149274361,
+          "extras": 110,
+          "misses": 77
+        },
+        "plain": {
+          "counts": [
+            9226,
+            9553,
+            9494,
+            390,
+            448,
+            4287,
+            4341,
+            132,
+            73
+          ],
+          "changedRoots": 116,
+          "Word": 96.87614847482543,
+          "OOV": 87.05357142857143,
+          "short": 98.75604699378023,
+          "extras": 132,
+          "misses": 73
+        },
+        "protected": {
+          "counts": [
+            9180,
+            9616,
+            9494,
+            367,
+            448,
+            4299,
+            4341,
+            190,
+            68
+          ],
+          "changedRoots": 136,
+          "Word": 96.07535321821037,
+          "OOV": 81.91964285714286,
+          "short": 99.0324809951624,
+          "extras": 190,
+          "misses": 68
+        }
+      },
+      "delta": {
+        "Word": -0.8360656477420747,
+        "OOV": -4.464285714285708,
+        "short": -0.4376871688551063,
+        "miss": 40
+      },
+      "gate": {
+        "support": true,
+        "changedRoots": true,
+        "Word": false,
+        "OOV": false,
+        "short": false,
+        "miss": false
+      },
+      "pass": false
+    },
+    {
+      "policy": "7103",
+      "outerExcluded": 0,
+      "rows": 1033,
+      "roots": 929,
+      "arms": {
+        "native": {
+          "counts": [
+            8920,
+            9207,
+            9140,
+            436,
+            472,
+            4134,
+            4187,
+            123,
+            56
+          ],
+          "changedRoots": 0,
+          "Word": 97.2366054395814,
+          "OOV": 92.37288135593221,
+          "short": 98.73417721518987,
+          "extras": 123,
+          "misses": 56
+        },
+        "bce": {
+          "counts": [
+            8856,
+            9324,
+            9140,
+            398,
+            472,
+            4144,
+            4187,
+            224,
+            40
+          ],
+          "changedRoots": 135,
+          "Word": 95.92720970537262,
+          "OOV": 84.32203389830508,
+          "short": 98.97301170288989,
+          "extras": 224,
+          "misses": 40
+        },
+        "plain": {
+          "counts": [
+            8848,
+            9209,
+            9140,
+            424,
+            472,
+            4110,
+            4187,
+            149,
+            80
+          ],
+          "changedRoots": 109,
+          "Word": 96.44122295492943,
+          "OOV": 89.83050847457628,
+          "short": 98.16097444470982,
+          "extras": 149,
+          "misses": 80
+        },
+        "protected": {
+          "counts": [
+            8821,
+            9256,
+            9140,
+            402,
+            472,
+            4119,
+            4187,
+            190,
+            74
+          ],
+          "changedRoots": 131,
+          "Word": 95.90128288758426,
+          "OOV": 85.16949152542372,
+          "short": 98.37592548363983,
+          "extras": 190,
+          "misses": 74
+        }
+      },
+      "delta": {
+        "Word": -1.3353225519971375,
+        "OOV": -7.203389830508485,
+        "short": -0.3582517315500411,
+        "miss": 18
+      },
+      "gate": {
+        "support": true,
+        "changedRoots": true,
+        "Word": false,
+        "OOV": false,
+        "short": false,
+        "miss": false
+      },
+      "pass": false
+    },
+    {
+      "policy": "7103",
+      "outerExcluded": 1,
+      "rows": 1084,
+      "roots": 965,
+      "arms": {
+        "native": {
+          "counts": [
+            9377,
+            9691,
+            9604,
+            454,
+            497,
+            4361,
+            4412,
+            139,
+            52
+          ],
+          "changedRoots": 0,
+          "Word": 97.19616480953614,
+          "OOV": 91.34808853118712,
+          "short": 98.84406165004533,
+          "extras": 139,
+          "misses": 52
+        },
+        "bce": {
+          "counts": [
+            9313,
+            9643,
+            9604,
+            451,
+            497,
+            4324,
+            4412,
+            128,
+            89
+          ],
+          "changedRoots": 99,
+          "Word": 96.77352314646438,
+          "OOV": 90.74446680080483,
+          "short": 98.00543970988214,
+          "extras": 128,
+          "misses": 89
+        },
+        "plain": {
+          "counts": [
+            9262,
+            9682,
+            9604,
+            432,
+            497,
+            4323,
+            4412,
+            172,
+            94
+          ],
+          "changedRoots": 131,
+          "Word": 96.04894742300114,
+          "OOV": 86.9215291750503,
+          "short": 97.98277425203989,
+          "extras": 172,
+          "misses": 94
+        },
+        "protected": {
+          "counts": [
+            9241,
+            9731,
+            9604,
+            410,
+            497,
+            4330,
+            4412,
+            213,
+            86
+          ],
+          "changedRoots": 148,
+          "Word": 95.58831135246962,
+          "OOV": 82.49496981891348,
+          "short": 98.14143245693563,
+          "extras": 213,
+          "misses": 86
+        }
+      },
+      "delta": {
+        "Word": -1.6078534570665255,
+        "OOV": -8.853118712273641,
+        "short": -0.7026291931097006,
+        "miss": 34
+      },
+      "gate": {
+        "support": true,
+        "changedRoots": true,
+        "Word": false,
+        "OOV": false,
+        "short": false,
+        "miss": false
+      },
+      "pass": false
+    },
+    {
+      "policy": "7103",
+      "outerExcluded": 2,
+      "rows": 1047,
+      "roots": 940,
+      "arms": {
+        "native": {
+          "counts": [
+            9297,
+            9563,
+            9494,
+            410,
+            448,
+            4306,
+            4341,
+            114,
+            45
+          ],
+          "changedRoots": 0,
+          "Word": 97.57044655507163,
+          "OOV": 91.51785714285714,
+          "short": 99.19373416263534,
+          "extras": 114,
+          "misses": 45
+        },
+        "bce": {
+          "counts": [
+            9270,
+            9564,
+            9494,
+            395,
+            448,
+            4297,
+            4341,
+            124,
+            54
+          ],
+          "changedRoots": 88,
+          "Word": 97.2819813201805,
+          "OOV": 88.16964285714286,
+          "short": 98.98640866159872,
+          "extras": 124,
+          "misses": 54
+        },
+        "plain": {
+          "counts": [
+            9213,
+            9560,
+            9494,
+            386,
+            448,
+            4290,
+            4341,
+            141,
+            75
+          ],
+          "changedRoots": 121,
+          "Word": 96.70410412511808,
+          "OOV": 86.16071428571429,
+          "short": 98.82515549412578,
+          "extras": 141,
+          "misses": 75
+        },
+        "protected": {
+          "counts": [
+            9199,
+            9616,
+            9494,
+            369,
+            448,
+            4299,
+            4341,
+            185,
+            63
+          ],
+          "changedRoots": 126,
+          "Word": 96.2742019884877,
+          "OOV": 82.36607142857143,
+          "short": 99.0324809951624,
+          "extras": 185,
+          "misses": 63
+        }
+      },
+      "delta": {
+        "Word": -1.2962445665839226,
+        "OOV": -9.151785714285708,
+        "short": -0.1612531674729354,
+        "miss": 18
+      },
+      "gate": {
+        "support": true,
+        "changedRoots": true,
+        "Word": false,
+        "OOV": false,
+        "short": false,
+        "miss": false
+      },
+      "pass": false
+    },
+    {
+      "policy": "rounded",
+      "outerExcluded": 0,
+      "rows": 1033,
+      "roots": 929,
+      "arms": {
+        "native": {
+          "counts": [
+            8877,
+            9210,
+            9140,
+            425,
+            472,
+            4123,
+            4187,
+            140,
+            70
+          ],
+          "changedRoots": 0,
+          "Word": 96.75204359673025,
+          "OOV": 90.04237288135593,
+          "short": 98.47145927871985,
+          "extras": 140,
+          "misses": 70
+        },
+        "bce": {
+          "counts": [
+            8853,
+            9241,
+            9140,
+            415,
+            472,
+            4118,
+            4187,
+            169,
+            68
+          ],
+          "changedRoots": 105,
+          "Word": 96.32772972090746,
+          "OOV": 87.92372881355932,
+          "short": 98.35204203486984,
+          "extras": 169,
+          "misses": 68
+        },
+        "plain": {
+          "counts": [
+            8830,
+            9217,
+            9140,
+            419,
+            472,
+            4106,
+            4187,
+            161,
+            84
+          ],
+          "changedRoots": 118,
+          "Word": 96.20308329247699,
+          "OOV": 88.77118644067797,
+          "short": 98.0654406496298,
+          "extras": 161,
+          "misses": 84
+        },
+        "protected": {
+          "counts": [
+            8803,
+            9262,
+            9140,
+            394,
+            472,
+            4113,
+            4187,
+            201,
+            79
+          ],
+          "changedRoots": 141,
+          "Word": 95.6743832192153,
+          "OOV": 83.47457627118644,
+          "short": 98.23262479101982,
+          "extras": 201,
+          "misses": 79
+        }
+      },
+      "delta": {
+        "Word": -1.0776603775149454,
+        "OOV": -6.567796610169495,
+        "short": -0.23883448770003213,
+        "miss": 9
+      },
+      "gate": {
+        "support": true,
+        "changedRoots": true,
+        "Word": false,
+        "OOV": false,
+        "short": false,
+        "miss": false
+      },
+      "pass": false
+    },
+    {
+      "policy": "rounded",
+      "outerExcluded": 1,
+      "rows": 1084,
+      "roots": 965,
+      "arms": {
+        "native": {
+          "counts": [
+            9327,
+            9698,
+            9604,
+            440,
+            497,
+            4348,
+            4412,
+            160,
+            66
+          ],
+          "changedRoots": 0,
+          "Word": 96.64283493938451,
+          "OOV": 88.53118712273641,
+          "short": 98.5494106980961,
+          "extras": 160,
+          "misses": 66
+        },
+        "bce": {
+          "counts": [
+            9268,
+            9644,
+            9604,
+            447,
+            497,
+            4311,
+            4412,
+            144,
+            104
+          ],
+          "changedRoots": 93,
+          "Word": 96.30091438071489,
+          "OOV": 89.93963782696177,
+          "short": 97.71078875793292,
+          "extras": 144,
+          "misses": 104
+        },
+        "plain": {
+          "counts": [
+            9228,
+            9675,
+            9604,
+            425,
+            497,
+            4310,
+            4412,
+            180,
+            109
+          ],
+          "changedRoots": 129,
+          "Word": 95.73110638518595,
+          "OOV": 85.51307847082495,
+          "short": 97.68812330009067,
+          "extras": 180,
+          "misses": 109
+        },
+        "protected": {
+          "counts": [
+            9218,
+            9742,
+            9604,
+            400,
+            497,
+            4332,
+            4412,
+            229,
+            91
+          ],
+          "changedRoots": 145,
+          "Word": 95.29618525793445,
+          "OOV": 80.48289738430583,
+          "short": 98.18676337262012,
+          "extras": 229,
+          "misses": 91
+        }
+      },
+      "delta": {
+        "Word": -1.3466496814500601,
+        "OOV": -8.048289738430583,
+        "short": -0.3626473254759759,
+        "miss": 25
+      },
+      "gate": {
+        "support": true,
+        "changedRoots": true,
+        "Word": false,
+        "OOV": false,
+        "short": false,
+        "miss": false
+      },
+      "pass": false
+    },
+    {
+      "policy": "rounded",
+      "outerExcluded": 2,
+      "rows": 1047,
+      "roots": 940,
+      "arms": {
+        "native": {
+          "counts": [
+            9246,
+            9561,
+            9494,
+            391,
+            448,
+            4294,
+            4341,
+            130,
+            63
+          ],
+          "changedRoots": 0,
+          "Word": 97.04539490947258,
+          "OOV": 87.27678571428571,
+          "short": 98.91730016125317,
+          "extras": 130,
+          "misses": 63
+        },
+        "bce": {
+          "counts": [
+            9201,
+            9515,
+            9494,
+            390,
+            448,
+            4272,
+            4341,
+            115,
+            94
+          ],
+          "changedRoots": 105,
+          "Word": 96.80677573780841,
+          "OOV": 87.05357142857143,
+          "short": 98.41050449205252,
+          "extras": 115,
+          "misses": 94
+        },
+        "plain": {
+          "counts": [
+            9151,
+            9511,
+            9494,
+            384,
+            448,
+            4257,
+            4341,
+            130,
+            113
+          ],
+          "changedRoots": 124,
+          "Word": 96.30097342804525,
+          "OOV": 85.71428571428571,
+          "short": 98.0649619903248,
+          "extras": 130,
+          "misses": 113
+        },
+        "protected": {
+          "counts": [
+            9164,
+            9643,
+            9494,
+            354,
+            448,
+            4298,
+            4341,
+            215,
+            66
+          ],
+          "changedRoots": 150,
+          "Word": 95.77258713486962,
+          "OOV": 79.01785714285714,
+          "short": 99.00944482838055,
+          "extras": 215,
+          "misses": 66
+        }
+      },
+      "delta": {
+        "Word": -1.2728077746029527,
+        "OOV": -8.25892857142857,
+        "short": 0.09214466712738556,
+        "miss": 3
+      },
+      "gate": {
+        "support": true,
+        "changedRoots": true,
+        "Word": false,
+        "OOV": false,
+        "short": true,
+        "miss": false
+      },
+      "pass": false
+    }
+  ],
+  "identity": [
+    {
+      "policy": "6101",
+      "fold": 0,
+      "plainProtectedWeightsAndConfigExact": false,
+      "bceProtectedExact": false
+    },
+    {
+      "policy": "6101",
+      "fold": 1,
+      "plainProtectedWeightsAndConfigExact": false,
+      "bceProtectedExact": false
+    },
+    {
+      "policy": "6101",
+      "fold": 2,
+      "plainProtectedWeightsAndConfigExact": false,
+      "bceProtectedExact": false
+    },
+    {
+      "policy": "7103",
+      "fold": 0,
+      "plainProtectedWeightsAndConfigExact": false,
+      "bceProtectedExact": false
+    },
+    {
+      "policy": "7103",
+      "fold": 1,
+      "plainProtectedWeightsAndConfigExact": false,
+      "bceProtectedExact": false
+    },
+    {
+      "policy": "7103",
+      "fold": 2,
+      "plainProtectedWeightsAndConfigExact": false,
+      "bceProtectedExact": false
+    },
+    {
+      "policy": "rounded",
+      "fold": 0,
+      "plainProtectedWeightsAndConfigExact": false,
+      "bceProtectedExact": false
+    },
+    {
+      "policy": "rounded",
+      "fold": 1,
+      "plainProtectedWeightsAndConfigExact": false,
+      "bceProtectedExact": false
+    },
+    {
+      "policy": "rounded",
+      "fold": 2,
+      "plainProtectedWeightsAndConfigExact": false,
+      "bceProtectedExact": false
+    }
+  ],
+  "parity": [
+    [
+      [
+        {
+          "policy": "6101",
+          "excluded": 0,
+          "arm": "native",
+          "parity": 26244,
+          "tokenChecks": 1033
+        },
+        {
+          "policy": "6101",
+          "excluded": 0,
+          "arm": "bce",
+          "parity": 26244,
+          "tokenChecks": 1033
+        },
+        {
+          "policy": "6101",
+          "excluded": 0,
+          "arm": "plain",
+          "parity": 26244,
+          "tokenChecks": 1033
+        },
+        {
+          "policy": "6101",
+          "excluded": 0,
+          "arm": "protected",
+          "parity": 26244,
+          "tokenChecks": 1033
+        }
+      ],
+      [
+        {
+          "policy": "6101",
+          "excluded": 1,
+          "arm": "native",
+          "parity": 27440,
+          "tokenChecks": 1084
+        },
+        {
+          "policy": "6101",
+          "excluded": 1,
+          "arm": "bce",
+          "parity": 27440,
+          "tokenChecks": 1084
+        },
+        {
+          "policy": "6101",
+          "excluded": 1,
+          "arm": "plain",
+          "parity": 27440,
+          "tokenChecks": 1084
+        },
+        {
+          "policy": "6101",
+          "excluded": 1,
+          "arm": "protected",
+          "parity": 27440,
+          "tokenChecks": 1084
+        }
+      ],
+      [
+        {
+          "policy": "6101",
+          "excluded": 2,
+          "arm": "native",
+          "parity": 27260,
+          "tokenChecks": 1047
+        },
+        {
+          "policy": "6101",
+          "excluded": 2,
+          "arm": "bce",
+          "parity": 27260,
+          "tokenChecks": 1047
+        },
+        {
+          "policy": "6101",
+          "excluded": 2,
+          "arm": "plain",
+          "parity": 27260,
+          "tokenChecks": 1047
+        },
+        {
+          "policy": "6101",
+          "excluded": 2,
+          "arm": "protected",
+          "parity": 27260,
+          "tokenChecks": 1047
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "policy": "7103",
+          "excluded": 0,
+          "arm": "native",
+          "parity": 26244,
+          "tokenChecks": 1033
+        },
+        {
+          "policy": "7103",
+          "excluded": 0,
+          "arm": "bce",
+          "parity": 26244,
+          "tokenChecks": 1033
+        },
+        {
+          "policy": "7103",
+          "excluded": 0,
+          "arm": "plain",
+          "parity": 26244,
+          "tokenChecks": 1033
+        },
+        {
+          "policy": "7103",
+          "excluded": 0,
+          "arm": "protected",
+          "parity": 26244,
+          "tokenChecks": 1033
+        }
+      ],
+      [
+        {
+          "policy": "7103",
+          "excluded": 1,
+          "arm": "native",
+          "parity": 27440,
+          "tokenChecks": 1084
+        },
+        {
+          "policy": "7103",
+          "excluded": 1,
+          "arm": "bce",
+          "parity": 27440,
+          "tokenChecks": 1084
+        },
+        {
+          "policy": "7103",
+          "excluded": 1,
+          "arm": "plain",
+          "parity": 27440,
+          "tokenChecks": 1084
+        },
+        {
+          "policy": "7103",
+          "excluded": 1,
+          "arm": "protected",
+          "parity": 27440,
+          "tokenChecks": 1084
+        }
+      ],
+      [
+        {
+          "policy": "7103",
+          "excluded": 2,
+          "arm": "native",
+          "parity": 27260,
+          "tokenChecks": 1047
+        },
+        {
+          "policy": "7103",
+          "excluded": 2,
+          "arm": "bce",
+          "parity": 27260,
+          "tokenChecks": 1047
+        },
+        {
+          "policy": "7103",
+          "excluded": 2,
+          "arm": "plain",
+          "parity": 27260,
+          "tokenChecks": 1047
+        },
+        {
+          "policy": "7103",
+          "excluded": 2,
+          "arm": "protected",
+          "parity": 27260,
+          "tokenChecks": 1047
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "policy": "rounded",
+          "excluded": 0,
+          "arm": "native",
+          "parity": 26244,
+          "tokenChecks": 1033
+        },
+        {
+          "policy": "rounded",
+          "excluded": 0,
+          "arm": "bce",
+          "parity": 26244,
+          "tokenChecks": 1033
+        },
+        {
+          "policy": "rounded",
+          "excluded": 0,
+          "arm": "plain",
+          "parity": 26244,
+          "tokenChecks": 1033
+        },
+        {
+          "policy": "rounded",
+          "excluded": 0,
+          "arm": "protected",
+          "parity": 26244,
+          "tokenChecks": 1033
+        }
+      ],
+      [
+        {
+          "policy": "rounded",
+          "excluded": 1,
+          "arm": "native",
+          "parity": 27440,
+          "tokenChecks": 1084
+        },
+        {
+          "policy": "rounded",
+          "excluded": 1,
+          "arm": "bce",
+          "parity": 27440,
+          "tokenChecks": 1084
+        },
+        {
+          "policy": "rounded",
+          "excluded": 1,
+          "arm": "plain",
+          "parity": 27440,
+          "tokenChecks": 1084
+        },
+        {
+          "policy": "rounded",
+          "excluded": 1,
+          "arm": "protected",
+          "parity": 27440,
+          "tokenChecks": 1084
+        }
+      ],
+      [
+        {
+          "policy": "rounded",
+          "excluded": 2,
+          "arm": "native",
+          "parity": 27260,
+          "tokenChecks": 1047
+        },
+        {
+          "policy": "rounded",
+          "excluded": 2,
+          "arm": "bce",
+          "parity": 27260,
+          "tokenChecks": 1047
+        },
+        {
+          "policy": "rounded",
+          "excluded": 2,
+          "arm": "plain",
+          "parity": 27260,
+          "tokenChecks": 1047
+        },
+        {
+          "policy": "rounded",
+          "excluded": 2,
+          "arm": "protected",
+          "parity": 27260,
+          "tokenChecks": 1047
+        }
+      ]
+    ]
+  ],
+  "allCertificatePass": false
+}
