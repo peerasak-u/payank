@@ -1,0 +1,23 @@
+[
+  {
+    "fold": 0,
+    "positions": 216135,
+    "addActive": 51,
+    "replaceActive": 31,
+    "exactOriginalLabelsAndComplement": true
+  },
+  {
+    "fold": 1,
+    "positions": 215683,
+    "addActive": 51,
+    "replaceActive": 31,
+    "exactOriginalLabelsAndComplement": true
+  },
+  {
+    "fold": 2,
+    "positions": 218014,
+    "addActive": 51,
+    "replaceActive": 31,
+    "exactOriginalLabelsAndComplement": true
+  }
+]

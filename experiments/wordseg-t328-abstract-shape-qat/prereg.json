@@ -1,0 +1,5 @@
+{
+ "experiment":"T328 abstract shape capacity",
+ "scope":"Own recovered v13 grouped OOF. Full hard-S fixed b20 3bit QAT p06 scale .01432486979788792 four epochs seeds6101/7103 threshold -.3. Exact T274 b20 31-active control. Add20 active slot indices [0..30,41..60] (51 total); Replace10 indices [0..20,41..50] (31 total). Both variants use the original abstract orthographic generator, no new namespace/no literal memorization additions. Verify all original first41/labels/positions/folds, independently replay runtime integer margins and token parity, preserve grammar/abbreviation/non-Thai rules. Same held strict rows/long raw OOV and paired root bootstrap, no official or retired dataset, no tuning. Broad gate requires each seed strict Word F1 lift >=0.1pp, paired 95% lower >0, each long OOV recall loss <=0.1pp, all actual fold packed packages <=100,000 bytes. No promotion or full transfer until independent validation.",
+ "seed":[6101,7103],"bits":20,"epochs":4,"scale":0.01432486979788792,"penalty":0.06,"threshold":-0.3,"active":{"base":[0,31],"add":[[0,31],[41,61]],"replace":[[0,21],[41,51]]},"bootstrapSeed":32801
+}

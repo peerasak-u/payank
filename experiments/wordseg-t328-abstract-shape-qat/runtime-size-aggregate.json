@@ -1,0 +1,18 @@
+{
+  "base": {
+    "plain": 14339,
+    "brotli": 5156
+  },
+  "zero": {
+    "plain": 14727,
+    "brotli": 5247
+  },
+  "add": {
+    "plain": 15150,
+    "brotli": 5402
+  },
+  "replace": {
+    "plain": 14636,
+    "brotli": 5226
+  }
+}

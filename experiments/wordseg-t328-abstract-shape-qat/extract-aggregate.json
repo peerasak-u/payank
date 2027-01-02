@@ -1,0 +1,30 @@
+{
+  "rows": 10698,
+  "legalPositions": 329189,
+  "trustedPositions": 324916,
+  "allOriginalFirst41Parity": 13321556,
+  "labelsAndFoldOrderParity": true,
+  "abstractSlotDistinct": [
+    7,
+    6,
+    48,
+    44,
+    291,
+    251,
+    1574,
+    1285,
+    7001,
+    5731,
+    41,
+    1417,
+    23490,
+    7,
+    121,
+    2586,
+    2596,
+    67,
+    4,
+    100
+  ],
+  "abstractSlotCount": 6498320
+}
