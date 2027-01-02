@@ -1,0 +1,26 @@
+[
+  {
+    "fold": 0,
+    "basePositions": 216135,
+    "partialPositions": 3818,
+    "pilotPositions": 0,
+    "newPositions": 3818,
+    "sameLabelPairStrata": true
+  },
+  {
+    "fold": 1,
+    "basePositions": 215683,
+    "partialPositions": 3818,
+    "pilotPositions": 0,
+    "newPositions": 3818,
+    "sameLabelPairStrata": true
+  },
+  {
+    "fold": 2,
+    "basePositions": 218014,
+    "partialPositions": 3818,
+    "pilotPositions": 0,
+    "newPositions": 3818,
+    "sameLabelPairStrata": true
+  }
+]

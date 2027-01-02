@@ -1,0 +1,35 @@
+[
+  {
+    "fold": 0,
+    "basePositions": 216135,
+    "eligibleSilver": 206621,
+    "appended": 15000,
+    "pairCounts": [
+      10279,
+      0,
+      4721
+    ]
+  },
+  {
+    "fold": 1,
+    "basePositions": 215683,
+    "eligibleSilver": 205301,
+    "appended": 15000,
+    "pairCounts": [
+      10423,
+      0,
+      4577
+    ]
+  },
+  {
+    "fold": 2,
+    "basePositions": 218014,
+    "eligibleSilver": 207955,
+    "appended": 15000,
+    "pairCounts": [
+      10224,
+      0,
+      4776
+    ]
+  }
+]

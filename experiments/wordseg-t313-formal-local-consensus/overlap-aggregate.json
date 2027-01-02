@@ -1,0 +1,15 @@
+{
+  "submitted": 46,
+  "quarantined": 0,
+  "retained": 46,
+  "officialRawCounts": {
+    "tud": 363,
+    "pud": 1000,
+    "ws160": 160,
+    "vistec": 10000,
+    "bestdd": 13072,
+    "orchidndd": 1747,
+    "khm": 13731
+  },
+  "scope": "raw-only duplicate quarantine after source freeze; no labels, no model scores, no generation/tuning"
+}

@@ -1,0 +1,43 @@
+{
+  "rows": 1523,
+  "quarantined": 77,
+  "folds": [
+    {
+      "legal": 237086,
+      "sourceLongCuts": 79289,
+      "accepted": [
+        65004,
+        5571,
+        141617
+      ],
+      "masked": 24894
+    },
+    {
+      "legal": 237086,
+      "sourceLongCuts": 79289,
+      "accepted": [
+        61810,
+        4564,
+        143491
+      ],
+      "masked": 27221
+    },
+    {
+      "legal": 237086,
+      "sourceLongCuts": 79289,
+      "accepted": [
+        65197,
+        5318,
+        142758
+      ],
+      "masked": 23813
+    }
+  ],
+  "reviewRows": 90,
+  "reviewCounts": [
+    30,
+    30,
+    30
+  ],
+  "fixedMargin": 1.2
+}

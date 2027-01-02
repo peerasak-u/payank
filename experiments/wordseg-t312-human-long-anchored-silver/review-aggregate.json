@@ -1,0 +1,33 @@
+{
+  "strata": [
+    {
+      "stratum": 0,
+      "rows": 30,
+      "bothHigh": 30,
+      "agree": 30,
+      "matching": 30,
+      "opposite": 0
+    },
+    {
+      "stratum": 1,
+      "rows": 30,
+      "bothHigh": 26,
+      "agree": 26,
+      "matching": 26,
+      "opposite": 0
+    },
+    {
+      "stratum": 2,
+      "rows": 30,
+      "bothHigh": 29,
+      "agree": 29,
+      "matching": 29,
+      "opposite": 0
+    }
+  ],
+  "passingStrata": [
+    0,
+    2
+  ],
+  "gate": true
+}
