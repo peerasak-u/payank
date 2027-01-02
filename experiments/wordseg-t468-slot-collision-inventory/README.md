@@ -1,0 +1,2 @@
+# T468 collision count
+Old eligible FIT 55,243 positions, 31 features. Baseline 420,053 active IDs, 529,788 slot-ID pairs, 94,301 multiply-owned IDs. 39.3869% of active occurrences touch cross-slot shared IDs; slot-conditioned remap 39.1431%, two fixed partitions 42.4724%. Neither meets preregistered 25% reduction, remap/partition arms retired without fit. This reveals contention but does not establish harmfulness or reconstruct collisions within original slot. No held score or original benchmark.

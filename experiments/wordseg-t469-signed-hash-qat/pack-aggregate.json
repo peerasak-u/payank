@@ -1,0 +1,48 @@
+{
+  "arms": {
+    "S-f0-s6101-ep16": {
+      "bytes": 59705,
+      "weightBytes": 50263,
+      "decodedBytes": 1048576,
+      "actualCodecRoundtrip": true,
+      "within100k": true
+    },
+    "S-f0-s7103-ep16": {
+      "bytes": 60537,
+      "weightBytes": 51095,
+      "decodedBytes": 1048576,
+      "actualCodecRoundtrip": true,
+      "within100k": true
+    },
+    "S-f1-s6101-ep16": {
+      "bytes": 59941,
+      "weightBytes": 50501,
+      "decodedBytes": 1048576,
+      "actualCodecRoundtrip": true,
+      "within100k": true
+    },
+    "S-f1-s7103-ep16": {
+      "bytes": 60162,
+      "weightBytes": 50720,
+      "decodedBytes": 1048576,
+      "actualCodecRoundtrip": true,
+      "within100k": true
+    },
+    "S-f2-s6101-ep16": {
+      "bytes": 58558,
+      "weightBytes": 49116,
+      "decodedBytes": 1048576,
+      "actualCodecRoundtrip": true,
+      "within100k": true
+    },
+    "S-f2-s7103-ep16": {
+      "bytes": 58436,
+      "weightBytes": 48994,
+      "decodedBytes": 1048576,
+      "actualCodecRoundtrip": true,
+      "within100k": true
+    }
+  },
+  "allWithin100k": true,
+  "unchangedRuntime": true
+}
