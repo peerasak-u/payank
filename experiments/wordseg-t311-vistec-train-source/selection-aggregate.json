@@ -1,0 +1,73 @@
+{
+  "scope": "Source TRAIN provenance only; no benchmark texts/scores read. Pending root sealed raw-only official overlap veto, not asserted disjoint yet.",
+  "rawTrainRows": 40000,
+  "annotatedTrainRows": 40000,
+  "all40000Aligned": true,
+  "rawPreselectionRejected": {
+    "thaiRatio": 1473,
+    "tooShort": 4
+  },
+  "eligibleByLength": {
+    "A-30-256": 7373,
+    "B-257-264": 12323,
+    "C-265-269": 11290,
+    "D-270plus": 7537
+  },
+  "selectedByLength": {
+    "A-30-256": 400,
+    "B-257-264": 400,
+    "C-265-269": 400,
+    "D-270plus": 400
+  },
+  "selectionFilters": {
+    "A-30-256": {
+      "selected": 400,
+      "cohortNear": 2
+    },
+    "B-257-264": {
+      "selected": 400
+    },
+    "C-265-269": {
+      "selected": 400
+    },
+    "D-270plus": {
+      "selected": 400
+    }
+  },
+  "rawTrainReferenceCounts": {
+    "rebuild/v13-private.jsonl": 10698,
+    "T275-author-daily/author.private.jsonl": 60,
+    "T275-author-tech/author.private.jsonl": 60,
+    "T288-author-daily/author.private.jsonl": 219,
+    "T288-author-daily/candidate.private.jsonl": 179,
+    "T288-author-daily/contrast-supplement.private.jsonl": 10,
+    "T288-author-daily/quarantine.private.jsonl": 40,
+    "T288-author-technical/author.private.jsonl": 144,
+    "T288-author-technical/quarantine.private.jsonl": 33,
+    "T293-context-data/author-map-private.jsonl": 120,
+    "T295-paired-author/author.private.jsonl": 118,
+    "T295-targeted-pair-qa/map-private.jsonl": 118,
+    "T305-fresh-data/raw-private.jsonl": 154,
+    "T305-fresh-data/journal-expanded-raw-private.jsonl": 62,
+    "T305-fresh-data/wikibooks-raw-private.jsonl": 16,
+    "T309-aosp-local-consensus/raw-b0.jsonl": 48,
+    "T309-aosp-local-consensus/raw-b1.jsonl": 47
+  },
+  "uniqueNormalizedReferenceTexts": 11573,
+  "selectedDocuments": 1600,
+  "distinctRawHashes": 1600,
+  "normalizedLengths": {
+    "min": 201,
+    "max": 289,
+    "mean": 262.05375
+  },
+  "sourceLongTokenRoundtrips": 1600,
+  "emptySourcePipeFragmentsDropped": 0,
+  "sourceTokenCount": 128358,
+  "humanLongAnchorCountNonspaceTokens": 108823,
+  "officialOverlapVeto": "pending, root only",
+  "artifactHashes": {
+    "cohort-raw-private.jsonl": "ff9a40743ec97019df2992e6943e1a07e83f707a1643f79dd63d3588ff80ab3c",
+    "cohort-long-private.jsonl": "02e0269584e4619d2919b3b73be51bc4a90580349ed64b90f5abaccfd81d971e"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "rows": 46,
+  "docs": 14,
+  "journalFamilies": {
+    "ejes": 25,
+    "polsci_ubu": 10,
+    "CMUJLSS": 11
+  },
+  "sourceManualQC": "contextual passages; preserve exact source whitespace; allow coherent excerpt with context, not strict sentence boundary; reject dangling phrase, malformed orthography, broken identifiers",
+  "batches": [
+    16,
+    15,
+    15
+  ],
+  "scope": "Article-specific CC BY 4.0 verified, no benchmark access or labels, no training yet"
+}

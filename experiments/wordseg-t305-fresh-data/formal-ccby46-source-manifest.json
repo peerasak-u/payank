@@ -1,0 +1,232 @@
+[
+  {
+    "name": "education",
+    "family": "ejes",
+    "url": "https://so01.tci-thaijo.org/index.php/ejes/article/view/280061",
+    "title": "มโนทัศน์การบริหารสถานศึกษา เพื่อให้เกิดความเป็นเลิศอย่างเสมอภาค",
+    "authors": [
+      "แทนไท ลิ้มสกุล",
+      "พร้อมพิไล บัวสุวรรณ",
+      "สุดารัตน์ สารสว่าง",
+      "ธนนันท์ ธนารัชตะภูมิ"
+    ],
+    "date": [
+      "2025/06/30"
+    ],
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "htmlSHA256": "f8b69fccf2b5fec144a2f5dce0deac24a9ae3e35ba63a8cf68dfdae298f382cf"
+  },
+  {
+    "name": "sports",
+    "family": "ejes",
+    "url": "https://so01.tci-thaijo.org/index.php/ejes/article/view/270240",
+    "title": "แรงจูงใจในการเลือกเล่นกรีฑาของนักเรียนโรงเรียนสาธิตแห่งหนึ่ง ในจังหวัดชลบุรี",
+    "authors": [
+      "มุรธา  นามพลกรัง"
+    ],
+    "date": [
+      "2024/03/31"
+    ],
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "htmlSHA256": "718f2ba9286208657238ee3188edb037b7f68d71f2603100430057642771139a"
+  },
+  {
+    "name": "literacy",
+    "family": "ejes",
+    "url": "https://so01.tci-thaijo.org/index.php/ejes/article/view/265009",
+    "title": "การพัฒนาการอ่านและการเขียนภาษาไทยของนักเรียนระดับประถมศึกษา             ในตำบลชัยพฤกษ์ อำเภอเมือง จังหวัดเลย ด้วยนวัตกรรม Interactive Notebook",
+    "authors": [
+      "สุธาสินี ธนัฐปิตินันท์"
+    ],
+    "date": [
+      "2023/03/30"
+    ],
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "htmlSHA256": "607dfad1be55eb65be9bac39131be174808fb737e6334ec7650721e3dd7a981e"
+  },
+  {
+    "name": "technology",
+    "family": "polsci_ubu",
+    "url": "https://so19.tci-thaijo.org/index.php/polsci_ubu/article/view/3238",
+    "title": "แนวทางการใช้เทคโนโลยีปัญญาประดิษฐ์ (AI) อย่างมีประสิทธิภาพของนักศึกษามหาวิทยาลัยอุบลราชธานี",
+    "authors": [
+      "วิลาสินี กาญจนาภรณ์",
+      "สกุลทิพย์ ทองเหลือง",
+      "กรณ์กนก สุทธิกุล",
+      "ณัฐสุดา  ภาระโถ"
+    ],
+    "date": [
+      "2026/06/26"
+    ],
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "htmlSHA256": "88a168374ec6c533ff422b112b1ef172045de539c0e445fe670fc7722719b89d"
+  },
+  {
+    "name": "policy",
+    "family": "polsci_ubu",
+    "url": "https://so19.tci-thaijo.org/index.php/polsci_ubu/article/view/3756",
+    "title": "From Rights Recognition to Educational Equity: An Analysis of State Capacity in Providing Educational Services for Children in Migrant Worker Households in Thailand",
+    "authors": [
+      "บุญฑริกา โกมลวัฒนานันท์"
+    ],
+    "date": [
+      "2026/12/10"
+    ],
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "htmlSHA256": "3a0f5198eebb30ecd275bd2e1e811c34de8daea70dec3d9eef2f630c9cf42e0e"
+  },
+  {
+    "name": "economics",
+    "family": "CMUJLSS",
+    "url": "https://so01.tci-thaijo.org/index.php/CMUJLSS/article/view/285306",
+    "title": "การบังคับใช้กฎหมายแข่งขันทางการค้ากับการใช้อำนาจเหนือตลาด ในธุรกิจแพลตฟอร์ม กรณีศึกษาแอพลิเคชันซื้อขายออนไลน์",
+    "authors": [
+      "เมธาวี ช้อนนาค"
+    ],
+    "date": [
+      "2026/12/29"
+    ],
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "htmlSHA256": "caa17089366dfa33e0980b4bdb2919c2ceb8e23c5668e8de8dc07ffa0e282fcc"
+  },
+  {
+    "name": "privacy",
+    "family": "CMUJLSS",
+    "url": "https://so01.tci-thaijo.org/index.php/CMUJLSS/article/view/275731",
+    "title": "นิติเศรษฐศาสตร์ของการบังคับใช้กฎหมายคุ้มครองข้อมูลส่วนบุคคล:                        มุมมองจากทฤษฎีตัวการ-ตัวแทน",
+    "authors": [
+      "วัชรพล ศิริ",
+      "เขมภัทร  ทฤษฎิคุณ"
+    ],
+    "date": [
+      "2024/12/27"
+    ],
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "htmlSHA256": "8a35da0fa432f8ab1836214f8ed1305e7daf81e93e82470bc8c8c8db013d7b56"
+  },
+  {
+    "name": "culture",
+    "family": "CMUJLSS",
+    "url": "https://so01.tci-thaijo.org/index.php/CMUJLSS/article/view/279738",
+    "title": "อำนาจละมุนของกฎหมาย: การเมืองเชิงวัฒนธรรมในกฎหมาย",
+    "authors": [
+      "กฤษณ์พชร โสมณวัตร"
+    ],
+    "date": [
+      "2025/06/30"
+    ],
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "htmlSHA256": "b02055c22094c428b0982468892bd3ba68d8fcac659580cc09ac8e2810160b6b"
+  },
+  {
+    "name": "design",
+    "family": "ejes",
+    "url": "https://so01.tci-thaijo.org/index.php/ejes/article/view/289711",
+    "title": "แนวคิดของการออกแบบประสบการณ์เรียนรู้",
+    "authors": [
+      "สุกานดา จงเสริมตระกูล"
+    ],
+    "date": [
+      "2026/12/31"
+    ],
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "htmlSHA256": "d5c2747c40f28469c142a2444458189181dd9ce156403368553416d17371fc5c"
+  },
+  {
+    "name": "asean",
+    "family": "ejes",
+    "url": "https://so01.tci-thaijo.org/index.php/ejes/article/view/289482",
+    "title": "ทศรัฐแห่งประชาคมอาเซียน ถอดบทเรียนผู้สอนสังคมศึกษา ด้วย “เบญจภาคี” กรณีศึกษาประเทศไทย",
+    "authors": [
+      "สุวิชัย  โกศัยยะวัฒน์",
+      "ศุภชัย สมนวล",
+      "ธราพงษ์ การกระโทก"
+    ],
+    "date": [
+      "2026/12/31"
+    ],
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "htmlSHA256": "e89fbde2a98a6ed54c0ce553b6e16bc8328ee0f61e36abd6ba5b82753ea7616d"
+  },
+  {
+    "name": "webquest",
+    "family": "ejes",
+    "url": "https://so01.tci-thaijo.org/index.php/ejes/article/view/277212",
+    "title": "เว็บเควสท์: การเรียนรู้ด้วยการสืบเสาะผ่านโลกเว็บไซต์ในวิชาสังคมศึกษา",
+    "authors": [
+      "กิตติศักดิ์ ลักษณา",
+      "กานต์รวี บุษยานนท์",
+      "ยาซา มะหะมาน",
+      "ณัทรัชตา ทะรีนทร์",
+      "พิมพ์นิภา วงค์คำจันทร์",
+      "พรทิพย์ วันสม"
+    ],
+    "date": [
+      "2024/12/31"
+    ],
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "htmlSHA256": "9634c586cd8140d69cd46a86dfa6b2bc300948f2ae93ce1928a9ca36459ae471"
+  },
+  {
+    "name": "science",
+    "family": "ejes",
+    "url": "https://so01.tci-thaijo.org/index.php/ejes/article/view/282555",
+    "title": "การพัฒนาทักษะการตั้งคำถามของนักเรียน โดยใช้การจัดการเรียนรู้แบบปรากฎการณ์เป็นฐาน เรื่อง โลก ท้องฟ้า และดวงดาว ชั้นประถมศึกษาปีที่ 1",
+    "authors": [
+      "ช่วงวิทย์ ปัทมะ",
+      "ปิยาภรณ์ พิชญาภิรัตน์",
+      "วรรณภา โคตรพันธ์"
+    ],
+    "date": [
+      "2025/09/30"
+    ],
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "htmlSHA256": "0760e8a11a3a8ae8318d0f4b1e3858d694b7cf4285f18da05974f17e6f3d4ee0"
+  },
+  {
+    "name": "math",
+    "family": "ejes",
+    "url": "https://so01.tci-thaijo.org/index.php/ejes/article/view/290221",
+    "title": "การพัฒนาระบบการวัดประเมินสมรรถนะการคิดแก้ปัญหาในรายวิชาคณิตศาสตร์ ของนักเรียนระดับชั้นมัธยมศึกษาตอนต้น โดยประยุกต์ใช้แนวคิดการวัดประเมินเพื่อพัฒนาการเรียนรู้",
+    "authors": [
+      "จุฑาภรณ์ แสนเพ็ชร",
+      "กฤติญา ณวลัยมาศ",
+      "พนิดา ศกุนตนาค"
+    ],
+    "date": [
+      "2026/12/31"
+    ],
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "htmlSHA256": "de52ec1121f14e27a8b4eed4cd36da8c9c09ceee77566a09f2be0931299217c1"
+  },
+  {
+    "name": "writing",
+    "family": "ejes",
+    "url": "https://so01.tci-thaijo.org/index.php/ejes/article/view/266992",
+    "title": "ทักษะการเขียนภาษาอังกฤษที่เน้นกระบวนการ : หลักการ ปัญหาและการแก้ไข",
+    "authors": [
+      "ธนนท์รัฐ นาคทั่ง",
+      "ธีระวรรธน์ บุญไชยโรจน์",
+      "ภาณุพงศ์ ศีลสังวรณ์"
+    ],
+    "date": [
+      "2023/06/30"
+    ],
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "htmlSHA256": "3452bc62ceb01ae03caeb0b6e476c623ae42bc2a94d28383a5ca68b05868fc24"
+  }
+]

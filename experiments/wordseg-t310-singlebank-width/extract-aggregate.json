@@ -1,0 +1,10 @@
+{
+  "rows": 10698,
+  "positions": 324916,
+  "verifiedLow20FeatureParity": 13321556,
+  "labelsAndFoldParity": true,
+  "nonzeroHigherBitOccurrencesFirst31": [
+    4900561,
+    4985911
+  ]
+}

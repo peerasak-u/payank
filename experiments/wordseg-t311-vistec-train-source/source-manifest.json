@@ -1,0 +1,41 @@
+{
+  "sourceRepo": "https://github.com/mrpeerat/OSKut",
+  "sourceRevision": "be9e16ac2dc94e2a4bdae562347cc8ecb38ae125",
+  "sourceRoot": "https://raw.githubusercontent.com/mrpeerat/OSKut/be9e16ac2dc94e2a4bdae562347cc8ecb38ae125/VISTEC-TP-TH-2021/",
+  "partition": "train",
+  "sourceTitle": "VISTEC-TP-TH-2021 (SCADS-21)",
+  "sourceCitation": "Limkonchotiwat et al., Handling Cross- and Out-of-Domain Samples in Thai Word Segmentation (Findings ACL-IJCNLP 2021), https://aclanthology.org/2021.findings-acl.86/",
+  "license": "CC BY-SA 3.0 Unported",
+  "licenseURL": "https://github.com/mrpeerat/OSKut/blob/be9e16ac2dc94e2a4bdae562347cc8ecb38ae125/VISTEC-TP-TH-2021/LICENSE.md",
+  "datasetReadmeURL": "https://github.com/mrpeerat/OSKut/blob/be9e16ac2dc94e2a4bdae562347cc8ecb38ae125/VISTEC-TP-TH-2021/README.md",
+  "files": {
+    "train-raw-private.txt": {
+      "sha256": "f18c75578c5a0731b08aa0c87794f4395bcc1bf5681fde21976c3ac29a089361",
+      "gitBlob": "85faabcf6c5891596ea65e7b4d9bb7e67d197767",
+      "bytes": 30521541
+    },
+    "train-annotated-private.txt": {
+      "sha256": "397f85546eb0df84a9bc28328eea7c2ab6739a8e5e8466159406276cc7820481",
+      "gitBlob": "cc4def224adfe51cbe1ac8572b88817a09b61d6b",
+      "bytes": 39409213
+    },
+    "SOURCE-README.md": {
+      "sha256": "b92af8cce807e5c7638aa4419e0e4102821fe09a196d43ed136311bb2f66388f",
+      "gitBlob": "9a387cf91826a3c62ba8a5d32cc418b2b6010cae",
+      "bytes": 1489
+    },
+    "SOURCE-LICENSE.md": {
+      "sha256": "19ad05185c9db7aa00e21863472aa0be505d8a8b83b065a4597e85d3b7348ef4",
+      "gitBlob": "e11b9cb83ead96cd65dd834f1d284a48a2a39726",
+      "bytes": 21214
+    },
+    "source-preprocess.ipynb": {
+      "sha256": "cd2c072a22cdfec7e8449ad88d3bb597d44dca0d5c56ab662ed2b2d73008b489",
+      "gitBlob": "45b70be07c2af6172a3263cdcbe5ce35699680a7",
+      "bytes": 2087
+    }
+  },
+  "rawURL": "https://raw.githubusercontent.com/mrpeerat/OSKut/be9e16ac2dc94e2a4bdae562347cc8ecb38ae125/VISTEC-TP-TH-2021/train/VISTEC-TP-TH-2021_train_raw.txt",
+  "annotatedURL": "https://raw.githubusercontent.com/mrpeerat/OSKut/be9e16ac2dc94e2a4bdae562347cc8ecb38ae125/VISTEC-TP-TH-2021/train/VISTEC-TP-TH-2021_train_proprocessed.txt",
+  "sourcePreprocessing": "Primary source notebook splits raw & annotated lists independently with sklearn train_test_split(test_size=.2, random_state=42); exact same line alignment corroborated by 40000/40000 markup-strip pipe join verified. No combined CSV or test folder read/downloaded. No original tweet IDs provided in these TXT files; full train row is the document-source unit."
+}

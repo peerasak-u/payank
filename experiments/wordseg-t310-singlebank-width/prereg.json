@@ -1,0 +1,23 @@
+{
+  "experiment": "T310 single-bank width extension",
+  "scope": "Own recovered v13 train-only original grouped 3-fold OOF, no official/retired benchmark access. Compare fixed b21 and b22 single-bank hash mask to original T274 hard b20. Exact matched features 0\u201330, 3-bit QAT, same scale .01432486979788792, penalty .06, four epochs, threshold -.3, seeds 6101/7103, same fold data/order/targets. No SWA or further arms or score-adaptive parameters. Verify rebuilt b20 unity one fixed fold seed all checkpoints exact. Decode actual rANS and verify direct legal margin/token parity for all rows of held folds. Report stored package bytes (all runtime+abbr+loader+config+actual rANS), decoded table bytes. Gate per arm: each seed >=.1pp strict Word F1 lift, paired root-bootstrap mean-word 95% CI lower >0, each seed long raw-OOV recall cannot lose >.1pp, all six held packages <=100000 bytes. No full transfer solely based on official numbers, or if cap fails. Original stored features had already truncated 20-bit hash output; learner-only widening was an invalid implementation caught from identical checkpoint counts before evaluation. Re-extract width22 raw indices with exact original feature generator except H=1<<22, verify low20 parity of every 41-feature value and labels/folds, then use ARM masks 21/22 and widen runtime mask. No held results observed from invalid attempt.",
+  "widths": [
+    21,
+    22
+  ],
+  "seeds": [
+    6101,
+    7103
+  ],
+  "folds": [
+    0,
+    1,
+    2
+  ],
+  "scale": 0.01432486979788792,
+  "penalty": 0.06,
+  "epochs": 4,
+  "threshold": -0.3,
+  "sizeCapBytes": 100000,
+  "bootstrapSeed": 31001
+}

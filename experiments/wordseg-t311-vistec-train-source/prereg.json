@@ -1,0 +1,7 @@
+{
+ "experiment": "T311 VISTEC train-only cohort",
+ "source": "mrpeerat/OSKut be9e16ac2dc94e2a4bdae562347cc8ecb38ae125; declared VISTEC-TP-TH-2021/train raw and preprocessed files only",
+ "selection": "Raw-only deterministic SHA256 ordering within four normalized length strata (30..256, 257..264, 265..269, >=270), target 400 each. Raw quality gates: at least 30 normalized characters, Thai script >=60%, no controls except spaces. Exactly one full existing train row/document, not excerpts. No metadata, labels, model results or benchmark data used to rank. Prior own train/authored and selected cohort rejection on normalized exact; length ratio >=.6 with containment; 5-gram Jaccard >=.8; or length ratio >=.6 and smaller-set overlap >=.95. NFC + casefold + alnum/marks.",
+ "private": "Source labels are supplied with cohort separately as verbatim LONG proxy token arrays; no gold label selection except parser integrity verification across all 40k train rows and exact row roundtrip. No model training, no official test access.",
+ "pending": "Root must run sealed official raw-only overlap veto after this cohort freeze; source train pool provenance alone is insufficient to exclude known corpus duplicates. No publication or weights unless license obligations resolved."
+}
