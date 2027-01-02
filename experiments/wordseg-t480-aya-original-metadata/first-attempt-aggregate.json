@@ -1,0 +1,8 @@
+{
+  "scope": "range metadata columns only, no input/target text or demographics/IDs stored",
+  "revision": "f9ea04583f02a8f86404ff6c58bf75fe637df8a2",
+  "trainParquetCount": 1,
+  "cardLicense": "apache-2.0",
+  "errorType": "AttributeError",
+  "reason": "partially initialized module 'pyarrow.parquet' has no attribute 'ParquetFile' (most likely due to a circular import)"
+}

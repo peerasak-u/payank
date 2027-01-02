@@ -1,0 +1,15 @@
+{
+  "scope": "range metadata columns only, no input/target text or demographics/IDs stored",
+  "revision": "f9ea04583f02a8f86404ff6c58bf75fe637df8a2",
+  "trainParquetCount": 1,
+  "cardLicense": "apache-2.0",
+  "parquetRows": 202362,
+  "rowGroups": 203,
+  "columnsSelected": [
+    "language_code",
+    "annotation_type",
+    "user_id"
+  ],
+  "errorType": "ValueError",
+  "reason": "range budget"
+}

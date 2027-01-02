@@ -1,0 +1,73 @@
+{
+  "scope": "historical FIT only; no training, held or official data",
+  "positions": 55243,
+  "rows": 1821,
+  "roots": 1610,
+  "matrixAndWeightReconstructionExact": true,
+  "checkpointHashParity": true,
+  "groupCountsPreserved": true,
+  "permutations": 16,
+  "records": [
+    {
+      "seed": 6101,
+      "epoch": 4,
+      "occurrenceGradientMass": 48345.73008649568,
+      "interGroupFraction": 0.009210526805885088,
+      "intraGroupFraction": 0.40872262840798146,
+      "allSlotCancellationFraction": 0.3929137569981231,
+      "betweenSlotFraction": 0.025019398215743453,
+      "totalCancellationFraction": 0.41793315521386654,
+      "sharedBucketGradientMassFraction": 0.17414440428541442,
+      "nullMean": 0.010861489191834162,
+      "nullMin": 0.010521639756270835,
+      "nullMax": 0.011162734528711644,
+      "ratioToNull": 0.8479985242548238
+    },
+    {
+      "seed": 6101,
+      "epoch": 16,
+      "occurrenceGradientMass": 9336.33820667532,
+      "interGroupFraction": 0.007587718614385647,
+      "intraGroupFraction": 0.5024529779392218,
+      "allSlotCancellationFraction": 0.4890477854501478,
+      "betweenSlotFraction": 0.020992911103459674,
+      "totalCancellationFraction": 0.5100406965536075,
+      "sharedBucketGradientMassFraction": 0.17857115790447126,
+      "nullMean": 0.012413034345512435,
+      "nullMin": 0.011772876262300912,
+      "nullMax": 0.013282101486189494,
+      "ratioToNull": 0.6112702505434348
+    },
+    {
+      "seed": 7103,
+      "epoch": 4,
+      "occurrenceGradientMass": 48517.27998024647,
+      "interGroupFraction": 0.009589063765216961,
+      "intraGroupFraction": 0.4167004184193493,
+      "allSlotCancellationFraction": 0.39995012043069456,
+      "betweenSlotFraction": 0.026339361753871686,
+      "totalCancellationFraction": 0.42628948218456625,
+      "sharedBucketGradientMassFraction": 0.1745228228449916,
+      "nullMean": 0.011090737055689658,
+      "nullMin": 0.010764842273881636,
+      "nullMax": 0.011387513832149164,
+      "ratioToNull": 0.8646011276858896
+    },
+    {
+      "seed": 7103,
+      "epoch": 16,
+      "occurrenceGradientMass": 9262.998660314974,
+      "interGroupFraction": 0.007537608912692848,
+      "intraGroupFraction": 0.5150039145508027,
+      "allSlotCancellationFraction": 0.501788755339163,
+      "betweenSlotFraction": 0.02075276812433259,
+      "totalCancellationFraction": 0.5225415234634956,
+      "sharedBucketGradientMassFraction": 0.18000044381103236,
+      "nullMean": 0.012497775806639234,
+      "nullMin": 0.011806943630867792,
+      "nullMax": 0.013469741982688839,
+      "ratioToNull": 0.603116028748781
+    }
+  ],
+  "passSignal": false
+}
