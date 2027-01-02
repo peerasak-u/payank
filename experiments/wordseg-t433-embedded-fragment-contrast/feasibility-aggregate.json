@@ -1,0 +1,69 @@
+{
+  "scope": "coordinator author-only geometry/duplicate feasibility, no external/old/held/model scoring",
+  "rawRows": 96,
+  "rawPairs": 48,
+  "rawByAuthorStratum": {
+    "a": {
+      "ordinary": 8,
+      "formal-complex": 8,
+      "loan": 8
+    },
+    "b": {
+      "formal-complex": 8,
+      "ordinary": 8,
+      "loan": 8
+    }
+  },
+  "rowsFlaggedByReason": {
+    "schema": 0,
+    "authorUncertain": 0,
+    "qGeometry": 0,
+    "anchorGeometry": 0,
+    "longGeometry": 0,
+    "qStandaloneOverlap": 0,
+    "tokenGeometry": 0,
+    "range": 0,
+    "anchorRole": 0,
+    "fullSpan": 0,
+    "qRole": 0
+  },
+  "pairsQuarantined": 22,
+  "pairReasonCounts": {
+    "longDuplicate": 22,
+    "qDominance": 3
+  },
+  "duplicateLongTypes": 13,
+  "overusedQTypes": 1,
+  "internalNearRowPairs": 0,
+  "internalExactDuplicates": 0,
+  "eligiblePairs": 26,
+  "eligibleRows": 52,
+  "byAuthor": {
+    "a": 13,
+    "b": 13
+  },
+  "byStratum": {
+    "ordinary": 8,
+    "formal-complex": 6,
+    "loan": 12
+  },
+  "coarsestQGroups": 24,
+  "uniqueL": 26,
+  "legalGapsDescriptive": 3056,
+  "legalCutsDescriptive": 1158,
+  "eligibleImmediateNeighborEGCMatches": [
+    1,
+    1
+  ],
+  "eligibleAnchorDistanceOver40": 0,
+  "gates": {
+    "pairCount": false,
+    "strata": false,
+    "author": true,
+    "coarsestGroups": false,
+    "uniqueL": false
+  },
+  "passPreOverlap": false,
+  "oldRawOverlapPending": true,
+  "noNativeModelScores": true
+}
