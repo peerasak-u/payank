@@ -1,0 +1,62 @@
+{
+  "folds": [
+    {
+      "fold": 0,
+      "availableTrainPairs": 106,
+      "selectedTrainPairs": 85,
+      "selectedByPool": {
+        "T370": 18,
+        "T374": 40,
+        "T383": 27
+      },
+      "positiveReachableErrors": 37,
+      "negativeReachableErrors": 49,
+      "oldPositive": 186,
+      "oldRoots": 174,
+      "heldPairs": 68,
+      "heldFresh": 18,
+      "heldBaseFP": 41,
+      "heldFreshFP": 6,
+      "pass": true
+    },
+    {
+      "fold": 1,
+      "availableTrainPairs": 112,
+      "selectedTrainPairs": 92,
+      "selectedByPool": {
+        "T370": 22,
+        "T374": 40,
+        "T383": 30
+      },
+      "positiveReachableErrors": 35,
+      "negativeReachableErrors": 59,
+      "oldPositive": 203,
+      "oldRoots": 193,
+      "heldPairs": 62,
+      "heldFresh": 16,
+      "heldBaseFP": 31,
+      "heldFreshFP": 6,
+      "pass": true
+    },
+    {
+      "fold": 2,
+      "availableTrainPairs": 130,
+      "selectedTrainPairs": 109,
+      "selectedByPool": {
+        "T370": 28,
+        "T374": 54,
+        "T383": 27
+      },
+      "positiveReachableErrors": 38,
+      "negativeReachableErrors": 72,
+      "oldPositive": 201,
+      "oldRoots": 185,
+      "heldPairs": 44,
+      "heldFresh": 18,
+      "heldBaseFP": 18,
+      "heldFreshFP": 5,
+      "pass": true
+    }
+  ],
+  "gate": true
+}

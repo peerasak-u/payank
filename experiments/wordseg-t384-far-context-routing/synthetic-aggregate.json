@@ -1,0 +1,528 @@
+{
+  "total": {
+    "rows": 348,
+    "positives": 174,
+    "negatives": 174,
+    "arms": [
+      {
+        "tp": 119,
+        "pred": 1012,
+        "gold": 681,
+        "positiveWhole": 119,
+        "negativeWhole": 90,
+        "negativeMarkerTP": 0,
+        "negativeMarkerGold": 507
+      },
+      {
+        "tp": 174,
+        "pred": 348,
+        "gold": 681,
+        "positiveWhole": 174,
+        "negativeWhole": 174,
+        "negativeMarkerTP": 0,
+        "negativeMarkerGold": 507
+      },
+      {
+        "tp": 263,
+        "pred": 986,
+        "gold": 681,
+        "positiveWhole": 124,
+        "negativeWhole": 64,
+        "negativeMarkerTP": 139,
+        "negativeMarkerGold": 507
+      },
+      {
+        "tp": 233,
+        "pred": 1006,
+        "gold": 681,
+        "positiveWhole": 122,
+        "negativeWhole": 67,
+        "negativeMarkerTP": 111,
+        "negativeMarkerGold": 507
+      }
+    ],
+    "route": [
+      {
+        "newNegativeWhole": 1,
+        "lostTrueWhole": 1,
+        "negativeRouting": 46,
+        "negativeCorrect": 45,
+        "positiveRouting": 27,
+        "positiveCorrect": 26
+      },
+      {
+        "newNegativeWhole": 1,
+        "lostTrueWhole": 1,
+        "negativeRouting": 37,
+        "negativeCorrect": 36,
+        "positiveRouting": 29,
+        "positiveCorrect": 25
+      }
+    ]
+  },
+  "byFold": [
+    {
+      "rows": 136,
+      "positives": 68,
+      "negatives": 68,
+      "arms": [
+        {
+          "tp": 50,
+          "pred": 355,
+          "gold": 271,
+          "positiveWhole": 50,
+          "negativeWhole": 41,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 203
+        },
+        {
+          "tp": 68,
+          "pred": 136,
+          "gold": 271,
+          "positiveWhole": 68,
+          "negativeWhole": 68,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 203
+        },
+        {
+          "tp": 107,
+          "pred": 363,
+          "gold": 271,
+          "positiveWhole": 53,
+          "negativeWhole": 26,
+          "negativeMarkerTP": 54,
+          "negativeMarkerGold": 203
+        },
+        {
+          "tp": 94,
+          "pred": 361,
+          "gold": 271,
+          "positiveWhole": 53,
+          "negativeWhole": 29,
+          "negativeMarkerTP": 41,
+          "negativeMarkerGold": 203
+        }
+      ],
+      "route": [
+        {
+          "newNegativeWhole": 0,
+          "lostTrueWhole": 0,
+          "negativeRouting": 17,
+          "negativeCorrect": 17,
+          "positiveRouting": 12,
+          "positiveCorrect": 12
+        },
+        {
+          "newNegativeWhole": 0,
+          "lostTrueWhole": 0,
+          "negativeRouting": 13,
+          "negativeCorrect": 13,
+          "positiveRouting": 16,
+          "positiveCorrect": 13
+        }
+      ]
+    },
+    {
+      "rows": 124,
+      "positives": 62,
+      "negatives": 62,
+      "arms": [
+        {
+          "tp": 42,
+          "pred": 360,
+          "gold": 240,
+          "positiveWhole": 42,
+          "negativeWhole": 31,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 178
+        },
+        {
+          "tp": 62,
+          "pred": 124,
+          "gold": 240,
+          "positiveWhole": 62,
+          "negativeWhole": 62,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 178
+        },
+        {
+          "tp": 106,
+          "pred": 328,
+          "gold": 240,
+          "positiveWhole": 45,
+          "negativeWhole": 24,
+          "negativeMarkerTP": 61,
+          "negativeMarkerGold": 178
+        },
+        {
+          "tp": 94,
+          "pred": 346,
+          "gold": 240,
+          "positiveWhole": 42,
+          "negativeWhole": 24,
+          "negativeMarkerTP": 52,
+          "negativeMarkerGold": 178
+        }
+      ],
+      "route": [
+        {
+          "newNegativeWhole": 0,
+          "lostTrueWhole": 0,
+          "negativeRouting": 20,
+          "negativeCorrect": 20,
+          "positiveRouting": 7,
+          "positiveCorrect": 7
+        },
+        {
+          "newNegativeWhole": 1,
+          "lostTrueWhole": 1,
+          "negativeRouting": 18,
+          "negativeCorrect": 17,
+          "positiveRouting": 8,
+          "positiveCorrect": 7
+        }
+      ]
+    },
+    {
+      "rows": 88,
+      "positives": 44,
+      "negatives": 44,
+      "arms": [
+        {
+          "tp": 27,
+          "pred": 297,
+          "gold": 170,
+          "positiveWhole": 27,
+          "negativeWhole": 18,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 126
+        },
+        {
+          "tp": 44,
+          "pred": 88,
+          "gold": 170,
+          "positiveWhole": 44,
+          "negativeWhole": 44,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 126
+        },
+        {
+          "tp": 50,
+          "pred": 295,
+          "gold": 170,
+          "positiveWhole": 26,
+          "negativeWhole": 14,
+          "negativeMarkerTP": 24,
+          "negativeMarkerGold": 126
+        },
+        {
+          "tp": 45,
+          "pred": 299,
+          "gold": 170,
+          "positiveWhole": 27,
+          "negativeWhole": 14,
+          "negativeMarkerTP": 18,
+          "negativeMarkerGold": 126
+        }
+      ],
+      "route": [
+        {
+          "newNegativeWhole": 1,
+          "lostTrueWhole": 1,
+          "negativeRouting": 9,
+          "negativeCorrect": 8,
+          "positiveRouting": 8,
+          "positiveCorrect": 7
+        },
+        {
+          "newNegativeWhole": 0,
+          "lostTrueWhole": 0,
+          "negativeRouting": 6,
+          "negativeCorrect": 6,
+          "positiveRouting": 5,
+          "positiveCorrect": 5
+        }
+      ]
+    }
+  ],
+  "byPool": {
+    "T370": {
+      "rows": 84,
+      "positives": 42,
+      "negatives": 42,
+      "arms": [
+        {
+          "tp": 34,
+          "pred": 193,
+          "gold": 161,
+          "positiveWhole": 34,
+          "negativeWhole": 27,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 119
+        },
+        {
+          "tp": 42,
+          "pred": 84,
+          "gold": 161,
+          "positiveWhole": 42,
+          "negativeWhole": 42,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 119
+        },
+        {
+          "tp": 57,
+          "pred": 200,
+          "gold": 161,
+          "positiveWhole": 34,
+          "negativeWhole": 22,
+          "negativeMarkerTP": 23,
+          "negativeMarkerGold": 119
+        },
+        {
+          "tp": 63,
+          "pred": 206,
+          "gold": 161,
+          "positiveWhole": 35,
+          "negativeWhole": 19,
+          "negativeMarkerTP": 28,
+          "negativeMarkerGold": 119
+        }
+      ],
+      "route": [
+        {
+          "newNegativeWhole": 0,
+          "lostTrueWhole": 1,
+          "negativeRouting": 7,
+          "negativeCorrect": 6,
+          "positiveRouting": 5,
+          "positiveCorrect": 5
+        },
+        {
+          "newNegativeWhole": 0,
+          "lostTrueWhole": 0,
+          "negativeRouting": 8,
+          "negativeCorrect": 8,
+          "positiveRouting": 10,
+          "positiveCorrect": 8
+        }
+      ]
+    },
+    "T374": {
+      "rows": 160,
+      "positives": 80,
+      "negatives": 80,
+      "arms": [
+        {
+          "tp": 58,
+          "pred": 410,
+          "gold": 322,
+          "positiveWhole": 58,
+          "negativeWhole": 46,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 242
+        },
+        {
+          "tp": 80,
+          "pred": 160,
+          "gold": 322,
+          "positiveWhole": 80,
+          "negativeWhole": 80,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 242
+        },
+        {
+          "tp": 157,
+          "pred": 399,
+          "gold": 322,
+          "positiveWhole": 59,
+          "negativeWhole": 29,
+          "negativeMarkerTP": 98,
+          "negativeMarkerGold": 242
+        },
+        {
+          "tp": 137,
+          "pred": 401,
+          "gold": 322,
+          "positiveWhole": 60,
+          "negativeWhole": 31,
+          "negativeMarkerTP": 77,
+          "negativeMarkerGold": 242
+        }
+      ],
+      "route": [
+        {
+          "newNegativeWhole": 0,
+          "lostTrueWhole": 0,
+          "negativeRouting": 33,
+          "negativeCorrect": 33,
+          "positiveRouting": 12,
+          "positiveCorrect": 12
+        },
+        {
+          "newNegativeWhole": 0,
+          "lostTrueWhole": 0,
+          "negativeRouting": 26,
+          "negativeCorrect": 26,
+          "positiveRouting": 14,
+          "positiveCorrect": 13
+        }
+      ]
+    },
+    "T383": {
+      "rows": 104,
+      "positives": 52,
+      "negatives": 52,
+      "arms": [
+        {
+          "tp": 27,
+          "pred": 409,
+          "gold": 198,
+          "positiveWhole": 27,
+          "negativeWhole": 17,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 146
+        },
+        {
+          "tp": 52,
+          "pred": 104,
+          "gold": 198,
+          "positiveWhole": 52,
+          "negativeWhole": 52,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 146
+        },
+        {
+          "tp": 49,
+          "pred": 387,
+          "gold": 198,
+          "positiveWhole": 31,
+          "negativeWhole": 13,
+          "negativeMarkerTP": 18,
+          "negativeMarkerGold": 146
+        },
+        {
+          "tp": 33,
+          "pred": 399,
+          "gold": 198,
+          "positiveWhole": 27,
+          "negativeWhole": 17,
+          "negativeMarkerTP": 6,
+          "negativeMarkerGold": 146
+        }
+      ],
+      "route": [
+        {
+          "newNegativeWhole": 1,
+          "lostTrueWhole": 0,
+          "negativeRouting": 6,
+          "negativeCorrect": 6,
+          "positiveRouting": 10,
+          "positiveCorrect": 9
+        },
+        {
+          "newNegativeWhole": 1,
+          "lostTrueWhole": 1,
+          "negativeRouting": 3,
+          "negativeCorrect": 2,
+          "positiveRouting": 5,
+          "positiveCorrect": 4
+        }
+      ]
+    }
+  },
+  "routes": [
+    {
+      "native": 275,
+      "whole": 27,
+      "markers": 46
+    },
+    {
+      "native": 282,
+      "whole": 29,
+      "markers": 37
+    }
+  ],
+  "pooledMetrics": {
+    "groups": 174,
+    "wordF1": [
+      0.14057885410513882,
+      0.33819241982507287,
+      0.3155368926214757,
+      0.27622999407231774
+    ],
+    "wordDeltaPPvsBase": [
+      17.49580385163369,
+      13.565113996717892
+    ],
+    "widerMinusControlPP": -3.930689854915798,
+    "pairedWordCI95PP": [
+      [
+        13.255330326356818,
+        9.706592013627514,
+        -7.312064788921596
+      ],
+      [
+        22.013798779982167,
+        17.651484662301822,
+        -0.7693348330079753
+      ]
+    ],
+    "ciColumns": [
+      "local-base",
+      "wider-base",
+      "wider-local"
+    ],
+    "negativeMarkerRecall": [
+      0.0,
+      0.0,
+      0.27416173570019725,
+      0.21893491124260356
+    ],
+    "fpReduction": [
+      0.28888888888888886,
+      0.25555555555555554
+    ]
+  },
+  "freshMetrics": {
+    "groups": 52,
+    "wordF1": [
+      0.08896210873146623,
+      0.3443708609271523,
+      0.1675213675213675,
+      0.11055276381909548
+    ],
+    "wordDeltaPPvsBase": [
+      7.855925878990128,
+      2.159065508762925
+    ],
+    "widerMinusControlPP": -5.696860370227203,
+    "pairedWordCI95PP": [
+      [
+        3.3576479816904516,
+        -0.349402422354742,
+        -10.816050325305133
+      ],
+      [
+        13.666959628670192,
+        5.800743617152095,
+        -1.601494630667736
+      ]
+    ],
+    "ciColumns": [
+      "local-base",
+      "wider-base",
+      "wider-local"
+    ],
+    "negativeMarkerRecall": [
+      0.0,
+      0.0,
+      0.1232876712328767,
+      0.0410958904109589
+    ],
+    "fpReduction": [
+      0.23529411764705882,
+      0.0
+    ]
+  },
+  "gate": false
+}
