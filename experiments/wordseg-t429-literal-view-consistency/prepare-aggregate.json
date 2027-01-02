@@ -1,0 +1,26 @@
+{
+  "rows": 2285,
+  "known": 69977,
+  "counts": [
+    52294,
+    17683
+  ],
+  "marked": [
+    24570,
+    5871
+  ],
+  "rawMass": [
+    64579,
+    20618.5
+  ],
+  "realizedMass": [
+    52294.0006043911,
+    17683.00020980835
+  ],
+  "relativeMassError": [
+    1.1557561059059566e-8,
+    1.1864974812496465e-8
+  ],
+  "fitOnly": true,
+  "exactMatrixParity": true
+}

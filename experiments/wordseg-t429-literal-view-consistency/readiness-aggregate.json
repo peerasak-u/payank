@@ -1,0 +1,115 @@
+{
+  "scope": "Original T417 FIT-only prior-source mechanism readiness, no score or fit",
+  "priorCertRootCounts": [
+    1837,
+    1495,
+    1224,
+    1216,
+    1198
+  ],
+  "oldUnion": 6970,
+  "excludedRows": 7877,
+  "remainingExactRows": 2821,
+  "remainingRoots": 2475,
+  "retainedOriginalMatrixPositions": 86481,
+  "exact41FeatureAndSLParity": true,
+  "nativeFiniteGapParity": true,
+  "originalFullReceipt": {
+    "retention": 0.9889602235654754,
+    "originalKnown": 324916,
+    "foldRetention": [
+      0.9887664206065397,
+      0.9889136066939478,
+      0.9892050663224261
+    ]
+  },
+  "fit": {
+    "rows": 2285,
+    "roots": 2011,
+    "known": 69977,
+    "classes": [
+      52294,
+      17683
+    ],
+    "classRoots": [
+      2011,
+      1965
+    ],
+    "nativeLegal": 70961,
+    "foldRows": [
+      778,
+      751,
+      756
+    ],
+    "foldRoots": [
+      680,
+      668,
+      663
+    ]
+  },
+  "diagnostic": {
+    "rows": 536,
+    "roots": 464,
+    "known": 16504,
+    "classes": [
+      12294,
+      4210
+    ],
+    "classRoots": [
+      464,
+      456
+    ],
+    "nativeLegal": 16705,
+    "foldRows": [
+      184,
+      160,
+      192
+    ],
+    "foldRoots": [
+      158,
+      141,
+      165
+    ]
+  },
+  "diagnosticLabelSupport": {
+    "strictRows": 426,
+    "roots": 374,
+    "oov": 292,
+    "short": 1897,
+    "goldCuts": 4127
+  },
+  "diagnosticOriginalFoldSupport": [
+    {
+      "strictRows": 159,
+      "roots": 140,
+      "oov": 112,
+      "short": 744,
+      "goldCuts": 1606
+    },
+    {
+      "strictRows": 111,
+      "roots": 99,
+      "oov": 73,
+      "short": 520,
+      "goldCuts": 1124
+    },
+    {
+      "strictRows": 156,
+      "roots": 135,
+      "oov": 107,
+      "short": 633,
+      "goldCuts": 1397
+    }
+  ],
+  "fitTargetedMaskedRetainedBucketCoincidence": {
+    "totalDistinctCoincidences": 5,
+    "positions": 5,
+    "descriptiveNotFeatureVectorAlias": true
+  },
+  "gates": {
+    "FIT": true,
+    "diagnostic": true,
+    "allThreeFolds": true
+  },
+  "pass": true
+}

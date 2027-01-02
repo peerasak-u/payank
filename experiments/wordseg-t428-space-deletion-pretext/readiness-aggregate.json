@@ -1,0 +1,110 @@
+{
+  "scope": "original v13 TRAIN prior-source mechanism readiness only, old certificate indices excluded before parse, no model fit/score",
+  "priorCertRootCounts": [
+    1837,
+    1495,
+    1224,
+    1216,
+    1198
+  ],
+  "oldUnion": 6970,
+  "excludedRows": 7877,
+  "remainingRoots": 2475,
+  "exactT417FitRootParity": true,
+  "partitions": [
+    {
+      "partition": "FIT",
+      "rows": 2217,
+      "roots": 1974,
+      "allowableRows": 1447,
+      "singleSpaces": 525,
+      "survived": 290,
+      "posMinFail": 224,
+      "posGeometryFail": 11,
+      "posEdgeFail": 0,
+      "positiveRoots": 176,
+      "controlCandidates": 10725,
+      "controlRoots": 1136,
+      "controlStrata": 812,
+      "selected": 160,
+      "unmatched": 16,
+      "zero": 0,
+      "nonzero": 160,
+      "l1": 9324,
+      "cross": 4152,
+      "geometryRate": 0.5523809523809524,
+      "matchRate": 0.9090909090909091,
+      "distinctRoots": 275,
+      "matchedPositiveRoots": 160,
+      "matchedControlRoots": 160,
+      "bothRoles": 45,
+      "sourceFoldRoots": [
+        96,
+        93,
+        86
+      ],
+      "maxRootShare": 0.0125,
+      "maxShapeShare": 0.03125,
+      "crossShare": 0.4453024453024453,
+      "gates": {
+        "geometry": true,
+        "match": true,
+        "support": false,
+        "source": true,
+        "dominance": true
+      },
+      "pass": false
+    },
+    {
+      "partition": "diagnostic",
+      "rows": 604,
+      "roots": 501,
+      "allowableRows": 446,
+      "singleSpaces": 139,
+      "survived": 80,
+      "posMinFail": 56,
+      "posGeometryFail": 3,
+      "posEdgeFail": 0,
+      "positiveRoots": 48,
+      "controlCandidates": 3677,
+      "controlRoots": 313,
+      "controlStrata": 557,
+      "selected": 38,
+      "unmatched": 10,
+      "zero": 0,
+      "nonzero": 38,
+      "l1": 2228,
+      "cross": 988,
+      "geometryRate": 0.5755395683453237,
+      "matchRate": 0.7916666666666666,
+      "distinctRoots": 68,
+      "matchedPositiveRoots": 38,
+      "matchedControlRoots": 38,
+      "bothRoles": 8,
+      "sourceFoldRoots": [
+        20,
+        15,
+        33
+      ],
+      "maxRootShare": 0.05263157894736842,
+      "maxShapeShare": 0.05263157894736842,
+      "crossShare": 0.44344703770197486,
+      "gates": {
+        "geometry": true,
+        "match": true,
+        "support": false,
+        "source": true,
+        "dominance": false
+      },
+      "pass": false
+    }
+  ],
+  "diagnosticLabelSupport": {
+    "strictRows": 472,
+    "oov": 337,
+    "short": 2021,
+    "goldCuts": 4453,
+    "pass": true
+  },
+  "pass": false
+}

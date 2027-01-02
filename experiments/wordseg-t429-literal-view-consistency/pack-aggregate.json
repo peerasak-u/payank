@@ -1,0 +1,27 @@
+{
+  "arms": {
+    "D": {
+      "bytes": 53089,
+      "weightBytes": 43704,
+      "decodedBytes": 1048576,
+      "actualCodecRoundtrip": true,
+      "pass": true
+    },
+    "U": {
+      "bytes": 54123,
+      "weightBytes": 44737,
+      "decodedBytes": 1048576,
+      "actualCodecRoundtrip": true,
+      "pass": true
+    },
+    "V": {
+      "bytes": 57258,
+      "weightBytes": 47872,
+      "decodedBytes": 1048576,
+      "actualCodecRoundtrip": true,
+      "pass": true
+    }
+  },
+  "pass": true,
+  "unchangedRuntime": true
+}

@@ -1,0 +1,64 @@
+{
+  "scope": "FIT only, root-balanced known gap sensitivity and calibration; no diagnostic score",
+  "positions": 69977,
+  "roots": 2011,
+  "arms": {
+    "D": {
+      "mean": -3.928840898976155,
+      "cutRate": 0.2664170762730191,
+      "brier": 0.006980501644407541,
+      "targetAbsLogit": 3.654886116396929,
+      "targetSquaredProb": 0.03933627960100749,
+      "uniformAbsLogit": 2.6873188333809543,
+      "uniformSquaredProb": 0.014533404597948642,
+      "absPure": 1.5347584229324862,
+      "absMixed": 1.0926956391011045,
+      "absTarget": 4.361776441133956,
+      "var": 28.696529258586317,
+      "nativeScoreChecks": 70961,
+      "tokenChecks": 2285
+    },
+    "U": {
+      "mean": -3.8788746774072225,
+      "cutRate": 0.2664355219430497,
+      "brier": 0.007005789462220521,
+      "targetAbsLogit": 3.6620786964160597,
+      "targetSquaredProb": 0.03511702768378043,
+      "uniformAbsLogit": 2.710268830876654,
+      "uniformSquaredProb": 0.013661640396586213,
+      "absPure": 1.543357941470274,
+      "absMixed": 1.1280746260285315,
+      "absTarget": 4.341377198418195,
+      "var": 29.14093522201783,
+      "nativeScoreChecks": 70961,
+      "tokenChecks": 2285
+    },
+    "V": {
+      "mean": -4.0089934933835645,
+      "cutRate": 0.2667182420295495,
+      "brier": 0.006934853952852015,
+      "targetAbsLogit": 3.4670094789432384,
+      "targetSquaredProb": 0.020858525041918062,
+      "uniformAbsLogit": 2.71514938007083,
+      "uniformSquaredProb": 0.013140900001033228,
+      "absPure": 1.8582683970984837,
+      "absMixed": 1.3254504507200546,
+      "absTarget": 4.048219040525007,
+      "var": 30.893613306974668,
+      "nativeScoreChecks": 70961,
+      "tokenChecks": 2285
+    }
+  },
+  "gates": {
+    "targetNontrivial": true,
+    "targetVsD": false,
+    "targetVsU": false,
+    "variance": true,
+    "cutRate": true,
+    "brier": true,
+    "meanShift": true
+  },
+  "pass": false,
+  "unchangedRuntimeParity": true,
+  "uniformComparisonSeed": 4297101
+}
