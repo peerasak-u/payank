@@ -1,0 +1,96 @@
+{
+  "scope": "original v13 TRAIN prior-source mechanism readiness only; old cert indices excluded before parse; no fit/score",
+  "priorCertRootCounts": [
+    1837,
+    1495,
+    1224,
+    1216,
+    1198
+  ],
+  "oldUnion": 6970,
+  "excludedRows": 7877,
+  "remainingRoots": 2475,
+  "exactT417FitRootParity": true,
+  "partitions": [
+    {
+      "partition": "FIT",
+      "rows": 2258,
+      "roots": 1982,
+      "candidates": 20532,
+      "strata": 12407,
+      "attempted": 5072,
+      "odd": 10388,
+      "identityRejected": 4911,
+      "geometry": 158,
+      "nonzero": 158,
+      "zero": 0,
+      "l1": 9480,
+      "cross": 7164,
+      "crossBefore": 7164,
+      "allBefore": 9480,
+      "geometryRate": 0.031151419558359622,
+      "crossShare": 0.7556962025316456,
+      "slotCrossShare": 0.7556962025316456,
+      "acceptedRoots": 243,
+      "sourceFoldRoots": [
+        86,
+        77,
+        80
+      ],
+      "maxRootShare": 0.02531645569620253,
+      "maxStratumShare": 0.02531645569620253,
+      "gates": {
+        "geometry": false,
+        "cross": true,
+        "dominance": true,
+        "support": false,
+        "source": false
+      },
+      "pass": false
+    },
+    {
+      "partition": "diagnostic",
+      "rows": 563,
+      "roots": 493,
+      "candidates": 5194,
+      "strata": 3959,
+      "attempted": 861,
+      "odd": 3472,
+      "identityRejected": 836,
+      "geometry": 23,
+      "nonzero": 23,
+      "zero": 0,
+      "l1": 1376,
+      "cross": 1028,
+      "crossBefore": 1028,
+      "allBefore": 1376,
+      "geometryRate": 0.026713124274099883,
+      "crossShare": 0.747093023255814,
+      "slotCrossShare": 0.747093023255814,
+      "acceptedRoots": 41,
+      "sourceFoldRoots": [
+        12,
+        11,
+        18
+      ],
+      "maxRootShare": 0.17391304347826086,
+      "maxStratumShare": 0.08695652173913043,
+      "gates": {
+        "geometry": false,
+        "cross": true,
+        "dominance": false,
+        "support": false,
+        "source": true
+      },
+      "pass": false
+    }
+  ],
+  "diagnosticLabelSupport": {
+    "strictRows": 443,
+    "oov": 306,
+    "short": 1873,
+    "goldCuts": 4127,
+    "pass": true
+  },
+  "pass": false
+}
