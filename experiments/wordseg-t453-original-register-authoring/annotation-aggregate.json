@@ -1,0 +1,47 @@
+{
+  "scope": "strict dual AI-reviewed synthetic train-only, no external certification",
+  "validator": {
+    "schemaVersion": "T436-dual-annotation-v1",
+    "structuralValid": true,
+    "ready": true,
+    "authorizesTrainingOrScoring": false,
+    "semanticCorrectnessVerifiedByValidator": false,
+    "independenceAttestedNotVerified": true,
+    "unicodeVersion": "17.0",
+    "icuVersion": "78.3",
+    "rawRows": 286,
+    "trainRows": 286,
+    "evalRows": 0,
+    "strictEvalRows": 0,
+    "strictTrainRows": 73,
+    "partialTrainRows": 0,
+    "partialEligiblePositions": 0,
+    "partialTrustedPositions": 0,
+    "partialMaskedPositions": 0,
+    "quarantinedRows": 213,
+    "quarantinedTrainRows": 213,
+    "quarantinedEvalRows": 0,
+    "reasons": {
+      "partial_disabled": 208,
+      "unlocalized_uncertainty": 5
+    }
+  },
+  "strictRows": 73,
+  "strictRoots": 54,
+  "registers": {
+    "D-narrative": 6,
+    "B-announcement": 4,
+    "B-retail": 4,
+    "C-hobby": 12,
+    "C-education": 10,
+    "A-leisure": 8,
+    "A-shopping": 10,
+    "D-notices": 4,
+    "A-household": 5,
+    "B-workplace": 2,
+    "D-news": 3,
+    "C-culture": 5
+  },
+  "strictTrustedPositions": 5226,
+  "pass": false
+}
