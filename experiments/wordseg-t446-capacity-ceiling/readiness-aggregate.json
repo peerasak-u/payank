@@ -1,0 +1,38 @@
+{
+  "scope": "intersection of prior train-only FITs, all previous certified roots excluded; source-fold diagnostic only",
+  "rows": 1821,
+  "roots": 1610,
+  "known": 55243,
+  "legal": 56031,
+  "exactNative41SLOrder": true,
+  "support": [
+    {
+      "held": 0,
+      "strict": 506,
+      "strictRoots": 449,
+      "longOOV": 388,
+      "short": 2081,
+      "fitRoots": 1056,
+      "fitRows": 1190
+    },
+    {
+      "held": 1,
+      "strict": 451,
+      "strictRoots": 400,
+      "longOOV": 352,
+      "short": 1976,
+      "fitRoots": 1088,
+      "fitRows": 1233
+    },
+    {
+      "held": 2,
+      "strict": 449,
+      "strictRoots": 406,
+      "longOOV": 399,
+      "short": 1797,
+      "fitRoots": 1076,
+      "fitRows": 1219
+    }
+  ],
+  "pass": true
+}

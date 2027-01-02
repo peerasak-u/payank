@@ -1,0 +1,90 @@
+{
+  "arms": {
+    "C-f0-s6101-ep4": {
+      "bytes": 39464,
+      "weightBytes": 30079,
+      "decodedBytes": 1048576,
+      "actualCodecRoundtrip": true,
+      "within100k": true
+    },
+    "C-f0-s6101-ep16": {
+      "bytes": 82584,
+      "weightBytes": 73200,
+      "decodedBytes": 1048576,
+      "actualCodecRoundtrip": true,
+      "within100k": true
+    },
+    "C-f1-s6101-ep4": {
+      "bytes": 39469,
+      "weightBytes": 30084,
+      "decodedBytes": 1048576,
+      "actualCodecRoundtrip": true,
+      "within100k": true
+    },
+    "C-f1-s6101-ep16": {
+      "bytes": 82778,
+      "weightBytes": 73394,
+      "decodedBytes": 1048576,
+      "actualCodecRoundtrip": true,
+      "within100k": true
+    },
+    "C-f2-s6101-ep4": {
+      "bytes": 39064,
+      "weightBytes": 29680,
+      "decodedBytes": 1048576,
+      "actualCodecRoundtrip": true,
+      "within100k": true
+    },
+    "C-f2-s6101-ep16": {
+      "bytes": 81357,
+      "weightBytes": 71971,
+      "decodedBytes": 1048576,
+      "actualCodecRoundtrip": true,
+      "within100k": true
+    },
+    "C-f0-s7103-ep4": {
+      "bytes": 39515,
+      "weightBytes": 30130,
+      "decodedBytes": 1048576,
+      "actualCodecRoundtrip": true,
+      "within100k": true
+    },
+    "C-f0-s7103-ep16": {
+      "bytes": 83082,
+      "weightBytes": 73697,
+      "decodedBytes": 1048576,
+      "actualCodecRoundtrip": true,
+      "within100k": true
+    },
+    "C-f1-s7103-ep4": {
+      "bytes": 39378,
+      "weightBytes": 29993,
+      "decodedBytes": 1048576,
+      "actualCodecRoundtrip": true,
+      "within100k": true
+    },
+    "C-f1-s7103-ep16": {
+      "bytes": 82865,
+      "weightBytes": 73480,
+      "decodedBytes": 1048576,
+      "actualCodecRoundtrip": true,
+      "within100k": true
+    },
+    "C-f2-s7103-ep4": {
+      "bytes": 38879,
+      "weightBytes": 29494,
+      "decodedBytes": 1048576,
+      "actualCodecRoundtrip": true,
+      "within100k": true
+    },
+    "C-f2-s7103-ep16": {
+      "bytes": 81191,
+      "weightBytes": 71806,
+      "decodedBytes": 1048576,
+      "actualCodecRoundtrip": true,
+      "within100k": true
+    }
+  },
+  "allWithin100k": true,
+  "unchangedRuntime": true
+}
