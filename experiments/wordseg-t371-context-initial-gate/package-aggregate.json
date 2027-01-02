@@ -1,0 +1,26 @@
+[
+  {
+    "fold": 0,
+    "baseBytes": 60161,
+    "newBytes": 62465,
+    "delta": 2304,
+    "newRuntimeBr": 6428,
+    "gateBytes": 1032
+  },
+  {
+    "fold": 1,
+    "baseBytes": 60770,
+    "newBytes": 63074,
+    "delta": 2304,
+    "newRuntimeBr": 6428,
+    "gateBytes": 1032
+  },
+  {
+    "fold": 2,
+    "baseBytes": 60469,
+    "newBytes": 62773,
+    "delta": 2304,
+    "newRuntimeBr": 6428,
+    "gateBytes": 1032
+  }
+]

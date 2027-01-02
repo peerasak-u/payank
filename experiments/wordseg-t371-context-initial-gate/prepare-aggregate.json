@@ -1,0 +1,42 @@
+{
+  "families": 49,
+  "cohorts": {
+    "a": 29,
+    "b": 20
+  },
+  "contrastRows": 98,
+  "oldPos": 295,
+  "folds": [
+    {
+      "fold": 0,
+      "trainContrastPos": 34,
+      "trainContrastNeg": 34,
+      "heldPos": 15,
+      "heldNeg": 15,
+      "trainOldPositive": 186,
+      "trainOldRoots": 174,
+      "pass": true
+    },
+    {
+      "fold": 1,
+      "trainContrastPos": 26,
+      "trainContrastNeg": 26,
+      "heldPos": 23,
+      "heldNeg": 23,
+      "trainOldPositive": 203,
+      "trainOldRoots": 193,
+      "pass": true
+    },
+    {
+      "fold": 2,
+      "trainContrastPos": 38,
+      "trainContrastNeg": 38,
+      "heldPos": 11,
+      "heldNeg": 11,
+      "trainOldPositive": 201,
+      "trainOldRoots": 185,
+      "pass": true
+    }
+  ],
+  "gate": true
+}

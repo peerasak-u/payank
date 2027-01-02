@@ -1,0 +1,69 @@
+{
+  "folds": [
+    {
+      "positive": 15,
+      "negative": 15,
+      "baseTP": 14,
+      "ruleTP": 15,
+      "gateTP": 14,
+      "baseFP": 11,
+      "ruleFP": 15,
+      "gateFP": 11,
+      "gateAddedTP": 0,
+      "ruleAddedTP": 1,
+      "gateAddedFP": 0,
+      "ruleAddedFP": 4,
+      "confidenceTP": 4,
+      "confidenceFP": 0
+    },
+    {
+      "positive": 23,
+      "negative": 23,
+      "baseTP": 18,
+      "ruleTP": 23,
+      "gateTP": 20,
+      "baseFP": 15,
+      "ruleFP": 23,
+      "gateFP": 15,
+      "gateAddedTP": 2,
+      "ruleAddedTP": 5,
+      "gateAddedFP": 0,
+      "ruleAddedFP": 8,
+      "confidenceTP": 5,
+      "confidenceFP": 0
+    },
+    {
+      "positive": 11,
+      "negative": 11,
+      "baseTP": 9,
+      "ruleTP": 11,
+      "gateTP": 11,
+      "baseFP": 7,
+      "ruleFP": 11,
+      "gateFP": 7,
+      "gateAddedTP": 2,
+      "ruleAddedTP": 2,
+      "gateAddedFP": 0,
+      "ruleAddedFP": 4,
+      "confidenceTP": 5,
+      "confidenceFP": 0
+    }
+  ],
+  "total": {
+    "positive": 49,
+    "negative": 49,
+    "baseTP": 41,
+    "ruleTP": 49,
+    "gateTP": 45,
+    "baseFP": 33,
+    "ruleFP": 49,
+    "gateFP": 33,
+    "gateAddedTP": 4,
+    "ruleAddedTP": 8,
+    "gateAddedFP": 0,
+    "ruleAddedFP": 16,
+    "confidenceTP": 14,
+    "confidenceFP": 0
+  },
+  "gate": false
+}
