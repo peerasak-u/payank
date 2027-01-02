@@ -1,0 +1,3 @@
+# T406 independent requalification
+
+All 320 unresolved original training rows received two valid independent SHORT/LONG references. One reviewer batch was discarded and independently replaced before aggregation due to a shared temporary-file collision. 27 rows exactly certify every originally trusted gap; 293 have mismatch or unresolved uncertainty. Recovered 505 joint trusted positions; requires 11,212 to meet original frozen 98% coverage gate. Final 306,292 / 323,468 (94.69%), FAIL. No original label/mask changed, no fitting or official benchmark. The separately predeclared verified-only experiment T407 may be considered on its own scope and controls, not as a reopened T403 gate.

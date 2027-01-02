@@ -1,0 +1,19 @@
+{
+  "unresolvedRows": 320,
+  "reasonCounts": {
+    "stale_pipe": 318,
+    "localized_uncertainty": 2
+  },
+  "batches": [
+    80,
+    80,
+    80,
+    80
+  ],
+  "sourceTrainOnly": true,
+  "uniqueRaw": 320,
+  "twoIndependentReviewersPerRow": true,
+  "expectedReviewDecisions": 640,
+  "numericFeasibility": true,
+  "status": "FROZEN raw-only before review, no labels exposed"
+}

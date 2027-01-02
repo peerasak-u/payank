@@ -1,0 +1,51 @@
+{
+  "attempted": 320,
+  "certified": 27,
+  "notCertified": 293,
+  "reasons": {
+    "mismatch_or_new_uncertainty": 293,
+    "dual_exact_original_trusted": 27
+  },
+  "batches": [
+    {
+      "batch": 0,
+      "rows": 80,
+      "reviewA": 80,
+      "reviewB": 80,
+      "qualified": 7,
+      "jointRecovered": 130
+    },
+    {
+      "batch": 1,
+      "rows": 80,
+      "reviewA": 80,
+      "reviewB": 80,
+      "qualified": 7,
+      "jointRecovered": 124
+    },
+    {
+      "batch": 2,
+      "rows": 80,
+      "reviewA": 80,
+      "reviewB": 80,
+      "qualified": 9,
+      "jointRecovered": 181
+    },
+    {
+      "batch": 3,
+      "rows": 80,
+      "reviewA": 80,
+      "reviewB": 80,
+      "qualified": 4,
+      "jointRecovered": 70
+    }
+  ],
+  "excludedOriginalJoint": 15755,
+  "recoveredJoint": 505,
+  "requiredRecoveredJoint": 11212,
+  "newJoint": 306292,
+  "originalHardS": 323468,
+  "coverage": 0.9469004661975837,
+  "coverageGate": false,
+  "status": "STOP: coverage gate failed; no fit"
+}
