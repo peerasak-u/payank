@@ -1,0 +1,11 @@
+{
+  "rows": 127,
+  "selectedGaps": 508,
+  "reviewerCounts": {
+    "rA": 95,
+    "rB": 95,
+    "rC": 96,
+    "rD": 95
+  },
+  "scope": "deterministic label-independent selected gaps"
+}

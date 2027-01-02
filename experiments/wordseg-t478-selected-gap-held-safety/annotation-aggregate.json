@@ -1,0 +1,36 @@
+{
+  "selected": 508,
+  "trusted": 492,
+  "cut": 203,
+  "join": 289,
+  "uncertain": 13,
+  "disagreed": 3,
+  "coverage": 0.968503937007874,
+  "byAuthor": {
+    "B": {
+      "trusted": 120,
+      "cut": 52,
+      "join": 68,
+      "selected": 128
+    },
+    "A": {
+      "trusted": 127,
+      "cut": 49,
+      "join": 78,
+      "selected": 128
+    },
+    "D": {
+      "trusted": 127,
+      "cut": 54,
+      "join": 73,
+      "selected": 128
+    },
+    "C": {
+      "trusted": 118,
+      "cut": 48,
+      "join": 70,
+      "selected": 124
+    }
+  },
+  "pass": true
+}

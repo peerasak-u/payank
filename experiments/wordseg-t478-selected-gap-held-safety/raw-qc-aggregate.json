@@ -1,0 +1,14 @@
+{
+  "submitted": 128,
+  "autoVetoed": 0,
+  "manualVetoed": 1,
+  "retained": 127,
+  "roots": 127,
+  "registers": {
+    "B-work": 32,
+    "A-house": 32,
+    "D-practical": 32,
+    "C-community": 31
+  },
+  "pass": true
+}

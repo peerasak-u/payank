@@ -1,0 +1,13 @@
+{
+  "submitted": 127,
+  "overlapVetoed": 0,
+  "retained": 127,
+  "roots": 127,
+  "registers": {
+    "B-work": 32,
+    "A-house": 32,
+    "D-practical": 32,
+    "C-community": 31
+  },
+  "pass": true
+}
