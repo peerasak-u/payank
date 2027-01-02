@@ -1,0 +1,11 @@
+{
+  "rows": 90,
+  "excludedPriorRoots": 480,
+  "remainingBeforeSelection": 1043,
+  "strata": {
+    "A-30-256": 23,
+    "B-257-264": 23,
+    "D-270plus": 22,
+    "C-265-269": 22
+  }
+}

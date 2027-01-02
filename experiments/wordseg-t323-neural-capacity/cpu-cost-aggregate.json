@@ -1,0 +1,33 @@
+{
+  "scope": "Research-only CPU NumPy forward on 100 own-training Thai runs, single-thread via OPENBLAS_NUM_THREADS and OMP_NUM_THREADS. Quantized tensors dequantized once to float32; excludes full tokenizer, per-model loading, JS/WASM overhead. Not production or int8 latency.",
+  "runs": 100,
+  "positions": 4151,
+  "medianMs100Runs": {
+    "16": 13.760072000877699,
+    "32": 17.244728998775827
+  },
+  "allMs100Runs": {
+    "16": [
+      13.566027999331709,
+      13.531201999285258,
+      13.325198997335974,
+      13.761934002104681,
+      13.302901999850292,
+      14.885018998029409,
+      13.760072000877699,
+      15.363473998149857,
+      14.154504999169149
+    ],
+    "32": [
+      16.926724998484133,
+      17.244728998775827,
+      17.733845001203008,
+      17.36164199974155,
+      17.898212998261442,
+      17.188381003506947,
+      16.850895997777116,
+      16.928367000218714,
+      18.652317998203216
+    ]
+  }
+}

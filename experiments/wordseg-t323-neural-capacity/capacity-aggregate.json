@@ -1,0 +1,77 @@
+{
+  "scope": "Measured rANS streams of existing outer-fold b18 checkpoint, actual component sum; not full-model/inference-runtime size proof. Neural runtime/loader overhead not implemented.",
+  "B18AndCNN32Components": {
+    "b18-f0-s6101-ep4": {
+      "rANSBytes": 43794,
+      "decodedHashWeightsBytes": 262144,
+      "configBytes": 64,
+      "abbrBytes": 3761,
+      "plainSparseRuntimeBytes": 14338,
+      "int8ExpertArraysAndScalesBytes": 20349,
+      "sumOfComponentsExcludingNeuralRuntimeAndLoader": 82306,
+      "rANSRoundtrip": true
+    },
+    "b18-f0-s7103-ep4": {
+      "rANSBytes": 43858,
+      "decodedHashWeightsBytes": 262144,
+      "configBytes": 64,
+      "abbrBytes": 3761,
+      "plainSparseRuntimeBytes": 14338,
+      "int8ExpertArraysAndScalesBytes": 20349,
+      "sumOfComponentsExcludingNeuralRuntimeAndLoader": 82370,
+      "rANSRoundtrip": true
+    },
+    "b18-f1-s6101-ep4": {
+      "rANSBytes": 44108,
+      "decodedHashWeightsBytes": 262144,
+      "configBytes": 64,
+      "abbrBytes": 3761,
+      "plainSparseRuntimeBytes": 14338,
+      "int8ExpertArraysAndScalesBytes": 20349,
+      "sumOfComponentsExcludingNeuralRuntimeAndLoader": 82620,
+      "rANSRoundtrip": true
+    },
+    "b18-f1-s7103-ep4": {
+      "rANSBytes": 44027,
+      "decodedHashWeightsBytes": 262144,
+      "configBytes": 64,
+      "abbrBytes": 3761,
+      "plainSparseRuntimeBytes": 14338,
+      "int8ExpertArraysAndScalesBytes": 20349,
+      "sumOfComponentsExcludingNeuralRuntimeAndLoader": 82539,
+      "rANSRoundtrip": true
+    },
+    "b18-f2-s6101-ep4": {
+      "rANSBytes": 43862,
+      "decodedHashWeightsBytes": 262144,
+      "configBytes": 64,
+      "abbrBytes": 3761,
+      "plainSparseRuntimeBytes": 14338,
+      "int8ExpertArraysAndScalesBytes": 20349,
+      "sumOfComponentsExcludingNeuralRuntimeAndLoader": 82374,
+      "rANSRoundtrip": true
+    },
+    "b18-f2-s7103-ep4": {
+      "rANSBytes": 43909,
+      "decodedHashWeightsBytes": 262144,
+      "configBytes": 64,
+      "abbrBytes": 3761,
+      "plainSparseRuntimeBytes": 14338,
+      "int8ExpertArraysAndScalesBytes": 20349,
+      "sumOfComponentsExcludingNeuralRuntimeAndLoader": 82421,
+      "rANSRoundtrip": true
+    }
+  },
+  "cnn32": {
+    "params": 20257,
+    "scales": 23,
+    "rawInt8PlusFloatScalesBytes": 20349,
+    "nominalMACPerThaiRunPosition": 16800
+  },
+  "cnn16": {
+    "params": 6033,
+    "scales": 23,
+    "rawInt8PlusFloatScalesBytes": 6125,
+    "nominalMACPerThaiRunPosition": 4304
+  }
+}

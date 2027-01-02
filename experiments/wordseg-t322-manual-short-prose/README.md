@@ -1,0 +1,5 @@
+# T322 — independent manual SHORT-only real prose
+
+90 distinct, length-stratified VISTEC TRAIN rows, post-overlap quarantine, exclude 480 previously reviewed roots. No source LONG or model labels visible to six blind SHORT-only reviewers; exact Unicode, standalone whitespace, legal cuts verified. 89/90 rows passed (one malformed unlocalized uncertainty quarantine), 12,916/14,033 legal positions retained, 1,117 uncertainty/disagreement/adjacent masks, 5,002 cuts (38.73%); L inert in hard-S matrix, no LONG annotation claim. Source CC BY-SA3.0 private experiment, no raw/derived package public.
+
+Fixed b20 hard ep4 matched exact S class and appended 12,916 new versus repeat positions, original grouped folds/seeds. Strict Word F1 new−repeat −.08371/−.01618 pp, CI [−.14754,+.04641]; new−base −.05502/−.000056 pp. Long raw OOV new−repeat −1.500/+ .814, new−base −3.432/+2.619. Gate fails; source quality and size increase alone not enough, source cut prevalence still differs from own base25.31%. No official training/tuning or promotion. T325 separately preregistered prior-weighted from-zero matched comparison.

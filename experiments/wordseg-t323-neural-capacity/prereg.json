@@ -1,0 +1,5 @@
+{
+ "experiment":"T323 32-channel compact neural capacity",
+ "scope":"v13 own grouped three-fold OOF only. Same extraction, exact complementary folds, architecture, optimizer, fixed checkpoints and seed base as T304; width 32 expansion 64 instead of width16 expansion32. CNN inference symmetric per-layer int8 quantization before held scoring; no official data or threshold tuning. Primary fixed convex blend 75% T274 b18 hard sparse raw margin (logit + .3) and 25% expert raw logit; zero signed-margin decision. CNN-only diagnostic same EGC-alignment and sparse fallback as T304, non-Thai unchanged. Gate strict Word F1 improves both seeds and paired source-cluster bootstrap lower >0; no >0.1pp long raw OOV recall loss in either. Compare CNN-only against existing T304 OOF logits with the exact same b18 sparse fallback (also retain prior result context); assert exact matched b18 base counts. No package promotion absent runtime parity; report int8 params, work estimate, measured research artifact bytes only.",
+ "width":32,"expansion":64,"vocab":96,"dilations":[1,2,4,8],"epochs":8,"seedBase":6101,"lr":0.004,"batchRuns":64
+}

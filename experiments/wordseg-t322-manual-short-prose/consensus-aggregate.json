@@ -1,0 +1,34 @@
+{
+  "rows": 90,
+  "valid": 90,
+  "quarantinedOverlap": 0,
+  "unlocalized": 1,
+  "lowCoverage": 0,
+  "accepted": 89,
+  "eligible": 14033,
+  "kept": 12916,
+  "acceptedEligible": 14033,
+  "masked": 1117,
+  "Spositive": 5002,
+  "Lpositive": 5002,
+  "byApp": {
+    "A-30-256": {
+      "rows": 23,
+      "positions": 2969
+    },
+    "D-270plus": {
+      "rows": 21,
+      "positions": 3308
+    },
+    "C-265-269": {
+      "rows": 22,
+      "positions": 3362
+    },
+    "B-257-264": {
+      "rows": 23,
+      "positions": 3277
+    }
+  },
+  "sourceRoots": 89,
+  "gate": true
+}
