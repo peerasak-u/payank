@@ -1,0 +1,15 @@
+# T345 — frozen full rounded equal-seed soup candidate
+
+Full transfer of prospective T341/T342 protocol after fixed rounded soup passed reused own-source grouped diagnostics. Original exact full T273 v13 trusted matrix 324,916 positions, original OOF soft targets, and T280 full long-geometry class-normalized weights unchanged byte-for-byte. Append exact T330 then T338 independently reviewed S-only partial data (15,264 + 19,375 = 34,639 gaps, 413 + 595 new documents). Verified all three T341 outer new-model append tails, hard target bytes, and class-prior weighting recipe exactly. Full original hard-S cut probability .253117729 vs new .324749560; appended cut weight .779424394 and join weight 1.106081872, mean .999999972. Total 359,555 training positions. Both seeds 6101/7103 independently complete fixed four-epoch b20 3-bit weighted QAT p06, scale .01432486979788792, no schedule or target change. Equal weight arithmetic soup rounded to nearest original codebook level with fixed same T342 tie criterion smaller abs then lower signed level; arithmetic mean bias, original scale, threshold -.3. No seed selection or tuning. No official/independently held data accessed.
+
+## Exact candidate
+
+Actual packed six-file package 69,955 bytes, weights.rans 60,564 bytes, decoded int8 table 1,048,576 bytes. Same original T342 rounded compressed native runtime. All dense values reconstructed from both parent arrays and fixed prospective quantization; independent rANS decode exact. Candidate frozen with private immutable manifest before independent review/evaluation. No benchmark score assigned or claimed; no publication/deployment. Mixed-license derived weights stay private.
+
+Exact native/packed/plain tokenizer parity with unchanged grammar/abbr/non-Thai on all 11,706 unique training raw texts (10,698 v13 +1,008 newly accepted source docs; not 11,111), 367,751 legal Thai boundary integer-sum/Float32 checks and 564,522 total per-run logits, all exact, no roundtrip error. Only raw surfaces used for parity, not gold metric. Manifest and all frozen file digests verified privately.
+
+## Warm speed diagnostic
+
+Identical deterministic 100 original v13 raw text sample (4,698 UTF16 units), pinned one Xeon CPU core, exact historical T131 weight/config/abbr identities verified, 4 warmups +15 measured alternating pairs. Median T131 22.191ms vs T345 25.889ms (paired median ratio 1.146×); p95 36.944ms vs 50.551ms. Shared cloud CPU variability; model load excluded, roundtrip assertion included, not official or device speed. Candidate 69.955KB stored is below 100KB but not faster than T131 in this sample.
+
+Reproduction `python prepare.py`, `bash train.sh`, `python pack.py`, `node ../checkpoint-tools/verify-model-package.mjs create package t345-model-manifest-private.json` (private freeze), `node parity.mjs`, `taskset -c 2 node speed.mjs`. Exact full input artifacts, source-linked matrices/texts, seed weights, package and manifests remain private; only code and aggregate results separable. No public weights or source hashes. Independent T343 annotation/evaluation is separate controlled work.

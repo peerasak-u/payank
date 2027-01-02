@@ -1,0 +1,10 @@
+{
+  "eligible": 32330,
+  "selected": 95,
+  "bands": {
+    "14-40": 55,
+    "41-79": 30,
+    "80-180": 10
+  },
+  "officialRetiredAccess": false
+}

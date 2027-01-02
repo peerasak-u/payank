@@ -1,0 +1,43 @@
+{
+  "scope": "Full original base artifacts exact, append from vetted T330/T338 unchanged, no benchmark/independent held access",
+  "positions": 359555,
+  "basePositions": 324916,
+  "T330Positions": 15264,
+  "T338Positions": 19375,
+  "newPositions": 34639,
+  "baseCut": 0.25311772888992845,
+  "appendCut": 0.3247495597447963,
+  "cutWeight": 0.7794243942588881,
+  "joinWeight": 1.1060818721240602,
+  "appendMeanWeight": 0.9999999724940025,
+  "baseSoftUnchanged": true,
+  "baseLongWeightsUnchanged": true,
+  "sameT341AppendOrderHardAndPolicy": true,
+  "foldChecks": [
+    {
+      "fold": 0,
+      "basePositions": 216135,
+      "appendPositions": 34639,
+      "exactT341AppendRowOrderAndTargets": true,
+      "exactT341AppendClassWeightRecipe": true
+    },
+    {
+      "fold": 1,
+      "basePositions": 215683,
+      "appendPositions": 34639,
+      "exactT341AppendRowOrderAndTargets": true,
+      "exactT341AppendClassWeightRecipe": true
+    },
+    {
+      "fold": 2,
+      "basePositions": 218014,
+      "appendPositions": 34639,
+      "exactT341AppendRowOrderAndTargets": true,
+      "exactT341AppendClassWeightRecipe": true
+    }
+  ],
+  "rawParityRows": 11706,
+  "baseRows": 10698,
+  "T330Rows": 413,
+  "T338Rows": 595
+}

@@ -1,0 +1,40 @@
+{
+  "rawReserve": 280,
+  "manualVeto": 108,
+  "sourceCapVeto": 1,
+  "candidateRows": 171,
+  "sourceCounts": {
+    "wiki": 51,
+    "wisesight": 60,
+    "cv": 60
+  },
+  "exactReadback": {
+    "wiki": 51,
+    "wisesight": 60,
+    "cv": 60
+  },
+  "batches": [
+    {
+      "wisesight": 20,
+      "wiki": 17,
+      "cv": 20,
+      "rows": 57
+    },
+    {
+      "wiki": 17,
+      "wisesight": 20,
+      "cv": 20,
+      "rows": 57
+    },
+    {
+      "wisesight": 20,
+      "wiki": 17,
+      "cv": 20,
+      "rows": 57
+    }
+  ],
+  "sourceDocOverlapT329T333": 0,
+  "neverTrain": true,
+  "officialRetiredAccess": false,
+  "status": "raw-only frozen, root sealed official and retired raw overlap veto pending; no replacements"
+}

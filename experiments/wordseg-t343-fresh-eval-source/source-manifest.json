@@ -1,0 +1,52 @@
+{
+  "wiki": {
+    "revision": "3e1f92c331f318af862b87e2319ed5dc26d80f5d",
+    "sourceURL": "https://huggingface.co/datasets/wikimedia/wikipedia/blob/3e1f92c331f318af862b87e2319ed5dc26d80f5d/20231101.th/train-00002-of-00003.parquet",
+    "snapshot": "20231101.th",
+    "sha256": "ab3e7511b888f3829331546fdec2f399d47f1538ce72462bc945328857a3e685",
+    "originalArticlesInShard": 53239,
+    "license": "CC BY-SA 3.0/GFDL as primary dataset card (see source terms for exceptions)",
+    "terms": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+  },
+  "wisesight": {
+    "commit": "79d280456097021e5e18fb308f4107190ce7d666",
+    "sourceURL": "https://github.com/PyThaiNLP/wisesight-sentiment/tree/79d280456097021e5e18fb308f4107190ce7d666",
+    "licenseURL": "https://github.com/PyThaiNLP/wisesight-sentiment/blob/79d280456097021e5e18fb308f4107190ce7d666/LICENSE",
+    "license": "CC0 1.0; source docs remove or mask PII and exclude private/protected messages; further conservative rejection; raw private",
+    "doi": "10.5281/zenodo.3457446",
+    "files": [
+      {
+        "path": "pos.txt",
+        "blobSHA1": "a1ed029e2da56b2de1204e6457ea2932ed29b48e",
+        "sha256": "a118567bfbf9e1aae0fcd621235a4b27319945746907c790cc6957aacab6a0a1",
+        "rows": 4778
+      },
+      {
+        "path": "neg.txt",
+        "blobSHA1": "9c006df59734e6e8d1a11d98e2dc73f6830b3b3c",
+        "sha256": "a58220b2221cc51e2072e676329b6a2249046ccc2e5692e53636430eaee82690",
+        "rows": 6824
+      },
+      {
+        "path": "neu.txt",
+        "blobSHA1": "fb61271c3728e8b9457dbbe9a91aaecc5b6e084c",
+        "sha256": "afe5cb9b3d09cff1ae482826e1aeebba402c602f451dc7d5198a725c1bcd44e3",
+        "rows": 14573
+      }
+    ],
+    "qEntirelyExcluded": true,
+    "wordSegTestOrLabelsAccess": false
+  },
+  "cv": {
+    "revision": "5f98c352ddb6211ded5d814df4f0aeffcd8ffbbf",
+    "sourceURL": "https://github.com/PyThaiNLP/th-cv-sentences/blob/5f98c352ddb6211ded5d814df4f0aeffcd8ffbbf/approved.txt",
+    "sourceBlobSHA1": "575b1f5beadbb1afcc5440fa4677614e5506b38d",
+    "sha256": "d332e23938ef9f8abce6b03debeff253f06fe573b17dba1e14ecd289b396a669",
+    "rows": 56329,
+    "license": "Upstream Mozilla Common Voice sentence collector CC0; repository MIT (2021), source attribution retained but contributor-specific IDs unavailable; no rejected/faker/stocks/audio data",
+    "repoLicense": "https://github.com/PyThaiNLP/th-cv-sentences/blob/5f98c352ddb6211ded5d814df4f0aeffcd8ffbbf/LICENSE",
+    "sourcePolicy": "https://common-voice.github.io/community-playbook/sub_pages/text.html",
+    "platformLicense": "https://github.com/common-voice/common-voice#licensing-and-content-source",
+    "sourceProvenanceCaveat": "Approved export contains no source/author per-line metadata; source register read-speech elicitation text, not spontaneous speech or guaranteed unique origin. Reject sensitive, malformed and suspected duplicate templates."
+  }
+}

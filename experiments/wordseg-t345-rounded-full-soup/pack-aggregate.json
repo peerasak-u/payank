@@ -1,0 +1,20 @@
+{
+  "scope": "Fixed equal-seed nearest 3bit soup from two complete full fits; same T342 tie rule, no tuning.",
+  "bytes": 69955,
+  "weightBytes": 60564,
+  "decodedBytes": 1048576,
+  "counts": [
+    2,
+    51,
+    1084,
+    35150,
+    977199,
+    27070,
+    7806,
+    214
+  ],
+  "rawWeightIntegerRoundtrip": true,
+  "nonzeroMeanQuantErrorBins": 65923,
+  "meanAbsCodeQuantError": 0.6227664947509766,
+  "cap": true
+}
