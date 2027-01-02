@@ -1,0 +1,2 @@
+# T466 no safely broader union
+Frozen metadata-only check returned exactly the current 1,821 rows, 1,610 roots and 55,243 trusted positions after subtracting 7,835 held diagnostic/certificate roots. No new rows or positions by fold. The potential union is identical to the original intersection, so no reason to train again or widen eligibility. No text, labels, features, official benchmark, or model scores accessed. Preserve reserved cohorts.

@@ -1,0 +1,72 @@
+{
+  "scope": "metadata-only prospective union, no text/features/gold or model access",
+  "base": {
+    "rows": 1821,
+    "roots": 1610,
+    "positions": 55243,
+    "byFold": {
+      "0": {
+        "rows": 631,
+        "roots": 554,
+        "positions": 18225
+      },
+      "1": {
+        "rows": 588,
+        "roots": 522,
+        "positions": 18382
+      },
+      "2": {
+        "rows": 602,
+        "roots": 534,
+        "positions": 18636
+      }
+    }
+  },
+  "candidate": {
+    "rows": 1821,
+    "roots": 1610,
+    "positions": 55243,
+    "byFold": {
+      "0": {
+        "rows": 631,
+        "roots": 554,
+        "positions": 18225
+      },
+      "1": {
+        "rows": 588,
+        "roots": 522,
+        "positions": 18382
+      },
+      "2": {
+        "rows": 602,
+        "roots": 534,
+        "positions": 18636
+      }
+    }
+  },
+  "additional": {
+    "rows": 0,
+    "roots": 0,
+    "positions": 0,
+    "byFold": {
+      "0": {
+        "rows": 0,
+        "roots": 0,
+        "positions": 0
+      },
+      "1": {
+        "rows": 0,
+        "roots": 0,
+        "positions": 0
+      },
+      "2": {
+        "rows": 0,
+        "roots": 0,
+        "positions": 0
+      }
+    }
+  },
+  "excludedRoots": 7835,
+  "worthFurtherAudit": false,
+  "notAuthorizedForTraining": true
+}
