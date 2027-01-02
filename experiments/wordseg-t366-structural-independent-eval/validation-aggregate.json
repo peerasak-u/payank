@@ -1,0 +1,17 @@
+{
+  "submitted": 108,
+  "valid": 108,
+  "quarantinedOverlap": 0,
+  "unlocalized": 0,
+  "strict": 72,
+  "byCategory": {
+    "grammar": {
+      "rows": 54,
+      "strict": 41
+    },
+    "name": {
+      "rows": 54,
+      "strict": 31
+    }
+  }
+}
