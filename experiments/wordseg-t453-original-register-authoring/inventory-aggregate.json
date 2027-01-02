@@ -1,0 +1,45 @@
+{
+  "submitted": 288,
+  "roots": 96,
+  "byAuthor": {
+    "A": {
+      "rows": 72,
+      "roots": 24,
+      "registers": {
+        "A-household": 24,
+        "A-shopping": 24,
+        "A-leisure": 24
+      }
+    },
+    "B": {
+      "rows": 72,
+      "roots": 24,
+      "registers": {
+        "B-workplace": 24,
+        "B-retail": 24,
+        "B-announcement": 24
+      }
+    },
+    "C": {
+      "rows": 72,
+      "roots": 24,
+      "registers": {
+        "C-education": 24,
+        "C-culture": 24,
+        "C-hobby": 24
+      }
+    },
+    "D": {
+      "rows": 72,
+      "roots": 24,
+      "registers": {
+        "D-news": 24,
+        "D-notices": 24,
+        "D-narrative": 24
+      }
+    }
+  },
+  "autoVetoed": 0,
+  "eligible": 288,
+  "duplicateCount": 0
+}

@@ -1,0 +1,21 @@
+{
+  "submitted": 286,
+  "overlapVetoed": 0,
+  "retained": 286,
+  "roots": 96,
+  "registers": {
+    "D-narrative": 24,
+    "C-education": 24,
+    "C-hobby": 24,
+    "A-household": 24,
+    "B-workplace": 24,
+    "A-shopping": 24,
+    "A-leisure": 24,
+    "D-notices": 24,
+    "B-retail": 23,
+    "B-announcement": 23,
+    "C-culture": 24,
+    "D-news": 24
+  },
+  "pass": true
+}
