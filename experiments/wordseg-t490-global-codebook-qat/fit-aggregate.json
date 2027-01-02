@@ -1,0 +1,55 @@
+{
+  "scope": "exact historical FIT only; no independent or official score",
+  "results": {
+    "D-s6101-ep16": {
+      "strictWordF1": 98.22928490351873,
+      "shortRecall": 99.36795353604373,
+      "extra": 194,
+      "miss": 30,
+      "weightedBCE": 0.006165457643814315,
+      "tokenParity": 1821,
+      "allLegalScoreParity": 56031,
+      "knownGaps": 55243,
+      "bytes": 96450,
+      "medianMs": 16.787156999998842
+    },
+    "A-s6101-ep16": {
+      "strictWordF1": 98.30944366703226,
+      "shortRecall": 99.47044755722582,
+      "extra": 196,
+      "miss": 21,
+      "weightedBCE": 0.005856779746948613,
+      "tokenParity": 1821,
+      "allLegalScoreParity": 56031,
+      "knownGaps": 55243,
+      "bytes": 93019,
+      "medianMs": 16.98101499999939
+    },
+    "D-s7103-ep16": {
+      "strictWordF1": 98.23326901978588,
+      "shortRecall": 99.45336522036214,
+      "extra": 196,
+      "miss": 29,
+      "weightedBCE": 0.006098144322562888,
+      "tokenParity": 1821,
+      "allLegalScoreParity": 56031,
+      "knownGaps": 55243,
+      "bytes": 96341,
+      "medianMs": 17.010385999999926
+    },
+    "A-s7103-ep16": {
+      "strictWordF1": 98.2862331176938,
+      "shortRecall": 99.53877690468056,
+      "extra": 193,
+      "miss": 26,
+      "weightedBCE": 0.0058505492456159105,
+      "tokenParity": 1821,
+      "allLegalScoreParity": 56031,
+      "knownGaps": 55243,
+      "bytes": 93006,
+      "medianMs": 17.010487999999896
+    }
+  },
+  "totalParity": 7284,
+  "totalGaps": 224124
+}

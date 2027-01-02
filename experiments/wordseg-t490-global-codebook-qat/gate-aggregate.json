@@ -1,0 +1,28 @@
+{
+  "scope": "historical FIT-only mechanism guard; no independent eval",
+  "gate": {
+    "6101": {
+      "distortionRatio": 0.9370767086587525,
+      "distortionPass": false,
+      "word": true,
+      "short": true,
+      "extras": false,
+      "misses": true,
+      "bce": true,
+      "size": true,
+      "speed": true
+    },
+    "7103": {
+      "distortionRatio": 1.0278402349068916,
+      "distortionPass": false,
+      "word": true,
+      "short": true,
+      "extras": true,
+      "misses": true,
+      "bce": true,
+      "size": true,
+      "speed": true
+    }
+  },
+  "pass": false
+}

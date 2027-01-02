@@ -1,0 +1,19 @@
+{
+  "scope": "official sitemap URL-only metadata; no posts or media",
+  "sitemapPages": 4,
+  "postURLCount": 2545,
+  "yearCounts": {
+    "2004": 452,
+    "2005": 634,
+    "2006": 683,
+    "2007": 458,
+    "2008": 179,
+    "2009": 73,
+    "2010": 49,
+    "2011": 17
+  },
+  "pre2012": 2545,
+  "dateCountGate": true,
+  "zeroRowFeedCount": 2545,
+  "zeroRowLicenseMention": false
+}
