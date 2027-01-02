@@ -1,0 +1,26 @@
+[
+  {
+    "fold": 0,
+    "basePositions": 216135,
+    "newPositions": 34639,
+    "baseSoftUnchanged": true,
+    "baseLongWeightsUnchanged": true,
+    "appendMeanWeight": 1.0
+  },
+  {
+    "fold": 1,
+    "basePositions": 215683,
+    "newPositions": 34639,
+    "baseSoftUnchanged": true,
+    "baseLongWeightsUnchanged": true,
+    "appendMeanWeight": 1.0
+  },
+  {
+    "fold": 2,
+    "basePositions": 218014,
+    "newPositions": 34639,
+    "baseSoftUnchanged": true,
+    "baseLongWeightsUnchanged": true,
+    "appendMeanWeight": 1.0
+  }
+]

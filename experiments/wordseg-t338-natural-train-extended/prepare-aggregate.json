@@ -1,0 +1,44 @@
+{
+  "folds": [
+    {
+      "fold": 0,
+      "basePositions": 216135,
+      "T330Positions": 15264,
+      "T338Positions": 19375,
+      "newPositions": 34639,
+      "sameSCounts": true,
+      "baseCut": 0.25215721655446827,
+      "appendCut": 0.3247495597447963,
+      "differencePP": 7.259234319032803,
+      "cutWeight": 0.7764666925264669,
+      "joinWeight": 1.1075043255993915
+    },
+    {
+      "fold": 1,
+      "basePositions": 215683,
+      "T330Positions": 15264,
+      "T338Positions": 19375,
+      "newPositions": 34639,
+      "sameSCounts": true,
+      "baseCut": 0.25467932104060126,
+      "appendCut": 0.3247495597447963,
+      "differencePP": 7.007023870419504,
+      "cutWeight": 0.7842329986243566,
+      "joinWeight": 1.103769260302463
+    },
+    {
+      "fold": 2,
+      "basePositions": 218014,
+      "T330Positions": 15264,
+      "T338Positions": 19375,
+      "newPositions": 34639,
+      "sameSCounts": true,
+      "baseCut": 0.25252506719751944,
+      "appendCut": 0.3247495597447963,
+      "differencePP": 7.222449254727686,
+      "cutWeight": 0.7775994135171905,
+      "joinWeight": 1.1069595638026986
+    }
+  ],
+  "weightedPrimary": true
+}
