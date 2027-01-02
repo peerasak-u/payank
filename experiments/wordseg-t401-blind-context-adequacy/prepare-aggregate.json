@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "acceptedPairs": 37,
+  "authors": {
+    "a": 17,
+    "b": 20
+  },
+  "alignedPairs": 37,
+  "reviewPacks": [
+    37,
+    37,
+    37,
+    37
+  ],
+  "roles": [
+    [
+      9,
+      10,
+      9,
+      9
+    ],
+    [
+      9,
+      9,
+      9,
+      10
+    ],
+    [
+      9,
+      9,
+      10,
+      9
+    ],
+    [
+      10,
+      9,
+      9,
+      9
+    ]
+  ],
+  "supportedRoles": [
+    [
+      9,
+      10,
+      9,
+      9
+    ],
+    [
+      9,
+      9,
+      9,
+      10
+    ],
+    [
+      9,
+      9,
+      10,
+      9
+    ],
+    [
+      10,
+      9,
+      9,
+      9
+    ]
+  ],
+  "roleOrder": [
+    "A_member0",
+    "A_member1",
+    "B_member0",
+    "B_member1"
+  ],
+  "fixedStage": "T342 rounded-new fold0 pretoken-only"
+}

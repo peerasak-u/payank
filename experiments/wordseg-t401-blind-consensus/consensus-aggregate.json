@@ -1,0 +1,14 @@
+{
+  "raw": 80,
+  "quarantined": 0,
+  "valid": 80,
+  "semanticMismatch": 3,
+  "eligibleRows": 77,
+  "completePairs": 37,
+  "byAuthor": {
+    "a": 17,
+    "b": 20
+  },
+  "coarsestGroups": 37,
+  "gate": true
+}

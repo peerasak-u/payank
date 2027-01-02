@@ -1,0 +1,8 @@
+{
+  "fixtureChecks": 6,
+  "actualImportedFeatureVectorParity": true,
+  "identityMaskParity": true,
+  "clauseCapAndBoundary": true,
+  "unsupportedAbstains": true,
+  "scope": "invented assertions only, no corpus or model use"
+}

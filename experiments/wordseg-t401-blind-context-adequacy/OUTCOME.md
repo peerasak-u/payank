@@ -1,0 +1,3 @@
+# Data-only T401 result
+
+37 accepted synthetic paired families, all aligned; exact current retained-slice and actual binary feature-vector opposite-label collisions zero. Both-member correctness A current slices 62.16%, B capped clause 70.27%; B−A +8.11 pp, paired 95% CI −13.51 to +27.03. A/B row coverage 86.49%/90.54%, conditional accuracy 93.75%/94.03%. Neither arm passes predeclared ≥75% both-member and lower CI ≥60%; B does not satisfy meaningful gain criterion. Stop context direction as inadequate/inconclusive, no expansion or fit; human ordered slices upper-bound proxy, no model accuracy claim and no proof of learnability from absence of exact collisions. Single vote design, no interrater estimate. No official or other eval used.

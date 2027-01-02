@@ -1,0 +1,29 @@
+{
+  "A": {
+    "alignedPairs": 37,
+    "withinOppositeLabelCollisions": 0,
+    "withinOppositeLabelCollisionRate": 0.0,
+    "crossPairOpposingGroups": 0,
+    "allOpposingGroups": 0,
+    "rowsInOpposingGroups": 0,
+    "deterministicMinimumMemberErrors": 0
+  },
+  "vector": {
+    "alignedPairs": 37,
+    "withinOppositeLabelCollisions": 0,
+    "withinOppositeLabelCollisionRate": 0.0,
+    "crossPairOpposingGroups": 0,
+    "allOpposingGroups": 0,
+    "rowsInOpposingGroups": 0,
+    "deterministicMinimumMemberErrors": 0
+  },
+  "B": {
+    "alignedPairs": 37,
+    "withinOppositeLabelCollisions": 0,
+    "withinOppositeLabelCollisionRate": 0.0,
+    "crossPairOpposingGroups": 0,
+    "allOpposingGroups": 0,
+    "rowsInOpposingGroups": 0,
+    "deterministicMinimumMemberErrors": 0
+  }
+}
