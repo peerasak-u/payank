@@ -1,0 +1,28 @@
+{
+  "arms": {
+    "A-s6101-ep4": {
+      "bytes": 102669,
+      "weightBytes": 93283,
+      "actualCodecRoundtrip": true,
+      "within100k": false
+    },
+    "A-s7103-ep4": {
+      "bytes": 102684,
+      "weightBytes": 93298,
+      "actualCodecRoundtrip": true,
+      "within100k": false
+    },
+    "H-s6101-ep4": {
+      "bytes": 102177,
+      "weightBytes": 92791,
+      "actualCodecRoundtrip": true,
+      "within100k": false
+    },
+    "H-s7103-ep4": {
+      "bytes": 102075,
+      "weightBytes": 92689,
+      "actualCodecRoundtrip": true,
+      "within100k": false
+    }
+  }
+}

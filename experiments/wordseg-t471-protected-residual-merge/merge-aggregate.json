@@ -1,0 +1,28 @@
+{
+  "6101": {
+    "proposed": 47222,
+    "accepted": 30375,
+    "rejected": {
+      "noNew": 13175,
+      "protectOld": 467,
+      "noNewLossBenefit": 3205
+    },
+    "exactOldDecisions": true,
+    "oldLegal": 56031,
+    "newLossBefore": 1504.5164186969694,
+    "newLossAfter": 327.25046098746753
+  },
+  "7103": {
+    "proposed": 47237,
+    "accepted": 30304,
+    "rejected": {
+      "noNew": 13181,
+      "protectOld": 494,
+      "noNewLossBenefit": 3258
+    },
+    "exactOldDecisions": true,
+    "oldLegal": 56031,
+    "newLossBefore": 1504.5164186969694,
+    "newLossAfter": 320.2552851829911
+  }
+}

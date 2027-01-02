@@ -1,0 +1,107 @@
+{
+  "scope": "all fit-only behavior, no independent eval or official",
+  "results": {
+    "F0": {
+      "old": {
+        "wordF1": 96.61419997735251,
+        "boundaryF1": 98.58822634042392,
+        "trustedGapF1": 99.08165088440236,
+        "baselineNativeDecisionAgreement": 100,
+        "extra": 299,
+        "miss": 72,
+        "nKnown": 55243
+      },
+      "new": {
+        "wordF1": 89.51849267271459,
+        "boundaryF1": 96.39024390243902,
+        "trustedGapF1": 96.11202922501522,
+        "baselineNativeDecisionAgreement": 100,
+        "extra": 9,
+        "miss": 250,
+        "nKnown": 15481
+      }
+    },
+    "H-s6101-ep4": {
+      "old": {
+        "wordF1": 80.95187355709466,
+        "boundaryF1": 92.95300812426184,
+        "trustedGapF1": 91.53324108848916,
+        "baselineNativeDecisionAgreement": 95.56142859728834,
+        "extra": 1929,
+        "miss": 40,
+        "nKnown": 55243
+      },
+      "new": {
+        "wordF1": 100,
+        "boundaryF1": 100,
+        "trustedGapF1": 100,
+        "baselineNativeDecisionAgreement": 97.11258962599315,
+        "extra": 0,
+        "miss": 0,
+        "nKnown": 15481
+      }
+    },
+    "H-s7103-ep4": {
+      "old": {
+        "wordF1": 80.3384909535106,
+        "boundaryF1": 92.68971422455314,
+        "trustedGapF1": 91.21045030852042,
+        "baselineNativeDecisionAgreement": 95.36049816266315,
+        "extra": 2013,
+        "miss": 36,
+        "nKnown": 55243
+      },
+      "new": {
+        "wordF1": 100,
+        "boundaryF1": 100,
+        "trustedGapF1": 100,
+        "baselineNativeDecisionAgreement": 97.11258962599315,
+        "extra": 0,
+        "miss": 0,
+        "nKnown": 15481
+      }
+    },
+    "A-s6101-ep4": {
+      "old": {
+        "wordF1": 95.32082027266891,
+        "boundaryF1": 98.14582143537027,
+        "trustedGapF1": 98.52773013150372,
+        "baselineNativeDecisionAgreement": 99.54564379197365,
+        "extra": 350,
+        "miss": 137,
+        "nKnown": 55243
+      },
+      "new": {
+        "wordF1": 99.79732468585327,
+        "boundaryF1": 99.93253272163001,
+        "trustedGapF1": 99.90752416981925,
+        "baselineNativeDecisionAgreement": 97.18364446741167,
+        "extra": 0,
+        "miss": 5,
+        "nKnown": 15481
+      }
+    },
+    "A-s7103-ep4": {
+      "old": {
+        "wordF1": 95.4397885994715,
+        "boundaryF1": 98.18846095296088,
+        "trustedGapF1": 98.51674470138317,
+        "baselineNativeDecisionAgreement": 99.47866698043191,
+        "extra": 350,
+        "miss": 126,
+        "nKnown": 55243
+      },
+      "new": {
+        "wordF1": 99.71625456019457,
+        "boundaryF1": 99.905545810282,
+        "trustedGapF1": 99.89912575655683,
+        "baselineNativeDecisionAgreement": 97.19010399844971,
+        "extra": 1,
+        "miss": 6,
+        "nKnown": 15481
+      }
+    }
+  },
+  "parity": 10445,
+  "native": 353620
+}

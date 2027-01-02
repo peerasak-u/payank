@@ -1,0 +1,16 @@
+{
+  "arms": {
+    "M-s6101-ep4": {
+      "bytes": 98865,
+      "weightBytes": 89479,
+      "actualCodecRoundtrip": true,
+      "within100k": true
+    },
+    "M-s7103-ep4": {
+      "bytes": 98808,
+      "weightBytes": 89422,
+      "actualCodecRoundtrip": true,
+      "within100k": true
+    }
+  }
+}

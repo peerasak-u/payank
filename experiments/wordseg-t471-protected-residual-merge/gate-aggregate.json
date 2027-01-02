@@ -1,0 +1,26 @@
+{
+  "bySeed": {
+    "6101": {
+      "newTrustedDelta": 3.237028176286671,
+      "newWordDelta": 8.70185782314195,
+      "oldWordDelta": 0.0,
+      "oldAgreement": 100,
+      "oldSafety": true,
+      "sizePass": true,
+      "speedRatio": 1.0983184698636828,
+      "pass": true
+    },
+    "7103": {
+      "newTrustedDelta": 3.2457534351165975,
+      "newWordDelta": 8.743321558681387,
+      "oldWordDelta": 0.0,
+      "oldAgreement": 100,
+      "oldSafety": true,
+      "sizePass": true,
+      "speedRatio": 1.0617928228221238,
+      "pass": true
+    }
+  },
+  "pass": true,
+  "fitOnly": true
+}

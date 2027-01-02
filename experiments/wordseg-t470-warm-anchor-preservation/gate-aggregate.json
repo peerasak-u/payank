@@ -1,0 +1,28 @@
+{
+  "bySeed": {
+    "6101": {
+      "newTrustedDelta": 3.795494944804034,
+      "newWordDelta": 10.278832013138683,
+      "oldWordDelta": -1.293379704683602,
+      "oldAgreement": 99.54564379197365,
+      "oldAgreementDeltaVsH": 3.984215194685305,
+      "oldSafety": false,
+      "sizePass": false,
+      "speedRatio": 1.3043328438481023,
+      "pass": false
+    },
+    "7103": {
+      "newTrustedDelta": 3.787096531541607,
+      "newWordDelta": 10.197761887479984,
+      "oldWordDelta": -1.1744113778810146,
+      "oldAgreement": 99.47866698043191,
+      "oldAgreementDeltaVsH": 4.118168817768762,
+      "oldSafety": false,
+      "sizePass": false,
+      "speedRatio": 1.3573689169885716,
+      "pass": false
+    }
+  },
+  "pass": false,
+  "fitOnly": true
+}

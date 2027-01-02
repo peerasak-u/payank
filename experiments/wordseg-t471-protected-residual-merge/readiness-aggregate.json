@@ -1,0 +1,7 @@
+{
+  "oldTexts": 1821,
+  "allLegalGaps": 56031,
+  "slots": 31,
+  "exactNativeLogits": true,
+  "labelFreeProtection": true
+}
