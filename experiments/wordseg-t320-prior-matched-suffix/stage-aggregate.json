@@ -1,0 +1,176 @@
+[
+  {
+    "seed": 6101,
+    "fold": 0,
+    "basePositions": 216135,
+    "baseCuts": 54500,
+    "baseCutFraction": 0.25215721655446827,
+    "cutWeight": 0.50431442261,
+    "joinWeight": 1.4956855774,
+    "meanSuffixWeight": 1.0,
+    "baselineFilesComparedExact": 8,
+    "matchedSuffixOrderHash": "5221901562858422629",
+    "exactUpdates": 869540,
+    "arms": [
+      {
+        "arm": "repeat",
+        "loss": 0.0771664,
+        "onlineAccuracy": 0.9758,
+        "codeChanges": 292,
+        "changedCodesVsBase": 252
+      },
+      {
+        "arm": "new",
+        "loss": 0.018307,
+        "onlineAccuracy": 1.0,
+        "codeChanges": 156,
+        "changedCodesVsBase": 150
+      }
+    ]
+  },
+  {
+    "seed": 6101,
+    "fold": 1,
+    "basePositions": 215683,
+    "baseCuts": 54930,
+    "baseCutFraction": 0.25467932104060126,
+    "cutWeight": 0.50935864449,
+    "joinWeight": 1.4906413555,
+    "meanSuffixWeight": 1.0,
+    "baselineFilesComparedExact": 8,
+    "matchedSuffixOrderHash": "8128181146063805837",
+    "exactUpdates": 867732,
+    "arms": [
+      {
+        "arm": "repeat",
+        "loss": 0.0736923,
+        "onlineAccuracy": 0.9782,
+        "codeChanges": 279,
+        "changedCodesVsBase": 253
+      },
+      {
+        "arm": "new",
+        "loss": 0.018868,
+        "onlineAccuracy": 1.0,
+        "codeChanges": 157,
+        "changedCodesVsBase": 149
+      }
+    ]
+  },
+  {
+    "seed": 6101,
+    "fold": 2,
+    "basePositions": 218014,
+    "baseCuts": 55054,
+    "baseCutFraction": 0.25252506719751944,
+    "cutWeight": 0.50505012274,
+    "joinWeight": 1.4949498177,
+    "meanSuffixWeight": 1.0,
+    "baselineFilesComparedExact": 8,
+    "matchedSuffixOrderHash": "3140052830866575305",
+    "exactUpdates": 877056,
+    "arms": [
+      {
+        "arm": "repeat",
+        "loss": 0.0765906,
+        "onlineAccuracy": 0.978,
+        "codeChanges": 327,
+        "changedCodesVsBase": 285
+      },
+      {
+        "arm": "new",
+        "loss": 0.0233027,
+        "onlineAccuracy": 1.0,
+        "codeChanges": 179,
+        "changedCodesVsBase": 173
+      }
+    ]
+  },
+  {
+    "seed": 7103,
+    "fold": 0,
+    "basePositions": 216135,
+    "baseCuts": 54500,
+    "baseCutFraction": 0.25215721655446827,
+    "cutWeight": 0.50431442261,
+    "joinWeight": 1.4956855774,
+    "meanSuffixWeight": 1.0,
+    "baselineFilesComparedExact": 8,
+    "matchedSuffixOrderHash": "11014275919721433673",
+    "exactUpdates": 869540,
+    "arms": [
+      {
+        "arm": "repeat",
+        "loss": 0.0737323,
+        "onlineAccuracy": 0.9772,
+        "codeChanges": 300,
+        "changedCodesVsBase": 262
+      },
+      {
+        "arm": "new",
+        "loss": 0.0208292,
+        "onlineAccuracy": 1.0,
+        "codeChanges": 173,
+        "changedCodesVsBase": 171
+      }
+    ]
+  },
+  {
+    "seed": 7103,
+    "fold": 1,
+    "basePositions": 215683,
+    "baseCuts": 54930,
+    "baseCutFraction": 0.25467932104060126,
+    "cutWeight": 0.50935864449,
+    "joinWeight": 1.4906413555,
+    "meanSuffixWeight": 1.0,
+    "baselineFilesComparedExact": 8,
+    "matchedSuffixOrderHash": "958042355868154885",
+    "exactUpdates": 867732,
+    "arms": [
+      {
+        "arm": "repeat",
+        "loss": 0.0712684,
+        "onlineAccuracy": 0.979,
+        "codeChanges": 304,
+        "changedCodesVsBase": 264
+      },
+      {
+        "arm": "new",
+        "loss": 0.0176661,
+        "onlineAccuracy": 1.0,
+        "codeChanges": 162,
+        "changedCodesVsBase": 160
+      }
+    ]
+  },
+  {
+    "seed": 7103,
+    "fold": 2,
+    "basePositions": 218014,
+    "baseCuts": 55054,
+    "baseCutFraction": 0.25252506719751944,
+    "cutWeight": 0.50505012274,
+    "joinWeight": 1.4949498177,
+    "meanSuffixWeight": 1.0,
+    "baselineFilesComparedExact": 8,
+    "matchedSuffixOrderHash": "54865876523720009",
+    "exactUpdates": 877056,
+    "arms": [
+      {
+        "arm": "repeat",
+        "loss": 0.0726844,
+        "onlineAccuracy": 0.9788,
+        "codeChanges": 292,
+        "changedCodesVsBase": 270
+      },
+      {
+        "arm": "new",
+        "loss": 0.0231561,
+        "onlineAccuracy": 1.0,
+        "codeChanges": 200,
+        "changedCodesVsBase": 196
+      }
+    ]
+  }
+]

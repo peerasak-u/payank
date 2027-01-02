@@ -1,0 +1,269 @@
+{
+  "rows": 8445,
+  "clusters": 7513,
+  "seeds": [
+    6101,
+    7103
+  ],
+  "arms": [
+    "baseline",
+    "repeat",
+    "new"
+  ],
+  "counts": [
+    [
+      [
+        73241,
+        82518,
+        80696,
+        2352,
+        3933
+      ],
+      [
+        73279,
+        82640,
+        80696,
+        2334,
+        3933
+      ],
+      [
+        73268,
+        82644,
+        80696,
+        2342,
+        3933
+      ]
+    ],
+    [
+      [
+        73557,
+        83381,
+        80696,
+        2227,
+        3933
+      ],
+      [
+        73580,
+        83362,
+        80696,
+        2228,
+        3933
+      ],
+      [
+        73546,
+        83336,
+        80696,
+        2237,
+        3933
+      ]
+    ]
+  ],
+  "wordF1": [
+    [
+      0.8974842844363842,
+      0.8972792280942352,
+      0.8971225664258602
+    ],
+    [
+      0.8966156134010251,
+      0.8969998415194627,
+      0.8967274678111588
+    ]
+  ],
+  "longRawOOVRecall": [
+    [
+      0.5980167810831426,
+      0.593440122044241,
+      0.5954741927281973
+    ],
+    [
+      0.566234426646326,
+      0.5664886854818205,
+      0.5687770150012713
+    ]
+  ],
+  "newMinusRepeatWordPP": [
+    -0.015666166837502438,
+    -0.027237370830390795
+  ],
+  "newMinusRepeatOOVPP": [
+    0.2034070683956335,
+    0.22883295194507935
+  ],
+  "newMinusBaseWordPP": [
+    -0.036171801052398145,
+    0.011185441013361608
+  ],
+  "newMinusBaseOOVPP": [
+    -0.2542588354945252,
+    0.2542588354945363
+  ],
+  "meanPairedBootstrap95PP": [
+    [
+      -0.0570966004484652,
+      -0.02662691565153627,
+      -0.0433100877704129,
+      -0.23018197310520003
+    ],
+    [
+      0.014289616534736562,
+      0.4687925387850487,
+      0.017833950986402544,
+      0.23443789971687748
+    ]
+  ],
+  "ciColumns": [
+    "word new-repeat",
+    "oov new-repeat",
+    "word new-base",
+    "oov new-base"
+  ],
+  "gate": false,
+  "T274BaselineExact": true,
+  "modelCap": true,
+  "speedCap": true,
+  "selection": {
+    "seeds": [
+      6101,
+      7103
+    ],
+    "zeroTokenParity": [
+      [
+        3578,
+        3595,
+        3525
+      ],
+      [
+        3578,
+        3595,
+        3525
+      ]
+    ],
+    "stats": [
+      [
+        [
+          {
+            "arm": "repeat",
+            "eligible": 2745,
+            "marginsTouched": 2731,
+            "cutAdd": 122,
+            "cutRemove": 3,
+            "maxAbsDelta": 0.42840439081192017,
+            "rowsChanged": 120
+          },
+          {
+            "arm": "new",
+            "eligible": 2745,
+            "marginsTouched": 2734,
+            "cutAdd": 125,
+            "cutRemove": 3,
+            "maxAbsDelta": 0.3606414794921875,
+            "rowsChanged": 124
+          }
+        ],
+        [
+          {
+            "arm": "repeat",
+            "eligible": 2776,
+            "marginsTouched": 2766,
+            "cutAdd": 12,
+            "cutRemove": 59,
+            "maxAbsDelta": 0.34906718134880066,
+            "rowsChanged": 70
+          },
+          {
+            "arm": "new",
+            "eligible": 2776,
+            "marginsTouched": 2769,
+            "cutAdd": 11,
+            "cutRemove": 54,
+            "maxAbsDelta": 0.32347792387008667,
+            "rowsChanged": 63
+          }
+        ],
+        [
+          {
+            "arm": "repeat",
+            "eligible": 2629,
+            "marginsTouched": 2619,
+            "cutAdd": 120,
+            "cutRemove": 3,
+            "maxAbsDelta": 0.37856872007250786,
+            "rowsChanged": 114
+          },
+          {
+            "arm": "new",
+            "eligible": 2629,
+            "marginsTouched": 2611,
+            "cutAdd": 123,
+            "cutRemove": 5,
+            "maxAbsDelta": 0.3427361994981766,
+            "rowsChanged": 121
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "arm": "repeat",
+            "eligible": 2688,
+            "marginsTouched": 2682,
+            "cutAdd": 12,
+            "cutRemove": 84,
+            "maxAbsDelta": 0.3835403323173523,
+            "rowsChanged": 91
+          },
+          {
+            "arm": "new",
+            "eligible": 2688,
+            "marginsTouched": 2675,
+            "cutAdd": 13,
+            "cutRemove": 88,
+            "maxAbsDelta": 0.38823477923870087,
+            "rowsChanged": 98
+          }
+        ],
+        [
+          {
+            "arm": "repeat",
+            "eligible": 2648,
+            "marginsTouched": 2637,
+            "cutAdd": 120,
+            "cutRemove": 9,
+            "maxAbsDelta": 0.4369032680988312,
+            "rowsChanged": 123
+          },
+          {
+            "arm": "new",
+            "eligible": 2648,
+            "marginsTouched": 2633,
+            "cutAdd": 72,
+            "cutRemove": 9,
+            "maxAbsDelta": 0.5427217781543732,
+            "rowsChanged": 81
+          }
+        ],
+        [
+          {
+            "arm": "repeat",
+            "eligible": 2570,
+            "marginsTouched": 2562,
+            "cutAdd": 22,
+            "cutRemove": 73,
+            "maxAbsDelta": 0.42107346653938293,
+            "rowsChanged": 92
+          },
+          {
+            "arm": "new",
+            "eligible": 2570,
+            "marginsTouched": 2555,
+            "cutAdd": 19,
+            "cutRemove": 54,
+            "maxAbsDelta": 0.38257426023483276,
+            "rowsChanged": 72
+          }
+        ]
+      ]
+    ]
+  }
+}

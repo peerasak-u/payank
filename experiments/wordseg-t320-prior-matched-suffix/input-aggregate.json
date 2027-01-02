@@ -1,0 +1,32 @@
+[
+  {
+    "fold": 0,
+    "basePositions": 216135,
+    "suffixPositions": 5000,
+    "cuts": 2500,
+    "joins": 2500,
+    "basePrefixExact": true,
+    "matchedSLExact": true,
+    "hardLabelsExact": true
+  },
+  {
+    "fold": 1,
+    "basePositions": 215683,
+    "suffixPositions": 5000,
+    "cuts": 2500,
+    "joins": 2500,
+    "basePrefixExact": true,
+    "matchedSLExact": true,
+    "hardLabelsExact": true
+  },
+  {
+    "fold": 2,
+    "basePositions": 218014,
+    "suffixPositions": 5000,
+    "cuts": 2500,
+    "joins": 2500,
+    "basePrefixExact": true,
+    "matchedSLExact": true,
+    "hardLabelsExact": true
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "scope": "warm own train row sample, original in-process sparse vs quantized shape callback; no device or fully integrated package claim",
+  "incrementalModuleBrotliBytes": 985,
+  "coefficientBytes": 2052,
+  "speed": [
+    {
+      "seed": 6101,
+      "sample": 100,
+      "reps": 15,
+      "pairMedians": [
+        23.403998000001593,
+        34.882620000000315
+      ],
+      "pairedMedianRatio": 1.4978802852631847
+    },
+    {
+      "seed": 7103,
+      "sample": 100,
+      "reps": 15,
+      "pairMedians": [
+        23.598688999998558,
+        34.13174499999877
+      ],
+      "pairedMedianRatio": 1.3895508771696021
+    }
+  ]
+}

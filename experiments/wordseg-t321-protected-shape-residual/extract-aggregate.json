@@ -1,0 +1,11 @@
+{
+  "rows": 10698,
+  "positions": 324916,
+  "shapeSlotParityAllLegal": 6583780,
+  "acceptedPerFold": [
+    68,
+    65,
+    75
+  ],
+  "acceptedBaseAndLabelParity": true
+}

@@ -1,0 +1,246 @@
+{
+  "seeds": [
+    6101,
+    7103
+  ],
+  "fits": [
+    [
+      {
+        "seed": 6101,
+        "fold": 0,
+        "outerComplementOnly": true,
+        "accepted": 68,
+        "eligible": 32,
+        "matched": 32,
+        "unmatched": 0,
+        "sameLabelSignAndBin": true,
+        "rehearsalPositions": 2027,
+        "arms": [
+          {
+            "arm": "repeat",
+            "nMatched": 32,
+            "cuts": 19,
+            "baseCorrect": 17,
+            "meanAbsTarget": 0.3881466107442975,
+            "activeRMSE": 0.2003618260915526,
+            "rehearsalRMSE": 0.055802319311558476,
+            "maxRehearsalAbs": 0.4284043839853101,
+            "iterations": 26,
+            "coeffBytes": 2052,
+            "nonzeroCodes": 1670
+          },
+          {
+            "arm": "new",
+            "nMatched": 32,
+            "cuts": 19,
+            "baseCorrect": 17,
+            "meanAbsTarget": 0.3917278273031115,
+            "activeRMSE": 0.18923028768471922,
+            "rehearsalRMSE": 0.05015579043886372,
+            "maxRehearsalAbs": 0.3858911470375729,
+            "iterations": 26,
+            "coeffBytes": 2052,
+            "nonzeroCodes": 1739
+          }
+        ]
+      },
+      {
+        "seed": 6101,
+        "fold": 1,
+        "outerComplementOnly": true,
+        "accepted": 65,
+        "eligible": 40,
+        "matched": 40,
+        "unmatched": 0,
+        "sameLabelSignAndBin": true,
+        "rehearsalPositions": 2161,
+        "arms": [
+          {
+            "arm": "repeat",
+            "nMatched": 40,
+            "cuts": 25,
+            "baseCorrect": 22,
+            "meanAbsTarget": 0.42634320423007016,
+            "activeRMSE": 0.2571359631961816,
+            "rehearsalRMSE": 0.07732517311996306,
+            "maxRehearsalAbs": 0.3747338785909641,
+            "iterations": 26,
+            "coeffBytes": 2052,
+            "nonzeroCodes": 1722
+          },
+          {
+            "arm": "new",
+            "nMatched": 40,
+            "cuts": 25,
+            "baseCorrect": 22,
+            "meanAbsTarget": 0.4087952384352683,
+            "activeRMSE": 0.21656962160281748,
+            "rehearsalRMSE": 0.053294900084125005,
+            "maxRehearsalAbs": 0.31147707702049593,
+            "iterations": 26,
+            "coeffBytes": 2052,
+            "nonzeroCodes": 1748
+          }
+        ]
+      },
+      {
+        "seed": 6101,
+        "fold": 2,
+        "outerComplementOnly": true,
+        "accepted": 75,
+        "eligible": 46,
+        "matched": 46,
+        "unmatched": 0,
+        "sameLabelSignAndBin": true,
+        "rehearsalPositions": 2001,
+        "arms": [
+          {
+            "arm": "repeat",
+            "nMatched": 46,
+            "cuts": 23,
+            "baseCorrect": 22,
+            "meanAbsTarget": 0.4166908642520075,
+            "activeRMSE": 0.25673862262436614,
+            "rehearsalRMSE": 0.056505881682712526,
+            "maxRehearsalAbs": 0.3828103840730601,
+            "iterations": 27,
+            "coeffBytes": 2052,
+            "nonzeroCodes": 1716
+          },
+          {
+            "arm": "new",
+            "nMatched": 46,
+            "cuts": 23,
+            "baseCorrect": 22,
+            "meanAbsTarget": 0.43662111487077626,
+            "activeRMSE": 0.22701092954455168,
+            "rehearsalRMSE": 0.052911678919159,
+            "maxRehearsalAbs": 0.32517285511089083,
+            "iterations": 26,
+            "coeffBytes": 2052,
+            "nonzeroCodes": 1737
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "seed": 7103,
+        "fold": 0,
+        "outerComplementOnly": true,
+        "accepted": 68,
+        "eligible": 38,
+        "matched": 38,
+        "unmatched": 0,
+        "sameLabelSignAndBin": true,
+        "rehearsalPositions": 2110,
+        "arms": [
+          {
+            "arm": "repeat",
+            "nMatched": 38,
+            "cuts": 19,
+            "baseCorrect": 12,
+            "meanAbsTarget": 0.4956936610372443,
+            "activeRMSE": 0.30012982672472405,
+            "rehearsalRMSE": 0.07240485443312808,
+            "maxRehearsalAbs": 0.36655496749618555,
+            "iterations": 27,
+            "coeffBytes": 2052,
+            "nonzeroCodes": 1700
+          },
+          {
+            "arm": "new",
+            "nMatched": 38,
+            "cuts": 19,
+            "baseCorrect": 12,
+            "meanAbsTarget": 0.4987533955197585,
+            "activeRMSE": 0.2670013670766847,
+            "rehearsalRMSE": 0.05758691155348816,
+            "maxRehearsalAbs": 0.3049225979646178,
+            "iterations": 26,
+            "coeffBytes": 2052,
+            "nonzeroCodes": 1683
+          }
+        ]
+      },
+      {
+        "seed": 7103,
+        "fold": 1,
+        "outerComplementOnly": true,
+        "accepted": 65,
+        "eligible": 35,
+        "matched": 35,
+        "unmatched": 0,
+        "sameLabelSignAndBin": true,
+        "rehearsalPositions": 2150,
+        "arms": [
+          {
+            "arm": "repeat",
+            "nMatched": 35,
+            "cuts": 23,
+            "baseCorrect": 13,
+            "meanAbsTarget": 0.4766565360341754,
+            "activeRMSE": 0.24830515584875187,
+            "rehearsalRMSE": 0.06818154513400977,
+            "maxRehearsalAbs": 0.4427364206182509,
+            "iterations": 26,
+            "coeffBytes": 2052,
+            "nonzeroCodes": 1733
+          },
+          {
+            "arm": "new",
+            "nMatched": 35,
+            "cuts": 23,
+            "baseCorrect": 13,
+            "meanAbsTarget": 0.4993753492832185,
+            "activeRMSE": 0.22560724822575687,
+            "rehearsalRMSE": 0.06190392424912599,
+            "maxRehearsalAbs": 0.4155926152630301,
+            "iterations": 26,
+            "coeffBytes": 2052,
+            "nonzeroCodes": 1724
+          }
+        ]
+      },
+      {
+        "seed": 7103,
+        "fold": 2,
+        "outerComplementOnly": true,
+        "accepted": 75,
+        "eligible": 45,
+        "matched": 45,
+        "unmatched": 0,
+        "sameLabelSignAndBin": true,
+        "rehearsalPositions": 2030,
+        "arms": [
+          {
+            "arm": "repeat",
+            "nMatched": 45,
+            "cuts": 24,
+            "baseCorrect": 21,
+            "meanAbsTarget": 0.42749871532122286,
+            "activeRMSE": 0.2755739189223585,
+            "rehearsalRMSE": 0.06474168095115411,
+            "maxRehearsalAbs": 0.3530827537051184,
+            "iterations": 26,
+            "coeffBytes": 2052,
+            "nonzeroCodes": 1730
+          },
+          {
+            "arm": "new",
+            "nMatched": 45,
+            "cuts": 24,
+            "baseCorrect": 21,
+            "meanAbsTarget": 0.4401057888401878,
+            "activeRMSE": 0.25500615026298395,
+            "rehearsalRMSE": 0.05257807701908077,
+            "maxRehearsalAbs": 0.3537659256234238,
+            "iterations": 26,
+            "coeffBytes": 2052,
+            "nonzeroCodes": 1709
+          }
+        ]
+      }
+    ]
+  ]
+}
