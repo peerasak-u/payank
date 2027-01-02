@@ -1,0 +1,22 @@
+{
+  "raw": 112,
+  "valid": 112,
+  "focusRejected": 12,
+  "partialRowsRejected": 24,
+  "acceptedFamilies": 44,
+  "acceptedRows": 88,
+  "kept": 1572,
+  "cut": 504,
+  "masked": 65,
+  "byCategory": {
+    "grammar-function": {
+      "families": 17,
+      "positions": 541
+    },
+    "title-name": {
+      "families": 27,
+      "positions": 1031
+    }
+  },
+  "gate": true
+}

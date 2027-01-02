@@ -1,0 +1,57 @@
+{
+  "submitted": 106,
+  "quarantinedOverlap": 0,
+  "valid": 106,
+  "unlocalized": 0,
+  "eligibleShapeSpans": 32,
+  "highAgreedEligible": 28,
+  "highAgreedControlRows": 65,
+  "highAgreedShapeNonGold": 0,
+  "changedRows": 0,
+  "changedShapeSpans": 0,
+  "changedShapeSupportedBoth": 0,
+  "changedUnsupported": 0,
+  "changedFormerGoldLost": 0,
+  "counts": [
+    [
+      [
+        984,
+        1149,
+        1151
+      ],
+      [
+        984,
+        1149,
+        1151
+      ]
+    ],
+    [
+      [
+        974,
+        1149,
+        1203
+      ],
+      [
+        974,
+        1149,
+        1203
+      ]
+    ]
+  ],
+  "subsetByPool": {},
+  "wordF1": [
+    [
+      85.56521739130434,
+      85.56521739130434
+    ],
+    [
+      82.82312925170068,
+      82.82312925170068
+    ]
+  ],
+  "deltaPP": [
+    0,
+    0
+  ],
+  "gate": false
+}

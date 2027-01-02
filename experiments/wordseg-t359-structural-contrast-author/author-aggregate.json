@@ -1,0 +1,17 @@
+{
+  "scope": "Manual new authored synthetic train-only; T275/T287/T295 metadata read only. No overlap guard performed yet, no other labels or benchmarks read. Blind review and exact raw/source guard pending.",
+  "rows": 112,
+  "families": 56,
+  "byCategory": {
+    "grammar-function": 56,
+    "title-name": 56
+  },
+  "byFocusLabel": {
+    "1": 56,
+    "0": 56
+  },
+  "roundtrip": true,
+  "whitespace": true,
+  "utf16FocusLegalBasic": true,
+  "uncertainRows": 18
+}

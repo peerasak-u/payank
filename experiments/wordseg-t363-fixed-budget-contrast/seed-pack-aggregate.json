@@ -1,0 +1,170 @@
+{
+  "replace-f0-s6101-ep4": {
+    "width": 20,
+    "bytes": 75518,
+    "weightBytes": 66132,
+    "freq": [
+      1,
+      1,
+      5,
+      155,
+      3783,
+      116,
+      34,
+      1
+    ],
+    "counts": [
+      4,
+      39,
+      1264,
+      39843,
+      968584,
+      29852,
+      8771,
+      219
+    ],
+    "plainBytes": 84333,
+    "decodedBytes": 1048576,
+    "rawSha256": "762a9b86e8e69ef83245025b362d06e0e05ceefc289660d40da55158ece35317"
+  },
+  "replace-f0-s7103-ep4": {
+    "width": 20,
+    "bytes": 75512,
+    "weightBytes": 66126,
+    "freq": [
+      1,
+      1,
+      5,
+      154,
+      3783,
+      117,
+      34,
+      1
+    ],
+    "counts": [
+      6,
+      36,
+      1279,
+      39616,
+      968612,
+      30102,
+      8695,
+      230
+    ],
+    "plainBytes": 84327,
+    "decodedBytes": 1048576,
+    "rawSha256": "4bf54e006091892cda97f861eacb423d9d6db3a4ee6b79568045c796295880e5"
+  },
+  "replace-f1-s6101-ep4": {
+    "width": 20,
+    "bytes": 75884,
+    "weightBytes": 66498,
+    "freq": [
+      1,
+      1,
+      4,
+      157,
+      3781,
+      117,
+      34,
+      1
+    ],
+    "counts": [
+      8,
+      42,
+      1305,
+      40229,
+      968020,
+      29996,
+      8756,
+      220
+    ],
+    "plainBytes": 84699,
+    "decodedBytes": 1048576,
+    "rawSha256": "28ef6a802099759be41e43c4d1cb18ba65ca2f56811ced163d572159c5fa6b83"
+  },
+  "replace-f1-s7103-ep4": {
+    "width": 20,
+    "bytes": 76095,
+    "weightBytes": 66710,
+    "freq": [
+      1,
+      1,
+      5,
+      156,
+      3780,
+      118,
+      34,
+      1
+    ],
+    "counts": [
+      3,
+      37,
+      1325,
+      40083,
+      967760,
+      30228,
+      8907,
+      233
+    ],
+    "plainBytes": 84910,
+    "decodedBytes": 1048576,
+    "rawSha256": "e1e9e4bd21aa8b26dd92ea2015bc2c99515740ed3b2719afbf17ed54fdcec51c"
+  },
+  "replace-f2-s6101-ep4": {
+    "width": 20,
+    "bytes": 75704,
+    "weightBytes": 66318,
+    "freq": [
+      1,
+      1,
+      5,
+      158,
+      3782,
+      115,
+      33,
+      1
+    ],
+    "counts": [
+      3,
+      39,
+      1260,
+      40661,
+      968165,
+      29592,
+      8636,
+      220
+    ],
+    "plainBytes": 84519,
+    "decodedBytes": 1048576,
+    "rawSha256": "3ac6d08ba5002bd1074d18345b01439fe3bf423bdafc9b0471360d0bb22fa3e6"
+  },
+  "replace-f2-s7103-ep4": {
+    "width": 20,
+    "bytes": 75962,
+    "weightBytes": 66576,
+    "freq": [
+      1,
+      1,
+      5,
+      158,
+      3780,
+      116,
+      34,
+      1
+    ],
+    "counts": [
+      4,
+      38,
+      1298,
+      40577,
+      967871,
+      29736,
+      8826,
+      226
+    ],
+    "plainBytes": 84777,
+    "decodedBytes": 1048576,
+    "rawSha256": "50541cea0c9898d64d80e17bd8850379c4ffb2a89ce81dfecc6365ffad39e4a5"
+  }
+}
