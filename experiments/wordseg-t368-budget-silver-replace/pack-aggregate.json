@@ -1,0 +1,200 @@
+{
+  "rounded-base-f0": {
+    "arm": "base",
+    "mode": "rounded",
+    "fold": 0,
+    "bytes": 53898,
+    "weightBytes": 44507,
+    "decodedBytes": 1048576,
+    "alphabetLevels": 8,
+    "counts": [
+      1,
+      24,
+      705,
+      24460,
+      1000080,
+      18279,
+      4912,
+      115
+    ],
+    "rawWeightIntegerRoundtrip": true,
+    "nonzeroMeanQuantErrorBins": 44715,
+    "meanAbsCodeQuantError": 0.42600584030151367
+  },
+  "rounded-base-f1": {
+    "arm": "base",
+    "mode": "rounded",
+    "fold": 1,
+    "bytes": 54786,
+    "weightBytes": 45395,
+    "decodedBytes": 1048576,
+    "alphabetLevels": 8,
+    "counts": [
+      1,
+      29,
+      679,
+      25139,
+      998776,
+      18957,
+      4868,
+      127
+    ],
+    "rawWeightIntegerRoundtrip": true,
+    "nonzeroMeanQuantErrorBins": 44470,
+    "meanAbsCodeQuantError": 0.4229884147644043
+  },
+  "rounded-base-f2": {
+    "arm": "base",
+    "mode": "rounded",
+    "fold": 2,
+    "bytes": 54306,
+    "weightBytes": 44919,
+    "decodedBytes": 1048576,
+    "alphabetLevels": 8,
+    "counts": [
+      1,
+      26,
+      739,
+      25222,
+      999449,
+      18215,
+      4810,
+      114
+    ],
+    "rawWeightIntegerRoundtrip": true,
+    "nonzeroMeanQuantErrorBins": 44767,
+    "meanAbsCodeQuantError": 0.42662763595581055
+  },
+  "rounded-natural-f0": {
+    "arm": "natural",
+    "mode": "rounded",
+    "fold": 0,
+    "bytes": 60161,
+    "weightBytes": 50774,
+    "decodedBytes": 1048576,
+    "alphabetLevels": 8,
+    "counts": [
+      2,
+      27,
+      858,
+      28135,
+      991421,
+      22082,
+      5897,
+      154
+    ],
+    "rawWeightIntegerRoundtrip": true,
+    "nonzeroMeanQuantErrorBins": 52019,
+    "meanAbsCodeQuantError": 0.4922199249267578
+  },
+  "rounded-natural-f1": {
+    "arm": "natural",
+    "mode": "rounded",
+    "fold": 1,
+    "bytes": 60770,
+    "weightBytes": 51384,
+    "decodedBytes": 1048576,
+    "alphabetLevels": 8,
+    "counts": [
+      3,
+      28,
+      853,
+      28866,
+      990515,
+      22181,
+      5967,
+      163
+    ],
+    "rawWeightIntegerRoundtrip": true,
+    "nonzeroMeanQuantErrorBins": 51854,
+    "meanAbsCodeQuantError": 0.49028682708740234
+  },
+  "rounded-natural-f2": {
+    "arm": "natural",
+    "mode": "rounded",
+    "fold": 2,
+    "bytes": 60469,
+    "weightBytes": 51078,
+    "decodedBytes": 1048576,
+    "alphabetLevels": 8,
+    "counts": [
+      3,
+      27,
+      844,
+      28936,
+      990942,
+      21708,
+      5952,
+      164
+    ],
+    "rawWeightIntegerRoundtrip": true,
+    "nonzeroMeanQuantErrorBins": 52253,
+    "meanAbsCodeQuantError": 0.4956045150756836
+  },
+  "rounded-replace-f0": {
+    "arm": "replace",
+    "mode": "rounded",
+    "fold": 0,
+    "bytes": 59038,
+    "weightBytes": 49652,
+    "decodedBytes": 1048576,
+    "alphabetLevels": 8,
+    "counts": [
+      2,
+      29,
+      844,
+      26985,
+      993101,
+      21621,
+      5829,
+      165
+    ],
+    "rawWeightIntegerRoundtrip": true,
+    "nonzeroMeanQuantErrorBins": 50521,
+    "meanAbsCodeQuantError": 0.4767289161682129
+  },
+  "rounded-replace-f1": {
+    "arm": "replace",
+    "mode": "rounded",
+    "fold": 1,
+    "bytes": 59422,
+    "weightBytes": 50036,
+    "decodedBytes": 1048576,
+    "alphabetLevels": 8,
+    "counts": [
+      2,
+      34,
+      834,
+      27450,
+      992545,
+      21640,
+      5901,
+      170
+    ],
+    "rawWeightIntegerRoundtrip": true,
+    "nonzeroMeanQuantErrorBins": 50860,
+    "meanAbsCodeQuantError": 0.4802846908569336
+  },
+  "rounded-replace-f2": {
+    "arm": "replace",
+    "mode": "rounded",
+    "fold": 2,
+    "bytes": 59185,
+    "weightBytes": 49794,
+    "decodedBytes": 1048576,
+    "alphabetLevels": 8,
+    "counts": [
+      4,
+      26,
+      817,
+      27616,
+      992823,
+      21299,
+      5835,
+      156
+    ],
+    "rawWeightIntegerRoundtrip": true,
+    "nonzeroMeanQuantErrorBins": 51549,
+    "meanAbsCodeQuantError": 0.48791074752807617
+  }
+}

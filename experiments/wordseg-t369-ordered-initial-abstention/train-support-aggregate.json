@@ -1,0 +1,35 @@
+[
+  {
+    "fold": 0,
+    "excluded": 0,
+    "excludedExact": 0,
+    "excludedNonSingle": 0,
+    "excludedNonSingleShare": null,
+    "kept": 186,
+    "keptExact": 186,
+    "keptAgreement": 1,
+    "pass": false
+  },
+  {
+    "fold": 1,
+    "excluded": 0,
+    "excludedExact": 0,
+    "excludedNonSingle": 0,
+    "excludedNonSingleShare": null,
+    "kept": 203,
+    "keptExact": 203,
+    "keptAgreement": 1,
+    "pass": false
+  },
+  {
+    "fold": 2,
+    "excluded": 0,
+    "excludedExact": 0,
+    "excludedNonSingle": 0,
+    "excludedNonSingleShare": null,
+    "kept": 201,
+    "keptExact": 201,
+    "keptAgreement": 1,
+    "pass": false
+  }
+]

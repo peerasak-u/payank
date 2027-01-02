@@ -1,0 +1,53 @@
+[
+  {
+    "fold": 0,
+    "basePositions": 216135,
+    "suffixPositions": 34639,
+    "replaced": 15000,
+    "pairCounts": [
+      10279,
+      0,
+      4721
+    ],
+    "exactFrozenSource": true,
+    "oldPrefixExact": true,
+    "allLabelsExact": true,
+    "unselectedSuffixExact": true,
+    "fullSoftWeightsUnchanged": true,
+    "sourceMembershipVerified": true
+  },
+  {
+    "fold": 1,
+    "basePositions": 215683,
+    "suffixPositions": 34639,
+    "replaced": 15000,
+    "pairCounts": [
+      10423,
+      0,
+      4577
+    ],
+    "exactFrozenSource": true,
+    "oldPrefixExact": true,
+    "allLabelsExact": true,
+    "unselectedSuffixExact": true,
+    "fullSoftWeightsUnchanged": true,
+    "sourceMembershipVerified": true
+  },
+  {
+    "fold": 2,
+    "basePositions": 218014,
+    "suffixPositions": 34639,
+    "replaced": 15000,
+    "pairCounts": [
+      10224,
+      0,
+      4776
+    ],
+    "exactFrozenSource": true,
+    "oldPrefixExact": true,
+    "allLabelsExact": true,
+    "unselectedSuffixExact": true,
+    "fullSoftWeightsUnchanged": true,
+    "sourceMembershipVerified": true
+  }
+]
