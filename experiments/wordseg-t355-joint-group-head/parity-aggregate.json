@@ -1,0 +1,199 @@
+{
+  "rows": 10698,
+  "foldTotals": [
+    [
+      [
+        [
+          25261,
+          29064,
+          27600,
+          676,
+          1323
+        ],
+        [
+          24518,
+          27511,
+          26746,
+          776,
+          1308
+        ],
+        [
+          24071,
+          27681,
+          26350,
+          698,
+          1302
+        ]
+      ],
+      [
+        [
+          25307,
+          29056,
+          27600,
+          686,
+          1323
+        ],
+        [
+          24515,
+          27692,
+          26746,
+          742,
+          1308
+        ],
+        [
+          24074,
+          27389,
+          26350,
+          729,
+          1302
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          25139,
+          28495,
+          27600,
+          767,
+          1323
+        ],
+        [
+          24523,
+          27558,
+          26746,
+          781,
+          1308
+        ],
+        [
+          24044,
+          27186,
+          26350,
+          760,
+          1302
+        ]
+      ],
+      [
+        [
+          25044,
+          28348,
+          27600,
+          777,
+          1323
+        ],
+        [
+          24568,
+          27654,
+          26746,
+          762,
+          1308
+        ],
+        [
+          24082,
+          27355,
+          26350,
+          731,
+          1302
+        ]
+      ]
+    ]
+  ],
+  "parity": [
+    [
+      [
+        {
+          "seed": 6101,
+          "arm": "base",
+          "fold": 0,
+          "scoreChecks": 110106,
+          "tokenChecks": 3578
+        },
+        {
+          "seed": 6101,
+          "arm": "base",
+          "fold": 1,
+          "scoreChecks": 110719,
+          "tokenChecks": 3595
+        },
+        {
+          "seed": 6101,
+          "arm": "base",
+          "fold": 2,
+          "scoreChecks": 108364,
+          "tokenChecks": 3525
+        }
+      ],
+      [
+        {
+          "seed": 6101,
+          "arm": "joint",
+          "fold": 0,
+          "scoreChecks": 110106,
+          "tokenChecks": 3578
+        },
+        {
+          "seed": 6101,
+          "arm": "joint",
+          "fold": 1,
+          "scoreChecks": 110719,
+          "tokenChecks": 3595
+        },
+        {
+          "seed": 6101,
+          "arm": "joint",
+          "fold": 2,
+          "scoreChecks": 108364,
+          "tokenChecks": 3525
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "seed": 7103,
+          "arm": "base",
+          "fold": 0,
+          "scoreChecks": 110106,
+          "tokenChecks": 3578
+        },
+        {
+          "seed": 7103,
+          "arm": "base",
+          "fold": 1,
+          "scoreChecks": 110719,
+          "tokenChecks": 3595
+        },
+        {
+          "seed": 7103,
+          "arm": "base",
+          "fold": 2,
+          "scoreChecks": 108364,
+          "tokenChecks": 3525
+        }
+      ],
+      [
+        {
+          "seed": 7103,
+          "arm": "joint",
+          "fold": 0,
+          "scoreChecks": 110106,
+          "tokenChecks": 3578
+        },
+        {
+          "seed": 7103,
+          "arm": "joint",
+          "fold": 1,
+          "scoreChecks": 110719,
+          "tokenChecks": 3595
+        },
+        {
+          "seed": 7103,
+          "arm": "joint",
+          "fold": 2,
+          "scoreChecks": 108364,
+          "tokenChecks": 3525
+        }
+      ]
+    ]
+  ]
+}
