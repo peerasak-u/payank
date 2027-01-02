@@ -1,0 +1,28 @@
+# T426 — optional future whole-block diagnostic accumulator
+
+Engineering only. No existing score, corpus, model, classifier, routing policy or optimizer consulted or produced. Implements frozen schema v1 (`SCHEMA.md`; SHA256 77ce5e5cddf9e2d01f067b2260b930d6099c25729c28924e5b590cfa582a8a6a). Standard Node ESM, no dependencies, I/O, randomness, external service, or automatic save. Optional caller-owned private receipt; do not attach to production inference. The only tests are invented integer fixtures, 35 total (29 rejection cases and 6 successful checks).
+
+## Integrate into an independently authorized future scorer
+
+1. From its already frozen source/root allocations generate the independent `expected` manifest `{sourceKey,rowKey,rootKey,poolKey}` for every intended observation. `rowKey` identifies the same original row across sources; `sourceKey` identifies the actual matched teacher source; `poolKey` identifies the source-specific evaluation pool. Keys must be short opaque ASCII (`A-Za-z0-9_.:-`, ≤128 chars), never text, file paths or vocabulary. `supportKey` refers to a separately frozen private metric and source-fit/OOV definition. The same row observed in two pools must use the same source/row/block identity. Strictly preserve source and root allocation.
+2. Existing scorer produces its actual I/J/F full native integrated row counts; R only if the experiment already evaluates R. Record true long raw-OOV TP and gold counts (not all long words), short counts, exact nonblank span counts and extra/missed cuts. On dotted/ฯ whole-text fallback, F=I and no block is emitted, but actual J remains separately recorded. No-disagreement rows still recorded. On ordinary rows F=J.
+3. Adapter computes block-local exact I/F counts independently from original actual candidate spans and actual trusted gold; record only additive integer delta from I to F. Assign gold spans crossing a common boundary to immutable denominator (can't match either path); common cuts and exterior/nonThai counts fixed. Count misses/extras only at block interior gaps. Compute immutable counts from actual geometry/counting, not solely subtracting block counts from baseline to manufacture additivity. Verify each block's complete legal shared-boundary path, same immutable geometry, raw roundtrip and paired exact counts. Then set all four `geometry` booleans true. Accumulator also checks block Δpred=Δextra−Δmiss; this is exact for whole native Thai disagreement block interior decisions because all spans nonblank and common exterior fixed. Reject nonadditive/unsupported geometry; do not silently omit a row or block.
+4. Feed the actual observation once per source×row×pool occurrence, e.g.:
+
+```js
+import {createAccumulator, validateReceipt, aggregatePrivate} from './accumulator.mjs';
+const config = {supportKey: frozenOpaqueSupportKey, hasR: existingExperimentHasR, expected: frozenMembership};
+const receipts = createAccumulator(config);
+// Inside existing evaluator only, after scoring and independent adapter parity:
+receipts.addObservation({sourceKey,rowKey,rootKey,poolKey,fallback,geometry,baseline,fixed,blocks});
+// After completing all expected observations:
+const privateReceipt = receipts.finalize();
+const structuralSummary = validateReceipt(privateReceipt, config);
+// Optional private-only count derivation; maps include opaque IDs and real score counts.
+const privateTotals = aggregatePrivate(privateReceipt, config);
+```
+
+Persist `privateReceipt` only through an explicitly authorized private storage path with restricted file permissions (caller responsibility). Include independent manifest/config in a separate private frozen receipt so later `validateReceipt` does not merely trust the embedded manifest. No raw data, target strings, offsets, features, probabilities, or full token predictions are accepted. Schema rejects extra fields rather than silently discarding possible private payload. Finalized receipt is recursively frozen. No implicit file creation; no public publication. `structuralSummary` has only structural totals and parity flags; still require root review before sharing an actual experiment's summary. `aggregatePrivate` contains per-pool, pooled, per-root, root×pool counts and block decision identities; never publish. The original private block I/F/delta vectors together with membership can reconstruct pool/root additive constraints without scoring again. Unique source×row×block variables shared across repeated pool memberships; two rows same root are different decisions but share bootstrap cluster. No actual feasibility solver, thresholds or CI selection included.
+
+## Tests and limits
+`node test.mjs` runs invented-only fixtures (4 distinct source×rows, 5 observations, 3 pools, 2 roots, 3 unique decisions/5 repeated occurrences). Includes same row under two source models, repeated root/pool membership, fallback J≠I, no-disagreement, two competing block paths with signed exact OOV/short/miss deltas, existing R optional; asserts actual arithmetic per pool and repeated-root sum, canonical reorder parity, freeze and overflow, malformed/extraneous data rejection. Only summary printed; no fixture per-row vectors or IDs emitted. This is not proof of real scorer semantics or a benchmark. Geometry flags and source/OOV provenance must be verified independently by actual adapter. The accumulator verifies arithmetic/identity/completeness and cannot infer whether an asserted count was correctly computed from native segmentation or labels, nor represent correlations not in the future manifest. No retrospective population from unavailable T416 block data, no rescore.

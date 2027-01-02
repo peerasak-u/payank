@@ -1,0 +1,26 @@
+{
+  "inventedOnly": true,
+  "tests": 35,
+  "negativeTests": 29,
+  "validFixtures": 6,
+  "fixtureShape": {
+    "rows": 4,
+    "observations": 5,
+    "pools": 3,
+    "roots": 2,
+    "uniqueBlocks": 3,
+    "blockOccurrences": 5,
+    "fallbackRows": 1,
+    "fallbackOccurrences": 1,
+    "noDisagreementRows": 1,
+    "noDisagreementOccurrences": 1,
+    "hasR": true,
+    "exactAdditivity": true,
+    "sharedDecisionIdentity": true,
+    "completeExpectedMembership": true,
+    "pooledRootAndPoolParity": true
+  },
+  "privateStatsNotPrinted": true,
+  "noDataOrModelRead": true,
+  "allPassed": true
+}
