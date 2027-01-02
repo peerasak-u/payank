@@ -1,0 +1,27 @@
+{
+  "scope": "warm own train row sample, direct in-process baseline/arc lattice, no device claim",
+  "incrementalModuleBrotliBytes": 1725,
+  "coefficientBytes": 124,
+  "speed": [
+    {
+      "seed": 6101,
+      "sample": 100,
+      "reps": 15,
+      "pairMedians": [
+        32.97522399999798,
+        43.429841999997734
+      ],
+      "pairedMedianRatio": 1.3104551737806323
+    },
+    {
+      "seed": 7103,
+      "sample": 100,
+      "reps": 15,
+      "pairMedians": [
+        33.45930899999803,
+        44.6363769999989
+      ],
+      "pairedMedianRatio": 1.388015579064653
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "usedRows": 7811,
+  "seeds": [
+    6101,
+    7103
+  ],
+  "dimension": 30,
+  "stats": [
+    [
+      {
+        "rows": 5166,
+        "arcs": 56102,
+        "positive": 43401,
+        "base": 46186,
+        "byScoredFold": [
+          0,
+          28231,
+          27871
+        ],
+        "byFitFold": [
+          0,
+          27871,
+          28231
+        ]
+      },
+      {
+        "rows": 5196,
+        "arcs": 57012,
+        "positive": 43840,
+        "base": 46630,
+        "byScoredFold": [
+          29230,
+          0,
+          27782
+        ],
+        "byFitFold": [
+          27782,
+          0,
+          29230
+        ]
+      },
+      {
+        "rows": 5260,
+        "arcs": 58057,
+        "positive": 44764,
+        "base": 48051,
+        "byScoredFold": [
+          29477,
+          28580,
+          0
+        ],
+        "byFitFold": [
+          28580,
+          29477,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "rows": 5166,
+        "arcs": 56100,
+        "positive": 43403,
+        "base": 46782,
+        "byScoredFold": [
+          0,
+          28292,
+          27808
+        ],
+        "byFitFold": [
+          0,
+          27808,
+          28292
+        ]
+      },
+      {
+        "rows": 5196,
+        "arcs": 57083,
+        "positive": 43878,
+        "base": 47301,
+        "byScoredFold": [
+          29257,
+          0,
+          27826
+        ],
+        "byFitFold": [
+          27826,
+          0,
+          29257
+        ]
+      },
+      {
+        "rows": 5260,
+        "arcs": 57885,
+        "positive": 44737,
+        "base": 48166,
+        "byScoredFold": [
+          29390,
+          28495,
+          0
+        ],
+        "byFitFold": [
+          28495,
+          29390,
+          0
+        ]
+      }
+    ]
+  ]
+}

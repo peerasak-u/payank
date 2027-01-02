@@ -1,0 +1,21 @@
+{
+  "strata": [
+    {
+      "label": 0,
+      "rows": 30,
+      "bothHigh": 30,
+      "agree": 30,
+      "matching": 30,
+      "opposite": 0
+    },
+    {
+      "label": 1,
+      "rows": 30,
+      "bothHigh": 30,
+      "agree": 30,
+      "matching": 30,
+      "opposite": 0
+    }
+  ],
+  "gate": true
+}

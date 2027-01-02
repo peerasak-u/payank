@@ -1,0 +1,60 @@
+{
+  "seeds": [
+    6101,
+    7103
+  ],
+  "stats": [
+    [
+      {
+        "arcs": 29970,
+        "runs": 4521,
+        "changedRuns": 98,
+        "changedRows": 94,
+        "addedCuts": 35,
+        "removedCuts": 66
+      },
+      {
+        "arcs": 28562,
+        "runs": 4510,
+        "changedRuns": 67,
+        "changedRows": 67,
+        "addedCuts": 34,
+        "removedCuts": 35
+      },
+      {
+        "arcs": 27986,
+        "runs": 4384,
+        "changedRuns": 67,
+        "changedRows": 65,
+        "addedCuts": 1,
+        "removedCuts": 66
+      }
+    ],
+    [
+      {
+        "arcs": 30194,
+        "runs": 4521,
+        "changedRuns": 71,
+        "changedRows": 68,
+        "addedCuts": 1,
+        "removedCuts": 72
+      },
+      {
+        "arcs": 28430,
+        "runs": 4510,
+        "changedRuns": 72,
+        "changedRows": 72,
+        "addedCuts": 4,
+        "removedCuts": 71
+      },
+      {
+        "arcs": 28241,
+        "runs": 4384,
+        "changedRuns": 130,
+        "changedRows": 120,
+        "addedCuts": 6,
+        "removedCuts": 124
+      }
+    ]
+  ]
+}

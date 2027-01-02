@@ -1,0 +1,26 @@
+{
+  "folds": [
+    {
+      "fold": 0,
+      "sparseCuts": 5571,
+      "sparseJoins": 139648,
+      "heteroCuts": 3558,
+      "heteroJoins": 133999
+    },
+    {
+      "fold": 1,
+      "sparseCuts": 4564,
+      "sparseJoins": 141521,
+      "heteroCuts": 3014,
+      "heteroJoins": 132706
+    },
+    {
+      "fold": 2,
+      "sparseCuts": 5318,
+      "sparseJoins": 140789,
+      "heteroCuts": 2957,
+      "heteroJoins": 133642
+    }
+  ],
+  "eligibleGate": true
+}

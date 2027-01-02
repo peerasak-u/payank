@@ -1,0 +1,26 @@
+[
+  {
+    "fold": 0,
+    "basePositions": 216135,
+    "eligibleCuts": 3558,
+    "eligibleJoins": 133999,
+    "appended": 5000,
+    "balancedEach": 2500
+  },
+  {
+    "fold": 1,
+    "basePositions": 215683,
+    "eligibleCuts": 3014,
+    "eligibleJoins": 132706,
+    "appended": 5000,
+    "balancedEach": 2500
+  },
+  {
+    "fold": 2,
+    "basePositions": 218014,
+    "eligibleCuts": 2957,
+    "eligibleJoins": 133642,
+    "appended": 5000,
+    "balancedEach": 2500
+  }
+]

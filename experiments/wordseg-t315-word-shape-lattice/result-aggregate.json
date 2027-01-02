@@ -1,0 +1,148 @@
+{
+  "rows": 8445,
+  "clusters": 7513,
+  "seeds": [
+    6101,
+    7103
+  ],
+  "arms": [
+    "T278",
+    "learned_shape_lattice"
+  ],
+  "counts": [
+    [
+      [
+        73574,
+        83300,
+        80696,
+        2246,
+        3933
+      ],
+      [
+        73518,
+        83203,
+        80696,
+        2272,
+        3933
+      ]
+    ],
+    [
+      [
+        73628,
+        83555,
+        80696,
+        2210,
+        3933
+      ],
+      [
+        73566,
+        83299,
+        80696,
+        2285,
+        3933
+      ]
+    ]
+  ],
+  "wordF1": [
+    [
+      0.8972657869704139,
+      0.8971134662200502
+    ],
+    [
+      0.8965303103177454,
+      0.8971736943199488
+    ]
+  ],
+  "longRawOOVRecall": [
+    [
+      0.5710653445207221,
+      0.5776760742435799
+    ],
+    [
+      0.5619120264429189,
+      0.5809814391050089
+    ]
+  ],
+  "wordDeltaPP": [
+    -0.01523207503637547,
+    0.06433840022033177
+  ],
+  "oovDeltaPP": [
+    0.6610729722857811,
+    1.9069412662089946
+  ],
+  "meanPairedClusterBootstrap95PP": [
+    [
+      -0.01399548946123791,
+      0.8871969491800507
+    ],
+    [
+      0.06320915230055205,
+      1.678779541901623
+    ]
+  ],
+  "gate": false,
+  "modelCap": true,
+  "speedCap": true,
+  "T278BaselineExact": true,
+  "selection": {
+    "seeds": [
+      6101,
+      7103
+    ],
+    "stats": [
+      [
+        {
+          "arcs": 29970,
+          "runs": 4521,
+          "changedRuns": 98,
+          "changedRows": 94,
+          "addedCuts": 35,
+          "removedCuts": 66
+        },
+        {
+          "arcs": 28562,
+          "runs": 4510,
+          "changedRuns": 67,
+          "changedRows": 67,
+          "addedCuts": 34,
+          "removedCuts": 35
+        },
+        {
+          "arcs": 27986,
+          "runs": 4384,
+          "changedRuns": 67,
+          "changedRows": 65,
+          "addedCuts": 1,
+          "removedCuts": 66
+        }
+      ],
+      [
+        {
+          "arcs": 30194,
+          "runs": 4521,
+          "changedRuns": 71,
+          "changedRows": 68,
+          "addedCuts": 1,
+          "removedCuts": 72
+        },
+        {
+          "arcs": 28430,
+          "runs": 4510,
+          "changedRuns": 72,
+          "changedRows": 72,
+          "addedCuts": 4,
+          "removedCuts": 71
+        },
+        {
+          "arcs": 28241,
+          "runs": 4384,
+          "changedRuns": 130,
+          "changedRows": 120,
+          "addedCuts": 6,
+          "removedCuts": 124
+        }
+      ]
+    ]
+  }
+}
