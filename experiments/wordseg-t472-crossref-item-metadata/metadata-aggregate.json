@@ -1,0 +1,23 @@
+{
+  "scope": "bounded Crossref item-level metadata only; no body, abstract, author or DOI list stored",
+  "journals": [
+    {
+      "journal": "JSAI",
+      "issn": "3027-8163",
+      "status": "error",
+      "reason": "HTTPError 400"
+    },
+    {
+      "journal": "JSSE",
+      "issn": "2697-410X",
+      "status": "error",
+      "reason": "HTTPError 400"
+    },
+    {
+      "journal": "TJLR",
+      "issn": "3125-9693",
+      "status": "error",
+      "reason": "HTTPError 400"
+    }
+  ]
+}

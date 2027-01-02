@@ -1,0 +1,21 @@
+{
+  "submitted": 187,
+  "overlapVetoed": 0,
+  "retained": 187,
+  "roots": 95,
+  "registers": {
+    "A-household": 16,
+    "A-retail": 16,
+    "B-workplace": 16,
+    "D-hobby": 14,
+    "D-class": 16,
+    "D-tech": 16,
+    "C-community": 16,
+    "C-arts": 16,
+    "B-support": 15,
+    "A-travel": 16,
+    "C-localnews": 14,
+    "B-notice": 16
+  },
+  "pass": true
+}

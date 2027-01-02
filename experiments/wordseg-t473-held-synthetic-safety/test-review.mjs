@@ -1,0 +1,14 @@
+import assert from'node:assert/strict';import{safeGaps,check}from'./short-review.mjs';
+const base={id:'x',reviewerId:'rA',confidence:'high',uncertaintyPositions:[]};
+let t='คน เดิน',r={...base,tokens:['คน',' ','เดิน']};assert(check(t,r).high);
+assert.throws(()=>check(t,{...r,tokens:['คน ','เดิน']}),/whitespace/);
+assert.throws(()=>check(t,{...r,tokens:['คน',' ','เด','ิน']}),/illegal cut/);
+assert.throws(()=>check('เรียน',{...base,tokens:['เ','รียน']}),/illegal cut/);
+assert.throws(()=>check(t,{...r,uncertaintyPositions:[2]}),/uncertainty/);
+assert(check(t,{...r,confidence:'uncertain',uncertaintyPositions:[]}).unlocalized);
+assert(check(t,{...r,confidence:'uncertain',uncertaintyPositions:[2]}).uncertainty.length===1);
+assert.throws(()=>check(t,{...r,confidence:'uncertain',uncertaintyPositions:[2,2]}),/uncertainty/);
+assert.throws(()=>check(t,{...r,extra:'bad'}),/schema/);
+assert.throws(()=>check(t,{...r,tokens:['คน','เดิน']}),/reconstruction/);
+assert(!safeGaps('กิ').has(1));
+console.log('11 short-review synthetic structural fixtures pass');

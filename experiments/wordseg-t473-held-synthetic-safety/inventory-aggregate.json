@@ -1,0 +1,45 @@
+{
+  "submitted": 192,
+  "roots": 96,
+  "byAuthor": {
+    "A": {
+      "rows": 48,
+      "roots": 24,
+      "registers": {
+        "A-household": 16,
+        "A-travel": 16,
+        "A-retail": 16
+      }
+    },
+    "B": {
+      "rows": 48,
+      "roots": 24,
+      "registers": {
+        "B-workplace": 16,
+        "B-support": 16,
+        "B-notice": 16
+      }
+    },
+    "C": {
+      "rows": 48,
+      "roots": 24,
+      "registers": {
+        "C-community": 16,
+        "C-localnews": 16,
+        "C-arts": 16
+      }
+    },
+    "D": {
+      "rows": 48,
+      "roots": 24,
+      "registers": {
+        "D-tech": 16,
+        "D-class": 16,
+        "D-hobby": 16
+      }
+    }
+  },
+  "autoVetoed": 0,
+  "eligible": 192,
+  "duplicateCount": 0
+}

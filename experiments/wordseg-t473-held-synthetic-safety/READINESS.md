@@ -1,0 +1,2 @@
+# T473 held synthetic cohort readiness, no predictions
+Four new independent author agents generated 192 original raw-only passages, 96 roots, 12 registers. Rotated raw-only QA excluded five; 187/95 roots retained, sealed exact/near overlap veto zero. 10,045 native legal gaps, 113 unsafe excluded, 9,932 native-safe. Assigned triple nonauthor SHORT-only review 139/140/141/141. Cohort frozen before any annotation; review in progress. No training, no held predictions, no official score or external source certification.
