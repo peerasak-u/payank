@@ -1,0 +1,13 @@
+{
+  "designOnly": true,
+  "noFit": true,
+  "controlCoeffs": 2048,
+  "hybridCoeffs": 2048,
+  "coefficientConfigBytes": 2056,
+  "hybridActive": 144,
+  "controlActive": 83,
+  "stageOriginalTagsParity": true,
+  "rawBankExact": true,
+  "disjointBanks": true,
+  "targetIdentityInvariant": true
+}
