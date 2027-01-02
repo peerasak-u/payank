@@ -1,0 +1,23 @@
+[
+  {
+    "fold": 0,
+    "basePositions": 216135,
+    "suffixPositions": 68,
+    "cuts": 43,
+    "matchesExactS": true
+  },
+  {
+    "fold": 1,
+    "basePositions": 215683,
+    "suffixPositions": 65,
+    "cuts": 45,
+    "matchesExactS": true
+  },
+  {
+    "fold": 2,
+    "basePositions": 218014,
+    "suffixPositions": 75,
+    "cuts": 46,
+    "matchesExactS": true
+  }
+]

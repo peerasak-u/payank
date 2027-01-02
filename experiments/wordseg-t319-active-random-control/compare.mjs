@@ -1,0 +1,9 @@
+import fs from 'node:fs';const read=p=>fs.readFileSync(p,'utf8').trimEnd().split('\n').filter(Boolean).map(JSON.parse);
+const sampled=read('sampled-active-private.jsonl'),random=read('random-map-private.jsonl'),raw=read('raw-random.jsonl'),A=new Map(read('review-a-private.jsonl').map(r=>[r.id,r])),B=new Map(read('review-b-private.jsonl').map(r=>[r.id,r]));
+const aa=new Map(),bb=new Map();for(let k=0;k<3;k++){for(const r of read('../T314-active-source-hard/review-b'+k+'a-private.jsonl'))aa.set(r.id,r);for(const r of read('../T314-active-source-hard/review-b'+k+'b-private.jsonl'))bb.set(r.id,r)}
+if(raw.length!==60||A.size!==60||B.size!==60||aa.size!==270||bb.size!==270)throw Error('inventory');
+const rc=new Map(random.map(r=>[r.matchActiveID,r]));const results={active:{rows:60,highConsensus:0,corrected:0,kept:0},random:{rows:60,highConsensus:0,corrected:0,kept:0}};
+function check(r,a,b,k){if(!a||!b||a.id!==r.id||b.id!==r.id||a.targetUTF16!==r.at||b.targetUTF16!==r.at)throw Error('identity');const high=a.confidence==='high'&&b.confidence==='high'&&a.cut===b.cut&&[0,1].includes(a.cut);if(!high)return 0;const c=results[k];c.highConsensus++;const wrong=+(a.cut!==r.pred);c.corrected+=wrong;c.kept+=1-wrong;return wrong}
+let paired=[0,0,0,0];for(const r of sampled){const q=rc.get(r.id);if(!q||q.fold!==r.fold||q.pred!==r.pred)throw Error('pair');const a=check(r,aa.get(r.id),bb.get(r.id),'active'),b=check(q,A.get(q.id),B.get(q.id),'random');paired[2*a+b]++}
+const out={...results,pairedCorrected00_01_10_11:paired,scope:'60 paired source rows, matched fold/length stratum/baseline predicted cut; accepted manual S label different from hard seed6101 prediction; descriptive reviewer yield, not measured review minutes or broad accuracy.'};
+fs.writeFileSync('result-aggregate.json',JSON.stringify(out,null,2)+'\n');console.log(out)

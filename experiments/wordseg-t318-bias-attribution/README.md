@@ -1,0 +1,5 @@
+# T318 — fixed counterfactual bias attribution
+
+Own-v13 held original groups, fixed T317 baseline and terminal suffix snapshots, no threshold adjustment, no official data. Cross exact baseline and terminal weights/bias scalars separately to attribute changes; this is NOT a candidate selection or fitted calibration. On trusted legal gaps new suffix actual extra cuts 1,720/838, weight-only 1,368/677, bias-only 372/151 (seeds6101/7103, interactions not necessarily additive). Repeat actual 2,281/1,221, weight-only 1,907/1,049, bias-only 372/151. Thus change largely learned feature weights, not merely scalar bias. Original training cut prevalence 25.31%; suffix was 50%. Class-mass preservation is a prospective new training hypothesis, not evidence to select a crossed model.
+
+Strict own grouped Word F1 baseline 89.7484/89.6616, new 89.6511/89.5410, new weights alone 89.6793/89.5832, new bias alone 89.7384/89.6691. New weights alone still lose long OOV (~3.84/1.60 pp); bias-only loss ~0.66/0.48 pp. No counterfactual promotion, no new benchmark. Reproduce with gaps.py and score.mjs after exact T317 checkpoints.

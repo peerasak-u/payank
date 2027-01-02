@@ -1,0 +1,12 @@
+import fs from 'node:fs';import {createModel} from '../rebuild/packages/b20-6101-ep4/runtime.mjs';
+const rows=fs.readFileSync('../rebuild/v13-private.jsonl','utf8').trimEnd().split('\n').map(JSON.parse),fold=JSON.parse(fs.readFileSync('../rebuild/row-folds-private.json')),root=JSON.parse(fs.readFileSync('../rebuild/group-roots-private.json'));
+const comp=[0,1,2].map(k=>({raw:rows.filter((_,i)=>fold[i]!==k).map(r=>r.text.normalize('NFC')).join('\0'),cache:new Map()}));const thai=/^[ก-ฮะ-ฺเ-๎]+$/u;
+function novel(k,t){let c=comp[k];t=t.normalize('NFC');if(!c.cache.has(t))c.cache.set(t,!c.raw.includes(t));return c.cache.get(t)}
+function spans(tokens){let at=0,a=[];for(const t of tokens){if(t.trim())a.push([at,at+t.length,t]);at+=t.length}return a}
+const seeds=[6101,7103],names=['base','repeat','new','repeatWeightsOnly','newWeightsOnly','repeatBiasOnly','newBiasOnly'];
+function read(k,s,a){const file='../T317-continuation-suffix/'+a+'-f'+k+'-s'+s+'-ep'+(a==='base'?4:5),raw=fs.readFileSync(file+'.bin'),lev=new Int8Array(raw.buffer,raw.byteOffset,8),cfg=JSON.parse(fs.readFileSync(file+'.json'));cfg.threshold=-.3;return {cfg,w:Int8Array.from(raw.subarray(8),i=>lev[i])}}
+function m(k,s){const [b,r,n]=['base','repeat','new'].map(a=>read(k,s,a));if(b.cfg.scale!==r.cfg.scale||b.cfg.scale!==n.cfg.scale)throw Error('scale change');return [[b,b],[r,r],[n,n],[r,b],[n,b],[b,r],[b,n]].map(([w,c])=>createModel(c.cfg,w.w))}
+const models=seeds.map(s=>[0,1,2].map(k=>m(k,s))),count=seeds.map(()=>names.map(()=>[0,0,0,0,0]));let n=0;
+for(let i=0;i<rows.length;i++){const r=rows[i];if([...(r.maskPositions||[]),...(r.shortMaskPositions||[]),...(r.longMaskPositions||[])].length)continue;n++;const k=fold[i],g=spans(r.tokens),long=g.filter(([a,b,t])=>t.length>=7&&thai.test(t)&&novel(k,t));for(let si=0;si<2;si++)for(let a=0;a<names.length;a++){const tok=models[si][k][a].tokenize(r.text);if(tok.join('')!==r.text)throw Error('roundtrip');const ss=spans(tok),set=new Set(ss.map(([a,b])=>a+':'+b)),c=count[si][a];c[0]+=g.filter(([a,b])=>set.has(a+':'+b)).length;c[1]+=ss.length;c[2]+=g.length;c[3]+=long.filter(([a,b])=>set.has(a+':'+b)).length;c[4]+=long.length;}}
+const out={rows:n,seeds,arms:names,counts:count,wordF1:count.map(q=>q.map(c=>200*c[0]/(c[1]+c[2]))),longOOV:count.map(q=>q.map(c=>100*c[3]/c[4]))};
+fs.writeFileSync('result-aggregate.json',JSON.stringify(out,null,2)+'\n');console.log(out)

@@ -1,0 +1,100 @@
+{
+  "folds": [
+    {
+      "fold": 0,
+      "rows": 90,
+      "bothHigh": 69,
+      "consensus": 68,
+      "cuts": 43,
+      "joins": 25,
+      "strata": [
+        {
+          "stratum": 0,
+          "rows": 30,
+          "consensus": 26,
+          "cuts": 22,
+          "joins": 4
+        },
+        {
+          "stratum": 1,
+          "rows": 30,
+          "consensus": 22,
+          "cuts": 14,
+          "joins": 8
+        },
+        {
+          "stratum": 2,
+          "rows": 30,
+          "consensus": 20,
+          "cuts": 7,
+          "joins": 13
+        }
+      ]
+    },
+    {
+      "fold": 1,
+      "rows": 90,
+      "bothHigh": 66,
+      "consensus": 65,
+      "cuts": 45,
+      "joins": 20,
+      "strata": [
+        {
+          "stratum": 0,
+          "rows": 30,
+          "consensus": 22,
+          "cuts": 20,
+          "joins": 2
+        },
+        {
+          "stratum": 1,
+          "rows": 30,
+          "consensus": 23,
+          "cuts": 11,
+          "joins": 12
+        },
+        {
+          "stratum": 2,
+          "rows": 30,
+          "consensus": 20,
+          "cuts": 14,
+          "joins": 6
+        }
+      ]
+    },
+    {
+      "fold": 2,
+      "rows": 90,
+      "bothHigh": 77,
+      "consensus": 75,
+      "cuts": 46,
+      "joins": 29,
+      "strata": [
+        {
+          "stratum": 0,
+          "rows": 30,
+          "consensus": 26,
+          "cuts": 24,
+          "joins": 2
+        },
+        {
+          "stratum": 1,
+          "rows": 30,
+          "consensus": 21,
+          "cuts": 10,
+          "joins": 11
+        },
+        {
+          "stratum": 2,
+          "rows": 30,
+          "consensus": 28,
+          "cuts": 12,
+          "joins": 16
+        }
+      ]
+    }
+  ],
+  "gate": true,
+  "totalAccepted": 208,
+  "LcolumnInert": true
+}

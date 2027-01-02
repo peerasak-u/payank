@@ -1,0 +1,50 @@
+{
+  "validRows": 1373,
+  "priorRoots": 150,
+  "counts": [
+    [
+      {
+        "gaps": 1169,
+        "roots": 398
+      },
+      {
+        "gaps": 130,
+        "roots": 109
+      },
+      {
+        "gaps": 737,
+        "roots": 333
+      }
+    ],
+    [
+      {
+        "gaps": 1311,
+        "roots": 400
+      },
+      {
+        "gaps": 130,
+        "roots": 108
+      },
+      {
+        "gaps": 807,
+        "roots": 312
+      }
+    ],
+    [
+      {
+        "gaps": 1162,
+        "roots": 391
+      },
+      {
+        "gaps": 69,
+        "roots": 61
+      },
+      {
+        "gaps": 714,
+        "roots": 346
+      }
+    ]
+  ],
+  "gate": true,
+  "selected": 270
+}

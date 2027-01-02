@@ -1,0 +1,21 @@
+{
+  "active": {
+    "rows": 60,
+    "highConsensus": 49,
+    "corrected": 22,
+    "kept": 27
+  },
+  "random": {
+    "rows": 60,
+    "highConsensus": 56,
+    "corrected": 2,
+    "kept": 54
+  },
+  "pairedCorrected00_01_10_11": [
+    37,
+    1,
+    21,
+    1
+  ],
+  "scope": "60 paired source rows, matched fold/length stratum/baseline predicted cut; accepted manual S label different from hard seed6101 prediction; descriptive reviewer yield, not measured review minutes or broad accuracy."
+}
