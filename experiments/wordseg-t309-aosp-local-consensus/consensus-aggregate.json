@@ -1,0 +1,45 @@
+{
+  "rows": 95,
+  "valid": 95,
+  "quarantinedOverlap": 0,
+  "unlocalized": 0,
+  "lowCoverage": 17,
+  "accepted": 78,
+  "eligible": 2627,
+  "kept": 1852,
+  "acceptedEligible": 2195,
+  "masked": 557,
+  "Spositive": 571,
+  "Lpositive": 478,
+  "byApp": {
+    "Settings": {
+      "rows": 19,
+      "positions": 526
+    },
+    "Camera2": {
+      "rows": 8,
+      "positions": 140
+    },
+    "Messaging": {
+      "rows": 21,
+      "positions": 535
+    },
+    "Contacts": {
+      "rows": 11,
+      "positions": 278
+    },
+    "Calendar": {
+      "rows": 7,
+      "positions": 147
+    },
+    "DeskClock": {
+      "rows": 6,
+      "positions": 129
+    },
+    "DocumentsUI": {
+      "rows": 6,
+      "positions": 97
+    }
+  },
+  "gate": true
+}

@@ -1,0 +1,181 @@
+{
+  "refs": {
+    "../rebuild/v13-private.jsonl": 10698,
+    "../T275-author-tech/author.private.jsonl": 60,
+    "../T275-author-daily/author.private.jsonl": 60,
+    "../T288-author-daily/candidate.private.jsonl": 179,
+    "../T288-author-technical/author.private.jsonl": 144,
+    "../T293-context-data/author-map-private.jsonl": 120,
+    "../T295-targeted-pair-qa/map-private.jsonl": 118
+  },
+  "uniqueTrainReferenceTexts": 11258,
+  "extract": {
+    "Settings": {
+      "xmlEntries": 5454,
+      "lengthOrThai": 2148,
+      "rawEligible": 2559,
+      "markupEscapePlaceholder": 221,
+      "notStandaloneString": 519,
+      "control": 7
+    },
+    "Contacts": {
+      "xmlEntries": 478,
+      "lengthOrThai": 219,
+      "rawEligible": 200,
+      "notStandaloneString": 52,
+      "markupEscapePlaceholder": 7
+    },
+    "Calendar": {
+      "xmlEntries": 199,
+      "lengthOrThai": 131,
+      "notStandaloneString": 22,
+      "rawEligible": 43,
+      "markupEscapePlaceholder": 3
+    },
+    "DocumentsUI": {
+      "xmlEntries": 205,
+      "rawEligible": 46,
+      "lengthOrThai": 97,
+      "notStandaloneString": 59,
+      "markupEscapePlaceholder": 3
+    },
+    "Messaging": {
+      "xmlEntries": 420,
+      "lengthOrThai": 213,
+      "markupEscapePlaceholder": 6,
+      "rawEligible": 128,
+      "notStandaloneString": 73
+    },
+    "DeskClock": {
+      "xmlEntries": 204,
+      "lengthOrThai": 99,
+      "rawEligible": 43,
+      "notStandaloneString": 62
+    },
+    "Camera2": {
+      "xmlEntries": 360,
+      "lengthOrThai": 280,
+      "markupEscapePlaceholder": 17,
+      "rawEligible": 60,
+      "notStandaloneString": 3
+    }
+  },
+  "select": {
+    "Settings": {
+      "counts": {
+        "capStratum": 2523,
+        "selected": 36
+      },
+      "strata": {
+        "thai-short": 6,
+        "mixed-mid": 6,
+        "thai-long": 6,
+        "mixed-short": 6,
+        "mixed-long": 6,
+        "thai-mid": 6
+      }
+    },
+    "Contacts": {
+      "counts": {
+        "capStratum": 170,
+        "nearCohort": 1,
+        "selected": 29
+      },
+      "strata": {
+        "thai-short": 6,
+        "thai-mid": 6,
+        "mixed-mid": 5,
+        "thai-long": 6,
+        "mixed-short": 4,
+        "mixed-long": 2
+      }
+    },
+    "Calendar": {
+      "counts": {
+        "nearCohort": 1,
+        "capStratum": 30,
+        "selected": 12
+      },
+      "strata": {
+        "thai-short": 6,
+        "thai-mid": 6
+      }
+    },
+    "DocumentsUI": {
+      "counts": {
+        "capStratum": 33,
+        "nearCohort": 1,
+        "selected": 12
+      },
+      "strata": {
+        "thai-short": 6,
+        "thai-mid": 5,
+        "thai-long": 1
+      }
+    },
+    "Messaging": {
+      "counts": {
+        "capStratum": 89,
+        "nearCohort": 4,
+        "capFamily": 1,
+        "selected": 34
+      },
+      "strata": {
+        "thai-short": 6,
+        "mixed-long": 4,
+        "thai-mid": 6,
+        "mixed-mid": 6,
+        "mixed-short": 6,
+        "thai-long": 6
+      }
+    },
+    "DeskClock": {
+      "counts": {
+        "capStratum": 29,
+        "nearCohort": 1,
+        "selected": 13
+      },
+      "strata": {
+        "thai-short": 6,
+        "thai-mid": 6,
+        "mixed-short": 1
+      }
+    },
+    "Camera2": {
+      "counts": {
+        "capStratum": 41,
+        "capFamily": 1,
+        "selected": 18
+      },
+      "strata": {
+        "thai-mid": 6,
+        "thai-short": 6,
+        "mixed-mid": 1,
+        "mixed-short": 3,
+        "mixed-long": 1,
+        "thai-long": 1
+      }
+    }
+  },
+  "selected": 154,
+  "reviewSample": 59,
+  "selectedStrata": {
+    "thai-short": 42,
+    "mixed-mid": 18,
+    "thai-long": 20,
+    "mixed-short": 20,
+    "mixed-long": 13,
+    "thai-mid": 41
+  },
+  "reviewStrata": {
+    "thai-long": 8,
+    "mixed-long": 7,
+    "thai-mid": 14,
+    "thai-short": 14,
+    "mixed-short": 9,
+    "mixed-mid": 7
+  },
+  "mixedRows": 51,
+  "sourceApps": 7,
+  "officialBenchmarkAccess": false
+}

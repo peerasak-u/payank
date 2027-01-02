@@ -1,0 +1,65 @@
+[
+  {
+    "app": "Settings",
+    "revision": "7c598253ff60f06f8e6fe046f18fd88e9daa72d3",
+    "url": "https://android.googlesource.com/platform/packages/apps/Settings/+/7c598253ff60f06f8e6fe046f18fd88e9daa72d3/res/values-th/strings.xml",
+    "file": "android-settings-th.xml",
+    "sha256": "7225fcde650275200849dc1774e9e20146d514918d2d4dd482aeae75a1fd125b",
+    "fileLicense": "Apache-2.0",
+    "copyrightNotice": "Copyright (C) 2007 The Android Open Source Project"
+  },
+  {
+    "app": "Contacts",
+    "revision": "c326c157541978c180be4e3432327eceb1e66637",
+    "url": "https://android.googlesource.com/platform/packages/apps/Contacts/+/c326c157541978c180be4e3432327eceb1e66637/res/values-th/strings.xml",
+    "file": "Contacts.xml",
+    "sha256": "430ed1eaf9206975a69e214d32acc936e189986f368365159008dc1561615ec7",
+    "fileLicense": "Apache-2.0",
+    "copyrightNotice": "Copyright (C) 2006 The Android Open Source Project"
+  },
+  {
+    "app": "Calendar",
+    "revision": "aaa8ec6e4aeea00708d1637376f04c5b7391ec46",
+    "url": "https://android.googlesource.com/platform/packages/apps/Calendar/+/aaa8ec6e4aeea00708d1637376f04c5b7391ec46/res/values-th/strings.xml",
+    "file": "Calendar.xml",
+    "sha256": "77a2e26adce29e80aeeaa82a4b7bad77f4921cae85b41834b3edfb57cd1e8a57",
+    "fileLicense": "Apache-2.0",
+    "copyrightNotice": "Copyright (C) 2006 The Android Open Source Project"
+  },
+  {
+    "app": "DocumentsUI",
+    "revision": "6b61c8e5a7bcbaaacf4afb8b695c24ca56b369e2",
+    "url": "https://android.googlesource.com/platform/packages/apps/DocumentsUI/+/6b61c8e5a7bcbaaacf4afb8b695c24ca56b369e2/res/values-th/strings.xml",
+    "file": "DocumentsUI.xml",
+    "sha256": "2bf4174fd1baf51cb3ac6348368978ebf5e44983fdeefb6c6c97a14772ef8202",
+    "fileLicense": "Apache-2.0",
+    "copyrightNotice": "Copyright (C) 2013 The Android Open Source Project"
+  },
+  {
+    "app": "Messaging",
+    "revision": "de315b762312dd1a5d2bbd16e62ef2bd123f61e5",
+    "url": "https://android.googlesource.com/platform/packages/apps/Messaging/+/de315b762312dd1a5d2bbd16e62ef2bd123f61e5/res/values-th/strings.xml",
+    "file": "Messaging.xml",
+    "sha256": "3c775cabc50cfab99de7bb43c0e539357ca19b9cf35dff2ad3ce8dd3249509bb",
+    "fileLicense": "Apache-2.0",
+    "copyrightNotice": "Copyright (C) 2015 The Android Open Source Project"
+  },
+  {
+    "app": "DeskClock",
+    "revision": "04e481f37e0b52b74c5a5c7b78b662d1f94e3478",
+    "url": "https://android.googlesource.com/platform/packages/apps/DeskClock/+/04e481f37e0b52b74c5a5c7b78b662d1f94e3478/res/values-th/strings.xml",
+    "file": "DeskClock.xml",
+    "sha256": "36e753bd8af1bea0b3671431d60cfb578956a30858ed767329d92198d2fd52d1",
+    "fileLicense": "Apache-2.0",
+    "copyrightNotice": "Copyright (C) 2016 The Android Open Source Project"
+  },
+  {
+    "app": "Camera2",
+    "revision": "4d11a50c5bc4f024072d89e68f63068803b10989",
+    "url": "https://android.googlesource.com/platform/packages/apps/Camera2/+/4d11a50c5bc4f024072d89e68f63068803b10989/res/values-th/strings.xml",
+    "file": "Camera2.xml",
+    "sha256": "e3f99aa813b2171387f14463c5833c5994ee429194b07cd6c32ac7a7903a1a93",
+    "fileLicense": "Apache-2.0",
+    "copyrightNotice": "Copyright (C) 2007 The Android Open Source Project"
+  }
+]

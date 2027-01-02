@@ -1,0 +1,8 @@
+{
+  "experiment":"T305 AOSP Thai UI domain expansion",
+  "purpose":"training-only novel human-localized short prose and instructions (not natural conversational chat). No prior model output or official benchmark data used for source selection or filtering.",
+  "source":"seven AOSP app repositories, Apache-2.0 file headers, pinned commits; no third-party service content",
+  "extraction":"pure string XML entries with 18–125 normalized chars, Thai >=60% of normalized chars, no placeholders/markup/escapes/control chars; skip exact duplicates, near dedup, cap app/length/mixed strata and source family",
+  "overlap":"normalized NFC + casefold alnum and marks, exact or containment length ratio >=0.6 or char5-Jaccard >=0.8 or containment >=0.95 length ratio >=0.6. Existing v13 and prior newly authored pools only, never read official benchmark.",
+  "review":"review tranche uses independent blind raw text, annotators must obey exact roundtrip SHORT/LONG, LONG cut subset SHORT, legal/grapheme boundaries and uncertainty quarantine. Raw QC alone is not gold and should not be trained until annotations and independent agreement pass."
+}

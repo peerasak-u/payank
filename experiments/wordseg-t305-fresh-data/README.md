@@ -1,0 +1,11 @@
+# T305 — Android Thai localization as new training-only material
+
+The seven pinned Android Open Source Project resource files supply real, naturally localized UI instructions, labels and messages (not authored templates). Each exact XML file contains its own copyright and Apache-2.0 license notice; see source-manifest.json. Preserve source attribution and Apache notices in any redistributed source corpus. This source is a UI/register expansion rather than spontaneous Thai chat or an independent accuracy benchmark.
+
+- Deterministic extraction: standalone pure-text string entries, 18–125 normalized chars, Thai >=60%, no placeholder, escape, embedded XML or control character. Remove only Android resource quotation delimiters; exact Thai visible text remains unchanged.
+- Overlap guard: exact normalized text, near-duplicate containment and char-5 similarity against 11,258 distinct normalized recovered v13 and earlier authored training candidate raw texts only. No official benchmark data, labels, results, or retired supplements were used. Intra-cohort exact/near dedup and caps by source app, resource-key family, length, and mixed script/numeric strata.
+- 154 accepted raw strings across 7 apps; 51 contain Latin/digits. Deterministic blind first tranche 59 rows; untouched remainder 95 rows frozen separately for prospective T309. The raw pool is not gold.
+- First tranche: independent two-reviewer T240 SHORT/LONG annotation, 59/59 valid in both (roundtrip, grapheme/Payank legal, standalone whitespace, nesting). Review1 27 high, review2 57 high. Both high 27, exact SHORT 36, exact LONG 42, strict both-high exact S/L **18 rows**, distributed 2–3 per app. Never relax or re-adjudicate this frozen gate post hoc. Use only strict accepted rows for any trial of the first tranche, and do not claim independent human gold.
+- A source material is not a model improvement. Model transfer must pass separate training-only grouped validation. T309 later prospective masked-gap cohort is separate; its broad matched-repeat gate failed. Do not expose raw/label/prediction rows publicly.
+
+Private files include source XML, author/reviewer labels, provenance, exact training raw and derived excerpts. Aggregate reports and reproducible source-only extraction scripts can be shared after parent review.

@@ -1,0 +1,47 @@
+{
+  "rows": 59,
+  "bothHigh": 27,
+  "exactShort": 36,
+  "exactLong": 42,
+  "withinHighShort": 20,
+  "withinHighLong": 22,
+  "strict": 18,
+  "byApp": {
+    "Camera2": {
+      "rows": 9,
+      "high": 5,
+      "strict": 3
+    },
+    "Settings": {
+      "rows": 12,
+      "high": 5,
+      "strict": 3
+    },
+    "Messaging": {
+      "rows": 12,
+      "high": 5,
+      "strict": 3
+    },
+    "Calendar": {
+      "rows": 4,
+      "high": 2,
+      "strict": 2
+    },
+    "Contacts": {
+      "rows": 12,
+      "high": 3,
+      "strict": 2
+    },
+    "DeskClock": {
+      "rows": 5,
+      "high": 4,
+      "strict": 3
+    },
+    "DocumentsUI": {
+      "rows": 5,
+      "high": 3,
+      "strict": 2
+    }
+  },
+  "strictPolicy": "Two independent exact SHORT and LONG high agreement only, no post-hoc relaxation. No training of uncertain or disagreement rows."
+}
