@@ -1,0 +1,101 @@
+{
+  "pools": [
+    {
+      "outerExcluded": 0,
+      "basePositions": 163810,
+      "partialPositions": 6769,
+      "oldPartialCounts": [
+        4721,
+        2048
+      ],
+      "newPartialCounts": [
+        4579,
+        2190
+      ],
+      "oldPartialMass": [
+        4775.073453307152,
+        1993.926605284214
+      ],
+      "newPartialMass": [
+        4610.560832440853,
+        2158.4392261505127
+      ],
+      "priorControlRatios": [
+        1.0356816940162148,
+        0.9237816757251488
+      ],
+      "massControlCorrectedMass": [
+        4775.073607742786,
+        1993.9266443252563
+      ],
+      "changedPositions": 146,
+      "sameBaseTargetsWeights": true,
+      "exactFeatureMatrixMatched": true
+    },
+    {
+      "outerExcluded": 1,
+      "basePositions": 162481,
+      "partialPositions": 6451,
+      "oldPartialCounts": [
+        4433,
+        2018
+      ],
+      "newPartialCounts": [
+        4304,
+        2147
+      ],
+      "oldPartialMass": [
+        4493.717514097691,
+        1957.2824115753174
+      ],
+      "newPartialMass": [
+        4341.531406998634,
+        2109.4685186743736
+      ],
+      "priorControlRatios": [
+        1.0350535543411548,
+        0.927855710691197
+      ],
+      "massControlCorrectedMass": [
+        4493.717906832695,
+        1957.2824261784554
+      ],
+      "changedPositions": 133,
+      "sameBaseTargetsWeights": true,
+      "exactFeatureMatrixMatched": true
+    },
+    {
+      "outerExcluded": 2,
+      "basePositions": 164639,
+      "partialPositions": 7202,
+      "oldPartialCounts": [
+        4948,
+        2254
+      ],
+      "newPartialCounts": [
+        4797,
+        2405
+      ],
+      "oldPartialMass": [
+        5013.840644359589,
+        2188.1593108177185
+      ],
+      "newPartialMass": [
+        4837.341885566711,
+        2364.6580696105957
+      ],
+      "priorControlRatios": [
+        1.0364867241076139,
+        0.9253597122302158
+      ],
+      "massControlCorrectedMass": [
+        5013.840729773045,
+        2188.1594228744507
+      ],
+      "changedPositions": 151,
+      "sameBaseTargetsWeights": true,
+      "exactFeatureMatrixMatched": true
+    }
+  ],
+  "pass": true
+}

@@ -1,0 +1,98 @@
+{
+  "counts": {
+    "baseRows": 10405,
+    "basePositions": 308202,
+    "partialRows": 293,
+    "partialPositions": 12728,
+    "changedS": 269,
+    "changedL": 113,
+    "jointChanged": 349,
+    "joinToCut": 267,
+    "cutToJoin": 2,
+    "unchangedS": 12459
+  },
+  "changedRoots": 159,
+  "byFold": [
+    {
+      "S": 84,
+      "roots": 55
+    },
+    {
+      "S": 94,
+      "roots": 52
+    },
+    {
+      "S": 91,
+      "roots": 52
+    }
+  ],
+  "support": [
+    {
+      "outerExcluded": 0,
+      "baseFitRows": 5526,
+      "partialFitRows": 152,
+      "strictCertificateRows": 1114,
+      "strictCertificateRoots": 993,
+      "oov": 607,
+      "changes": 146,
+      "changedRootCount": 81,
+      "oldClasses": [
+        126211,
+        44368
+      ],
+      "correctedClasses": [
+        126069,
+        44510
+      ],
+      "pass": true
+    },
+    {
+      "outerExcluded": 1,
+      "baseFitRows": 5506,
+      "partialFitRows": 152,
+      "strictCertificateRows": 1094,
+      "strictCertificateRoots": 998,
+      "oov": 578,
+      "changes": 133,
+      "changedRootCount": 81,
+      "oldClasses": [
+        124662,
+        44270
+      ],
+      "correctedClasses": [
+        124533,
+        44399
+      ],
+      "pass": true
+    },
+    {
+      "outerExcluded": 2,
+      "baseFitRows": 5554,
+      "partialFitRows": 160,
+      "strictCertificateRows": 1110,
+      "strictCertificateRoots": 1005,
+      "oov": 586,
+      "changes": 151,
+      "changedRootCount": 86,
+      "oldClasses": [
+        127133,
+        44708
+      ],
+      "correctedClasses": [
+        126982,
+        44859
+      ],
+      "pass": true
+    }
+  ],
+  "gates": {
+    "changedS": true,
+    "changedRoots": true,
+    "eachFold": true,
+    "unchangedS": true,
+    "certSupport": true
+  },
+  "pass": true,
+  "originalSourceUnchanged": true,
+  "noModelScore": true
+}
