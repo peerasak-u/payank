@@ -1,0 +1,88 @@
+{
+  "scope": "FIT-only raw agreement and online training logs; no gold or held scoring",
+  "rows": 1821,
+  "checks": 14568,
+  "seeds": {
+    "6101": {
+      "D": {
+        "bytes": 96450,
+        "wordSequenceAgreement": 1,
+        "onlineLoss": 0.00683167,
+        "onlineAccuracy": 0.99895
+      },
+      "R": {
+        "bytes": 78196,
+        "wordSequenceAgreement": 0.9697968149368479,
+        "onlineLoss": 0.00866674,
+        "onlineAccuracy": 0.998841,
+        "sizeReduction": 0.18925868325557282,
+        "lossDelta": 0.0018350699999999994,
+        "accuracyDelta": -0.00010900000000002574,
+        "mechanismPass": true
+      },
+      "F": {
+        "bytes": 78069,
+        "wordSequenceAgreement": 0.9697968149368479,
+        "onlineLoss": 0.00861524,
+        "onlineAccuracy": 0.998914,
+        "sizeReduction": 0.19057542768273716,
+        "lossDelta": 0.00178357,
+        "accuracyDelta": -0.000036000000000036,
+        "mechanismPass": true
+      },
+      "U": {
+        "bytes": 72584,
+        "wordSequenceAgreement": 0.9615595826468973,
+        "onlineLoss": 0.00814019,
+        "onlineAccuracy": 0.998805,
+        "sizeReduction": 0.2474442716433385,
+        "lossDelta": 0.0013085200000000005,
+        "accuracyDelta": -0.00014499999999995072,
+        "mechanismPass": true
+      }
+    },
+    "7103": {
+      "D": {
+        "bytes": 96341,
+        "wordSequenceAgreement": 1,
+        "onlineLoss": 0.00672979,
+        "onlineAccuracy": 0.998968
+      },
+      "R": {
+        "bytes": 78026,
+        "wordSequenceAgreement": 0.9686985172981878,
+        "onlineLoss": 0.00863358,
+        "onlineAccuracy": 0.99886,
+        "sizeReduction": 0.1901059777249562,
+        "lossDelta": 0.0019037899999999998,
+        "accuracyDelta": -0.00010799999999999699,
+        "mechanismPass": true
+      },
+      "F": {
+        "bytes": 77834,
+        "wordSequenceAgreement": 0.9659527732015376,
+        "onlineLoss": 0.00863757,
+        "onlineAccuracy": 0.99886,
+        "sizeReduction": 0.19209889870356334,
+        "lossDelta": 0.0019077800000000004,
+        "accuracyDelta": -0.00010799999999999699,
+        "mechanismPass": true
+      },
+      "U": {
+        "bytes": 72934,
+        "wordSequenceAgreement": 0.9593629873695771,
+        "onlineLoss": 0.0081847,
+        "onlineAccuracy": 0.998878,
+        "sizeReduction": 0.24295990284510227,
+        "lossDelta": 0.0014549099999999994,
+        "accuracyDelta": -0.00008999999999992347,
+        "mechanismPass": true
+      }
+    }
+  },
+  "pass": {
+    "R": true,
+    "F": true,
+    "U": true
+  }
+}

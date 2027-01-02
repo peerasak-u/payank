@@ -1,0 +1,16 @@
+{
+  "touched": 420053,
+  "rare": 301422,
+  "rareFraction": 0.7175808766988928,
+  "R_FOverlap": 297389,
+  "R_FDistinctEach": 4033,
+  "mass": {
+    "D": 25203.17943666503,
+    "R": 43288.499032426625,
+    "F": 43288.499032426625,
+    "U": 43288.49945041537
+  },
+  "massRelativeError": 9.65588451207824e-09,
+  "Uconstant": 0.10305485129356384,
+  "exactMatchedSlotCounts": true
+}

@@ -1,0 +1,9 @@
+# T452 — low-support vs frequency-matched vs uniform projection, FIT-only
+Distinct fixed feasibility mechanism after T451 root support audit. Same exact T449 55,243 known gaps, masks, source weights, b20 31-feature QAT 16 epochs and native decoder. R doubles sparsity projection penalty from .06 to .12 for <=2 root buckets; F matches count per native pure-slot/mixed stratum using low occurrence count; U constant 0.103054851 touched, equal total projection penalty mass to R/F. R/F overlap 297,389/301,422 (only 4,033 differ per policy); no root-specific causal conclusion. Per-touched-bucket total penalty mass F=R, U relative error 9.66e−9. D exactly byte-matched 12 checkpoint/config pairs per seed? 6 epochs ×2 files =12 files/seed; all 24 comparisons passed vs T449. Both seeds all policies fitted from zero; no score-driven changes.
+
+| Seed | D stored bytes | R bytes | F bytes | U bytes |
+|---|---:|---:|---:|---:|
+|6101|96,450|78,196|78,069|72,584|
+|7103|96,341|78,026|77,834|72,934|
+
+R/F reduce package 18.93–19.21%; U 24.30–24.74%. All passes the frozen FIT-only mechanism guard: final online training loss increases only .00131–.00191, online classification accuracy decreases .0036–.0145 pp across all policies, raw complete token-sequence agreement to D 95.94–96.98%, 14,568 exact direct/packed token checks and all codec roundtrips. This is same-data training telemetry, NOT held Word F1 or prediction-generalization evidence; 3–4% changed raw text sequences cannot be called improvements. Do not choose a winning production model from FIT-only measurements or tune on official results. U offers strong generic size reduction and R/F slightly greater native sequence agreement, no evidence root-specific advantage. External source QA remains blocked; all exact candidates stored privately and safe code/aggregate published, no weights/raw/labels/predictions publicly, no Pages/main or official evaluation.

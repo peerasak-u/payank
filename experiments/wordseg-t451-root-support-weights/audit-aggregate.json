@@ -1,0 +1,195 @@
+{
+  "scope": "T449 FIT only parameter-bank support; no model or held scoring",
+  "knownGaps": 55243,
+  "roots": 1610,
+  "touchedBuckets": 420053,
+  "rareTouched": 301422,
+  "rareFraction": 0.7175808766988928,
+  "slotMixed": 94301,
+  "supportGroups": [
+    {
+      "supportMin": 1,
+      "supportMax": 1,
+      "buckets": 220832,
+      "occurrences": 226414
+    },
+    {
+      "supportMin": 2,
+      "supportMax": 2,
+      "buckets": 80590,
+      "occurrences": 166203
+    },
+    {
+      "supportMin": 3,
+      "supportMax": 5,
+      "buckets": 70315,
+      "occurrences": 267584
+    },
+    {
+      "supportMin": 6,
+      "supportMax": 15,
+      "buckets": 36025,
+      "occurrences": 328995
+    },
+    {
+      "supportMin": 16,
+      "supportMax": 1073741824,
+      "buckets": 12291,
+      "occurrences": 723337
+    }
+  ],
+  "seeds": {
+    "6101": {
+      "newlyNonzero": 73761,
+      "newlyNonzeroRare": 52479,
+      "rareGainFraction": 0.7114735429291902,
+      "newlyZero": 100,
+      "scopes": {
+        "4": [
+          {
+            "Lo": 1,
+            "Hi": 1,
+            "nonzero": 820,
+            "absWeightOccurrenceMass": 39512
+          },
+          {
+            "Lo": 2,
+            "Hi": 2,
+            "nonzero": 5837,
+            "absWeightOccurrenceMass": 252160
+          },
+          {
+            "Lo": 3,
+            "Hi": 5,
+            "nonzero": 12277,
+            "absWeightOccurrenceMass": 1078232
+          },
+          {
+            "Lo": 6,
+            "Hi": 15,
+            "nonzero": 12972,
+            "absWeightOccurrenceMass": 3049856
+          },
+          {
+            "Lo": 16,
+            "Hi": 1073741824,
+            "nonzero": 7651,
+            "absWeightOccurrenceMass": 21985190
+          }
+        ],
+        "16": [
+          {
+            "Lo": 1,
+            "Hi": 1,
+            "nonzero": 37343,
+            "absWeightOccurrenceMass": 780640
+          },
+          {
+            "Lo": 2,
+            "Hi": 2,
+            "nonzero": 21793,
+            "absWeightOccurrenceMass": 990848
+          },
+          {
+            "Lo": 3,
+            "Hi": 5,
+            "nonzero": 26307,
+            "absWeightOccurrenceMass": 2449952
+          },
+          {
+            "Lo": 6,
+            "Hi": 15,
+            "nonzero": 19153,
+            "absWeightOccurrenceMass": 4788832
+          },
+          {
+            "Lo": 16,
+            "Hi": 1073741824,
+            "nonzero": 8622,
+            "absWeightOccurrenceMass": 25299056
+          }
+        ]
+      }
+    },
+    "7103": {
+      "newlyNonzero": 73504,
+      "newlyNonzeroRare": 52393,
+      "rareGainFraction": 0.7127911406181976,
+      "newlyZero": 106,
+      "scopes": {
+        "4": [
+          {
+            "Lo": 1,
+            "Hi": 1,
+            "nonzero": 757,
+            "absWeightOccurrenceMass": 36608
+          },
+          {
+            "Lo": 2,
+            "Hi": 2,
+            "nonzero": 5788,
+            "absWeightOccurrenceMass": 250496
+          },
+          {
+            "Lo": 3,
+            "Hi": 5,
+            "nonzero": 12260,
+            "absWeightOccurrenceMass": 1083888
+          },
+          {
+            "Lo": 6,
+            "Hi": 15,
+            "nonzero": 13179,
+            "absWeightOccurrenceMass": 3082064
+          },
+          {
+            "Lo": 16,
+            "Hi": 1073741824,
+            "nonzero": 7606,
+            "absWeightOccurrenceMass": 21211366
+          }
+        ],
+        "16": [
+          {
+            "Lo": 1,
+            "Hi": 1,
+            "nonzero": 37423,
+            "absWeightOccurrenceMass": 780176
+          },
+          {
+            "Lo": 2,
+            "Hi": 2,
+            "nonzero": 21515,
+            "absWeightOccurrenceMass": 980528
+          },
+          {
+            "Lo": 3,
+            "Hi": 5,
+            "nonzero": 26117,
+            "absWeightOccurrenceMass": 2428880
+          },
+          {
+            "Lo": 6,
+            "Hi": 15,
+            "nonzero": 19281,
+            "absWeightOccurrenceMass": 4821968
+          },
+          {
+            "Lo": 16,
+            "Hi": 1073741824,
+            "nonzero": 8652,
+            "absWeightOccurrenceMass": 25783102
+          }
+        ]
+      }
+    }
+  },
+  "placeboPotential": {
+    "exactOccurrenceAndSlotStrata": 2470,
+    "variableStrata": 135,
+    "variableBuckets": 86836,
+    "variableRareBuckets": 4491,
+    "rareVariableFraction": 0.014899376953241634
+  },
+  "mechanismGate": true
+}

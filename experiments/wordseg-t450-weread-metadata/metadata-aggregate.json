@@ -1,0 +1,25 @@
+{
+  "source": "WeRead category index metadata only",
+  "categories": {
+    "articles": {
+      "indexPages": 2,
+      "uniquePosts": 7
+    },
+    "review": {
+      "indexPages": 1,
+      "uniquePosts": 6
+    },
+    "book-recommend": {
+      "indexPages": 1,
+      "uniquePosts": 3
+    },
+    "tips-and-tricks": {
+      "indexPages": 1,
+      "uniquePosts": 2
+    }
+  },
+  "optimisticUniquePosts": 18,
+  "optimisticDistinctRootsUpperBound": 18,
+  "minimumPrereq": 65,
+  "pass": false
+}
