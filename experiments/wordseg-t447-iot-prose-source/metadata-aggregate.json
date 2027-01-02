@@ -1,0 +1,42 @@
+{
+  "pinnedCommit": "4cdce609c10750ed239d81ad308557844d010647",
+  "treeEntries": 5261,
+  "htmlPaths": 309,
+  "candidateSeriesRoots": 169,
+  "byCategory": {
+    "arduino": {
+      "roots": 31,
+      "selected": 12
+    },
+    "electronics": {
+      "roots": 44,
+      "selected": 12
+    },
+    "esp32": {
+      "roots": 35,
+      "selected": 12
+    },
+    "fpga": {
+      "roots": 26,
+      "selected": 12
+    },
+    "sensors": {
+      "roots": 13,
+      "selected": 12
+    },
+    "micropython": {
+      "roots": 4,
+      "selected": 4
+    },
+    "mbedos": {
+      "roots": 9,
+      "selected": 9
+    },
+    "rpi-rp2040": {
+      "roots": 7,
+      "selected": 7
+    }
+  },
+  "selected": 80,
+  "pass": true
+}

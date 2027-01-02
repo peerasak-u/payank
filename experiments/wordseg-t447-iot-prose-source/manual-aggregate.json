@@ -1,0 +1,17 @@
+{
+  "candidates": 227,
+  "accepted": 82,
+  "vetoed": 145,
+  "roots": 55,
+  "categories": {
+    "sensors": 16,
+    "arduino": 15,
+    "esp32": 14,
+    "fpga": 10,
+    "rpi-rp2040": 4,
+    "electronics": 10,
+    "mbedos": 9,
+    "micropython": 4
+  },
+  "pass": false
+}
