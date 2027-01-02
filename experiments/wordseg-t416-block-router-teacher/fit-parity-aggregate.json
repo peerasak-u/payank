@@ -1,0 +1,53 @@
+{
+  "scope": "Unlabeled source-fit text challenge only",
+  "ridgeParityMax": 1.3877787807814457e-16,
+  "sources": [
+    {
+      "source": 0,
+      "rows": 1423,
+      "abstain": 120,
+      "blocks": 638,
+      "selected": 105,
+      "IvsRHard": 110,
+      "FvsRHard": 580,
+      "added": 106,
+      "removed": 4,
+      "IvsRRoots": 92,
+      "FvsRRoots": 353,
+      "pass": true
+    },
+    {
+      "source": 1,
+      "rows": 1354,
+      "abstain": 112,
+      "blocks": 609,
+      "selected": 123,
+      "IvsRHard": 132,
+      "FvsRHard": 523,
+      "added": 123,
+      "removed": 9,
+      "IvsRRoots": 110,
+      "FvsRRoots": 342,
+      "pass": true
+    },
+    {
+      "source": 2,
+      "rows": 1385,
+      "abstain": 123,
+      "blocks": 667,
+      "selected": 207,
+      "IvsRHard": 217,
+      "FvsRHard": 527,
+      "added": 214,
+      "removed": 3,
+      "IvsRRoots": 169,
+      "FvsRRoots": 320,
+      "pass": true
+    }
+  ],
+  "zeroFixedIllegalChanges": true,
+  "wholeBlockParity": true,
+  "allIAndAllJParity": true,
+  "exactFallback": true,
+  "pass": true
+}

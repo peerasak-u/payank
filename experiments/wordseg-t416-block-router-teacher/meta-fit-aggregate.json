@@ -1,0 +1,32 @@
+{
+  "checks": [
+    {
+      "source": 0,
+      "blocks": 824,
+      "roots": 498,
+      "normalEquationMaxResidual": 6.938893903907228e-17,
+      "condition": 898.1897561117269,
+      "FP32CastMax": 6.541119756953151e-09
+    },
+    {
+      "source": 1,
+      "blocks": 779,
+      "roots": 476,
+      "normalEquationMaxResidual": 4.85722573273506e-17,
+      "condition": 820.8360573311187,
+      "FP32CastMax": 1.4762068345497426e-08
+    },
+    {
+      "source": 2,
+      "blocks": 796,
+      "roots": 464,
+      "normalEquationMaxResidual": 4.163336342344337e-17,
+      "condition": 863.6279370477654,
+      "FP32CastMax": 1.0605596179047438e-08
+    }
+  ],
+  "pass": true,
+  "ridge": 0.01,
+  "features": 26,
+  "heads": 4
+}

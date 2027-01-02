@@ -1,0 +1,21 @@
+# T416 — whole-disagreement-block teacher: safety passes, retention fails; REJECT
+
+Frozen design SHA256 0ce9a06f4f60febcd9462a275f7461344ffbbd1641d9bbfcf96402e3561e2325. All 4,556 previously assigned T413/T414/T415 certificate roots (masked and nonstrict included) excluded from both fit and cert; their row labels were not parsed by T416. Prior exact original full geometry receipt (98.896% retained hard S) reused, new remaining row/matrix replay exact. Fixed one-time 25% SHA partition, no reroll: 3,673 fit roots, 1,216 fresh cert roots, 1,109 strict distinct cert rows. Six pools725–763 strict rows and566–632 long OOV. Final source known40,750–42,634, internal S1473–1577; all twelve fourfold inner fits know29,844–32,527, internal S1085–1206 and >=521 S-tag roots. All original support gates pass. No old cert model state reused.
+
+30 zero-init matched ordinary I/J terminal ep2 fits, exact paired run/known/feature/update counts, same initial weights. 2,000 original chain math cases, 42,192 derivative checks; 1,800 actual quantized C++/JS verification runs, 42,646 gaps, max posterior1.405e−13. 4,000 synthetic disjoint-block cases, 40,000 exact count checks, 96 actual native synthetic outputs. Genuine inner OOF strict meta blocks per source824/779/796, across498/476/464 roots; positive/negative support all pass; OOV descriptive from actual subteacher fit complement, not a feature/objective. Four fixed root-balanced ridge heads, original regularization .01, FP32 parity max1.39e−16. Unlabeled actual final source-fit R vs I 110/132/217 hard changes (92/110/169 roots), R vs fixed F580/523/527; all nontriviality gates pass. Actual native chosen full block parity, all I/all J exact, original immutable bits and dot/ฯ fallback unchanged. On already-used strict nondotted inner OOF rows, exact additivity verified 3,036 rows, 2,401 blocks, 30,360 count comparisons. No held threshold selection.
+
+## Actual fresh source-only certificate
+| Arm | Word F1 % | Long raw OOV recall % | Short 1–3 recall % | Extra cuts | Misses |
+|---|---:|---:|---:|---:|---:|
+| I independent |78.98442|50.18041|86.13101|3490|3630|
+| J joint |80.93069|50.54122|89.60594|3800|2717|
+| F fixed J nondot/I dot |80.77745|50.09714|89.30911|3754|2811|
+| R gated blocks |79.98468|51.73467|88.32139|3671|3135|
+
+R−I Word +1.00026pp, paired root CI[+.80360,+1.20188]; OOV +1.55426pp CI[+.90774,+2.24753]; short +2.19038pp, misses−495. **All 6/6 actual source pools** point nonloss Word/OOV/short and misses vs I, whereas J and F pass only2/6 each. R chooses696/3,030 blocks, 344 whole-text fallback, 17,744 token checks, 984 roots. This is actual source robustness signal, not independent/official/student gain.
+
+R−J Word−.94601pp CI[−1.38192,−.51519], OOV+1.19345 CI[−.40662,+2.79847]; R−F Word−.79276pp CI[−1.21188,−.38928], OOV+1.63752 CI[+.16806,+3.11598]. Both Word retention gates and OOV CI retention vs J fail. Fixed abstention improves reliability vs I but consumes too much J/F Word gain; cannot claim victory merely from all-six safety. Frozen gate remains REJECT, no student, no threshold/feature/routing adjustment, no selection of J/F/R, no cert reuse. All four models teacher-only, no runtime sizes/speed changes claimed.
+
+Execution correction: first invocation failed before any actual text prediction/count/score because coefficient array was passed as text. Exact one-line adapter argument order corrected before first actual certificate scoring. Both private manifests and original source preserved; verified all  other frozen parameters, gates, split and checkpoints byte-identical. No score-driven rerun. See EXECUTION-RECEIPT.md.
+
+Safe code and aggregate allowlist in SAFE-FILES.txt; private membership, matrices, weights, meta features, fixture values, coefficients, root score counts, private hashes/logs stay private. No official/retired/independent evaluation, no new training dataset, no public publication. Reproduce only on authorized private original source: readiness.mjs, compile/test chain and router, train.sh, verify-teacher.mjs, meta-data.mjs, fit-meta.py, fit-parity.mjs, verify-meta-additivity.mjs, frozen certificate.mjs once and aggregate.py. No subsequent rerun on this certificate.

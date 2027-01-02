@@ -1,0 +1,699 @@
+{
+  "matched": true,
+  "tablesPerArm": 4,
+  "tableBits": 18,
+  "codeBits": 2,
+  "paddedCheckpointBytes": 262148,
+  "runs": [
+    {
+      "source": 0,
+      "inner": "final",
+      "independent": [
+        {
+          "epoch": 1,
+          "runs": 2705,
+          "known": 42634,
+          "featureOccurrences": 2681640,
+          "weightUpdates": 9986148,
+          "codeChanges": 23910,
+          "meanNLLPerRunKnown": 0.201071
+        },
+        {
+          "epoch": 2,
+          "runs": 2705,
+          "known": 42634,
+          "featureOccurrences": 2681640,
+          "weightUpdates": 9986148,
+          "codeChanges": 18668,
+          "meanNLLPerRunKnown": 0.0802004
+        }
+      ],
+      "joint": [
+        {
+          "epoch": 1,
+          "runs": 2705,
+          "known": 42634,
+          "featureOccurrences": 2681640,
+          "weightUpdates": 9986148,
+          "codeChanges": 18953,
+          "meanNLLPerRunKnown": 0.166451
+        },
+        {
+          "epoch": 2,
+          "runs": 2705,
+          "known": 42634,
+          "featureOccurrences": 2681640,
+          "weightUpdates": 9986148,
+          "codeChanges": 14269,
+          "meanNLLPerRunKnown": 0.059397
+        }
+      ],
+      "sameInitialWeights": true,
+      "differentFinalWeights": true
+    },
+    {
+      "source": 0,
+      "inner": 0,
+      "independent": [
+        {
+          "epoch": 1,
+          "runs": 2023,
+          "known": 31566,
+          "featureOccurrences": 1984326,
+          "weightUpdates": 7393272,
+          "codeChanges": 19042,
+          "meanNLLPerRunKnown": 0.212509
+        },
+        {
+          "epoch": 2,
+          "runs": 2023,
+          "known": 31566,
+          "featureOccurrences": 1984326,
+          "weightUpdates": 7393272,
+          "codeChanges": 15049,
+          "meanNLLPerRunKnown": 0.0927204
+        }
+      ],
+      "joint": [
+        {
+          "epoch": 1,
+          "runs": 2023,
+          "known": 31566,
+          "featureOccurrences": 1984326,
+          "weightUpdates": 7393272,
+          "codeChanges": 14574,
+          "meanNLLPerRunKnown": 0.181791
+        },
+        {
+          "epoch": 2,
+          "runs": 2023,
+          "known": 31566,
+          "featureOccurrences": 1984326,
+          "weightUpdates": 7393272,
+          "codeChanges": 10929,
+          "meanNLLPerRunKnown": 0.0672994
+        }
+      ],
+      "sameInitialWeights": true,
+      "differentFinalWeights": true
+    },
+    {
+      "source": 0,
+      "inner": 1,
+      "independent": [
+        {
+          "epoch": 1,
+          "runs": 2017,
+          "known": 32159,
+          "featureOccurrences": 2022382,
+          "weightUpdates": 7531308,
+          "codeChanges": 18079,
+          "meanNLLPerRunKnown": 0.213907
+        },
+        {
+          "epoch": 2,
+          "runs": 2017,
+          "known": 32159,
+          "featureOccurrences": 2022382,
+          "weightUpdates": 7531308,
+          "codeChanges": 14922,
+          "meanNLLPerRunKnown": 0.0987744
+        }
+      ],
+      "joint": [
+        {
+          "epoch": 1,
+          "runs": 2017,
+          "known": 32159,
+          "featureOccurrences": 2022382,
+          "weightUpdates": 7531308,
+          "codeChanges": 13597,
+          "meanNLLPerRunKnown": 0.178918
+        },
+        {
+          "epoch": 2,
+          "runs": 2017,
+          "known": 32159,
+          "featureOccurrences": 2022382,
+          "weightUpdates": 7531308,
+          "codeChanges": 11243,
+          "meanNLLPerRunKnown": 0.0701643
+        }
+      ],
+      "sameInitialWeights": true,
+      "differentFinalWeights": true
+    },
+    {
+      "source": 0,
+      "inner": 2,
+      "independent": [
+        {
+          "epoch": 1,
+          "runs": 2020,
+          "known": 31650,
+          "featureOccurrences": 1991512,
+          "weightUpdates": 7419288,
+          "codeChanges": 19415,
+          "meanNLLPerRunKnown": 0.213834
+        },
+        {
+          "epoch": 2,
+          "runs": 2020,
+          "known": 31650,
+          "featureOccurrences": 1991512,
+          "weightUpdates": 7419288,
+          "codeChanges": 15292,
+          "meanNLLPerRunKnown": 0.0950473
+        }
+      ],
+      "joint": [
+        {
+          "epoch": 1,
+          "runs": 2020,
+          "known": 31650,
+          "featureOccurrences": 1991512,
+          "weightUpdates": 7419288,
+          "codeChanges": 14208,
+          "meanNLLPerRunKnown": 0.181992
+        },
+        {
+          "epoch": 2,
+          "runs": 2020,
+          "known": 31650,
+          "featureOccurrences": 1991512,
+          "weightUpdates": 7419288,
+          "codeChanges": 11675,
+          "meanNLLPerRunKnown": 0.071572
+        }
+      ],
+      "sameInitialWeights": true,
+      "differentFinalWeights": true
+    },
+    {
+      "source": 0,
+      "inner": 3,
+      "independent": [
+        {
+          "epoch": 1,
+          "runs": 2055,
+          "known": 32527,
+          "featureOccurrences": 2046700,
+          "weightUpdates": 7614576,
+          "codeChanges": 18075,
+          "meanNLLPerRunKnown": 0.209846
+        },
+        {
+          "epoch": 2,
+          "runs": 2055,
+          "known": 32527,
+          "featureOccurrences": 2046700,
+          "weightUpdates": 7614576,
+          "codeChanges": 15317,
+          "meanNLLPerRunKnown": 0.0922475
+        }
+      ],
+      "joint": [
+        {
+          "epoch": 1,
+          "runs": 2055,
+          "known": 32527,
+          "featureOccurrences": 2046700,
+          "weightUpdates": 7614576,
+          "codeChanges": 14353,
+          "meanNLLPerRunKnown": 0.178503
+        },
+        {
+          "epoch": 2,
+          "runs": 2055,
+          "known": 32527,
+          "featureOccurrences": 2046700,
+          "weightUpdates": 7614576,
+          "codeChanges": 12023,
+          "meanNLLPerRunKnown": 0.0678639
+        }
+      ],
+      "sameInitialWeights": true,
+      "differentFinalWeights": true
+    },
+    {
+      "source": 1,
+      "inner": "final",
+      "independent": [
+        {
+          "epoch": 1,
+          "runs": 2670,
+          "known": 40750,
+          "featureOccurrences": 2567862,
+          "weightUpdates": 9550024,
+          "codeChanges": 23348,
+          "meanNLLPerRunKnown": 0.192551
+        },
+        {
+          "epoch": 2,
+          "runs": 2670,
+          "known": 40750,
+          "featureOccurrences": 2567862,
+          "weightUpdates": 9550024,
+          "codeChanges": 17563,
+          "meanNLLPerRunKnown": 0.0795283
+        }
+      ],
+      "joint": [
+        {
+          "epoch": 1,
+          "runs": 2670,
+          "known": 40750,
+          "featureOccurrences": 2567862,
+          "weightUpdates": 9550024,
+          "codeChanges": 17535,
+          "meanNLLPerRunKnown": 0.161418
+        },
+        {
+          "epoch": 2,
+          "runs": 2670,
+          "known": 40750,
+          "featureOccurrences": 2567862,
+          "weightUpdates": 9550024,
+          "codeChanges": 13035,
+          "meanNLLPerRunKnown": 0.058756
+        }
+      ],
+      "sameInitialWeights": true,
+      "differentFinalWeights": true
+    },
+    {
+      "source": 1,
+      "inner": 0,
+      "independent": [
+        {
+          "epoch": 1,
+          "runs": 2006,
+          "known": 30626,
+          "featureOccurrences": 1929608,
+          "weightUpdates": 7178172,
+          "codeChanges": 18451,
+          "meanNLLPerRunKnown": 0.213214
+        },
+        {
+          "epoch": 2,
+          "runs": 2006,
+          "known": 30626,
+          "featureOccurrences": 1929608,
+          "weightUpdates": 7178172,
+          "codeChanges": 13828,
+          "meanNLLPerRunKnown": 0.0865881
+        }
+      ],
+      "joint": [
+        {
+          "epoch": 1,
+          "runs": 2006,
+          "known": 30626,
+          "featureOccurrences": 1929608,
+          "weightUpdates": 7178172,
+          "codeChanges": 13396,
+          "meanNLLPerRunKnown": 0.174878
+        },
+        {
+          "epoch": 2,
+          "runs": 2006,
+          "known": 30626,
+          "featureOccurrences": 1929608,
+          "weightUpdates": 7178172,
+          "codeChanges": 10500,
+          "meanNLLPerRunKnown": 0.0632935
+        }
+      ],
+      "sameInitialWeights": true,
+      "differentFinalWeights": true
+    },
+    {
+      "source": 1,
+      "inner": 1,
+      "independent": [
+        {
+          "epoch": 1,
+          "runs": 1958,
+          "known": 29844,
+          "featureOccurrences": 1881276,
+          "weightUpdates": 6994516,
+          "codeChanges": 17116,
+          "meanNLLPerRunKnown": 0.206844
+        },
+        {
+          "epoch": 2,
+          "runs": 1958,
+          "known": 29844,
+          "featureOccurrences": 1881276,
+          "weightUpdates": 6994516,
+          "codeChanges": 14841,
+          "meanNLLPerRunKnown": 0.0927237
+        }
+      ],
+      "joint": [
+        {
+          "epoch": 1,
+          "runs": 1958,
+          "known": 29844,
+          "featureOccurrences": 1881276,
+          "weightUpdates": 6994516,
+          "codeChanges": 13256,
+          "meanNLLPerRunKnown": 0.177806
+        },
+        {
+          "epoch": 2,
+          "runs": 1958,
+          "known": 29844,
+          "featureOccurrences": 1881276,
+          "weightUpdates": 6994516,
+          "codeChanges": 10744,
+          "meanNLLPerRunKnown": 0.0665266
+        }
+      ],
+      "sameInitialWeights": true,
+      "differentFinalWeights": true
+    },
+    {
+      "source": 1,
+      "inner": 2,
+      "independent": [
+        {
+          "epoch": 1,
+          "runs": 2007,
+          "known": 31088,
+          "featureOccurrences": 1957634,
+          "weightUpdates": 7275496,
+          "codeChanges": 18067,
+          "meanNLLPerRunKnown": 0.211168
+        },
+        {
+          "epoch": 2,
+          "runs": 2007,
+          "known": 31088,
+          "featureOccurrences": 1957634,
+          "weightUpdates": 7275496,
+          "codeChanges": 14343,
+          "meanNLLPerRunKnown": 0.0895376
+        }
+      ],
+      "joint": [
+        {
+          "epoch": 1,
+          "runs": 2007,
+          "known": 31088,
+          "featureOccurrences": 1957634,
+          "weightUpdates": 7275496,
+          "codeChanges": 13762,
+          "meanNLLPerRunKnown": 0.177725
+        },
+        {
+          "epoch": 2,
+          "runs": 2007,
+          "known": 31088,
+          "featureOccurrences": 1957634,
+          "weightUpdates": 7275496,
+          "codeChanges": 10603,
+          "meanNLLPerRunKnown": 0.0667391
+        }
+      ],
+      "sameInitialWeights": true,
+      "differentFinalWeights": true
+    },
+    {
+      "source": 1,
+      "inner": 3,
+      "independent": [
+        {
+          "epoch": 1,
+          "runs": 2039,
+          "known": 30692,
+          "featureOccurrences": 1935068,
+          "weightUpdates": 7201888,
+          "codeChanges": 17259,
+          "meanNLLPerRunKnown": 0.210297
+        },
+        {
+          "epoch": 2,
+          "runs": 2039,
+          "known": 30692,
+          "featureOccurrences": 1935068,
+          "weightUpdates": 7201888,
+          "codeChanges": 14898,
+          "meanNLLPerRunKnown": 0.0937527
+        }
+      ],
+      "joint": [
+        {
+          "epoch": 1,
+          "runs": 2039,
+          "known": 30692,
+          "featureOccurrences": 1935068,
+          "weightUpdates": 7201888,
+          "codeChanges": 12764,
+          "meanNLLPerRunKnown": 0.177286
+        },
+        {
+          "epoch": 2,
+          "runs": 2039,
+          "known": 30692,
+          "featureOccurrences": 1935068,
+          "weightUpdates": 7201888,
+          "codeChanges": 10640,
+          "meanNLLPerRunKnown": 0.0634912
+        }
+      ],
+      "sameInitialWeights": true,
+      "differentFinalWeights": true
+    },
+    {
+      "source": 2,
+      "inner": "final",
+      "independent": [
+        {
+          "epoch": 1,
+          "runs": 2665,
+          "known": 41340,
+          "featureOccurrences": 2606478,
+          "weightUpdates": 9708852,
+          "codeChanges": 24890,
+          "meanNLLPerRunKnown": 0.204855
+        },
+        {
+          "epoch": 2,
+          "runs": 2665,
+          "known": 41340,
+          "featureOccurrences": 2606478,
+          "weightUpdates": 9708852,
+          "codeChanges": 19095,
+          "meanNLLPerRunKnown": 0.0836689
+        }
+      ],
+      "joint": [
+        {
+          "epoch": 1,
+          "runs": 2665,
+          "known": 41340,
+          "featureOccurrences": 2606478,
+          "weightUpdates": 9708852,
+          "codeChanges": 18208,
+          "meanNLLPerRunKnown": 0.168631
+        },
+        {
+          "epoch": 2,
+          "runs": 2665,
+          "known": 41340,
+          "featureOccurrences": 2606478,
+          "weightUpdates": 9708852,
+          "codeChanges": 14086,
+          "meanNLLPerRunKnown": 0.0593531
+        }
+      ],
+      "sameInitialWeights": true,
+      "differentFinalWeights": true
+    },
+    {
+      "source": 2,
+      "inner": 0,
+      "independent": [
+        {
+          "epoch": 1,
+          "runs": 1941,
+          "known": 30573,
+          "featureOccurrences": 1927432,
+          "weightUpdates": 7171788,
+          "codeChanges": 18530,
+          "meanNLLPerRunKnown": 0.216051
+        },
+        {
+          "epoch": 2,
+          "runs": 1941,
+          "known": 30573,
+          "featureOccurrences": 1927432,
+          "weightUpdates": 7171788,
+          "codeChanges": 15630,
+          "meanNLLPerRunKnown": 0.0964086
+        }
+      ],
+      "joint": [
+        {
+          "epoch": 1,
+          "runs": 1941,
+          "known": 30573,
+          "featureOccurrences": 1927432,
+          "weightUpdates": 7171788,
+          "codeChanges": 13627,
+          "meanNLLPerRunKnown": 0.180727
+        },
+        {
+          "epoch": 2,
+          "runs": 1941,
+          "known": 30573,
+          "featureOccurrences": 1927432,
+          "weightUpdates": 7171788,
+          "codeChanges": 10795,
+          "meanNLLPerRunKnown": 0.0680768
+        }
+      ],
+      "sameInitialWeights": true,
+      "differentFinalWeights": true
+    },
+    {
+      "source": 2,
+      "inner": 1,
+      "independent": [
+        {
+          "epoch": 1,
+          "runs": 2036,
+          "known": 31218,
+          "featureOccurrences": 1968046,
+          "weightUpdates": 7331380,
+          "codeChanges": 17892,
+          "meanNLLPerRunKnown": 0.211394
+        },
+        {
+          "epoch": 2,
+          "runs": 2036,
+          "known": 31218,
+          "featureOccurrences": 1968046,
+          "weightUpdates": 7331380,
+          "codeChanges": 14839,
+          "meanNLLPerRunKnown": 0.0930931
+        }
+      ],
+      "joint": [
+        {
+          "epoch": 1,
+          "runs": 2036,
+          "known": 31218,
+          "featureOccurrences": 1968046,
+          "weightUpdates": 7331380,
+          "codeChanges": 13747,
+          "meanNLLPerRunKnown": 0.176572
+        },
+        {
+          "epoch": 2,
+          "runs": 2036,
+          "known": 31218,
+          "featureOccurrences": 1968046,
+          "weightUpdates": 7331380,
+          "codeChanges": 10831,
+          "meanNLLPerRunKnown": 0.068019
+        }
+      ],
+      "sameInitialWeights": true,
+      "differentFinalWeights": true
+    },
+    {
+      "source": 2,
+      "inner": 2,
+      "independent": [
+        {
+          "epoch": 1,
+          "runs": 2003,
+          "known": 31343,
+          "featureOccurrences": 1976970,
+          "weightUpdates": 7367796,
+          "codeChanges": 17313,
+          "meanNLLPerRunKnown": 0.20842
+        },
+        {
+          "epoch": 2,
+          "runs": 2003,
+          "known": 31343,
+          "featureOccurrences": 1976970,
+          "weightUpdates": 7367796,
+          "codeChanges": 14590,
+          "meanNLLPerRunKnown": 0.0934838
+        }
+      ],
+      "joint": [
+        {
+          "epoch": 1,
+          "runs": 2003,
+          "known": 31343,
+          "featureOccurrences": 1976970,
+          "weightUpdates": 7367796,
+          "codeChanges": 14112,
+          "meanNLLPerRunKnown": 0.18392
+        },
+        {
+          "epoch": 2,
+          "runs": 2003,
+          "known": 31343,
+          "featureOccurrences": 1976970,
+          "weightUpdates": 7367796,
+          "codeChanges": 10653,
+          "meanNLLPerRunKnown": 0.0681863
+        }
+      ],
+      "sameInitialWeights": true,
+      "differentFinalWeights": true
+    },
+    {
+      "source": 2,
+      "inner": 3,
+      "independent": [
+        {
+          "epoch": 1,
+          "runs": 2015,
+          "known": 30886,
+          "featureOccurrences": 1946986,
+          "weightUpdates": 7255592,
+          "codeChanges": 18077,
+          "meanNLLPerRunKnown": 0.212782
+        },
+        {
+          "epoch": 2,
+          "runs": 2015,
+          "known": 30886,
+          "featureOccurrences": 1946986,
+          "weightUpdates": 7255592,
+          "codeChanges": 15557,
+          "meanNLLPerRunKnown": 0.0881223
+        }
+      ],
+      "joint": [
+        {
+          "epoch": 1,
+          "runs": 2015,
+          "known": 30886,
+          "featureOccurrences": 1946986,
+          "weightUpdates": 7255592,
+          "codeChanges": 13734,
+          "meanNLLPerRunKnown": 0.181831
+        },
+        {
+          "epoch": 2,
+          "runs": 2015,
+          "known": 30886,
+          "featureOccurrences": 1946986,
+          "weightUpdates": 7255592,
+          "codeChanges": 11121,
+          "meanNLLPerRunKnown": 0.0649105
+        }
+      ],
+      "sameInitialWeights": true,
+      "differentFinalWeights": true
+    }
+  ]
+}
