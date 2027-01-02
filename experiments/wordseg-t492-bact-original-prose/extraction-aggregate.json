@@ -1,0 +1,25 @@
+{
+  "selectedDocs": 176,
+  "sourceGeometryRightsCheckedDocs": 155,
+  "candidateRows": 103,
+  "rootsWithCandidates": 54,
+  "possibleMax2PerRoot": 86,
+  "years": {
+    "2004": 12,
+    "2005": 7,
+    "2006": 10,
+    "2007": 11,
+    "2008": 8,
+    "2009": 5,
+    "2010": 1
+  },
+  "rejectCounts": {
+    "nonproseMarkup": 433,
+    "ThaiRatio": 49,
+    "length": 126,
+    "bodyProvenanceRisk": 14,
+    "riskyOrIncomplete": 29,
+    "titleRisk": 7
+  },
+  "preManualPass": false
+}
