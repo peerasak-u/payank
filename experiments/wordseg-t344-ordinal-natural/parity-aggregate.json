@@ -1,0 +1,383 @@
+{
+  "rows": 10698,
+  "foldTotals": [
+    [
+      [
+        [
+          25187,
+          28741,
+          27600,
+          708,
+          1323
+        ],
+        [
+          24366,
+          27238,
+          26746,
+          816,
+          1308
+        ],
+        [
+          24021,
+          27321,
+          26350,
+          722,
+          1302
+        ]
+      ],
+      [
+        [
+          25216,
+          28874,
+          27600,
+          681,
+          1323
+        ],
+        [
+          24338,
+          27154,
+          26746,
+          800,
+          1308
+        ],
+        [
+          24113,
+          27613,
+          26350,
+          691,
+          1302
+        ]
+      ],
+      [
+        [
+          25291,
+          29077,
+          27600,
+          687,
+          1323
+        ],
+        [
+          24438,
+          27491,
+          26746,
+          771,
+          1308
+        ],
+        [
+          24060,
+          27452,
+          26350,
+          731,
+          1302
+        ]
+      ],
+      [
+        [
+          25261,
+          29064,
+          27600,
+          676,
+          1323
+        ],
+        [
+          24518,
+          27511,
+          26746,
+          776,
+          1308
+        ],
+        [
+          24071,
+          27681,
+          26350,
+          698,
+          1302
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          25135,
+          28764,
+          27600,
+          708,
+          1323
+        ],
+        [
+          24453,
+          27305,
+          26746,
+          806,
+          1308
+        ],
+        [
+          24040,
+          27486,
+          26350,
+          696,
+          1302
+        ]
+      ],
+      [
+        [
+          25008,
+          28236,
+          27600,
+          772,
+          1323
+        ],
+        [
+          24480,
+          27326,
+          26746,
+          817,
+          1308
+        ],
+        [
+          24024,
+          27106,
+          26350,
+          765,
+          1302
+        ]
+      ],
+      [
+        [
+          25166,
+          28463,
+          27600,
+          777,
+          1323
+        ],
+        [
+          24496,
+          27508,
+          26746,
+          786,
+          1308
+        ],
+        [
+          24022,
+          27159,
+          26350,
+          779,
+          1302
+        ]
+      ],
+      [
+        [
+          25139,
+          28495,
+          27600,
+          767,
+          1323
+        ],
+        [
+          24523,
+          27558,
+          26746,
+          781,
+          1308
+        ],
+        [
+          24044,
+          27186,
+          26350,
+          760,
+          1302
+        ]
+      ]
+    ]
+  ],
+  "parity": [
+    [
+      [
+        {
+          "seed": 6101,
+          "width": "base",
+          "fold": 0,
+          "scoreChecks": 0,
+          "tokenChecks": 0
+        },
+        {
+          "seed": 6101,
+          "width": "base",
+          "fold": 1,
+          "scoreChecks": 0,
+          "tokenChecks": 0
+        },
+        {
+          "seed": 6101,
+          "width": "base",
+          "fold": 2,
+          "scoreChecks": 0,
+          "tokenChecks": 0
+        }
+      ],
+      [
+        {
+          "seed": 6101,
+          "width": "repeat",
+          "fold": 0,
+          "scoreChecks": 110106,
+          "tokenChecks": 3578
+        },
+        {
+          "seed": 6101,
+          "width": "repeat",
+          "fold": 1,
+          "scoreChecks": 110719,
+          "tokenChecks": 3595
+        },
+        {
+          "seed": 6101,
+          "width": "repeat",
+          "fold": 2,
+          "scoreChecks": 108364,
+          "tokenChecks": 3525
+        }
+      ],
+      [
+        {
+          "seed": 6101,
+          "width": "new",
+          "fold": 0,
+          "scoreChecks": 110106,
+          "tokenChecks": 3578
+        },
+        {
+          "seed": 6101,
+          "width": "new",
+          "fold": 1,
+          "scoreChecks": 110719,
+          "tokenChecks": 3595
+        },
+        {
+          "seed": 6101,
+          "width": "new",
+          "fold": 2,
+          "scoreChecks": 108364,
+          "tokenChecks": 3525
+        }
+      ],
+      [
+        {
+          "seed": 6101,
+          "width": "T341new",
+          "fold": 0,
+          "scoreChecks": 0,
+          "tokenChecks": 0
+        },
+        {
+          "seed": 6101,
+          "width": "T341new",
+          "fold": 1,
+          "scoreChecks": 0,
+          "tokenChecks": 0
+        },
+        {
+          "seed": 6101,
+          "width": "T341new",
+          "fold": 2,
+          "scoreChecks": 0,
+          "tokenChecks": 0
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "seed": 7103,
+          "width": "base",
+          "fold": 0,
+          "scoreChecks": 0,
+          "tokenChecks": 0
+        },
+        {
+          "seed": 7103,
+          "width": "base",
+          "fold": 1,
+          "scoreChecks": 0,
+          "tokenChecks": 0
+        },
+        {
+          "seed": 7103,
+          "width": "base",
+          "fold": 2,
+          "scoreChecks": 0,
+          "tokenChecks": 0
+        }
+      ],
+      [
+        {
+          "seed": 7103,
+          "width": "repeat",
+          "fold": 0,
+          "scoreChecks": 110106,
+          "tokenChecks": 3578
+        },
+        {
+          "seed": 7103,
+          "width": "repeat",
+          "fold": 1,
+          "scoreChecks": 110719,
+          "tokenChecks": 3595
+        },
+        {
+          "seed": 7103,
+          "width": "repeat",
+          "fold": 2,
+          "scoreChecks": 108364,
+          "tokenChecks": 3525
+        }
+      ],
+      [
+        {
+          "seed": 7103,
+          "width": "new",
+          "fold": 0,
+          "scoreChecks": 110106,
+          "tokenChecks": 3578
+        },
+        {
+          "seed": 7103,
+          "width": "new",
+          "fold": 1,
+          "scoreChecks": 110719,
+          "tokenChecks": 3595
+        },
+        {
+          "seed": 7103,
+          "width": "new",
+          "fold": 2,
+          "scoreChecks": 108364,
+          "tokenChecks": 3525
+        }
+      ],
+      [
+        {
+          "seed": 7103,
+          "width": "T341new",
+          "fold": 0,
+          "scoreChecks": 0,
+          "tokenChecks": 0
+        },
+        {
+          "seed": 7103,
+          "width": "T341new",
+          "fold": 1,
+          "scoreChecks": 0,
+          "tokenChecks": 0
+        },
+        {
+          "seed": 7103,
+          "width": "T341new",
+          "fold": 2,
+          "scoreChecks": 0,
+          "tokenChecks": 0
+        }
+      ]
+    ]
+  ]
+}
