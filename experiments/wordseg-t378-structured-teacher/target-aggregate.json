@@ -1,0 +1,125 @@
+{
+  "rows": 10698,
+  "positions": 324916,
+  "allLegalPosterior": true,
+  "maskedLatent": true,
+  "trueOuterExclusion": true,
+  "seeds": [
+    6101,
+    7103
+  ],
+  "outputs": [
+    [
+      {
+        "count": 216135,
+        "byFit": [
+          0,
+          106902,
+          109233
+        ],
+        "byScore": [
+          0,
+          109233,
+          106902
+        ],
+        "sumDiff": 1730.2967565947313,
+        "maxDiff": 0.09951192933259001,
+        "changedSign": 782,
+        "changedTarget": 216135,
+        "meanAbsPosteriorDifference": 0.008005629613874344
+      },
+      {
+        "count": 215683,
+        "byFit": [
+          106902,
+          0,
+          108781
+        ],
+        "byScore": [
+          108781,
+          0,
+          106902
+        ],
+        "sumDiff": 1825.6687764375583,
+        "maxDiff": 0.10065251410068238,
+        "changedSign": 753,
+        "changedTarget": 215683,
+        "meanAbsPosteriorDifference": 0.008464592835028994
+      },
+      {
+        "count": 218014,
+        "byFit": [
+          109233,
+          108781,
+          0
+        ],
+        "byScore": [
+          108781,
+          109233,
+          0
+        ],
+        "sumDiff": 2004.922263473719,
+        "maxDiff": 0.11690066948317646,
+        "changedSign": 1001,
+        "changedTarget": 218014,
+        "meanAbsPosteriorDifference": 0.009196300528744572
+      }
+    ],
+    [
+      {
+        "count": 216135,
+        "byFit": [
+          0,
+          106902,
+          109233
+        ],
+        "byScore": [
+          0,
+          109233,
+          106902
+        ],
+        "sumDiff": 2100.07155823293,
+        "maxDiff": 0.10064642174480809,
+        "changedSign": 1087,
+        "changedTarget": 216135,
+        "meanAbsPosteriorDifference": 0.009716480709893954
+      },
+      {
+        "count": 215683,
+        "byFit": [
+          106902,
+          0,
+          108781
+        ],
+        "byScore": [
+          108781,
+          0,
+          106902
+        ],
+        "sumDiff": 1898.3154857901893,
+        "maxDiff": 0.10475298944371025,
+        "changedSign": 781,
+        "changedTarget": 215683,
+        "meanAbsPosteriorDifference": 0.00880141451013844
+      },
+      {
+        "count": 218014,
+        "byFit": [
+          109233,
+          108781,
+          0
+        ],
+        "byScore": [
+          108781,
+          109233,
+          0
+        ],
+        "sumDiff": 1923.036142966481,
+        "maxDiff": 0.09954930908037807,
+        "changedSign": 919,
+        "changedTarget": 218014,
+        "meanAbsPosteriorDifference": 0.00882070024386728
+      }
+    ]
+  ]
+}

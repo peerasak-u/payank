@@ -1,0 +1,44 @@
+[
+  {
+    "fold": 0,
+    "half": 0,
+    "rows": 1835,
+    "positions": 57758,
+    "groups": 1601
+  },
+  {
+    "fold": 0,
+    "half": 1,
+    "rows": 1743,
+    "positions": 51023,
+    "groups": 1549
+  },
+  {
+    "fold": 1,
+    "half": 0,
+    "rows": 1822,
+    "positions": 55272,
+    "groups": 1623
+  },
+  {
+    "fold": 1,
+    "half": 1,
+    "rows": 1773,
+    "positions": 53961,
+    "groups": 1556
+  },
+  {
+    "fold": 2,
+    "half": 0,
+    "rows": 1755,
+    "positions": 54284,
+    "groups": 1539
+  },
+  {
+    "fold": 2,
+    "half": 1,
+    "rows": 1770,
+    "positions": 52618,
+    "groups": 1577
+  }
+]

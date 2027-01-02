@@ -1,0 +1,200 @@
+{
+  "rounded-base-f0": {
+    "arm": "base",
+    "mode": "rounded",
+    "fold": 0,
+    "bytes": 53898,
+    "weightBytes": 44507,
+    "decodedBytes": 1048576,
+    "alphabetLevels": 8,
+    "counts": [
+      1,
+      24,
+      705,
+      24460,
+      1000080,
+      18279,
+      4912,
+      115
+    ],
+    "rawWeightIntegerRoundtrip": true,
+    "nonzeroMeanQuantErrorBins": 44715,
+    "meanAbsCodeQuantError": 0.42600584030151367
+  },
+  "rounded-base-f1": {
+    "arm": "base",
+    "mode": "rounded",
+    "fold": 1,
+    "bytes": 54786,
+    "weightBytes": 45395,
+    "decodedBytes": 1048576,
+    "alphabetLevels": 8,
+    "counts": [
+      1,
+      29,
+      679,
+      25139,
+      998776,
+      18957,
+      4868,
+      127
+    ],
+    "rawWeightIntegerRoundtrip": true,
+    "nonzeroMeanQuantErrorBins": 44470,
+    "meanAbsCodeQuantError": 0.4229884147644043
+  },
+  "rounded-base-f2": {
+    "arm": "base",
+    "mode": "rounded",
+    "fold": 2,
+    "bytes": 54306,
+    "weightBytes": 44919,
+    "decodedBytes": 1048576,
+    "alphabetLevels": 8,
+    "counts": [
+      1,
+      26,
+      739,
+      25222,
+      999449,
+      18215,
+      4810,
+      114
+    ],
+    "rawWeightIntegerRoundtrip": true,
+    "nonzeroMeanQuantErrorBins": 44767,
+    "meanAbsCodeQuantError": 0.42662763595581055
+  },
+  "rounded-plain-f0": {
+    "arm": "plain",
+    "mode": "rounded",
+    "fold": 0,
+    "bytes": 54110,
+    "weightBytes": 44719,
+    "decodedBytes": 1048576,
+    "alphabetLevels": 8,
+    "counts": [
+      2,
+      27,
+      849,
+      24225,
+      1000045,
+      18103,
+      5162,
+      163
+    ],
+    "rawWeightIntegerRoundtrip": true,
+    "nonzeroMeanQuantErrorBins": 42859,
+    "meanAbsCodeQuantError": 0.40787839889526367
+  },
+  "rounded-plain-f1": {
+    "arm": "plain",
+    "mode": "rounded",
+    "fold": 1,
+    "bytes": 54797,
+    "weightBytes": 45410,
+    "decodedBytes": 1048576,
+    "alphabetLevels": 8,
+    "counts": [
+      1,
+      32,
+      843,
+      24606,
+      999064,
+      18704,
+      5156,
+      170
+    ],
+    "rawWeightIntegerRoundtrip": true,
+    "nonzeroMeanQuantErrorBins": 43550,
+    "meanAbsCodeQuantError": 0.4141569137573242
+  },
+  "rounded-plain-f2": {
+    "arm": "plain",
+    "mode": "rounded",
+    "fold": 2,
+    "bytes": 54344,
+    "weightBytes": 44957,
+    "decodedBytes": 1048576,
+    "alphabetLevels": 8,
+    "counts": [
+      1,
+      33,
+      861,
+      24747,
+      999660,
+      18069,
+      5035,
+      170
+    ],
+    "rawWeightIntegerRoundtrip": true,
+    "nonzeroMeanQuantErrorBins": 43133,
+    "meanAbsCodeQuantError": 0.41059064865112305
+  },
+  "rounded-structured-f0": {
+    "arm": "structured",
+    "mode": "rounded",
+    "fold": 0,
+    "bytes": 54442,
+    "weightBytes": 45056,
+    "decodedBytes": 1048576,
+    "alphabetLevels": 8,
+    "counts": [
+      2,
+      32,
+      926,
+      24805,
+      999581,
+      17967,
+      5101,
+      162
+    ],
+    "rawWeightIntegerRoundtrip": true,
+    "nonzeroMeanQuantErrorBins": 42567,
+    "meanAbsCodeQuantError": 0.4059896469116211
+  },
+  "rounded-structured-f1": {
+    "arm": "structured",
+    "mode": "rounded",
+    "fold": 1,
+    "bytes": 55083,
+    "weightBytes": 45697,
+    "decodedBytes": 1048576,
+    "alphabetLevels": 8,
+    "counts": [
+      1,
+      33,
+      886,
+      25235,
+      998629,
+      18529,
+      5098,
+      165
+    ],
+    "rawWeightIntegerRoundtrip": true,
+    "nonzeroMeanQuantErrorBins": 43000,
+    "meanAbsCodeQuantError": 0.4094228744506836
+  },
+  "rounded-structured-f2": {
+    "arm": "structured",
+    "mode": "rounded",
+    "fold": 2,
+    "bytes": 54565,
+    "weightBytes": 45178,
+    "decodedBytes": 1048576,
+    "alphabetLevels": 8,
+    "counts": [
+      2,
+      31,
+      897,
+      25302,
+      999320,
+      17858,
+      5001,
+      165
+    ],
+    "rawWeightIntegerRoundtrip": true,
+    "nonzeroMeanQuantErrorBins": 43128,
+    "meanAbsCodeQuantError": 0.4112081527709961
+  }
+}
