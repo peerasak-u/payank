@@ -1,0 +1,35 @@
+[
+  {
+    "fold": 0,
+    "originalPositions": 216135,
+    "previousNaturalPositions": 34639,
+    "speechPositions": 9626,
+    "oldSoftAndWeightsUnchanged": true,
+    "matchedS": true,
+    "originalCut": 0.25215721655446827,
+    "speechCut": 0.4186578017868273,
+    "meanAppendWeight": 1.0
+  },
+  {
+    "fold": 1,
+    "originalPositions": 215683,
+    "previousNaturalPositions": 34639,
+    "speechPositions": 9626,
+    "oldSoftAndWeightsUnchanged": true,
+    "matchedS": true,
+    "originalCut": 0.25467932104060126,
+    "speechCut": 0.4186578017868273,
+    "meanAppendWeight": 1.0
+  },
+  {
+    "fold": 2,
+    "originalPositions": 218014,
+    "previousNaturalPositions": 34639,
+    "speechPositions": 9626,
+    "oldSoftAndWeightsUnchanged": true,
+    "matchedS": true,
+    "originalCut": 0.25252506719751944,
+    "speechCut": 0.4186578017868273,
+    "meanAppendWeight": 1.0
+  }
+]

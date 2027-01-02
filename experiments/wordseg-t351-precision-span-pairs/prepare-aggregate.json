@@ -1,0 +1,44 @@
+{
+  "exactFeatureReplay": true,
+  "trueInnerOOF": true,
+  "outerExcluded": true,
+  "rows": 10698,
+  "folds": [
+    {
+      "fold": 0,
+      "positives": 13254,
+      "matched": 2218,
+      "falseEligible": 9285,
+      "falseNoTrainableMismatch": 106,
+      "negativePositions": 13287,
+      "positivePositions": 64297,
+      "negativeCutMismatch": 1511,
+      "negativeJoinMismatch": 979,
+      "teacherRows": 7120
+    },
+    {
+      "fold": 1,
+      "positives": 13292,
+      "matched": 2293,
+      "falseEligible": 9792,
+      "falseNoTrainableMismatch": 108,
+      "negativePositions": 13630,
+      "positivePositions": 64101,
+      "negativeCutMismatch": 1605,
+      "negativeJoinMismatch": 985,
+      "teacherRows": 7103
+    },
+    {
+      "fold": 2,
+      "positives": 13492,
+      "matched": 2255,
+      "falseEligible": 9388,
+      "falseNoTrainableMismatch": 101,
+      "negativePositions": 13580,
+      "positivePositions": 65847,
+      "negativeCutMismatch": 1576,
+      "negativeJoinMismatch": 965,
+      "teacherRows": 7173
+    }
+  ]
+}

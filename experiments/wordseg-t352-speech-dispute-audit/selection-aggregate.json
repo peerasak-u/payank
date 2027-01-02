@@ -1,0 +1,21 @@
+{
+  "checkedRows": 334,
+  "population": {
+    "count": 103,
+    "eligible": 103,
+    "eligibleAccepted": 103,
+    "eligibleAcceptedMasked": 103,
+    "eligibleDropped": 0,
+    "notEligible": 0,
+    "exactReviewerUncertainty": 42
+  },
+  "sample": {
+    "count": 40,
+    "eligible": 40,
+    "eligibleAccepted": 40,
+    "eligibleAcceptedMasked": 40,
+    "eligibleDropped": 0,
+    "notEligible": 0,
+    "exactReviewerUncertainty": 21
+  }
+}

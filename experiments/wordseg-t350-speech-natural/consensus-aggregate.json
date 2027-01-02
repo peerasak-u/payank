@@ -1,0 +1,120 @@
+{
+  "rows": 334,
+  "valid": 334,
+  "quarantinedOverlap": 0,
+  "unlocalized": 0,
+  "lowCoverage": 3,
+  "accepted": 331,
+  "eligible": 10400,
+  "kept": 9626,
+  "acceptedEligible": 10357,
+  "masked": 743,
+  "Spositive": 4030,
+  "Lpositive": 4030,
+  "byApp": {
+    "lotusdis": {
+      "rows": 331,
+      "positions": 9626
+    }
+  },
+  "byBlock": {
+    "0": {
+      "rows": 18,
+      "positions": 578
+    },
+    "1": {
+      "rows": 14,
+      "positions": 453
+    },
+    "2": {
+      "rows": 12,
+      "positions": 334
+    },
+    "3": {
+      "rows": 12,
+      "positions": 382
+    },
+    "4": {
+      "rows": 15,
+      "positions": 312
+    },
+    "5": {
+      "rows": 10,
+      "positions": 247
+    },
+    "6": {
+      "rows": 13,
+      "positions": 317
+    },
+    "7": {
+      "rows": 16,
+      "positions": 416
+    },
+    "8": {
+      "rows": 18,
+      "positions": 413
+    },
+    "9": {
+      "rows": 13,
+      "positions": 310
+    },
+    "10": {
+      "rows": 13,
+      "positions": 419
+    },
+    "11": {
+      "rows": 12,
+      "positions": 317
+    },
+    "12": {
+      "rows": 11,
+      "positions": 341
+    },
+    "13": {
+      "rows": 17,
+      "positions": 496
+    },
+    "14": {
+      "rows": 8,
+      "positions": 300
+    },
+    "15": {
+      "rows": 11,
+      "positions": 347
+    },
+    "16": {
+      "rows": 10,
+      "positions": 181
+    },
+    "17": {
+      "rows": 14,
+      "positions": 439
+    },
+    "18": {
+      "rows": 16,
+      "positions": 603
+    },
+    "19": {
+      "rows": 11,
+      "positions": 267
+    },
+    "20": {
+      "rows": 15,
+      "positions": 557
+    },
+    "21": {
+      "rows": 13,
+      "positions": 371
+    },
+    "22": {
+      "rows": 21,
+      "positions": 644
+    },
+    "23": {
+      "rows": 18,
+      "positions": 582
+    }
+  },
+  "sourceRoots": 24,
+  "gate": true
+}

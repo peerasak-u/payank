@@ -1,0 +1,41 @@
+{
+  "checkedRows": 334,
+  "population": {
+    "count": 103,
+    "eligible": 103,
+    "eligibleAccepted": 103,
+    "eligibleAcceptedMasked": 103,
+    "eligibleDropped": 0,
+    "notEligible": 0,
+    "exactReviewerUncertainty": 42
+  },
+  "sample": {
+    "count": 40,
+    "eligible": 40,
+    "eligibleAccepted": 40,
+    "eligibleAcceptedMasked": 40,
+    "eligibleDropped": 0,
+    "notEligible": 0,
+    "exactReviewerUncertainty": 21
+  },
+  "categoryCounts": {
+    "compound": 27,
+    "function": 13,
+    "foreign_mixed": 0,
+    "disfluency": 0,
+    "spelling": 0,
+    "other": 0
+  },
+  "judgmentCounts": {
+    "style": 37,
+    "clearContract": 3
+  },
+  "styleShare": 0.925,
+  "maskCoverage": 1.0,
+  "sampleMaskCoverage": 1.0,
+  "judgmentDefinition": {
+    "style": "competing plausible lexical granularity or fixed-expression interpretation; does not establish both valid under contract",
+    "clearContract": "one reading clearly preferred by prospective T240, e.g. productive role/nominal head or opaque lexical compound; no change made"
+  },
+  "caveat": "Single reviewer qualitative audit, deterministic position sample, recurring phrases may cluster; not independent human gold or a performance estimate; only exact reviewer disagreement, not agreement errors or uncertainty-only positions."
+}

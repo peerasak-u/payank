@@ -1,0 +1,150 @@
+{
+  "rows": 10698,
+  "foldTotals": [
+    [
+      [
+        [
+          25190,
+          28994,
+          27600,
+          682,
+          1323
+        ],
+        [
+          24446,
+          27424,
+          26746,
+          783,
+          1308
+        ],
+        [
+          24054,
+          27625,
+          26350,
+          680,
+          1302
+        ]
+      ],
+      [
+        [
+          24795,
+          28021,
+          27600,
+          790,
+          1323
+        ],
+        [
+          24313,
+          27105,
+          26746,
+          830,
+          1308
+        ],
+        [
+          23723,
+          26785,
+          26350,
+          796,
+          1302
+        ]
+      ],
+      [
+        [
+          24810,
+          28015,
+          27600,
+          785,
+          1323
+        ],
+        [
+          24312,
+          27094,
+          26746,
+          831,
+          1308
+        ],
+        [
+          23792,
+          26840,
+          26350,
+          797,
+          1302
+        ]
+      ]
+    ]
+  ],
+  "parity": [
+    [
+      [
+        {
+          "mode": "rounded",
+          "arm": "base",
+          "fold": 0,
+          "scoreChecks": 110106,
+          "tokenChecks": 3578
+        },
+        {
+          "mode": "rounded",
+          "arm": "base",
+          "fold": 1,
+          "scoreChecks": 110719,
+          "tokenChecks": 3595
+        },
+        {
+          "mode": "rounded",
+          "arm": "base",
+          "fold": 2,
+          "scoreChecks": 108364,
+          "tokenChecks": 3525
+        }
+      ],
+      [
+        {
+          "mode": "rounded",
+          "arm": "word",
+          "fold": 0,
+          "scoreChecks": 110106,
+          "tokenChecks": 3578
+        },
+        {
+          "mode": "rounded",
+          "arm": "word",
+          "fold": 1,
+          "scoreChecks": 110719,
+          "tokenChecks": 3595
+        },
+        {
+          "mode": "rounded",
+          "arm": "word",
+          "fold": 2,
+          "scoreChecks": 108364,
+          "tokenChecks": 3525
+        }
+      ],
+      [
+        {
+          "mode": "rounded",
+          "arm": "paired",
+          "fold": 0,
+          "scoreChecks": 110106,
+          "tokenChecks": 3578
+        },
+        {
+          "mode": "rounded",
+          "arm": "paired",
+          "fold": 1,
+          "scoreChecks": 110719,
+          "tokenChecks": 3595
+        },
+        {
+          "mode": "rounded",
+          "arm": "paired",
+          "fold": 2,
+          "scoreChecks": 108364,
+          "tokenChecks": 3525
+        }
+      ]
+    ]
+  ],
+  "allDenseArraysVerified": true
+}
