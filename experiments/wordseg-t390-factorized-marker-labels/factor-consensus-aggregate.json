@@ -1,0 +1,145 @@
+{
+  "scope": "Train-only dual-reference factorized label audit, no model or eval inputs",
+  "oldAudit": {
+    "rows": 200,
+    "eligible": 200,
+    "overlap": 0,
+    "unlocalized": 0,
+    "endpoint": 0,
+    "shape": 0,
+    "interKnown": 334,
+    "interUnknown": 16,
+    "interKnownCut": 160,
+    "interKnownJoin": 174,
+    "positiveExactWhole": 99,
+    "negativeAllInterCuts": 91,
+    "A0": 0,
+    "A1": 116,
+    "AUnknown": 159,
+    "completeFactorPairs": 90,
+    "completeAllAttachmentKnownPairs": 42
+  },
+  "freshAudit": {
+    "rows": 200,
+    "eligible": 200,
+    "overlap": 0,
+    "unlocalized": 0,
+    "endpoint": 0,
+    "shape": 0,
+    "interKnown": 346,
+    "interUnknown": 10,
+    "interKnownCut": 168,
+    "interKnownJoin": 178,
+    "positiveExactWhole": 100,
+    "negativeAllInterCuts": 95,
+    "A0": 113,
+    "A1": 36,
+    "AUnknown": 129,
+    "completeFactorPairs": 95,
+    "completeAllAttachmentKnownPairs": 54
+  },
+  "freshFactorSupport": {
+    "rows": 190,
+    "pairs": 95,
+    "A0": 113,
+    "A1": 36,
+    "AUnknown": 114,
+    "A0DistinctFamilies": 41,
+    "A1DistinctFamilies": 13,
+    "A0DistinctCoarsestGroups": 41,
+    "A1DistinctCoarsestGroups": 13
+  },
+  "combinedFactorSupport": {
+    "rows": 370,
+    "pairs": 185,
+    "A0": 113,
+    "A1": 152,
+    "AUnknown": 247,
+    "A0DistinctFamilies": 41,
+    "A1DistinctFamilies": 55,
+    "A0DistinctCoarsestGroups": 41,
+    "A1DistinctCoarsestGroups": 55
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "held": {
+        "rows": 84,
+        "pairs": 42,
+        "A0": 57,
+        "A1": 7,
+        "AUnknown": 53,
+        "A0DistinctFamilies": 20,
+        "A1DistinctFamilies": 3,
+        "A0DistinctCoarsestGroups": 20,
+        "A1DistinctCoarsestGroups": 3
+      },
+      "train": {
+        "rows": 228,
+        "pairs": 114,
+        "A0": 56,
+        "A1": 108,
+        "AUnknown": 151,
+        "A0DistinctFamilies": 21,
+        "A1DistinctFamilies": 39,
+        "A0DistinctCoarsestGroups": 21,
+        "A1DistinctCoarsestGroups": 39
+      },
+      "pass": false
+    },
+    {
+      "fold": 1,
+      "held": {
+        "rows": 52,
+        "pairs": 26,
+        "A0": 29,
+        "A1": 18,
+        "AUnknown": 30,
+        "A0DistinctFamilies": 10,
+        "A1DistinctFamilies": 6,
+        "A0DistinctCoarsestGroups": 10,
+        "A1DistinctCoarsestGroups": 6
+      },
+      "train": {
+        "rows": 256,
+        "pairs": 128,
+        "A0": 84,
+        "A1": 89,
+        "AUnknown": 177,
+        "A0DistinctFamilies": 31,
+        "A1DistinctFamilies": 33,
+        "A0DistinctCoarsestGroups": 31,
+        "A1DistinctCoarsestGroups": 33
+      },
+      "pass": true
+    },
+    {
+      "fold": 2,
+      "held": {
+        "rows": 54,
+        "pairs": 27,
+        "A0": 27,
+        "A1": 11,
+        "AUnknown": 31,
+        "A0DistinctFamilies": 11,
+        "A1DistinctFamilies": 4,
+        "A0DistinctCoarsestGroups": 11,
+        "A1DistinctCoarsestGroups": 4
+      },
+      "train": {
+        "rows": 256,
+        "pairs": 128,
+        "A0": 86,
+        "A1": 107,
+        "AUnknown": 166,
+        "A0DistinctFamilies": 30,
+        "A1DistinctFamilies": 38,
+        "A0DistinctCoarsestGroups": 30,
+        "A1DistinctCoarsestGroups": 38
+      },
+      "pass": true
+    }
+  ],
+  "gate": false,
+  "hardA0Established": true
+}
