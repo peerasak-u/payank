@@ -1,0 +1,6 @@
+{
+  "syntheticCases": 50,
+  "maxNLLAbsError": 7.771561172376096e-16,
+  "gradientChecks": 1200,
+  "maxGradAbsError": 2.6488478077624222e-11
+}
