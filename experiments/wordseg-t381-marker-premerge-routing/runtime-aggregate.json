@@ -1,0 +1,12 @@
+{
+  "scope": "Rejected gate actual package parity on same synthetic cases and 100 original fold0 train-complement raw texts; no original held scoring.",
+  "checks": 344,
+  "tokenMismatches": 0,
+  "outsideSpanMismatches": 0,
+  "rawSpeedRows": 100,
+  "mediansMS": [
+    23.181668000000172,
+    23.38401500000009
+  ],
+  "ratio": 1.0087287506662557
+}

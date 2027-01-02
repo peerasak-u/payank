@@ -1,0 +1,51 @@
+{
+  "pool": {
+    "T370": {
+      "pairs": 49,
+      "positive": 49,
+      "negative": 49,
+      "negativeBothExact": 42,
+      "negativeAuthorExact": 49,
+      "negativeReviewerExact": 42,
+      "negativeBothSameOther": 0,
+      "negativeAgreementMismatch": 7,
+      "individualMarkerShapeUnits": 140,
+      "bothExactIndividualShapeUnits": 119,
+      "authorExactIndividualShapeUnits": 140,
+      "reviewerExactIndividualShapeUnits": 119,
+      "positiveBothExact": 49
+    },
+    "T374": {
+      "pairs": 82,
+      "positive": 82,
+      "negative": 82,
+      "negativeBothExact": 80,
+      "negativeAuthorExact": 82,
+      "negativeReviewerExact": 80,
+      "negativeBothSameOther": 0,
+      "negativeAgreementMismatch": 2,
+      "individualMarkerShapeUnits": 248,
+      "bothExactIndividualShapeUnits": 242,
+      "authorExactIndividualShapeUnits": 248,
+      "reviewerExactIndividualShapeUnits": 242,
+      "positiveBothExact": 82
+    }
+  },
+  "total": {
+    "pairs": 131,
+    "positive": 131,
+    "negative": 131,
+    "negativeBothExact": 122,
+    "negativeAuthorExact": 131,
+    "negativeReviewerExact": 122,
+    "negativeBothSameOther": 0,
+    "negativeAgreementMismatch": 9,
+    "individualMarkerShapeUnits": 388,
+    "bothExactIndividualShapeUnits": 361,
+    "authorExactIndividualShapeUnits": 388,
+    "reviewerExactIndividualShapeUnits": 361,
+    "positiveBothExact": 131
+  },
+  "acceptedPairs": 122,
+  "gate": true
+}

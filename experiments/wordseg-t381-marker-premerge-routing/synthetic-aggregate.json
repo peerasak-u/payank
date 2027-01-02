@@ -1,0 +1,269 @@
+{
+  "total": {
+    "rows": 244,
+    "positives": 122,
+    "negatives": 122,
+    "arms": [
+      {
+        "tp": 92,
+        "pred": 603,
+        "gold": 483,
+        "positiveWhole": 92,
+        "negativeWhole": 73,
+        "negativeMarkerTP": 0,
+        "negativeMarkerGold": 361
+      },
+      {
+        "tp": 122,
+        "pred": 244,
+        "gold": 483,
+        "positiveWhole": 122,
+        "negativeWhole": 122,
+        "negativeMarkerTP": 0,
+        "negativeMarkerGold": 361
+      },
+      {
+        "tp": 228,
+        "pred": 581,
+        "gold": 483,
+        "positiveWhole": 97,
+        "negativeWhole": 47,
+        "negativeMarkerTP": 131,
+        "negativeMarkerGold": 361
+      }
+    ],
+    "newNegativeWhole": 2,
+    "lostTrueWhole": 2,
+    "negativeRouting": 45,
+    "negativeCorrect": 43,
+    "positiveRouting": 28,
+    "positiveCorrect": 26
+  },
+  "byFold": [
+    {
+      "rows": 88,
+      "positives": 44,
+      "negatives": 44,
+      "arms": [
+        {
+          "tp": 34,
+          "pred": 210,
+          "gold": 176,
+          "positiveWhole": 34,
+          "negativeWhole": 28,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 132
+        },
+        {
+          "tp": 44,
+          "pred": 88,
+          "gold": 176,
+          "positiveWhole": 44,
+          "negativeWhole": 44,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 132
+        },
+        {
+          "tp": 87,
+          "pred": 213,
+          "gold": 176,
+          "positiveWhole": 36,
+          "negativeWhole": 16,
+          "negativeMarkerTP": 51,
+          "negativeMarkerGold": 132
+        }
+      ],
+      "newNegativeWhole": 0,
+      "lostTrueWhole": 1,
+      "negativeRouting": 17,
+      "negativeCorrect": 16,
+      "positiveRouting": 12,
+      "positiveCorrect": 12
+    },
+    {
+      "rows": 68,
+      "positives": 34,
+      "negatives": 34,
+      "arms": [
+        {
+          "tp": 27,
+          "pred": 161,
+          "gold": 134,
+          "positiveWhole": 27,
+          "negativeWhole": 20,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 100
+        },
+        {
+          "tp": 34,
+          "pred": 68,
+          "gold": 134,
+          "positiveWhole": 34,
+          "negativeWhole": 34,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 100
+        },
+        {
+          "tp": 62,
+          "pred": 157,
+          "gold": 134,
+          "positiveWhole": 28,
+          "negativeWhole": 13,
+          "negativeMarkerTP": 34,
+          "negativeMarkerGold": 100
+        }
+      ],
+      "newNegativeWhole": 0,
+      "lostTrueWhole": 0,
+      "negativeRouting": 12,
+      "negativeCorrect": 12,
+      "positiveRouting": 7,
+      "positiveCorrect": 7
+    },
+    {
+      "rows": 88,
+      "positives": 44,
+      "negatives": 44,
+      "arms": [
+        {
+          "tp": 31,
+          "pred": 232,
+          "gold": 173,
+          "positiveWhole": 31,
+          "negativeWhole": 25,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 129
+        },
+        {
+          "tp": 44,
+          "pred": 88,
+          "gold": 173,
+          "positiveWhole": 44,
+          "negativeWhole": 44,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 129
+        },
+        {
+          "tp": 79,
+          "pred": 211,
+          "gold": 173,
+          "positiveWhole": 33,
+          "negativeWhole": 18,
+          "negativeMarkerTP": 46,
+          "negativeMarkerGold": 129
+        }
+      ],
+      "newNegativeWhole": 2,
+      "lostTrueWhole": 1,
+      "negativeRouting": 16,
+      "negativeCorrect": 15,
+      "positiveRouting": 9,
+      "positiveCorrect": 7
+    }
+  ],
+  "byPool": {
+    "T370": {
+      "rows": 84,
+      "positives": 42,
+      "negatives": 42,
+      "arms": [
+        {
+          "tp": 34,
+          "pred": 193,
+          "gold": 161,
+          "positiveWhole": 34,
+          "negativeWhole": 27,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 119
+        },
+        {
+          "tp": 42,
+          "pred": 84,
+          "gold": 161,
+          "positiveWhole": 42,
+          "negativeWhole": 42,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 119
+        },
+        {
+          "tp": 64,
+          "pred": 186,
+          "gold": 161,
+          "positiveWhole": 35,
+          "negativeWhole": 21,
+          "negativeMarkerTP": 29,
+          "negativeMarkerGold": 119
+        }
+      ],
+      "newNegativeWhole": 2,
+      "lostTrueWhole": 2,
+      "negativeRouting": 11,
+      "negativeCorrect": 9,
+      "positiveRouting": 12,
+      "positiveCorrect": 10
+    },
+    "T374": {
+      "rows": 160,
+      "positives": 80,
+      "negatives": 80,
+      "arms": [
+        {
+          "tp": 58,
+          "pred": 410,
+          "gold": 322,
+          "positiveWhole": 58,
+          "negativeWhole": 46,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 242
+        },
+        {
+          "tp": 80,
+          "pred": 160,
+          "gold": 322,
+          "positiveWhole": 80,
+          "negativeWhole": 80,
+          "negativeMarkerTP": 0,
+          "negativeMarkerGold": 242
+        },
+        {
+          "tp": 164,
+          "pred": 395,
+          "gold": 322,
+          "positiveWhole": 62,
+          "negativeWhole": 26,
+          "negativeMarkerTP": 102,
+          "negativeMarkerGold": 242
+        }
+      ],
+      "newNegativeWhole": 0,
+      "lostTrueWhole": 0,
+      "negativeRouting": 34,
+      "negativeCorrect": 34,
+      "positiveRouting": 16,
+      "positiveCorrect": 16
+    }
+  },
+  "routes": {
+    "native": 171,
+    "whole": 28,
+    "markers": 45
+  },
+  "groups": 122,
+  "wordF1": [
+    0.1694290976058932,
+    0.3356258596973865,
+    0.42857142857142855
+  ],
+  "wordDeltaPP": 25.914233096553534,
+  "pairedWordCI95PP": [
+    19.96558877815532,
+    32.18762473644633
+  ],
+  "negativeMarkerRecall": [
+    0.0,
+    0.0,
+    0.3628808864265928
+  ],
+  "falseWholeReduction": 0.3561643835616438,
+  "gate": false
+}
