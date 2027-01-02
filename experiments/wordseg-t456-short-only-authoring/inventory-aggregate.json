@@ -1,0 +1,45 @@
+{
+  "submitted": 288,
+  "roots": 96,
+  "byAuthor": {
+    "A": {
+      "rows": 72,
+      "roots": 24,
+      "registers": {
+        "A-transit": 24,
+        "A-care": 24,
+        "A-shared": 24
+      }
+    },
+    "B": {
+      "rows": 72,
+      "roots": 24,
+      "registers": {
+        "B-admin": 24,
+        "B-study": 24,
+        "B-service": 24
+      }
+    },
+    "C": {
+      "rows": 72,
+      "roots": 24,
+      "registers": {
+        "C-garden": 24,
+        "C-craft": 24,
+        "C-environment": 24
+      }
+    },
+    "D": {
+      "rows": 72,
+      "roots": 24,
+      "registers": {
+        "D-events": 24,
+        "D-time": 24,
+        "D-reflect": 24
+      }
+    }
+  },
+  "autoVetoed": 0,
+  "eligible": 288,
+  "duplicateCount": 0
+}

@@ -1,0 +1,21 @@
+{
+  "submitted": 286,
+  "overlapVetoed": 0,
+  "retained": 286,
+  "roots": 96,
+  "registers": {
+    "D-events": 24,
+    "A-transit": 24,
+    "A-shared": 24,
+    "B-admin": 23,
+    "A-care": 24,
+    "C-craft": 24,
+    "D-time": 24,
+    "B-study": 24,
+    "C-environment": 24,
+    "C-garden": 24,
+    "D-reflect": 24,
+    "B-service": 23
+  },
+  "pass": true
+}

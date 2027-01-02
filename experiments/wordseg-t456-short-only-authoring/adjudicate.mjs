@@ -1,4 +1,4 @@
-import fs from'node:fs';import crypto from'node:crypto';import{safeGaps,check}from'./short-review.mjs';
+import fs from'node:fs';import crypto from'node:crypto';import{safeGaps,check}from'./short-review.mjs';import{localMask}from'./mask-short.mjs';
 const J=p=>JSON.parse(fs.readFileSync(p)),m=J('manifest-private.json'),raw=new Map(J('annotation-raw-private.json').map(r=>[r.id,r.text])),link=new Map(J('annotation-link-private.json').map(r=>[r.id,r])),rev=['rA','rB','rC','rD'],receipts=new Map;
 if(m.schemaVersion!=='T456-short-triple-v1'||!m.frozenBeforeReview||!m.rawOverlapVetoSealed||m.role!=='TRAIN'||raw.size!==m.rows.length||link.size!==raw.size)throw Error('manifest');
 for(const k of rev)for(const r of fs.readFileSync('review-'+k+'-private.jsonl','utf8').trimEnd().split('\n').filter(Boolean).map(JSON.parse)){
@@ -17,9 +17,7 @@ for(const row of m.rows){
  disagreed+=d.size;
  for(const b of a)for(const p of b.uncertainty)d.add(p);
  let isStrict=d.size===0&&a.every(x=>x.high);
- const mask=new Set;
- for(const q of d){let best=Infinity,idx=[];for(let j=0;j<pos.length;j++){const dis=Math.abs(pos[j]-q);if(dis<best){best=dis;idx=[j]}else if(dis===best)idx.push(j)}
-  for(const j of idx)for(let k=Math.max(0,j-1);k<=Math.min(pos.length-1,j+1);k++)mask.add(pos[k]);}
+ const mask=localMask(pos,d);
  const known=pos.filter(p=>!mask.has(p)).map(p=>{const v=a.map(x=>x.cuts.has(p));if(v.some(z=>z!==v[0]))throw Error('masked disagreement leak');return {offset:p,S:+v[0]}});
  if(known.length<8||known.length/Math.max(1,pos.length)<.9){rejected.push({id:row.id,reason:'coverage'});continue;}
  const r={id:row.id,text,root:l.root,register:l.register,author:l.author,role:'TRAIN',strict:isStrict,trustedPositions:known,maskedPositions:[...mask].sort((a,b)=>a-b),eligibleNative:pos.length};
