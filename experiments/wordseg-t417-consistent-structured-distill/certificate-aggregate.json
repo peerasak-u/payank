@@ -1,0 +1,565 @@
+{
+  "metricsOrder": [
+    "WordF1",
+    "longRawOOVRecall",
+    "shortRecall",
+    "extraCuts",
+    "missedCuts"
+  ],
+  "rootCount": 956,
+  "policyMetrics": [
+    [
+      [
+        85.05714011331989,
+        49.184441656210794,
+        93.7779671851694,
+        790.0,
+        410.0
+      ],
+      [
+        84.76379285334365,
+        50.94102885821832,
+        92.37161730236522,
+        723.0,
+        488.0
+      ],
+      [
+        85.09445813402908,
+        51.31744040150565,
+        92.75516727040272,
+        721.0,
+        470.0
+      ],
+      [
+        84.51463790446842,
+        47.9297365119197,
+        92.9043255913062,
+        778.0,
+        456.0
+      ]
+    ],
+    [
+      [
+        84.91019114398233,
+        49.184441656210794,
+        93.45834221180482,
+        790.0,
+        414.0
+      ],
+      [
+        84.83590733590734,
+        51.06649937264743,
+        92.64862561261454,
+        741.0,
+        467.0
+      ],
+      [
+        84.88758365028164,
+        49.56085319949812,
+        93.09610057532495,
+        761.0,
+        436.0
+      ],
+      [
+        84.85080336648814,
+        48.05520702634881,
+        94.03366716386107,
+        839.0,
+        373.0
+      ]
+    ],
+    [
+      [
+        84.62976276060388,
+        46.17314930991217,
+        93.62880886426593,
+        825.0,
+        406.0
+      ],
+      [
+        84.69067939630648,
+        49.43538268506901,
+        92.66993394417217,
+        755.0,
+        462.0
+      ],
+      [
+        84.91555598325554,
+        48.68255959849435,
+        93.3944172171319,
+        768.0,
+        431.0
+      ],
+      [
+        84.02711476035898,
+        45.922208281053955,
+        93.90581717451524,
+        892.0,
+        390.0
+      ]
+    ]
+  ],
+  "policies": [
+    "6101",
+    "7103",
+    "rounded"
+  ],
+  "arms": [
+    "D",
+    "I",
+    "J",
+    "N"
+  ],
+  "comparisons": [
+    {
+      "comparison": "J-vs-D",
+      "delta": [
+        0.2857932226516624,
+        2.509410288582181,
+        -0.23439164713403216,
+        -57.0,
+        25.0
+      ],
+      "pairedRoot95CI": [
+        [
+          -0.08200618155302945,
+          0.5584478956144849,
+          -0.6322754219715705,
+          -80.0,
+          4.0
+        ],
+        [
+          0.6641054835108203,
+          4.51221684722785,
+          0.14724752562938187,
+          -35.0,
+          46.024999999999636
+        ]
+      ],
+      "checks": {
+        "wordPoint": true,
+        "wordCI": false,
+        "oovPoint": true,
+        "oovCI": true,
+        "bothSeedsWordNonloss": false,
+        "bothSeedsOOVNonloss": true
+      },
+      "pass": false
+    },
+    {
+      "comparison": "J-vs-I",
+      "delta": [
+        0.22487658694906543,
+        -0.7528230865746579,
+        0.7244832729597306,
+        13.0,
+        -31.0
+      ],
+      "pairedRoot95CI": [
+        [
+          -0.10245945998015848,
+          -2.2408963585434165,
+          0.35593465271257435,
+          -3.0,
+          -50.0
+        ],
+        [
+          0.5570261060337756,
+          0.6667785234899289,
+          1.119266470228316,
+          29.0,
+          -13.0
+        ]
+      ],
+      "checks": {
+        "wordPoint": true,
+        "wordCI": false,
+        "oovPoint": false,
+        "oovCI": false,
+        "bothSeedsWordNonloss": true,
+        "bothSeedsOOVNonloss": false
+      },
+      "pass": false
+    },
+    {
+      "comparison": "J-vs-N",
+      "delta": [
+        0.8884412228965601,
+        2.7603513174403957,
+        -0.5113999573833325,
+        -124.0,
+        41.0
+      ],
+      "pairedRoot95CI": [
+        [
+          0.43783762675000626,
+          0.38659793814432675,
+          -0.9691657210760575,
+          -154.0,
+          18.0
+        ],
+        [
+          1.3468829824145452,
+          5.093208177563212,
+          -0.06259062627610419,
+          -96.0,
+          64.0
+        ]
+      ],
+      "checks": {
+        "wordPoint": true,
+        "wordCI": true,
+        "oovPoint": true,
+        "oovCI": true,
+        "bothSeedsWordNonloss": true,
+        "bothSeedsOOVNonloss": true
+      },
+      "pass": true
+    }
+  ],
+  "pools": [
+    {
+      "outer": 0,
+      "comparison": "J-vs-D",
+      "delta": [
+        -0.3064957113697062,
+        -1.1673151750972792,
+        0.5428226779252014,
+        11.0,
+        -6.0
+      ],
+      "checks": {
+        "wordNonloss": false,
+        "oovNonloss": false,
+        "shortNonloss": true,
+        "missNonincrease": true,
+        "totalErrorsNonincrease": false
+      },
+      "pass": false
+    },
+    {
+      "outer": 0,
+      "comparison": "J-vs-I",
+      "delta": [
+        -0.08093733946205361,
+        -1.945525291828794,
+        0.5428226779252014,
+        4.0,
+        -3.0
+      ],
+      "checks": {
+        "wordNonloss": false,
+        "oovNonloss": false,
+        "shortNonloss": true,
+        "missNonincrease": true,
+        "totalErrorsNonincrease": false
+      },
+      "pass": false
+    },
+    {
+      "outer": 0,
+      "comparison": "J-vs-N",
+      "delta": [
+        0.7417028890437649,
+        2.7237354085603087,
+        -0.7840772014475306,
+        -43.0,
+        17.0
+      ],
+      "checks": {
+        "wordNonloss": true,
+        "oovNonloss": true,
+        "shortNonloss": false,
+        "missNonincrease": false,
+        "totalErrorsNonincrease": true
+      },
+      "pass": false
+    },
+    {
+      "outer": 1,
+      "comparison": "J-vs-D",
+      "delta": [
+        0.4654155643468272,
+        2.0491803278688536,
+        -0.34530386740330243,
+        -7.0,
+        -5.0
+      ],
+      "checks": {
+        "wordNonloss": true,
+        "oovNonloss": true,
+        "shortNonloss": false,
+        "missNonincrease": true,
+        "totalErrorsNonincrease": true
+      },
+      "pass": false
+    },
+    {
+      "outer": 1,
+      "comparison": "J-vs-I",
+      "delta": [
+        0.4919430237034561,
+        1.2295081967213122,
+        -0.1381215469613153,
+        -7.0,
+        -3.0
+      ],
+      "checks": {
+        "wordNonloss": true,
+        "oovNonloss": true,
+        "shortNonloss": false,
+        "missNonincrease": true,
+        "totalErrorsNonincrease": true
+      },
+      "pass": false
+    },
+    {
+      "outer": 1,
+      "comparison": "J-vs-N",
+      "delta": [
+        0.7977101678451675,
+        0.0,
+        -0.48342541436463193,
+        -31.0,
+        8.0
+      ],
+      "checks": {
+        "wordNonloss": true,
+        "oovNonloss": true,
+        "shortNonloss": false,
+        "missNonincrease": false,
+        "totalErrorsNonincrease": true
+      },
+      "pass": false
+    },
+    {
+      "outer": 2,
+      "comparison": "J-vs-D",
+      "delta": [
+        0.7320957609114771,
+        6.081081081081081,
+        -0.9451795841209787,
+        -61.0,
+        36.0
+      ],
+      "checks": {
+        "wordNonloss": true,
+        "oovNonloss": true,
+        "shortNonloss": false,
+        "missNonincrease": false,
+        "totalErrorsNonincrease": true
+      },
+      "pass": false
+    },
+    {
+      "outer": 2,
+      "comparison": "J-vs-I",
+      "delta": [
+        0.2989625246666634,
+        -1.3513513513513473,
+        1.7013232514177616,
+        16.0,
+        -25.0
+      ],
+      "checks": {
+        "wordNonloss": true,
+        "oovNonloss": false,
+        "shortNonloss": true,
+        "missNonincrease": true,
+        "totalErrorsNonincrease": true
+      },
+      "pass": false
+    },
+    {
+      "outer": 2,
+      "comparison": "J-vs-N",
+      "delta": [
+        1.1208291294983184,
+        5.067567567567572,
+        -0.2520478890989324,
+        -50.0,
+        16.0
+      ],
+      "checks": {
+        "wordNonloss": true,
+        "oovNonloss": true,
+        "shortNonloss": false,
+        "missNonincrease": false,
+        "totalErrorsNonincrease": true
+      },
+      "pass": false
+    }
+  ],
+  "pass": false,
+  "parity": [
+    [
+      [
+        {
+          "scoreChecks": 10071,
+          "tokenChecks": 363
+        },
+        {
+          "scoreChecks": 10071,
+          "tokenChecks": 363
+        },
+        {
+          "scoreChecks": 10071,
+          "tokenChecks": 363
+        },
+        {
+          "scoreChecks": 10071,
+          "tokenChecks": 363
+        }
+      ],
+      [
+        {
+          "scoreChecks": 8962,
+          "tokenChecks": 350
+        },
+        {
+          "scoreChecks": 8962,
+          "tokenChecks": 350
+        },
+        {
+          "scoreChecks": 8962,
+          "tokenChecks": 350
+        },
+        {
+          "scoreChecks": 8962,
+          "tokenChecks": 350
+        }
+      ],
+      [
+        {
+          "scoreChecks": 10131,
+          "tokenChecks": 352
+        },
+        {
+          "scoreChecks": 10131,
+          "tokenChecks": 352
+        },
+        {
+          "scoreChecks": 10131,
+          "tokenChecks": 352
+        },
+        {
+          "scoreChecks": 10131,
+          "tokenChecks": 352
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "scoreChecks": 10071,
+          "tokenChecks": 363
+        },
+        {
+          "scoreChecks": 10071,
+          "tokenChecks": 363
+        },
+        {
+          "scoreChecks": 10071,
+          "tokenChecks": 363
+        },
+        {
+          "scoreChecks": 10071,
+          "tokenChecks": 363
+        }
+      ],
+      [
+        {
+          "scoreChecks": 8962,
+          "tokenChecks": 350
+        },
+        {
+          "scoreChecks": 8962,
+          "tokenChecks": 350
+        },
+        {
+          "scoreChecks": 8962,
+          "tokenChecks": 350
+        },
+        {
+          "scoreChecks": 8962,
+          "tokenChecks": 350
+        }
+      ],
+      [
+        {
+          "scoreChecks": 10131,
+          "tokenChecks": 352
+        },
+        {
+          "scoreChecks": 10131,
+          "tokenChecks": 352
+        },
+        {
+          "scoreChecks": 10131,
+          "tokenChecks": 352
+        },
+        {
+          "scoreChecks": 10131,
+          "tokenChecks": 352
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "scoreChecks": 10071,
+          "tokenChecks": 363
+        },
+        {
+          "scoreChecks": 10071,
+          "tokenChecks": 363
+        },
+        {
+          "scoreChecks": 10071,
+          "tokenChecks": 363
+        },
+        {
+          "scoreChecks": 10071,
+          "tokenChecks": 363
+        }
+      ],
+      [
+        {
+          "scoreChecks": 8962,
+          "tokenChecks": 350
+        },
+        {
+          "scoreChecks": 8962,
+          "tokenChecks": 350
+        },
+        {
+          "scoreChecks": 8962,
+          "tokenChecks": 350
+        },
+        {
+          "scoreChecks": 8962,
+          "tokenChecks": 350
+        }
+      ],
+      [
+        {
+          "scoreChecks": 10131,
+          "tokenChecks": 352
+        },
+        {
+          "scoreChecks": 10131,
+          "tokenChecks": 352
+        },
+        {
+          "scoreChecks": 10131,
+          "tokenChecks": 352
+        },
+        {
+          "scoreChecks": 10131,
+          "tokenChecks": 352
+        }
+      ]
+    ]
+  ],
+  "status": "FAIL; stop before outer"
+}

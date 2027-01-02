@@ -1,0 +1,22 @@
+{
+  "pass": true,
+  "fitOnly": true,
+  "rows": 2821,
+  "known": [
+    28650,
+    28418,
+    28433
+  ],
+  "runs": [
+    1821,
+    1795,
+    1794
+  ],
+  "matrixCounts": [
+    29003,
+    28727,
+    28751
+  ],
+  "matrixParity": true,
+  "certRowsParsed": 0
+}

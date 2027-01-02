@@ -1,0 +1,1 @@
+{"cases":2000,"gradChecks":42192,"partitionMax":1.06581e-14,"posteriorMax":1.24345e-14,"adjacentMax":4.77396e-15,"gradientMax":1.77639e-10,"factorizedMarginalMax":1.08802e-14,"factorizedBCEMax":3.0127e-12,"zeroInit":true,"invalidMaskRejected":true}

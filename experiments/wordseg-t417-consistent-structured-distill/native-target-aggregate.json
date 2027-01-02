@@ -1,0 +1,26 @@
+{
+  "pass": true,
+  "reports": [
+    {
+      "outer": 0,
+      "positions": 57478,
+      "matrixExact": true,
+      "weightsExact": true,
+      "nativeNestedSoft": true
+    },
+    {
+      "outer": 1,
+      "positions": 57754,
+      "matrixExact": true,
+      "weightsExact": true,
+      "nativeNestedSoft": true
+    },
+    {
+      "outer": 2,
+      "positions": 57730,
+      "matrixExact": true,
+      "weightsExact": true,
+      "nativeNestedSoft": true
+    }
+  ]
+}

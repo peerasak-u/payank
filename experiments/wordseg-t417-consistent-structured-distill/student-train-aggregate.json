@@ -1,0 +1,10 @@
+{
+  "pass": true,
+  "terminalFits": 24,
+  "equalInitialWeights": true,
+  "exactUpdates": true,
+  "nativeQATSourceExact": true,
+  "nativeTeacherSourceExact": true,
+  "historicalReplayReceipt": "T416 (48 exact student checkpoints, 6 latent states), reused by source parity only",
+  "logVerificationNote": "First check wrongly expected cumulative per-epoch logs; corrected to actual per-epoch and cumulative checkpoint counts, all passed. Shell launched fixed certificate before this receipt due missing set -e, checkpoints were hashed/frozen before score. No scores read or any model/criteria changed before the check."
+}
